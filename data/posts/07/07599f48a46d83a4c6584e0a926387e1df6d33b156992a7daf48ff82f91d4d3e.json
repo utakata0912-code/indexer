@@ -1,0 +1,37 @@
+{
+  "url": "https://train-it.eu/rss.xml",
+  "posts": [
+    {
+      "link": "https://train-it.eu/blog/customization-points-in-everyday-code/?utm_source=rss",
+      "title": "Customization points in everyday C++ code",
+      "description": "An imaging library has an old frame class that owns a raw pixel buffer. It has a deep-copying copy constructor and copy assignment, a destructor, and no move operations, which was normal for code of its age. Its author also wrote a swap that exchanges two pointers, so that swapping two frames doesn’t copy 8 MiB of pixels. Years later, somebody wraps frames in a generic strong type: #include <algorithm> #include <cstddef> #include <cstdint> #include <type_traits> #include <utility> namespace imag",
+      "date": "2026-12-14",
+      "topics": [
+        "c++"
+      ],
+      "description_html": "<p>An imaging library has an old <code>frame</code> class that owns a raw pixel buffer. It has a deep-copying copy constructor and copy assignment, a destructor, and no move operations, which was normal for code of its age. Its author also wrote a <code>swap</code> that exchanges two pointers, so that swapping two frames doesn’t copy 8 MiB of pixels. Years later, somebody wraps frames in a generic strong type:</p> <pre><code>#include &lt;algorithm&gt;\n#include &lt;cstddef&gt;\n#include &lt;cstdint&gt;\n#include &lt;type_traits&gt;\n#include &lt;utility&gt;\n\nnamespace imag…</code></pre>"
+    },
+    {
+      "link": "https://train-it.eu/blog/modern-cpp-self-check-first-results/?utm_source=rss",
+      "title": "The first 235 results of the Modern C++ self-check",
+      "description": "One of the self-checks on this site is How modern is your C++? . It has 20 questions in four topics, five questions each, taken from the quiz material of Advanced Modern C++ . The quiz page says it is hard by design and that most experienced C++ engineers score between 20% and 50%. Between 23 July and 28 November 2026, it was finished 235 times, which is enough to compare against that line and to see which topics were the hardest for the people who took it. It is a different quiz from How solid",
+      "date": "2026-12-09",
+      "topics": [
+        "c++"
+      ],
+      "description_html": " <p>One of the self-checks on this site is <a href=\"https://train-it.eu/quiz/how-modern-is-your-cpp/\">How modern is your C++?</a>. It has 20 questions in four topics, five questions each, taken from the quiz material of <a href=\"https://train-it.eu/workshops/advanced-modern-cpp\">Advanced Modern C++</a>. The quiz page says it is hard by design and that most experienced C++ engineers score between 20% and 50%. Between 23 July and 28 November 2026, it was finished 235 times, which is enough to compare against that line and to see which topics were the hardest for the people who took it.</p> <p>It is a different quiz from <a href=\"https://train-it.eu/quiz/how-solid-are-your-cpp-fundamentals/\">How solid ar…</a></p>"
+    },
+    {
+      "link": "https://train-it.eu/blog/testing-async-code/?utm_source=rss",
+      "title": "Testing async code without sleeping",
+      "description": "Here is a test for a function that writes an event to a thread-safe audit log in the background: void record ( audit_log & log , event e ); // returns at once, the write runs on a thread pool TEST_CASE ( \"record appends the event\" ) { audit_log log; record (log, event{ \"login\" }); std :: this_thread :: sleep_for ( 100ms ); // the write should be done by now REQUIRE (log. size () == 1 ); } It passes. It also takes 100 ms to check a write that takes well under a millisecond, and the 100 ms is a gu",
+      "date": "2026-12-07",
+      "topics": [
+        "testing",
+        "async-programming",
+        "multi-threading"
+      ],
+      "description_html": " <p>Here is a test for a function that writes an event to a thread-safe audit log in the background:</p> <pre><code>void record(audit_log&amp; log, event e);   // returns at once, the write runs on a thread pool\n\nTEST_CASE(\"record appends the event\")\n{\n  audit_log log;\n  record(log, event{\"login\"});\n  std::this_thread::sleep_for(100ms);   // the write should be done by now\n  REQUIRE(log.size() == 1);\n}</code></pre> <p>It passes. It also takes 100 ms to check a write that takes well under a millisecond, and the 100 ms is a guess about a machine th…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://codn.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://codn.dev/blog/codn-native-linux-app-for-terminal-coding-agents/",
+      "title": "codn — A Native Linux App for Terminal Coding Agents",
+      "description": "Update, October 17, 2026: codn is public since October 15, version 0.3.0, at github.com/hoffmannroman/codn , and its page is codn.dev . It shows no logo of another maker any more: Claude Code and Codex both have a neutral icon. What follows describes October 10. The codn mark: the construction on the left, the result on the right. Everything I tried for running coding agents felt overloaded. So I am building my own. codn is a native Linux app in Rust. It runs your agents’ real command line progr",
+      "date": "2026-10-10",
+      "topics": [
+        "ai-coding"
+      ]
+    },
+    {
+      "link": "https://codn.dev/blog/asus-dsl-ac87vg-reverse-engineering-cgi-api/",
+      "title": "The Asus DSL-AC87VG: Reverse Engineering a CGI API",
+      "description": "In the previous post I reverse engineered the Speedport Plus 2 — an encrypted JSON-RPC API, SJCL AES-CCM, a five-step authentication flow. The Asus DSL-AC87VG is the other router in my setup. It is the main gateway: handles the DSL line, manages the primary network, sits in the ground floor. No encryption here. But old firmware has its own kind of weirdness. The CSRF token is hidden inside a GIF image. The password is double-hashed with an undocumented MD5+SHA-512 combination. The API responses",
+      "date": "2026-04-04",
+      "topics": [
+        "reverse-engineering",
+        "authentication",
+        "auth-tokens"
+      ]
+    },
+    {
+      "link": "https://codn.dev/blog/speedport-plus-2-reverse-engineering-encrypted-api/",
+      "title": "The Speedport Plus 2: Reverse Engineering an Encrypted API",
+      "description": "I have two routers. The Asus DSL-AC87VG is the main gateway — it runs in the ground floor, handles DSL, and manages the primary network. The Speedport Plus 2 sits in the upper floor, connected via Powerline, configured as a pure access point. Between the two, every device in the house is covered. For my home dashboard Notos, I wanted data from both. Which devices are connected where. Signal strength per client. WiFi standard negotiated. Whether that laptop in the bedroom is limping along on 2.4",
+      "date": "2026-04-03",
+      "topics": [
+        "routers",
+        "home-networking",
+        "wifi"
+      ]
+    }
+  ]
+}

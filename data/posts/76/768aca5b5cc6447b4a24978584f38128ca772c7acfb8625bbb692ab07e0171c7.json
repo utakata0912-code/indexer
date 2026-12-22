@@ -1,0 +1,38 @@
+{
+  "url": "https://lifecs.likai.org/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://lifecs.likai.org/2026/12/ecdlp-super-galactic-algorithm.html",
+      "title": "ECDLP the Super-Galactic Algorithm",
+      "description": "There is some renewed interest recently about disproving the Exponential Time Hypothesis (ETH) by showing a subexponential algorithm to solve 3-SAT. The algorithm runs in \\( 2^{ n / (\\log{n})^{1/2+o(1)} } \\) which is better than \\( O(2^n) \\) but is still not \\( \\mathbf{PTIME} \\), so it does not settle the \\( \\mathbf{P} = \\mathbf{NP} \\) question. However, this subexponential result (still being reviewed) is used to show that ECDLP can be solved using k-SAT . The original title of the latter paper",
+      "date": "2026-12-11",
+      "topics": [
+        "algorithms",
+        "math-conjectures",
+        "math"
+      ],
+      "description_html": "<p>There is some renewed interest recently about disproving the Exponential Time Hypothesis (ETH) by showing a subexponential algorithm to solve 3-SAT. The algorithm runs in \\( 2^{ n / (\\log{n})^{1/2+o(1)} } \\) which is better than \\( O(2^n) \\) but is still not \\( \\mathbf{PTIME} \\), so it does not settle the \\( \\mathbf{P} = \\mathbf{NP} \\) question. However, this subexponential result (still being reviewed) is used to show that <a href=\"https://eprint.iacr.org/2026/3187\">ECDLP can be solved using k-SAT</a>. The original title of the latter paper…</p>"
+    },
+    {
+      "link": "https://lifecs.likai.org/2026/12/p-256-curve-prime-factored.html",
+      "title": "P-256 Curve Prime Factored? (turns out: no)",
+      "description": "No authoritative detail has been shared yet, but Bruce Schneier believes that it's the NIST P-256 EC curve that's been weakened, and the news does not implicate RSA. Judging from the industry responses ( Google , Let's Encrypt ), NIST P-384 and P-521 remain as acceptable stopgaps before PQC transition. The chief difficulty is that the PQC recommendation ML-DSA has key sizes so large that TLS handshakes might become too slow or infeasible, so the idea is to shift to Merkle Tree Certificates simil",
+      "date": "2026-12-11",
+      "topics": [
+        "elliptic-curves",
+        "tls"
+      ],
+      "description_html": "<p>No authoritative detail has been shared yet, but <a href=\"https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\">Bruce Schneier</a> believes that it's the NIST P-256 EC curve that's been weakened, and the news does not implicate RSA.</p><p>Judging from the industry responses (<a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">Google</a>, <a href=\"https://letsencrypt.org/2026/12/03/crypto-algorithms\">Let's Encrypt</a>), NIST P-384 and P-521 remain as acceptable stopgaps before PQC transition. The chief difficulty is that the PQC recommendation ML-DSA has key sizes so large that TLS handshakes might become too slow or infeasible, so the idea is to shift to <a href=\"https://letsencrypt.org/2026/06/03/pq-certs\">Merkle Tree Certificates</a> similar t…</p>"
+    },
+    {
+      "link": "https://lifecs.likai.org/2026/12/ssh-host-key-rotation-from-p-256-to-p.html",
+      "title": "SSH host key rotation from P-256 to P-384",
+      "description": "OpenSSH server introduced host key rotation over active connection since version 6.8 . It is possible to have multiple HostKey in /etc/ssh/sshd_config and have clients automatically update the known_hosts file (provided that ~/.ssh/config specifies UpdateHostKeys yes ). Since sshd_config does not merge config statements, the first one takes precedence. On MacOS, /etc/ssh/sshd_config.d/100-macos.conf also includes /etc/ssh/crypto.conf which might finalize HostKeyAlgorithms and KexAlgorithms. A co",
+      "date": "2026-12-09",
+      "topics": [
+        "ssh"
+      ],
+      "description_html": "<p>OpenSSH server <a href=\"https://lwn.net/Articles/637156/\">introduced host key rotation</a> over active connection since <a href=\"https://www.openssh.org/releasenotes.html\">version 6.8</a>. It is possible to have multiple HostKey in /etc/ssh/sshd_config and have clients automatically update the known_hosts file (provided that ~/.ssh/config specifies <code>UpdateHostKeys yes</code>).</p><p>Since sshd_config does not merge config statements, the first one takes precedence. On MacOS, /etc/ssh/sshd_config.d/100-macos.conf also includes /etc/ssh/crypto.conf which might finalize HostKeyAlgorithms and KexAlgorithms. A commo…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://modulovalue.com/feed",
+  "posts": [
+    {
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "description": "I found three bugs in the syntax of Rattle , a new Rust-like language from Anthropic whose parser is formally verified. Anthropic released it yesterday as a research preview, together with AnTT, the proof assistant its contracts and proofs are written in. Here is one of the bugs. fn f ( c : char ) -> u8 { match c { #[allow(unreachable_patterns)] 'a' => 1 , _ => 0 , } } Rattle rejects this file. Replace 'a' with 1 and it accepts it. How can a verified parser have bugs? There is an old joke about",
+      "date": "2026-12-18",
+      "topics": [
+        "bugs",
+        "parsing"
+      ],
+      "description_html": "<p>I found three bugs in the syntax of <a href=\"https://github.com/anthropics/rattle\">Rattle</a>, a new Rust-like language from Anthropic whose parser is formally verified. Anthropic released it yesterday as a research preview, together with AnTT, the proof assistant its contracts and proofs are written in. Here is one of the bugs.</p> <pre><code>fn f(c: char) -&gt; u8 {\n    match c {\n        #[allow(unreachable_patterns)]\n        'a' =&gt; 1,\n        _ =&gt; 0,\n    }\n}\n</code></pre> <p>Rattle rejects this file. Replace <code>'a'</code> with <code>1</code> and it accepts it.</p> <p>How can a verified parser have bugs? There is an old joke about mathema…</p>"
+    },
+    {
+      "link": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "description": "I wanted to learn more about SIMD. The best camera programming language is the one that's with you that you know . For me that is Dart, and its SIMD support was incomplete , so I learned by contributing many missing pieces. ~100 PRs later, Dart's SIMD story is meaningfully better, and I know enough to write about it. Everything here works on Dart 3.14 . In this post, we take one small problem, ASCII validation, and rewrite it one step at a time, from a scalar loop to a vectorized one, and see ho",
+      "date": "2026-12-04",
+      "topics": [
+        "low-level-programming"
+      ],
+      "description_html": "<p>I wanted to learn more about SIMD. <a href=\"https://barrypopik.com/blog/the_best_camera_is_the_one_thats_with_you_photography_adage\">The best camera programming language is the one that's with you that you know</a>. For me that is Dart, and its SIMD support was <a href=\"https://stackoverflow.com/questions/77201568/dart-simd-extensions-int32x4-float32x4-going-crazy-slow-in-aot-different-re\">incomplete</a>, so I learned by contributing many missing pieces. <a href=\"https://github.com/dart-lang/sdk/issues/64170\">~100 PRs</a> later, Dart's SIMD story is meaningfully better, and I know enough to write about it. Everything here works on <a href=\"https://dart.dev/blog/announcing-dart-3-14\">Dart 3.14</a>.</p> <p>In this post, we take one small problem, ASCII validation, and rewrite it one step at a time, from a scalar loop to a vectorized one, and see how f…</p>"
+    },
+    {
+      "link": "https://modulovalue.com/blog/touch-id-for-sudo/",
+      "title": "You can use Touch ID for sudo",
+      "description": "I got tired of typing my password every time I ran my agents ran sudo , so I switched it to Touch ID. Now a small prompt shows up. You can set this up in about a minute. Turning it on sudo asks PAM (the pluggable authentication modules macOS inherited from Unix) whether you are who you say you are. Apple ships a PAM module called pam_tid.so that asks the fingerprint sensor instead. Since macOS Sonoma there's a config file for local changes that survives system updates, and Apple even provides a",
+      "date": "2026-11-29",
+      "topics": [
+        "sudo"
+      ],
+      "description_html": "<p>I got tired of typing my password every time I ran my agents ran <code>sudo</code>, so I switched it to Touch ID. Now a small prompt shows up. You can set this up in about a minute.</p> <p><img src=\"https://modulovalue.com/assets/posts/touch-id-for-sudo/prompt.png\" alt=\"The Touch ID prompt for sudo, showing who asked and the command\"></p> <h2>Turning it on</h2> <p><code>sudo</code> asks PAM (the pluggable authentication modules macOS inherited from Unix) whether you are who you say you are. Apple ships a PAM module called <code>pam_tid.so</code> that asks the fingerprint sensor instead. Since macOS Sonoma there's a config file for local changes that survives system updates, and Apple even provides a t…</p>"
+    }
+  ]
+}

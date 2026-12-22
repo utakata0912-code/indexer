@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.jromanmartin.io/feed.xml",
+  "posts": [
+    {
+      "link": "http://blog.jromanmartin.io/2026/11/20/rhtpa-openshift-demo.html",
+      "title": ":shield: Exploring Red Hat Trusted Profile Analyzer on OpenShift",
+      "description": "Software supply chain security is no longer a nice-to-have. Teams need a clear answer to questions such as: What components are in this image? Which CVEs affect my products? How do I share SBOMs and VEX data without slowing developers down? Red Hat Trusted Profile Analyzer (RHTPA) is Red Hat’s distribution of the upstream Trustify project. It stores and correlates Software Bills of Materials (SBOMs), advisories, and vulnerability exploitability (VEX) data so platform and security teams share one",
+      "date": "2026-11-20",
+      "topics": [
+        "supply-chain-security"
+      ],
+      "description_html": "<p>Software supply chain security is no longer a nice-to-have. Teams need a clear answer to questions such as: <em>What components are in this image? Which CVEs affect my products? How do I share SBOMs and VEX data without slowing developers down?</em></p> <p><a href=\"https://developers.redhat.com/products/trusted-profile-analyzer\">Red Hat Trusted Profile Analyzer</a> (RHTPA) is Red Hat’s distribution of the upstream <a href=\"https://github.com/guacsec/trustify\">Trustify</a> project. It stores and correlates Software Bills of Materials (SBOMs), advisories, and vulnerability exploitability (VEX) data so platform and security teams share one…</p>"
+    },
+    {
+      "link": "http://blog.jromanmartin.io/2026/06/19/rhdh-workshop-summary.html",
+      "title": ":rocket: From empty cluster to Internal Developer Portal",
+      "description": "Your teams already use a SCM. Repositories exist. Pipelines run. But developers still ask the same questions: Where is that service? Who owns it? How do I scaffold a new component? Where is the documentation? An internal developer portal (IDP) answers those questions in one place. Red Hat Developer Hub brings that experience to OpenShift with a Backstage-based portal, dynamic plugins, and enterprise-ready operations. The challenge for platform engineers is not deciding whether to adopt an IDP —",
+      "date": "2026-06-19",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p>Your teams already use a SCM. Repositories exist. Pipelines run. But developers still ask the same questions: <em>Where is that service? Who owns it? How do I scaffold a new component? Where is the documentation?</em></p> <p>An internal developer portal (IDP) answers those questions in one place. <a href=\"https://developers.redhat.com/products/rhdh\">Red Hat Developer Hub</a> brings that experience to OpenShift with a Backstage-based portal, dynamic plugins, and enterprise-ready operations. The challenge for platform engineers is not deciding <em>whether</em> to adopt an IDP —…</p>"
+    },
+    {
+      "link": "http://blog.jromanmartin.io/2026/04/20/openshift-local.html",
+      "title": ":lock: Trust the OpenShift Local Root CA on your workstation",
+      "description": "OpenShift Local runs a minimal OpenShift Container Platform cluster on your laptop. Routes exposed under the default *.apps-crc.testing domain are secured with certificates signed by a cluster-local root CA created by the Ingress Operator . That CA is trusted inside the cluster, but not on your workstation. As a result, you may see: Browser warnings when opening the web console or application routes. TLS errors in tools such as curl , language HTTP clients, or IDE extensions that call cluster en",
+      "date": "2026-04-20",
+      "topics": [
+        "tls",
+        "ssh",
+        "compute-clusters"
+      ],
+      "description_html": "<p><a href=\"https://developers.redhat.com/products/openshift-local\">OpenShift Local</a>runs a minimal <a href=\"https://www.redhat.com/en/technologies/cloud-computing/openshift\">OpenShift Container Platform</a> cluster on your laptop. Routes exposed under the default <code>*.apps-crc.testing</code> domain are secured with certificates signed by a <strong>cluster-local root CA</strong> created by the <a href=\"https://docs.redhat.com/en/documentation/openshift_container_platform/4.21/html/networking_operators/configuring-ingress\">Ingress Operator</a>.</p> <p>That CA is trusted inside the cluster, but <strong>not</strong> on your workstation. As a result, you may see:</p> <ul> <li>Browser warnings when opening the <a href=\"https://console-openshift-console.apps-crc.testing\">web console</a> or application routes.</li> <li>TLS errors in tools such as <code>curl</code>, language HTTP clients, or IDE extensions that call cluster endpo…</li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://marijnhaverbeke.nl/blog/feed.atom",
+  "posts": [
+    {
+      "link": "http://marijnhaverbeke.nl/blog/collaborative-editing-wordgard.html",
+      "title": "Collaborative Editing in Wordgard",
+      "description": "Eleven years ago, I wrote Collaborative Editing in ProseMirror , my first stab at doing collaboration in a rich text editor. Then six years ago I wrote Collaborative Editing in CodeMirror , describing a more elegant approach for a text editor. Now, after releasing Wordgard last week, I've spent a lot of time thinking about how to apply those techniques to a rich text editor. This post is a report on my current thinking (which may still change before Wordgard stabilizes). The core of the approach",
+      "date": "2026-07-08",
+      "topics": [],
+      "description_html": "<p>Eleven years ago, I wrote <a href=\"http://marijnhaverbeke.nl/blog/collaborative-editing.html\">Collaborative Editing in ProseMirror</a>, my first stab at doing collaboration in a rich text editor. Then six years ago I wrote <a href=\"http://marijnhaverbeke.nl/blog/collaborative-editing-cm.html\">Collaborative Editing in CodeMirror</a>, describing a more elegant approach for a text editor. Now, after <a href=\"http://marijnhaverbeke.nl/blog/wordgard-0.1.html\">releasing Wordgard</a> last week, I've spent a lot of time thinking about how to apply those techniques to a rich text editor. This post is a report on my current thinking (which may still change before Wordgard stabilizes).</p> <p>The core of the approach I…</p>"
+    },
+    {
+      "link": "http://marijnhaverbeke.nl/blog/wordgard-0.1.html",
+      "title": "Wordgard Release 0.1",
+      "description": "I am happy to announce that my latest project, which I've been talking about for years, is now out with a first release. The project is called Wordgard . It is a new iteration of a ProseMirror -style rich text editor system, integrating the things I've learned since stabilizing ProseMirror, nine years ago. The architecture also takes a lot of inspiration from the version 6 redesign of the CodeMirror text editor. Wordgard is (once again) a JavaScript library that uses the browser DOM to display i",
+      "date": "2026-07-01",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "<p>I am happy to announce that my latest project, which I've been talking about for years, is now out with a first release.</p> <p>The project is called <a href=\"https://wordgard.net\">Wordgard</a>. It is a new iteration of a <a href=\"https://prosemirror.net\">ProseMirror</a>-style rich text editor system, integrating the things I've learned since stabilizing ProseMirror, nine years ago. The architecture also takes a lot of inspiration from the version 6 redesign of the <a href=\"https://codemirror.net\">CodeMirror</a> text editor.</p> <p>Wordgard is (once again) a JavaScript library that uses the browser DOM to display its…</p>"
+    },
+    {
+      "link": "http://marijnhaverbeke.nl/blog/unknown-type-variance.html",
+      "title": "TypeScript's unknown type and type variance",
+      "description": "Type systems have a tendency of sneaking up on you. You start just trying to enforce some obvious invariants like “I shouldn't be able to assign a string value to a Boolean-typed variable”, and before you know what's happened you're reasoning about subtyping relations and type parameters. One thing that I keep running into, but for a long time refused to properly get to the bottom of, is that using unknown in TypeScript would so often lead to complicated type errors. TypeScript has three funky s",
+      "date": "2026-01-02",
+      "topics": [
+        "typescript",
+        "type-systems"
+      ],
+      "description_html": "<p>Type systems have a tendency of sneaking up on you. You start just trying to enforce some obvious invariants like “I shouldn't be able to assign a string value to a Boolean-typed variable”, and before you know what's happened you're reasoning about subtyping relations and type parameters.</p> <p>One thing that I keep running into, but for a long time refused to properly get to the bottom of, is that using <code>unknown</code> in TypeScript would so often lead to complicated type errors.</p> <p>TypeScript has three funky s…</p>"
+    }
+  ]
+}

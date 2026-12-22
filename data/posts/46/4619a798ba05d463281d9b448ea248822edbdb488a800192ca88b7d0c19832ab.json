@@ -1,0 +1,31 @@
+{
+  "url": "https://www.arnorehn.de/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.arnorehn.de/blog/2026/12/12/cosmoqt-compile-a-gui-app-once-run-it-everywhere/",
+      "title": "CosmoQt: Compile a GUI app once, run it everywhere",
+      "description": "tl;dr Made a Cosmopolitan build of Qt with SDL as a backend for actually portable GUI apps on Linux and Windows. Source: https://gitlab.com/pumphaus/cosmoqt Slate example (APE binary here ): Long version Today on HN I saw that Cosmopolitan v5.0.0 was released . I’ve always been intrigued by cosmopolitan and APEs. At QtCS 2025 I saw Cristian Adam present his work for getting Qt to run on Cosmopolitan . That was already pretty cool, but it was still restricted to the VNC QPA only. The demo bundled",
+      "date": "2026-12-12",
+      "topics": [
+        "gui"
+      ],
+      "description_html": " <h2>tl;dr</h2> <p>Made a Cosmopolitan build of Qt with SDL as a backend for actually portable GUI apps on Linux and Windows.<br>Source: <a href=\"https://gitlab.com/pumphaus/cosmoqt\">https://gitlab.com/pumphaus/cosmoqt</a><br><a href=\"https://github.com/mitchcurtis/slate\">Slate</a> example (APE binary <a href=\"https://arnorehn.de/files/slate.com\">here</a>):</p> <a href=\"https://www.arnorehn.de/blog/wp-content/uploads/2026/12/image.png\"><img src=\"https://www.arnorehn.de/blog/wp-content/uploads/2026/12/image-1024x773.png\" alt=\"\"></a> <h2>Long version</h2> <p>Today <a href=\"https://news.ycombinator.com/item?id=50860580\">on HN</a> I saw that <a href=\"https://github.com/jart/cosmopolitan/releases/tag/5.0.0\">Cosmopolitan v5.0.0 was released</a>. I’ve always been intrigued by cosmopolitan and APEs.</p> <p>At QtCS 2025 I saw Cristian Adam present his work for getting <a href=\"https://wiki.qt.io/QtCS25_-_Compile_once;_run_everywhere\">Qt to run on Cosmopolitan</a>. That was already pretty cool, but it was still restricted to the VNC QPA only. The demo bundled a VN…</p>"
+    },
+    {
+      "link": "https://www.arnorehn.de/blog/2026/02/09/qfuture-c-coroutines/",
+      "title": "QFuture ❤️ C++ coroutines",
+      "description": "Ever since C++20 introduced coroutine support, I was wondering how this could integrate with Qt. Apparently I wasn’t the only one: before long, QCoro popped up. A really cool library! But it doesn’t use the existing future and promise types in Qt; instead it introduces its own types and mechanisms to support coroutines. I kept wondering why no-one just made QFuture and QPromise compatible – it would certainly be a more lightweight wrapper then. With a recent project at work being a gargantuan me",
+      "date": "2026-02-09",
+      "topics": [],
+      "description_html": " <p>Ever since C++20 introduced coroutine support, I was wondering how this could integrate with Qt. Apparently I wasn’t the only one: before long, <a href=\"https://qcoro.dev/\">QCoro</a> popped up. A really cool library! But it doesn’t use the existing future and promise types in Qt; instead it introduces its own types and mechanisms to support coroutines. I kept wondering why no-one just made QFuture and QPromise compatible – it would certainly be a more lightweight wrapper then.</p> <p>With a recent project at work being a gargantuan me…</p>"
+    },
+    {
+      "link": "https://www.arnorehn.de/blog/2023/10/31/qtgamepad-ported-to-qt-6/",
+      "title": "QtGamepad ported to Qt 6",
+      "description": "For a project of mine I need gamepad support. In the past, I’ve happily used QtGamepad, but that has not been ported to Qt 6. It’s not dead, but Andy (QtGamepad’s maintainer) wants to do some re-architecting for a Qt 6 release. I need QtGamepad now , however, so I’ve ported it myself. It’s not a whole lot of code and Qt’s pro2cmake.py made it a breeze. I’ve renamed the whole thing to QtGamepadLegacy and pushed it to GitHub . So whenever the official QtGamepad is released there should be no namin",
+      "date": "2023-10-31",
+      "topics": [],
+      "description_html": " <p>For a <a href=\"https://gitlab.com/pumphaus/coptercontrol\">project of mine</a> I need gamepad support. In the past, I’ve happily used QtGamepad, but that has not been ported to Qt 6. It’s not dead, but Andy (QtGamepad’s maintainer) <a href=\"https://lists.qt-project.org/pipermail/development/2023-October/044591.html\">wants to do some re-architecting</a> for a Qt 6 release.</p> <p>I need QtGamepad <em>now</em>, however, so I’ve ported it myself. It’s not a whole lot of code and Qt’s pro2cmake.py made it a breeze. I’ve renamed the whole thing to <a href=\"https://github.com/pumphaus/qtgamepadlegacy\">QtGamepadLegacy and pushed it to GitHub</a>. So whenever the official QtGamepad is released there should be no naming…</p>"
+    }
+  ]
+}

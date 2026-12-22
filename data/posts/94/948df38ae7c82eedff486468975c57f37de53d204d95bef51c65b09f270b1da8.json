@@ -1,0 +1,36 @@
+{
+  "url": "https://boostedcpp.net/feed/",
+  "posts": [
+    {
+      "link": "https://boostedcpp.net/2026/08/06/neoclassical-c-2-exploring-input-output-segmented-algorithms/",
+      "title": "Neoclassical C++ (2): Exploring input-output segmented algorithms",
+      "description": "From one segmented range to two In the first installment of this series we revisited Matt Austern’s Segmented Iterators and Hierarchical Algorithms paper and measured what a modern compiler can do when a single-range, single-pass algorithm ( find , fill , count , for_each , …) is decomposed into per-segment flat loops. The results were encouraging: once the per-element block-boundary check disappears from the inner loop, auto-vectorisers wake up and speedups of 3×-6× (with 17× corner cases) appe",
+      "date": "2026-08-06",
+      "topics": [
+        "segmentation",
+        "algorithms"
+      ],
+      "description_html": " <h2>From one segmented range to two</h2> <p>In the <a href=\"https://boostedcpp.net/2026/05/18/neoclassical-c-segmented-iterators-revisited-1/\">first installment</a> of this series we revisited Matt Austern’s <em><a href=\"https://lafstern.org/matt/segmented.pdf\">Segmented Iterators and Hierarchical Algorithms</a></em> paper and measured what a modern compiler can do when a single-range, single-pass algorithm (<code>find</code>, <code>fill</code>, <code>count</code>, <code>for_each</code>, …) is decomposed into per-segment flat loops. The results were encouraging: once the per-element block-boundary check disappears from the inner loop, auto-vectorisers wake up and speedups of 3×-6× (with 17× corner cases) appear on…</p>"
+    },
+    {
+      "link": "https://boostedcpp.net/2026/05/18/neoclassical-c-segmented-iterators-revisited-1/",
+      "title": "Neoclassical C++: segmented iterators revisited (1)",
+      "description": "Introduction to segmented iterators The legendary STL library has been an inspiration in the development of the C++ language and libraries. The understanding of the concepts and code developed by Stepanov, Lee, Musser, Austern, etc. is a treasure trove for any C++ programmer. Stepanov’s core claim was that abstraction should have near-zero overhead. He argued that generic programming, done correctly, should not impose a noticeable runtime cost ( abstraction penalty ) compared to hand-written spe",
+      "date": "2026-05-18",
+      "topics": [
+        "c++"
+      ],
+      "description_html": " <h2>Introduction to segmented iterators</h2> <p>The <a href=\"https://stl.boost.org/\"><em>legendary STL library</em></a> has been an inspiration in the development of the C++ language and libraries. The understanding of the concepts and code developed by Stepanov, Lee, Musser, Austern, etc. is a treasure trove for any C++ programmer.</p> <p>Stepanov’s core claim was that abstraction should have near-zero overhead. He argued that generic programming, done correctly, should not impose a noticeable runtime cost (<em>abstraction penalty</em>) compared to hand-written speci…</p>"
+    },
+    {
+      "link": "https://boostedcpp.net/2026/03/30/deque/",
+      "title": "Inside Boost.Container: comparing different deque implementations",
+      "description": "Many C++ developers have used std::deque , and most assume all implementations are roughly equivalent. In practice, they differ quite a bit. The three major standard library implementations — libc++ (Clang/LLVM), libstdc++ (GCC), and Microsoft STL (Visual Studio) — each make different design choices about block sizes, iterator layout, map management, and memory reclamation. Boost.Container 1.90 adds a fourth option with a recently rewritten implementation that improves performance and reduces si",
+      "date": "2026-03-30",
+      "topics": [
+        "c++"
+      ],
+      "description_html": "<p>Many C++ developers have used <code>std::deque</code>, and most assume all implementations are roughly equivalent. In practice, they differ quite a bit. The three major standard library implementations — libc++ (Clang/LLVM), libstdc++ (GCC), and Microsoft STL (Visual Studio) — each make different design choices about block sizes, iterator layout, map management, and memory reclamation. Boost.Container 1.90 adds a fourth option with a recently rewritten implementation that improves performance and reduces sig…</p>"
+    }
+  ]
+}

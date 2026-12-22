@@ -1,0 +1,35 @@
+{
+  "url": "https://josephmate.github.io/feed",
+  "posts": [
+    {
+      "link": "https://josephmate.github.io/2026-01-20-ghost-in-the-wifi/",
+      "title": "Ghost in the Wi-Fi",
+      "description": "Last time I checked the clock, it was 11:00am and right now I have no idea because I’m in the flow state . The bug had no chance. I’m now wrapping up the report in my pull request. An Outlook popup breaks through my concentration, reminding me of a meeting in 5 minutes!!! I hop onto teams but it’s not connecting. Oh no! This is the worst time to lose my connection. I have no time to debug, not even enough time to restart my modem. That’ll have to wait for another time. I turn on my mobile hotspo",
+      "date": "2026-01-21",
+      "topics": [
+        "wifi"
+      ]
+    },
+    {
+      "link": "https://josephmate.github.io/2025-02-26-3200p-cpu-util/",
+      "title": "3,200% CPU Utilization",
+      "description": "A while back my machine was so messed up that I could barely ssh onto it. 3,200% CPU utilization - all 32 cores on the host were fully utilized! Compare that to my last bug where it only used 1 core, 100% Fortunately, it was using Java 17 runtime which had thread dumps with CPU time! Sorting by CPU time brought a bunch of threads that looked similar to this: \"Thread-0\" #22 [14700] prio=5 os_prio=0 cpu=10359.38ms elapsed=11.49s tid=0x000001cdc35aaf60 nid=14700 runnable [0x00000047cfffe000] java.l",
+      "date": "2025-02-26",
+      "topics": [
+        "cpus",
+        "ssh",
+        "multi-threading"
+      ]
+    },
+    {
+      "link": "https://josephmate.github.io/2022-04-14-max-connections/",
+      "title": "1,000,000 Concurrent Connections",
+      "description": "I hear the misconception that a server can only accept 65K connections or a server consumes a port for each accepted connection all the time. Here is a taste of some of them: A TCP/IP address only supports 65,000 connections, so you would have to have to assign around 30,000 IP addresses to that server. There are 65535 TCP port numbers, does that mean only 65535 clients can connect to a TCP server? One might think that this places a hard limit on the number of clients that a single computer/appl",
+      "date": "2022-04-14",
+      "topics": [
+        "network-connections",
+        "network-protocols"
+      ]
+    }
+  ]
+}

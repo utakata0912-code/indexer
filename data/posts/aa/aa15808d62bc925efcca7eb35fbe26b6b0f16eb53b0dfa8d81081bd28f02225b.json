@@ -1,0 +1,15 @@
+{
+  "url": "https://ebonnafoux.bearblog.dev/atom/",
+  "posts": [
+    {
+      "link": "https://ebonnafoux.bearblog.dev/what-happend-when-you-hello-word-in-python/",
+      "title": "What happend when you \"Hello Word\" in Python",
+      "description": "For the first entry of this blog, following the tradition, we will discuss \"Hello World\". As my day-to-day programming language is Python, I want to analyze the toolchain behind printing \"Hello World\". 1. Setup So Assuming you are on a Unix terminal we start with > echo 'print(\"Hello World\") > main.py' Then, assuming you have uv installed > uv run main.py Hello World So what happend ? 2. Tokenization First Python will cut the code source into token. This step can be analyze with the tokenize mod",
+      "date": "2025-12-29",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>For the first entry of this blog, following the tradition, we will discuss \"Hello World\". As my day-to-day programming language is Python, I want to analyze the toolchain behind printing \"Hello World\".</p> <h1>1. Setup</h1><p>So Assuming you are on a Unix terminal we start with</p> <pre>&gt; echo 'print(\"Hello World\") &gt; main.py'\n</pre> <p>Then, assuming you have <a href=\"https://docs.astral.sh/uv/\">uv</a> installed</p> <pre>&gt; uv run main.py\nHello World\n</pre> <p>So what happend ?</p> <h1>2. Tokenization</h1><p>First Python will cut the code source into token. This step can be analyze with the tokenize modul…</p>"
+    }
+  ]
+}

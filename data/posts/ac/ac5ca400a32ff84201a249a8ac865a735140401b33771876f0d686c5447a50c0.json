@@ -1,0 +1,40 @@
+{
+  "url": "https://hack8s.com/feed",
+  "posts": [
+    {
+      "link": "https://hack8s.com/532/zig-simd-an-explanation",
+      "title": "Zig – SIMD: an explanation",
+      "description": "Single Instruction Multiple Data: do the same work on several values at once SIMD stands for “single instruction, multiple data”. A CPU with SIMD support can perform the same operation on several numbers in parallel. Suppose we want to add these four pairs: a = [1, 2, 3, 4] b = [5, 6, 7, 8] Scalar code conceptually performs four additions: 1 + 5 2 + 6 3 + 7 4 + 8 With SIMD, those values are grouped into vectors, and the program expresses the operation as one vector addition: [1, 2, 3, 4] + [5, 6",
+      "date": "2026-08-30",
+      "topics": [
+        "zig",
+        "parallel-computing",
+        "arithmetic"
+      ],
+      "description_html": "<h3><strong>Single Instruction Multiple Data: do the same work on several values at once</strong></h3> <p>SIMD stands for “single instruction, multiple data”. A CPU with SIMD support can perform the same operation on several numbers in parallel.</p> <p>Suppose we want to add these four pairs:</p> <pre><code>a = [1, 2, 3, 4]<br>b = [5, 6, 7, 8]</code></pre> <p>Scalar code conceptually performs four additions:</p> <pre><code>1 + 5<br>2 + 6<br>3 + 7<br>4 + 8</code></pre> <p>With SIMD, those values are grouped into vectors, and the program expresses the operation as one vector addition:</p> <pre><code>[1, 2, 3, 4] + [5, 6, 7,…</code></pre>"
+    },
+    {
+      "link": "https://hack8s.com/422/once-again-software-engineering-is-about-managing-complexity",
+      "title": "Once again: software engineering is about managing complexity",
+      "description": "There is a misunderstanding about software engineering that AI is making increasingly visible: we tend to confuse writing code with building software. There is some overlap in certain aspects, but they’re not the same thing. Writing code means translating an idea into instructions a computer can execute. Building software means deciding which instructions should exist in the first place, how they should interact, which constraints matter, what’s the cost of the decisions, which tradeoffs can be",
+      "date": "2026-08-27",
+      "topics": [
+        "software-engineering",
+        "ai-coding",
+        "building-with-ai"
+      ],
+      "description_html": "<p>There is a misunderstanding about software engineering that AI is making increasingly visible: we tend to confuse writing code with building software.</p> <p>There is some overlap in certain aspects, but they’re not the same thing.</p> <p>Writing code means translating an idea into instructions a computer can execute. Building software means deciding which instructions should exist in the first place, how they should interact, which constraints matter, what’s the cost of the decisions, which tradeoffs can be…</p>"
+    },
+    {
+      "link": "https://hack8s.com/413/go1-27-generic-methods",
+      "title": "go1.27: generic methods",
+      "description": "A method in Go is a function attached to a type. A generic method is a method that declares its own type parameters, allowing it to work with types that are not fixed by its receiver. Consider a generic list: type List[E any] []E E represents the type of the elements stored in the list. Say: List[int] List[string] Now suppose we want a method that transforms every element: func (list List[E]) Map[R any](transform func(E) R) List[R] { result := make(List[R], len(list)) for i, element := range lis",
+      "date": "2026-08-25",
+      "topics": [
+        "golang",
+        "type-systems"
+      ],
+      "description_html": "<p>A method in Go is a function attached to a type. A generic method is a method that declares its own type parameters, allowing it to work with types that are not fixed by its receiver.</p> <p>Consider a generic list:</p> <pre><code>type List[E any] []E</code></pre> <p>E represents the type of the elements stored in the list. Say:</p> <pre><code>List[int]<br>List[string]</code></pre> <p>Now suppose we want a method that transforms every element:</p> <pre><code>func (list List[E]) Map[R any](transform func(E) R) List[R] {<br>    result := make(List[R], len(list))<br><br>    for i, element := range list…</code></pre>"
+    }
+  ]
+}

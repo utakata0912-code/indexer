@@ -1,0 +1,34 @@
+{
+  "url": "https://blog.aheymans.xyz/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.aheymans.xyz/post/norbert-2-tang-primer-20k/",
+      "title": "NORbert 2.0: Tang Primer 20K, open-source DDR3, and USB 2.0 HS",
+      "description": "NORbert 2.0 now runs on the Sipeed Tang Primer 20K Dock. Tang Primer 20K Dock with Ethernet and USB 2.0 HS connected, tested against a Raspberry Pi Pico running dedibridge (an SF600 emulator with Quad I/O). If you look at SPI NOR flash emulators – the Dediprog EM100Pro , spispy , and NORbert 1.0 – they all use SDRAM. The reason is simple: emulating a SPI flash chip on a tight clock budget requires manual, cycle-accurate DRAM command sequencing. You need to open a row while the SPI address is sti",
+      "date": "2026-12-07",
+      "topics": [
+        "usb"
+      ],
+      "description_html": "<p> <a href=\"https://github.com/ArthurHeymans/NORbert\">NORbert</a> 2.0 now runs on the <a href=\"https://wiki.sipeed.com/hardware/en/tang/tang-primer-20k/primer-20k.html\">Sipeed Tang Primer 20K</a> Dock.</p> <img src=\"https://blog.aheymans.xyz/norbert_20k_bench.jpg\" alt=\"/norbert_20k_bench.jpg\"> <p> Tang Primer 20K Dock with Ethernet and USB 2.0 HS connected, tested against a Raspberry Pi Pico running <a href=\"https://github.com/ArthurHeymans/dedibridge\">dedibridge</a> (an SF600 emulator with Quad I/O).</p> <p> If you look at SPI NOR flash emulators – the <a href=\"https://www.dediprog.com/product/EM100Pro-G2\">Dediprog EM100Pro</a>, <a href=\"https://github.com/osresearch/spispy\">spispy</a>, and <a href=\"https://blog.aheymans.xyz/post/NORbert\">NORbert 1.0</a> – they all use SDRAM. The reason is simple: emulating a SPI flash chip on a tight clock budget requires manual, cycle-accurate DRAM command sequencing. You need to open a row while the SPI address is still…</p>"
+    },
+    {
+      "link": "https://blog.aheymans.xyz/post/thinkpad_x61/",
+      "title": "Porting the ThinkPad x61 to coreboot",
+      "description": "An introduction to my IBM/Lenovo ThinkPad addiction Over 10 years ago I got my first ThinkPad x60. I got interested in free software by reading the about GNU page in the GNU Emacs editor. Free software back then and certainly now is quite usable, typically without much closed-source software. One area where free software is lacking is firmware and this led me to want to try libreboot on that ThinkPad x60. A few years forward and I became a coreboot contributor and eventually got a job at 9elemen",
+      "date": "2026-06-04",
+      "topics": [
+        "booting",
+        "laptops"
+      ],
+      "description_html": " <h2> An introduction to my IBM/Lenovo ThinkPad addiction </h2> <p> Over 10 years ago I got my first ThinkPad x60. I got interested in free software by reading the <a href=\"https://www.gnu.org/gnu/thegnuproject.html\">about GNU</a> page in the GNU Emacs editor. Free software back then and certainly now is quite usable, typically without much closed-source software. One area where free software is lacking is firmware and this led me to want to try libreboot on that ThinkPad x60. A few years forward and I became a coreboot contributor and eventually got a job at 9elemen…</p>"
+    },
+    {
+      "link": "https://blog.aheymans.xyz/post/norbert_log_and_toctou/",
+      "title": "NORbert: SPI bus logging and TOCTOU attacks",
+      "description": "The two things I flagged at the end of the last post – real-time SPI command logging and a time-of-check-time-of-use primitive – are both landed on NORbert now. This post walks through how they work, shows the log wire format, and gives a reproducible TOCTOU demo against an FT4222H driving flashprog. What it looks like spi-flash-tool monitor decodes the bus in real time: TXN# COMMAND ADDRESS INFO ------------------------------------------------------------ 1 0x9F READ_JEDEC_ID 2 0x05 READ_STATUS",
+      "date": "2026-04-20",
+      "topics": [],
+      "description_html": "<p> The two things I flagged at the end of <a href=\"https://blog.aheymans.xyz/post/norbert-ft245\">the last post</a> – real-time SPI command logging and a time-of-check-time-of-use primitive – are both landed on <a href=\"https://github.com/ArthurHeymans/NORbert\">NORbert</a> now. This post walks through how they work, shows the log wire format, and gives a reproducible TOCTOU demo against an FT4222H driving flashprog.</p> <h2> What it looks like </h2> <p> <code>spi-flash-tool monitor</code> decodes the bus in real time:</p> <pre><code>TXN# COMMAND ADDRESS INFO\n------------------------------------------------------------\n1 0x9F READ_JEDEC_ID\n2 0x05 READ_STATUS…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://badd10de.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://badd10de.dev//notes/vim.html",
+      "title": "NOTES // Vim",
+      "description": "I’ve been using vim for more than 10 years. Here are a list of things I usually forget from time to time that are extremely useful. You can use gi in normal mode to start inserting in the last position you inserted even if you have moved through the buffer. To emulate the power of multiple cursors we can make use of the cgn text object: Search a word with / or * Use cgn to change the word Use dot repeat to keep going or use gn so skip a word Fuzzy find files with :find *. This works on other dir",
+      "date": "2026-10-28",
+      "topics": [
+        "vim",
+        "autocomplete",
+        "ai-coding"
+      ],
+      "description_html": " <p>I’ve been using vim for more than 10 years. Here are a list of things I usually forget from time to time that are extremely useful.</p> <ul> <li>You can use <code>gi</code> in normal mode to start inserting in the last position you inserted even if you have moved through the buffer.</li> <li>To emulate the power of multiple cursors we can make use of the <code>cgn</code> text object: <ul> <li>Search a word with <code>/</code> or <code>*</code></li> <li>Use <code>cgn</code> to change the word</li> <li>Use dot repeat to keep going or use <code>gn</code> so skip a word</li> </ul></li> <li>Fuzzy find files with <code>:find *</code>. This works on other dir…</li></ul>"
+    },
+    {
+      "link": "https://badd10de.dev//notes/virtualization.html",
+      "title": "NOTES // Virtualization",
+      "description": "QEMU Qemu is pretty awesome. Here is an example of how to virtualize a windows guest under linux: qemu-system-x86_64 \\ -cpu -enable-kvm \\ -m 8192 \\ -drive file=/path/to/win/image.qcow2,index=0,media=disk,if=virtio \\ -net user,smb=/data \\ -net nic,model=virtio \\ -vga qxl \\ -display sdl,gl=on",
+      "date": "2026-10-28",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": " <h2>QEMU</h2> <p>Qemu is pretty awesome. Here is an example of how to virtualize a windows guest under linux:</p> <pre><code>qemu-system-x86_64 \\\n    -cpu\n    -enable-kvm \\\n    -m 8192 \\\n    -drive file=/path/to/win/image.qcow2,index=0,media=disk,if=virtio \\\n    -net user,smb=/data \\\n    -net nic,model=virtio \\\n    -vga qxl \\\n    -display sdl,gl=on</code></pre> "
+    },
+    {
+      "link": "https://badd10de.dev//notes/vulkan-programming.html",
+      "title": "NOTES // Vulkan Programming",
+      "description": "Essential Elements of a Vulkan Application Instance and physical device selection VkInstance VkPhysicalDevice Logical device and queue families VkDevice VkPhysicalDeviceFeatures VkQueue Window surface and swap chain (Optional for headless/offscreen rendering) VkSurfaceKHR VkSwapChainKHR Image views and framebuffers VkImageView VkFramebuffer Render passes Graphics pipeline VkPipeline VkShaderModule Command pools and command buffers VkCommandBuffer VkCommandPool Main Loop vkAcquireNextImageKHR vkQ",
+      "date": "2026-10-28",
+      "topics": [
+        "vulkan"
+      ],
+      "description_html": " <h2>Essential Elements of a Vulkan Application</h2> <ol> <li>Instance and physical device selection <ul> <li>VkInstance</li> <li>VkPhysicalDevice</li> </ul></li> <li>Logical device and queue families <ul> <li>VkDevice</li> <li>VkPhysicalDeviceFeatures</li> <li>VkQueue</li> </ul></li> <li>Window surface and swap chain (Optional for headless/offscreen rendering) <ul> <li>VkSurfaceKHR</li> <li>VkSwapChainKHR</li> </ul></li> <li>Image views and framebuffers <ul> <li>VkImageView</li> <li>VkFramebuffer</li> </ul></li> <li>Render passes</li> <li>Graphics pipeline <ul> <li>VkPipeline</li> <li>VkShaderModule</li> </ul></li> <li>Command pools and command buffers <ul> <li>VkCommandBuffer</li> <li>VkCommandPool</li> </ul></li> <li>Main Loop <ul> <li>vkAcquireNextImageKHR</li> <li>vkQ…</li></ul></li></ol>"
+    }
+  ]
+}

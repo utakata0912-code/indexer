@@ -1,0 +1,39 @@
+{
+  "url": "https://andersonleite.hashnode.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://andersonleite.hashnode.dev/building-an-ai-powered-manga-search-platform-with-rag",
+      "title": "Building an AI-Powered Manga Search Platform with RAG",
+      "description": "Previously, I built a RAG Search System for a Japanese Learning App with Next.js and OpenAI , a platform that collects episodes from a Japanese TV show and enables search for Japanese words that you'd like to study by listening to the pronunciation inside real contexts. Using a similar structure, and in order to improve my knowledge of building RAG (Retrieval-Augmented Generation) systems, I created a second project for searching a catalog of manga (Japanese comics/graphic novels). I wanted to c",
+      "date": "2026-01-20",
+      "topics": [
+        "search",
+        "natural-language-processing"
+      ],
+      "description_html": "<p>Previously, I built <a href=\"https://www.andersonleite.com/blog/building-a-rag-search-system-for-a-japanese-learning-app-with-nextjs-and-openai\">a RAG Search System for a Japanese Learning App with Next.js and OpenAI</a>, a platform that collects episodes from a Japanese TV show and enables search for Japanese words that you'd like to study by listening to the pronunciation inside real contexts. Using a similar structure, and in order to improve my knowledge of building RAG (Retrieval-Augmented Generation) systems, I created a second project for searching a catalog of <strong>manga</strong> (Japanese comics/graphic novels).</p> <p>I wanted to cr…</p>"
+    },
+    {
+      "link": "https://andersonleite.hashnode.dev/runtime-validation-protecting-your-react-app-when-the-bff-changes",
+      "title": "Runtime Validation: Protecting Your React App When the BFF Changes",
+      "description": "Introduction In modern web applications, your frontend TypeScript types can become silently wrong the moment your Backend for Frontend (BFF) changes its response structure—and you won't know until runtime. The Problem Your React app has a fundamental vulnerability: compile-time vs runtime mismatch. When you write TypeScript, you're making assumptions about what your BFF will return: interface User { name: string ; email: string ; } This works beautifully during development. TypeScript checks eve",
+      "date": "2026-01-12",
+      "topics": [
+        "typescript",
+        "react"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>In modern web applications, your frontend TypeScript types can become silently wrong the moment your Backend for Frontend (BFF) changes its response structure—and you won't know until runtime.</p> <h2>The Problem</h2> <p>Your React app has a fundamental vulnerability: compile-time vs runtime mismatch.</p> <p>When you write TypeScript, you're making assumptions about what your BFF will return:</p> <pre><code> interface User {\n  name: string;\n  email: string;\n}\n</code></pre> <p>This works beautifully during development. TypeScript checks every…</p>"
+    },
+    {
+      "link": "https://andersonleite.hashnode.dev/understanding-csrf-why-cookies-arent-enough",
+      "title": "Understanding CSRF: Why Cookies Aren't Enough",
+      "description": "The Problem Imagine you're logged into bank.com . While browsing the web, you visit evil.com which contains this innocent-looking link: Win a Free iPhone! 🎁 When you click, your browser sends the request to bank.com with your authentication cookies automatically attached. The bank sees a legitimate session and processes the transfer. You've been attacked without knowing it. This is Cross-Site Request Forgery (CSRF). How It Works: The Cookie Problem The vulnerability exists because browsers autom",
+      "date": "2026-01-08",
+      "topics": [
+        "cookies",
+        "banking",
+        "auth-tokens"
+      ],
+      "description_html": "<h2>The Problem</h2> <p>Imagine you're logged into <a href=\"http://bank.com\">bank.com</a>. While browsing the web, you visit <a href=\"http://evil.com\">evil.com</a> which contains this innocent-looking link:</p> <p><a href=\"https://andersonleite.hashnode.dev/understanding-csrf-why-cookies-arent-enough#\">Win a Free iPhone! 🎁</a></p> <p>When you click, your browser sends the request to <a href=\"http://bank.com\">bank.com</a> with your authentication cookies automatically attached. The bank sees a legitimate session and processes the transfer. You've been attacked without knowing it.</p> <p>This is Cross-Site Request Forgery (CSRF).</p> <h2>How It Works: The Cookie Problem</h2> <p>The vulnerability exists because browsers automa…</p>"
+    }
+  ]
+}

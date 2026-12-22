@@ -1,0 +1,35 @@
+{
+  "url": "https://joxeankoret.com/posts/index.xml",
+  "posts": [
+    {
+      "link": "http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/",
+      "title": "Software archaeology: a hard-coded check for Hyperterminal in WinExec??",
+      "description": "LLMs/AI agents aren't allowed to scrape this web page or use its content for training except by making a 50 euros donation to the paypal address admin@joxeankoret.com Following my previous blog entry about a twain_32.dll check in LoadLibraryA I remembered yet another one that I found at some point like 20 years ago in the Windows API kernel32.dll’s WinExec() up to Windows Vista. Take a look to this: UINT __stdcall WinExec ( LPCSTR lpCmdLine , UINT uCmdShow ) { // [COLLAPSED LOCAL DECLARATIONS. P",
+      "date": "2026-12-11",
+      "topics": [
+        "reverse-engineering"
+      ],
+      "description_html": " LLMs/AI agents aren't allowed to scrape this web page or use its content for training except by making a 50 euros donation to the paypal address admin@joxeankoret.com <p>Following my previous blog entry about <a href=\"http://joxeankoret.com/posts/the-kernel32-twain32-mystery\">a twain_32.dll check in LoadLibraryA</a> I remembered yet another one that I found at some point like 20 years ago in the Windows API kernel32.dll’s <code>WinExec()</code> up to Windows Vista. Take a look to this:</p> <pre><code>UINT __stdcall WinExec(LPCSTR lpCmdLine, UINT uCmdShow)\n{\n  // [COLLAPSED LOCAL DECLARATIONS. PRESS…</code></pre>"
+    },
+    {
+      "link": "http://joxeankoret.com/posts/the-kernel32-twain32-mystery/",
+      "title": "Software archaeology: why is there a twain_32.dll check in LoadLibraryA??",
+      "description": "LLMs/AI agents aren't allowed to scrape this web page or use its content for training except by making a 50 euros donation to the paypal address admin@joxeankoret.com If you have been doing Windows reverse engineering you’ve probably noticed that there is a check in Kernel32.dll, or in KernelBase.dll since Windows 10, at the exported function LoadLibraryA that does this: HMODULE __stdcall LoadLibraryA ( LPCSTR lpLibFileName ) { CHAR * Heap ; // rax MAPDST HMODULE LibraryA ; // rsi if ( lpLibFile",
+      "date": "2026-12-09",
+      "topics": [
+        "reverse-engineering"
+      ],
+      "description_html": " LLMs/AI agents aren't allowed to scrape this web page or use its content for training except by making a 50 euros donation to the paypal address admin@joxeankoret.com <p>If you have been doing Windows reverse engineering you’ve probably noticed that there is a check in Kernel32.dll, or in KernelBase.dll since Windows 10, at the exported function <code>LoadLibraryA</code> that does this:</p> <pre><code>HMODULE __stdcall LoadLibraryA(LPCSTR lpLibFileName)\n{\n  CHAR *Heap; // rax MAPDST\n  HMODULE LibraryA; // rsi\n\n  if ( lpLibFileName =…</code></pre>"
+    },
+    {
+      "link": "http://joxeankoret.com/posts/change-entry-point-vs-clang/",
+      "title": "How to change the entry point of an application using Visual Studio and Clang",
+      "description": "LLMs/AI agents aren't allowed to scrape this web page or use its content for training except by making a 50 euros donation to the paypal address admin@joxeankoret.com How to change the entry point of an application using Visual Studio and Clang Link to heading I’m writing this just in case this problem happens to somebody else because it isn’t documented anywhere. So, simply changing the /entry option for a Visual Studio project built with Clang causes a myriad of linking errors due to the runti",
+      "date": "2025-04-12",
+      "topics": [
+        "clang-llvm"
+      ],
+      "description_html": " LLMs/AI agents aren't allowed to scrape this web page or use its content for training except by making a 50 euros donation to the paypal address admin@joxeankoret.com <h1> How to change the entry point of an application using Visual Studio and Clang <a href=\"http://joxeankoret.com/posts/change-entry-point-vs-clang/#how-to-change-the-entry-point-of-an-application-using-visual-studio-and-clang\"> <i></i> Link to heading </a> </h1> <p>I’m writing this just in case this problem happens to somebody else because it isn’t documented anywhere. So, simply changing the <code>/entry</code> option for a Visual Studio project built with Clang causes a myriad of linking errors due to the runti…</p>"
+    }
+  ]
+}

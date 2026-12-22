@@ -1,0 +1,37 @@
+{
+  "url": "https://shey.ca/feed.xml",
+  "posts": [
+    {
+      "link": "https://shey.ca/2026/08/20/call-is-a-terrible-method-name.html",
+      "title": "Call is a Terrible Method Name",
+      "description": "You see it all the time…in Rails codebases – developers frequently using the method name call to invoke an action. MemberMigration . new ( member ). call Technically, it works. Visually, it is clean. But semantically, call is a terrible method name. It strips away domain logic. It Hides Domain Logic Let’s rename it: MemberMigration . new ( member ). migrate_orders Now the method name carries information. It tells us we’re migrating orders for a member. More importantly, a developer doesn’t have",
+      "date": "2026-08-20",
+      "topics": [
+        "migrations",
+        "ruby-on-rails"
+      ],
+      "description_html": "<p>You see it all the time…in Rails codebases – developers frequently using the method name <code>call</code> to invoke an action.</p> <pre><code>MemberMigration.new(member).call\n</code></pre> <p>Technically, it works. Visually, it is clean. But semantically, <code>call</code> is a terrible method name. It strips away domain logic.</p> <h2>It Hides Domain Logic</h2> <p>Let’s rename it:</p> <pre><code>MemberMigration.new(member).migrate_orders\n</code></pre> <p>Now the method name carries information. It tells us we’re migrating orders for a member. More importantly, a developer doesn’t have to dig into…</p>"
+    },
+    {
+      "link": "https://shey.ca/2026/08/03/count-star-and-performance.html",
+      "title": "The Hidden Cost of Pagination",
+      "description": "As developers, we love pagination. It is a familiar UX pattern, it is simple to implement, and we have libraries that make it easy. Give users a few filters, show them how many pages of results there are, and you have an interface flexible enough for almost everyone. So why am I talking about pagination in a post about performance? Most implementations of pagination will issue an unbounded COUNT(*) query to determine how many pages of results to show, and as the table grows, that count query can",
+      "date": "2026-08-03",
+      "topics": [
+        "performance"
+      ],
+      "description_html": "<p>As developers, we love pagination. It is a familiar UX pattern, it is simple to implement, and we have libraries that make it easy. Give users a few filters, show them how many pages of results there are, and you have an interface flexible enough for almost everyone.</p> <p>So why am I talking about pagination in a post about performance?</p> <p>Most implementations of pagination will issue an unbounded <code>COUNT(*)</code> query to determine how many pages of results to show, and as the table grows, that count query can…</p>"
+    },
+    {
+      "link": "https://shey.ca/2025/09/12/five-db-anti-patterns.html",
+      "title": "Five PostgreSQL Anti-Patterns",
+      "description": "As Rails developers, we’re taught that code is the expensive part and that the database will mostly take care of itself, as long as you throw enough RAM, CPU, and indexes at it. But that approach doesn’t lead to high performance. High-performance, low-latency apps are table stakes now. Users expect things to be fast, and budgets no longer support just throwing money at the problem. In modern high-throughput, resource-constrained environments, every byte and every millisecond matters. And the dat",
+      "date": "2025-09-12",
+      "topics": [
+        "ruby-on-rails",
+        "postgresql"
+      ],
+      "description_html": "<p>As Rails developers, we’re taught that code is the expensive part and that the database will mostly take care of itself, as long as you throw enough RAM, CPU, and indexes at it. But that approach doesn’t lead to high performance.</p> <p>High-performance, low-latency apps are table stakes now. Users expect things to be fast, and budgets no longer support just throwing money at the problem. In modern high-throughput, resource-constrained environments, every byte and every millisecond matters. And the dat…</p>"
+    }
+  ]
+}

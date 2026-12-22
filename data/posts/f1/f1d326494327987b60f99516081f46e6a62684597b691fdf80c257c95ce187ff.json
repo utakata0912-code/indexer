@@ -1,0 +1,35 @@
+{
+  "url": "https://raymondtana.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://raymondtana.github.io/math/programming/2026/01/23/zig-alignment-and-sizing.html",
+      "title": "Memory Layout in Zig with Formulas",
+      "description": "I was recently encouraged to watch A Practical Guide to Applying Data Oriented Design (DoD) by Andrew Kelley, the creator of Zig 1 . Just 10 minutes into the talk, I was confronted with a skill I had never formally learned… the arithmetic behind memory layout of types. Throughout the talk, Andrew tested the audience’s ability to compute the alignment and sizes of various types, starting with primitives like u32 and bool , and ending with some more complex structures involving enums, unions, and",
+      "date": "2026-01-23",
+      "topics": [
+        "zig"
+      ],
+      "description_html": "<p>I was recently encouraged to watch <a href=\"https://www.youtube.com/watch?v=IroPQ150F6c\">A Practical Guide to Applying Data Oriented Design (DoD)</a> by Andrew Kelley, the creator of <a href=\"https://ziglang.org/\">Zig</a><a href=\"https://raymondtana.github.io/math/programming/2026/01/23/zig-alignment-and-sizing.html#fn:1\">1</a>. Just 10 minutes into the talk, I was confronted with a skill I had never formally learned… the arithmetic behind <em>memory layout</em> of types.</p> <p>Throughout the talk, Andrew tested the audience’s ability to compute the alignment and sizes of various types, starting with primitives like <code>u32</code> and <code>bool</code>, and ending with some more complex structures involving enums, unions, and mor…</p>"
+    },
+    {
+      "link": "https://raymondtana.github.io/math/2023/09/18/the-theory-of-representations.html",
+      "title": "The Theory of Representations",
+      "description": "Basic Numerical Representations In my research, there is often an interplay between various representations of analogous objects: Any natural number $n \\in \\mathbb{N}$ is re-expressible as a tally of $n$-many $1$s. Any set $A \\subset \\mathbb{N}$ of natural numbers is re-expressible as a characteristic function $\\chi_A$ on $\\mathbb{N}$ such that $\\chi_A(n) = 1$ if and only if $n \\in A$. Or, rather than think of $\\chi$ as a function on natural numbers, we could just as easily consider it as an inf",
+      "date": "2023-09-18",
+      "topics": [
+        "numbers"
+      ],
+      "description_html": "<h2>Basic Numerical Representations</h2> <p><img src=\"https://raymondtana.github.io/my_assets/images/rep_theory/real_numbers.png\" alt=\"Real Numbers\"></p> <p>In my research, there is often an interplay between various representations of analogous objects:</p> <ul> <li>Any <em>natural number</em> $n \\in \\mathbb{N}$ is re-expressible as a tally of $n$-many $1$s.</li> <li>Any set $A \\subset \\mathbb{N}$ of natural numbers is re-expressible as a <em>characteristic function</em> $\\chi_A$ on $\\mathbb{N}$ such that $\\chi_A(n) = 1$ if and only if $n \\in A$. Or, rather than think of $\\chi$ as a function on natural numbers, we could just as easily consider it as an <em>inf…</em></li></ul>"
+    },
+    {
+      "link": "https://raymondtana.github.io/math/programming/computer%20science/2023/07/27/what-is-the-halting-problem.html",
+      "title": "What is the Halting Problem?",
+      "description": "For anyone familiar with programming, it’s practically taboo to include anything resembling while(true) in one’s code. After a while, one might be pretty adept at spotting pitfalls like this when inspecting code. The shocking mathematical fact is that the problem of spotting all the ways in which some code may stall indefinitely is not trivial nor subject to automation. We call this phenomenon the undecidability of the Halting Problem. Undecidability The undecidability (a.k.a.: non-computability",
+      "date": "2023-07-27",
+      "topics": [
+        "unix-processes"
+      ],
+      "description_html": "<p>For anyone familiar with programming, it’s practically taboo to include anything resembling <code>while(true)</code> in one’s code. After a while, one might be pretty adept at spotting pitfalls like this when inspecting code. The shocking mathematical fact is that the problem of spotting all the ways in which some code may stall indefinitely is <strong>not</strong> trivial nor subject to automation. We call this phenomenon the undecidability of the Halting Problem.</p> <h2>Undecidability</h2> <p>The undecidability (a.k.a.: non-computability…</p>"
+    }
+  ]
+}

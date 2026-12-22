@@ -1,0 +1,39 @@
+{
+  "url": "https://chrisdone.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://chrisdone.com/posts/jit-the-algo",
+      "title": "JIT the Algorithm",
+      "description": "JIT the Algorithm JIT the Algorithm Note: An LLM was not used in writing this article. On the topic of LLMs, I often see people having LLMs perform tasks that could be done by deterministic programs. They shouldn’t do that. They should have the LLM generate a program that they can then use to do the work. I would say any workflow that’s repeated, that can be made deterministic, should be. Making them 100x-1000x cheaper, and predictable, and extendable from a base. In programming language runtime",
+      "date": "2026-12-04",
+      "topics": [
+        "llms",
+        "determinism"
+      ],
+      "description_html": " <h1>JIT the Algorithm</h1> <p>Note: An LLM was not used in writing this article.</p> <p>On the topic of LLMs, I often see people having LLMs perform tasks that could be done by deterministic programs. They shouldn’t do that. They should have the LLM generate a program that they can then use to do the work. I would say any workflow that’s repeated, that can be made deterministic, should be. Making them 100x-1000x cheaper, and predictable, and extendable from a base.</p> <p>In programming language runtimes, JIT’ing (just-i…</p>"
+    },
+    {
+      "link": "https://chrisdone.com/posts/llm-complete",
+      "title": "LLM-Complete: The next 700 programming languages",
+      "description": "LLM-Complete: The next 700 programming languages LLM-Complete: The next 700 programming languages Note: An LLM was not used in writing this article. I was reading microgpt 1 and found myself brushing up on linear algebra and tensors, and then separately was reading articles du jour about how prompting will replace coding and so on, 2 and thought: why might that be? That is, if we are to take all the bold claims of vibecoders at face value. Bear with me. Dijkstra comments, in various places, that",
+      "date": "2026-09-26",
+      "topics": [
+        "ai-coding",
+        "programming-languages"
+      ],
+      "description_html": " <h1>LLM-Complete: The next 700 programming languages</h1> <p>Note: An LLM was not used in writing this article.</p> <p>I was reading <a href=\"https://karpathy.github.io/2026/02/12/microgpt/\">microgpt</a><a href=\"https://chrisdone.com/posts/llm-complete#fn1\">1</a> and found myself brushing up on linear algebra and tensors, and then separately was reading articles du jour about how prompting will replace coding and so on,<a href=\"https://chrisdone.com/posts/llm-complete#fn2\">2</a> and thought: why might that be? That is, if we are to take all the bold claims of vibecoders at face value. Bear with me.</p> <p>Dijkstra comments, in various places, that language is important. LLMs by definition provide…</p>"
+    },
+    {
+      "link": "https://chrisdone.com/posts/lisp-compilers",
+      "title": "Lisp compilers that compile directly to assembly",
+      "description": "Lisp compilers that compile directly to assembly Lisp compilers that compile directly to assembly Note: An LLM was not used in writing this article. I’d like to point out one cool thing that some Lisp compilers, like SBCL, do. SBCL compiles functions and expressions directly to assembly. There aren’t other AST interpreter or byte-code interpreter modes, as seen in many other languages. Let’s turn on debugging up to the fullest: ( declaim ( optimize ( debug 3 ) ( safety 3 ) ( speed 0 ) ( compilat",
+      "date": "2026-07-18",
+      "topics": [
+        "assembly-language",
+        "lisp",
+        "programming-languages"
+      ],
+      "description_html": " <h1>Lisp compilers that compile directly to assembly</h1> <p>Note: An LLM was not used in writing this article.</p> <p>I’d like to point out one cool thing that some Lisp compilers, like SBCL, do. SBCL compiles functions and expressions directly to assembly. There aren’t other AST interpreter or byte-code interpreter modes, as seen in many other languages.</p> <p>Let’s turn on debugging up to the fullest:</p> <pre><code><a href=\"https://chrisdone.com/posts/lisp-compilers#cb1-1\"></a>(declaim (optimize (debug 3) (safety 3) (speed 0) (compilation-speed 3)))</code></pre> <p>Declare a simple function:</p> <pre><code><a href=\"https://chrisdone.com/posts/lisp-compilers#cb2-1\"></a>* (defun testfun…</code></pre>"
+    }
+  ]
+}

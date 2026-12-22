@@ -1,0 +1,39 @@
+{
+  "url": "https://bernat.tech/index.xml",
+  "posts": [
+    {
+      "link": "https://bernat.tech/posts/pybeach-2026-recap/",
+      "title": "PyBeach 2026 Recap",
+      "description": "PyBeach is the Los Angeles area’s community Python conference. The 2026 edition was a single-track, single-day event on Saturday, October 24, at the Illusion Magic Lounge in Santa Monica: eight talks and a block of lightning talks. This post is a synthesis of my notes and the messages I heard during the conference. TLDR: Humans fail in predictable ways, so design for it. Noah Kantrowitz argued for checklists, objective tooling, and honest limits on what code review can catch. Andrew Godwin broug",
+      "date": "2026-10-26",
+      "topics": [
+        "python",
+        "conferences"
+      ],
+      "description_html": "<p><a href=\"https://2026.pybeach.org/\">PyBeach</a> is the Los Angeles area’s community Python conference. The 2026 edition was a single-track, single-day event on Saturday, October 24, at the <a href=\"https://illusionmagiclounge.com/\">Illusion Magic Lounge</a> in Santa Monica: eight talks and a block of lightning talks. This post is a synthesis of my notes and the messages I heard during the conference.</p> <p><i></i> TLDR:</p> <ul> <li><strong>Humans fail in predictable ways, so design for it.</strong> Noah Kantrowitz argued for checklists, objective tooling, and honest limits on what code review can catch. Andrew Godwin broug…</li></ul>"
+    },
+    {
+      "link": "https://bernat.tech/posts/blazing-fast-html-parser/",
+      "title": "How turbohtml makes Python HTML work 3-22x faster",
+      "description": "Python’s html.escape can scan one string five times. Moving those loops into C removes the interpreter from the hot path, which explains part of a 22x result on prose. Most prose contains nothing to escape. turbohtml gets the rest of the speedup by proving that sixteen bytes need no work, then moving past them in one step. I began with a small accelerator for html.escape and html.unescape . The Python implementation of escape runs up to five str.replace passes. unescape runs a regular expression",
+      "date": "2026-06-18",
+      "topics": [
+        "html",
+        "performance",
+        "python"
+      ],
+      "description_html": "<p>Python’s <code>html.escape</code> can scan one string five times. Moving those loops into C removes the interpreter from the hot path, which explains part of a 22x result on prose. Most prose contains nothing to escape. turbohtml gets the rest of the speedup by proving that sixteen bytes need no work, then moving past them in one step.</p> <p>I began with a small accelerator for <a href=\"https://docs.python.org/3/library/html.html#html.escape\"><code>html.escape</code></a> and <a href=\"https://docs.python.org/3/library/html.html#html.unescape\"><code>html.unescape</code></a> . The Python implementation of <code>escape</code> runs up to five <code>str.replace</code> passes. <code>unescape</code> runs a regular expression…</p>"
+    },
+    {
+      "link": "https://bernat.tech/posts/blanket-deterministic-threading/",
+      "title": "Deterministic Multithreaded Testing in Python with blanket",
+      "description": "TLDR: The problem : testing multithreaded code is hard because the OS scheduler decides which thread runs when, making race conditions all but impossible to reproduce in a test suite. The solution : blanket wraps real threading primitives (Lock, Condition, Event, Barrier, Semaphore) and lets your test act as the scheduler, controlling which thread proceeds at each step. Why now : free-threaded Python (no GIL ) shipped as an experimental build in 3.13, is officially supported in 3.14 , and keeps",
+      "date": "2026-05-28",
+      "topics": [
+        "python",
+        "multi-threading"
+      ],
+      "description_html": " <p><i></i> TLDR:</p> <ul> <li><a href=\"https://bernat.tech/posts/blanket-deterministic-threading/#why-multithreaded-python-tests-are-flaky\"><strong>The problem</strong></a> : testing multithreaded code is hard because the OS scheduler decides which thread runs when, making race conditions all but impossible to reproduce in a test suite.</li> <li><a href=\"https://bernat.tech/posts/blanket-deterministic-threading/#enter-blanket-deterministic-threading-control\"><strong>The solution</strong></a> : <a href=\"https://pypi.org/project/blanket/\">blanket</a> wraps real <code>threading</code> primitives (Lock, Condition, Event, Barrier, Semaphore) and lets your test act as the scheduler, controlling which thread proceeds at each step.</li> <li><a href=\"https://bernat.tech/posts/blanket-deterministic-threading/#why-now\"><strong>Why now</strong></a> : free-threaded Python (no <a href=\"https://docs.python.org/3/glossary.html#term-GIL\">GIL</a> ) shipped as an experimental build in 3.13, is <a href=\"https://docs.python.org/3.14/whatsnew/3.14.html\">officially supported in 3.14</a> , and keeps…</li></ul>"
+    }
+  ]
+}

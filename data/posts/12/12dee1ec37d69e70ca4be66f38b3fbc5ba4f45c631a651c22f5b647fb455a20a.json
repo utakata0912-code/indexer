@@ -1,0 +1,35 @@
+{
+  "url": "https://bandarra.me/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://bandarra.me/posts/structured-agent-workflow",
+      "title": "How I Structure My Coding Agent Workflow",
+      "description": "When you ask a coding agent to build a whole feature in one long session, it guesses product decisions instead of asking, bundles unrelated changes into one large pull request, and reviews its own code with the same assumptions it had while writing it. A single session ends up holding raw source files, design decisions, test output, git diffs, and review comments in one context window. Instead of running a feature from idea to pull request in a single session, I split the work across a thin orch",
+      "date": "2026-12-01",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p><img src=\"https://bandarra.me/images/agent-workflow-hero.jpg\" alt=\"A pixel-art software workshop with a developer reviewing a blueprint at a drafting table while six small robot craftspeople work at separate stations along a tidy workbench.\"></p> <p>When you ask a coding agent to build a whole feature in one long session, it guesses product decisions instead of asking, bundles unrelated changes into one large pull request, and reviews its own code with the same assumptions it had while writing it.</p> <p>A single session ends up holding raw source files, design decisions, test output, git diffs, and review comments in one context window.</p> <p>Instead of running a feature from idea to pull request in a single session, I split the work across a thin orch…</p>"
+    },
+    {
+      "link": "https://bandarra.me/posts/webmcp-macros",
+      "title": "Is WebMCP Only for Agents?",
+      "description": "Every WebMCP demo I've built so far has the same shape: a page registers some tools, and an AI agent in the browser picks which ones to call. That's what the API was designed for, and it's where most of the conversation is. But a WebMCP tool is a named function with a description, a JSON Schema for its input and, more recently, a JSON Schema for its output. The page keeps it up to date as the UI changes. Nothing in that list needs a language model. So I wanted to try something: what can you buil",
+      "date": "2026-11-17",
+      "topics": [
+        "webmcp"
+      ],
+      "description_html": "<p><img src=\"https://bandarra.me/images/webmcp-macros-hero.png\" alt=\"A 16-bit pixel-art winter night: a relaxed robot in a Santa hat sits on a bench sipping a hot drink, while next to it a tall stack of colourful puzzle blocks is wired by glowing cyan lines to three tiles holding a letter, a gift and a sleigh.\"></p> <p>Every WebMCP demo I've built so far has the same shape: a page registers some tools, and an AI agent in the browser picks which ones to call. That's what the API was designed for, and it's where most of the conversation is.</p> <p>But a WebMCP tool is a named function with a description, a JSON Schema for its input and, more recently, a JSON Schema for its output. The page keeps it up to date as the UI changes. Nothing in that list needs a language model.</p> <p>So I wanted to try something: what can you buil…</p>"
+    },
+    {
+      "link": "https://bandarra.me/posts/webmcp-outputschema",
+      "title": "Does WebMCP `outputSchema` Help Agents Pick Better Tools?",
+      "description": "WebMCP recently added support for outputSchema ( webmachinelearning/webmcp#254 ), allowing developers to declare the JSON Schema of the value a tool returns alongside its inputSchema . When the spec change landed, I wanted to test a simple hypothesis: if a toolset already follows WebMCP best practices , when does declaring outputSchema actually improve how an agent selects and chains tools? When Tool Consolidation Meets the 500-Character Limit Two of WebMCP's core design rules pull in opposite d",
+      "date": "2026-11-03",
+      "topics": [
+        "webmcp"
+      ],
+      "description_html": "<p><img src=\"https://bandarra.me/images/output-schema-animation.gif\" alt=\"Animated diagram illustrating how an LLM and JSON schema work together to generate structured data: an input prompt (&quot;User/System Prompt&quot;) passes into a Language Model, while a predefined JSON schema defines the target output structure. The LLM streams raw tokens that are simultaneously parsed and validated against the schema constraints, ultimately compiling into a valid, formatted JSON object.\"></p> <p>WebMCP recently added support for <code>outputSchema</code> (<a href=\"https://github.com/webmachinelearning/webmcp/pull/254\">webmachinelearning/webmcp#254</a>), allowing developers to declare the JSON Schema of the value a tool returns alongside its <code>inputSchema</code>.</p> <p>When the spec change landed, I wanted to test a simple hypothesis: if a toolset already follows <a href=\"https://developer.chrome.com/docs/ai/webmcp/best-practices\">WebMCP best practices</a>, when does declaring <code>outputSchema</code> actually improve how an agent selects and chains tools?</p> <h2>When Tool Consolidation Meets the 500-Character Limit</h2> <p>Two of WebMCP's core design rules pull in opposite direc…</p>"
+    }
+  ]
+}

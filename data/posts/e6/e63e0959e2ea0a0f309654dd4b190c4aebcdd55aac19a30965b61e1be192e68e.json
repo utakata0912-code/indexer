@@ -1,0 +1,36 @@
+{
+  "url": "https://lindfors.no/atom.xml",
+  "posts": [
+    {
+      "link": "https://lindfors.no/blog/generated-illustrations/",
+      "title": "Generated illustrations, without the blog looking generated",
+      "description": "Every post on this blog now has a picture behind its title, and a card with the title drawn into it for when the link is shared. Thirty-three generations, a little over a dollar, one afternoon. The picture at the top of this post is one of them. The card is what you saw if you arrived from social media. I do enjoy a good image to go along with a blog post, it's how I was brought up I feel like. The post feels empty without it, but maybe I'm just an old-fashioned millennial. But it's always been",
+      "date": "2026-10-06",
+      "topics": [
+        "images"
+      ],
+      "description_html": "<p>Every post on this blog now has a picture behind its title, and a card with the title drawn into it for when the link is shared. Thirty-three generations, a little over a dollar, one afternoon. The picture at the top of this post is one of them. The card is what you saw if you arrived from social media.</p> <p>I do enjoy a good image to go along with a blog post, it's how I was brought up I feel like. The post feels empty without it, but maybe I'm just an old-fashioned millennial. But it's always been…</p>"
+    },
+    {
+      "link": "https://lindfors.no/blog/citations-without-zotero/",
+      "title": "Citations by DOI, and the warning I read past for a month",
+      "description": "A DOI is a string. 10.1016/j.marpol.2016.10.020 is one, and the thing that turns it into a reference is an HTTP request. The citations on this site used to need a desktop application for that, and for a month this summer they needed nothing at all, because the pipeline was dead and the build was hiding it. Line 26 of build.sh : \" $ SITE_TOOLS \" cite all || echo \" Warning: citation processing failed\" That line printed its warning on every build for a month, one line in the middle of about forty,",
+      "date": "2026-09-29",
+      "topics": [
+        "citations",
+        "pipelines"
+      ],
+      "description_html": "<p>A DOI is a string. <code>10.1016/j.marpol.2016.10.020</code> is one, and the thing that turns it into a reference is an HTTP request. The citations on this site used to need a desktop application for that, and for a month this summer they needed nothing at all, because the pipeline was dead and the build was hiding it. Line 26 of <code>build.sh</code>:</p> <pre><code>\"$SITE_TOOLS\" cite all || echo \"  Warning: citation processing failed\"</code></pre> <p>That line printed its warning on every build for a month, one line in the middle of about forty, and…</p>"
+    },
+    {
+      "link": "https://lindfors.no/blog/two-defensible-answers/",
+      "title": "BI is back in its era of ferment",
+      "description": "Here is a question with two right answers. On the command line: $ wren cube query --cube order_revenue --measures gross_revenue,net_revenue gross_revenue net_revenue 1672.0 1585.0 Net revenue, 1585.00. Now the same question in the chat UI, through my own MCP server, against the same DuckDB file: revenue is 1672.00. This is Jaffle Shop, the toy dataset every dbt tutorial uses. 100 customers, 99 orders, one quarter of 2018. I wrote both code paths, and neither of them has a SQL bug. The difference",
+      "date": "2026-09-22",
+      "topics": [
+        "sql"
+      ],
+      "description_html": "<p>Here is a question with two right answers. On the command line:</p> <pre><code>$ wren cube query --cube order_revenue --measures gross_revenue,net_revenue\n  gross_revenue  net_revenue\n         1672.0       1585.0</code></pre> <p>Net revenue, 1585.00. Now the same question in the chat UI, through my own MCP server, against the same DuckDB file: revenue is 1672.00. This is Jaffle Shop, the toy dataset every dbt tutorial uses. 100 customers, 99 orders, one quarter of 2018. I wrote both code paths, and neither of them has a SQL bug.</p> <p>The difference…</p>"
+    }
+  ]
+}

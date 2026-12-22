@@ -1,0 +1,36 @@
+{
+  "url": "https://www.talospace.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://www.talospace.com/2026/04/copyfail-works-on-ppc64le.html",
+      "title": "CopyFail works on ppc64le",
+      "description": "Usually exploits like CopyFail tend to have PoCs or exploits that are architecture-specific. Not this one. Patches should be coming real soon now. Exploit tested using this deobfuscated version . % arch ppc64le % make cc -Wall -Wextra -Os payload.c -o payload % python3 poc.py uid=0(root) [...] context=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0. Alternatively, disable the defective kernel module (adjust for your distro, as root). This may not always be possible; on my Fedora system I got rmm",
+      "date": "2026-04-30",
+      "topics": [
+        "python"
+      ],
+      "description_html": "Usually exploits like <a href=\"https://xint.io/blog/copy-fail-linux-distributions\">CopyFail</a> tend to have PoCs or exploits that are architecture-specific. Not this one. Patches should be coming real soon now. Exploit tested using <a href=\"https://git.sr.ht/~dzwdz/copyfail\">this deobfuscated version</a>. <p> % arch<br> ppc64le<br> % make<br> cc -Wall -Wextra -Os payload.c -o payload<br> % python3 poc.py<br> uid=0(root) [...] context=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0. </p><p> Alternatively, disable the defective kernel module (adjust for your distro, as root). This may not always be possible; on my Fedora system I got rmmo…</p>"
+    },
+    {
+      "link": "https://www.talospace.com/2025/11/freebsd-considering-end-of-ppc64-support.html",
+      "title": "FreeBSD considering end of ppc64 support",
+      "description": "FreeBSD is considering retiring powerpc64 prior to branching 16 , which would make FreeBSD 15 the last stable version to support the architecture. (32-bit PowerPC is already dropped as of FreeBSD 14, though both OpenBSD and NetBSD generally serve this use case, and myself I have a Mac mini G4 running a custom NetBSD kernel with code from FreeBSD for automatic restart.) Although the message says \" powerpc64 and powerpc64le \" it later on only makes specific reference to the big-endian port, wherea",
+      "date": "2025-11-21",
+      "topics": [
+        "bsd"
+      ],
+      "description_html": "FreeBSD is <a href=\"https://lists.freebsd.org/archives/freebsd-arch/2025-November/001078.html\">considering retiring powerpc64 prior to branching 16</a>, which would make FreeBSD 15 the last stable version to support the architecture. (32-bit PowerPC is already dropped as of FreeBSD 14, though both OpenBSD and NetBSD generally serve this use case, and myself I have a Mac mini G4 running a custom NetBSD kernel with code from FreeBSD for automatic restart.) Although the message says \"powerpc64 and powerpc64le\" it later on only makes specific reference to the big-endian port, whereas b…"
+    },
+    {
+      "link": "https://www.talospace.com/2025/08/debian-13-trixie.html",
+      "title": "Debian 13 Trixie",
+      "description": "Debian 13 is out , which like most other architectures is one of the big three distros on ppc64le (which Debian calls ppc64el in accordance with its normal naming scheme). The current release is based on the LTS kernel 6.12, glibc 2.41 and systemd 257, and includes GNOME 48, KDE Plasma 6.3, LXDE 13, LXQt 2.1.0, Xfce 4.20, gcc 14.2, LLVM-Clang 19, bind 9.20, Perl 5.40, and Python 3.13. ppc64el is one of the supported seven architectures and boots directly on all current Raptor hardware. As with a",
+      "date": "2025-08-12",
+      "topics": [
+        "debian",
+        "software-releases"
+      ],
+      "description_html": "<a href=\"https://www.debian.org/News/2025/20250809\">Debian 13 is out</a>, which like most other architectures is one of the big three distros on ppc64le (which Debian calls ppc64el in accordance with its normal naming scheme). The current release is based on the LTS kernel 6.12, glibc 2.41 and systemd 257, and includes GNOME 48, KDE Plasma 6.3, LXDE 13, LXQt 2.1.0, Xfce 4.20, gcc 14.2, LLVM-Clang 19, bind 9.20, Perl 5.40, and Python 3.13. ppc64el is one of the supported seven architectures and boots directly on all current Raptor hardware. As with al…"
+    }
+  ]
+}

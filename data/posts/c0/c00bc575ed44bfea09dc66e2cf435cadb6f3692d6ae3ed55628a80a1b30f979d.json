@@ -1,0 +1,38 @@
+{
+  "url": "https://so.nwalsh.com/feed/fulltext.xml",
+  "posts": [
+    {
+      "link": "https://so.nwalsh.com/2026/11/20-xml-apis",
+      "title": "xml-apis.jar",
+      "description": "Volume 10, Issue 33; 20 Nov 2026More fussing with my least favorite XML-related Maven dependency. Not for the first time, or even the second time, I spent the morning frustrated by the xml-apis:xml-apis and xml-apis:xml-apis-ext packages in Maven. What happened this morning was I tried to use newXMLGregorianCalendar(\"--06\") on (an instance of) the javax.xml.datatype.DatatypeFactory. It returned an object with the string value “--06--” which was subsequently rejected by the API I passed it to. Th",
+      "date": "2026-11-20",
+      "topics": [
+        "xml",
+        "maven"
+      ],
+      "description_html": "Volume 10, Issue 33; 20 Nov 2026<p>More fussing with my least favorite XML-related Maven dependency.</p> <p>Not for the <a href=\"https://so.nwalsh.com/2018/12/06/pom\">first time</a>, or even the <a href=\"https://so.nwalsh.com/2023/02/17-xml-apis\">second time</a>, I spent the morning frustrated by the <code>xml-apis:xml-apis</code> and <code>xml-apis:xml-apis-ext</code> packages in Maven. What happened this morning was I tried to use <code>newXMLGregorianCalendar(\"--06\")</code> on (an instance of) the <code>javax.xml.datatype.DatatypeFactory</code>. It returned an object with the string value “--06--” which was subsequently rejected by the API I passed it to. </p> <p>Th…</p>"
+    },
+    {
+      "link": "https://so.nwalsh.com/2026/11/12-uri-collectors",
+      "title": "URI collectors",
+      "description": "Volume 10, Issue 32; 12 Nov 2026Calling my side quest complete, I’ve published a new version of XML Calabash with a completely rewritten infrastructure for handling URIs. Earlier today, I published XML Calabash version 3.1.0. It’s not intended to have backwards compatibilities, but bumping the middle digit and making the last digit zero is a hint that you might want to approach this release with a little bit of caution. Pay close attention, especially, to any pipelines that use the file steps. P",
+      "date": "2026-11-12",
+      "topics": [
+        "xml",
+        "data-pipelines"
+      ],
+      "description_html": "Volume 10, Issue 32; 12 Nov 2026<p>Calling my side quest complete, I’ve published a new version of XML Calabash with a completely rewritten infrastructure for handling URIs.</p> <p>Earlier today, I published <a href=\"https://xmlcalabash.com/\">XML Calabash</a> version 3.1.0. It’s not intended to have backwards compatibilities, but bumping the middle digit and making the last digit zero is a hint that you might want to approach this release with a little bit of caution. Pay close attention, especially, to any pipelines that use <a href=\"https://spec.xproc.org/3.1/file/\">the file steps</a>. P…</p>"
+    },
+    {
+      "link": "https://so.nwalsh.com/2026/10/19-side-quests",
+      "title": "Side quests",
+      "description": "Volume 10, Issue 31; 19 Oct 2026Who doesn’t love a good markup side quest? In my day job, we run regression tests before each release. Regression tests generate a bunch of XML and the easiest way to make that data available to everyone is to toss it in an S3 bucket. We have some Python scripts that run against that data to build nice reports. A colleague asked, “why is that in Python and not XProc?” A fair question. Couple of reasons: one, the regression reports predate my XProc implementation b",
+      "date": "2026-10-19",
+      "topics": [
+        "testing",
+        "python"
+      ],
+      "description_html": "Volume 10, Issue 31; 19 Oct 2026<p>Who doesn’t love a good markup side quest?</p> <p>In my <a href=\"https://www.saxonica.com/\">day job</a>, we run regression tests before <a href=\"https://blog.saxonica.com/announcements/2026/10/saxon-13.1.html\">each release</a>. Regression tests generate a bunch of XML and the easiest way to make that data available to everyone is to toss it in an <a href=\"https://en.wikipedia.org/wiki/Amazon_S3\">S3 bucket</a>. We have some Python scripts that run against that data to build nice reports. </p> <p>A colleague asked, “why is that in Python and not XProc?” A fair question. Couple of reasons: one, the regression reports predate my XProc implementation b…</p>"
+    }
+  ]
+}

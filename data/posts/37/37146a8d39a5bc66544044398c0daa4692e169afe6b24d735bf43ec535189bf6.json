@@ -1,0 +1,37 @@
+{
+  "url": "https://people.kernel.org/monsieuricon/feed/",
+  "posts": [
+    {
+      "link": "https://people.kernel.org/monsieuricon/gmails-non-compliant-dkim-verifier",
+      "title": "Gmail's non-compliant DKIM verifier",
+      "description": "The short version Gmail fails to verify valid DKIM signatures when both of the following conditions are true: the DKIM-Signature header is folded right after b= , so the signature value starts on the next line, and the value is followed by a ; , i.e. the header ends with ...==; . This perfectly valid DKIM signature fails at Gmail: DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.org; s=sel; h=From:To:Subject:Date:Message-ID; bh=...=; b= QQH0CQIUShsLqiZt5ogRFg... ...BkOrlFyCm90Kxrk",
+      "date": "2026-11-04",
+      "topics": [
+        "wikimedia"
+      ],
+      "description_html": "<h2>The short version</h2> <p>Gmail fails to verify valid DKIM signatures when both of the following conditions are true:</p> <ol><li>the DKIM-Signature header is folded right after <code>b=</code>, so the signature value starts on the next line, and</li> <li>the value is followed by a <code>;</code>, i.e. the header ends with <code>...==;</code>.</li></ol> <p>This perfectly valid DKIM signature fails at Gmail:</p> <pre><code>    DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.org;\n    \ts=sel; h=From:To:Subject:Date:Message-ID; bh=...=; b=\n    \tQQH0CQIUShsLqiZt5ogRFg...\n    \t...BkOrlFyCm90Kxrk3tQ…</code></pre>"
+    },
+    {
+      "link": "https://people.kernel.org/monsieuricon/using-shallow-git-tarballs-for-ci",
+      "title": "Using shallow-git tarballs for CI",
+      "description": "If your CI system starts every job with git clone --depth=1 from git.kernel.org, then you're probably going to get banned. Sorry, not sorry. Every shallow clone makes git build a fresh pack, compress it on the fly, and then keep it in RAM until you're done downloading — and it has to do this again for every job in your swarm. I've previously recommended that you run your own mirror instead, but we now also offer an alternative: every night we publish shallow, single-branch tarballs of mainline a",
+      "date": "2026-09-23",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>If your CI system starts every job with <code>git clone --depth=1</code> from git.kernel.org, then you're probably going to get banned. Sorry, not sorry. Every shallow clone makes git build a fresh pack, compress it on the fly, and then keep it in RAM until you're done downloading — and it has to do this again for every job in your swarm.</p> <p>I've previously recommended that you run your own mirror instead, but we now also offer an alternative: every night we publish shallow, single-branch tarballs of mainline a…</p>"
+    },
+    {
+      "link": "https://people.kernel.org/monsieuricon/creepy-crawlies",
+      "title": "Creepy crawlies",
+      "description": "You've probably heard me complain about the “AI crawlers” before, but now I actually have some hard numbers I can put up to show their impact. In a few words, it's bad enough to create a constant “background radiation” of system load, permanently tying up a chunk of capacity spent on producing output that is only useful for a single purpose — feeding a learning model. TL;DR: we spend more CPU cycles rendering commits for scrapers than we spend on all other kinds of legitimate access, including g",
+      "date": "2026-08-29",
+      "topics": [
+        "web-crawlers",
+        "git",
+        "github"
+      ],
+      "description_html": "<p>You've probably heard me complain about the “AI crawlers” before, but now I actually have some hard numbers I can put up to show their impact. In a few words, it's bad enough to create a constant “background radiation” of system load, permanently tying up a chunk of capacity spent on producing output that is only useful for a single purpose — feeding a learning model.</p> <p>TL;DR: we spend more CPU cycles rendering commits for scrapers than we spend on all other kinds of legitimate access, including g…</p>"
+    }
+  ]
+}

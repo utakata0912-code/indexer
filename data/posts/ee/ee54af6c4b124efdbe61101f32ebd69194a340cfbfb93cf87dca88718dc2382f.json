@@ -1,0 +1,36 @@
+{
+  "url": "https://goldstein.lol/index.atom",
+  "posts": [
+    {
+      "link": "https://goldstein.lol/posts/stable-specialization/",
+      "title": "stable specialization in Rust",
+      "description": "with apologies to Rust maintainers it is a well-known fact that Rust standard library uses specialization internally. over the years, there were various attempts to observe this behaviour in user code and thus achieve ersatz specialization on stable. for example, removed Clone specialization on arrays was used in such a way by a high-profile library . the problem with this trick is that specializations are not guaranteed, so it might break over Rust update (as happened there). but there is an ex",
+      "date": "2026-04-28",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p><em>with apologies to Rust maintainers</em></p> <p>it is a well-known fact that Rust standard library uses specialization internally. over the years, there were various attempts to observe this behaviour in user code and thus achieve ersatz specialization on stable. for example, <a href=\"https://github.com/rust-lang/rust/issues/132442\">removed <code>Clone</code> specialization on arrays</a> was <a href=\"https://github.com/AFLplusplus/LibAFL/blob/89cff637025c1652c24e8d97a30a2e3d01f187a4/libafl_bolts/src/tuples.rs#L27-L49\">used in such a way by a high-profile library</a>.</p> <p>the problem with this trick is that specializations are not guaranteed, so it might break over Rust update (as happened there). but there is an exc…</p>"
+    },
+    {
+      "link": "https://goldstein.lol/posts/great-nix-flake-check/",
+      "title": "The Great Nix Flake Check",
+      "description": "let’s start with some context: I’m currently writing unflake , which is essentialy a userspace reimplementation of nix flakes. to do that, I need some understanding of what flakes are : I want my implementation to be compatible with the upstream one. unfortunately, flakes don’t have a specification, are barely documented and upstream doesn’t really know how they work either (which is a big part of the reason why they’re still unstable). so, naturally, I downloaded every flake I could get my hand",
+      "date": "2026-04-07",
+      "topics": [
+        "nix"
+      ],
+      "description_html": "<p>let’s start with some context: I’m currently writing <a href=\"https://codeberg.org/goldstein/unflake\">unflake</a>, which is essentialy a userspace reimplementation of nix flakes. to do that, I need some understanding of what flakes <em>are</em>: I want my implementation to be compatible with the upstream one. unfortunately, flakes don’t have a specification, are barely documented and upstream doesn’t really know how they work either (which is a big part of the reason why they’re still unstable).</p> <p>so, naturally, I downloaded every flake I could get my hands…</p>"
+    },
+    {
+      "link": "https://goldstein.lol/posts/egui-bug/",
+      "title": "debugging egui on Wayland",
+      "description": "this is a horror story about Wayland, scaling and debugging multi-layered abstractions. I’m currently working on a project that requires me to write a GUI app. egui is generally a pleasure to work with, at least for simple cases, so I went with it. to start, I needed a fixed-size window: for various reasons, making my app flexible-size didn’t make much sense. I used eframe (egui’s standalone backend) to create one: rust let native_options = eframe :: NativeOptions { viewport : ViewportBuilder ::",
+      "date": "2026-04-06",
+      "topics": [
+        "debugging",
+        "gui"
+      ],
+      "description_html": "<p>this is a horror story about Wayland, scaling and debugging multi-layered abstractions.</p> <p>I’m currently working on a project that requires me to write a GUI app. egui is generally a pleasure to work with, at least for simple cases, so I went with it. to start, I needed a fixed-size window: for various reasons, making my app flexible-size didn’t make much sense.</p> <p>I used eframe (egui’s standalone backend) to create one:</p> <pre>rust<code>let native_options = eframe::NativeOptions {\n    viewport: ViewportBuilder::defau…</code></pre>"
+    }
+  ]
+}

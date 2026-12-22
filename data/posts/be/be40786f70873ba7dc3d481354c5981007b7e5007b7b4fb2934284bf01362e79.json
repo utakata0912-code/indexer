@@ -1,0 +1,32 @@
+{
+  "url": "https://bsubercaseaux.github.io/feed",
+  "posts": [
+    {
+      "link": "https://bsubercaseaux.github.io/blog/2026/approximate-mst/",
+      "title": "A simple approximation for MST in high-dimensional Hamming space",
+      "description": "Suppose we have a collection of binary vectors that we wish to store. If many of them are similar, storing each vector independently would be wasteful. Instead, we can use delta compression : store one vector explicitly, and represent each of the others by a pointer to another vector, together with the positions at which they differ. (Imagine the memory savings at Github by storing only the code diffs as opposed to each full version!) For example, consider these six vectors: x₁ = 1 0 0 1 0 1 x₂",
+      "date": "2026-09-26",
+      "topics": [],
+      "description_html": "<p>Suppose we have a collection of binary vectors that we wish to store. If many of them are similar, storing each vector independently would be wasteful. Instead, we can use <em>delta compression</em>: store one vector explicitly, and represent each of the others by a pointer to another vector, together with the positions at which they differ. (Imagine the memory savings at Github by storing only the code diffs as opposed to each full version!)</p> <p>For example, consider these six vectors:</p> <pre><code>x₁ = 1 0 0 1 0 1\nx₂ =…</code></pre>"
+    },
+    {
+      "link": "https://bsubercaseaux.github.io/blog/2025/subquadratic/",
+      "title": "Subquadratic encodings for my favorite graph problems",
+      "description": "When reducing graph problems (e.g., vertex-cover, clique, independent-set, \\(k\\)-coloring) to SAT, standard encodings use \\(\\Omega(n^2)\\) binary clauses in dense graphs. This brief note shows how a trivial combination of existing ideas yields encodings that use \\(\\mathcal{O}(n^2 / \\lg n)\\) many clauses. Let us first consider the independent set problem, since vertex-cover, clique, and many variants of graph coloring are essentially equivalent in terms of their logical structure. The input is a g",
+      "date": "2025-05-09",
+      "topics": [],
+      "description_html": "<p>When reducing graph problems (e.g., vertex-cover, clique, independent-set, \\(k\\)-coloring) to SAT, standard encodings use \\(\\Omega(n^2)\\) binary clauses in dense graphs. This brief note shows how a trivial combination of existing ideas yields encodings that use \\(\\mathcal{O}(n^2 / \\lg n)\\) many clauses.</p> <p>Let us first consider the independent set problem, since vertex-cover, clique, and many variants of graph coloring are essentially equivalent in terms of their logical structure. The input is a g…</p>"
+    },
+    {
+      "link": "https://bsubercaseaux.github.io/blog/2024/surf/",
+      "title": "Mathematics, Philosophy, Not-poems, and learning How To Surf from a book",
+      "description": "For a better formatted version of this blog-post, please go to https://chileantheoryguy.substack.com/p/mathematics-philosophy-not-poems?utm_source=post-email-title&publication_id=1265277&post_id=93081777&isFreemail=false&triedRedirect=true . What can be as silly as learning how to surf from a book? (No offense to Kenneth Martin, whose book I haven’t read.) Figure 1: A book about learning how to surf. In this post, I’ll try to convince the reader that a valid answer might be: “learning how to Mat",
+      "date": "2024-04-12",
+      "topics": [
+        "math",
+        "books"
+      ],
+      "description_html": "<p>For a better formatted version of this blog-post, please go to <a href=\"https://chileantheoryguy.substack.com/p/mathematics-philosophy-not-poems?utm_source=post-email-title&amp;publication_id=1265277&amp;post_id=93081777&amp;isFreemail=false&amp;triedRedirect=true\">https://chileantheoryguy.substack.com/p/mathematics-philosophy-not-poems?utm_source=post-email-title&amp;publication_id=1265277&amp;post_id=93081777&amp;isFreemail=false&amp;triedRedirect=true</a>.</p> <p>What can be as silly as learning how to surf from a book? (No offense to Kenneth Martin, whose book I haven’t read.)</p> <img src=\"https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4023c836-8177-402a-b9e8-89007fa5c8be_375x600.webp\" alt=\"Cover of a book about learning how to surf\"> <b> Figure 1: </b> A book about learning how to surf. <p>In this post, I’ll try to convince the reader that a valid answer might be: “learning how to Math…</p>"
+    }
+  ]
+}

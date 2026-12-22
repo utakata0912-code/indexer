@@ -1,0 +1,40 @@
+{
+  "url": "https://apoorvtyagi.tech/rss.xml",
+  "posts": [
+    {
+      "link": "https://apoorvtyagi.tech/how-to-size-java-database-connection-pools-in-kubernetes",
+      "title": "How to Size Java Database Connection Pools in Kubernetes",
+      "description": "Introduction I was reviewing a PR at work a month ago where a new application was setting up its database service, and I saw the connection pool properties, which made me think about how a small configuration looks in a single file, yet how destructive it can be at scale. A database connection pool in Java looks like a small configuration: spring: datasource: hikari: maximum-pool-size: 10 Add a Kubernetes microservices environment, and that setting is not small at all. It means: 10 database conn",
+      "date": "2026-07-11",
+      "topics": [
+        "containers",
+        "kubernetes"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>I was reviewing a PR at work a month ago where a new application was setting up its database service, and I saw the connection pool properties, which made me think about how a small configuration looks in a single file, yet how destructive it can be at scale.</p> <p>A database connection pool in Java looks like a small configuration:</p> <pre><code>spring:\n  datasource:\n    hikari:\n      maximum-pool-size: 10\n</code></pre> <p>Add a Kubernetes microservices environment, and that setting is not small at all.</p> <p>It means: <strong>10 database conn…</strong></p>"
+    },
+    {
+      "link": "https://apoorvtyagi.tech/what-is-jib-a-complete-guide-to-java-containerization-without-dockerfiles",
+      "title": "What is Jib? A Complete Guide to Java Containerization Without Dockerfiles",
+      "description": "Introduction When I joined PayPay, one of the first things I tried to understand was how our services were containerized. A common exercise when joining a new backend team is to look at the Dockerfiles used across services as they often reveal interesting patterns: Which base images are used Whether the builds are optimized If multi-stage builds are implemented Opportunities for reducing image size or improving caching So naturally, I went looking for the Dockerfile. But to my surprise… I couldn",
+      "date": "2026-03-10",
+      "topics": [
+        "docker",
+        "jira",
+        "containers"
+      ],
+      "description_html": "<h2><strong>Introduction</strong></h2> <p>When I joined PayPay, one of the first things I tried to understand was how our services were containerized.</p> <p>A common exercise when joining a new backend team is to look at the Dockerfiles used across services as they often reveal interesting patterns:</p> <ul> <li><p>Which base images are used</p> </li> <li><p>Whether the builds are optimized</p> </li> <li><p>If multi-stage builds are implemented</p> </li> <li><p>Opportunities for reducing image size or improving caching</p> </li> </ul> <p>So naturally, I went looking for the Dockerfile.</p> <p>But to my surprise… I couldn…</p>"
+    },
+    {
+      "link": "https://apoorvtyagi.tech/kafka-consumer-container-restarts-in-kubernetes-a-production-case-study",
+      "title": "Kafka Consumer Container Restarts in Kubernetes: A Production Case Study",
+      "description": "Background At my current org, I got introduced to a very fun tool, PagerDuty - because who doesn't love being woken up at 3:31 AM? A similar alert flared up for one of our merchant services. While it mercifully avoided the 3 AM slot, the diagnostic was clear: The containers running were restarting. There’s no bad deployment, just a burst of events on a Kafka topic and a trail of exit code 137. This is the story of how we tracked down the memory issue in one of our core merchant services at PayPa",
+      "date": "2026-02-10",
+      "topics": [
+        "kubernetes",
+        "outages",
+        "kafka"
+      ],
+      "description_html": "<h2>Background</h2> <p>At my current org, I got introduced to a very fun tool, PagerDuty - because who doesn't love being woken up at 3:31 AM?</p> <p>A similar alert flared up for one of our merchant services. While it mercifully avoided the 3 AM slot, the diagnostic was clear: The containers running were restarting. There’s no bad deployment, just a burst of events on a Kafka topic and a trail of exit code 137.</p> <p>This is the story of how we tracked down the memory issue in one of our core merchant services at PayPa…</p>"
+    }
+  ]
+}

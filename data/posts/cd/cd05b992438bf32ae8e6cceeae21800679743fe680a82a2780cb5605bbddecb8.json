@@ -1,0 +1,38 @@
+{
+  "url": "https://ebourgess.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://ebourgess.dev/posts/quadsec/",
+      "title": "Linting Quadlets for Security",
+      "description": "Linting Quadlets for Security # I run my homelab on Podman Quadlets : small systemd-style unit files that describe a container, a pod, or a volume. They are pleasnt to write, which is exactly the problem. One Volume=%h:/data:Z or PodmanArgs=—privileged copied from a forum answer, and a container quietly has far more access to the host than I meant to give it. There are already linters for Quadlet, such as quadlet-lint m and Podman has quadlet -dryrun . They will tell you whether a unit is valid",
+      "date": "2026-12-05",
+      "topics": [
+        "containers",
+        "linting"
+      ],
+      "description_html": "<h1>Linting Quadlets for Security <a href=\"https://ebourgess.dev/posts/quadsec/#linting-quadlets-for-security\">#</a></h1><p>I run my homelab on <a href=\"https://ebourgess.dev/posts/podman-quadlet-production-containers/\">Podman Quadlets</a>: small systemd-style unit files that describe a container, a pod, or a volume. They are pleasnt to write, which is exactly the problem. One <code>Volume=%h:/data:Z</code> or <code>PodmanArgs=—privileged</code> copied from a forum answer, and a container quietly has far more access to the host than I meant to give it.</p> <p>There are already linters for Quadlet, such as <a href=\"https://github.com/karoltheguy/quadlet-lint\">quadlet-lint</a>m and Podman has <code>quadlet -dryrun</code>. They will tell you whether a unit is <em>valid</em> whet…</p>"
+    },
+    {
+      "link": "https://ebourgess.dev/posts/back-to-readeck/",
+      "title": "Back to Readeck: Open Formats Beat a Good App",
+      "description": "For those who know me in real life, and if it was a bit obvious from some of my blog posts around here they know how indecisive I can be about my tool stack. A while ago I removed a self-hosted service from my homelab, only to put it back up again. The service is Readeck , a read-it-later app, and this post is why it left, and why it came back. The detour through GoodLinks # For about a year, GoodLinks has been my read-later app, and to be fair it’s a really well-designed app that only required",
+      "date": "2026-11-20",
+      "topics": [
+        "apps"
+      ],
+      "description_html": "<p>For those who know me in real life, and if it was a bit obvious from some of my blog posts around here they know how indecisive I can be about my tool stack. A while ago I removed a self-hosted service from my homelab, only to put it back up again. The service is <a href=\"https://readeck.org/en/\">Readeck</a>, a read-it-later app, and this post is why it left, and why it came back.</p> <h2>The detour through GoodLinks <a href=\"https://ebourgess.dev/posts/back-to-readeck/#the-detour-through-goodlinks\">#</a></h2><p>For about a year, <a href=\"https://goodlinks.app/\">GoodLinks</a> has been my read-later app, and to be fair it’s a really well-designed app that only required a…</p>"
+    },
+    {
+      "link": "https://ebourgess.dev/posts/self-hosted-rss-miniflux-podman-quadlet/",
+      "title": "Back to Self-Hosted RSS: Miniflux as a Podman Quadlet",
+      "description": "I have been through the full circle with RSS readers. First with FreshRSS self-hosted on my homelab. Then a deliberate retreat from self-hosting, I stripped the server down, moved the feeds to iCloud RSS, and read the articles in ReadKit on both my Mac and iPhone. The point was to have fewer services and volumes to maintain so it seemed to me that it was the right decision at the time. Unsurprisingly that didn’t last. iCloud RSS was slow. Refreshes were lagging behind the actual feeds, read stat",
+      "date": "2026-11-16",
+      "topics": [
+        "rss",
+        "icloud",
+        "self-hosting"
+      ],
+      "description_html": "<p>I have been through the full circle with RSS readers. First with <a href=\"https://freshrss.org\">FreshRSS</a> self-hosted on my homelab. Then a deliberate retreat from self-hosting, I stripped the server down, moved the feeds to iCloud RSS, and read the articles in <a href=\"https://readkit.app/\">ReadKit</a> on both my Mac and iPhone. The point was to have fewer services and volumes to maintain so it seemed to me that it was the right decision at the time.</p> <p>Unsurprisingly that didn’t last. iCloud RSS was slow. Refreshes were lagging behind the actual feeds, read stat…</p>"
+    }
+  ]
+}

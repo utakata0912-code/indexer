@@ -1,0 +1,38 @@
+{
+  "url": "https://jackpal.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://jackpal.github.io/2026/12/18/Benchmarking_Gemini_Helium_on_Advent_of_Code_2026.html",
+      "title": "Benchmarking Gemini Helium on Advent of Code 2026",
+      "description": "In my earlier post on solving Advent of Code 2026 with coding agents , four models (Gemini 4 Hydrogen, Gemini 4 Neon, Claude Sonnet 5.5, and Claude Opus 5.5) raced across all 12 days of Advent of Code 2026 in both Python and Rust. With the release of Gemini Helium , I replaced gemini-4-hydrogen-low with gemini-helium-low in the same deterministic harness and re-ran all 12 puzzles (23 solved parts per language) offline against the locally cached puzzle archive. Three findings stood out: Helium se",
+      "date": "2026-12-18",
+      "topics": [
+        "gemini",
+        "advent-of-code"
+      ],
+      "description_html": "<p>In my <a href=\"https://jackpal.github.io/2026/12/12/Advent_of_Code_2026_with_Coding_Agents.html\">earlier post on solving Advent of Code 2026 with coding agents</a>, four models (Gemini 4 Hydrogen, Gemini 4 Neon, Claude Sonnet 5.5, and Claude Opus 5.5) raced across all 12 days of <a href=\"https://adventofcode.com/2026\">Advent of Code 2026</a> in both Python and Rust.</p> <p>With the release of <strong>Gemini Helium</strong>, I replaced <code>gemini-4-hydrogen-low</code> with <code>gemini-helium-low</code> in the same deterministic harness and re-ran all 12 puzzles (23 solved parts per language) offline against the locally cached puzzle archive.</p> <p>Three findings stood out:</p> <ol> <li><strong>Helium set…</strong></li></ol>"
+    },
+    {
+      "link": "https://jackpal.github.io/2026/12/12/Generating_Interactive_Advent_of_Code_Explainers_with_LLMs.html",
+      "title": "Generating Interactive Advent of Code Explainers with LLMs",
+      "description": "As part of the Advent of Code 2026 agent benchmark , I added a post-solve step that uses an LLM ( gemini-4-hydrogen-medium ) to generate a standalone interactive HTML explainer for each day of Advent of Code 2026 . Each explainer summarizes the puzzle, explains the algorithm, provides an interactive step-through diagram of the worked example, analyzes the structure of the real input file, and compares benchmark results across all eight model-language arms. As an example, here is the generated ex",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>As part of the <a href=\"https://jackpal.github.io/2026/12/12/Advent_of_Code_2026_with_Coding_Agents.html\">Advent of Code 2026 agent benchmark</a>, I added a post-solve step that uses an LLM (<code>gemini-4-hydrogen-medium</code>) to generate a standalone interactive HTML explainer for each day of <a href=\"https://adventofcode.com/2026\">Advent of Code 2026</a>.</p> <p>Each explainer summarizes the puzzle, explains the algorithm, provides an interactive step-through diagram of the worked example, analyzes the structure of the real input file, and compares benchmark results across all eight model-language arms.</p> <p>As an example, here is the generated explai…</p>"
+    },
+    {
+      "link": "https://jackpal.github.io/2026/12/12/Advent_of_Code_2026_with_Coding_Agents.html",
+      "title": "Solving Advent of Code 2026 with Coding Agents",
+      "description": "This post summarizes what I learned from running automated coding agents across all 12 days of Advent of Code 2026 , along with supporting benchmarks from earlier Advent of Code seasons. Four models were raced in parallel across two languages (Python 3.15 and Nightly Rust), for eight model-language pairs per puzzle: Gemini 4 Hydrogen (Low) Gemini 4 Neon (Low) Claude Sonnet 5.5 (Medium) Claude Opus 5.5 (Low) All eight arms solved all 12 days (24 stars total). Across the final 96-run matrix (12 da",
+      "date": "2026-12-12",
+      "topics": [
+        "advent-of-code",
+        "ai-coding",
+        "solvers"
+      ],
+      "description_html": "<p>This post summarizes what I learned from running automated coding agents across all 12 days of <a href=\"https://adventofcode.com/2026\">Advent of Code 2026</a>, along with supporting benchmarks from earlier <a href=\"https://adventofcode.com/\">Advent of Code</a> seasons.</p> <p>Four models were raced in parallel across two languages (Python 3.15 and Nightly Rust), for eight model-language pairs per puzzle:</p> <ul> <li>Gemini 4 Hydrogen (Low)</li> <li>Gemini 4 Neon (Low)</li> <li>Claude Sonnet 5.5 (Medium)</li> <li>Claude Opus 5.5 (Low)</li> </ul> <p>All eight arms solved all 12 days (24 stars total). Across the final 96-run matrix (12 day…</p>"
+    }
+  ]
+}

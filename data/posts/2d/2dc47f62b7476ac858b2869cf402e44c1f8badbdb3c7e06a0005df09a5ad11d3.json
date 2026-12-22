@@ -1,0 +1,38 @@
+{
+  "url": "https://lalitm.com/index.xml",
+  "posts": [
+    {
+      "link": "https://lalitm.com/staff-engineering-is-a-spectrum/",
+      "title": "Staff engineering is a spectrum",
+      "description": "I recently joined Daniel Boaitey on Episode 5 of The Staff Plus Journey , out now on YouTube , Spotify and Apple Podcasts . The main throughline of the conversation is what I’ve written about before : that there’s no one way to be a staff engineer; it’s a spectrum, and everyone lands somewhere different on it. We explored a lot of topics, including: how to mix and match the parts you like from the jobs of people you admire around you my approach to promotion: focusing on impact as a primary metr",
+      "date": "2026-12-08",
+      "topics": [
+        "engineering-careers"
+      ],
+      "description_html": "<p>I recently joined Daniel Boaitey on Episode 5 of <em>The Staff Plus Journey</em>, out now on <a href=\"https://www.youtube.com/watch?v=9ICsK6_x-5c\">YouTube</a>, <a href=\"https://open.spotify.com/episode/7ABp3AAeBVmxCN0BGN9sFl\">Spotify</a> and <a href=\"https://podcasts.apple.com/us/podcast/the-craft-of-building-great-software-lalit/id1873186078?i=1000806261762\">Apple Podcasts</a>.</p> <p>The main throughline of the conversation is what I’ve written about <a href=\"https://lalitm.com/software-engineering-outside-the-spotlight/#archetypes-and-agency\">before</a>: that there’s no one way to be a staff engineer; it’s a spectrum, and everyone lands somewhere different on it.</p> <p>We explored a lot of topics, including:</p> <ul> <li>how to mix and match the parts you like from the jobs of people you admire around you</li> <li>my approach to promotion: focusing on impact as a primary metric,…</li></ul>"
+    },
+    {
+      "link": "https://lalitm.com/post/buildprof/",
+      "title": "I made a build visualizer to understand Bun’s compile times",
+      "description": "I built buildprof (Github), an open-source tracing tool that shows where the time goes when you compile software on Linux. Here’s a realtime video of it profiling a clean build of ripgrep: Watch the buildprof demo Sometimes, builds are slow because there is simply a lot of code to compile. But more often than not, there are fixable problems: poor parallelism, repeated work, dependency downloads or a huge compiler/linker invocation. buildprof makes all of this clearly visible, so you can see what",
+      "date": "2026-09-12",
+      "topics": [
+        "build-times",
+        "benchmarks",
+        "build-systems"
+      ],
+      "description_html": "I built buildprof (Github), an open-source tracing tool that shows where the time goes when you compile software on Linux. Here’s a realtime video of it profiling a clean build of ripgrep: Watch the buildprof demo Sometimes, builds are slow because there is simply a lot of code to compile. But more often than not, there are fixable problems: poor parallelism, repeated work, dependency downloads or a huge compiler/linker invocation. buildprof makes all of this clearly visible, so you can see what…"
+    },
+    {
+      "link": "https://lalitm.com/post/code-comments-are-a-model-fingerprint/",
+      "title": "Opus 5 doesn't use em-dashes in code comments",
+      "description": "I’ve been using Opus 5 as my main coding for the last few days 1 , and I noticed something odd: the code comments stopped using em-dashes; everything is double hyphens ( -- ) now. Instead of going off a gut feeling, I decided to actually run some checks. agentsview indexes all my conversations into a SQLite database, so this kind of question is just a query away. Here’s the chart: Seems pretty clear to me! But you might say “maybe it’s not the model, maybe it’s something else”. Well actually the",
+      "date": "2026-08-18",
+      "topics": [
+        "llms",
+        "em-dashes"
+      ],
+      "description_html": "<p>I’ve been using Opus 5 as my main coding for the last few days <a href=\"https://lalitm.com/post/code-comments-are-a-model-fingerprint/#fn:1\">1</a>, and I noticed something odd: the code comments stopped using em-dashes; everything is double hyphens (<code>--</code>) now.</p> <p>Instead of going off a gut feeling, I decided to actually run some checks. <a href=\"https://agentsview.io\">agentsview</a> indexes all my conversations into a SQLite database, so this kind of question is just a query away. Here’s the chart:</p> <p><img src=\"https://lalitm.com/img/chart1_models.png\" alt=\"Em-dashes vs double hyphens in code comments, per model\"></p> <p>Seems pretty clear to me! But you might say “maybe it’s not the model, maybe it’s something else”.</p> <p>Well actually the cl…</p>"
+    }
+  ]
+}

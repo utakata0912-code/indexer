@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.taylorbuiltsolutions.com/feed/",
+  "posts": [
+    {
+      "link": "https://taylorbuiltsolutions.com/blog/backtesting-trading-strategies-reality/",
+      "title": "When Trading Strategies Meet Reality",
+      "description": "BLUF – Backtesting trading strategies until one looks great on paper is surprisingly easy. Keeping that edge once you add realistic latency, real opening spreads, passive market drift, bad exchange prints, and true out-of-sample data is a very different story. Across six strategies in Kestrel and a graveyard of screened ideas, almost everything collapsed under honest testing. Adding 130 ms of order latency flipped a “profitable” crypto market maker into a consistent loser. A 30-minute live run t",
+      "date": "2026-11-29",
+      "topics": [
+        "trading",
+        "stock-market",
+        "strategy"
+      ],
+      "description_html": " <p><strong>BLUF</strong> – Backtesting trading strategies until one looks great on paper is surprisingly easy. Keeping that edge once you add realistic latency, real opening spreads, passive market drift, bad exchange prints, and true out-of-sample data is a very different story. Across six strategies in Kestrel and a graveyard of screened ideas, almost everything collapsed under honest testing. Adding 130 ms of order latency flipped a “profitable” crypto market maker into a consistent loser. A 30-minute live run t…</p>"
+    },
+    {
+      "link": "https://taylorbuiltsolutions.com/blog/integrating-crypto-exchanges-charles-schwab-api/",
+      "title": "Integrating Crypto Exchanges and Charles Schwab",
+      "description": "BLUF – Putting two crypto spot exchanges (Binance.US and Kraken), a retail US stock broker (Charles Schwab), and a historical equity feed (Databento) behind one C++23 interface meant stopping every provider quirk at the edge. Inside Kestrel, a strategy never sees BTCUSDT , XXBTZUSD , or BRK/B , and never cares whether it is trading 24/7 crypto or NYSE market hours. Getting there meant taming Kraken’s legacy symbol codes and its HTTP-200 error arrays. It meant surviving Schwab’s 7-day OAuth refre",
+      "date": "2026-11-24",
+      "topics": [
+        "crypto-exchanges",
+        "cryptocurrency",
+        "trading"
+      ],
+      "description_html": " <p><strong>BLUF</strong> – Putting two crypto spot exchanges (Binance.US and Kraken), a retail US stock broker (Charles Schwab), and a historical equity feed (Databento) behind one C++23 interface meant stopping every provider quirk at the edge. Inside Kestrel, a strategy never sees <code>BTCUSDT</code>, <code>XXBTZUSD</code>, or <code>BRK/B</code>, and never cares whether it is trading 24/7 crypto or NYSE market hours. Getting there meant taming Kraken’s legacy symbol codes and its HTTP-200 error arrays. It meant surviving Schwab’s 7-day OAuth refresh…</p>"
+    },
+    {
+      "link": "https://taylorbuiltsolutions.com/blog/cpp-under-the-hood-trading-bot/",
+      "title": "C++ Under the Hood: Money, Latency, and Safety",
+      "description": "BLUF – Writing an automated trading tool in C++23 isn’t about chasing tricks to save every nanosecond possible. At retail exchange speeds, the things that actually protect your account and your data are unglamorous systems fundamentals. Order sizes, prices parsed from JSON, and P&L all stay in exact fixed-point math, where a double never gets the chance to round them. A timed-out order placement never gets blindly retried. Warm HTTPS connections keep a round trip to Tokyo from costing half a sec",
+      "date": "2026-11-21",
+      "topics": [
+        "c++"
+      ],
+      "description_html": " <p><strong>BLUF</strong> – Writing an automated trading tool in C++23 isn’t about chasing tricks to save every nanosecond possible. At retail exchange speeds, the things that actually protect your account and your data are unglamorous systems fundamentals. Order sizes, prices parsed from JSON, and P&amp;L all stay in exact fixed-point math, where a <code>double</code> never gets the chance to round them. A timed-out order placement never gets blindly retried. Warm HTTPS connections keep a round trip to Tokyo from costing half a sec…</p>"
+    }
+  ]
+}

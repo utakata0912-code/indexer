@@ -1,0 +1,38 @@
+{
+  "url": "https://concerningquality.com/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Bug Bash 2: Attack of the Clones",
+      "description": "I’m back from this year’s Bug Bash conference. I was a big fan of the first one . Did the sophomore effort live up to the energy and execution of last year? Or has AI automated away the correctness community, leaving us with nothing left to talk about? Tune in for the verdict. Before we proceed, first let me say that this post is totally and entirely hand-written, with no LLM-generated content, whatsoever. This is a strange thing to have to call out, but we live in strange times now, and I keep",
+      "date": "2026-05-01",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p>I’m back from this year’s Bug Bash conference. <a>I was a big fan of the first one</a>. Did the sophomore effort live up to the energy and execution of last year? Or has AI automated away the correctness community, leaving us with nothing left to talk about? Tune in for the verdict.</p> <p>Before we proceed, first let me say that this post is totally and entirely hand-written, with no LLM-generated content, whatsoever. This is a strange thing to have to call out, but we live in strange times now, and I keep s…</p>"
+    },
+    {
+      "link": null,
+      "title": "Bug Bash 2025 Conference Experience",
+      "description": "The inaugural Bug Bash conference was really special. I’ve been to many conferences, but this was legitimately the first that I felt “a part of,” because the subject matter greatly overlapped with what I’m interested in and what I write about here. There are various combinations of testing conferences, devops conferences, and formal methods conferences, sure, but this still felt like a new stake in the ground. Possibly because of the undeniable connection to deterministic simulation testing, or",
+      "date": "2025-04-12",
+      "topics": [
+        "conferences",
+        "testing"
+      ],
+      "description_html": "<p>The inaugural <a href=\"https://bugbash.antithesis.com/#about\">Bug Bash conference</a> was really special. I’ve been to many conferences, but this was legitimately the first that I felt “a part of,” because the subject matter greatly overlapped with what I’m interested in and what I write about here. There are various combinations of testing conferences, devops conferences, and formal methods conferences, sure, but this still felt like a new stake in the ground. Possibly because of the undeniable connection to deterministic simulation testing, or…</p>"
+    },
+    {
+      "link": null,
+      "title": "Branch Coverage Won’t Prove The Collatz Conjecture",
+      "description": "The Collatz conjecture is the prime example of the limitations of thinking in terms of branch coverage. It can be written as a recursive function in 5 lines of code with only three branches. That’s great, except we have no idea if it’s true or not, and no amount of tests can prove either way. Here’s the code for generating the Collatz process: function collatz(n: number): boolean { if (n === 1) { return true; } return n % 2 === 0 ? collatz(n / 2) : collatz(3 * n + 1); } It’s quite simple, by alm",
+      "date": "2025-01-26",
+      "topics": [
+        "math-conjectures",
+        "math-sequences",
+        "testing"
+      ],
+      "description_html": "<p>The Collatz conjecture is the prime example of the limitations of thinking in terms of branch coverage. It can be written as a recursive function in 5 lines of code with only three branches. That’s great, except we have no idea if it’s true or not, and no amount of tests can prove either way.</p> <p>Here’s the code for generating the Collatz process:</p> <pre><code>function collatz(n: number): boolean {\n    if (n === 1) {\n        return true;\n    }\n\n    return n % 2 === 0 ? collatz(n / 2) : collatz(3 * n + 1);\n}\n</code></pre> <p>It’s quite simple, by alm…</p>"
+    }
+  ]
+}

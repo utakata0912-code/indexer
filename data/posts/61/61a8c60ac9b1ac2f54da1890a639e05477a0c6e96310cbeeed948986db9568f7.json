@@ -1,0 +1,36 @@
+{
+  "url": "https://yousef.sh/posts/feed.xml",
+  "posts": [
+    {
+      "link": "https://yousef.sh/posts/google-fitbit-air-review.html",
+      "title": "Google Fitbit Air Review",
+      "description": "A few months ago, my Apple Watch strap broke and I stopped using it for a while. I went on a quest to find a suitable wearable fitness tracker and settled on Google’s Fitbit Air. My requirements while searching were the following: Reasonably priced with no recurring subscriptions Did not care much for a watch face or telling the time Lightweight and out of my way No notifications or bright screen IMPORTANT : data ownership and exportability (more on that below) Long battery life Good sleep track",
+      "date": "2026-08-27",
+      "topics": [
+        "watches",
+        "health-tracking"
+      ],
+      "description_html": "<p>A few months ago, my <a href=\"https://www.apple.com/watch/\">Apple Watch</a> strap broke and I stopped using it for a while. I went on a quest to find a suitable wearable fitness tracker and settled on Google’s Fitbit Air.</p> <p>My requirements while searching were the following:</p> <ul> <li>Reasonably priced with <em>no recurring subscriptions</em></li> <li>Did not care much for a watch face or telling the time</li> <li>Lightweight and out of my way <ul> <li>No notifications or bright screen</li> </ul></li> <li><strong>IMPORTANT</strong>: data ownership and exportability (more on that below)</li> <li>Long battery life</li> <li>Good sleep tracki…</li></ul>"
+    },
+    {
+      "link": "https://yousef.sh/posts/imap-idle-making-mbsync-feel-instant.html",
+      "title": "IMAP IDLE: Making mbsync Feel Instant",
+      "description": "For the two people out there who still manage their mail offline in the terminal with tools like mbsync and notmuch , this is a useful tip to make your synchronization with IMAP servers more seamless and efficient, without needing to poll and pull so frequently. Enter: IDLE on IMAP and goimapnotify . For context, this is my current setup to get my email into a Maildir directory and access it offline: ┌──────────────┐ │ IMAP Server │ │ (e.g. Gmail) │ └──────┬───────┘ │ mbsync Push/Pull │ ▼ ┌─────",
+      "date": "2026-08-23",
+      "topics": [
+        "email"
+      ],
+      "description_html": "<p>For the two people out there who still manage their mail offline in the terminal with tools like <code>mbsync</code> and <code>notmuch</code>, this is a useful tip to make your synchronization with IMAP servers more seamless and efficient, without needing to poll and pull so frequently. Enter: <code>IDLE</code> on <a href=\"https://datatracker.ietf.org/doc/html/rfc2177.html\">IMAP</a> and <a href=\"https://gitlab.com/shackra/goimapnotify\"><code>goimapnotify</code></a>.</p> <p>For context, this is my current setup to get my email into a Maildir directory and access it offline:</p> <pre><code>    ┌──────────────┐        \n    │ IMAP Server  │        \n    │ (e.g. Gmail) │        \n    └──────┬───────┘        \n           │                \n         mbsync             \n        Push/Pull           \n           │                \n           ▼                \n    ┌───────…</code></pre>"
+    },
+    {
+      "link": "https://yousef.sh/posts/devlog-1-vitald.html",
+      "title": "Devlog #1: vitald v0.1.0 — Building a Self-Hosted Health Data Pipeline",
+      "description": "This is a write-up of a weekend project, vitald , I made after buying a Google Fitbit Air (I’m slowly transitioning out of the Apple ecosystem). One of the main reasons I gravitated towards the Fitbit Air was that, with the Google Health App, my health metrics are synchronized to my Google account, which in turn can be pulled offline over API (data ownership!). This means that I can fetch and synchronize all my health data offline and visualize it to do my own collection and wrangling with the d",
+      "date": "2026-08-19",
+      "topics": [
+        "health-tracking"
+      ],
+      "description_html": "<p>This is a write-up of a weekend project, <a href=\"https://github.com/yousefakbar/vitald\"><code>vitald</code></a>, I made after buying a <em>Google Fitbit Air</em> (I’m slowly transitioning out of the Apple ecosystem).</p> <p>One of the main reasons I gravitated towards the Fitbit Air was that, with the Google Health App, my health metrics are synchronized to my Google account, which in turn can be pulled offline over API (data ownership!).</p> <p>This means that I can fetch and synchronize all my health data offline and visualize it to do my own collection and wrangling with the da…</p>"
+    }
+  ]
+}

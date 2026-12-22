@@ -1,0 +1,33 @@
+{
+  "url": "https://www.gilesthomas.com/feed/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+      "title": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+      "description": "I noticed something odd when I was training some models the other day -- something that went against my understanding of how PyTorch's Automatic Mixed Precision (AMP) training tools worked. In particular, I believed that the GradScaler class filtered out non-finite gradients -- that was based on this comment in the AMP recipe page : # ``scaler.step()`` first unscales the gradients of the optimizer's assigned parameters. # If these gradients do not contain ``inf``s or ``NaN``s, optimizer.step() i",
+      "date": "2026-12-04",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<p>I noticed something odd when I was training some models the other day -- something that went against my understanding of how PyTorch's Automatic Mixed Precision (AMP) training tools worked. In particular, I believed that the <a href=\"https://docs.pytorch.org/docs/2.15/amp.html#torch.cuda.amp.GradScaler\"><code>GradScaler</code></a> class filtered out non-finite gradients -- that was based on this comment in the <a href=\"https://docs.pytorch.org/tutorials/recipes/recipes/amp_recipe.html\">AMP recipe page</a>:</p> <pre><code># ``scaler.step()`` first unscales the gradients of the optimizer's assigned parameters.\n# If these gradients do not contain ``inf``s or ``NaN``s, optimizer.step() is…</code></pre>"
+    },
+    {
+      "link": "https://www.gilesthomas.com/2026/11/yak-shaving",
+      "title": "The Shaving of Yaks is a difficult matter",
+      "description": "If you read many blogs, you'll have seen the pattern before. The author proudly posts about some milestone, promises new posts soon, and then goes quiet for a year or two. I posted just over two weeks ago celebrating 20 years of writing here, and I wanted to reassure those who are eagerly awaiting the next article that I ATEN'T DEAD -- I'm simply deep in yak-shaving . What happened was that I started poking into the logit lens , an LLM interpretability technique. It was clear to me that to make",
+      "date": "2026-11-28",
+      "topics": [
+        "hair-care"
+      ],
+      "description_html": "<p>If you read many blogs, you'll have seen the pattern before. The author proudly posts about some milestone, promises new posts soon, and then goes quiet for a year or two.</p> <p>I <a href=\"https://www.gilesthomas.com/2026/11/20-years-of-blogging\">posted</a> just over two weeks ago celebrating 20 years of writing here, and I wanted to reassure those who are eagerly awaiting the next article that <a href=\"https://www.urbandictionary.com/define.php?term=I+ATEN%27T+DED\">I ATEN'T DEAD</a> -- I'm simply deep in <a href=\"https://en.wiktionary.org/wiki/yak_shaving\">yak-shaving</a>.</p> <p>What happened was that I started poking into the <a href=\"https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens\">logit lens</a>, an LLM interpretability technique. It was clear to me that to make th…</p>"
+    },
+    {
+      "link": "https://www.gilesthomas.com/2026/11/20-years-of-blogging",
+      "title": "20 years of blogging",
+      "description": "20 years ago to this day, I started my new technical blog. I'd had a personal one for some time, but most of the stuff that happened there had already migrated to social media. I wanted somewhere to post the things that would only be of interest to my techier friends, and maybe of some use to anyone else that came across it. Things have changed a bit, but they've stayed the same in some ways. Earlier this year I finished my 48-part (!) LLM from scratch series, but it had predecessors -- the thir",
+      "date": "2026-11-10",
+      "topics": [],
+      "description_html": "<p>20 years ago to this day, I started my new technical blog. I'd had a personal one for some time, but most of the stuff that happened there had already migrated to social media. I wanted somewhere to post the things that would only be of interest to my techier friends, and maybe of some use to anyone else that came across it.</p> <p>Things have changed a bit, but they've stayed the same in some ways. Earlier this year I finished my 48-part (!) <a href=\"https://www.gilesthomas.com/llm-from-scratch\">LLM from scratch</a> series, but it had predecessors -- the thir…</p>"
+    }
+  ]
+}

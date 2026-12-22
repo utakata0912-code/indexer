@@ -1,0 +1,36 @@
+{
+  "url": "https://s3lph.me/feeds/atom.xml",
+  "posts": [
+    {
+      "link": "https://s3lph.me/building-aur-packages-with-forgejo-actions-and-renovate.html",
+      "title": "Building AUR Packages with Forgejo Actions and Renovate",
+      "description": "The Arch User Repository (AUR) is a collection of user-contributed source packages for Arch Linux . These packages, which may be submitted by anyone without review, simply consist of package metadata, and instructions for downloading and building software from source. This also means that special care must be taken when using AUR packages; while they can be extremely useful, they may also contain malware as became apparent once more recently . The \"recommended\" way to build an AUR package is to",
+      "date": "2026-06-19",
+      "topics": [
+        "arch-linux",
+        "packaging"
+      ]
+    },
+    {
+      "link": "https://s3lph.me/unified-kernel-images-and-secure-boot-using-arch-linux.html",
+      "title": "Unified Kernel Images and Secure Boot using Arch Linux",
+      "description": "I recently got a new laptop computer and decided to give Unified Kernel Images and Secure Boot with my own keys another try. When I last looked into these topics almost a decade ago, they were extremely cumbersome to set up and maintain, and required lots of manual steps. A lot has changed since, and most of the steps have been automated, so that only little configuration and manual steps are required. Please note that none of this is original work by me ; it's mainly taken from the Arch Linux w",
+      "date": "2025-09-16",
+      "topics": [
+        "secure-boot",
+        "arch-linux"
+      ]
+    },
+    {
+      "link": "https://s3lph.me/migration-of-etherpad-lite-from-mariadb-to-postgresql.html",
+      "title": "Migration of Etherpad Lite from MariaDB to PostgreSQL",
+      "description": "I recently migrated an installation of Etherpad Lite from an old setup based on a git checkout to a newer container-based setup. The old setup used MariaDB as its backing database. In the new container setup, I wanted to expose the database's UNIX domain socket to the container. Unfortunately, the environment variables used to configure the default Etherpad Lite container image don't permit configuring a MariaDB backend using a UNIX socket. However, such as setup was possible when using a Postgr",
+      "date": "2025-08-29",
+      "topics": [
+        "mysql",
+        "docker",
+        "postgresql"
+      ]
+    }
+  ]
+}

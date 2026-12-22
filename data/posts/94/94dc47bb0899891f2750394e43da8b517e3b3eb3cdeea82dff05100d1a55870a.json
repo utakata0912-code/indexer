@@ -1,0 +1,39 @@
+{
+  "url": "https://www.eddgrant.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.eddgrant.com/blog/2026/07/29/building-a-local-data-agent-with-eve-and-firecracker.html",
+      "title": "Building a sandboxed AI agent that runs entirely on my laptop",
+      "description": "I set myself a slightly daft challenge recently: could I build a small AI agent, and run the entire development lifecycle for it - model, sandbox, tests and all - on my own laptop, for free, without sending a single token to the cloud? My laptop is not a particularly LLM-friendly machine. It has a 4GB GPU, which by today’s standards is small. That was sort of the point though. I wanted to see what it takes to build a working agent on ordinary hardware, when you can’t just throw a big frontier mo",
+      "date": "2026-07-29",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I set myself a slightly daft challenge recently: could I build a small AI agent, and run the <em>entire</em> development lifecycle for it - model, sandbox, tests and all - on my own laptop, for free, without sending a single token to the cloud?</p> <p>My laptop is not a particularly LLM-friendly machine. It has a 4GB GPU, which by today’s standards is small. That was sort of the point though. I wanted to see what it takes to build a working agent on ordinary hardware, when you can’t just throw a big frontier mo…</p>"
+    },
+    {
+      "link": "https://www.eddgrant.com/blog/2026/07/29/making-gh-clis-credential-helper-work-with-multiple-github-accounts.html",
+      "title": "Making the GitHub CLI’s credential helper work with multiple GitHub accounts",
+      "description": "Back in 2023 I wrote about automatically configuring Git based on the remote repository URL , using Git’s hasconfig:remote conditional includes to switch identity, email and signing key depending on which client’s repository I was working in. That configuration solved the identity half of working across multiple GitHub accounts, but it didn’t deal with the authentication side of things. Repository not found I recently switched from a client repository over to one of my own personal ones, and Int",
+      "date": "2026-07-29",
+      "topics": [
+        "credentials",
+        "github",
+        "git"
+      ],
+      "description_html": "<p>Back in 2023 I wrote about <a href=\"https://www.eddgrant.com/blog/2023/03/28/automatically-configuring-git-based-on-remote-url.html\">automatically configuring Git based on the remote repository URL</a>, using Git’s <code>hasconfig:remote</code> conditional includes to switch identity, email and signing key depending on which client’s repository I was working in. That configuration solved the <em>identity</em> half of working across multiple GitHub accounts, but it didn’t deal with the <em>authentication</em> side of things.</p> <h2>Repository not found</h2> <p>I recently switched from a client repository over to one of my own personal ones, and Inte…</p>"
+    },
+    {
+      "link": "https://www.eddgrant.com/blog/2026/06/11/how-a-forgotten-gpg-agent-setting-broke-my-keepassxc-ssh-integration.html",
+      "title": "How a forgotten gpg-agent setting broke my KeePassXC SSH integration",
+      "description": "Shortly after upgrading my workstation to Ubuntu 26.04 LTS, I noticed that my KeePassXC SSH agent integration had quietly stopped behaving the way it used to. The keys I store in KeePassXC, which I use in conjunction with git and SSH, were no longer being loaded and unloaded as I unlocked and locked its databases, so this was something I wanted to get to the bottom of. It took a fair bit of digging (and a diagnosis session with Claude) to untangle, but I eventually discovered the root cause was",
+      "date": "2026-06-11",
+      "topics": [
+        "pgp",
+        "ssh",
+        "credentials"
+      ],
+      "description_html": "<p>Shortly after upgrading my workstation to Ubuntu 26.04 LTS, I noticed that my KeePassXC SSH agent integration had quietly stopped behaving the way it used to. The keys I store in KeePassXC, which I use in conjunction with git and SSH, were no longer being loaded and unloaded as I unlocked and locked its databases, so this was something I wanted to get to the bottom of.</p> <p>It took a fair bit of digging (and a diagnosis session with Claude) to untangle, but I eventually discovered the root cause was…</p>"
+    }
+  ]
+}

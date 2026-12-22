@@ -1,0 +1,34 @@
+{
+  "url": "https://dentiny.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://dentiny.github.io/posts/duckdb-extensions/",
+      "title": "My DuckDB extensions: caching, storage, and everything around remote data",
+      "description": "DuckDB is fast on a laptop SSD. Point it at S3 and you’re dealing with round trips, tail latency, throttling and egress bills instead. In November 2024, a DuckDB user opened an issue on httpfs asking for a disk cache: querying S3 from a laptop was slow, and every query paid for egress again. That issue is still open. Four months later I shipped cache_httpfs as a community extension. In the latest published rolling week, it was downloaded 56,068 times, sixth among 356 community extensions with re",
+      "date": "2026-10-09",
+      "topics": [
+        "caching",
+        "duckdb",
+        "s3-storage"
+      ]
+    },
+    {
+      "link": "https://dentiny.github.io/posts/duckdb-on-object-storage/",
+      "title": "A Real DuckDB Database in S3, With Nothing Else to Run",
+      "description": "duckdb_object_storage stores native DuckDB databases (indexes, constraints, WAL and all) directly in object storage. There’s no table format, no catalog database and no fork of DuckDB. You just need DuckDB and a bucket. Every option stores data in object storage. The difference is what else you have to keep running next to it. In brief ATTACH 'duckdb_objfs://analytics.db' gives you an ordinary DuckDB database whose bytes live in S3. It’s a DuckDB community extension built on SlateDB and Apache O",
+      "date": "2026-10-09",
+      "topics": [
+        "duckdb",
+        "data-storage",
+        "s3-storage"
+      ]
+    },
+    {
+      "link": "https://dentiny.github.io/posts/hello-world/",
+      "title": "Hello, world.",
+      "description": "Welcome to my blog. This is a place for notes, ideas, and things I learn along the way. More soon.",
+      "date": "2026-10-05",
+      "topics": []
+    }
+  ]
+}

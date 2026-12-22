@@ -1,0 +1,37 @@
+{
+  "url": "https://arnau.bearblog.dev/atom/",
+  "posts": [
+    {
+      "link": "https://arnau.bearblog.dev/offline/",
+      "title": "offline",
+      "description": "If my development environment needs the internet to work, that's a dependency bug. The network is the least reliable resource I have. Keep it out of the critical path. I test this by turning Wi-Fi off. If the build fails, or the tests stop, or the docs disappear, something still lives outside the machine. That's the thing to fix. A good development loop works offline. cargo build builds. cargo test tests. cargo doc --open opens the docs. The binary runs. The help text works. The man page is ther",
+      "date": "2026-05-24",
+      "topics": [
+        "build-systems",
+        "rust-cargo",
+        "dev-environments"
+      ],
+      "description_html": "<p>If my development environment needs the internet to work, that's a dependency bug.</p> <p>The network is the least reliable resource I have. Keep it out of the critical path.</p> <p>I test this by turning Wi-Fi off.</p> <p>If the build fails, or the tests stop, or the docs disappear, something still lives outside the machine. That's the thing to fix.</p> <p>A good development loop works offline. <code>cargo build</code> builds. <code>cargo test</code> tests. <code>cargo doc --open</code> opens the docs. The binary runs. The help text works. The man page is ther…</p>"
+    },
+    {
+      "link": "https://arnau.bearblog.dev/build-a-library/",
+      "title": "build a library",
+      "description": "Eight months ago I started dumping everything I read into Apple Notes. Every day. At the end of the month I review it, keep what's worth keeping, merge it into a file, push it to a forge. That's it. I didn't do this to build a \"second brain\". I wanted to solve a simpler problem: remember what I read. A few months later, something else started happening. I had references. When talking with teammates or friends, I could quickly pull papers, blog posts, talks or examples. Now, instead of vaguely re",
+      "date": "2026-05-24",
+      "topics": [
+        "note-taking"
+      ],
+      "description_html": "<p>Eight months ago I started dumping everything I read into Apple Notes. Every day. At the end of the month I review it, keep what's worth keeping, merge it into a file, push it to a forge. That's it.</p> <p>I didn't do this to build a \"second brain\". I wanted to solve a simpler problem: remember what I read.</p> <p>A few months later, something else started happening. I had references. When talking with teammates or friends, I could quickly pull papers, blog posts, talks or examples. Now, instead of vaguely re…</p>"
+    },
+    {
+      "link": "https://arnau.bearblog.dev/stress-your-tests/",
+      "title": "stress your tests",
+      "description": "Most integration tests can be load tests. I don’t see this done enough. Good testing advice is clear. \" Write tests. Not too many. Mostly integration. \" I add a layer: most tests can be stress tests. Or load tests, if you prefer. A load test is not defined by tooling, but by intent. It saturates a constrained resource (CPU, memory, disk, network) until limits are reached. Assertions move past correctness and into stability, throughput, latency, failure modes. Integration needs to be reproducible",
+      "date": "2026-02-09",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>Most integration tests can be load tests. I don’t see this done enough.</p> <p>Good testing advice is clear. \"<a href=\"https://x.com/rauchg/status/807626710350839808\">Write tests. Not too many. Mostly integration.</a>\" I add a layer: most tests can be stress tests. Or load tests, if you prefer.</p> <p>A load test is not defined by tooling, but by intent. It <strong>saturates a constrained resource</strong> (CPU, memory, disk, network) until limits are reached. Assertions move past correctness and into stability, throughput, latency, failure modes.</p> <p>Integration needs to be reproducible i…</p>"
+    }
+  ]
+}

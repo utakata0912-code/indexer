@@ -1,0 +1,39 @@
+{
+  "url": "https://codakuma.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://codakuma.com/i-returned-my-duo/",
+      "title": "Why I returned my iPhone Duo",
+      "description": "Last week I got an iPhone Duo. Six days later, I swapped it for an iPhone 18 Pro Max. Here’s my review of the Duo, and why I ultimately decided it wasn’t for me. I’ve had iPhones since the iPhone 3G in 2008 – almost twenty years now. In that time we’ve seen the screen size increase a lot and the removal of the home button, but the form factor has otherwise stayed the same. I used to think this was a bit boring. I’d get a new phone, restore it from a backup, and then think “what now?” It wasn’t u",
+      "date": "2026-10-29",
+      "topics": [
+        "iphone",
+        "smartphones"
+      ],
+      "description_html": "<p>Last week I got an iPhone Duo. Six days later, I swapped it for an iPhone 18 Pro Max. Here’s my review of the Duo, and why I ultimately decided it wasn’t for me.</p> <p>I’ve had iPhones since the iPhone 3G in 2008 – almost twenty years now. In that time we’ve seen the screen size increase a lot and the removal of the home button, but the form factor has otherwise stayed the same.</p> <p>I used to think this was a bit boring. I’d get a new phone, restore it from a backup, and then think <em>“what now?”</em> It wasn’t u…</p>"
+    },
+    {
+      "link": "https://codakuma.com/floating-safe-area-bar/",
+      "title": "A floating card using safeAreaBar",
+      "description": "A pattern I use a lot in Personal Best is to pin a card to the bottom of the screen containing a summary plus a call to action. Here’s a simple example: This is easily achieved using SwiftUI’s safeAreaInset : List ( 0 ..< 100 ) { i in Text ( \"Row \\( i ) \" ) } . safeAreaInset ( edge : . bottom ) { VStack { Text ( \"Some summary content\" ) Button ( action : {}) { Spacer () Text ( \"Save\" ) Spacer () } . buttonStyle ( . borderedProminent ) } . frame ( maxWidth : . infinity ) . padding () . background",
+      "date": "2026-05-17",
+      "topics": [
+        "card-games",
+        "ios",
+        "cardmaking"
+      ],
+      "description_html": "<p>A pattern I use a lot in <a href=\"https://apps.apple.com/gb/app/personal-best-workouts/id1510256676\">Personal Best</a> is to pin a card to the bottom of the screen containing a summary plus a call to action. Here’s a simple example:</p> <p><img src=\"https://codakuma.com/assets/post-images/2026/05/original.png\" alt=\"Example of a full-width card pinned to the bottom of the screen\"></p> <p>This is easily achieved using SwiftUI’s <a href=\"https://www.hackingwithswift.com/quick-start/swiftui/how-to-inset-the-safe-area-with-custom-content\"><code>safeAreaInset</code></a>:</p> <pre><code>List(0..&lt;100) { i in\n  Text(\"Row \\(i)\")\n}\n.safeAreaInset(edge: .bottom) {\n  VStack {\n    Text(\"Some summary content\")\n    Button(action: {}) {\n        Spacer()\n        Text(\"Save\")\n        Spacer()\n    }\n    .buttonStyle(.borderedProminent)\n  }\n  .frame(maxWidth: .infinity)\n  .padding()\n  .background(.background)\n}\n</code></pre> <p>Recently I’ve been evolving…</p>"
+    },
+    {
+      "link": "https://codakuma.com/pushy/",
+      "title": "A ridiculously-lightweight push notification service",
+      "description": "My app Personal Best uses local (on device) notifications for most things. In addition to that it supports push notifications, like for sales or when new features become available. I typically only use this once or twice per year but it’s nice to have in my back pocket for when I need it. For this I was using OneSignal which is fine but felt like overkill for my use case. Also I really didn’t like having to add their SDK to my project. It’s over 23,000 lines of code, requires its own notificatio",
+      "date": "2026-04-11",
+      "topics": [
+        "notifications",
+        "apps"
+      ],
+      "description_html": "<p>My app <a href=\"https://apps.apple.com/gb/app/personal-best-workouts/id1510256676\">Personal Best</a> uses local (on device) notifications for most things. In addition to that it supports push notifications, like for sales or when new features become available. I typically only use this once or twice per year but it’s nice to have in my back pocket for when I need it.</p> <p>For this I was using <a href=\"https://onesignal.com\">OneSignal</a> which is <em>fine</em> but felt like overkill for my use case. Also I really didn’t like having to add their SDK to my project. It’s over 23,000 lines of code, requires its own notificatio…</p>"
+    }
+  ]
+}

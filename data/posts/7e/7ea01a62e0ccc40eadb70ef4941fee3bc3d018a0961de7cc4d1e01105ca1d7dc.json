@@ -1,0 +1,39 @@
+{
+  "url": "https://deployer.org/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://deployer.org/blog/elephpantdb",
+      "title": "ElephpantDB: A Database in One PHP File",
+      "description": "Today I’m releasing ElephpantDB , a small SQL database written entirely in PHP and shipped as a single file. Why? Because sometimes you look at a normal application stack and think: “This has far too few opportunities for surprise.” ElephpantDB supports the familiar essentials: CREATE TABLE , INSERT , SELECT , UPDATE , DELETE , indexes, prepared parameters, ordering, limits, and even VACUUM . In other words, it contains enough SQL to store your users, retrieve your users, accidentally update all",
+      "date": "2026-08-30",
+      "topics": [
+        "databases"
+      ],
+      "description_html": "<p>Today I’m releasing <strong>ElephpantDB</strong>, a small SQL database written entirely in PHP and shipped as a single file.</p> <p>Why? Because sometimes you look at a normal application stack and think: “This has far too few opportunities for surprise.”</p> <p>ElephpantDB supports the familiar essentials: <code>CREATE TABLE</code>, <code>INSERT</code>, <code>SELECT</code>, <code>UPDATE</code>, <code>DELETE</code>, indexes, prepared parameters, ordering, limits, and even <code>VACUUM</code>. In other words, it contains enough SQL to store your users, retrieve your users, accidentally update all your u…</p>"
+    },
+    {
+      "link": "https://deployer.org/blog/writable-modes",
+      "title": "chown, chgrp, chmod, ACL: the writable_mode tour",
+      "description": "Every PHP app has a handful of directories the web server has to write to. Cache, sessions, log files, image uploads, compiled views. Deployer logs in as one user ( deploy ) and unpacks code into a release directory owned by that user. PHP-FPM runs as a different user ( www-data , nginx , apache , depending on the distro) and needs write access to a subset of that release. How you bridge those two users is writable_mode . Deployer ships six options. This post walks through what each one does, th",
+      "date": "2026-05-18",
+      "topics": [
+        "permissions",
+        "php",
+        "ownership"
+      ],
+      "description_html": "<p>Every PHP app has a handful of directories the web server has to write to. Cache, sessions, log files, image uploads, compiled views. Deployer logs in as one user (<code>deploy</code>) and unpacks code into a release directory owned by that user. PHP-FPM runs as a different user (<code>www-data</code>, <code>nginx</code>, <code>apache</code>, depending on the distro) and needs write access to a subset of that release. How you bridge those two users is <code>writable_mode</code>. Deployer ships six options. This post walks through what each one does, the sysca…</p>"
+    },
+    {
+      "link": "https://deployer.org/blog/atomic-symlinks",
+      "title": "The atomic symlink swap",
+      "description": "If you have ever wondered why a Deployer release is \"atomic\", the answer is one syscall: rename(2) . The whole zero-downtime story is built on the fact that, on a single filesystem, swapping a symlink with mv -T is indivisible from the kernel's point of view. Either every request sees the old release, or every request sees the new one. Never half of each. This post explains exactly how that works, and what Deployer does on the systems where it does not. The directory layout Every Deployer-manage",
+      "date": "2026-05-03",
+      "topics": [
+        "deployment",
+        "filesystems",
+        "software-releases"
+      ],
+      "description_html": "<p>If you have ever wondered why a Deployer release is \"atomic\", the answer is one syscall: <code>rename(2)</code>. The whole zero-downtime story is built on the fact that, on a single filesystem, swapping a symlink with <code>mv -T</code> is indivisible from the kernel's point of view. Either every request sees the old release, or every request sees the new one. Never half of each. This post explains exactly how that works, and what Deployer does on the systems where it does not.</p> <h2>The directory layout<a href=\"https://deployer.org/blog/atomic-symlinks#the-directory-layout\">​</a></h2> <p>Every Deployer-manage…</p>"
+    }
+  ]
+}

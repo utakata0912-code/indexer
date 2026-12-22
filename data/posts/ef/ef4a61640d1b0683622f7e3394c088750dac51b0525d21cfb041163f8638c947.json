@@ -1,0 +1,37 @@
+{
+  "url": "https://fgiesen.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://fgiesen.wordpress.com/2026/08/25/memory-ordering-in-cpus/",
+      "title": "Memory ordering in CPUs",
+      "description": "I frequently see statements about differences between strongly ordered architectures (like x86 or SPARC) and weakly ordered architectures (like ARM or RISC-V), with the confident assertion that weakly ordered machines are inherently much more scalable than strongly ordered ones. The key misconception is the implicit assumption that CPUs of all stripes actually obey their memory model for every memory access. They, emphatically, do not. They promise to behave as if they did. There’s a world of di",
+      "date": "2026-08-25",
+      "topics": [
+        "computer-memory",
+        "cpus",
+        "concurrency"
+      ]
+    },
+    {
+      "link": "https://fgiesen.wordpress.com/2026/08/03/ryg_rans-is-not-a-library/",
+      "title": "ryg_rans is not a library",
+      "description": "I wrote ryg_rans in 2014. I still regularly get questions and patch submissions from people who want to use it as a library. That is not what it’s for! ryg_rans is not a library, never was. It’s a toy implementation of an algorithm whose core fits in something like 20 lines of code. It’s the equivalent of the wooden board you sometimes see in hardware stores where they have 30 different types and sizes of fasteners screwed, bolted or nailed in. The idea is not that you should use this in your bu",
+      "date": "2026-08-03",
+      "topics": [
+        "software-libraries",
+        "software"
+      ]
+    },
+    {
+      "link": "https://fgiesen.wordpress.com/2026/06/21/pivco-huffman-merge-operations/",
+      "title": "PivCo-Huffman “merge” operations",
+      "description": "There’s a new paper out called “PivCo-Huffman” (HTML version with annotations here ) and it’s very interesting. Normal Huffman decoding (and, to a lesser extent, encoding) is inherently quite serial. We can get explicit parallelism by using multiple streams , which scales just fine to moderate numbers of streams – something like 4-8 is usually not an issue. Not very suitable for vectorization or wide vector machines like GPUs, though: every extra stream adds signaling overhead in the bitstream,",
+      "date": "2026-06-21",
+      "topics": [
+        "encoding-decoding",
+        "parallel-computing",
+        "llm-inference"
+      ]
+    }
+  ]
+}

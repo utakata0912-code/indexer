@@ -1,0 +1,35 @@
+{
+  "url": "https://victoronsoftware.com/index.xml",
+  "posts": [
+    {
+      "link": "https://victoronsoftware.com/posts/ai-coding-agent-reverse-shell/",
+      "title": "My AI coding agent looks exactly like a reverse shell",
+      "description": "One of my favorite alerts from the open source EDR I’ve been building this year is a high-severity “Suspicious exec chain.” At the top of the chain is my AI coding assistant. It spawned /bin/bash , and seconds later that shell opened an outbound HTTPS connection. That’s my AI coding assistant doing its job. It takes instructions from a server somewhere, runs shell commands on my Mac, and sends the results back. In a reverse shell, code on a compromised machine starts a shell and connects it out",
+      "date": "2026-09-18",
+      "topics": [
+        "ai-agents",
+        "ai-security"
+      ],
+      "description_html": "<img src=\"https://victoronsoftware.com/posts/ai-coding-agent-reverse-shell/ai-coding-agent-reverse-shell-headline.png\" alt=\"Featured image of post My AI coding agent looks exactly like a reverse shell\"><p>One of my favorite alerts from the <a href=\"https://github.com/getvictor/fleet-edr\">open source EDR</a> I’ve been building this year is a high-severity “Suspicious exec chain.” At the top of the chain is my AI coding assistant. It spawned <code>/bin/bash</code>, and seconds later that shell opened an outbound HTTPS connection.</p> <img src=\"https://victoronsoftware.com/posts/ai-coding-agent-reverse-shell/suspicious-exec-chain-alert.png\" alt=\"EDR alert #303, Suspicious exec chain, showing the Claude Code binary spawning /bin/bash, which opened an outbound connection on port 443\"> <p>That’s my AI coding assistant doing its job. It takes instructions from a server somewhere, runs shell commands on my Mac, and sends the results back. In a reverse shell, code on a compromised machine starts a shell and connects it out t…</p>"
+    },
+    {
+      "link": "https://victoronsoftware.com/posts/comprehension-debt/",
+      "title": "Comprehension debt: the hidden cost of AI-generated code",
+      "description": "AI coding agents can ship working code before the team has built the mental model to maintain it. I think of that gap as comprehension debt, and it behaves differently from the technical debt engineers are used to. What it is Comprehension debt is the distance between code that runs and code the team can still reason about. It is not the same as messy code. Messy code announces itself. You open the file, and the pain is obvious. Comprehension debt is sneakier. It can sit inside code that looks c",
+      "date": "2026-05-24",
+      "topics": [
+        "ai-coding",
+        "technical-debt"
+      ],
+      "description_html": "<img src=\"https://victoronsoftware.com/posts/comprehension-debt/comprehension-debt-headline.png\" alt=\"Featured image of post Comprehension debt: the hidden cost of AI-generated code\"><p>AI coding agents can ship working code before the team has built the mental model to maintain it. I think of that gap as comprehension debt, and it behaves differently from the technical debt engineers are used to.</p> <h2><a href=\"https://victoronsoftware.com/posts/comprehension-debt/#what-it-is\"></a>What it is </h2><p>Comprehension debt is the distance between code that runs and code the team can still reason about.</p> <p>It is not the same as messy code. Messy code announces itself. You open the file, and the pain is obvious. Comprehension debt is sneakier. It can sit inside code that looks c…</p>"
+    },
+    {
+      "link": "https://victoronsoftware.com/posts/http-message-signatures/",
+      "title": "Understanding HTTP message signatures: A developer's guide",
+      "description": "What are HTTP message signatures? How HTTP message signatures compare to alternatives Technical details of HTTP message signatures Example implementation Does your API need message-level authentication? If you’ve ever tried to improve security in a real organization, you know how it feels. You come up with what seems like a good idea, but the moment you share it, someone says: That’s too custom. That’s too complicated. That’ll break our infrastructure. We don’t have time for that. It’s frustrati",
+      "date": "2025-12-09",
+      "topics": [],
+      "description_html": "<img src=\"https://victoronsoftware.com/posts/http-message-signatures/http-message-signatures.png\" alt=\"Featured image of post Understanding HTTP message signatures: A developer's guide\"><ul> <li><a href=\"https://victoronsoftware.com/posts/http-message-signatures/#what-are-http-message-signatures\">What are HTTP message signatures?</a></li> <li><a href=\"https://victoronsoftware.com/posts/http-message-signatures/#how-http-message-signatures-compare-to-alternatives\">How HTTP message signatures compare to alternatives</a></li> <li><a href=\"https://victoronsoftware.com/posts/http-message-signatures/#technical-details-of-http-message-signatures\">Technical details of HTTP message signatures</a></li> <li><a href=\"https://victoronsoftware.com/posts/http-message-signatures/#example-implementation\">Example implementation</a></li> <li><a href=\"https://victoronsoftware.com/posts/http-message-signatures/#does-your-api-need-message-level-authentication\">Does your API need message-level authentication?</a></li> </ul> <p>If you’ve ever tried to improve security in a real organization, you know how it feels. You come up with what seems like a good idea, but the moment you share it, someone says:</p> <blockquote> <p>That’s too custom. That’s too complicated. That’ll break our infrastructure. We don’t have time for that.</p> </blockquote> <p>It’s frustrati…</p>"
+    }
+  ]
+}

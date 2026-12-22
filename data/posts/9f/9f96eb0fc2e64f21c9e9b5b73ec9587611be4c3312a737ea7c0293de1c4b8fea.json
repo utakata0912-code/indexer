@@ -1,0 +1,37 @@
+{
+  "url": "https://snimu.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://snimu.github.io/2026/12/09/chain-of-thought.html",
+      "title": "Chain of Thought increases resolution",
+      "description": "I recently watched this video by 3Blue1Brown about viewing LLMs from the perspective of compression. It made me think of Chain of Thought (CoT) as a way to increase the resolution of the LLM’s probability distribution. This article presents that view. What is Chain of Thought While people love to look at Chain of Thought, and it’s a tool for interpretability, in some sense it has zero impact on the real world. The only things that actually have an impact are tool calls and messages to the user;",
+      "date": "2026-12-08",
+      "topics": [
+        "thinking"
+      ],
+      "description_html": "<p>I recently watched <a href=\"https://www.youtube.com/watch?v=qbsb9DpdZ6s\">this video by 3Blue1Brown</a> about viewing LLMs from the perspective of compression. It made me think of Chain of Thought (CoT) as a way to increase the resolution of the LLM’s probability distribution. This article presents that view.</p> <h2>What is Chain of Thought</h2> <p>While people love to look at Chain of Thought, and it’s a tool for interpretability, in some sense it has zero impact on the real world. The only things that actually have an impact are tool calls and messages to the user;…</p>"
+    },
+    {
+      "link": "https://snimu.github.io/2026/11/01/continual-learning-architecture.html",
+      "title": "Speculation on an Architecture for Continual Learning",
+      "description": "My dream AI is one that: learns continually in its weights online and in real time with arbitrary modalities at the input and output In my opinion, the solution is a combination of Multi-Stream LLMs / Interaction models and ECHO an objective, with a few tweaks, including an Encoder-Decoder design. This blog post will first introduce these existing ideas individually, then present the objective and architecture I have in mind, and finally discuss why each decision was made. Why am I writing this",
+      "date": "2026-10-31",
+      "topics": [
+        "ai",
+        "llms"
+      ],
+      "description_html": "<p>My dream AI is one that:</p> <ul> <li>learns continually in its weights</li> <li>online and in real time</li> <li>with arbitrary modalities at the input and output</li> </ul> <p>In my opinion, the solution is a combination of <a href=\"https://arxiv.org/abs/2605.12460\">Multi-Stream LLMs</a> / <a href=\"https://thinkingmachines.ai/blog/interaction-models/\">Interaction models</a> and <a href=\"https://arxiv.org/abs/2605.24517\">ECHO</a> an objective, with a few tweaks, including an Encoder-Decoder design. This blog post will first introduce these existing ideas individually, then present the objective and architecture I have in mind, and finally discuss why each decision was made.</p> <p>Why am I writing this…</p>"
+    },
+    {
+      "link": "https://snimu.github.io/2026/11/01/continual-learning-online-and-offline.html",
+      "title": "Continual Learning, Online and Offline",
+      "description": "In this blog, I will express two opinions on continual learning: Weight updates during a rollout are very useful Staggered offline refinements are still needed and useful: daily, weekly, etc. This post will make no specific recommendations for how to do either of these. I don’t claim novelty in these opinions or arguments. Why continual learning in weights, during a rollout Why should we do continual learning during a single rollout? Companies are already mining real world traces for failure mod",
+      "date": "2026-10-31",
+      "topics": [
+        "learning",
+        "machine-learning"
+      ],
+      "description_html": "<p>In this blog, I will express two opinions on continual learning:</p> <ol> <li>Weight updates during a rollout are very useful</li> <li>Staggered offline refinements are still needed and useful: daily, weekly, etc.</li> </ol> <p>This post will make no specific recommendations for how to do either of these. I don’t claim novelty in these opinions or arguments.</p> <h2>Why continual learning in weights, during a rollout</h2> <p><strong>Why should we do continual learning during a single rollout?</strong> Companies are already mining real world traces for failure mod…</p>"
+    }
+  ]
+}

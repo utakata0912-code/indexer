@@ -1,0 +1,39 @@
+{
+  "url": "https://dfir.ch/index.xml",
+  "posts": [
+    {
+      "link": "http://localhost:1313/posts/ssh-keyscan/",
+      "title": "ssh-keyscan.exe for Delivering PowerShell Code",
+      "description": "Introduction Recently, I came across a Unit 42 threat note about a ClickFix campaign abusing the Finger protocol. . The attackers used the legitimate Windows finger.exe utility to retrieve commands from a remote server over TCP/79, which were subsequently executed through cmd.exe . That got me thinking about other Windows utilities that can retrieve data from remote systems without relying on the usual HTTP download mechanisms. One candidate was ssh-keyscan.exe , which is included with the OpenS",
+      "date": "2026-11-09",
+      "topics": [
+        "ssh",
+        "powershell"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>Recently, I came across a <a href=\"https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-05-05-Finger-Protocol-LOLBin-C2-ClickFix-Campaign.txt\">Unit 42 threat note about a ClickFix campaign abusing the Finger protocol.</a>. The attackers used the legitimate Windows <code>finger.exe</code> utility to retrieve commands from a remote server over TCP/79, which were subsequently executed through <code>cmd.exe</code>.</p> <p>That got me thinking about other Windows utilities that can retrieve data from remote systems without relying on the usual HTTP download mechanisms. One candidate was <code>ssh-keyscan.exe</code>, which is included with the OpenSSH…</p>"
+    },
+    {
+      "link": "http://localhost:1313/posts/field_note_mha/",
+      "title": "Modern Authentication, Legacy Problems",
+      "description": "Introduction During a recent incident response investigation, we encountered an interesting authentication issue in an on-premises Microsoft Exchange environment. The organization had implemented Hybrid Modern Authentication (HMA), allowing Microsoft Outlook to authenticate against Microsoft Entra ID using OAuth tokens. Multi-factor authentication was enforced through the organization’s Microsoft 365 configuration. However, while investigating the Exchange logs, we found thousands of successfull",
+      "date": "2026-11-01",
+      "topics": [
+        "authentication",
+        "outlook",
+        "microsoft-accounts"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>During a recent incident response investigation, we encountered an interesting authentication issue in an on-premises Microsoft Exchange environment. The organization had implemented <code>Hybrid Modern Authentication</code> (HMA), allowing Microsoft Outlook to authenticate against Microsoft Entra ID using OAuth tokens. Multi-factor authentication was enforced through the organization’s Microsoft 365 configuration. However, while investigating the Exchange logs, we found thousands of successfull…</p>"
+    },
+    {
+      "link": "http://localhost:1313/posts/field_note_attacker_workflow/",
+      "title": "Field Notes: Reconstructing an Attacker’s Workflow",
+      "description": "Introduction During a recent incident, we recovered several PowerShell scripts the attacker had left behind on disk. Instead of reconstructing every action from individual event log entries, file-system artefacts, and EDR telemetry, we could read some parts of the attacker’s workflow directly from their own code. The scripts covered several stages of post-compromise activity: command execution, credential harvesting, Active Directory reconnaissance, remote-access testing, and SMB share discovery",
+      "date": "2026-10-22",
+      "topics": [
+        "security",
+        "powershell"
+      ],
+      "description_html": "<h3>Introduction</h3> <p>During a recent incident, we recovered several PowerShell scripts the attacker had left behind on disk. Instead of reconstructing every action from individual event log entries, file-system artefacts, and EDR telemetry, we could read some parts of the attacker’s workflow directly from their own code. The scripts covered several stages of post-compromise activity: command execution, credential harvesting, Active Directory reconnaissance, remote-access testing, and SMB share discovery…</p>"
+    }
+  ]
+}

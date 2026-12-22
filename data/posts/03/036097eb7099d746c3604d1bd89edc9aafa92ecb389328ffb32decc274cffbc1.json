@@ -1,0 +1,38 @@
+{
+  "url": "https://www.nobugs.org/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.nobugs.org/blog/archives/2026/01/18/laptop-meet-soldering-iron/",
+      "title": "Laptop, meet soldering iron",
+      "description": "My 2019-era Dell laptop died recently, a few days after I’d replaced the battery. More specifically, the laptop was still running fine off the battery but it had lost its ability to charge from the mains. Without any way to recharge the battery, the laptop was useless. The green LED on the charger would just turn off when I plugged it into laptop, and the laptop did not detect a charger. The charger itself was fine – I measured the expected 19.5v when the green LED was on, but 0v after plugging",
+      "date": "2026-01-18",
+      "topics": [
+        "hardware-repair",
+        "laptops"
+      ],
+      "description_html": " <p>My 2019-era Dell laptop died recently, a few days after I’d replaced the battery. More specifically, the laptop was still running fine off the battery but it had lost its ability to charge from the mains. Without any way to recharge the battery, the laptop was useless.</p> <p>The green LED on the charger would just turn off when I plugged it into laptop, and the laptop did not detect a charger. The charger itself was fine – I measured the expected 19.5v when the green LED was on, but 0v after plugging…</p>"
+    },
+    {
+      "link": "https://www.nobugs.org/blog/archives/2023/11/15/transients-vs-sympy/",
+      "title": "Transients vs Sympy",
+      "description": "For variety, I switched from SageMath to Sympy since Sympy is a small more focused package. However, I’m struggling with it’s lack of seeming lack of equational reasoning. When you define an equation via Eq(lhs,rhs), it’s not a “first class” object – ie. you can’t divide it by 2 and expect both sides to be half as big, and you have to manually say “subs(titute) eq.lhs with eq.rhs” each time. Finally, I haven’t found good ways to say “substitute just this one occurrence of foo” – sympy wants to d",
+      "date": "2023-11-15",
+      "topics": [
+        "equations",
+        "python",
+        "differential-equations"
+      ],
+      "description_html": " <p>For variety, I switched from SageMath to Sympy since Sympy is a small more focused package. However, I’m struggling with it’s lack of seeming lack of equational reasoning. When you define an equation via Eq(lhs,rhs), it’s not a “first class” object – ie. you can’t divide it by 2 and expect both sides to be half as big, and you have to manually say “subs(titute) eq.lhs with eq.rhs” each time. Finally, I haven’t found good ways to say “substitute just this one occurrence of foo” – sympy wants to d…</p>"
+    },
+    {
+      "link": "https://www.nobugs.org/blog/archives/2023/11/12/sagemath-vs-common-emitter-amplifier/",
+      "title": "Sagemath vs Common Emitter Amplifier",
+      "description": "Using Sagemath for electronics is nice because it forces you to be explicit about your assumptions and calculations. Ideally, you’d start by telling Sagemath about Maxwell’s laws and build up from there. For DC conditions, like calculating the bias for a common emitter amplifier we can assume no changing magnetic fields, so Faraday’s law of induction simplifies to Kirchhoff’s Voltage Law. We also need Ohm’s Law for the voltage-current relationship in resistors. I supplied the series/parallel res",
+      "date": "2023-11-12",
+      "topics": [
+        "equations"
+      ],
+      "description_html": " <p>Using Sagemath for electronics is nice because it forces you to be explicit about your assumptions and calculations. Ideally, you’d start by telling Sagemath about Maxwell’s laws and build up from there. For DC conditions, like calculating the bias for a common emitter amplifier we can assume no changing magnetic fields, so Faraday’s law of induction simplifies to Kirchhoff’s Voltage Law. We also need Ohm’s Law for the voltage-current relationship in resistors. I supplied the series/parallel res…</p>"
+    }
+  ]
+}

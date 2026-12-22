@@ -1,0 +1,40 @@
+{
+  "url": "https://www.hdlfactory.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.hdlfactory.com/post/2026/12/15/a-board-that-answers-questions/",
+      "title": "A board that answers questions about itself",
+      "description": "FPGA development boards typically arrive with a user guide and several dense schematic diagrams. Determining basic wiring, such as the FPGA pin assignment for PCIe reset, often demands twenty minutes of manual schematic cross-referencing. To eliminate recurring pinout errors on the Alinx AX7A200B board, we built a dedicated repository that makes board pinouts queryable: a structured JSON database, compiled reference documentation, and automated validation tests. Three fragmented documents The ha",
+      "date": "2026-12-15",
+      "topics": [
+        "hardware",
+        "fpgas",
+        "pcb-design"
+      ],
+      "description_html": "<p>FPGA development boards typically arrive with a user guide and several dense schematic diagrams. Determining basic wiring, such as the FPGA pin assignment for PCIe reset, often demands twenty minutes of manual schematic cross-referencing. To eliminate recurring pinout errors on the Alinx AX7A200B board, we built <a href=\"https://github.com/filmil/a200t_board_data\">a dedicated repository</a> that makes board pinouts queryable: a structured JSON database, compiled reference documentation, and automated validation tests.</p> <h2>Three fragmented documents</h2> <p>The ha…</p>"
+    },
+    {
+      "link": "https://www.hdlfactory.com/post/2026/12/08/hdmi-video-in-txhdl/",
+      "title": "HDMI video in TxHDL, through an encoder chip",
+      "description": "The Alinx AX7A200B board transmits HDMI video through an onboard Silicon Image SiI9134 transmitter chip. Because the external transmitter chip handles physical TMDS serialization and encoding, the FPGA provides digital video inputs directly: a pixel clock, 24-bit RGB data, horizontal and vertical sync pulses, and data enable. Initial transmitter setup requires configuration register writes over an I2C bus. We implemented both video subsystems in TxHDL : A video raster generator with an integrate",
+      "date": "2026-12-08",
+      "topics": [
+        "hardware",
+        "videos",
+        "hdr"
+      ],
+      "description_html": "<p>The Alinx AX7A200B board transmits HDMI video through an onboard Silicon Image SiI9134 transmitter chip. Because the external transmitter chip handles physical TMDS serialization and encoding, the FPGA provides digital video inputs directly: a pixel clock, 24-bit RGB data, horizontal and vertical sync pulses, and data enable. Initial transmitter setup requires configuration register writes over an I2C bus.</p> <p>We implemented both video subsystems in <a href=\"https://www.hdlfactory.com/post/2026/09/12/txhdl-a-hardware-description-language-that-is-a-rust-library/\">TxHDL</a>:</p> <ol> <li>A video raster generator with an integrated…</li></ol>"
+    },
+    {
+      "link": "https://www.hdlfactory.com/post/2026/12/01/an-ethernet-mac-in-txhdl/",
+      "title": "An Ethernet MAC in TxHDL",
+      "description": "We implemented a Gigabit Ethernet Media Access Controller (MAC) in TxHDL . The architecture consists of a transmitter unit and a receiver unit of approximately eighty lines each, fronted by a three-register AXI-Lite peripheral. Automated builds simulate all three components against a loopback harness with injected frame corruption, cross-checking lowered Verilog and VHDL netlists. For the Alinx AX7A200B FPGA board, a hardware echo design wraps the MAC subsystems, compiling through Vivado into a",
+      "date": "2026-12-01",
+      "topics": [
+        "ethernet",
+        "mac"
+      ],
+      "description_html": "<p>We implemented a Gigabit Ethernet Media Access Controller (MAC) in <a href=\"https://www.hdlfactory.com/post/2026/09/12/txhdl-a-hardware-description-language-that-is-a-rust-library/\">TxHDL</a>. The architecture consists of a transmitter unit and a receiver unit of approximately eighty lines each, fronted by a three-register AXI-Lite peripheral. Automated builds simulate all three components against a loopback harness with injected frame corruption, cross-checking lowered Verilog and VHDL netlists. For the Alinx AX7A200B FPGA board, a hardware echo design wraps the MAC subsystems, compiling through Vivado into a v…</p>"
+    }
+  ]
+}

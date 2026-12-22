@@ -1,0 +1,40 @@
+{
+  "url": "https://dzlab.github.io/atom",
+  "posts": [
+    {
+      "link": "https://dzlab.github.io/certification/2026/11/15/gcp-generative-ai-leader-prep/",
+      "title": "Google Cloud Generative AI Leader Certification Preparation Guide",
+      "description": "The Google Cloud Generative AI Leader exam is about making sound business decisions with generative AI. It is intended for people across business and technical roles, with or without hands-on experience. The exam tests whether you can recognize useful opportunities, understand Google Cloud’s offerings, and guide responsible adoption. It does not ask you to implement a model or build an application. This guide is a final-review companion to the official exam guide and the Google Cloud certificati",
+      "date": "2026-11-15",
+      "topics": [
+        "ai-business",
+        "google",
+        "cloud"
+      ],
+      "description_html": "<img alt=\"Generative AI Leader Certification\" src=\"https://images.credly.com/size/340x340/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob\"> <p>The Google Cloud Generative AI Leader exam is about making sound business decisions with generative AI. It is intended for people across business and technical roles, with or without hands-on experience. The exam tests whether you can recognize useful opportunities, understand Google Cloud’s offerings, and guide responsible adoption. It does not ask you to implement a model or build an application.</p> <p>This guide is a final-review companion to the <a href=\"https://services.google.com/fh/files/misc/generative_ai_leader_exam_guide_english.pdf\">official exam guide</a> and the <a href=\"https://cloud.google.com/learn/certification/generative-ai-leader\">Google Cloud certificati…</a></p>"
+    },
+    {
+      "link": "https://dzlab.github.io/genai/2026/10/03/jev-plays-chess/",
+      "title": "Jev Plays Chess: Building a Decision Harness Around a Model",
+      "description": "Jev is TypeSafe AI’s first public System One model . It is built to answer typed questions with structured decisions. That makes it a natural fit for a game: ask it to choose among legal moves, then let ordinary code apply the answer. In this article we explore Jev Chess a small TypeScript web app that uses Jev plays chess. An experiment exploring how to put a constrained decision model in a loop. The project leverages chess.js for chess rules and legal moves, react-chessboard for rendering, a s",
+      "date": "2026-10-03",
+      "topics": [
+        "chess",
+        "jev",
+        "llms"
+      ],
+      "description_html": "<p><a href=\"https://typesafe.ai/blog/introducing-system-one-models-and-jev\">Jev</a> is TypeSafe AI’s first public <a href=\"https://typesafe.ai/blog/introducing-system-one-models-and-jev\">System One model</a>. It is built to answer typed questions with structured decisions. That makes it a natural fit for a game: ask it to choose among legal moves, then let ordinary code apply the answer.</p> <p>In this article we explore <a href=\"https://github.com/dzlab/snippets/tree/master/jev-chess\">Jev Chess</a> a small TypeScript web app that uses Jev plays chess. An experiment exploring how to put a constrained decision model in a loop.</p> <p>The project leverages <a href=\"https://github.com/jhlywa/chess.js/\">chess.js</a> for chess rules and legal moves, <a href=\"https://github.com/Clariity/react-chessboard\">react-chessboard</a> for rendering, a se…</p>"
+    },
+    {
+      "link": "https://dzlab.github.io/genai/2026/08/20/build-train-llm-jax/",
+      "title": "Build and Train a MiniGPT with JAX",
+      "description": "In this article, we will build a workflow for training a language-model using JAX ecosystem. Specifically, we will build a compact GPT-style language model with JAX and Flax NNX, train it on a small text dataset called TinyStories, use Orbax for checkpointing, and run text generation from the restored model. flowchart LR A[TinyStories text] --> B[GPT-2 tokenizer] B --> C[Fixed-length token batches] C --> D[MiniGPT decoder] D --> E[Optax loss and optimizer] E --> F[NNX JIT training step] F --> G[",
+      "date": "2026-08-20",
+      "topics": [
+        "llms",
+        "programming-languages"
+      ],
+      "description_html": "<p>In this article, we will build a workflow for training a language-model using JAX ecosystem. Specifically, we will build a compact GPT-style language model with JAX and Flax NNX, train it on a small text dataset called TinyStories, use Orbax for checkpointing, and run text generation from the restored model.</p> <pre><code>flowchart LR\n    A[TinyStories text] --&gt; B[GPT-2 tokenizer]\n    B --&gt; C[Fixed-length token batches]\n    C --&gt; D[MiniGPT decoder]\n    D --&gt; E[Optax loss and optimizer]\n    E --&gt; F[NNX JIT training step]\n    F --&gt; G[…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://lucasgerads.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://lucasgerads.com/blog/lecroy-mcp-spice-demo/",
+      "title": "SPICE simulation → oscilloscope → verification with Claude Code",
+      "description": "I have been experimenting with using Claude Code for hardware development over the past few weeks. I looked at some projects that use Claude similarly to how one would in software development: Write a prompt in natural language, let Claude create a circuit. I found it somewhat tricky to express what I want to build in plain English. It worked fine for trivial circuits but became difficult for more complex designs. I also realized that Claude Code really shines when it can get immediate feedback.",
+      "date": "2026-04-17",
+      "topics": [
+        "ai-coding",
+        "claude-code",
+        "claude"
+      ],
+      "description_html": "<p>I have been experimenting with using Claude Code for hardware development over the past few weeks. I looked at some projects that use Claude similarly to how one would in software development: Write a prompt in natural language, let Claude create a circuit. I found it somewhat tricky to express what I want to build in plain English. It worked fine for trivial circuits but became difficult for more complex designs. I also realized that Claude Code really shines when it can get immediate feedback.</p>…"
+    },
+    {
+      "link": "https://lucasgerads.com/blog/lecroy-mcp-tutorial/",
+      "title": "LeCroy MCP — Installation & Setup",
+      "description": "A step-by-step walkthrough of how to install and configure lecroy-mcp to control your LeCroy oscilloscope with Claude Code. Prerequisites: Claude Code — Anthropic's AI coding assistant uv — a Python package manager lecroy-mcp",
+      "date": "2026-04-08",
+      "topics": [
+        "mcp",
+        "ai-coding"
+      ],
+      "description_html": " <p>A step-by-step walkthrough of how to install and configure <a href=\"https://github.com/lucasgerads/lecroy-mcp\">lecroy-mcp</a> to control your LeCroy oscilloscope with Claude Code.</p> <p><strong>Prerequisites:</strong></p> <ul> <li><a href=\"https://claude.ai/code\">Claude Code</a> — Anthropic's AI coding assistant</li> <li><a href=\"https://docs.astral.sh/uv/\">uv</a> — a Python package manager</li> <li><a href=\"https://pypi.org/project/lecroy-mcp/\">lecroy-mcp</a></li> </ul> "
+    },
+    {
+      "link": "https://lucasgerads.com/blog/pymcuprog-mcp/",
+      "title": "Pymcuprog-MCP",
+      "description": "I created an MCP 1 server that lets Claude Code program Microchip AVR microcontrollers. It wraps thinly around pymcuprog 2 — the heavy lifting is entirely done by that project, this just exposes it over MCP. It supports USB HID debuggers (nEDBG, PICkit 4, Atmel-ICE, MPLAB Snap) as well as cheap serial UART UPDI adapters. The typical workflow is as simple as asking Claude to build and flash your project — it will run make , program the chip, and verify the result. To try it yourself: claude mcp a",
+      "date": "2026-04-07",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<p><img src=\"https://lucasgerads.com/images/pymcuprog-mcp/demo.gif\" alt=\"Claude Code programming a Microchip AVR microcontroller via pymcuprog-mcp\"></p> <p>I created an MCP<a href=\"https://lucasgerads.com/blog/pymcuprog-mcp/#1\">1</a> server that lets Claude Code program Microchip AVR microcontrollers. It wraps thinly around <a href=\"https://github.com/microchip-pic-avr-tools/pymcuprog\">pymcuprog</a><a href=\"https://lucasgerads.com/blog/pymcuprog-mcp/#2\">2</a> — the heavy lifting is entirely done by that project, this just exposes it over MCP.</p> <p>It supports USB HID debuggers (nEDBG, PICkit 4, Atmel-ICE, MPLAB Snap) as well as cheap serial UART UPDI adapters. The typical workflow is as simple as asking Claude to build and flash your project — it will run <code>make</code>, program the chip, and verify the result.</p> <p>To try it yourself:</p> <pre><code>claude mcp add…</code></pre>"
+    }
+  ]
+}

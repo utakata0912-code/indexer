@@ -1,0 +1,33 @@
+{
+  "url": "https://www.embeeresearch.io/rss/",
+  "posts": [
+    {
+      "link": "https://www.embeeresearch.io/notes-on-finding-threat-infrastructure-with-local-models/",
+      "title": "Notes on Finding Threat Infrastructure with Local Models",
+      "description": "Informal documentation of prompts and setups that have been successful in finding malicious infrastructure. The majority of the prompts are going through a modified opencode, GLM5.3 and MCP's built on the API's of Validin/URLScan. Setup Model - GLM5.3-flash on 2x DGX Sparks ( Link ) Harness - OpenCode (Modified to remove bash/computer use). MCP - Validin and URLScan. Operating separately. Skills - Basic skills in the background to help guide the LLM. Test 1 - Validin + Phishing Page From an indi",
+      "date": "2026-11-15",
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "link": "https://www.embeeresearch.io/practical-examples-of-url-hunting-queries-part-1/",
+      "title": "Practical Examples of URL Hunting Queries - Part 1",
+      "description": "Random and interesting URLScan queries. Use these as an educational resource, or as starting points for investigations and experimentation. Lumma Stealer domain, alphabetical characters any top level domain (TLD) file url ends in /api Hosted on CloudFlare Link To Search page.url:/https?:\\/\\/[a-z]+\\.[a-z]+\\/api/ AND page.server:cloudflare Stealc ip address 16 character .php file, containing letters and numbers Link To Search page.url:/https?:\\/\\/[0-9\\.]+\\/[a-z0-9]{16}\\.php/ MassLogger/VIPKeylogge",
+      "date": "2024-10-16",
+      "topics": [
+        "urls"
+      ]
+    },
+    {
+      "link": "https://www.embeeresearch.io/advanced-cyberchef-techniques-defeating-nanocore-obfuscation-with-math-and-flow-control/",
+      "title": "Advanced Cyberchef Techniques - Defeating Nanocore Obfuscation With Math and Flow Control",
+      "description": "Introduction Cyberchef is an incredible tool with powerful features that are rarely documented and can significantly aid an analyst in their efforts to deobfuscate malware. Today we will be investigating such features and how they apply to defeating the obfuscation of a recent .vbs loader for Nanocore malware. Our Analysis and Deobfuscation Will Cover... ASCII Charcodes and Character Conversions Alternating Decimal and Hex Values Alternating Mathematical Operations (Addition/Division) Flow Contr",
+      "date": "2024-09-03",
+      "topics": [
+        "malware",
+        "binaries"
+      ]
+    }
+  ]
+}

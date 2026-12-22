@@ -1,0 +1,37 @@
+{
+  "url": "https://www.tunbury.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.tunbury.org/2026/12/14/week-50/",
+      "title": "Notes from week 50",
+      "description": "This week, the Macs moved to Cambridge, and day10 ’s base images now refresh daily rather than weekly. The other day10 work was mostly finishing the base-package comparison, and doris turned out to need a newer kernel than Ubuntu 26.04 includes. On the fun side, Doom now runs on a RISC-V core written in Hardcaml, which has its own post . The Macs move to Cambridge The four Mac minis have been in a temporary location since moving out of their old data centre. They now have new DNS names under cae",
+      "date": "2026-12-14",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>This week, the Macs moved to Cambridge, and <code>day10</code>’s base images now refresh daily rather than weekly. The other <code>day10</code> work was mostly finishing the base-package comparison, and doris turned out to need a newer kernel than Ubuntu 26.04 includes. On the fun side, Doom now runs on a RISC-V core written in Hardcaml, which has <a href=\"https://www.tunbury.org/2026/12/10/hardcaml-rv32im/\">its own post</a>.</p> <h1>The Macs move to Cambridge</h1> <p>The four Mac minis have been in a temporary location since moving out of their old data centre. They now have new DNS names under caelu…</p>"
+    },
+    {
+      "link": "https://www.tunbury.org/2026/12/10/hardcaml-rv32im/",
+      "title": "Doom on an RV32IM core in Hardcaml",
+      "description": "After ZINC , the Nexys A7 was still on my desk, so I tried something frivolous. The ZINC core runs at 50 MHz, roughly a 486-class clock, and Doom was playable on a 486. Could a RISC-V core written in Hardcaml run Doom? Doom on FPGA soft cores is well-trodden ground, so the interest was in doing it in Hardcaml and reusing what ZINC had built: the caches, the DDR2 controller and bridge, and the UART loader. id released Doom’s source under the GPL, and ozkl/doomgeneric is a portable fork that only",
+      "date": "2026-12-10",
+      "topics": [
+        "risc-v",
+        "fpgas"
+      ],
+      "description_html": "<p>After <a href=\"https://www.tunbury.org/2026/12/02/zinc-fpga/\">ZINC</a>, the Nexys A7 was still on my desk, so I tried something frivolous. The ZINC core runs at 50 MHz, roughly a 486-class clock, and Doom was playable on a 486. Could a RISC-V core written in Hardcaml run Doom?</p> <p>Doom on FPGA soft cores is well-trodden ground, so the interest was in doing it in Hardcaml and reusing what ZINC had built: the caches, the DDR2 controller and bridge, and the UART loader. id released Doom’s source under the GPL, and <a href=\"https://github.com/ozkl/doomgeneric\">ozkl/doomgeneric</a> is a portable fork that only n…</p>"
+    },
+    {
+      "link": "https://www.tunbury.org/2026/12/07/week-49/",
+      "title": "Notes from week 49",
+      "description": "Most of this week was day10 again, checking results that differed from OBuilder’s for reasons unrelated to the package. The ocaml.org crawler fix was merged and deployed, OCaml 4.14.5 reached the macOS playbooks, and the 32-bit OCaml nightly failed because upstream tests failed. day10 Stale base images On owebview.0.2.0 , there were a wide variety of errors: 72 day10 jobs failed against OBuilder’s 27. Some were genuine problems with the package, such as Sys.mkdir needing OCaml 4.12, conf-gtk3-we",
+      "date": "2026-12-07",
+      "topics": [
+        "ocaml",
+        "bugs"
+      ],
+      "description_html": "<p>Most of this week was <code>day10</code> again, checking results that differed from OBuilder’s for reasons unrelated to the package. The ocaml.org crawler fix was merged and deployed, OCaml 4.14.5 reached the macOS playbooks, and the 32-bit OCaml nightly failed because upstream tests failed.</p> <h1><code>day10</code></h1> <h2>Stale base images</h2> <p>On <a href=\"https://github.com/ocaml/opam-repository/pull/31362\">owebview.0.2.0</a>, there were a wide variety of errors: 72 <code>day10</code> jobs failed against OBuilder’s 27. Some were genuine problems with the package, such as <code>Sys.mkdir</code> needing OCaml 4.12, <code>conf-gtk3-web…</code></p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://bythyag.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://bythyag.bearblog.dev/removing-the-balancers-part-2-fixed-routing-smart-groups-and-why-the-optimiser-decides/",
+      "title": "removing the balancers part 2 - fixed routing, smart groups and why the optimiser decides",
+      "description": "abstract in part 1 [18] we started a small moe nanogpt from a router built out of the data (k-means on hidden states) and trained it with no load balancer. in this part we go one level lower - we build the router straight from character counts in the text, before any training. this \"count routing\" needs no warm-up, no balancer and never has a dead expert. under adamw it beats every k-means start (1.834 vs 1.880, 3 seeds) but loses to plain random hash routing (1.818). under muon the order flips:",
+      "date": "2026-12-10",
+      "topics": [
+        "mixture-of-experts"
+      ],
+      "description_html": "<h2>abstract</h2><p>in <a href=\"https://bythyag.bearblog.dev/removing-the-balancers-training-nanogpt-2-in-moe/\">part 1</a> [18] we started a small moe nanogpt from a router built out of the data (k-means on hidden states) and trained it with no load balancer. in this part we go one level lower - we build the router straight from character counts in the text, before any training. this \"count routing\" needs no warm-up, no balancer and never has a dead expert. under adamw it beats every k-means start (1.834 vs 1.880, 3 seeds) but loses to plain random hash routing (1.818). under muon the order flips:…</p>"
+    },
+    {
+      "link": "https://bythyag.bearblog.dev/removing-the-balancers-training-nanogpt-2-in-moe/",
+      "title": "removing the balancers - training nanogpt-2 in moe",
+      "description": "Abstract Every mixture-of-experts (MoE) model ships with a load balancer. The idea of load balancer is to prevent dead experts - a condition where a few experts take most of the tokens and the rest go idle. In this blogpost we ask whether the balancer is really needed if the router simply starts in the right place? Here we tried to upcycle nanoGPT's small GPT-2 style model on character-level Tiny Shakespeare into an 8-expert MoE and start its router from the structure of the model's own hidden s",
+      "date": "2026-10-24",
+      "topics": [
+        "mixture-of-experts",
+        "llms",
+        "open-source-ai"
+      ],
+      "description_html": "<h2>Abstract</h2><p>Every mixture-of-experts (MoE) model ships with a load balancer. The idea of load balancer is to prevent dead experts - a condition where a few experts take most of the tokens and the rest go idle. In this blogpost we ask whether the balancer is really needed if the router simply starts in the right place?</p> <p>Here we tried to upcycle nanoGPT's small GPT-2 style model on character-level Tiny Shakespeare into an 8-expert MoE and start its router from the structure of the model's own hidden st…</p>"
+    },
+    {
+      "link": "https://bythyag.bearblog.dev/can-llm-agents-bluff-their-way-to-a-win-at-poker/",
+      "title": "Can LLM Agents bluff their way to a win at poker?",
+      "description": "Abstract We made Claude Haiku, Sonnet and Opus play No-Limit Texas Hold'em against each other for play money and tracked every bluff. The short answer is yes, they bluff, and most of their bluffs take the pot. However, the bluffs mostly work because every player at the table folds too often, not because the models read each other well. Once card luck is removed with duplicate dealing, no Claude model is clearly better than another. The most interesting result is about disposition rather than ski",
+      "date": "2026-10-16",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<h2>Abstract</h2><p>We made Claude Haiku, Sonnet and Opus play No-Limit Texas Hold'em against each other for play money and tracked every bluff. The short answer is yes, they bluff, and most of their bluffs take the pot. However, the bluffs mostly work because every player at the table folds too often, not because the models read each other well. Once card luck is removed with duplicate dealing, no Claude model is clearly better than another. The most interesting result is about disposition rather than skil…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://alt-romes.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "http://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+      "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
+      "description": "Once in a while I feel like doing something silly. So… here’s a solution to the first and easiest Advent of Code challenge using O ( n 2 ) O(n^2) threads and asynchronous exceptions, uninterruptible masking, and even IO-fixpoints. Beware! The Haskell in this post is not for the faint of heart. 1 The obvious solution To get the problem statement out of the way, here’s my one-liner solution: import Data.List main = print . product . map ( read . head ) . take 3 . reverse . sortOn length . group .",
+      "date": "2026-12-03",
+      "topics": [
+        "multi-threading"
+      ],
+      "description_html": "<p>Once in a while I feel like doing something silly.</p> <p>So… here’s a solution to the first and easiest Advent of Code challenge using threads and asynchronous exceptions, uninterruptible masking, and even IO-fixpoints.</p> <p>Beware! The Haskell in this post is not for the faint of heart.</p> <h1>1 The obvious solution</h1> <p>To get the problem statement out of the way, here’s my one-liner solution:</p> <pre><code><a href=\"http://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html#cb1-1\"></a>import Data.List\n<a href=\"http://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html#cb1-2\"></a>main = print . product . map (read . head) . take 3 . reverse\n<a href=\"http://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html#cb1-3\"></a>             . sortOn length . group . sort . lines =&lt;&lt; re…</code></pre>"
+    },
+    {
+      "link": "http://alt-romes.github.io/posts/2026-04-01-running-out-of-disk-space-on-launch.html",
+      "title": "Running out of Disk Space in Production",
+      "description": "Last night I put up a simple server which allowed customers to download the digital Kanjideck files. This server is hosted on a small Hetzner machine running NixOS, at 4GB of RAM and 40GB of disk space. One of these downloadable files weights 2.2GB. The matter at hand boils down to a simple Haskell program which serves static files (with some extra steps regarding authorization) plus an nginx reverse proxy which proxies requests to a certain “virtual host” to the Haskell program. Fig 1. Simplifi",
+      "date": "2026-04-01",
+      "topics": [
+        "disk-space",
+        "file-sizes",
+        "servers"
+      ],
+      "description_html": "<p>Last night I put up a simple server which allowed customers to download the digital Kanjideck files. This server is hosted on a small Hetzner machine running NixOS, at 4GB of RAM and 40GB of disk space. One of these downloadable files weights 2.2GB.</p> <p>The matter at hand boils down to a simple Haskell program which serves static files (with some extra steps regarding authorization) plus an nginx reverse proxy which proxies requests to a certain “virtual host” to the Haskell program.</p> <img src=\"http://alt-romes.github.io/images/running-out-of-disk-space-on-launch/architecture.svg\" alt=\"Fig 1. Simplified server architecture\"> Fig 1. Simplifi…"
+    },
+    {
+      "link": "http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html",
+      "title": "How I turned my Anki side project into a Kickstarter: A Walkthrough",
+      "description": "Contents 1 The initial idea (August 2024) 1.1 What if ? 2 Manufacturing physical cards (September 2024) 3 Starting a Company in the U.S. (October 2024) 3.1 Accounting and Taxes 4 Spreadsheets and Pricing (November 2024) 5 Digital Infrastructure (December 2024) 6 Marketing and Ads (January 2025) 7 Burn-out (March 2025) 8 Reaching out for help (October 2025) 9 Launching on Kickstarter (January 2026) 9.1 Murphy’s Law 10 Conclusion I think this is my first non-Haskell related post on this blog! This",
+      "date": "2026-01-30",
+      "topics": [
+        "crowdfunding"
+      ],
+      "description_html": "Contents <ul> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#the-initial-idea-august-2024\">1 The initial idea (August 2024)</a> <ul> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#what-if\">1.1 What if ?</a></li> </ul></li> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#manufacturing-physical-cards-september-2024\">2 Manufacturing physical cards (September 2024)</a></li> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#starting-a-company-in-the-u.s.-october-2024\">3 Starting a Company in the U.S. (October 2024)</a> <ul> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#accounting-and-taxes\">3.1 Accounting and Taxes</a></li> </ul></li> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#spreadsheets-and-pricing-november-2024\">4 Spreadsheets and Pricing (November 2024)</a></li> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#digital-infrastructure-december-2024\">5 Digital Infrastructure (December 2024)</a></li> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#marketing-and-ads-january-2025\">6 Marketing and Ads (January 2025)</a></li> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#burn-out-march-2025\">7 Burn-out (March 2025)</a></li> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#reaching-out-for-help-october-2025\">8 Reaching out for help (October 2025)</a></li> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#launching-on-kickstarter-january-2026\">9 Launching on Kickstarter (January 2026)</a> <ul> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#murphys-law\">9.1 Murphy’s Law</a></li> </ul></li> <li><a href=\"http://alt-romes.github.io/posts/2026-01-30-from-side-project-to-kickstarter-a-walkthrough.html#conclusion\">10 Conclusion</a></li> </ul> <p>I think this is my first non-Haskell related post on this blog! This…</p>"
+    }
+  ]
+}

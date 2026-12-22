@@ -1,0 +1,38 @@
+{
+  "url": "https://www.noneuclidianspace.com/feed/index.xml",
+  "posts": [
+    {
+      "link": "http://www.noneuclidianspace.com/posts/introducing-draftflow/",
+      "title": "Building Draftflow: On-device writing assistant that runs a language model on CPU in your browser",
+      "description": "1. Introduction How small can a language model be and yet still be useful? This article explores Draftflow, a proof-of-concept I built as part of exploring this question. Try it (desktop only) → Large Language Models (LLMs) demonstrate remarkable results across benchmarks, scientific tasks and business scenarios. Operating a frontier LLM in production involves specialized expertise, significant infrastructure investment, and operational costs. This leads organizations to rely on third-party APIs",
+      "date": "2026-12-09",
+      "topics": [
+        "llms",
+        "writing",
+        "workflows"
+      ],
+      "description_html": "<h2><img src=\"http://www.noneuclidianspace.com/assets/draftflow.jpg\" alt=\"Draftflow\"></h2> <h2>1. Introduction</h2> <p>How small can a language model be and yet still be useful? This article explores Draftflow, a proof-of-concept I built as part of exploring this question.</p> <p><a href=\"https://www.noneuclidianspace.com/demos/draftflow\">Try it (desktop only) →</a></p> <p>Large Language Models (LLMs) demonstrate remarkable results across benchmarks, scientific tasks and business scenarios. Operating a frontier LLM in production involves specialized expertise, significant infrastructure investment, and operational costs. This leads organizations to rely on third-party APIs…</p>"
+    },
+    {
+      "link": "http://www.noneuclidianspace.com/posts/announcing-playmore/",
+      "title": "Playmore: Executable Transcript of Andrej Karpathy’s “Neural Networks: Zero to Hero” Series",
+      "description": "Today I’m releasing part I of Playmore: Executable Transcript of Andrej Karpathy’s “Neural Networks: Zero to Hero” Series . It’s a Jupyter -based, hands-on, code-along lecture companion, complete with timecodes. Part I covers building micrograd , a minimal neural net training library. Along the way you develop an intuition of how neural networks learn and work. It shows how the code in Andrej’s lecture evolves, one idea at a time, following the linear order of the video. There’s deliberately alm",
+      "date": "2025-07-28",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<p>Today I’m releasing part I of <a href=\"https://github.com/non-euclidian/playmore\">Playmore: Executable Transcript of Andrej Karpathy’s <em>“Neural Networks: Zero to Hero”</em> Series</a>. It’s a <code>Jupyter</code>-based, hands-on, code-along lecture companion, complete with timecodes.</p> <p>Part I covers building <strong><code>micrograd</code></strong>, a minimal neural net training library. Along the way you develop an intuition of how neural networks learn and work. It shows <em>how</em> the code in <a href=\"https://www.youtube.com/watch?v=VMj-3S1tku0\">Andrej’s lecture</a> evolves, one idea at a time, following the linear order of the video. There’s deliberately almost…</p>"
+    },
+    {
+      "link": "http://www.noneuclidianspace.com/posts/run-jupyter-on-hpc-cluster/",
+      "title": "Run Jupyter on an HPC cluster",
+      "description": "Introduction So you’ve got access to an HPC cluster with GPUs for your machine learning work - lucky you! But how do you actually use it for running Jupyter notebooks? On a high level, a typical HPC workflow goes like this: You open your laptop and ssh into a login node (let’s call it ui-1 ). You then submit your compute task into the scheduler queue and it’s run on some worker node worker-1 To fit Jupyter into this workflow, launch JupyterLab as an interactive job. Then set up SSH port forwardi",
+      "date": "2025-04-21",
+      "topics": [
+        "python",
+        "compute-clusters"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>So you’ve got access to an HPC cluster with GPUs for your machine learning work - lucky you! But how do you actually use it for running <code>Jupyter</code> notebooks?</p> <p>On a high level, a typical HPC workflow goes like this: You open your laptop and <code>ssh</code> into a login node (let’s call it <code>ui-1</code>). You then submit your compute task into the scheduler queue and it’s run on some worker node <code>worker-1</code></p> <p>To fit <code>Jupyter</code> into this workflow, launch <code>JupyterLab</code> as an interactive job. Then set up <a href=\"https://superuser.com/a/667067\">SSH port forwardin…</a></p>"
+    }
+  ]
+}

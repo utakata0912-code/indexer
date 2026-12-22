@@ -1,0 +1,32 @@
+{
+  "url": "https://plyx.iz.rs/rss.xml",
+  "posts": [
+    {
+      "link": "https://plyx.iz.rs/blog/conquering-ime/",
+      "title": "Conquering IME, Community Projects, and the Road to Ply 2.0",
+      "description": "It has been over 4 months since the Ply 1.1 release in April. Life got busy in good ways: I went on my senior trip to Berlin, found a boyfriend, moved in with him, started my first job, finished Flowquill , and went to university orientation camp. Between all that, Ply saw some heavy engineering work. 🔗 Rewriting input methods Back in April, someone opened an issue showing that typing Chinese characters ended up reversed on Windows. If you only type in English, input seems straightforward: hit a",
+      "date": "2026-08-23",
+      "topics": [
+        "unicode"
+      ]
+    },
+    {
+      "link": "https://plyx.iz.rs/blog/ply-1-1/",
+      "title": "Ply 1.1: Building Polished UIs in Rust",
+      "description": "When I released Ply 1.0, a months ago, the response was incredible. The project already hit 250 stars on GitHub. But we have been continuing to improve Ply. 🔗 The async nightmare Applications need to do background work. If you do this on the main thread, your game stutters and your app freezes. If you do it in the background in Rust, you usually end up drowning in mpsc channels and wrapping everything in Arc<Mutex<T>> . Getting the result back to the UI thread is a chore. Ply 1.1 fixes this with",
+      "date": "2026-04-05",
+      "topics": [
+        "rust"
+      ]
+    },
+    {
+      "link": "https://plyx.iz.rs/blog/introducing-ply/",
+      "title": "Building apps in Rust shouldn't be this hard, so I made Ply.",
+      "description": "I wanted to build a game in Rust. A multiplayer board game with a server, a client, and a common crate that holds all the shared game logic. Clean architecture. One language. Full control. That's when I ran into a wall. 🔗 Everything I tried fell short Bevy crams you into an ECS that turns simple things into thousands of lines of virtual database queries. Its UI system is macro-and-node-based with impl Bundle and ..default() scattered everywhere. Bevy's architecture wouldn't work with what I had",
+      "date": "2026-03-01",
+      "topics": [
+        "rust"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://blog.puddle.town/feed/",
+  "posts": [
+    {
+      "link": "https://blog.puddle.town/instant-on/",
+      "title": "Scripting the Aruba Instant On API",
+      "description": "I run Aruba (now HPE Networking) Instant On gear at home, and over the years I've given friendly names to most of the clients in the dashboard. The problem is that those names live in Instant On's cloud and nowhere else. There's no local API, no SNMP, no config export. If I want to line those names up against DHCP leases or an nmap sweep, I have to go read them off a web page. The portal is backed by a REST API though, and the community reverse-engineered it years ago. It still works in 2026, wi",
+      "date": "2026-07-29",
+      "topics": [
+        "apis"
+      ]
+    },
+    {
+      "link": "https://blog.puddle.town/postgres-upgrade/",
+      "title": "Upgrading Mastodon to PostgreSQL 17",
+      "description": "Upgrading Mastodon to PostgreSQL 17 This post outlines how I upgraded my Mastodon instance from PostgreSQL 16 to 17 on Ubuntu 24.04. I should emphasize up front that no one is suggesting this is necessary or even a good idea at this point . It seems not many have bothered to upgrade yet; Postgres 16 is entirely sufficient. However, I noticed on Ubuntu 24.04, Postgres 17 was installed side-by-side along 16 when it came out two weeks ago. Also, I'm a tech-curious bleeding-edge type of person, and",
+      "date": "2024-10-10",
+      "topics": [
+        "postgresql"
+      ]
+    },
+    {
+      "link": "https://blog.puddle.town/meshtastic/",
+      "title": "Thoughts on Meshtastic",
+      "description": "Introduction I've been experimenting with LoRa as implemented by the Meshtastic project . Their open-source efforts can be followed on GitHub . Meshtastic was conceived to support telemetry and connectivity among IoT devices, like monitoring conditions in a greenhouse without the need for wired setups. Increasingly, the community is exploring Meshtastic's potential for emergency communication during power or cellular outages, a trend driven by preppers and survivalists. My kit thus far includes",
+      "date": "2024-04-16",
+      "topics": []
+    }
+  ]
+}

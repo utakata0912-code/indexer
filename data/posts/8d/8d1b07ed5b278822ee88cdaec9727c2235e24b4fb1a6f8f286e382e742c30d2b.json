@@ -1,0 +1,33 @@
+{
+  "url": "https://strafo.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://strafo.net/blog/openbao-iac-secrets/",
+      "title": "Moving my homelab's secrets out of GitLab using OpenBao and KMS on GCP",
+      "description": "In One-click homelab every piece of the homelab became a tag away from being rebuilt. The pipelines that do the rebuilding need secrets. They all lived where GitLab tells you to put them: masked, protected CI/CD variables. That's fine, right up until you ask who can decrypt them . Fair warning: this post was written wearing the hat below. The problem # GitLab encrypts CI variables at rest, but the key lives on GitLab's own application servers. That protects against a stolen database disk, not ag",
+      "date": "2026-12-05",
+      "topics": [
+        "gitlab"
+      ],
+      "description_html": "<p>In <a href=\"https://strafo.net/blog/iac-homelab/\"><em>One-click homelab</em></a> every piece of the homelab became a tag away from being rebuilt. The pipelines that do the rebuilding need secrets. They all lived where GitLab tells you to put them: masked, protected CI/CD variables.</p> <p>That's fine, right up until you ask <em>who can decrypt them</em>.</p> <p><em>Fair warning: this post was written wearing the hat below.</em></p> <p><img src=\"https://strafo.net/blog/openbao-iac-secrets/tinfoil-hat.png\" alt=\"A man in a tinfoil hat: Are you ready?\"></p> <h2>The problem<a href=\"https://strafo.net/blog/openbao-iac-secrets/#the-problem\">#</a> </h2> <p>GitLab encrypts CI variables at rest, but the key lives on GitLab's own application servers. That protects against a stolen database disk, not agai…</p>"
+    },
+    {
+      "link": "https://strafo.net/blog/longhorn-disk-failure/",
+      "title": "My homelab's first real outage, and why the fix took 5 minutes",
+      "description": "My homelab's first serious hardware failure: a disk that died slowly and quietly under a Kubernetes worker. It's the outage I'd been preparing for, and it felt great to see all that SRE work pay off. 🎉 Summary # Date: 2026-10-22 (all times CEST) Duration: 22:03–23:05 Root cause: bad sectors on the USB hard drive behind worker-node2's Longhorn disk Fix: 5 minutes, from the disk swap at 22:30 to services back at 22:35 Data loss: none Impact # What Down Effect worker-node2 22:03–22:31, 22:51–22:58",
+      "date": "2026-10-22",
+      "topics": [
+        "outages"
+      ],
+      "description_html": "<p>My homelab's first serious hardware failure: a disk that died slowly and quietly under a Kubernetes worker. It's the outage I'd been preparing for, and it felt great to see all that SRE work pay off. 🎉</p> <h2>Summary<a href=\"https://strafo.net/blog/longhorn-disk-failure/#summary\">#</a> </h2> <ul> <li><strong>Date:</strong> 2026-10-22 (all times CEST)</li> <li><strong>Duration:</strong> 22:03–23:05</li> <li><strong>Root cause:</strong> bad sectors on the USB hard drive behind worker-node2's Longhorn disk</li> <li><strong>Fix:</strong> 5 minutes, from the disk swap at 22:30 to services back at 22:35</li> <li><strong>Data loss:</strong> none</li> </ul> <h2>Impact<a href=\"https://strafo.net/blog/longhorn-disk-failure/#impact\">#</a> </h2> <table><thead><tr><th>What</th><th>Down</th><th>Effect</th></tr></thead><tbody> <tr><td>worker-node2</td><td>22:03–22:31, 22:51–22:58</td><td>Paused…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://strafo.net/blog/suricata-agent-webhook/",
+      "title": "Shleemypants gets a pager: reactive Suricata triage in the homelab",
+      "description": "In AI SRE I gave the homelab an on-call engineer: a disposable VM running Hermes , scoped credentials, one cron job auditing dependencies every three days. Bounded, useful, entirely scheduled . My home router runs OPNsense with Suricata , and Monit emails me about interesting events: Content match Service suricata_alert Date: Tue, 22 Sep 2026 13:47:38 Action: alert Host: opnsense.example.lan Description: content match: {\"timestamp\":\"2026-09-22T13:46:30.838863+0000\",\"in_iface\":\"vtnet1\", \"event_ty",
+      "date": "2026-09-23",
+      "topics": [],
+      "description_html": "<p>In <a href=\"https://strafo.net/blog/shleemypants-sre-agent/\"><em>AI SRE</em></a> I gave the homelab an on-call engineer: a disposable VM running <a href=\"https://github.com/NousResearch/hermes-agent\">Hermes</a>, scoped credentials, one cron job auditing dependencies every three days. Bounded, useful, entirely <em>scheduled</em>.</p> <p>My home router runs OPNsense with <a href=\"https://docs.opnsense.org/manual/ips.html\">Suricata</a>, and Monit emails me about interesting events:</p> <pre><code>Content match Service suricata_alert\n\n    Date:        Tue, 22 Sep 2026 13:47:38\n    Action:      alert\n    Host:        opnsense.example.lan\n    Description: content match:\n\n{\"timestamp\":\"2026-09-22T13:46:30.838863+0000\",\"in_iface\":\"vtnet1\",\n \"event_type\"…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://malucelli.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://malucelli.net/posts/2026-11-22-building-dffy/",
+      "title": "Building dffy, a Terminal Diff Viewer for Code Review",
+      "description": "Claude Code is my daily driver these days, and at work we have loops that open their own pull requests , so I end up writing a lot less code than I read. Most of my day is diffs: what the agent changed in the last turn, what a loop opened overnight, what a teammate pushed. GitHub’s diff view or plain git diff stops being enough once the diff is fifty files. I tried a lot of tools recently, and none of them fully fit how I work these days: lumen has a nice review flow, but it builds in its own AI",
+      "date": "2026-11-22",
+      "topics": [
+        "code-review",
+        "git"
+      ]
+    },
+    {
+      "link": "https://malucelli.net/posts/2026-09-07-how-i-extend-claude-code/",
+      "title": "How I Extend Claude Code",
+      "description": "I use Claude Code as my daily driver for coding these days, which offers a lot of extension points than make it easier to extend: CLAUDE.md , permissions, hooks, skills, subagents, MCP servers, plugins, a status line. I basically use all of them. But there are two specific areas I missed a solution for: Loops that re-read everything. A skill running on a loop has no memory between ticks, so it keeps processing the same files it already went through, and the tokens go to re-reading instead of wor",
+      "date": "2026-09-07",
+      "topics": [
+        "claude-code",
+        "ai-coding"
+      ]
+    },
+    {
+      "link": "https://malucelli.net/posts/2026-08-18-claude-code-12-days-straight/",
+      "title": "We Let Claude Code Run for 12 Days Straight (213 PRs, $240)",
+      "description": "At Chief , our platform repo has sat at around thirty to fifty commits a week. Then last week it hit 220 . Commits per week on main , the last three months 36 May 42 24 53 Jun 53 45 55 43 Jul 24 52 44 41 Aug 220 67 the first full week with the loops running this week, three days in We haven’t hired anyone. We just put a Claude Code subscription on a disposable VM, started seven loops in a terminal multiplexer, and wrote a script that restarts the ones that die. That’s it, as simple as you can ge",
+      "date": "2026-08-18",
+      "topics": [
+        "claude",
+        "commit-stats",
+        "claude-code"
+      ]
+    }
+  ]
+}

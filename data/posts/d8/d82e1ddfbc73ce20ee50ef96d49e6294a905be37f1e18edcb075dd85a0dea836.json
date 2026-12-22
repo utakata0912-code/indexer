@@ -1,0 +1,37 @@
+{
+  "url": "https://milanjovanovic.tech/rss/feed.xml",
+  "posts": [
+    {
+      "link": "https://milanjovanovic.tech/blog/my-coding-workflow-with-ai-agents",
+      "title": "My Coding Workflow With AI Agents",
+      "description": "You can run parallel Claude Code agents on one repository by giving each agent a small task and a separate git worktree. The rules in AGENTS.md and the real test suite will get the agent from the task to a pull request. You'll still need git hooks for the rules it shouldn't break, and you'll review the high-risk pull requests yourself. I've been running multiple coding agent sessions in parallel every day. Right now I mostly use Claude Code , Codex , and Antigravity . Each agent works on a separ",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>You can run parallel <a href=\"https://code.claude.com/docs/en/overview\"><strong>Claude Code</strong></a> agents on one repository by giving each agent a small task and a separate git worktree. The rules in <code>AGENTS.md</code> and the real test suite will get the agent from the task to a pull request. You'll still need git hooks for the rules it shouldn't break, and you'll review the high-risk pull requests yourself.</p> <p>I've been running multiple coding agent sessions in parallel every day. Right now I mostly use <a href=\"https://claude.com/product/claude-code\"><strong>Claude Code</strong></a>, <a href=\"https://openai.com/codex/\"><strong>Codex</strong></a>, and <a href=\"https://antigravity.google/\"><strong>Antigravity</strong></a>.</p> <p>Each agent works on a separate…</p>"
+    },
+    {
+      "link": "https://milanjovanovic.tech/blog/vertical-slices-vs-layered-architecture-ai-agents",
+      "title": "Vertical Slices Aged Better Than Layered Architecture in the AI Era",
+      "description": "You can use Vertical Slice Architecture in your .NET projects to implement the command, handler, and endpoint for a feature in one file. This allows an agent to build a new feature by checking one vertical slice instead of four layered projects. However, you'll still want domain entities for business rules and architecture tests for your module boundaries. How should you structure .NET projects for coding agents? I've used Clean Architecture and Vertical Slice Architecture in my .NET projects fo",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-coding",
+        "software-architecture"
+      ],
+      "description_html": "<p>You can use <strong>Vertical Slice Architecture</strong> in your .NET projects to implement the command, handler, and endpoint for a feature in one file. This allows an agent to build a new feature by checking one vertical slice instead of four layered projects. However, you'll still want <a href=\"https://milanjovanovic.tech/blog/vertical-slice-architecture-where-does-the-shared-logic-live\"><strong>domain entities</strong></a> for business rules and architecture tests for your module boundaries.</p> <p>How should you structure .NET projects for coding agents?</p> <p>I've used <a href=\"https://milanjovanovic.tech/blog/building-your-first-use-case-with-clean-architecture\"><strong>Clean Architecture</strong></a> and <a href=\"https://milanjovanovic.tech/blog/vertical-slice-architecture-structuring-vertical-slices\"><strong>Vertical Slice Architecture</strong></a> in my .NET projects fo…</p>"
+    },
+    {
+      "link": "https://milanjovanovic.tech/blog/where-to-draw-module-boundaries",
+      "title": "How to Tell If Two Modules Should Be One",
+      "description": "I consider merging two modules when we have to save the changes together in the same transaction. I also check how often the code changes together and whether one module needs the other's current data. An architecture test won't tell you if the split makes sense. I didn't have to think twice about where to draw the boundary between order collaboration and the product catalog . We're dealing with two distinct domains, and the split seems obvious on paper. And then we start working on an ordinary",
+      "date": "2026-12-05",
+      "topics": [
+        "merging"
+      ],
+      "description_html": "<p>I consider merging two modules when we have to save the changes together in the same transaction. I also check how often the code changes together and whether one module needs the other's current data. An architecture test won't tell you if the split makes sense.</p> <p>I didn't have to think twice about where to draw the boundary between <a href=\"https://milanjovanovic.tech/blog/the-modular-monolith-boundary-i-couldnt-take-back\"><strong>order collaboration and the product catalog</strong></a>. We're dealing with two distinct domains, and the split seems obvious on paper.</p> <p>And then we start working on an ordinary f…</p>"
+    }
+  ]
+}

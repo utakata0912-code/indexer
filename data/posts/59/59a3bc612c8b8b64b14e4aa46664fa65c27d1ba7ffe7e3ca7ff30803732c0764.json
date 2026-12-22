@@ -1,0 +1,33 @@
+{
+  "url": "https://charemza.name/feed",
+  "posts": [
+    {
+      "link": "https://charemza.name/blog/posts/software/type-safety/type-safety-is-a-double-edged-sword/",
+      "title": "Type safety is a double-edged sword (at least in Python)",
+      "description": "You've just written (or had written) a function that makes a calculation and saves it to a database: def calculation ( a : int , b : int ) - > int : return a + b result = calculation ( data_a , data_b ) save_result_to_database ( result ) And being the diligent Python developer you are, you run a type checker against it. And it errors: error: Argument 1 to \"calculation\" has incompatible type \"int | None\"; expected \"int\" error: Argument 2 to \"calculation\" has incompatible type \"int | None\"; expect",
+      "date": "2026-11-14",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>You've just written (or had written) a function that makes a calculation and saves it to a database:</p><pre><code>def calculation(a: int, b: int) -&gt; int:\n    return a + b\n\nresult = calculation(data_a, data_b)\nsave_result_to_database(result)</code></pre><p>And being the diligent Python developer you are, you run a type checker against it. And it errors:</p><pre><code>error: Argument 1 to \"calculation\" has incompatible type \"int | None\"; expected \"int\"\nerror: Argument 2 to \"calculation\" has incompatible type \"int | None\"; expected \"int\"</code></pre><p>And so you…</p>"
+    },
+    {
+      "link": "https://charemza.name/blog/posts/software/communication/I-dont-use-the-term-technical-debt-and-neither-should-you/",
+      "title": "I don't use the term technical debt",
+      "description": "I generally avoid referring to anything as technical debt. While not an entirely meaningless term, I suspect that in almost all contexts there are better things to say. In this post I argue why I think the term shouldn't be used, and what should be said instead. It means too many things I've heard the term technical debt being used for: Bugs that exist right now Properties that risk introducing bugs with future development Properties that risk slowing future development Not having some form of q",
+      "date": "2026-01-04",
+      "topics": [
+        "technical-debt"
+      ],
+      "description_html": "<p>I generally avoid referring to anything as technical debt. While not an <em>entirely</em> meaningless term, I suspect that in almost all contexts there are better things to say. In this post I argue why I think the term shouldn't be used, and what should be said instead.</p><h3>It means too many things</h3><p>I've heard the term technical debt being used for:</p><ul><li><i></i> Bugs that exist right now</li><li><i></i> Properties that risk introducing bugs with future development</li><li><i></i> Properties that risk slowing future development</li><li><i></i> Not having some form of qua…</li></ul>"
+    },
+    {
+      "link": "https://charemza.name/blog/posts/software/communication/not-done-if-there-are-more-steps-to-take/",
+      "title": "It's not done if...",
+      "description": "It can be extremely tempting to announce that something is done , essentially because it can make you and others smile and feel good—we've made progress! But if there are still steps to be taken it's almost definitely not going to be seen as done from the point of view of the person or people you're talking to. Saying something is done when it's not at best is not helpful, but at worst makes you seem dishonest. Here are some examples of what not done can look like, depending on the team or task:",
+      "date": "2025-10-19",
+      "topics": [],
+      "description_html": "<p>It can be extremely tempting to announce that something is <em>done</em>, essentially because it can make you and others smile and feel good—we've made progress! But if there are still steps to be taken it's almost definitely not going to be seen as done from the point of view of the person or people you're talking to. Saying something is <em>done</em> when it's not at best is not helpful, but at worst makes you seem dishonest.</p><p>Here are some examples of what <em>not done</em> can look like, depending on the team or task:</p><ul><li><i></i> I…</li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://kevinstreet.co.uk/feed/",
+  "posts": [
+    {
+      "link": "https://kevinstreet.co.uk/2026/01/14/partners-reside-in-the-same-spo-location-error-when-using-cross-tenant-onedrive-migration/",
+      "title": "“Partners reside in the same SPO location” error when using Cross-tenant OneDrive migration",
+      "description": "If you are using the Cross-tenant OneDrive migration service offered by Microsoft to migrate users OneDrive content from one Microsoft 365 tenant to another, in rare cases you might find yourself receiving this error when you try to create the trust between the two tenants: It has been detected that partners reside in the same SPO location that prevents them from migrating. Please contact MS to resolve this issue. Once the issue has been resolved, please try running the migration again. This err",
+      "date": "2026-01-14",
+      "topics": [
+        "microsoft-accounts",
+        "migrations",
+        "renting"
+      ],
+      "description_html": " <img src=\"https://kevinstreet.co.uk/wp-content/uploads/2026/01/users-on-same-farm.png?w=1024\" alt=\"AI generated image of two users being &quot;on&quot; the same server\"> <p>If you are using the <a href=\"https://learn.microsoft.com/en-us/microsoft-365/enterprise/cross-tenant-onedrive-migration?view=o365-worldwide\">Cross-tenant OneDrive migration service</a> offered by Microsoft to migrate users OneDrive content from one Microsoft 365 tenant to another, in rare cases you might find yourself receiving this error when you try to create the trust between the two tenants:</p> <img src=\"https://kevinstreet.co.uk/wp-content/uploads/2026/01/spo-tenant-to-tenant-migration-error.jpg?w=1024\" alt=\"Image showing the following error: &quot;It has been detected that partners reside in the same SPO location that prevents them from migrating. Please contact MS to resolve this issue. Once the issue has been resolved, please try running the migration again.&quot;\"> <p><em>It has been detected that partners reside in the same SPO location that prevents them from migrating. Please contact MS to resolve this issue. Once the issue has been resolved, please try running the migration again.</em></p> <p>This err…</p>"
+    },
+    {
+      "link": "https://kevinstreet.co.uk/2025/10/07/do-mailbox-permissions-like-fullaccess-sendas-and-folder-permissions-migrate-during-a-tenant-to-tenant-mailbox-migration/",
+      "title": "Do mailbox permissions (like FullAccess, SendAs and folder permissions) migrate during a tenant to tenant mailbox migration?",
+      "description": "Yes! … … Okay, there’s a bit more to it than that. According to Microsoft’s documentation, you can expect permissions applied to a mailbox to migrate when you use the Microsoft’s MRS-based tenant to tenant migration service. As mentioned in the title, this includes FullAccess permissions, SendAs and folder permissions. Notably, Send on Behalf permissions are not migrated. During the preparation steps you need to do for a T2T migration, you set the ExchangeGuid on the target MailUser to the same",
+      "date": "2025-10-07",
+      "topics": [
+        "permissions",
+        "email"
+      ],
+      "description_html": " <img src=\"https://kevinstreet.co.uk/wp-content/uploads/2025/10/b33ddd7c-fb9f-4f17-ba9a-29f1d1b8ea3d.png?w=1024\" alt=\"AI generated image that vaguely shows permissions being reapplied to a migrated mailbox\"> <p>Yes!</p> <p>…</p> <p>…</p> <p>Okay, there’s a bit more to it than that.</p> <p>According to Microsoft’s documentation, you can expect permissions applied to a mailbox to migrate when you use the Microsoft’s MRS-based tenant to tenant migration service. As mentioned in the title, this includes FullAccess permissions, SendAs and folder permissions. Notably, Send on Behalf permissions are not migrated.</p> <p>During the preparation steps you need to do for a T2T migration, you set the ExchangeGuid on the target MailUser to the same…</p>"
+    },
+    {
+      "link": "https://kevinstreet.co.uk/2025/08/28/azure-function-app-names-must-be-32-characters-or-less/",
+      "title": "Azure Function App names must be 32 characters or less",
+      "description": "I recently learned that the name for an Azure Function App cannot be longer than 32 characters. Unfortunately, I learned this the hard way by spending about 24 hours trying to work out what was going on. What makes it worse is that Microsoft does document this here , albeit in a note towards the end of the page. So, what happens if you name a Function App longer than 32 characters? The name gets truncated in the back end, and back-end services like storage use the truncated name. Let’s take an e",
+      "date": "2025-08-28",
+      "topics": [
+        "azure",
+        "functions"
+      ],
+      "description_html": " <img src=\"https://kevinstreet.co.uk/wp-content/uploads/2025/08/functionapps.png?w=1024\" alt=\"Confused sysadmin trying to work out why their Function Apps are not working\"> <p>I recently learned that the name for an Azure Function App cannot be longer than 32 characters. Unfortunately, I learned this the hard way by spending about 24 hours trying to work out what was going on. What makes it worse is that Microsoft does document this <a href=\"https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/resource-name-rules\">here</a>, albeit in a note towards the end of the page.</p> <p>So, what happens if you name a Function App longer than 32 characters? The name gets truncated in the back end, and back-end services like storage use the truncated name.</p> <p>Let’s take an ex…</p>"
+    }
+  ]
+}

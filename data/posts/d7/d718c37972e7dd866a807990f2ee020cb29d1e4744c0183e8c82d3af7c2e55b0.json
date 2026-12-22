@@ -1,0 +1,36 @@
+{
+  "url": "https://octet-stream.net/b/scb/atom.xml",
+  "posts": [
+    {
+      "link": "https://octet-stream.net/b/scb/2026-12-21-redecentralising-software-development-and-a-story-about-muds.html",
+      "title": "Redecentralising software development (and a story about MUDs)",
+      "description": "No, this isn’t a post about git send-email or Radicle . We can go even more decentralised than that. With the rise of LLMs I anticipate this will become a major part of open source software, if our tools and forges rise to the challenge. First, a short history lesson. In the 90s a lot of people liked to play MUDs, multi-user dungeons. These were the precursors to MMORPGs. You telnet in and use an entirely text-based interface to move your character around a fantasy world, take part in battles, c",
+      "date": "2026-12-21",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p> No, this isn’t a post about <a href=\"https://git-scm.com/docs/git-send-email\">git send-email</a> or <a href=\"https://radicle.dev/\">Radicle</a>. We can go even more decentralised than that. With the rise of LLMs I anticipate this will become a major part of open source software, if our tools and forges rise to the challenge. </p> <p> First, a short history lesson. </p> <p> In the 90s a lot of people liked to play MUDs, multi-user dungeons. These were the precursors to MMORPGs. You telnet in and use an entirely text-based interface to move your character around a fantasy world, take part in battles, co…</p>"
+    },
+    {
+      "link": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "title": "Take care redacting WebP images",
+      "description": "Suppose you are sharing an image and you want to redact the sensitive data first. You have to be careful if that original image was saved in a lossy format—the pixels of the redacted information can spread across the image as a result of the compression process. This is fairly well-known for JPEG , where the solution is also quite simple: the influence of the redacted content extends at most within 8x8 pixel blocks, so you are safe provided you maintain a minimum 8px buffer around the content yo",
+      "date": "2026-11-29",
+      "topics": [
+        "images"
+      ],
+      "description_html": "<p> Suppose you are sharing an image and you want to redact the sensitive data first. You have to be careful if that original image was saved in a lossy format—the pixels of the redacted information can spread across the image as a result of the compression process. This is <a href=\"https://security.stackexchange.com/questions/184131/jpeg-artifacts-leaking-information-about-redacted-contents\">fairly well-known for JPEG</a>, where the solution is also quite simple: the influence of the redacted content extends at most within 8x8 pixel blocks, so you are safe provided you maintain a minimum 8px buffer around the content you…</p>"
+    },
+    {
+      "link": "https://octet-stream.net/b/scb/2026-10-11-stumbling-over-a-cheat-exploit-in-armagetron-advanced.html",
+      "title": "Stumbling over a cheat/exploit in Armagetron Advanced",
+      "description": "On a lark, I recently set up a couple of dedicated game servers in Australia for old favourites of mine, Teeworlds and Armagetron Advanced . If you’re unfamiliar with Armagetron, it’s a rather fun Tron-inspired action game that looks like this: I didn’t have any particular security concerns about these servers since both are safely contained in their own VM. Still, being generally suspicious of C++ code, on another lark I asked my local LLM to do a non-specific search for vulnerabilities. Qwen3.",
+      "date": "2026-10-11",
+      "topics": [
+        "linux-kernel",
+        "security"
+      ],
+      "description_html": "<p> On a lark, I recently set up a couple of dedicated game servers in Australia for old favourites of mine, <a href=\"https://teeworlds.com/\">Teeworlds</a> and <a href=\"https://www.armagetronad.org/\">Armagetron Advanced</a>. If you’re unfamiliar with Armagetron, it’s a rather fun Tron-inspired action game that looks like this: </p> <a href=\"https://octet-stream.net/assets/serious/arma.png\"><img src=\"https://octet-stream.net/assets/serious/arma.png\" alt=\"Gameplay screenshot of Armagetron Advanced\"></a> <p> I didn’t have any particular security concerns about these servers since both are safely contained in their own VM. Still, being generally suspicious of C++ code, on another lark I asked my local LLM to do a non-specific search for vulnerabilities. Qwen3.8…</p>"
+    }
+  ]
+}

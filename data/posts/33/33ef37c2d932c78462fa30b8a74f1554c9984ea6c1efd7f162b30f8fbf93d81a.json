@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.ameri.coffee/feed/",
+  "posts": [
+    {
+      "link": "https://blog.ameri.coffee/making-macos-tahoe-usable",
+      "title": "Making macOS Tahoe Usable",
+      "description": "A follow up to my previous post updated for Tahoe. Apple Intelligence background processing eats battery — leave it off unless you want it. Most blocks need a process restart to take effect — there's a single killall block at the end. A handful (keyboard repeat, lock screen, firmware-level) need a logout or reboot. Finder # Show all file extensions, including ones macOS hides by default defaults write NSGlobalDomain AppleShowAllExtensions -bool true # Show dotfiles and other normally-hidden file",
+      "date": "2026-04-29",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>A follow up to my <a href=\"https://blog.ameri.coffee/what-i-do-on-a-new-mac-to-make-it-semi-usable\">previous post</a> updated for Tahoe.</p> <ul><li><p>Apple Intelligence background processing eats battery — leave it off unless you want it.</p></li> <li><p>Most blocks need a process restart to take effect — there's a single <code>killall</code> block at the end. A handful (keyboard repeat, lock screen, firmware-level) need a logout or reboot.</p></li></ul> <h2>Finder</h2> <pre><code># Show all file extensions, including ones macOS hides by default\ndefaults write NSGlobalDomain AppleShowAllExtensions -bool true\n# Show dotfiles and other normally-hidden file…</code></pre>"
+    },
+    {
+      "link": "https://blog.ameri.coffee/automate-restic-backup-to-s3-backblaze-using-a-systemd-service",
+      "title": "Automate restic backup to S3/backblaze using a systemd service",
+      "description": "This assumes that you want to backup a location on the system such as /mnt/backup to a S3 compatible storage such backblaze. .env file Create a file such as restick-backup.env to store your sensitive data AWS_ACCESS_KEY_ID=YOUR-KEY-ID AWS_SECRET_ACCESS_KEY=YOUR-SECRET-ACCESS AWS_DEFAULT_REGION=us-west-004 RESTIC_PASSWORD=THE-PASSWORD-FOR-RESTIC-REPO-ENCRYPTION RESTIC_REPOSITORY=s3:https://s3.us-west-004.backblazeb2.com/YOUR-BUCKET RESTIC_COMPRESSION=max GOMAXPROCS=2 BACKUP_DIR=/mnt/backups SNAPS",
+      "date": "2025-10-26",
+      "topics": [
+        "s3-storage",
+        "backups",
+        "aws"
+      ],
+      "description_html": "<p>This assumes that you want to backup a location on the system such as <code>/mnt/backup</code> to a S3 compatible storage such backblaze.</p> <h2>.env file</h2> <p>Create a file such as <code>restick-backup.env</code> to store your sensitive data</p> <pre><code>AWS_ACCESS_KEY_ID=YOUR-KEY-ID\nAWS_SECRET_ACCESS_KEY=YOUR-SECRET-ACCESS\nAWS_DEFAULT_REGION=us-west-004 \nRESTIC_PASSWORD=THE-PASSWORD-FOR-RESTIC-REPO-ENCRYPTION\nRESTIC_REPOSITORY=s3:https://s3.us-west-004.backblazeb2.com/YOUR-BUCKET\nRESTIC_COMPRESSION=max\nGOMAXPROCS=2\nBACKUP_DIR=/mnt/backups\nSNAPS…</code></pre>"
+    },
+    {
+      "link": "https://blog.ameri.coffee/flac-to-aac-conversion",
+      "title": "Flac to AAC Conversion",
+      "description": "Wrote a simple fish script which converts flac files to AAC. I recently bought a Shokz OpenSwim Pro headphone to listen to music while swimming. The unfortunate thing about water is that electromagnetic waves, especially around the 2.4 Ghz frequency which Bluetooth uses, don't travel at all through it. So you can't really use bluetooth while swimming, which means I've had to go back to the old fashioned way of copying music files manually to my music player. Most of my music in in FLAC, and whil",
+      "date": "2025-09-22",
+      "topics": [
+        "bluetooth",
+        "headphones"
+      ],
+      "description_html": "<p>Wrote a simple fish script which converts flac files to AAC.</p> <p>I recently bought a Shokz OpenSwim Pro headphone to listen to music while swimming.</p> <p>The unfortunate thing about water is that electromagnetic waves, especially around the 2.4 Ghz frequency which Bluetooth uses, don't travel at all through it. So you can't really use bluetooth while swimming, which means I've had to go back to the old fashioned way of copying music files manually to my music player.</p> <p>Most of my music in in FLAC, and whil…</p>"
+    }
+  ]
+}

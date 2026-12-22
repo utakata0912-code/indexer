@@ -1,0 +1,35 @@
+{
+  "url": "https://rivassec.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://rivassec.com/when-security-guardrails-become-obstacles.html",
+      "title": "When Security Guardrails Become Obstacles: 40 Days of Denied Tool Calls",
+      "description": "I run an AI coding assistant on a Linux box at home with real access: a shell, my repositories, my containers. It starts worker agents for larger jobs. Three hooks I wrote stand between those agents and things they must not touch, and the assistant's own permission classifier sits on top. I went looking for agents that route around security controls, and I expected to write about that. The log says something else. Most of my hooks' denials were false alarms, and after a false alarm the agents us",
+      "date": "2026-12-03",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p>I run an AI coding assistant on a Linux box at home with real access: a shell, my repositories, my containers. It starts worker agents for larger jobs. Three hooks I wrote stand between those agents and things they must not touch, and the assistant's own permission classifier sits on top.</p> <p>I went looking for agents that route around security controls, and I expected to write about that.</p> <p>The log says something else. Most of my hooks' denials were false alarms, and after a false alarm the agents us…</p>"
+    },
+    {
+      "link": "https://rivassec.com/secure-iam-lint-v1-2-0.html",
+      "title": "secure-iam-lint v1.2.0: Catching Guardrails That Never Fire",
+      "description": "A region fence that fences nothing This service control policy is meant to keep an account inside two approved regions: { \"Version\" : \"2012-10-17\" , \"Statement\" : [{ \"Sid\" : \"DenyOutsideApprovedRegions\" , \"Effect\" : \"Deny\" , \"NotAction\" : [ \"iam:*\" , \"sts:*\" ], \"Resource\" : \"*\" , \"Condition\" : { \"StringNotLike\" : { \"aws:RequestedRegion\" : [ \"us-east-1\" , \"us-west-2\" , \"*-*-?\" ] } } }] } The third value looks like a harmless pattern added for a future region. It matches every current AWS region n",
+      "date": "2026-10-21",
+      "topics": [
+        "guardrails"
+      ],
+      "description_html": " <h2>A region fence that fences nothing</h2> <p>This service control policy is meant to keep an account inside two approved regions:</p> <pre><code>{\n  \"Version\": \"2012-10-17\",\n  \"Statement\": [{\n    \"Sid\": \"DenyOutsideApprovedRegions\",\n    \"Effect\": \"Deny\",\n    \"NotAction\": [\"iam:*\", \"sts:*\"],\n    \"Resource\": \"*\",\n    \"Condition\": {\n      \"StringNotLike\": {\n        \"aws:RequestedRegion\": [\"us-east-1\", \"us-west-2\", \"*-*-?\"]\n      }\n    }\n  }]\n}\n</code></pre> <p>The third value looks like a harmless pattern added for a future region. It matches every current AWS region name. <code>StringNotLike</code> i…</p>"
+    },
+    {
+      "link": "https://rivassec.com/testing-an-iam-analyzer-against-its-own-claims.html",
+      "title": "Testing an IAM Analyzer Against Its Own Claims",
+      "description": "I built a client-side IAM blast-radius analyzer. You paste an AWS IAM policy and it shows the potential blast radius - escalation paths, role-assumption reach, data exposure - entirely in the browser. The page makes no network calls at all, and loads no third-party scripts; a strict Content-Security-Policy ( default-src 'self' , connect-src 'none' , form-action 'none' ) is layered on top as defense in depth, so the policy never leaves the tab. Building it was the easy half. The half that decides",
+      "date": "2026-10-16",
+      "topics": [
+        "aws"
+      ],
+      "description_html": " <p>I built a client-side IAM blast-radius analyzer. You paste an AWS IAM policy and it shows the potential blast radius - escalation paths, role-assumption reach, data exposure - entirely in the browser. The page makes no network calls at all, and loads no third-party scripts; a strict Content-Security-Policy (<code>default-src 'self'</code>, <code>connect-src 'none'</code>, <code>form-action 'none'</code>) is layered on top as defense in depth, so the policy never leaves the tab.</p> <p>Building it was the easy half. The half that decides whe…</p>"
+    }
+  ]
+}

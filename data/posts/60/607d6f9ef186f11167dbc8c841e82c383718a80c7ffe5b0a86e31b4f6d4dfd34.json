@@ -1,0 +1,37 @@
+{
+  "url": "https://luca.lowndes.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://luca.lowndes.net/blog/fork-at-doubt",
+      "title": "Fork at Doubt",
+      "description": "AI models don't know what they want to say. An LLM outputs probabilities for the next token, which can be a word or part of one. It might give \"last\" 68% and \"old\" 32%. When we sample, we roll a weighted die and pick one, and the model carries on from whatever we picked. So the same prompt can give you two completely different answers, and you never see the one you didn't get. What if instead, when the model was unsure, you forked and created two paths instead of choosing one? You can't fork on",
+      "date": "2026-09-07",
+      "topics": [
+        "forking",
+        "llms"
+      ],
+      "description_html": "<p>AI models don't know what they want to say.</p> <p>An LLM outputs probabilities for the next token, which can be a word or part of one. It might give \"last\" 68% and \"old\" 32%.</p> <p>When we sample, we roll a weighted die and pick one, and the model carries on from whatever we picked.</p> <p>So the same prompt can give you two completely different answers, and you never see the one you didn't get.</p> <p>What if instead, when the model was unsure, you forked and created two paths instead of choosing one?</p> <p>You can't fork on…</p>"
+    },
+    {
+      "link": "https://luca.lowndes.net/blog/bun-tests-10-minutes-to-33-seconds",
+      "title": "10 minutes to 33 seconds",
+      "description": "I'm going to try writing up one thing I've optimised/done atleast once a week. This week it's EvryStay's backend tests. The LinkedIn post has the short version, this has the stuff that didn't fit, mostly the things we tried that didn't work. We started with Jest + ts-jest. 392 test files, around 4,000 tests, and the full suite took 10 minutes on an M5 Pro. Bun # We tried Jest with SWC first because that's the cheap option. It got the unit tests to about a minute, which is fine, but we wanted und",
+      "date": "2026-08-30",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>I'm going to try writing up one thing I've optimised/done atleast once a week. This week it's EvryStay's backend tests. The LinkedIn post has the short version, this has the stuff that didn't fit, mostly the things we tried that didn't work.</p> <p><img src=\"https://luca.lowndes.net/blog/bun-tests-journey.png\" alt=\"Backend test suite, ten minutes to 33 seconds\"></p> <p>We started with Jest + ts-jest. 392 test files, around 4,000 tests, and the full suite took 10 minutes on an M5 Pro.</p> <h2>Bun<a href=\"https://luca.lowndes.net/blog/bun-tests-10-minutes-to-33-seconds#bun\">#</a></h2> <p>We tried Jest with SWC first because that's the cheap option. It got the unit tests to about a minute, which is fine, but we wanted unde…</p>"
+    },
+    {
+      "link": "https://luca.lowndes.net/blog/optimisations-wednesday-25-percent-over-ollama",
+      "title": "Optimisations Wednesday, 25% more throughput than Ollama",
+      "description": "Hello LinkedIn Fam, welcome to Optimisations Wednesday. Today's headline is a 25% increase in throughput when compared to Ollama. How did I do this? Smarter & deeper MTP (Qwen's MTP sidecar looks really impressive and I've found acceptance to be quite high) Switched to MTPLX (wasn't significatly faster it's just built specifically for qwen on MLX so provided an easier entry point for my optimisations) Patched MTPLX with: Smarter MTP draft depth (going deeper when confidence is higher) Reduced re",
+      "date": "2026-08-26",
+      "topics": [
+        "llms",
+        "benchmarks"
+      ],
+      "description_html": "<p>Hello LinkedIn Fam, welcome to Optimisations Wednesday.</p> <p>Today's headline is a 25% increase in throughput when compared to Ollama.</p> <p>How did I do this?</p> <ul> <li>Smarter &amp; deeper MTP (Qwen's MTP sidecar looks really impressive and I've found acceptance to be quite high)</li> <li>Switched to MTPLX (wasn't significatly faster it's just built specifically for qwen on MLX so provided an easier entry point for my optimisations)</li> <li>Patched MTPLX with: <ul> <li>Smarter MTP draft depth (going deeper when confidence is higher)</li> <li>Reduced re…</li></ul></li></ul>"
+    }
+  ]
+}

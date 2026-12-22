@@ -1,0 +1,38 @@
+{
+  "url": "https://arrangeactassert.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://arrangeactassert.com/posts/best-practice-flows-up/",
+      "title": "Best practice flows up",
+      "description": "Leaders set the direction and the standards. What most people call best practice comes from the other end. It starts as an idea from a team doing the work. Other teams steal it, adapt it and show it works for them too. Give teams autonomy to innovate, show what works and steal good ideas from each other, and the whole company learns. The engineers in that scene get a problem, keep the crew alive, and a box of parts. They can only use what’s already on board, and nobody hands them a playbook. The",
+      "date": "2026-12-14",
+      "topics": [
+        "teams",
+        "leadership",
+        "engineering-teams"
+      ],
+      "description_html": " <p>Leaders set the direction and the standards.</p> <p>What most people call best practice comes from the other end. It starts as an idea from a team doing the work. Other teams steal it, adapt it and show it works for them too.</p> <p>Give teams autonomy to innovate, show what works and steal good ideas from each other, and the whole company learns.</p> <p>The engineers in that scene get a problem, keep the crew alive, and a box of parts. They can only use what’s already on board, and nobody hands them a playbook. The…</p>"
+    },
+    {
+      "link": "https://arrangeactassert.com/posts/companies-teach-engineers-not-to-take-ownership/",
+      "title": "Companies teach engineers not to take ownership",
+      "description": "Companies hire engineers for their initiative, then make them ask permission every time they want to change something. Do that often enough and they stop trying, and leadership wonders why nobody takes ownership. Peter isn’t lazy. His company has given him more reasons to avoid mistakes than to take the initiative. In Best practice flows up I argued that better ways of working come from the teams doing the work. That only happens when people believe they’re allowed to try. Every “wait” teaches s",
+      "date": "2026-12-14",
+      "topics": [
+        "engineering-teams",
+        "teams"
+      ],
+      "description_html": " <p>Companies hire engineers for their initiative, then make them ask permission every time they want to change something.</p> <p>Do that often enough and they stop trying, and leadership wonders why nobody takes ownership.</p> <p>Peter isn’t lazy. His company has given him more reasons to avoid mistakes than to take the initiative.</p> <p>In <a href=\"https://arrangeactassert.com/posts/best-practice-flows-up/\">Best practice flows up</a> I argued that better ways of working come from the teams doing the work. That only happens when people believe they’re allowed to try.</p> <h2>Every “wait” teaches s…</h2>"
+    },
+    {
+      "link": "https://arrangeactassert.com/posts/pin-docker-images-by-digest/",
+      "title": "TIL: Pin Docker images by digest, not only version",
+      "description": "Pinning a Docker base image to an exact version doesn’t guarantee you’ll get the same image every time. Docker tags are mutable. Add the SHA-256 digest and let Renovate raise a pull request when the version or digest changes. For years, I thought a floating Docker tag like this was good enough: FROM node:26-slim A common fix is to pin the exact version: FROM node:26.14.0-slim Today I learned that doesn’t pin the image either. Docker tags are mutable The publisher can push a new image under 26.14",
+      "date": "2026-12-07",
+      "topics": [
+        "docker"
+      ],
+      "description_html": " <p>Pinning a Docker base image to an exact version doesn’t guarantee you’ll get the same image every time.</p> <p>Docker tags are mutable.</p> <p>Add the SHA-256 digest and let Renovate raise a pull request when the version or digest changes.</p> <p>For years, I thought a floating Docker tag like this was good enough:</p> <pre><code>FROM node:26-slim</code></pre> <p>A common fix is to pin the exact version:</p> <pre><code>FROM node:26.14.0-slim</code></pre> <p>Today I learned that doesn’t pin the image either.</p> <h2>Docker tags are mutable</h2> <p>The publisher can push a new image under <code>26.14…</code></p>"
+    }
+  ]
+}

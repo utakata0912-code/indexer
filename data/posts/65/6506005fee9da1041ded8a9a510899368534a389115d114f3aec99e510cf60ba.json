@@ -1,0 +1,35 @@
+{
+  "url": "https://quantike.xyz/atom",
+  "posts": [
+    {
+      "link": "https://quantike.xyz/tidbits/atuin-wrapped/",
+      "title": "Atuin Wrapped 2026",
+      "description": "╭──────────────────────────────────────────────────────────────────────────╮ │ │ │ ATUIN WRAPPED 2026 │ │ │ │ You 13,418 commands │ │ Top command git status, 1,457 times │ │ Terminal age 12 │ │ Same age as Swift │ │ │ │ Commands ARTISAN Failures AGENTMOGGED │ │ Sleep NIGHT OWL │ │ │ ╰──────────────────────────────────────────────────────────────────────────╯ One of my long-time favorite CLI tools, atuin , just dropped the atuin wrapped for 2026 in the latest v18.27.0. If we look at my total atui",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<pre><code>╭──────────────────────────────────────────────────────────────────────────╮\n│                                                                          │\n│                            ATUIN WRAPPED 2026                            │\n│                                                                          │\n│   You           13,418 commands                                          │\n│   Top command   git status, 1,457 times                                  │\n│   Terminal age  12                                                       │\n│   Same age as   Swift                                                    │\n│                                                                          │\n│   Commands      ARTISAN               Failures   AGENTMOGGED             │\n│   Sleep         NIGHT OWL                                                │\n│                                                                          │\n╰──────────────────────────────────────────────────────────────────────────╯</code></pre> <p>One of my long-time favorite CLI tools, <a href=\"https://atuin.sh/\">atuin</a>, just dropped the <code>atuin wrapped</code> for 2026 in the latest v18.27.0.</p> <p>If we look at my total <code>atuin…</code></p>"
+    },
+    {
+      "link": "https://quantike.xyz/tidbits/formatting-env-files/",
+      "title": "How to f!;& up your .env file",
+      "description": "I couldn't get a script to run after saving a recently generated password in my .env . Turns out my format-on-save plugin, conform.nvim , was running shfmt on my .env . Root cause shfmt parses .env as bash, so any value containing a shell operator gets split into \"separate commands\": # before - API_KEY=x;y,z - WEBHOOK=https://hook.example.com/?a=1&b=2 # after every :w + API_KEY=x + y,z + WEBHOOK=https://hook.example.com/?a=1 & + b=2 Semicolons become a command separator, and & backgrounds the \"c",
+      "date": "2026-12-10",
+      "topics": [
+        "environment-variables",
+        "passwords"
+      ],
+      "description_html": "<p>I couldn't get a script to run after saving a recently generated password in my <code>.env</code>. Turns out my format-on-save plugin, <a href=\"https://github.com/stevearc/conform.nvim\">conform.nvim</a>, was running <code>shfmt</code> on my <code>.env</code>.</p> <h2>Root cause<a href=\"https://quantike.xyz/tidbits/formatting-env-files/#root-cause\"></a> </h2> <p><code>shfmt</code> parses .env as bash, so any value containing a shell operator gets split into \"separate commands\":</p> <pre><code>   # before\n-  API_KEY=x;y,z\n-  WEBHOOK=https://hook.example.com/?a=1&amp;b=2\n\n   # after every :w\n+  API_KEY=x\n+  y,z\n+  WEBHOOK=https://hook.example.com/?a=1 &amp;\n+  b=2</code></pre> <p>Semicolons become a command separator, and <code>&amp;</code> backgrounds the \"comm…</p>"
+    },
+    {
+      "link": "https://quantike.xyz/tidbits/duckdb-editor/",
+      "title": "DuckDB Queries from the Comfort of Your Editor",
+      "description": "The Problem I use DuckDB basically every day. It's a swiss army knife for analytics work and helps me answer questions across the gamut of data sources my company uses (S3, Postgres, etc.). One issue I run into as a terminal-native developer is unweildy queries in the DuckDB CLI being odd to edit since there is not native Vim support. The Fix There's actually an external editor mode that can help with this. This can be ran easily with .edit or \\e , opening up a tempfile with the previous query l",
+      "date": "2026-07-20",
+      "topics": [
+        "duckdb",
+        "sql"
+      ],
+      "description_html": "<h2>The Problem<a href=\"https://quantike.xyz/tidbits/duckdb-editor/#the-problem\"></a> </h2> <p>I use <a href=\"https://duckdb.org/\">DuckDB</a> basically every day. It's a swiss army knife for analytics work and helps me answer questions across the gamut of data sources my company uses (S3, Postgres, etc.). One issue I run into as a terminal-native developer is unweildy queries in the DuckDB CLI being odd to edit since there is not native Vim support.</p> <h2>The Fix<a href=\"https://quantike.xyz/tidbits/duckdb-editor/#the-fix\"></a> </h2> <p>There's actually an <a href=\"https://duckdb.org/docs/lts/clients/cli/editing#external-editor-mode\">external editor mode</a> that can help with this. This can be ran easily with <code>.edit</code> or <code>\\e</code>, opening up a tempfile with the previous query lo…</p>"
+    }
+  ]
+}

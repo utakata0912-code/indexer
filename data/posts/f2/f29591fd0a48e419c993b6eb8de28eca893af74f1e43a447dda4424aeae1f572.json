@@ -1,0 +1,33 @@
+{
+  "url": "https://jack.is/rss.xml",
+  "posts": [
+    {
+      "link": "https://jack.is/posts/posted-with-mkd/",
+      "title": "Posted with MKD",
+      "description": "After moving to Zed as my primary editor, I’ve slowly been working on replacing various tools and nice to haves from VS Code and trying to solve them in Zed. The biggest thing I was missing was a project specific snippet to generate a new post with front matter for me. I had this and could use this to build my front matter easily, but you can’t really do this with Zed. \"Frontmatter\" : { \"scope\" : \"markdown\" , \"prefix\" : \"frontmatter\" , \"body\" : [ \"---\" , \"author: $1\" , \"createdAt: $CURRENT_YEAR-",
+      "date": "2026-05-25",
+      "topics": [
+        "zed-editor"
+      ],
+      "description_html": "<p>After moving to <a href=\"https://zed.dev\">Zed</a> as my primary editor, I’ve slowly been working on replacing various tools and nice to haves from VS Code and trying to solve them in Zed.</p> <p>The biggest thing I was missing was a project specific snippet to generate a new post with front matter for me.</p> <p>I had this and could use this to build my front matter easily, but you can’t really do this with Zed.</p> <pre><code>\"Frontmatter\": {  \"scope\": \"markdown\",  \"prefix\": \"frontmatter\",  \"body\": [    \"---\",    \"author: $1\",    \"createdAt: $CURRENT_YEAR-$CURRENT…</code></pre>"
+    },
+    {
+      "link": "https://jack.is/posts/self-hosting-your-pds/",
+      "title": "Self hosting your PDS with Podman",
+      "description": "Bluesky is great (as evidenced by my multiple posts on it), but I wanted to own my data more than it living on the Bluesky servers. Now I could have just used the standard deployment as shown in the PDS repo , but I wanted to do something a little more fitting my deployment practices. Why A few years ago, I moved my webserver (what runs this site, my PDS, and lots of other services) to CentOS Stream back when that was still viable, then Rocky Linux as the new replacement when Stream sort of died",
+      "date": "2025-11-24",
+      "topics": [],
+      "description_html": "<p>Bluesky is great (as evidenced by my multiple posts on it), but I wanted to own my data more than it living on the Bluesky servers. Now I could have just used the standard deployment as shown <a href=\"https://github.com/bluesky-social/pds\">in the PDS repo</a>, but I wanted to do something a little more fitting my deployment practices.</p> <h2>Why</h2> <p>A few years ago, I moved my webserver (what runs this site, my PDS, and lots of other services) to CentOS Stream back when that was still viable, then Rocky Linux as the new replacement when Stream sort of died…</p>"
+    },
+    {
+      "link": "https://jack.is/posts/comments-api/",
+      "title": "Comments API",
+      "description": "Have we yak shaved enough yet on comments? I don’t think we have, what’s one more post among friends. The problem As mentioned in Bluesky Comments , my posting workflow doesn’t allow me to know the Bluesky post ahead of time. So I thought, well I’ll just use the search API to find the post URL based on my echofeed post. That worked pretty well, but then I saw this skeet: bryan newbold @bnewbold.net please don't use the bsky \"search\" endpoints as a generic API or for automation. it is not designe",
+      "date": "2025-01-26",
+      "topics": [
+        "blog-comments"
+      ],
+      "description_html": "<p>Have we yak shaved enough yet on comments? I don’t think we have, what’s one more post among friends.</p> <h2>The problem</h2> <p>As mentioned in <a href=\"https://jack.is/posts/bluesky-comments/\">Bluesky Comments</a>, my posting workflow doesn’t allow me to know the Bluesky post ahead of time. So I thought, well I’ll just use the search API to find the post URL based on my echofeed post. That worked pretty well, but then I saw this skeet:</p> <a href=\"https://bsky.app/profile/bnewbold.net\"><img src=\"https://cdn.bsky.app/img/avatar/plain/did:plc:44ybard66vv44zksje25o7dz/bafkreiglnysron3h2je7nf6cmvtimuaxi7xe2c7rkxitmks3mzmajnc2ou\" alt=\"bryan newbold\"></a><a href=\"https://bsky.app/profile/bnewbold.net\">bryan newbold</a><a href=\"https://bsky.app/profile/bnewbold.net\">@bnewbold.net</a><a href=\"https://bsky.app/profile/did:plc:44ybard66vv44zksje25o7dz/post/3lg4jigj4dc2v\"><img alt=\"Bluesky\"></a><p>please don't use the bsky \"search\" endpoints as a generic API or for automation. it is not designed f…</p>"
+    }
+  ]
+}

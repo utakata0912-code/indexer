@@ -1,0 +1,36 @@
+{
+  "url": "https://didoesdigital.com/index.xml",
+  "posts": [
+    {
+      "link": "https://didoesdigital.com/blog/typography-for-a-personal-website/",
+      "title": "Typography for a Personal Website",
+      "description": "In a recent update of my website , I switched over from using Crimson Text, Work Sans, and Overpass Mono with lots of heavy font files and fixed fonts to Platypi and Overpass Mono variable fonts. This boosted lighthouse performance from 59 to 93. In this post, I cover some of the decisions and implementation details. Choosing Platypi Platypi is made by an Australian designer and inspired by the platypus: Drawing inspiration from the unusual blend of characteristics observed in the Australian pla",
+      "date": "2026-12-06",
+      "topics": [
+        "typography",
+        "fonts"
+      ],
+      "description_html": "<p>In a <a href=\"https://didoesdigital.com/blog/switching-a-personal-website-from-nextjs-to-zola/\">recent update of my website</a>, I switched over from using Crimson Text, Work Sans, and Overpass Mono with lots of heavy font files and fixed fonts to Platypi and Overpass Mono variable fonts. This boosted lighthouse performance from 59 to 93. In this post, I cover some of the decisions and implementation details.</p> <h2><a href=\"https://didoesdigital.com/blog/typography-for-a-personal-website/#choosing-platypi\">Choosing Platypi</a></h2> <p><a href=\"https://github.com/d-sargent/platypi\">Platypi</a> is made by an Australian designer and inspired by the platypus:</p> <blockquote> <p>Drawing inspiration from the unusual blend of characteristics observed in the Australian plat…</p></blockquote>"
+    },
+    {
+      "link": "https://didoesdigital.com/blog/highlight-styling-for-searches-selections-and-targets/",
+      "title": "Highlight Styling for Searches, Selections, and Targets",
+      "description": "While rewriting the entire styling of my website , I explored some modern CSS , including highlight pseudo-elements and elements. Highlight pseudo-elements and elements I’ve added some new “highlight” styling for search, selection, and target text. For the following examples, the colours are defined like so: --target-text-color: light-dark( #000 , #fff ); --target-text-bg-color: light-dark(var(--color-magenta-400 ), var(--color-magenta-700 )); --selection-bg-color: light-dark(var(--color-gold-40",
+      "date": "2026-12-05",
+      "topics": [
+        "syntax-highlighting",
+        "css",
+        "colors"
+      ],
+      "description_html": "<p>While <a href=\"https://didoesdigital.com/blog/switching-a-personal-website-from-nextjs-to-zola/#tailwind-and-css-modules-became-css\">rewriting the entire styling of my website</a>, I explored <a href=\"https://didoesdigital.com/blog/switching-a-personal-website-from-nextjs-to-zola/#modern-css\">some modern CSS</a>, including highlight pseudo-elements and elements.</p> <h2><a href=\"https://didoesdigital.com/blog/highlight-styling-for-searches-selections-and-targets/#highlight-pseudo-elements-and-elements\">Highlight pseudo-elements and elements</a></h2> <p>I’ve added some new “highlight” styling for search, selection, and target text. For the following examples, the colours are defined like so:</p> <pre><code>--target-text-color: light-dark(#000, #fff);\n--target-text-bg-color: light-dark(var(--color-magenta-400), var(--color-magenta-700));\n\n--selection-bg-color: light-dark(var(--color-gold-400), var…</code></pre>"
+    },
+    {
+      "link": "https://didoesdigital.com/blog/switching-a-personal-website-from-nextjs-to-zola/",
+      "title": "Switching a Personal Website From Next.js to Zola",
+      "description": "I don’t remember exactly which straw it was but I finally broke and decided I wanted to ditch Next.js for my website. I rebuilt my website to use a different framework called Zola . This post is a story about that. It covers what changed, how I changed it, and then why. What changed in the tech stack? Everything. Overall, it’s just less . MDX & JSX handling became components and fewer dependencies I replaced MDX content and JSX components with Markdown plus Zola’s built-in behaviour and Zola’s T",
+      "date": "2026-12-04",
+      "topics": [],
+      "description_html": "<p>I don’t remember exactly which straw it was but I finally broke and decided I wanted to ditch <a href=\"https://nextjs.org/\">Next.js</a> for my website. I rebuilt my website to use a different framework called <a href=\"https://www.getzola.org/\">Zola</a>. This post is a story about that. It covers what changed, how I changed it, and then why.</p> <h2><a href=\"https://didoesdigital.com/blog/switching-a-personal-website-from-nextjs-to-zola/#what-changed-in-the-tech-stack\">What changed in the tech stack?</a></h2> <p>Everything. Overall, it’s just <em>less</em>.</p> <h3><a href=\"https://didoesdigital.com/blog/switching-a-personal-website-from-nextjs-to-zola/#mdx-jsx-handling-became-components-and-fewer-dependencies\">MDX &amp; JSX handling became components and fewer dependencies</a></h3> <p>I replaced <a href=\"https://mdxjs.com/\">MDX</a> content and JSX components with Markdown plus Zola’s built-in behaviour and <a href=\"https://keats.github.io/tera/#components\">Zola’s Ter…</a></p>"
+    }
+  ]
+}

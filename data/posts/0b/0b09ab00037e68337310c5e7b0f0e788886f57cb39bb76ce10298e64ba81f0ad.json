@@ -1,0 +1,38 @@
+{
+  "url": "https://deepanseeralan.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://deepanseeralan.com/tech/instrumental-stretches-part-1/",
+      "title": "BS-RoFormer on an L4: Finding Instrumental Stretches - Part 1",
+      "description": "I wanted a pile of clips that contain music and no voice at all: no lyrics, no humming, no chorus, no ad-libs. Just the stretches in Indian film songs where the singer has stopped and the orchestra carries on. Interludes, openings, bridges. Doing that by ear for a large library is out of the question, so I wanted a pipeline that takes a song and returns timestamps and cut clips for the voice-free parts. This is part 1. It covers the plan, how I built the batch pipeline, what broke while getting",
+      "date": "2026-12-06",
+      "topics": [
+        "music",
+        "audio"
+      ],
+      "description_html": "<p>I wanted a pile of clips that contain music and no voice at all: no lyrics, no humming, no chorus, no ad-libs. Just the stretches in Indian film songs where the singer has stopped and the orchestra carries on. Interludes, openings, bridges.</p> <p>Doing that by ear for a large library is out of the question, so I wanted a pipeline that takes a song and returns timestamps and cut clips for the voice-free parts.</p> <p>This is part 1. It covers the plan, how I built the batch pipeline, what broke while getting…</p>"
+    },
+    {
+      "link": "https://deepanseeralan.com/tech/labrador-answer-evals-part-4/",
+      "title": "labrador ask: Evaluating Local LLM Answers - Part 4",
+      "description": "Part 3 added labrador ask to labrador : a fixed five-stage pipeline that retrieves files, hands them to a local LLM as numbered sources, and checks the answer in code before showing it. This part measures it, the same way part 2 measured search. The short version: a 4 GB model answers 16 of 18 answerable questions correctly in about 15 seconds each, and a single text file in the folder can make it report a passport number that isn’t mine, with a green tick next to it. The benchmark Part 2’s fict",
+      "date": "2026-11-16",
+      "topics": [
+        "data-pipelines",
+        "file-sizes"
+      ],
+      "description_html": "<p><a href=\"https://deepanseeralan.com/tech/labrador-ask-part-3/\">Part 3</a> added <code>labrador ask</code> to <a href=\"https://github.com/deepns/labrador\">labrador</a>: a fixed five-stage pipeline that retrieves files, hands them to a local LLM as numbered sources, and checks the answer in code before showing it.</p> <p>This part measures it, the same way <a href=\"https://deepanseeralan.com/tech/labrador-evals-part-2/\">part 2</a> measured search. The short version: a 4 GB model answers 16 of 18 answerable questions correctly in about 15 seconds each, and a single text file in the folder can make it report a passport number that isn’t mine, with a green tick next to it.</p> <h2>The benchmark</h2> <p>Part 2’s ficti…</p>"
+    },
+    {
+      "link": "https://deepanseeralan.com/tech/labrador-ask-part-3/",
+      "title": "labrador ask: Answers from a Local LLM - Part 3",
+      "description": "Part 1 built labrador , a local multimodal search over a folder on a Mac. Part 2 measured it and fixed the keyword branch, which left the right file in the top five for every one of 114 benchmark queries. That still leaves a step for me. Search hands me the insurance card; I open it and read the member ID off it. For a lot of what I look up (a number, a date, a plan name), the file isn’t what I want. The value inside it is. So labrador now has labrador ask . It answers a question about the index",
+      "date": "2026-11-15",
+      "topics": [
+        "file-search",
+        "files"
+      ],
+      "description_html": "<p><a href=\"https://deepanseeralan.com/tech/labrador-local-multimodal-search/\">Part 1</a> built <a href=\"https://github.com/deepns/labrador\">labrador</a>, a local multimodal search over a folder on a Mac. <a href=\"https://deepanseeralan.com/tech/labrador-evals-part-2/\">Part 2</a> measured it and fixed the keyword branch, which left the right file in the top five for every one of 114 benchmark queries.</p> <p>That still leaves a step for me. Search hands me the insurance card; I open it and read the member ID off it. For a lot of what I look up (a number, a date, a plan name), the file isn’t what I want. The value inside it is.</p> <p>So labrador now has <code>labrador ask</code>. It answers a question about the indexed…</p>"
+    }
+  ]
+}

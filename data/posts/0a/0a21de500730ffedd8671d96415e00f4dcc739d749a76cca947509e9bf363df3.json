@@ -1,0 +1,35 @@
+{
+  "url": "https://thibaud.space/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://thibaud.space/2026/12/-wswitch-wswitch-default-wswitch-enum-and-you.html",
+      "title": "-Wswitch, -Wswitch-default, -Wswitch-enum and You",
+      "description": "Gcc and clang offer three different flags to control the warnings they generate on switch statements. -Wswitch -Wswitch-default -Wsiwtch-enum Which ones should you enable, and why? Switches over enumerations Consider the following snippet enum class Color { Red, Green, Blue }; std::string to_string(Color color) { switch (color) { case Color::Red: return \"Red\"; case Color::Green: return \"Green\"; case Color::Blue: return \"Blue\"; } } --> The switch seems exhaustive, but the compiler will complain a",
+      "date": "2026-12-10",
+      "topics": [
+        "c++"
+      ],
+      "description_html": "<p>Gcc and clang offer three different flags to control the warnings they generate on switch statements.</p> <ul> <li><p>-Wswitch</p></li> <li><p>-Wswitch-default</p></li> <li><p>-Wsiwtch-enum</p></li> </ul> <p>Which ones should you enable, and why?</p> <h2>Switches over enumerations</h2> <p>Consider the following snippet</p> <p>The switch seems exhaustive, but the compiler will complain about it</p> <pre>$ g++ -Wall -Wextra switch-test.cpp -o switch-test\nswitch-test.cpp:12:1: warning: control reaches end of non-void function [-Wreturn-type]\n12 | }\n   | ^\n</pre> <p>Here’s a fun fact: in C++, it is valid for…</p>"
+    },
+    {
+      "link": "https://thibaud.space/2026/11/meson-should-you-use-it.html",
+      "title": "Meson: Should you use it?",
+      "description": "Coming from the world of janky Makefiles held together by years of accumulated cruft that nobody dares look at for too long, Meson is a breath of fresh air. The declarative syntax makes it easier to understand the structure of the build. The question then is: if you are starting a greenfield project today, should you use Meson , CMake , or something else? Meson is just enough Compared to CMake, with its million variables and many ways of doing things, Meson is just enough . It imposes a structur",
+      "date": "2026-11-24",
+      "topics": [
+        "build-systems"
+      ],
+      "description_html": " <p>Coming from the world of janky Makefiles held together by years of accumulated cruft that nobody dares look at for too long, Meson is a breath of fresh air. The declarative syntax makes it easier to understand the structure of the build.</p> <p>The question then is: if you are starting a greenfield project today, should you use <a href=\"https://mesonbuild.com/\">Meson</a>, <a href=\"https://cmake.org/\">CMake</a>, or something else?</p> <h2>Meson is <em>just enough</em></h2> <p>Compared to CMake, with its million variables and many ways of doing things, Meson is <em>just enough</em>. It imposes a structure a…</p>"
+    },
+    {
+      "link": "https://thibaud.space/2026/11/pydantic-in-100-lines-part-2.html",
+      "title": "Pydantic in 100 Lines (Part 2)",
+      "description": "In part 1 of this series we implemented a validator for dataclasses, but we left some important features untouched. Storing a list in a dataclass is hardly an advaced feature. What about dictionaries, and unions? Are they so hard to implement? Let’s try, and see for ourselves. To validate the types of the dataclass fields, we wrote a hydrate_dataclass function, that loops through all the fields of the dataclass, and calls _coerce on each one. def hydrate_dataclass [ T ]( cls : type [ T ], data :",
+      "date": "2026-11-02",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>In <a href=\"https://thibaud.space/2026/10/pydantic-in-100-lines-part-1.html\">part 1</a> of this series we implemented a validator for dataclasses, but we left some important features untouched.</p> <p>Storing a list in a dataclass is hardly an advaced feature. What about dictionaries, and unions? Are they so hard to implement?</p> <p>Let’s try, and see for ourselves.</p> <p>To validate the types of the dataclass fields, we wrote a hydrate_dataclass function, that loops through all the fields of the dataclass, and calls _coerce on each one.</p> <pre>def hydrate_dataclass[T](cls: type[T], data: dict[str…</pre>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://vigji.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://vigji.github.io/blog/olmo-reward-seeking/",
+      "title": "Does RLVR make Olmo a reward seeker? No",
+      "description": "tl;dr # I tried to replicate Measuring Reward-Seeking via Contrastive Belief Updates by Apollo Research and OpenAI using Olmo 3 checkpoints pre and post RLVR. Bad for my research, good for Olmo’s alignment, the effect did not replicate there. Introduction # I found Measuring Reward-Seeking via Contrastive Belief Updates by Apollo Research and OpenAI an interesting and clever paper. The authors find a way to detect whether a model can be described as a reward seeker ( Cotra, 2022 ; Carlsmith, 202",
+      "date": "2026-12-04",
+      "topics": [
+        "reinforcement-learning"
+      ],
+      "description_html": "<h2> tl;dr <a href=\"https://vigji.github.io/blog/olmo-reward-seeking/#tldr\">#</a> </h2> <p>I tried to replicate <a href=\"https://arxiv.org/abs/2607.18966\">Measuring Reward-Seeking via Contrastive Belief Updates</a> by Apollo Research and OpenAI using Olmo 3 checkpoints pre and post RLVR. Bad for my research, good for Olmo’s alignment, the effect did not replicate there.</p> <h2> Introduction <a href=\"https://vigji.github.io/blog/olmo-reward-seeking/#introduction\">#</a> </h2> <p>I found <a href=\"https://arxiv.org/abs/2607.18966\">Measuring Reward-Seeking via Contrastive Belief Updates</a> by Apollo Research and OpenAI an interesting and clever paper. The authors find a way to detect whether a model can be described as a <em>reward seeker</em> (<a href=\"https://www.alignmentforum.org/posts/pRkFkzwKZ2zfa3R6H/without-specific-countermeasures-the-easiest-path-to-transformative-ai-likely-leads-to-ai-takeover\">Cotra, 2022</a>; <a href=\"https://arxiv.org/abs/2311.08379\">Carlsmith, 2023</a>)…</p>"
+    },
+    {
+      "link": "https://vigji.github.io/blog/muse-spark-charter/",
+      "title": "Leaking Muse's Charter, Meta's model spec",
+      "description": "TL;DR: Meta’s open-weights model Muse Spark Open often mentions a “Charter” in its chain of thought. By eliciting it piece by piece, I reconstructed a large part of that document from the CoT. You can explore the reconstruction here , with passages linked to the transcripts that produced them. Note: everything below is reconstructed from model outputs, not from a leaked document, and relatively unpolished. Take it with a grain of salt. While interacting with the recently released Muse Spark Open",
+      "date": "2026-10-29",
+      "topics": [],
+      "description_html": "<p><strong>TL;DR:</strong> Meta’s open-weights model Muse Spark Open often mentions a “Charter” in its chain of thought. By eliciting it piece by piece, I reconstructed a large part of that document from the CoT. You can explore the reconstruction <a href=\"https://vigji.github.io/muse-spark-open-charter/\">here</a>, with passages linked to the transcripts that produced them.</p> <p><em>Note: everything below is reconstructed from model outputs, not from a leaked document, and relatively unpolished. Take it with a grain of salt.</em></p> <p>While interacting with the recently released <a href=\"https://openrouter.ai/meta/muse-spark-open\">Muse Spark Open</a>,…</p>"
+    },
+    {
+      "link": "https://vigji.github.io/blog/prompting-claude-summariser/",
+      "title": "It's models all the way down",
+      "description": "I have recently been paying attention to the little summariser that lets us read Claude’s overall thinking strategy without leaking the details of it (preventing distillation, I guess). I had never thought about the fact that summarisation must be powered by a model as well, until it suddenly came out with its own voice as I was trying to talk Claude into steering its CoT: 2026-06-03_58a10c5f_reflecting_on_past_chain_of_thought_reasoning.md · turn #26 Thinking panel I notice the original thinkin",
+      "date": "2026-06-23",
+      "topics": [
+        "llms",
+        "claude",
+        "reasoning"
+      ],
+      "description_html": " <img src=\"https://vigji.github.io/blog/prompting-claude-summariser/hindoo-earth.svg\" alt=\"The Hindoo Earth: the world resting on elephants standing on a turtle, engraving from Popular Science Monthly, 1877\"> <p>I have recently been paying attention to the little summariser that lets us read Claude’s overall thinking strategy without leaking the details of it (preventing distillation, I guess). I had never thought about the fact that summarisation must be powered by a model as well, until it suddenly came out with its own voice as I was trying to talk Claude into steering its CoT:</p> <a href=\"https://huggingface.co/datasets/vigji/claude-cot-summarizer-evidence/blob/main/transcripts/2026-06-03_58a10c5f_reflecting_on_past_chain_of_thought_reasoning.md\">2026-06-03_58a10c5f_reflecting_on_past_chain_of_thought_reasoning.md</a> · turn #26 Thinking panel <p>I notice the original thinkin…</p>"
+    }
+  ]
+}

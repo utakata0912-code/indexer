@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.esc.sh/rss/",
+  "posts": [
+    {
+      "link": "https://newsletter.esc.sh/p/performance-penalty-in-gos-default",
+      "title": "Performance Penalty in Go’s default HTTP Client (and some Kernel Spelunking)",
+      "description": "Preface What started out as a fun experiment with Golang HTTP client, ended up with Linux Kernel lessons. Don’t skip the last part of the post. TL;DR Tune your MaxIdleConnsPerHost in your Go HTTP Client - if you use HTTP/1.1 (or check anyway, you never know what you will learn) Linux Kernel port assignments get slow (and uses a lot of CPU) if you opened & closed too many connections too quickly Background Last year I wrote about the (since fixed) GOMAXPROCS performance penalty in Kubernetes. You",
+      "date": "2026-11-19",
+      "topics": [
+        "golang"
+      ],
+      "description_html": "<h2>Preface</h2><p>What started out as a fun experiment with Golang HTTP client, ended up with Linux Kernel lessons. Don’t skip the last part of the post.</p><h2>TL;DR</h2><ul><li><p>Tune your <code>MaxIdleConnsPerHost</code> in your Go HTTP Client - if you use HTTP/1.1 (or check anyway, you never know what you will learn)</p></li><li><p>Linux Kernel port assignments get slow (and uses a lot of CPU) if you opened &amp; closed too many connections too quickly</p></li></ul><h2>Background</h2><p>Last year I wrote about the (since fixed) <code>GOMAXPROCS</code> performance penalty in Kubernetes. You can c…</p>"
+    },
+    {
+      "link": "https://newsletter.esc.sh/p/observability-for-coding-agents-claude",
+      "title": "Observability for coding agents (Claude Code & Pi)",
+      "description": "In this blog post, I am sharing my experience setting up observability for coding agents. Specifically Claude Code and Pi. Why I wanted to learn what the current observability tooling for coding agents look like. Also I was curious to see my own usage. I have been using the $20 Claude and ChatGPT subscriptions for my personal vibing and I wanted to see how much API equivalent usage I was stacking up. Actually, the real reason is that I really like colorful Grafana dashboards, I have a thing for",
+      "date": "2026-11-18",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>In this blog post, I am sharing my experience setting up observability for coding agents. Specifically Claude Code and Pi. </p><h2>Why</h2><p>I wanted to learn what the current observability tooling for coding agents look like. Also I was curious to see my own usage. I have been using the $20 Claude and ChatGPT subscriptions for my personal vibing and I wanted to see how much API equivalent usage I was stacking up. </p><p>Actually, the real reason is that I really like colorful Grafana dashboards, I have a thing for t…</p>"
+    },
+    {
+      "link": "https://newsletter.esc.sh/p/claude-code-to-pi",
+      "title": "Why I switched from Claude Code to a Custom Coding Agent (Pi)",
+      "description": "I had been a Claude Code user ever since it was released. I used it daily for my work as well as for personal hobby projects. It served me much better than the competition such as Cursor and Codex. But as I started relying on it more heavily, I noticed something felt off. I was fighting Claude Code more and more — it wasn't following my instructions properly anymore. I'd be brainstorming something with half-baked ideas and instead of pushing back or questioning my framing, it would be so eager t",
+      "date": "2026-04-25",
+      "topics": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "description_html": "<img src=\"https://substackcdn.com/image/fetch/$s_!EuCW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4c4294d-cf32-4791-83d5-e4fc979d6410_2000x993.png\" alt=\"\"><p>I had been a Claude Code user ever since it was released. I used it daily for my work as well as for personal hobby projects. It served me much better than the competition such as Cursor and Codex. But as I started relying on it more heavily, I noticed something felt off. I was fighting Claude Code more and more — it wasn't following my instructions properly anymore.</p><p>I'd be brainstorming something with half-baked ideas and instead of pushing back or questioning my framing, it would be so eager to…</p>"
+    }
+  ]
+}

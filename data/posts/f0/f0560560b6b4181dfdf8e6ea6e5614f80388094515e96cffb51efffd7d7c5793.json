@@ -1,0 +1,37 @@
+{
+  "url": "https://www.naut.ca/blog/rss/index.rss",
+  "posts": [
+    {
+      "link": "https://www.naut.ca/blog/2026/11/21/arm64-vm-on-macos-with-libvirt-qemu-2026/",
+      "title": "ARM64 VM on macOS with libvirt + QEMU (2026)",
+      "description": "Recently, QEMU 11.1 was updated to use GIC version 3, which delegates interrupt handling to Hypervisor.framework, reducing idle power usage by up to 80% ! Many fixes from my previous article are no longer needed, and I've updated and simplified the installation guide. I'm now using the serial console to install Ubuntu, but you can always add the VNC block in the libvirt config for a graphical install. This guide has also been tested using a Debian 13 image. Installing libvirt and QEMU First, ins",
+      "date": "2026-11-21",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": "<p><img src=\"https://www.naut.ca/blog/content/images/2026/11/Screenshot-2026-11-21-at-1.33.14-PM-32c.png\" alt=\"Screenshot-2026-11-21-at-1.33.14-PM-32c\"></p> <p>Recently, <a href=\"https://github.com/omacom/try-omarchy/pull/62\">QEMU 11.1 was updated</a> to use GIC version 3, which delegates interrupt handling to Hypervisor.framework, reducing idle power usage by <strong>up to 80%</strong>! Many fixes from my <a href=\"https://www.naut.ca/blog/2021/12/09/arm64-vm-on-macos-with-libvirt-qemu/\">previous article</a> are no longer needed, and I've updated and simplified the installation guide. I'm now using the serial console to install Ubuntu, but you can always add the VNC block in the libvirt config for a graphical install. This guide has also been tested using a Debian 13 image.</p> <h3>Installing libvirt and QEMU</h3> <ol> <li>First, inst…</li></ol>"
+    },
+    {
+      "link": "https://www.naut.ca/blog/2026/11/14/jellyfin-hdr-tonemap-on-legacy-intel-gpus/",
+      "title": "Jellyfin HDR Tonemap on Legacy Intel GPUs",
+      "description": "Debian 13 (Trixie) stopped supporting Jellyfin HDR Tonemapping on older Intel iGPUS, since the intel-opencl-icd package was removed. During a transcode, HDR content would look grey and washed-out. While installing the older .deb packages for Intel's Compute Runtime worked, it required a workaround to spoof the version of the libigdgmm12 package so it would not be overwritten. Since late 2024, Intel has stopped supporting OpenCL for the GPUs listed below. Intel HD Graphics: 500, 505 (Apollo Lake)",
+      "date": "2026-11-14",
+      "topics": [
+        "hdr",
+        "gpu"
+      ],
+      "description_html": "<p>Debian 13 (Trixie) stopped supporting Jellyfin HDR Tonemapping on older Intel iGPUS, since the <code>intel-opencl-icd</code> package was removed. During a transcode, HDR content would look grey and washed-out. While installing the older .deb packages for <a href=\"https://github.com/intel/compute-runtime/releases/tag/24.35.30872.22\">Intel's Compute Runtime</a> worked, it required a workaround to spoof the version of the <code>libigdgmm12</code> package so it would not be overwritten. Since late 2024, Intel has stopped supporting OpenCL for the GPUs listed below.</p> <ul> <li><strong>Intel HD Graphics:</strong> 500, 505 (Apollo Lake)…</li></ul>"
+    },
+    {
+      "link": "https://www.naut.ca/blog/2026/11/05/the-hackintosh-reborn-with-ai/",
+      "title": "The Hackintosh Reborn... with AI",
+      "description": "A \"Hackintosh\" is the feat of running macOS on non-Apple hardware, and has a history dating back to the late 1980s. Almost a decade ago, I released a hackintosh guide on running macOS 10.14 through a VM with an x86 host. At the time KVM and PCI passthrough were relatively new technologies, and this guide allowed near-native performance with GPU acceleration. A few years passed by, and we saw Apple release the first ARM-based Mac in 2021, the M1 MacBook Air. The timing was impeccable, Intel was u",
+      "date": "2026-11-05",
+      "topics": [
+        "mac",
+        "macbooks"
+      ],
+      "description_html": "<p>A \"Hackintosh\" is the feat of running macOS on non-Apple hardware, and has a history dating back to the late 1980s. Almost a decade ago, I released a <a href=\"https://github.com/yoonsikp/macOS-KVM-PCI-Passthrough\">hackintosh guide</a> on running macOS 10.14 through a VM with an x86 host. At the time KVM and PCI passthrough were relatively new technologies, and this guide allowed near-native performance with GPU acceleration.</p> <p>A few years passed by, and we saw Apple release the first ARM-based Mac in 2021, the M1 MacBook Air. The timing was impeccable, Intel was u…</p>"
+    }
+  ]
+}

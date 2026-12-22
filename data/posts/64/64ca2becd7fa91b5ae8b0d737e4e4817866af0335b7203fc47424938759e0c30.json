@@ -1,0 +1,37 @@
+{
+  "url": "https://www.macchaffee.com/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.macchaffee.com/blog/2026/am-i-the-problem/",
+      "title": "Am I the problem? Interviewing another team to find out.",
+      "description": "I'd like to thank ngrok for supporting my \"art\" (weird ranty tech blog posts). They paid me to write this post, but the opinions and stories here are my own. Many years ago, I was working in DevOps at Cisco. This was my first job out of college, so I had all the energy and wisdom of a sledgehammer. I fondly remember eating those Sysco burrito bowls from the Cisco cafeteria and getting flakes of fried tortilla all over my $3,000 laptop. A good friend of mine referred me to that job, and it was gr",
+      "date": "2026-08-07",
+      "topics": [
+        "careers",
+        "work-life-balance",
+        "teams"
+      ],
+      "description_html": " <blockquote> <p>I'd like to thank <a href=\"https://ngrok.com/\">ngrok</a> for supporting my \"art\" (weird ranty tech blog posts). They paid me to write this post, but the opinions and stories here are my own.</p> </blockquote> <p>Many years ago, I was working in DevOps at Cisco. This was my first job out of college, so I had all the energy and wisdom of a sledgehammer. I fondly remember eating those Sysco burrito bowls from the Cisco cafeteria and getting flakes of fried tortilla all over my $3,000 laptop.</p> <p>A good friend of mine referred me to that job, and it was gr…</p>"
+    },
+    {
+      "link": "https://www.macchaffee.com/blog/2025/self-hosting-on-a-knowledge-budget/",
+      "title": "Self-hosting on a (knowledge) budget",
+      "description": "If I'm being honest, I feel like a lot of the technology we use day-to-day isn't super necessary if not actively harmful. But some technology is really helpful in the right context, like how moving a court hearing online can help people avoid being abducted by ICE. So we still need some technology, and the goal should be using technology that's accountable to and understandable by the people using it. The self-hosting movement has been on a mission to get technology into the hands of individuals",
+      "date": "2025-09-01",
+      "topics": [
+        "self-hosting"
+      ],
+      "description_html": "<p>If I'm being honest, I feel like a lot of the technology we use day-to-day isn't super necessary if not actively harmful. But some technology is really helpful in the right context, like how moving a court hearing online can help people avoid being abducted by ICE.</p> <p>So we still need some technology, and the goal should be using technology that's accountable to and understandable by the people using it. The self-hosting movement has been on a mission to get technology into the hands of individuals…</p>"
+    },
+    {
+      "link": "https://www.macchaffee.com/blog/2025/security-treadmill/",
+      "title": "Avoid building a security treadmill",
+      "description": "Recently, a ticket came across my desk asking for help with stopping people from using a free GPU service to mine cryptocurrencies. The tool they requested to do this was Falco , an eBPF-powered agent that runs in a Kubernetes cluster, watching for suspicious syscalls using a set of rules. To detect cryptomining, the default rules can detect outbound network connections to common miner pools by watching the syscalls sendto , sendmsg , and connect . So I dutifully deployed Falco itself, plus falc",
+      "date": "2025-03-23",
+      "topics": [
+        "security"
+      ],
+      "description_html": "<p>Recently, a ticket came across my desk asking for help with stopping people from using a free GPU service to mine cryptocurrencies. The tool they requested to do this was <a href=\"https://falco.org/docs/\">Falco</a>, an eBPF-powered agent that runs in a Kubernetes cluster, watching for suspicious syscalls using a set of rules. To detect cryptomining, <a href=\"https://github.com/falcosecurity/rules/blob/371e43167e1b70ef0600d8fd30c8a338663ccb56/rules/falco-sandbox_rules.yaml#L1481\">the default rules can detect outbound network connections to common miner pools</a> by watching the syscalls <code>sendto</code>, <code>sendmsg</code>, and <code>connect</code>. So I dutifully deployed Falco itself, plus <a href=\"https://github.com/falcosecurity/falcosidekick\">falcosid…</a></p>"
+    }
+  ]
+}

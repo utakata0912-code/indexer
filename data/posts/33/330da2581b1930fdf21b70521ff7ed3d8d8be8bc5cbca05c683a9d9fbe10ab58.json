@@ -1,0 +1,33 @@
+{
+  "url": "https://kisaragi-hiu.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://kisaragi-hiu.com/review-2026-11/",
+      "title": "Review for November 2026",
+      "description": "In other words, not going great. Taiwan has a 青壯世代心理支持方案 (mental health support system for 15-45 year olds) thing which gives three free counseling sessions for a given year (the government then reimburses the counseling provider), so I took advantage of that. It was quite helpful for at least somewhat stablizing my mood or maybe providing a bit of an anchor.",
+      "date": "2026-12-02",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p> <img src=\"https://kisaragi-hiu.com/螢幕截圖_20261202_222729.png\" alt=\"/螢幕截圖_20261202_222729.png\"></p> <p> In other words, not going great.</p> <p> Taiwan has a 青壯世代心理支持方案 (mental health support system for 15-45 year olds) thing which gives three free counseling sessions for a given year (the government then reimburses the counseling provider), so I took advantage of that. It was quite helpful for at least somewhat stablizing my mood or maybe providing a bit of an anchor.</p>"
+    },
+    {
+      "link": "https://kisaragi-hiu.com/projects/taigikeyboard-packaging/",
+      "title": "Linux Packaging for Taigi Keyboard",
+      "description": "More easily installable and upgradable packages for siansiansu's Taigi Keyboard . Ubuntu https://launchpad.net/~kisaragi-hiu/+archive/ubuntu/taigikeyboard sudo add-apt-repository ppa:kisaragi-hiu/taigikeyboard sudo apt update sudo apt install fcitx5-taigikeyboard sudo apt install ibus-taigikeyboard Fedora https://copr.fedorainfracloud.org/coprs/kisaragi-hiu/taigikeyboard/ sudo dnf copr enable kisaragi-hiu/taigikeyboard sudo dnf install fcitx5-taigikeyboard sudo dnf install ibus-taigikeyboard ope",
+      "date": "2026-09-29",
+      "topics": [
+        "keyboards"
+      ],
+      "description_html": "<p> More easily installable and upgradable packages for siansiansu's <a href=\"https://taigikeyboard.tw\">Taigi Keyboard</a>.</p> <h2> Ubuntu <a href=\"https://launchpad.net/~kisaragi-hiu/+archive/ubuntu/taigikeyboard\">https://launchpad.net/~kisaragi-hiu/+archive/ubuntu/taigikeyboard</a> </h2> <pre><code>sudo add-apt-repository ppa:kisaragi-hiu/taigikeyboard\nsudo apt update\nsudo apt install fcitx5-taigikeyboard\nsudo apt install ibus-taigikeyboard</code></pre> <h2> Fedora <a href=\"https://copr.fedorainfracloud.org/coprs/kisaragi-hiu/taigikeyboard/\">https://copr.fedorainfracloud.org/coprs/kisaragi-hiu/taigikeyboard/</a> </h2> <pre><code>sudo dnf copr enable kisaragi-hiu/taigikeyboard\nsudo dnf install fcitx5-taigikeyboard\nsudo dnf install ibus-taigikeyboard</code></pre> <h2> open…</h2>"
+    },
+    {
+      "link": "https://kisaragi-hiu.com/generic-let-alist/",
+      "title": "let-alist but for any collection",
+      "description": "let-alist is great: ( let-alist ' (( a . (( b . \"nested-value\" )))) . a.b ) nested-value but it only supports alists. Surely it's not that hard to make a version that uses (map-elt map key) instead of (cdr (assq key alist)) ? What It sure wasn't. After about 10 minutes of hacking: ( require 'let-alist ) ( defun let-map--list-to-sexp ( list var ) \"Turn symbols LIST into recursive calls to `map-elt' or `seq-elt' on VAR.\" ( let (( sym ( car list )) ( rest ( if ( cdr list ) ( let-map--list-to-sexp (",
+      "date": "2026-09-14",
+      "topics": [],
+      "description_html": "<p> <code>let-alist</code> is great:</p> <pre><code>(let-alist '((a . ((b . \"nested-value\"))))\n .a.b)</code></pre> <pre>nested-value\n</pre> <p> but it only supports alists. Surely it's not that hard to make a version that uses <code>(map-elt map key)</code> instead of <code>(cdr (assq key alist))</code>?</p> <h2> What </h2> <p>It sure wasn't. After about 10 minutes of hacking:</p> <pre><code>(require 'let-alist)\n\n(defun let-map--list-to-sexp (list var)\n \"Turn symbols LIST into recursive calls to `map-elt' or `seq-elt' on VAR.\"\n (let ((sym (car list))\n (rest (if (cdr list) (let-map--list-to-sexp (cdr list) var)\n var)))…</code></pre>"
+    }
+  ]
+}

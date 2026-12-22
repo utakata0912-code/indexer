@@ -1,0 +1,36 @@
+{
+  "url": "https://www.abarrak.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.abarrak.com/2026/05/07/oci-object-store-as-fs",
+      "title": null,
+      "description": "Since 2024 Storage Gateway is removed from oracle cloud infrastructure . However, there are other options mentioned to use buckets in OCI as file system. Detailed in this article. Options 1) Access via OCIFs. This is the most viable option to use the bucket as file-system, from the workload VM or server. For this option, you’ll need to set up OCI config and API Key, configured somewhere , then use it for the tool. Install the OCI CLI. # On RHEL-based OS .. sudo dnf python36-oci-cli # Or install",
+      "date": "2026-05-06",
+      "topics": [
+        "oracle-database",
+        "filesystems"
+      ]
+    },
+    {
+      "link": "https://www.abarrak.com/2025/04/07/testing-active-record-integration-in-libs",
+      "title": null,
+      "description": "When I was writing the expiry calculator gem (extracted from a license management system), the library’s main logic has some sort of integration with ActiveRecord , and I needed to verify that the easy way. Mocking the built-in active record connection pool and tables mapping showed to be cumbersome and may not ideally allow to validate the intended behaviour. Luckily, I found pieces in SO and Github to do the unit testing in few simple steps, with on the fly db (Sqlite). I have put it together",
+      "date": "2025-04-06",
+      "topics": [
+        "ruby",
+        "ruby-on-rails",
+        "testing"
+      ]
+    },
+    {
+      "link": "https://www.abarrak.com/2024/11/12/virtualization-overview",
+      "title": null,
+      "description": "This post reviews four main virtualization options in short. 💡 VM technologies are essentially considered by people when addressing on-premise use cases or when building DR for data centers. VMware Virtualization Started at (2003). Offers type-1 hypervisor that runs on bare-metal called ESXi with minimum disk image footprint (32MB), with resources, storage, and networking capabilities, and UI console (DCUI) . Includes distributed management system (vCenter) for managing ESXi hosts, access contro",
+      "date": "2024-11-11",
+      "topics": [
+        "virtualization",
+        "vmware"
+      ]
+    }
+  ]
+}

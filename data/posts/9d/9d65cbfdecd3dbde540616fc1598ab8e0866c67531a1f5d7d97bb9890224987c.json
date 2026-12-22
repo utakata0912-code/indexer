@@ -1,0 +1,31 @@
+{
+  "url": "https://steveharrison.dev/rss",
+  "posts": [
+    {
+      "link": "https://steveharrison.dev/layering-shadows/",
+      "title": "Layering Shadows",
+      "description": "Today, I was using ElevenLabs , and I simply love the drop shadow around their input boxes! Asking Claude to tell me how it was constructed, I realised that it was actually made up of six shadows, stacked to build up the effect. Here’s the CSS behind it, which comes from ElevenLabs’ shadow-natural-md Tailwind class: box-shadow : 0 0 0 1px rgba(0, 0, 0, 0 .06 ), 0 1px 1px -0 .5px rgba(0, 0, 0, 0 .06 ), 0 3px 3px -1 .5px rgba(0, 0, 0, 0 .06 ), 0 6px 6px -3px rgba(0, 0, 0, 0 .06 ), 0 12px 12px -6px",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>Today, I was using <a href=\"https://elevenlabs.io/\">ElevenLabs</a>, and I simply love the drop shadow around their input boxes!</p> <p><img src=\"https://steveharrison.dev/content/media/layering-shadows/screenshot-2026-12-15-at-12-11-03-pm.png\" alt=\"Alt text\"></p> <p>Asking Claude to tell me how it was constructed, I realised that it was actually made up of six shadows, stacked to build up the effect. Here’s the CSS behind it, which comes from ElevenLabs’ <code>shadow-natural-md</code> Tailwind class:</p> <pre><code>box-shadow:  0 0 0 1px rgba(0, 0, 0, 0.06),  0 1px 1px -0.5px rgba(0, 0, 0, 0.06),  0 3px 3px -1.5px rgba(0, 0, 0, 0.06),  0 6px 6px -3px rgba(0, 0, 0, 0.06),  0 12px 12px -6px rgba(0, 0,…</code></pre>"
+    },
+    {
+      "link": "https://steveharrison.dev/reviewing-ai-work-with-change-previews/",
+      "title": "Reviewing AI work with change previews",
+      "description": "Now that we’re using AI tools to generate code, the bottleneck is reviewing the changes to make sure the agent has done the right thing. I’ve been spending a lot more time doing a mix of manual testing, reviewing code diffs, and reading AI summaries. It involves a lot of context switching: you may be reading a diff, then you want to read the AI summary of changes, then you want to spin up a dev server for that worktree, and then you want to revert to a git commit before the changes to double-che",
+      "date": "2026-09-16",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Now that we’re using AI tools to generate code, the bottleneck is reviewing the changes to make sure the agent has done the right thing. I’ve been spending a lot more time doing a mix of manual testing, reviewing code diffs, and reading AI summaries.</p> <p>It involves a lot of context switching: you may be reading a diff, then you want to read the AI summary of changes, then you want to spin up a dev server for that worktree, and then you want to revert to a git commit before the changes to double-che…</p>"
+    },
+    {
+      "link": "https://steveharrison.dev/showdirectorypicker-opens-up-a-whole-new-world/",
+      "title": "window.showDirectoryPicker opens up a whole new world",
+      "description": "Chrome introduced a new API, window.showDirectoryPicker() that allows the user to grant access to a directory on their computer and allow a website to read/write everything inside. Examples that have been thrown around are a local-first notes app, where you can grant it access to a folder full of Markdown notes, and you own the data rather than it being squirrelled away in some cloud service. The other day I was getting nostalgic about Apple’s Aperture UI and wondered whether Claude could create",
+      "date": "2026-06-22",
+      "topics": [],
+      "description_html": "<p>Chrome introduced a new API, <code>window.showDirectoryPicker()</code> that allows the user to grant access to a directory on their computer and allow a website to read/write everything inside.</p> <p>Examples that have been thrown around are a local-first notes app, where you can grant it access to a folder full of Markdown notes, and you own the data rather than it being squirrelled away in some cloud service.</p> <p>The other day I was getting nostalgic about Apple’s <a href=\"https://en.wikipedia.org/wiki/Aperture_(software)\">Aperture</a> UI and wondered whether Claude could create…</p>"
+    }
+  ]
+}

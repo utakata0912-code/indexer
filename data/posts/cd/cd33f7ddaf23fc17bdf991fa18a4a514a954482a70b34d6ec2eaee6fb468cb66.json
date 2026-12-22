@@ -1,0 +1,34 @@
+{
+  "url": "https://blog.bmh.io/index.xml",
+  "posts": [
+    {
+      "link": "http://blog.bmh.io/projects/mcp-snapotter/",
+      "title": "mcp-snapotter",
+      "description": "mcp-snapotter is an MCP server for SnapOtter , a self-hosted file-processing platform. It exposes SnapOtter’s 243 tools to any MCP-compatible client ( Claude Code , Claude Desktop , etc.) through a clean, discoverable interface. Instead of flooding the model’s context with 243 near-identical tools, it exposes eight generic ones and indexes the OpenAPI spec for discovery: Tool Purpose snapotter_list_tools Browse/search the catalog by section or keyword snapotter_describe_tool Show a tool’s docume",
+      "date": "2026-08-30",
+      "topics": [
+        "mcp",
+        "tools"
+      ]
+    },
+    {
+      "link": "http://blog.bmh.io/projects/tessera/",
+      "title": "Tessera",
+      "description": "Tessera answers: given where I live and the institutions I want access to, what is the cheapest legal combination of museum memberships that covers them? Models the U.S. reciprocal-network landscape (NARM, ASTC, AHS, ROAM, MARP, ACM, AZA, Time Travelers), encodes per-network/per-institution exclusion rules as Datalog ( Ascent ), and solves membership-selection as weighted set-cover. All- Rust stack, only generated JavaScript: Leptos WASM SPA for the web UI Ascent Datalog for rule encoding Pure-R",
+      "date": "2026-07-04",
+      "topics": [
+        "museums"
+      ]
+    },
+    {
+      "link": "http://blog.bmh.io/projects/namor/",
+      "title": "namor",
+      "description": "Namor is a pronounceable-name generator that uses corpus-based phonotactics rather than random letters. Instead of producing gibberish like “xqztl,” it learns which sound combinations are plausible by analyzing real name patterns. How it works: Syllabification — breaks training names into onset, nucleus, and coda Frequency extraction — counts how often each pattern appears in real names Weighted sampling — generates new names by probabilistically combining patterns Trained on 43 language corpora",
+      "date": "2026-01-28",
+      "topics": [
+        "pronunciation",
+        "naming"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://pwning.systems/index.xml",
+  "posts": [
+    {
+      "link": "https://pwning.systems/posts/llm-memory-program-analysis/",
+      "title": "I accidentally turned LLM memory into program analysis",
+      "description": "Over the past few months I have been playing around quite a bit with LLM agents, particularly for vulnerability research. They are becoming surprisingly good at navigating large codebases, explaining unfamiliar subsystems and helping explore potential attack surfaces. However, once an investigation starts taking a few hours, I kept running into the same problem: the model would slowly lose track of what we had actually established. It might suggest an approach that we had already ruled out, forg",
+      "date": "2026-08-28",
+      "topics": [
+        "llms",
+        "ai-coding",
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://pwning.systems/posts/easy-apple-kernel-bug/",
+      "title": "A tale of a simple Apple kernel bug",
+      "description": "Earlier this year, I discovered a flaw in XNU , which is the kernel that Apple uses on both macOS and iOS. While it’s not a particularly complicated flaw, I wanted to explain how I discovered it and how it works, both so that I can motivate others and so that they can learn from my discovery. Within the memdev.c file (the ramdisk device driver), I found the source of the vulnerability, which was a write/read operation that exceeded the allowed range. Why are ramdisks such an intriguing target to",
+      "date": "2022-10-31",
+      "topics": [
+        "computer-memory"
+      ]
+    },
+    {
+      "link": "https://pwning.systems/posts/php_filter_var_shenanigans/",
+      "title": "PHP filter_var shenanigans",
+      "description": "It is likely that we have all seen PHP filters that prevent us from encountering vulnerabilities. Here in this blog post, I’ll walk you through my thought process for bypassing a filter by looking for a bug in the filter itself in order to reach a bug! Let’s pretend we have the following code, which passes some user-input to filter_var() and uses the FILTER_VALIDATE_DOMAIN or FILTER FLAG HOSTNAME flag. This adds the functionality to validate hostnames on a per-host rationale (this means that the",
+      "date": "2022-03-26",
+      "topics": [
+        "php"
+      ]
+    }
+  ]
+}

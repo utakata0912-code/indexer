@@ -1,0 +1,35 @@
+{
+  "url": "https://jan.alphadev.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://jan.alphadev.net/blog/2026/markdown-support/",
+      "title": "Markdown support",
+      "description": "With macOS 27.3 QuickLook now renders Markdown files out of the box. Time to uninstall QLMarkdown 🫡. Can we please have Markdown encoded e-mails now?",
+      "date": "2026-12-19",
+      "topics": [
+        "markdown"
+      ],
+      "description_html": "<p>With macOS 27.3 QuickLook now renders Markdown files out of the box.</p> <p>Time to uninstall <a href=\"https://github.com/sbarex/QLMarkdown\">QLMarkdown</a> 🫡.</p> <p>Can we please have <a href=\"https://jan.alphadev.net/blog/2024/markdown-email/\">Markdown encoded e-mails</a> now?</p>"
+    },
+    {
+      "link": "https://jan.alphadev.net/blog/2026/docker-wrapper/",
+      "title": "docker-wrapper",
+      "description": "After my switch from Docker.app to Apple’s Container I was pretty happy with its performance but kept running into usability issues. Docker CLI always had a pretty weird command syntax, that I oftentimes had to look up or wrap into little helper shell scripts. But now having to do this on the Apple side is doubly annoying. The internet runs on Docker 1 and almost all the software, tutorials and instructions come with a Dockerfile, Docker Compose YAML or Docker CLI invocations that needed to be e",
+      "date": "2026-12-19",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<p>After my <a href=\"https://jan.alphadev.net/blog/2026/apple-container/\">switch from Docker.app to Apple’s Container</a> I was pretty happy with its performance but kept running into usability issues. Docker CLI always had a pretty weird command syntax, that I oftentimes had to look up or wrap into little helper shell scripts.</p> <p>But now having to do this on the Apple side is doubly annoying. The internet runs on Docker<a href=\"https://jan.alphadev.net/blog/2026/docker-wrapper/#fn:1\">1</a> and almost all the software, tutorials and instructions come with a Dockerfile, Docker Compose YAML or Docker CLI invocations that needed to be ex…</p>"
+    },
+    {
+      "link": "https://jan.alphadev.net/blog/2026/federmappe/",
+      "title": "Firestore Object Mapping made easy",
+      "description": "At work we needed to read data from the Firestore into our Mobile app. In Swift you can simply slap the Decodable protocol onto the struct and read it using .data(as:with:) and the data from Firestore is automatically mapped to the correct type and throws if decoding fails. Problem The Firebase Android SDK does come with a toObject() function but it doesn’t properly support parsing complex structures (think kotlinx.datetime.Instant ) and aliasing enum values. In addition to that it is overly slo",
+      "date": "2026-12-19",
+      "topics": [
+        "swift"
+      ],
+      "description_html": "<p>At work we needed to read data from the Firestore into our Mobile app.</p> <p>In Swift you can simply slap the Decodable protocol onto the struct and read it using <code>.data(as:with:)</code> and the data from Firestore is automatically mapped to the correct type and throws if decoding fails.</p> <h2>Problem</h2> <p>The Firebase Android SDK does come with a <code>toObject()</code> function but it doesn’t properly support parsing complex structures (think <code>kotlinx.datetime.Instant</code>) and aliasing enum values. In addition to that it is overly slow…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://code.zikani.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://code.zikani.me/how-to-populate-a-postgresql-test-container-in-go-for-integration-testing",
+      "title": "How to populate a PostgreSQL test container in Go for integration testing",
+      "description": "In this article I will show you how to setup a minimal test using testcontainers-go. We are going to extend some ideas from my last article on generating fake data to to insert random data into the test database and verify we can retrieve the data in a test. Test Containers are great for running integration tests especially ones that need to verify the behavior of your code as it integration with components like databases, caches, etc... that you will most likely use in production. Test Containe",
+      "date": "2026-05-30",
+      "topics": [
+        "testing",
+        "mocks"
+      ],
+      "description_html": "<p>In this article I will show you how to setup a minimal test using testcontainers-go. We are going to extend some ideas from my last article on generating fake data to to insert random data into the test database and verify we can retrieve the data in a test.</p> <p>Test Containers are great for running integration tests especially ones that need to verify the behavior of your code as it integration with components like databases, caches, etc... that you will most likely use in production. Test Containe…</p>"
+    },
+    {
+      "link": "https://code.zikani.me/generating-test-data-in-json-csv-and-sql-formats-using-go-and-faker",
+      "title": "Generating test data in JSON, CSV and SQL formats using Go and Faker",
+      "description": "Sometimes, you may need to generate fake data for use for testing behavior of your systems or for load or volume testing, for example to test that pagination behavior works well with hundreds or hundreds of thousands of records . In this tutorial, you will learn how to accomplish that using Go using the Faker package to generate data and then see how to export that data as JSON, CSV and as SQL insert statements, ready for inserting into your RDBMS. Let's get started by creating a new project and",
+      "date": "2026-02-20",
+      "topics": [
+        "data-wrangling",
+        "csv"
+      ],
+      "description_html": "<p>Sometimes, you may need to generate fake data for use for testing behavior of your systems or for load or volume testing, for example to test that pagination behavior works well with hundreds or hundreds of thousands of records .</p> <p>In this tutorial, you will learn how to accomplish that using Go using the Faker package to generate data and then see how to export that data as JSON, CSV and as SQL insert statements, ready for inserting into your RDBMS.</p> <p>Let's get started by creating a new project and…</p>"
+    },
+    {
+      "link": "https://code.zikani.me/machine-learning-based-spam-detection-using-onnx-in-java",
+      "title": "Machine Learning based SPAM detection using ONNX in Java",
+      "description": "In this article I go over how I implemented a Spring Boot API for Spam Detection using an advanced anti-spam model from the Hugging Face onnx-community and Microsoft’s ONNX Runtime for Java . We will package the API up as a Docker image which we can run a container from using docker or podman, and I guess in theory you could deploy on your Kubernetes cluster, if you (are) fancy. The code for this project is on a GitHub repo: https://github.com/zikani03/spam-detection-with-onnx Which model to use",
+      "date": "2026-02-08",
+      "topics": [
+        "spam",
+        "kubernetes"
+      ],
+      "description_html": "<p>In this article I go over how I implemented a Spring Boot API for Spam Detection using an advanced anti-spam model from the <a href=\"https://huggingface.co/onnx-community/models\">Hugging Face onnx-community</a> and Microsoft’s <a href=\"https://onnxruntime.ai/docs/get-started/with-java.html\">ONNX Runtime for Java</a>. We will package the API up as a Docker image which we can run a container from using docker or podman, and I guess in theory you could deploy on your Kubernetes cluster, if you (are) fancy.</p> <p>The code for this project is on a GitHub repo: <a href=\"https://github.com/zikani03/spam-detection-with-onnx\">https://github.com/zikani03/spam-detection-with-onnx</a></p> <h2>Which model to use?</h2>…"
+    }
+  ]
+}

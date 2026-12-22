@@ -1,0 +1,30 @@
+{
+  "url": "https://lisp-journey.gitlab.io/index.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "🎥 Lem editor quick tour (screencast): a modern Emacs? + Lem on WASM in the browser",
+      "description": "Lem is evolving at a good rhythm. I am reviewing, testing and merging pull requests nearly everydays. It has a webview interface, multiple cursors , multiple major modes ( interactive markdown code blocks ), code folding (for Lisp sources), remote file editing ( Tramp ), a file tree and a directory mode (à la Dired), a transient pop-up window showing all available keybindings, a built-in tutorial , a customizable dashboard , a spell checker , a templating extension , AI integration, a Git interf",
+      "date": "2026-11-17",
+      "topics": []
+    },
+    {
+      "link": null,
+      "title": "CSV parsing in Common Lisp, data manipulation by columns with data frames",
+      "description": "Parsing CSV files is a common task. What are our options? We’ll start with cl-csv , add the data-table library, and present lisp-stat ’s data frames. This is another contribution to the Common Lisp Cookbook so you should read it there as this is where it will get updates. With a very simple dataset we could split CSV lines manually ( subseq , split-sequence , str:split , cl-ppcre …) but when a column contains the separator, a library starts to be useful. And a library will be even more so to hel",
+      "date": "2026-11-07",
+      "topics": [
+        "csv"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Common Lisp streams: explain streams like I'm five",
+      "description": "Streams are the standard abstraction for input and output in Common Lisp. They are an interface to an I/O device. Every time you read from a file, write to the terminal, or communicate over a network socket, you are using a stream. This is a contribution to the Common Lisp Cookbook so you should read it there as this is where it will get updates. Many built-in functions have a stream argument, maybe optional: (print object &optional stream) (format stream control-string &rest format-arguments) (",
+      "date": "2026-03-30",
+      "topics": [
+        "lisp"
+      ]
+    }
+  ]
+}

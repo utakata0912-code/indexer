@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.shravanrevanna.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.shravanrevanna.me/i-built-my-own-ambilight-for-under-1k",
+      "title": "I Built My Own Ambilight for Under ₹1k, on the Same ESP32 That Runs My AI Desk Pet",
+      "description": "TLDR: I wrapped 102 LEDs around my monitor and drove them from a single ESP32 running firmware I wrote myself. The strip cost ₹449. The whole build came in under ₹1,000. The same ESP32 also runs Dexi, my AI desk pet, and that is exactly what broke it. https://youtu.be/OhIqszJstaU Room lights off, anime fight on, and the wall behind my monitor moves with every hit. The screen stops ending at the bezel. https://youtu.be/ALgWMjIhsi8 That one is a fluid simulation I rendered in Houdini. Fluid is the",
+      "date": "2026-10-30",
+      "topics": [
+        "esp32"
+      ],
+      "description_html": "<p><strong>TLDR:</strong> I wrapped 102 LEDs around my monitor and drove them from a single ESP32 running firmware I wrote myself. The strip cost ₹449. The whole build came in under ₹1,000. The same ESP32 also runs Dexi, my AI desk pet, and that is exactly what broke it.</p> <p><a href=\"https://youtu.be/OhIqszJstaU\">https://youtu.be/OhIqszJstaU</a></p> <p>Room lights off, anime fight on, and the wall behind my monitor moves with every hit. The screen stops ending at the bezel.</p> <p><a href=\"https://youtu.be/ALgWMjIhsi8\">https://youtu.be/ALgWMjIhsi8</a></p> <p>That one is a fluid simulation I rendered in Houdini. Fluid is the…</p>"
+    },
+    {
+      "link": "https://blog.shravanrevanna.me/reverse-engineering-a-xiaomi-camera-into-a-self-tracking-robot",
+      "title": "Reverse-Engineering a Xiaomi Camera Into a Self-Tracking Robot",
+      "description": "There is a Xiaomi camera sitting in the corner of my room. It costs less than 2k. It has a pan/tilt motor, a 1080p sensor, and a mobile app that wants my video to go to a datacenter before it comes back to me. It now runs a control loop I wrote, follows objects around my room on its own, and never sends a single frame off my LAN. I did not flash it. I did not open it. I did not downgrade the firmware, solder a UART header, or drop an exploit payload on an SD card. The firmware on it right now, 4",
+      "date": "2026-09-16",
+      "topics": [
+        "cameras"
+      ],
+      "description_html": "<p>There is a Xiaomi camera sitting in the corner of my room. It costs less than 2k. It has a pan/tilt motor, a 1080p sensor, and a mobile app that wants my video to go to a datacenter before it comes back to me.</p> <p>It now runs a control loop I wrote, follows objects around my room on its own, and never sends a single frame off my LAN.</p> <p>I did not flash it. I did not open it. I did not downgrade the firmware, solder a UART header, or drop an exploit payload on an SD card. The firmware on it right now, <code>4…</code></p>"
+    },
+    {
+      "link": "https://blog.shravanrevanna.me/chrome-dino-game-environment",
+      "title": "I Built a Chrome Dino Game Environment for Humans, Bots, and LLMs",
+      "description": "TL;DR I built a Chrome-Dino game that's really a tiny game environment over WebSocket : a human, a bot, and an LLM all play through the same protocol, and the engine never knows who's playing. v1 got an LLM playing but it decided one move at a time, and a model call is slower than a game tick, so I had to slow the game down for it. v2 fixes that: the model plans ahead instead of reacting. It now plays at the same speed a human does , makes ~ one call per obstacle , and out-runs the game indefini",
+      "date": "2026-07-27",
+      "topics": [
+        "webhooks-websockets"
+      ],
+      "description_html": "<blockquote> <p><strong>TL;DR</strong> I built a Chrome-Dino game that's really a tiny <strong>game environment over WebSocket</strong>: a human, a bot, and an LLM all play through the <em>same</em> protocol, and the engine never knows who's playing. <strong>v1</strong> got an LLM playing but it decided one move at a time, and a model call is slower than a game tick, so I had to <em>slow the game down</em> for it. <strong>v2</strong> fixes that: the model <strong>plans ahead</strong> instead of reacting. It now plays at the <strong>same speed a human does</strong>, makes ~<strong>one call per obstacle</strong>, and out-runs the game indefinitely…</p></blockquote>"
+    }
+  ]
+}

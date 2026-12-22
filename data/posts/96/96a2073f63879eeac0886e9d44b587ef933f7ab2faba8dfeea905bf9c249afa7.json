@@ -1,0 +1,37 @@
+{
+  "url": "https://manthanguptaa.com/index.xml",
+  "posts": [
+    {
+      "link": "https://manthanguptaa.com/posts/10_year_old_git_race_condition/",
+      "title": "I Found a 10-Year-Old Race Condition in Git",
+      "description": "Since Git 2.11 shipped in November 2016, a perfectly valid git push can be rejected by the server it’s pushing to. The push is fine and so is the repository. What kills it is Git’s own housekeeping: background maintenance, started by an earlier push, deletes an empty directory in the object store a few microseconds after this push created it and just before this push writes into it. error: unable to write file ./objects/a2/c327c790232ab345bfb6b97bacf71921db3651: No such file or directory error:",
+      "date": "2026-12-16",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>Since Git 2.11 shipped in November 2016, a perfectly valid <code>git push</code> can be rejected by the server it’s pushing to. The push is fine and so is the repository. What kills it is Git’s own housekeeping: background maintenance, started by an earlier push, deletes an empty directory in the object store a few microseconds after this push created it and just before this push writes into it.</p> <pre><code>error: unable to write file ./objects/a2/c327c790232ab345bfb6b97bacf71921db3651: No such file or directory\nerror:…</code></pre>"
+    },
+    {
+      "link": "https://manthanguptaa.com/posts/grok_bot_memory/",
+      "title": "I Reverse Engineered Grok Bot's Memory System, and Here's What I Found",
+      "description": "When I asked Grok Bot to list everything it had saved about me, it worked through search after search for a few minutes and came back with 81 notes. Then it told me there were about 91. The other ten never showed up because, in its own words, “my search only returns notes that match the words I search for.” That one sentence explains most of how Grok Bot’s memory works. Every bot on your account shares one pool of short text notes. A slice of that pool is pasted into every prompt, each note is c",
+      "date": "2026-11-04",
+      "topics": [
+        "note-taking",
+        "bots",
+        "ai-agents"
+      ],
+      "description_html": "<p>When I asked Grok Bot to list everything it had saved about me, it worked through search after search for a few minutes and came back with 81 notes. Then it told me there were about 91. The other ten never showed up because, in its own words, <em>“my search only returns notes that match the words I search for.”</em></p> <p>That one sentence explains most of how Grok Bot’s memory works. Every bot on your account shares one pool of short text notes. A slice of that pool is pasted into every prompt, each note is c…</p>"
+    },
+    {
+      "link": "https://manthanguptaa.com/posts/inference_overview/",
+      "title": "What Happens When You Ask ChatGPT a Question",
+      "description": "You type a question into ChatGPT and hit send. A JSON body leaves your laptop as an ordinary HTTPS POST. The same POST, more or less, whether the box you typed into was ChatGPT, Claude, Cursor, or a curl against OpenAI’s API. A few hundred milliseconds later, a token shows up, then another, then another. Most of us treat that gap as a black box: text went in, tokens came out. Fine, until you care why the first token paused, why a short answer cost a long bill, or why the same prompt is cheap on",
+      "date": "2026-09-17",
+      "topics": [
+        "chatgpt"
+      ],
+      "description_html": "<p>You type a question into ChatGPT and hit send.</p> <p>A JSON body leaves your laptop as an ordinary HTTPS POST. The same POST, more or less, whether the box you typed into was ChatGPT, Claude, Cursor, or a curl against OpenAI’s API. A few hundred milliseconds later, a token shows up, then another, then another. Most of us treat that gap as a black box: text went in, tokens came out. Fine, until you care why the first token paused, why a short answer cost a long bill, or why the same prompt is cheap on…</p>"
+    }
+  ]
+}

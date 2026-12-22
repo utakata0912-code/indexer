@@ -1,0 +1,33 @@
+{
+  "url": "https://safjan.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://safjan.com/timetime-vs-timeperfcounter-in-python/?utm_source=rss&utm_medium=feed&utm_campaign=safjan-blog",
+      "title": "time.time() vs time.perf_counter() in Python",
+      "description": "Today I learned that time.time() and time.perf_counter() are not interchangeable, even though both return timestamps as floating-point seconds. time.time() Returns the current wall-clock time as seconds since the Unix Epoch ( 1970-01-01 00:00:00 UTC ). import time now = time . time () print ( now ) # e.g. 1784611234.123456 Use time.time() when You need the actual current date/time. Creating timestamps. Calculating expiration times (TTLs). Logging events. Caveat The system clock can be adjusted (",
+      "date": "2026-11-18",
+      "topics": [
+        "clocks",
+        "time-sync"
+      ]
+    },
+    {
+      "link": "https://safjan.com/the-real-cost-of-model-migration-what-swapping-llms-actually-requires/?utm_source=rss&utm_medium=feed&utm_campaign=safjan-blog",
+      "title": "The Real Cost of Model Migration - What Swapping LLMs Actually Requires",
+      "description": "So OpenAI deprecated gpt-4o-mini . Or some other model you've built your whole system around just got a sunset date. The email lands and your first thought is: how hard can a model swap be? The API call swap itself is easy. Twenty minutes, tops. But the swap has a way of revealing every shortcut and assumption your system has been quietly depending on. That's the part people don't usually mention until you're already in it. TLDR Swapping the model name takes minutes. The real work is finding out",
+      "date": "2026-11-18",
+      "topics": [
+        "llms",
+        "openai",
+        "migrations"
+      ]
+    },
+    {
+      "link": "https://safjan.com/version-your-vectors-index-versioning-as-the-missing-layer-in-rag/?utm_source=rss&utm_medium=feed&utm_campaign=safjan-blog",
+      "title": "Version Your Vectors - Index Versioning as the Missing Layer in RAG Observability and Compliance",
+      "description": "TLDR The index (documents, chunks, embeddings, metadata) changes more often than the model or the prompt, and is rarely versioned. Without index versioning you can't explain a past answer, separate retrieval drift from generation drift, or roll back a bad reindex. A \"version\" covers the corpus, chunking strategy, embedding model, index structure, metadata and prompt template - not just the vectors. Match the effort to the risk: Level 0 (version tags on every request) costs nothing; full replay i",
+      "date": "2026-11-18",
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://siddharthsabron.in/atom.xml",
+  "posts": [
+    {
+      "link": "https://blogs.siddharthsabron.in/zero-cost-subdomain-architecture-cloudflare-zola/",
+      "title": "Zero-Cost Subdomain Architecture on Cloudflare Pages and Zola",
+      "description": "Photo by Siddharth Sabron Most engineers assume that splitting a personal site into dedicated subdomains ( blogs. , projects. , resume. ) means maintaining separate repositories, separate CI pipelines, or paying for edge middleware. You do not need any of that. My entire site compiles from a single Zola repository in under two seconds and runs at $0/month with unlimited static bandwidth—while presenting four distinct origins to browsers and search engines. The Architecture # The core invariant i",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p><img src=\"https://images.unsplash.com/photo-1710823372248-97024a34f2ca?q=80&amp;w=1335&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D\" alt=\"Warm geometric mirrored ceiling lights photographed by Siddharth Sabron\"></p> Photo by Siddharth Sabron <p>Most engineers assume that splitting a personal site into dedicated subdomains (<code>blogs.</code>, <code>projects.</code>, <code>resume.</code>) means maintaining separate repositories, separate CI pipelines, or paying for edge middleware.</p> <p>You do not need any of that. My entire site compiles from a single Zola repository in under two seconds and runs at $0/month with unlimited static bandwidth—while presenting four distinct origins to browsers and search engines.</p> <h2>The Architecture<a href=\"https://blogs.siddharthsabron.in/zero-cost-subdomain-architecture-cloudflare-zola/#the-architecture\">#</a></h2> <p>The core invariant is sim…</p>"
+    },
+    {
+      "link": "https://blogs.siddharthsabron.in/removing-ego-from-the-feedback-loop/",
+      "title": "Removing Ego from the Feedback Loop",
+      "description": "Photo by Siddharth Sabron Watch a good backend engineer debug a production outage. A node shows p99 latency spikes, a ring buffer drops frames, or a query deadlocks. They do not sit in their chair questioning their worth as a human being. They pull the logs, form a hypothesis, adjust one input, and re-measure. Now watch that exact same engineer sit down to learn a hard new domain, write code without autocomplete, or ship a project from scratch. One syntax error or stuck afternoon turns into a ve",
+      "date": "2026-12-17",
+      "topics": [
+        "feedback",
+        "feedback-loops"
+      ],
+      "description_html": "<p><img src=\"https://images.unsplash.com/photo-1681763391375-4a60ecb5dda6?q=80&amp;w=1335&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D\" alt=\"Dried rose resting on open book pages photographed by Siddharth Sabron\"></p> Photo by Siddharth Sabron <p>Watch a good backend engineer debug a production outage. A node shows p99 latency spikes, a ring buffer drops frames, or a query deadlocks. They do not sit in their chair questioning their worth as a human being. They pull the logs, form a hypothesis, adjust one input, and re-measure.</p> <p>Now watch that exact same engineer sit down to learn a hard new domain, write code without autocomplete, or ship a project from scratch. One syntax error or stuck afternoon turns into a ve…</p>"
+    },
+    {
+      "link": "https://projects.siddharthsabron.in/click-url-shortner/",
+      "title": "Clik - A Self-Deployable URL Shortener",
+      "description": "Random Click Image Link Building a URL shortener is a classic system design interview question. I built one to find out how many of those whiteboard answers actually survive contact with real code. The Stack # No abstractions over abstractions. Here is what it runs on: Java 21 Spring Boot 3.4.2 handles HTTP so I can focus on what matters underneath MySQL 8.0 (the database choice is load-bearing, explained below) Spring Data JPA + Hibernate with Envers for write auditing Spring Security with JWT-",
+      "date": "2026-03-28",
+      "topics": [
+        "urls"
+      ],
+      "description_html": "<p><img src=\"https://images.unsplash.com/photo-1764315576415-ef01b802e8ff?q=80&amp;w=1074&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D\" alt=\"Random click by siddharth sabron\"></p> Random Click <p><a href=\"https://unsplash.com/photos/_xc-5gQ6sro\">Image Link</a></p> <p>Building a URL shortener is a classic system design interview question. I built one to find out how many of those whiteboard answers actually survive contact with real code.</p> <h2>The Stack<a href=\"https://projects.siddharthsabron.in/click-url-shortner/#the-stack\">#</a></h2> <p>No abstractions over abstractions. Here is what it runs on:</p> <ul> <li><strong>Java 21</strong></li> <li><strong>Spring Boot 3.4.2</strong> handles HTTP so I can focus on what matters underneath</li> <li><strong>MySQL 8.0</strong> (the database choice is load-bearing, explained below)</li> <li><strong>Spring Data JPA + Hibernate</strong> with Envers for write auditing</li> <li><strong>Spring Security</strong> with JWT-b…</li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://vimvq1987.com/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "FindPagesWithCriteria is bad for you",
+      "description": "Let’s get straight to the point FindPagesWithCriteria is bad for you. It basically looks up the database to find the content that match your criteria. Because the search is not exact match but basically LIKE %abc% , which means every time you call FindPagesWithCriteria a full scan will be performed on your tblContentProperty table. IF your property is stored in a LongString column, things get much worse - as this column is a NVARCHAR(max) so key lookups will always be used. This is how expensive",
+      "date": "2026-05-29",
+      "topics": [
+        "search",
+        "database-performance"
+      ]
+    },
+    {
+      "link": null,
+      "title": "The job that trims version",
+      "description": "You probably know that a lot of versions is not really a good thing - you won’t look back as far as last year, or the year before that. And while it’s not really useful, it’s costly. If you have many content in many languages, and each content has many version, the number of versions will add up quickly. And any features that rely on versions will be affected - like when some user look up the versions they’ve changed. To help deal with that, CMS has the Trim Content Version job to remove older v",
+      "date": "2026-05-29",
+      "topics": [
+        "version-control",
+        "software-releases"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Find is not an answer for everything",
+      "description": "You’re often told that Find (Officially Search & Navigation, but most of us just call it Find because it’s shorter to speak and to write ;)) is great and you should be using Find as much as possible, off load database access because database access is slower. That is true to some extend, but not always correct. Find is great when you need to search for content, especially in a free text search manner. It’s much more efficient when you have a keyword and need to find matching content for it, usin",
+      "date": "2026-05-20",
+      "topics": [
+        "search"
+      ]
+    }
+  ]
+}

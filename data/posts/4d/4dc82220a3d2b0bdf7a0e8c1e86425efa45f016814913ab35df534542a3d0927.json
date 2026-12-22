@@ -1,0 +1,34 @@
+{
+  "url": "https://www.kodewerk.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.kodewerk.com/java/jvm/gc/2026/08/09/scrubbing-java-heap-dumps.html",
+      "title": "Scrubbing Java Heap Dumps",
+      "description": "A couple of months ago I was asked about tooling that could analyze large heap dumps. The question prompted me to write jheapo, a tool that not only was built to analyze large heap dumps but also to support a more modern set of queries that are absent from the usual suspects. It also lead me to one of the biggest obstacles to being able to perform an analysis, privacy. A heap dump can contain a ton of private data. Every byte[] could include sensitive data that you can’t hand over to a third par",
+      "date": "2026-08-09",
+      "topics": [
+        "memory-management"
+      ]
+    },
+    {
+      "link": "https://www.kodewerk.com/java/jvm/gc/2026/07/05/nulling-references-wont-help-gc.html",
+      "title": "Nulling Out References Won't Help Your Garbage Collector",
+      "description": "One of the misconceptions that I continuously run into is that nulling out references in Java helps garbage collection. This attitude is particularly prevalent from those developers used to C/C++ where delete ptr becomes ref = null . To be fair, it’s a reasonable thing to believe. It’s also wrong, and the way it’s wrong tells you most of what’s worth knowing about how a tracing collector actually works. That is, the vast majority of data allocated in a tracing garbage collected runtime becomes c",
+      "date": "2026-07-05",
+      "topics": [
+        "nullability",
+        "waste",
+        "memory-management"
+      ]
+    },
+    {
+      "link": "https://www.kodewerk.com/java/performance/2025/10/13/a-solution-to-a-puzzling-performance-puzzler.html",
+      "title": "Solution to a Puzzling Performance Puzzler",
+      "description": "A Puzzling Performance Puzzler Spoiler Alert Two points before getting into this. First, my apologies to all those that sent me their solution that I wasn’t able to respond to. Second, I’d encourage you to make your own attempt at this puzzle before reading any further. What follows is my solution so don’t read any further. Spoiler alert, solution about to start. Last warning, now onto my solution. The Puzzler On the surface, the puzzle appears quite trivial, take a method (from a larger applica",
+      "date": "2025-10-13",
+      "topics": [
+        "performance"
+      ]
+    }
+  ]
+}

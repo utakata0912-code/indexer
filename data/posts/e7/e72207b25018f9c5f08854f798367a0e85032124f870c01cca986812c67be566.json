@@ -1,0 +1,34 @@
+{
+  "url": "https://timmydouglas.com/post/index.xml",
+  "posts": [
+    {
+      "link": "https://timmydouglas.com/2026/12/20/forge.html",
+      "title": "td-forge: source control for td",
+      "description": "As I remove more foreign dependencies from td, we eventually reached a point where we needed to have a source control story that does not depend on sourcehut or github. My workflow was already using local git with td-review, then using github and a cloud-hosted VM as two backups. So technically we don’t have a dependency on github for the software development workflow. The td-admin update-from-source command still pulls and builds from github, but that should hopefully be a one-line change sort",
+      "date": "2026-12-20",
+      "topics": [
+        "git",
+        "github"
+      ],
+      "description_html": "<p>As I remove more foreign dependencies from td, we eventually reached a point where we needed to have a source control story that does not depend on sourcehut or github. My workflow was already using local git with td-review, then using github and a cloud-hosted VM as two backups. So technically we don’t have a dependency on github for the software development workflow. The <code>td-admin update-from-source</code> command still pulls and builds from github, but that should hopefully be a one-line change sort…</p>"
+    },
+    {
+      "link": "https://timmydouglas.com/2026/12/02/rsi.html",
+      "title": "Pacing the Frontier",
+      "description": "After watching Dwarkesh’s latest video and Lex Fridman’s latest podcast with Daniel Kokotajlo, I feel like I’ve been been convinced that the right thing to do is to stop full automation of recursive self-improvement. I didn’t really have much of an opinion earlier because I don’t think about this stuff even though I use it every day. The video with Daniel and Lex is was what made me appreciate the gravity of the situation we are in, and I think Dwarkesh’s youtube video the next day discussed a r",
+      "date": "2026-12-02",
+      "topics": [],
+      "description_html": "<p>After watching <a href=\"https://youtu.be/f-D4266zN_U?si=mIq7HN_h5diDg5dR\">Dwarkesh’s</a> latest video and <a href=\"https://www.youtube.com/watch?v=69lmLakvDdE\">Lex Fridman’s</a> latest podcast with Daniel Kokotajlo, I feel like I’ve been been convinced that the right thing to do is to stop full automation of recursive self-improvement. I didn’t really have much of an opinion earlier because I don’t think about this stuff even though I use it every day. The video with Daniel and Lex is was what made me appreciate the gravity of the situation we are in, and I think Dwarkesh’s youtube video the next day discussed a r…</p>"
+    },
+    {
+      "link": "https://timmydouglas.com/2026/11/17/tdlinux.html",
+      "title": "www.tdlinux.org",
+      "description": "I recently made a new website for td (“timmy’s distro”): www.tdlinux.org . From my point of view it’s serverless–blob storage fronted by a CDN. I didn’t want a git forge to be the landing page for the distro, so it was nice to have a homepage and a place where iso images and software updates can be hosted. Today I’m writing this blog post in td-editor on Guix, but I ordered a framework desktop machine that I’m planning to install td on so that I can dogfood the distro 100% of the time. I should",
+      "date": "2026-11-17",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<p>I recently made a new website for td (“timmy’s distro”): <a href=\"https://www.tdlinux.org/\">www.tdlinux.org</a>. From my point of view it’s serverless–blob storage fronted by a CDN. I didn’t want a git forge to be the landing page for the distro, so it was nice to have a homepage and a place where iso images and <a href=\"https://releases.tdlinux.org\">software updates</a> can be hosted.</p> <p>Today I’m writing this blog post in td-editor on Guix, but I ordered a framework desktop machine that I’m planning to install td on so that I can dogfood the distro 100% of the time. I should h…</p>"
+    }
+  ]
+}

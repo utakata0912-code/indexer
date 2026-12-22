@@ -1,0 +1,37 @@
+{
+  "url": "https://ib-krajewski.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://ib-krajewski.blogspot.com/2026/07/using-some-modern-c-features-to-avoid.html",
+      "title": "Using some modern C++ features to avoid macros",
+      "description": "Recently I had an opportunity to use some non-obvious C++ language features, which in those days doesn't happen that often to me. 😞 To be frank, lately I'm doing more QML and JavaScript programming than pure C++, so I was more than happy to be able to jump into the challenge. The (arguably small) problem I had, was that I had to define a seemingly endless amount of callback functions all doing basically just the same thing: auto callb = [this](std::expected<uint32_t, ErrCode> result) -> void { i",
+      "date": "2026-07-16",
+      "topics": [
+        "c++",
+        "callbacks",
+        "macros"
+      ],
+      "description_html": "<a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgePWQUXB1qJEC0OEhc94y0OE3otrfW6C5YjiXXiGn9B7CWKR_puIlbjQjRzpS5G9rG4RTiadFs9oLkAV_gyb8cBmLSRkWzEGPdJl8-aaCXrfy0fD_tDOIWlsWnUPVp8XxbcSDoDN-H__Woo1gbbHFn5X8wSz_CUBZfHtVEts50PLVE8OruPNaAHYbcMwc/s124/cpp-logo.png\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgePWQUXB1qJEC0OEhc94y0OE3otrfW6C5YjiXXiGn9B7CWKR_puIlbjQjRzpS5G9rG4RTiadFs9oLkAV_gyb8cBmLSRkWzEGPdJl8-aaCXrfy0fD_tDOIWlsWnUPVp8XxbcSDoDN-H__Woo1gbbHFn5X8wSz_CUBZfHtVEts50PLVE8OruPNaAHYbcMwc/s1600/cpp-logo.png\"></a><br>Recently I had an opportunity to use some non-obvious C++ language features, which in those days doesn't happen that often to me. 😞 To be frank, lately I'm doing more QML and JavaScript programming than pure C++, so I was more than happy to be able to jump into the challenge.<br>The (arguably small) problem I had, was that I had to define a seemingly endless amount of callback functions all doing basically just the same thing:<pre>  auto callb = [this](std::expected&lt;uint32_t, ErrCode&gt; result) -&gt; void\n  {\n    if…</pre>"
+    },
+    {
+      "link": "https://ib-krajewski.blogspot.com/2025/08/whats-fuss-about-template-for-and.html",
+      "title": "What's the fuss about template for and :expand: in C++26?",
+      "description": "As reflection was (lately) voted into the C++ language* and we can see more and more blog posts about its usages and advantages**, one cannot help noticing the ubiquitous usage of some obscure expand construct while it is always stated that the template for statement cannot be used at the moment. What's that all about? I was wondering about that for a couple of months, so at last I decided to have a look at it, because I just cannot stand situations where I don't understand something about our b",
+      "date": "2025-08-21",
+      "topics": [
+        "c++"
+      ],
+      "description_html": "<p></p><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKbdKOXNRkKyDahIpzTmkXGNLk_letD0_EVJQVeI3pabIWwlD2_EQ3-tLfdol0OZaZ3d8YW40gve4GtVBG6JYmBfUqVlIKCrzfDleXNZBhJPK6dS0x6xIg81WUl1zJ8Wuy0XqlYbuZ8_pQUfkTjgLU8IbxQ6mGTKQjyF3MXff99e9yayuJogHXtCB2ncU/s124/cpp-logo.png\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKbdKOXNRkKyDahIpzTmkXGNLk_letD0_EVJQVeI3pabIWwlD2_EQ3-tLfdol0OZaZ3d8YW40gve4GtVBG6JYmBfUqVlIKCrzfDleXNZBhJPK6dS0x6xIg81WUl1zJ8Wuy0XqlYbuZ8_pQUfkTjgLU8IbxQ6mGTKQjyF3MXff99e9yayuJogHXtCB2ncU/s16000/cpp-logo.png\"></a><br>As reflection was (lately) voted into the C++ language* and we can see more and more blog posts about its usages and advantages**, one cannot help noticing the ubiquitous usage of some obscure <i>expand </i>construct while it is always stated that the <i>template for</i> statement cannot be used at the moment. What's that all about? <br>I was wondering about that for a couple of months, so at last I decided to have a look at it, because I just cannot stand situations where I don't understand something about our b…"
+    },
+    {
+      "link": "https://ib-krajewski.blogspot.com/2022/11/why-qt-containers-and-do-we-them.html",
+      "title": "Why Qt containers? And do we ❤️ them?",
+      "description": "I have read the following post titled \"I ❤️ Qt containers! :)\" on the Qt Development mailing list and found it extremely interesting. It is written by Volker Hilsheimer , the current chief maintainer of the Qt project, and elaborates on some design principles Qt libraries are using. The post was was written as a response to more general question of why isn't Qt switching to standard C++ library containers. I hope nobody gets offended that I repost it here - I do it because not everyone can read",
+      "date": "2023-01-06",
+      "topics": [
+        "containers"
+      ],
+      "description_html": "<p></p><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJEJRos4pVkSqhYhQnWcvQ38-tqQmTIs_UbU5HaT5DciwYpznlrudIwUR13RlQqjSWLJxxHnAuQrv2xLSOgwv6ID_GQ-sfMSR4VH8taLutb-dRM_dzY0ECjrqzWOTYMpeyX85cShBtRKbzTods8kkmyyAE30oFjYT5DUIhpa6u4UNhwwBLvDlPqi0I/s262/qt%20logo%20-%20Big.png\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJEJRos4pVkSqhYhQnWcvQ38-tqQmTIs_UbU5HaT5DciwYpznlrudIwUR13RlQqjSWLJxxHnAuQrv2xLSOgwv6ID_GQ-sfMSR4VH8taLutb-dRM_dzY0ECjrqzWOTYMpeyX85cShBtRKbzTods8kkmyyAE30oFjYT5DUIhpa6u4UNhwwBLvDlPqi0I/w67-h49/qt%20logo%20-%20Big.png\"></a><p>I have read the following post titled <i> \"I ❤️ Qt containers! :)\"</i> on the Qt Development mailing list and found it extremely interesting. It is written by <b>Volker Hilsheimer</b>, the current chief maintainer of the Qt project, and elaborates on some design principles Qt libraries are using. The post was was written as a response to more general question of why isn't Qt switching to standard C++ library containers.<br><br>I hope nobody gets offended that I repost it here - I do it because not everyone can read th…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://phonon.cc/atom.xml",
+  "posts": [
+    {
+      "link": "https://phonon.cc/process-window/",
+      "title": "Process window",
+      "description": "Table of Contents What is process window? How to improve the process window? What can designers learn from process-window optimization? The semiconductor industry is absolutely relentless in technological advancements, constantly adopting new technologies, processes and materials just to scale further. Often misunderstood is that this scaling is not just in nanometers, but also economically. A company can scale in nanometers like no other, but still lose the race to a competitor if they don’t ac",
+      "date": "2026-11-08",
+      "topics": [
+        "optimization"
+      ],
+      "description_html": "<h1>Table of Contents</h1><ol> <li><a href=\"https://phonon.cc/process-window/#orgd9190cd\">What is process window?</a></li> <li><a href=\"https://phonon.cc/process-window/#org910b572\">How to improve the process window?</a></li> <li><a href=\"https://phonon.cc/process-window/#org474b5a4\">What can designers learn from process-window optimization?</a></li> </ol> <p>The semiconductor industry is absolutely relentless in technological advancements, constantly adopting new technologies, processes and materials just to scale further. Often misunderstood is that this scaling is not just in nanometers, but also economically. A company can scale in nanometers like no other, but still lose the race to a competitor if they don’t ac…</p>"
+    },
+    {
+      "link": "https://phonon.cc/nixos-modularization/",
+      "title": "Modularizing my NixOS configuration",
+      "description": "Recently there have been new Wayland desktop tools that have gained a lot of popularity. Namely the Wayland compositor Niri, and desktop-shells made with Quickshell such as Noctalia and DMS. Given that I wanted to try these quite fundamental pieces to my desktop experience, but didn’t want to fully commit to them, I wanted to introduce some configurability to my Nix experience. With this I wouldn’t have to git revert or anything like that. So how to introduce confirgurability into my system spec",
+      "date": "2026-05-13",
+      "topics": [
+        "nix",
+        "wayland"
+      ],
+      "description_html": "<p>Recently there have been new Wayland desktop tools that have gained a lot of popularity. Namely the Wayland compositor Niri, and desktop-shells made with Quickshell such as Noctalia and DMS.</p> <p>Given that I wanted to try these quite fundamental pieces to my desktop experience, but didn’t want to fully commit to them, I wanted to introduce some configurability to my Nix experience. With this I wouldn’t have to <code>git revert</code> or anything like that.</p> <p>So how to introduce confirgurability into my system spec…</p>"
+    },
+    {
+      "link": "https://phonon.cc/hibernation-nixos/",
+      "title": "Hibernation & battery-life optimization on Framework 13 (AMD) running NixOS",
+      "description": "I was struggling somewhat with battery life when idle on my Framework 13 (AMD AI-300) running NixOS. Honestly the battery life wasn’t that bad, but it was very annoying that my laptop would randomly be dead after not using it for two days. I didn’t find a clear guide for improving the battery life on NixOS, and trying to turn on things like deep-sleep: boot.kernelParams = [ \"mem_sleep_default=deep\" ]; don’t work and actually break suspend. Furthermore, from AMD systems using power-profiles-daemo",
+      "date": "2026-05-12",
+      "topics": [
+        "suspend-and-wake",
+        "battery-life"
+      ],
+      "description_html": "<p>I was struggling somewhat with battery life when idle on my Framework 13 (AMD AI-300) running NixOS. Honestly the battery life wasn’t that bad, but it was very annoying that my laptop would randomly be dead after not using it for two days.</p> <p>I didn’t find a clear guide for improving the battery life on NixOS, and trying to turn on things like deep-sleep:</p> <pre>boot.kernelParams = [ \"mem_sleep_default=deep\" ];\n</pre> <p>don’t work and actually break suspend. Furthermore, from AMD systems using <code>power-profiles-daemo…</code></p>"
+    }
+  ]
+}

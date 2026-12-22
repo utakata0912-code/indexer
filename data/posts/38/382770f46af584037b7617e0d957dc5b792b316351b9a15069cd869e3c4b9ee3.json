@@ -1,0 +1,36 @@
+{
+  "url": "https://garajau.com.br/feed.xml",
+  "posts": [
+    {
+      "link": "https://garajau.com.br/2026/06/gpg-agent-forwarding-over-ssh",
+      "title": "Forwarding your GPG agent over SSH",
+      "description": "If you keep your GPG keys on a smartcard (like a Yubikey as I do), you can use them on a remote host over SSH without ever copying a private key off the card. The signing and decryption happen on your local computer, driven by the remote; and the keys never leave the hardware. This is GPG agent forwarding , and it’s very useful for signing commits or decrypting files on a remote computer. The problem is that almost every guide, including GnuPG’s own example tells you to forward the agent’s restr",
+      "date": "2026-06-14",
+      "topics": [
+        "pgp",
+        "ssh"
+      ]
+    },
+    {
+      "link": "https://garajau.com.br/2026/05/debugging-firefox-startup-delay-on-kde-wayland",
+      "title": "Debugging Firefox’s 8-second startup delay on KDE Wayland",
+      "description": "Every time I opened Firefox, there was an awkward 8-to-10-second wait before anything appeared on screen. No splash, no window, just a spinning cursor and blind faith that something was happening. It was consistent, reproducible with a brand-new profile, and annoying enough to be worth investigating properly. This is the story of that investigation. First steps: the obvious culprits My first instinct was to look at things known to cause slow GTK application startups on KDE: XDG Desktop Portals,",
+      "date": "2026-05-16",
+      "topics": [
+        "firefox",
+        "performance"
+      ]
+    },
+    {
+      "link": "https://garajau.com.br/2025/12/how-to-make-systemd-units-depend-on-specific-hardware",
+      "title": "How to make systemd units depend on specific hardware",
+      "description": "Sometimes you need a systemd service to wait for a specific hardware device to be available before starting. For instance, when starting an X11 session as a service, you want to ensure the GPU is ready. By default, systemd only creates device units for block and network devices. Other devices, like /dev/dri/card0 , aren’t exposed as units you can depend on. The solution involves two steps: first, tell udev to tag the device for systemd, then use that device as a dependency in your service. Creat",
+      "date": "2025-12-27",
+      "topics": [
+        "systemd",
+        "gpu",
+        "pc-hardware"
+      ]
+    }
+  ]
+}

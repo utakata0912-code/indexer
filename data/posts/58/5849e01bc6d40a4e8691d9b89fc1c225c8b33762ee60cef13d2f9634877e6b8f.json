@@ -1,0 +1,37 @@
+{
+  "url": "https://stanleywang.dev/api/feed",
+  "posts": [
+    {
+      "link": "https://stanleywang.dev/writing/exploring-a-recurrent-neural-network",
+      "title": "Exploring a Recurrent Neural Network",
+      "description": "These notes walk through Andrej Karpathy's minimal character-level **Recurrent Neural Network (RNN)** implementation. [^1] RNNs are special 'lil guys because instead of being acyclic, they reuse the same weights across timesteps while carrying a hidden state, so each prediction can use context from previous steps. That makes them especially useful for _sequence tasks_ such as text generation, speech modeling, and frame-by-frame video classification where earlier inputs should influence later pre",
+      "date": "2026-03-28",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": " These notes walk through Andrej Karpathy's minimal character-level **Recurrent Neural Network (RNN)** implementation. [^1] RNNs are special 'lil guys because instead of being acyclic, they reuse the same weights across timesteps while carrying a hidden state, so each prediction can use context from previous steps. That makes them especially useful for _sequence tasks_ such as text generation, speech modeling, and frame-by-frame video classification where earlier inputs should influence later pre…"
+    },
+    {
+      "link": "https://stanleywang.dev/writing/improvisation-on-the-artist",
+      "title": "Improvisation on the Artist",
+      "description": "> My environment is unnatural, unsensual, tough and uncompromising. Within this milieu I have decided to create my art. The painting is not the conduit. I am the conduit. As the hour ticked onward, my family grew more and more tired of me. Apart from a painting of an evil baby that my mom really seemed to enjoy, it was clear they'd had their fair share of being dragged along through the Museum of Modern Art. So, I made promises to be hasty with my exploration of the sixth floor, where a new exhi",
+      "date": "2025-06-15",
+      "topics": [
+        "painting",
+        "art",
+        "exhibitions"
+      ],
+      "description_html": " &gt; My environment is unnatural, unsensual, tough and uncompromising. Within this milieu I have decided to create my art. The painting is not the conduit. I am the conduit. As the hour ticked onward, my family grew more and more tired of me. Apart from a painting of an evil baby that my mom really seemed to enjoy, it was clear they'd had their fair share of being dragged along through the Museum of Modern Art. So, I made promises to be hasty with my exploration of the sixth floor, where a new exhi…"
+    },
+    {
+      "link": "https://stanleywang.dev/writing/dijkstras-algorithm",
+      "title": "Dijkstra's Algorithm",
+      "description": "{/* #### Quick Definition */} **Quick Recap on Dijkstra's:** - no negative-weight edges - weighted version of breadth-first-search - instead of FIFO queue, use priority queue - keys are shortest-path weights $d[v]$ - two sets of vertices - $S$ vertices whose final shortest-path weights are already found - $Q$ priority queue = vertices still in the queue, those we still need to evaluate their shortest path - greedy-choice: at each step we choose the light edge ## Code ```python showLineNumbers de",
+      "date": "2025-04-21",
+      "topics": [
+        "algorithms"
+      ],
+      "description_html": " {/* #### Quick Definition */} **Quick Recap on Dijkstra's:** - no negative-weight edges - weighted version of breadth-first-search - instead of FIFO queue, use priority queue - keys are shortest-path weights $d[v]$ - two sets of vertices - $S$ vertices whose final shortest-path weights are already found - $Q$ priority queue = vertices still in the queue, those we still need to evaluate their shortest path - greedy-choice: at each step we choose the light edge ## Code ```python showLineNumbers de…"
+    }
+  ]
+}

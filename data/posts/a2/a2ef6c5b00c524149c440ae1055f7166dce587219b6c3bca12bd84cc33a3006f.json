@@ -1,0 +1,33 @@
+{
+  "url": "https://colinhacks.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "title": "Content Mappers are the biggest TypeScript feature in years",
+      "description": "TypeScript 7.1 is quietly dropping a feature nobody really saw coming: Content Mappers . It's a true, first-party plugin system built directly into the TypeScript compiler. If you build dev tools of any kind, this is a whole new way to integrate external tools straight into TypeScript projects without LSP hacks or magic. Hover any variable below: import { createApp } from \"vue\"; import getAuthor from \"./get_author.sql\"; import config from \"./config.toml\"; import Counter from \"./Counter.vue\"; con",
+      "date": "2026-12-11",
+      "topics": [
+        "typescript"
+      ]
+    },
+    {
+      "link": "https://colinhacks.com/essays/introducing-zod-codecs",
+      "title": "Introducing Zod Codecs",
+      "description": "Zod 4.1 introduced a new z.codec() API for defining bi-directional transformations in Zod. The problem with transforms Zod's .transform() method is great for one-way data conversion: const stringToNumber = z.string().transform(val => parseFloat(val)); stringToNumber.parse(\"42\"); // 42 But what if you need to go both ways? Say, you're storing dates as ISO strings in a database but want to work with Date objects in your app. const stringToDate = z.string().transform(str => new Date(str)); const da",
+      "date": "2025-08-23",
+      "topics": [
+        "zig"
+      ]
+    },
+    {
+      "link": "https://colinhacks.com/essays/ai-autodiscovery-in-package-json",
+      "title": "Making AI resources auto-discoverable via package.json",
+      "description": "I propose the following convention for JavaScript libraries to make their AI resources auto-discoverable via package.json. { // package.json \"llms\": \"https://docs.cool-library.com/llms.txt\", \"llmsFull\": \"https://docs.cool-library.com/llms-full.txt\", \"mcpServer\": \"https://mcp.cool-library.com\", } I've implemented this in Zod and encourage my fellow library authors to do the same. Moreover, I encourage agentic IDEs/CLIs to implement first-party support for this convention. If you add support to yo",
+      "date": "2025-07-30",
+      "topics": [
+        "llms",
+        "using-ai"
+      ]
+    }
+  ]
+}

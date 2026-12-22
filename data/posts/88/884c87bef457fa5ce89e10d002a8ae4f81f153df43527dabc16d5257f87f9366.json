@@ -1,0 +1,36 @@
+{
+  "url": "https://www.test2doc.com/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.test2doc.com/blog/diff-detection",
+      "title": "Stop Committing Screenshot Noise",
+      "description": "Every time you regenerate your docs, Test2Doc takes every screenshot again. Most of them look exactly the same as last time. But \"looks the same\" and \"is the same bytes\" are different things, so your next commit rewrites hundreds of PNGs and your pull request becomes a wall of binary diffs that nobody can review. Both @test2doc/playwright and @test2doc/maestro can now skip the rewrite when a screenshot hasn't really changed. It's an option called maxDiffPixelRatio . How bad is it? I have a shift",
+      "date": "2026-11-17",
+      "topics": [
+        "screenshots",
+        "files"
+      ]
+    },
+    {
+      "link": "https://www.test2doc.com/blog/playwright-utils",
+      "title": "Stop Waiting for networkidle: Introducing @test2doc/playwright-utils",
+      "description": "Your test clicks a button. Playwright says the click worked. Nothing happens. The test fails, you rerun it, and it passes. Classic. If your app is server-rendered React, the button was on the page and clickable before React hydrated and attached its onClick . Playwright clicked a button that didn't do anything yet. So I pulled the helpers I've been using to deal with this into a package: @test2doc/playwright-utils . The problem with networkidle The usual fix is page.goto(url, { waitUntil: \"netwo",
+      "date": "2026-10-10",
+      "topics": [
+        "network-troubleshooting",
+        "network-configuration",
+        "testing"
+      ]
+    },
+    {
+      "link": "https://www.test2doc.com/blog/maestro",
+      "title": "Test2Doc Goes Mobile: Introducing @test2doc/maestro",
+      "description": "Test2Doc has always turned Playwright tests into documentation. That's great if your app lives in a browser. Less great if your users want a mobile app and think mobile websites are lame. (They're not lame, FYI. They're super dope.) So I built @test2doc/maestro : a CLI that turns Maestro flows into docs for Docusaurus, complete with annotated screenshots, for your Android, iOS, and web apps. It's a v0 preview, so please try to break it. What's Maestro? Maestro is an open source end-to-end testin",
+      "date": "2026-09-30",
+      "topics": [
+        "testing",
+        "documentation"
+      ]
+    }
+  ]
+}

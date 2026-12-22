@@ -1,0 +1,38 @@
+{
+  "url": "https://www.anup.io/rss/",
+  "posts": [
+    {
+      "link": "https://www.anup.io/fast-and-efficient-llm-inference-part-ii/",
+      "title": "Fast and efficient LLM inference - Part II",
+      "description": "Part one was about model optimisation (making the model itself smaller via quantisation). A smaller model still has to be served to a large number of people at once, and that’s where things usually break down. Either the GPU is sitting half idle or it runs out of memory. This part covers inference optimisation. You just leave the model alone and alter how the server runs it. There are three techniques you should be aware of: Continuous batching keeps the GPU busy. PagedAttention stops the KV cac",
+      "date": "2026-12-11",
+      "topics": [
+        "llms",
+        "gpu"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/b1/a4/b1a432f8-3f63-4839-8020-97b63b6056f7/content/images/2026/12/part2-feature-all-three-1.png\" alt=\"Fast and efficient LLM inference - Part II\"><p><a href=\"https://www.anup.io/fast-and-efficient-llm-inference-part-i/\">Part one</a> was about model optimisation (making the model itself smaller via quantisation). A smaller model still has to be served to a large number of people at once, and that’s where things usually break down. Either the GPU is sitting half idle or it runs out of memory.</p><p>This part covers inference optimisation. You just leave the model alone and alter how the server runs it. There are three techniques you should be aware of:</p><ul><li><strong>Continuous batching</strong> keeps the GPU busy.</li><li><strong>PagedAttention</strong> stops the KV cache…</li></ul>"
+    },
+    {
+      "link": "https://www.anup.io/til-the-seven-virtues-of-informing/",
+      "title": "TIL: The seven virtues of informing",
+      "description": "In The Seven Virtues of Informing , Ben Pace describes each of us as a node in a graph. The question is whether information leaves you cleaner than it arrived. I like that test. It makes passing something on a piece of engineering work, with a quality bar. He breaks it into seven virtues: Explaining. Package something valuable so people understand it and enjoy it. Hygiene. Check a claim before you pass it on. Say what you observed, not only what you concluded. Investigating. Go to the ground tru",
+      "date": "2026-12-09",
+      "topics": [
+        "information"
+      ],
+      "description_html": "<p>In <a href=\"https://www.lesswrong.com/posts/HdDzazyjGtw9u6nrt/the-seven-virtues-of-informing?ref=anup.io\">The Seven Virtues of Informing</a>, Ben Pace describes each of us as a node in a graph. The question is whether information leaves you cleaner than it arrived.</p><p>I like that test. It makes passing something on a piece of engineering work, with a quality bar. He breaks it into seven virtues:</p><ol><li><strong>Explaining.</strong> Package something valuable so people understand it and enjoy it.</li><li><strong>Hygiene.</strong> Check a claim before you pass it on. Say what you observed, not only what you concluded.</li><li><strong>Investigating.</strong> Go to the ground truth. O…</li></ol>"
+    },
+    {
+      "link": "https://www.anup.io/fast-and-efficient-llm-inference-part-i/",
+      "title": "Fast and efficient LLM inference - Part I",
+      "description": "Models have grown far faster than the GPUs that run them. The original Transformer in 2017 had around 50 million parameters. The biggest models today have hundreds of billions. GPU memory has increased over the same period, but nowhere near as much. You pay for that gap in a number of ways. A larger model requires more GPUs (often across several machines). Responses are slower. There's less memory available for long prompts. And of course each extra GPU consumes more power. There are two ways to",
+      "date": "2026-12-08",
+      "topics": [
+        "gpu",
+        "llms",
+        "transformers"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/b1/a4/b1a432f8-3f63-4839-8020-97b63b6056f7/content/images/2026/12/quantisation-feature-v6-gpus.png\" alt=\"Fast and efficient LLM inference - Part I\"><p>Models have grown far faster than the GPUs that run them. The original Transformer in 2017 had around 50 million parameters. The biggest models today have hundreds of billions. GPU memory has increased over the same period, but nowhere near as much.</p><p>You pay for that gap in a number of ways. A larger model requires more GPUs (often across several machines). Responses are slower. There's less memory available for long prompts. And of course each extra GPU consumes more power.</p><p>There are two ways to c…</p>"
+    }
+  ]
+}

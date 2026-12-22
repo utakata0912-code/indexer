@@ -1,0 +1,36 @@
+{
+  "url": "https://www.zerofs.net/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.zerofs.net/blog/linux-filesystem-module-in-rust/",
+      "title": "Building a Linux filesystem module in (almost) pure Rust",
+      "description": "ZeroFS now has a native kernel client: an out-of-tree Linux filesystem module written in Rust that is a port of the userspace client, with a small amount of C for the netfslib helpers the Rust bindings cannot reach yet. It registers zerofs with VFS, moves file data through netfslib, and speaks the private 9P2000.L.Z dialect itself over TCP or a Unix socket. From userspace to the kernel With zerofs mount , every operation the page cache cannot answer leaves the kernel through /dev/fuse , gets tur",
+      "date": "2026-07-31",
+      "topics": [
+        "rust",
+        "filesystems"
+      ]
+    },
+    {
+      "link": "https://www.zerofs.net/blog/zerofs-vs-aws-s3-files/",
+      "title": "ZeroFS vs. Amazon S3 Files",
+      "description": "Amazon S3 Files and ZeroFS expose POSIX filesystems backed by object storage, but the shared interface hides opposite bucket layouts. The choice turns on the role of the bucket: if files must remain ordinary S3 objects, S3 Files preserves that identity; if the bucket can be an internal persistence layer, ZeroFS trades direct S3 access for packing, compression, and client-side encryption. Storage layout The defining property of S3 Files, which is built using Amazon EFS , is that images/cat.jpg on",
+      "date": "2026-07-11",
+      "topics": [
+        "s3-storage",
+        "files"
+      ]
+    },
+    {
+      "link": "https://www.zerofs.net/blog/highly-available-posix-on-s3/",
+      "title": "Making POSIX filesystems replicated and highly available",
+      "description": "ZeroFS stores a POSIX filesystem in a log-structured database in S3. On one node, acknowledged but unflushed writes live only in memory, and the filesystem is unavailable whenever that node is down. A standby must cover both gaps without weakening the durability promised by fsync . Where a single node runs out Object storage is durable, but each request is slow and billable. Committing every filesystem operation directly would add tens of milliseconds and a PUT charge to each write. ZeroFS inste",
+      "date": "2026-06-28",
+      "topics": [
+        "storage-writes",
+        "filesystems",
+        "data-storage"
+      ]
+    }
+  ]
+}

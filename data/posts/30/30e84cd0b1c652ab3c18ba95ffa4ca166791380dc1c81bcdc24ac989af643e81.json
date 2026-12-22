@@ -1,0 +1,38 @@
+{
+  "url": "https://statisticaloddsandends.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://statisticaloddsandends.wordpress.com/2026/09/20/a-few-approximations-for-the-standard-normal-distribution/",
+      "title": "A few approximations for the standard normal distribution",
+      "description": "Let denote the cumulative distribution function (CDF) of the standard normal distribution: In this previous post , we introduced Pólya approximation for the standard normal distribution (Reference 1): for . (You can obtain the approximation for by symmetry.) In that post, we also proved that the Pólya approximation is an upper bound for the standard normal distribution. It just so happens that this upper bound is also a decent approximation in terms of absolute error: If we let denote the approx",
+      "date": "2026-09-20",
+      "topics": [
+        "numerical-methods",
+        "statistics",
+        "probability-distributions"
+      ],
+      "description_html": " <p>Let <img src=\"https://s0.wp.com/latex.php?latex=%5CPhi&amp;bg=ffffff&amp;fg=333333&amp;s=0&amp;c=20201002\" alt=\"\\Phi\"> denote the cumulative distribution function (CDF) of the standard normal distribution:</p> <p><img src=\"https://s0.wp.com/latex.php?latex=%5Cbegin%7Baligned%7D+%5CPhi%28x%29+%3D+%5Cdfrac%7B1%7D%7B%5Csqrt%7B2%5Cpi%7D%7D+%5Cint_%7B-%5Cinfty%7D%5Ex+e%5E%7B-t%5E2+%2F+2%7Ddt.+%5Cend%7Baligned%7D&amp;bg=ffffff&amp;fg=333333&amp;s=0&amp;c=20201002\" alt=\"\\begin{aligned} \\Phi(x) = \\dfrac{1}{\\sqrt{2\\pi}} \\int_{-\\infty}^x e^{-t^2 / 2}dt. \\end{aligned}\"></p> <p>In <a href=\"https://statisticaloddsandends.wordpress.com/2026/09/19/polya-approximation-for-the-standard-normal-distribution/\">this previous post</a>, we introduced <strong><em>Pólya approximation for the standard normal distribution</em></strong> (Reference 1):</p> <p><img src=\"https://s0.wp.com/latex.php?latex=%5Cbegin%7Baligned%7D+%5CPhi+%28x%29+%5Capprox+%5Cfrac%7B1%7D%7B2%7D%5Cleft%281+%2B+%5Csqrt%7B1+-+%5Cexp+%5Cleft%28+-%5Cfrac%7B2x%5E2%7D%7B%5Cpi%7D+%5Cright%29%7D+%5Cright%29+%5Cend%7Baligned%7D&amp;bg=ffffff&amp;fg=333333&amp;s=0&amp;c=20201002\" alt=\"\\begin{aligned} \\Phi (x) \\approx \\frac{1}{2}\\left(1 + \\sqrt{1 - \\exp \\left( -\\frac{2x^2}{\\pi} \\right)} \\right) \\end{aligned}\"></p> <p>for . (You can obtain the approximation for by symmetry.) In that post, we also proved that the Pólya approximation is an upper bound for the standard normal distribution. <strong><em>It just so happens that this upper bound is also a decent approximation in terms of absolute error:</em></strong> If we let denote the approxi…</p>"
+    },
+    {
+      "link": "https://statisticaloddsandends.wordpress.com/2026/09/19/polya-approximation-for-the-standard-normal-distribution/",
+      "title": "Pólya approximation for the standard normal distribution",
+      "description": "Let denote the cumulative distribution function (CDF) of the standard normal distribution: The Pólya approximation for the standard normal distribution , introduced and proven in Reference 1, is for . (You can obtain the approximation for by symmetry.) In fact, Pólya proved the inequality It just so happens that the LHS and RHS are close (in absolute terms). We prove this inequality in the rest of this post. For , let The inequality we wish to prove is equivalent to Now, i.e. we’ve represented t",
+      "date": "2026-09-19",
+      "topics": [
+        "statistics",
+        "probability-distributions"
+      ],
+      "description_html": " <p>Let <img src=\"https://s0.wp.com/latex.php?latex=%5CPhi&amp;bg=ffffff&amp;fg=333333&amp;s=0&amp;c=20201002\" alt=\"\\Phi\"> denote the cumulative distribution function (CDF) of the standard normal distribution:</p> <p><img src=\"https://s0.wp.com/latex.php?latex=%5Cbegin%7Baligned%7D+%5CPhi%28x%29+%3D+%5Cdfrac%7B1%7D%7B%5Csqrt%7B2%5Cpi%7D%7D+%5Cint_%7B-%5Cinfty%7D%5Ex+e%5E%7B-t%5E2+%2F+2%7Ddt.+%5Cend%7Baligned%7D&amp;bg=ffffff&amp;fg=333333&amp;s=0&amp;c=20201002\" alt=\"\\begin{aligned} \\Phi(x) = \\dfrac{1}{\\sqrt{2\\pi}} \\int_{-\\infty}^x e^{-t^2 / 2}dt. \\end{aligned}\"></p> <p>The <strong><em>Pólya approximation for the standard normal distribution</em></strong>, introduced and proven in Reference 1, is</p> <p><img src=\"https://s0.wp.com/latex.php?latex=%5Cbegin%7Baligned%7D+%5CPhi+%28x%29+%5Capprox+%5Cfrac%7B1%7D%7B2%7D%5Cleft%281+%2B+%5Csqrt%7B1+-+%5Cexp+%5Cleft%28+-%5Cfrac%7B2x%5E2%7D%7B%5Cpi%7D+%5Cright%29%7D+%5Cright%29+%5Cend%7Baligned%7D&amp;bg=ffffff&amp;fg=333333&amp;s=0&amp;c=20201002\" alt=\"\\begin{aligned} \\Phi (x) \\approx \\frac{1}{2}\\left(1 + \\sqrt{1 - \\exp \\left( -\\frac{2x^2}{\\pi} \\right)} \\right) \\end{aligned}\"></p> <p>for . (You can obtain the approximation for by symmetry.) In fact, Pólya proved the inequality</p> <p></p> <p>It just so happens that the LHS and RHS are close (in absolute terms). We prove this inequality in the rest of this post.</p> <p>For , let</p> <p></p> <p>The inequality we wish to prove is equivalent to</p> <p></p> <p>Now,</p> <p></p> <p>i.e. we’ve represented th…</p>"
+    },
+    {
+      "link": "https://statisticaloddsandends.wordpress.com/2026/09/05/what-is-the-lincoln-index/",
+      "title": "What is the Lincoln index?",
+      "description": "I recently learnt about the Lincoln index . It’s a way to estimate the population size of an animal species, but the set-up is pretty general. Here’s an example to illustrate its use: Let’s say I wrote a book and I’m trying to estimate the number of typographical errors I made. I have two proofreaders, A and B, who work independently. A found 10 errors and B found 8 errors, only 4 of these errors were found by the two of them. What’s a reasonable estimate for the total number of errors in the bo",
+      "date": "2026-09-05",
+      "topics": [
+        "estimation"
+      ],
+      "description_html": " <p>I recently learnt about the <strong><em><a href=\"https://en.wikipedia.org/wiki/Lincoln_index\">Lincoln index</a></em></strong>. It’s a way to estimate the population size of an animal species, but the set-up is pretty general. Here’s an example to illustrate its use: Let’s say I wrote a book and I’m trying to estimate the number of typographical errors I made. I have two proofreaders, A and B, who work independently. A found 10 errors and B found 8 errors, only 4 of these errors were found by the two of them. <strong><em>What’s a reasonable estimate for the total number of errors in the boo…</em></strong></p>"
+    }
+  ]
+}

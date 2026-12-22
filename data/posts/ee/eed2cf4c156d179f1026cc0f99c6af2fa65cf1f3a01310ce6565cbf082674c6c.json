@@ -1,0 +1,39 @@
+{
+  "url": "https://m.ac/atom.xml",
+  "posts": [
+    {
+      "link": "https://m.ac/install-nginx-mariadb-php-debian-ubuntu/",
+      "title": "Install latest Nginx, MariaDB, and PHP on Debian and Ubuntu",
+      "description": "This guide installs latest Nginx, MariaDB, and PHP packages for a LEMP stack on Debian and Ubuntu. Updated November 22, 2026: PHP 8.6. Introduction When Debian prepares a new stable release, it uses a freeze policy . Package versions are locked near release time, and they usually stay on that major version for the life of the release. Some packages get newer builds through Debian backports , but many do not. That is fine for a lot of servers. For web apps that care about newer Nginx, MariaDB, or",
+      "date": "2026-11-22",
+      "topics": [
+        "debian",
+        "php",
+        "nginx"
+      ],
+      "description_html": "<p>This guide installs latest Nginx, MariaDB, and PHP packages for a LEMP stack on Debian and Ubuntu.</p> <p>Updated November 22, 2026: PHP 8.6.</p> <h2>Introduction</h2> <p>When Debian prepares a new stable release, it uses a <a href=\"https://release.debian.org/trixie/freeze_policy.html\">freeze policy</a>. Package versions are locked near release time, and they usually stay on that major version for the life of the release. Some packages get newer builds through <a href=\"https://backports.debian.org/\">Debian backports</a>, but many do not.</p> <p>That is fine for a lot of servers. For web apps that care about newer Nginx, MariaDB, or P…</p>"
+    },
+    {
+      "link": "https://m.ac/latest-bun-cloudflare-pages/",
+      "title": "Using the Latest Bun on Cloudflare Pages",
+      "description": "Cloudflare Pages supports Bun, at least on paper. The Pages build image documentation lists Bun in the supported runtime table, lets you override it with BUN_VERSION , and says the v3 build image defaults to Bun 1.2.15 . That sounds simple until you ask for BUN_VERSION=latest and your deployment fails before your app even gets a chance to embarrass itself. As of July 6, 2026, the latest Bun release is 1.3.14 , while Cloudflare Pages still defaults to Bun 1.2.15 . After a few rounds of testing, t",
+      "date": "2026-07-06",
+      "topics": [
+        "cloudflare",
+        "software-releases"
+      ],
+      "description_html": "<p>Cloudflare Pages supports Bun, at least on paper. The <a href=\"https://developers.cloudflare.com/pages/configuration/build-image/#languages-and-runtime\">Pages build image documentation</a> lists Bun in the supported runtime table, lets you override it with <code>BUN_VERSION</code>, and says the v3 build image defaults to Bun <code>1.2.15</code>.</p> <p>That sounds simple until you ask for <code>BUN_VERSION=latest</code> and your deployment fails before your app even gets a chance to embarrass itself.</p> <p>As of July 6, 2026, the latest Bun release is <code>1.3.14</code>, while Cloudflare Pages still defaults to Bun <code>1.2.15</code>. After a few rounds of testing, the m…</p>"
+    },
+    {
+      "link": "https://m.ac/install-ghost-on-docker/",
+      "title": "Install Ghost on Docker",
+      "description": "Introduction What is Ghost? Ghost is an open-source publishing platform for blogs, newsletters, and paid memberships. It gives you the editor, admin panel, email tooling, and subscription features in one place. This tutorial runs Ghost on Docker with MySQL, then puts it behind either Nginx or Caddy. 1. Prerequisites Make sure you have installed Debian Stable (either oldstable or stable releases, sid is not supported) or Ubuntu LTS (Interim releases not supported). The commands below use sudo . I",
+      "date": "2026-01-15",
+      "topics": [
+        "docker",
+        "ghosts"
+      ],
+      "description_html": "<h2>Introduction</h2> <h3>What is Ghost?</h3> <p><a href=\"https://ghost.org/\">Ghost</a> is an open-source publishing platform for blogs, newsletters, and paid memberships. It gives you the editor, admin panel, email tooling, and subscription features in one place.</p> <p>This tutorial runs Ghost on Docker with MySQL, then puts it behind either Nginx or Caddy.</p> <h2>1. Prerequisites</h2> <p>Make sure you have installed <a href=\"https://www.debian.org/releases/?ref=m.ac\"><strong>Debian Stable</strong></a> (either <strong>oldstable</strong> or <strong>stable</strong> releases, <strong>sid</strong> is not supported) or <a href=\"https://releases.ubuntu.com/?ref=m.ac\"><strong>Ubuntu LTS</strong></a> (Interim releases not supported).</p> <p>The commands below use <code>sudo</code>. If…</p>"
+    }
+  ]
+}

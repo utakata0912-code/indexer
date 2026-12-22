@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.daviddodda.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.daviddodda.com/why-don-t-websites-put-all-their-images-into-one-giant-jpeg-nerd-sniped-by-my-brain",
+      "title": "Why Don’t Websites Put All Their Images Into One Giant JPEG? (Nerd-Sniped by My Brain)",
+      "description": "I had a simple question: Why do websites load lots of individual images instead of stitching them into one giant image and cropping out the pieces they need? At first glance, an image atlas sounds great. Instead of this: image-1.jpg image-2.jpg image-3.jpg ... image-100.jpg You create this: site-atlas.jpg Then each UI tile crops a specific region from the atlas. That would mean: fewer network requests images arrive together no staggered popping maybe better perceived loading maybe less request o",
+      "date": "2026-07-04",
+      "topics": [
+        "images",
+        "image-formats"
+      ],
+      "description_html": "<p>I had a simple question:</p> <blockquote> <p>Why do websites load lots of individual images instead of stitching them into one giant image and cropping out the pieces they need?</p> </blockquote> <p>At first glance, an image atlas sounds great.</p> <p>Instead of this:</p> <pre><code>image-1.jpg\nimage-2.jpg\nimage-3.jpg\n...\nimage-100.jpg\n</code></pre> <p>You create this:</p> <pre><code>site-atlas.jpg\n</code></pre> <p>Then each UI tile crops a specific region from the atlas.</p> <p>That would mean:</p> <ul> <li><p>fewer network requests</p> </li> <li><p>images arrive together</p> </li> <li><p>no staggered popping</p> </li> <li><p>maybe better perceived loading</p> </li> <li><p>maybe less request o…</p></li></ul>"
+    },
+    {
+      "link": "https://blog.daviddodda.com/made-to-imitate",
+      "title": "Made to Imitate?",
+      "description": "for (i = 0; i < numberOfElements; i++) { doSomethingWith(element[i]); } This works, but isn't very elegant. The Ruby way is much more elegant. elements.each do |element| do_something_with(element) end But what about JavaScript's forEach ? elements.forEach((element) => { doSomethingWith(element); }); JavaScript's forEach gets close to Ruby's elegance, but it comes with some notable quirks. You can't break out of it (if you need to exit early, you're stuck reaching for a for...of loop or throwing",
+      "date": "2026-04-02",
+      "topics": [
+        "arrays"
+      ],
+      "description_html": "<pre><code>for (i = 0; i &lt; numberOfElements; i++) {\n    doSomethingWith(element[i]);\n}\n</code></pre> <p>This works, but isn't very elegant. The Ruby way is much more elegant.</p> <pre><code>elements.each do |element|\n    do_something_with(element)\nend\n</code></pre> <p>But what about JavaScript's <code>forEach</code>?</p> <pre><code>elements.forEach((element) =&gt; {\n  doSomethingWith(element);\n});\n</code></pre> <p>JavaScript's <code>forEach</code> gets close to Ruby's elegance, but it comes with some notable quirks. You can't <code>break</code> out of it (if you need to exit early, you're stuck reaching for a <code>for...of</code> loop or throwing a…</p>"
+    },
+    {
+      "link": "https://blog.daviddodda.com/using-claude-code-as-your-lab-partner-a-framework-for-running-experiments",
+      "title": "Using Claude Code as Your Lab Partner: A Framework for Running Experiments",
+      "description": "I needed to benchmark my laptop for local AI workloads — how fast can it transcribe audio? What LLMs can it run? Rather than spend a weekend hacking at it manually, I paired with Claude Code and treated it as a lab partner. Out of that came a repeatable framework for running any kind of structured experiment with an AI assistant. This post walks through that framework, using the AI benchmarks as a concrete example. The benchmarks themselves aren't the point. The process is. The Problem with Ad-H",
+      "date": "2026-03-13",
+      "topics": [
+        "benchmarks",
+        "ai-coding"
+      ],
+      "description_html": "<p>I needed to benchmark my laptop for local AI workloads — how fast can it transcribe audio? What LLMs can it run? Rather than spend a weekend hacking at it manually, I paired with Claude Code and treated it as a lab partner. Out of that came a repeatable framework for running any kind of structured experiment with an AI assistant.</p> <p>This post walks through that framework, using the AI benchmarks as a concrete example. The benchmarks themselves aren't the point. The process is.</p> <h2>The Problem with Ad-H…</h2>"
+    }
+  ]
+}

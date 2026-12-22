@@ -1,0 +1,39 @@
+{
+  "url": "http://kgrz.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://kgrz.io/go-reflect.html",
+      "title": "Go Reflect for structural checking",
+      "description": "I recently used Go’s Reflect package and I’m pretty chuffed about it; hence this blog post. My hobby project this year has been a to build simple log processor 1 , as a chance to get used to Go and its paradigms. It takes incoming (over HTTP) blobs of new-line-delimited HTTP log lines, parses them, converts and dumps the metrics into Prometheus. The details of the processing itself is not that important for this post, and it’s a very run-of-the-mill setup. The main bits are two struct s that gro",
+      "date": "2026-10-20",
+      "topics": [
+        "prometheus",
+        "golang",
+        "logging"
+      ],
+      "description_html": "<p>I recently used Go’s <a href=\"https://pkg.go.dev/reflect\">Reflect</a> package and I’m pretty chuffed about it; hence this blog post.</p> <p>My hobby project this year has been a to build simple log processor<a href=\"https://kgrz.io/go-reflect.html#fn:1\">1</a>, as a chance to get used to Go and its paradigms. It takes incoming (over HTTP) blobs of new-line-delimited HTTP log lines, parses them, converts and dumps the metrics into Prometheus. The details of the processing itself is not that important for this post, and it’s a very run-of-the-mill setup. The main bits are two <code>struct</code>s that group…</p>"
+    },
+    {
+      "link": "https://kgrz.io/rewrites-outside-location-in-nginx-bad.html",
+      "title": "Rewrites outside location blocks in Nginx are bad!",
+      "description": "When we did our recent performance tests on one of our nginx clusters I noticed something odd: the CPU was choking at a request rate that was too little for a system like that. It’s a static proxy server running vanilla nginx, and the downstream servers were doing okay in terms of latency. CPU on this system shouldn’t choke before saturating those downstream systems, but it did. perf reports on the process showed most of the samples occupied by symbols related to rewrite and ngx_http_regex_exec",
+      "date": "2024-06-04",
+      "topics": [
+        "nginx",
+        "regex"
+      ],
+      "description_html": "<p>When we did our recent performance tests on one of our nginx clusters I noticed something odd: the CPU was choking at a request rate that was too little for a system like that. It’s a static proxy server running vanilla nginx, and the downstream servers were doing okay in terms of latency. CPU on this system shouldn’t choke before saturating those downstream systems, but it did. <code>perf</code> reports on the process showed most of the samples occupied by symbols related to <code>rewrite</code> and <code>ngx_http_regex_exec</code>.…</p>"
+    },
+    {
+      "link": "https://kgrz.io/go-file-read-max-size-buffer.html",
+      "title": "Go can only read 1GiB per Read call",
+      "description": "UPDATE: I don’t mean to say that this is a bad choice, or that it’s a bug, or even a performance implication. It’s just a choice that was made which seemed a bit opaque without doing all the history spelunking I did here, and it’s interesting to see the reasoning behind it. There’s a 1GiB limit for a single Read call for an os.File entity (object? struct?) in Go, even though native read syscall can fill a 2GiB buffer (as tested in my arm macos and Intel Linux machine). I ran into this when looki",
+      "date": "2024-02-06",
+      "topics": [
+        "golang",
+        "file-sizes"
+      ],
+      "description_html": "<p>UPDATE: I don’t mean to say that this is a bad choice, or that it’s a bug, or even a performance implication. It’s just a choice that was made which seemed a bit opaque without doing all the history spelunking I did here, and it’s interesting to see the reasoning behind it.</p> <p>There’s a 1GiB limit for a single <code>Read</code> call for an <code>os.File</code> entity (object? struct?) in Go, even though native <code>read</code> syscall can fill a 2GiB buffer (as tested in my arm macos and Intel Linux machine). I ran into this when looki…</p>"
+    }
+  ]
+}

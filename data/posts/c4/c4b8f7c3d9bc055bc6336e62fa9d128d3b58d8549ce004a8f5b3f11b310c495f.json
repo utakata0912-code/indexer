@@ -1,0 +1,37 @@
+{
+  "url": "https://hamzabouissi.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://hamzabouissi.github.io/posts/expose-api-server-rbac/",
+      "title": "Expose Api-Server with Dex and Traefik",
+      "description": "Prologue For most GlueOps clusters, kube-apiserver sits behind a private network and the only way in is through our internal tooling. That works well until the moment a customer says: “I just want to kubectl get pods on my own cluster.” At that point we have three bad options: ship them a long-lived ServiceAccount token (a credential we can never really rotate), give them a shared admin kubeconfig (auditing nightmare), or ask them to VPN in every time (friction we don’t want to charge them for).",
+      "date": "2026-07-08",
+      "topics": [
+        "apis",
+        "kubernetes"
+      ],
+      "description_html": "<h2><strong>Prologue</strong></h2> <p>For most GlueOps clusters, <code>kube-apiserver</code> sits behind a private network and the only way in is through our internal tooling. That works well until the moment a customer says: <em>“I just want to <code>kubectl get pods</code> on my own cluster.”</em></p> <p>At that point we have three bad options: ship them a long-lived <code>ServiceAccount</code> token (a credential we can never really rotate), give them a shared admin <code>kubeconfig</code> (auditing nightmare), or ask them to VPN in every time (friction we don’t want to charge them for).</p>…"
+    },
+    {
+      "link": "https://hamzabouissi.github.io/posts/cloud_agnostic_lb_for_kubernetes/",
+      "title": "The Tale of Kubernetes Loadbalancer \"Service\" In The Agnostic World of Clouds",
+      "description": "Prologue One of the key features for the “GlueOps Platform” to work is installing a LoadBalancer, and because we’re using GlueKube to create kubernetes cluster in a cloud agnostic way, getting the LoadBalancer to work isn’t that easy, as each cloud providers requires different setup, especially for providers with no CCM or in an on-prem installation. The Birth of the LoadBalancer in the Kingdom of Kubernetes In the realm of cloud-native deployments, a Kubernetes LoadBalancer Service typically in",
+      "date": "2025-12-30",
+      "topics": [
+        "kubernetes"
+      ],
+      "description_html": "<h2><strong>Prologue</strong></h2> <p>One of the key features for the “GlueOps Platform” to work is installing a LoadBalancer, and because we’re using GlueKube to create kubernetes cluster in a cloud agnostic way, getting the LoadBalancer to work isn’t that easy, as each cloud providers requires different setup, especially for providers with no CCM or in an on-prem installation.</p> <h2><strong>The Birth of the LoadBalancer in the Kingdom of Kubernetes</strong></h2> <p>In the realm of cloud-native deployments, a Kubernetes LoadBalancer <code>Service</code> typically in…</p>"
+    },
+    {
+      "link": "https://hamzabouissi.github.io/posts/transform-aws-5/",
+      "title": "Transform AWS Exam Generator Architecture to Open Source Part #5: Authentication and Emailing",
+      "description": "Introduction In this article, we’re going to replace the Cognito Service, I choose the Kratos and Oathkeeper from Ory as alternative. The main functionalities of Congito here, is offering a way to sign in, sign up with or without SSO, email verification and use Sesssion Web Token for Frontend authorization. Here is the full architecture of authentication and authorization Don’t worry if didnt understand the architecture, we will dig deeper in the next headlines Kratos Kratos is an identity and u",
+      "date": "2024-08-12",
+      "topics": [
+        "authentication",
+        "aws"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>In this article, we’re going to replace the Cognito Service, I choose the Kratos and Oathkeeper from Ory as alternative.</p> <p>The main functionalities of Congito here, is offering a way to sign in, sign up with or without SSO, email verification and use Sesssion Web Token for Frontend authorization.</p> <p>Here is the full architecture of authentication and authorization</p> <p><img alt=\"ory_arch\" src=\"https://hamzabouissi.github.io/img/kratos-oathkeeper-arch.png\"></p> <p>Don’t worry if didnt understand the architecture, we will dig deeper in the next headlines</p> <h2>Kratos</h2> <p>Kratos is an identity and u…</p>"
+    }
+  ]
+}

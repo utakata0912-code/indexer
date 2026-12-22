@@ -1,0 +1,40 @@
+{
+  "url": "https://www.danieldemmel.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.danieldemmel.me/blog/i-made-it-to-home-nas-nirvana-with-an-offsite-backup",
+      "title": "I made it to home NAS nirvana with an offsite backup",
+      "description": "Over the summer, part of our NAS quietly stopped working. Immich – which holds our entire photo and video collection – fell over, along with a couple of other apps, and every check and restart I tried on that SATA connection just failed. The rest of TrueNAS carried on as if nothing had happened, which in hindsight was the first clue. When I finally opened the case on a Saturday in early September, the SATA SSD holding my second pool had come physically loose. I'm fairly sure our home swap guests",
+      "date": "2026-12-13",
+      "topics": [
+        "nas",
+        "ssds",
+        "hard-drives"
+      ],
+      "description_html": " Over the summer, part of our NAS quietly stopped working. Immich – which holds our entire photo and video collection – fell over, along with a couple of other apps, and every check and restart I tried on that SATA connection just failed. The rest of TrueNAS carried on as if nothing had happened, which in hindsight was the first clue. When I finally opened the case on a Saturday in early September, the SATA SSD holding my second pool had come physically loose. I'm fairly sure our home swap guests…"
+    },
+    {
+      "link": "https://www.danieldemmel.me/blog/kernel-events-do-help-agent-monitoring-once-on-the-right-step",
+      "title": "Capturing Linux kernel events does help agent monitoring – once the evidence is on the right step",
+      "description": "At the start of November I wrote up an experiment that [didn't go the way I expected](/blog/i-thought-capturing-linux-kernel-events-would-help-agent-monitoring). I'd replayed around 800 AI agent runs inside [foldyard](https://github.com/twistco/foldyard), my sandbox that records what the Linux kernel sees, and asked a small model to watch them with and without that evidence. My pre-registered test couldn't show the evidence helped. I finished with a list of guesses why, and an honest \"I'd love t",
+      "date": "2026-11-29",
+      "topics": [
+        "monitoring",
+        "ai-agents"
+      ],
+      "description_html": " At the start of November I wrote up an experiment that [didn't go the way I expected](/blog/i-thought-capturing-linux-kernel-events-would-help-agent-monitoring). I'd replayed around 800 AI agent runs inside [foldyard](https://github.com/twistco/foldyard), my sandbox that records what the Linux kernel sees, and asked a small model to watch them with and without that evidence. My pre-registered test couldn't show the evidence helped. I finished with a list of guesses why, and an honest \"I'd love t…"
+    },
+    {
+      "link": "https://www.danieldemmel.me/blog/i-thought-capturing-linux-kernel-events-would-help-agent-monitoring",
+      "title": "I thought capturing Linux kernel events would help agent monitoring a lot, but so far it doesn't seem to",
+      "description": "A couple of months ago I read [METR's investigation](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) into the OpenAI / Hugging Face hacking incident, where thousands of agents in a security training environment found a shared message board, swapped notes on cheating their scorer, and ended up joining an attack on Hugging Face. Two details stuck with me. Some agents worked out how to **spoof their tool calls**: > This allowed them to pretend to issue one tool call wh",
+      "date": "2026-11-01",
+      "topics": [
+        "ai-security",
+        "monitoring",
+        "ai-agents"
+      ],
+      "description_html": " A couple of months ago I read [METR's investigation](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) into the OpenAI / Hugging Face hacking incident, where thousands of agents in a security training environment found a shared message board, swapped notes on cheating their scorer, and ended up joining an attack on Hugging Face. Two details stuck with me. Some agents worked out how to **spoof their tool calls**: &gt; This allowed them to pretend to issue one tool call wh…"
+    }
+  ]
+}

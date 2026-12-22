@@ -1,0 +1,36 @@
+{
+  "url": "https://amandahinton.com/blog?format=rss",
+  "posts": [
+    {
+      "link": "https://amandahinton.com/blog/the-project-under-the-project",
+      "title": "The Project Under The Project",
+      "description": "I have many small goals and curiosities lined up for my batch at the Recurse Center , but also two big themes of proposed work: build Chromaculture and get better at wielding LLMs. While I didn’t set out to develop intense scaffolding for an AI, I did end up learning a lot about the project under my project. Chromaculture has a database with real data in it, a deploy pipeline, secrets, and a metered hosting plan. I couldn’t just unleash Claude on all that in the hope it wouldn’t delete something",
+      "date": "2026-06-22",
+      "topics": [],
+      "description_html": "<p>I have many small goals and curiosities lined up for my batch at the <a href=\"https://www.recurse.com/\">Recurse Center</a>, but also two big themes of proposed work: build <a href=\"https://chromaculture.com\">Chromaculture</a> and get better at wielding LLMs. While I didn’t set out to develop intense scaffolding for an AI, I did end up learning a lot about the project under my project. </p><p>Chromaculture has a database with real data in it, a deploy pipeline, secrets, and a metered hosting plan. I couldn’t just unleash Claude on all that in the hope it wouldn’t delete something…</p>"
+    },
+    {
+      "link": "https://amandahinton.com/blog/creating-a-color-palette-from-an-image",
+      "title": "Creating a Color Palette from an Image",
+      "description": "How do you pick the most important colors from a photograph? Spectrimage takes a photograph, visualizes the color information pixel-by-pixel, and builds a palette. I want the palette to feel chosen, not measured. No two swatches should be wasted on the same color, no muddy averages, and the same photograph should quickly produce the same five colors every time. Iteration 1: Make it Work In my first version, I ran median-cut quantization in RGB, partitioned the resulting buckets into seven fixed",
+      "date": "2026-05-01",
+      "topics": [
+        "colors",
+        "digital-color"
+      ],
+      "description_html": " <img alt=\"\" src=\"https://images.squarespace-cdn.com/content/v1/5cca34c50cf57d8e7575f84b/93ca1aeb-2d1e-4bc6-b4ff-119daedea7b7/car+palette+amanda.png?format=1000w\"> <p>How do you pick the most important colors from a photograph?</p> <p><a href=\"https://chromaculture.com/spectrimage\">Spectrimage</a> takes a photograph, visualizes the color information pixel-by-pixel, and builds a palette. I want the palette to feel chosen, not measured. No two swatches should be wasted on the same color, no muddy averages, and the same photograph should quickly produce the same five colors every time.</p> <h2>Iteration 1: Make it Work</h2><p>In my first version, I ran median-cut quantization in RGB, partitioned the resulting buckets into seven fixed R…</p>"
+    },
+    {
+      "link": "https://amandahinton.com/blog/generating-a-color-spectrum-for-an-image",
+      "title": "Generating a Color Spectrum for an Image",
+      "description": "How do you show someone all the colors in a photograph? This post documents the evolution of the Spectrimage analyzer for Chromaculture , a tool that displays the color composition of an uploaded image. This exploration started on “Impossible Stuff Day” at Recurse Center, where engineers tackle something new or tough in a five-hour solo hackathon. Iteration 1: Median Cut Bar I started with a classic algorithm from image compression: median cut quantization. Put all pixels in the image in a bucke",
+      "date": "2026-04-14",
+      "topics": [
+        "digital-color",
+        "image-processing",
+        "colors"
+      ],
+      "description_html": " <img alt=\"\" src=\"https://images.squarespace-cdn.com/content/v1/5cca34c50cf57d8e7575f84b/8f128a7e-3841-4afe-b5c4-3930a88274c3/fruit.jpeg?format=1000w\"> <p>How do you show someone all the colors in a photograph? </p> <p>This post documents the evolution of the <a href=\"https://chromaculture.com/spectrimage\">Spectrimage</a> analyzer for <a href=\"https://chromaculture.com/\">Chromaculture</a>, a tool that displays the color composition of an uploaded image. This exploration started on “Impossible Stuff Day” at Recurse Center, where engineers tackle something new or tough in a five-hour solo hackathon.</p> <h2>Iteration 1: Median Cut Bar</h2> <img alt=\"\" src=\"https://images.squarespace-cdn.com/content/v1/5cca34c50cf57d8e7575f84b/70767527-1f49-453e-b116-e82253e44380/1+The+Median+Cut+Bar.png?format=1000w\"> <p>I started with a classic algorithm from image compression: median cut quantization. Put all pixels in the image in a bucket…</p>"
+    }
+  ]
+}

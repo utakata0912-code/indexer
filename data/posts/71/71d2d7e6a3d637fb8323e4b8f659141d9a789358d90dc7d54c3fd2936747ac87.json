@@ -1,0 +1,37 @@
+{
+  "url": "https://code-maven.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://code-maven.com/how-to-become-a-ddd-essentialist",
+      "title": "How to become a DDD essentialist",
+      "description": "Domain-Driven Design has been around for a long time. It covers a wide spectrum of useful architectural patterns such as Event Sourcing, CQRS, and Hexagonal Architecture. And because we're technical people, those patterns often become the focus. But DDD is bigger than its patterns. In this talk, I want to revisit the fundamentals and make the case that they matter far more than any particular architecture. If we get those right, our code and applications improve regardless of whether we're using",
+      "date": "2026-12-01",
+      "topics": [
+        "software-architecture",
+        "architecture"
+      ],
+      "description_html": "<p>Domain-Driven Design has been around for a long time. It covers a wide spectrum of useful architectural patterns such as Event Sourcing, CQRS, and Hexagonal Architecture. And because we're technical people, those patterns often become the focus. But DDD is bigger than its patterns. In this talk, I want to revisit the fundamentals and make the case that they matter far more than any particular architecture. If we get those right, our code and applications improve regardless of whether we're using…</p>"
+    },
+    {
+      "link": "https://code-maven.com/curl",
+      "title": "Curl examples",
+      "description": "Run httpbin locally Start as: docker run --rm -p 80:80 --name httpbin kennethreitz/httpbin Then run the curl commands curl To stop the Docker container open another terminal and execute docker container stop -t0 httpbin 301 MOVED PERMANENTLY $ curl -i http://localhost/status/301 HTTP/1.1 301 MOVED PERMANENTLY Server: gunicorn/19.9.0 Date: Fri, 26 Sep 2025 10:32:08 GMT Connection: keep-alive location: /redirect/1 Access-Control-Allow-Origin: * Access-Control-Allow-Credentials: true Content-Length",
+      "date": "2025-11-12",
+      "topics": [
+        "curl"
+      ],
+      "description_html": "<h2>Run httpbin locally</h2> <p>Start as:</p> <pre><code>docker run --rm -p 80:80 --name httpbin kennethreitz/httpbin\n</code></pre> <p>Then run the curl commands</p> <pre><code>curl\n</code></pre> <p>To stop the Docker container open another terminal and execute</p> <pre><code>docker container stop -t0 httpbin\n</code></pre> <h2>301 MOVED PERMANENTLY</h2> <pre><code>$ curl -i http://localhost/status/301\nHTTP/1.1 301 MOVED PERMANENTLY\nServer: gunicorn/19.9.0\nDate: Fri, 26 Sep 2025 10:32:08 GMT\nConnection: keep-alive\nlocation: /redirect/1\nAccess-Control-Allow-Origin: *\nAccess-Control-Allow-Credentials: true\nContent-Length…</code></pre>"
+    },
+    {
+      "link": "https://code-maven.com/virtualbox",
+      "title": "VirtualBox",
+      "description": "VirtualBox did not allow the Windows Machine to run: I asked Chat GPT: I have a Linux machine running ubuntu 2025.04. On it I have VirtualBox installed. I used to be able to run an MS Windows guest in it but not any more. It gives me the following error AMD-V is being used by another hypervisor (VERR_SVM_IN_USE). VirtualBox can't enable the AMD-V extension. Please disable the KVM kernel extension, recompile your kernel and reboot (VERR_SVM_IN_USE How can I fix this? sudo systemctl stop libvirtd",
+      "date": "2025-11-09",
+      "topics": [
+        "virtualization",
+        "windows"
+      ],
+      "description_html": "<p>VirtualBox did not allow the Windows Machine to run:</p> <p>I asked Chat GPT:</p> <p>I have a Linux machine running ubuntu 2025.04. On it I have VirtualBox installed. I used to be able to run an MS Windows guest in it but not any more. It gives me the following error AMD-V is being used by another hypervisor (VERR_SVM_IN_USE). VirtualBox can't enable the AMD-V extension. Please disable the KVM kernel extension, recompile your kernel and reboot (VERR_SVM_IN_USE How can I fix this?</p> <pre><code>sudo systemctl stop libvirtd…</code></pre>"
+    }
+  ]
+}

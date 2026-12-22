@@ -1,0 +1,35 @@
+{
+  "url": "https://jaketrent.com/post/feed.xml",
+  "posts": [
+    {
+      "link": "https://jaketrent.com/post/multiple-git-push-urls-origin",
+      "title": "Multiple Git Push URLs on Origin Remote",
+      "description": "Here's how to set up two push URLs for a git remote on a single repo. Why Why would you want to do this? Well, let's say that you have a mirror that you're hosting -- a copy of code that you care about -- in more places than one. Whenever you push, you could push to both origins at once. They should remain synced. When you pull, you would only pull from one, because they're the same, and all you need is a copy. You could probably set up something more sophisticated that checks both origins and r",
+      "date": "2026-12-17",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>Here's how to set up two push URLs for a git remote on a single repo.</p><h2>Why</h2><p>Why would you want to do this?</p><p>Well, let's say that you have a mirror that you're hosting -- a copy of code that you care about -- in more places than one. Whenever you push, you could push to both origins at once. They should remain synced. When you pull, you would only pull from one, because they're the same, and all you need is a copy.</p><p>You could probably set up something more sophisticated that checks both origins and re-sy…</p>"
+    },
+    {
+      "link": "https://jaketrent.com/post/makefile-help-target",
+      "title": "Makefile Help Target",
+      "description": "Makefiles are great but start opaque. Here's how to implement a help function that exposes the contents. When you want to know what targets make can run on a Makefile, you have to open the Makefile and read it. Wouldn't it be nicer to stay in the terminal and get an output there of what targets exist? This would work like running task or npm run . Here's a sample Makefile: .PHONY: run build help run: ## Start dev server clj -M:server build: ## Build static site clj -X:build help: ## Show this he",
+      "date": "2026-11-12",
+      "topics": [
+        "build-systems"
+      ],
+      "description_html": "<p>Makefiles are great but start opaque. Here's how to implement a help function that exposes the contents.</p><p>When you want to know what targets make can run on a Makefile, you have to open the Makefile and read it.</p><p>Wouldn't it be nicer to stay in the terminal and get an output there of what targets exist? This would work like running <code>task</code> or <code>npm run</code>.</p><p>Here's a sample Makefile:</p><pre><code>.PHONY: run build help\n\nrun: ## Start dev server\n\tclj -M:server\n\nbuild: ## Build static site\n\tclj -X:build\n\nhelp: ## Show this help\n\t@g…</code></pre>"
+    },
+    {
+      "link": "https://jaketrent.com/post/abort-fetch-react-unmount",
+      "title": "Abort a Fetch Request in React on Unmount",
+      "description": "Here's a nice pattern to abort a fetch request in React when the component unmounts. To see the basics of how to deal with the the API, see this article on fetch API's abort controller . The thing we're trying to do here is show a good pattern for the React case. I'll show it from the standpoint of calling fetch from within React.useEffect. For instance, you'll often load data when a component mounts. This might be in a React.useEffect hook. But if the React component unmounts, you might as well",
+      "date": "2026-09-10",
+      "topics": [
+        "ui-components"
+      ],
+      "description_html": "<p>Here's a nice pattern to abort a fetch request in React when the component unmounts.</p><p>To see the basics of how to deal with the the API, see this article on <a href=\"https://jaketrent.com/post/abort-fetch-api\"><code>fetch</code> API's abort controller</a>.</p><p>The thing we're trying to do here is show a good pattern for the React case. I'll show it from the standpoint of calling fetch from within React.useEffect.</p><p>For instance, you'll often load data when a component mounts. This might be in a <code>React.useEffect</code> hook. But if the React component unmounts, you might as well thr…</p>"
+    }
+  ]
+}

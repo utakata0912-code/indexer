@@ -1,0 +1,37 @@
+{
+  "url": "https://simondobson.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://simondobson.org/2026/12/02/programming-languages-history-and-fundamentals/",
+      "title": "Programming languages: History and fundamentals",
+      "description": "Programming languages: History and fundamentals Jean Sammet. Programming languages: History and fundamentals . Prentice-Hall Series in Automatic Computation. Prentice-Hall. 1969. I love books like this, written before their material really came into clear view. This is the earliest \"comparative programming linguistics\" book I know of, trying to review the entire state of the art in design, implementation, and thinking about languages. An impressive breadth that no-one would attempt nowadays, eve",
+      "date": "2026-12-02",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": " <h2>Programming languages: History and fundamentals</h2> <p> Jean Sammet. <i><a href=\"https://openlibrary.org/works/OL7269394W/Programming_Languages?edition=key%3A/books/OL58667994M\">Programming languages: History and fundamentals</a></i>. Prentice-Hall Series in Automatic Computation. Prentice-Hall. 1969. </p> <p> I love books like this, written before their material really came into clear view. This is the earliest \"comparative programming linguistics\" book I know of, trying to review the entire state of the art in design, implementation, and thinking about languages. An impressive breadth that no-one would attempt nowadays, even…</p>"
+    },
+    {
+      "link": "https://simondobson.org/2026/08/07/strange-behaviour-in-lisp-sub-typing/",
+      "title": "Unexpected (to me) behaviour in Lisp sub-typing",
+      "description": "Unexpected (to me) behaviour in Lisp sub-typing I just encountered some unexpected behaviour in how Common Lisp (or at least SBCL ) handles array sub-typing. Suppose you have a structure declaration like this: ( defstruct A ( a #1A () :type ( simple-array integer ))) We can create instances of this struct by providing an initial value, and it will be type-checked. ( make-a :a #1A ( 1 2 3 )) #S(A :A #(1 2 3)) We can also omit the argument and get the default specified in the declaration: ( make-a",
+      "date": "2026-08-07",
+      "topics": [
+        "lisp",
+        "structs",
+        "type-systems"
+      ],
+      "description_html": " <h2>Unexpected (to me) behaviour in Lisp sub-typing</h2> <p> I just encountered some unexpected behaviour in how Common Lisp (or at least <a href=\"https://sbcl.org\">SBCL</a>) handles array sub-typing. </p> <p> Suppose you have a structure declaration like this: </p> <pre>  (defstruct A\n    (a #1A() :type (simple-array integer)))\n</pre> <p> We can create instances of this struct by providing an initial value, and it will be type-checked. </p> <pre>  (make-a :a #1A(1 2 3))\n</pre> <pre>#S(A :A #(1 2 3))\n</pre> <p> We can also omit the argument and get the default specified in the declaration: </p> <pre>  (make-a)\n</pre> <pre>#S(A :A #…</pre>"
+    },
+    {
+      "link": "https://simondobson.org/2026/08/07/a-road-to-lisp-which-lisp/",
+      "title": "A road to Lisp -- Which Lisp?",
+      "description": "A road to Lisp: Which Lisp? A Road to Lisp: Which Lisp A blog post reviewing four dialects of Lisp that a beginner wanting to start with Lisp can choose: Common Lisp, Clojure, Racket, and ELisp. The author, Elia Scotto, interestingly doesn't include Scheme, although he does present Racket as a Scheme dialect (which of course it is). Does the choice you make initially matter? Dialect matters, but not as much as a beginner might think. Learning Lisp is about learning a new type of programming. A n",
+      "date": "2026-08-07",
+      "topics": [
+        "lisp"
+      ],
+      "description_html": " <h2>A road to Lisp: Which Lisp?</h2> <p> <a href=\"https://scotto.me/blog/2026-07-17-which-lisp/\">A Road to Lisp: Which Lisp</a> </p> <p> A blog post reviewing four dialects of Lisp that a beginner wanting to start with Lisp can choose: Common Lisp, Clojure, Racket, and ELisp. The author, Elia Scotto, interestingly doesn't include Scheme, although he does present Racket as a Scheme dialect (which of course it is). </p> <p> Does the choice you make initially matter? </p> <blockquote> <p> Dialect matters, but not as much as a beginner might think. Learning Lisp is about learning a new type of programming. <b>A n…</b></p></blockquote>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://kaspars.net/feed",
+  "posts": [
+    {
+      "link": "https://kaspars.net/blog/activitypub-and-webmentions",
+      "title": "ActivityPub Outbox and Webmentions",
+      "description": "When you have both ActivityPub and Webmentions plugins installed, every post or reply you create in WordPress is sent as both an ActivityPub activity and a Webmention ping, which happened to my reply to this blog post about his awesome Daymark plugin : I posted the reply using my FediTap web app that posts via the new ActivityPub API in the ActivityPub plugin , which means that: ActivityPub received my reply from FediTap over REST API. ActivityPub turned the object.inReplyTo into a activitypub/r",
+      "date": "2026-12-02",
+      "topics": [
+        "the-web"
+      ],
+      "description_html": " <p>When you have both <a href=\"https://wordpress.org/plugins/activitypub/\">ActivityPub</a> and <a href=\"https://wordpress.org/plugins/webmention/\">Webmentions</a> plugins installed, every post or reply you create in WordPress is sent as both an ActivityPub activity and a Webmention ping, which happened to <a href=\"https://jeffpaul.com/2026/11/daymark-is-my-social-app-for-wordpress/#comment-4972\">my reply to this blog post</a> about his awesome <a href=\"https://wordpress.org/plugins/daymark/\">Daymark plugin</a>:</p> <img src=\"https://kaspars.net/wp-content/uploads/2026/12/reply-daymark-webmention-activitypub.png?strip=all&amp;quality=90&amp;resize=1456,746\" alt=\"Reply to an ActivityPub post as a comment on a WordPress site\"> <p>I posted the reply using my <a href=\"https://kasparsd.github.io/fedi-tap/\">FediTap web app</a> that posts via the <a href=\"https://activitypub.blog/2026/06/12/9-0-0-growing-up/\">new ActivityPub API in the ActivityPub plugin</a>, which means that:</p> <ol> <li>ActivityPub received my reply from FediTap over REST API.</li> <li>ActivityPub turned the <code>object.inReplyTo</code> into a <code>activitypub/rep…</code></li></ol>"
+    },
+    {
+      "link": "https://kaspars.net/blog/high-power-capacity-battery-power-tools",
+      "title": "Building High Capacity 18V/20Ah Battery for Makita Power Tools",
+      "description": "Note: work in progress (lab notes). My Makita grass trimmer lasts about 15 minutes with two 18V/6Ah batteries (each rated at 108Wh). Makita now offers 12Ah/216Wh LXT packs (released in 2025) but I wanted something even more capable so I bought two 20-cell DIY kits on AliExpress instead. Using 5Ah cells arranged in 5S4P, each pack would have a nominal capacity of 20Ah or 360Wh which is about 3x the capacity of my current packs, or 50 minutes of runtime (hopefully). Batteries: 20pcs of 21700 Cells",
+      "date": "2026-10-08",
+      "topics": [
+        "batteries",
+        "battery-life"
+      ],
+      "description_html": " <p>Note: work in progress (lab notes).</p> <p>My Makita grass trimmer lasts about 15 minutes with two 18V/6Ah batteries (each rated at 108Wh). Makita now offers 12Ah/216Wh LXT packs (released in 2025) but I wanted something even more capable so I bought two 20-cell DIY kits on AliExpress instead. </p> <p>Using 5Ah cells arranged in 5S4P, each pack would have a nominal capacity of 20Ah or 360Wh which is about 3x the capacity of my current packs, or 50 minutes of runtime (hopefully).</p> <h2>Batteries: 20pcs of 21700 Cells</h2>…"
+    },
+    {
+      "link": "https://kaspars.net/blog/umami-analytics",
+      "title": "Notes on Umami Analytics",
+      "description": "I recently tried out the self-hosted version of the Umami analytics (v2 specifically). It is a breath of fresh air for anyone used to Google Analytics. Features like individual user session drill-downs and other context related explorations are super simple and straight forward. Here are my notes on the implementation details and reasons for why I eventually decided not to use it : It relies on data attributes on the script tag for passing the configuration (script ID, delayed loading, etc.) ins",
+      "date": "2025-12-29",
+      "topics": [
+        "analytics",
+        "data-analysis"
+      ],
+      "description_html": " <p>I recently tried out the self-hosted version of the <a href=\"https://umami.is/\">Umami analytics</a> (v2 specifically). It is a breath of fresh air for anyone used to Google Analytics. Features like individual user session drill-downs and other context related explorations are super simple and straight forward.</p> <p>Here are my notes on the implementation details and reasons for why I eventually decided <em>not to use it</em>:</p> <ol> <li>It relies on <code>data</code> attributes on the script tag for <a href=\"https://v2.umami.is/docs/tracker-configuration\">passing the configuration</a> (script ID, delayed loading, etc.) inst…</li></ol>"
+    }
+  ]
+}

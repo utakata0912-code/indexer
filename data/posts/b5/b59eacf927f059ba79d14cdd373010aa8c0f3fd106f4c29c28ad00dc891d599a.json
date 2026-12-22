@@ -1,0 +1,40 @@
+{
+  "url": "https://neowwayyuh.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://neowwayyuh.wordpress.com/2026/03/21/a-man-needs-a-server-p1/",
+      "title": "A man needs a server … p1",
+      "description": "Securing the IPMI Let’s review the exposure of the IPMI to external world. I’ve decided to use a single physical eth port for the server and IPMI; on board there’s a switch muxing between the two. The IPMI eth is also bonded with the dedicated IPMI port – the bonding makes the ports appear to the network as a single NIC using the same MAC address. Before messing about with firewall rules it is a good idea to know if the system can be reset in case I lock myself out. In the UEFI I can reset the I",
+      "date": "2026-03-21",
+      "topics": [
+        "ipmi",
+        "uefi"
+      ],
+      "description_html": " <h2>Securing the IPMI</h2> <p>Let’s review the exposure of the IPMI to external world. </p> <ul> <li>I’ve decided to use a single physical eth port for the server and IPMI; on board there’s a switch muxing between the two. <ul> <li>The IPMI eth is also bonded with the dedicated IPMI port – the bonding makes the ports appear to the network as a single NIC using the same MAC address.</li> </ul> </li> <li>Before messing about with firewall rules it is a good idea to know if the system can be reset in case I lock myself out. <ul> <li>In the UEFI I can reset the I…</li></ul></li></ul>"
+    },
+    {
+      "link": "https://neowwayyuh.wordpress.com/2026/02/01/a-man-needs-a-server-p0/",
+      "title": "A man needs a server … p0",
+      "description": "Today I record my latest effort to build yet another server – just because I can. Background First, let’s list out what I want to achieve: A NAS solution, everyone needs storage. Actually I need backup and this is the prime reason. A VM for some dev work. Why not. Some home automation. Networking stuff such as DHCP, DNS, VPN, etc. Lights and cctv etc. Might as well. Other obsessions: Having seen what LOM can do, I like the idea of managing the server via IPMI instead of hooking up to monitor etc",
+      "date": "2026-02-01",
+      "topics": [
+        "servers",
+        "nas",
+        "networking"
+      ],
+      "description_html": " <p>Today I record my latest effort to build yet another server – just because I can.</p> <h2>Background</h2> <p>First, let’s list out what I want to achieve:</p> <ul> <li>A NAS solution, everyone needs storage. <ul> <li>Actually I need backup and this is the prime reason.</li> </ul> </li> <li>A VM for some dev work. <ul> <li>Why not.</li> </ul> </li> <li>Some home automation. <ul> <li>Networking stuff such as DHCP, DNS, VPN, etc.</li> <li>Lights and cctv etc.</li> <li>Might as well.</li> </ul> </li> </ul> <p>Other obsessions:</p> <ul> <li>Having seen what LOM can do, I like the idea of managing the server via IPMI instead of hooking up to monitor etc…</li></ul>"
+    },
+    {
+      "link": "https://neowwayyuh.wordpress.com/2017/07/17/a-note-on-go-pointers/",
+      "title": "A note on go pointers",
+      "description": "Pointers – absolutely barbaric. On a more serious note it does make sense … or does it? In this post I record some observations regarding pointers in Golang. At a glance Here’s a table showing how pointers manifest in golang, by no mean it is complete: Golang tokens Value Stored at address var x int 7 &x var y string “foo” &y var z bool true &z var a []int {1,3} &a fmt.Printf(“%p”, a) &a[0] N/A a[0] 1 &a[0] a[1] 3 &a[1] var b *[]int &a &b var c map[string]int {“a”:1, “b”:2} &c fmt.Printf(“%p”, c",
+      "date": "2017-07-17",
+      "topics": [
+        "golang",
+        "pointers",
+        "programming-languages"
+      ],
+      "description_html": "<p>Pointers – absolutely barbaric. On a more serious note it does make sense … or does it? In this post I record some observations regarding pointers in Golang.</p> <h1>At a glance</h1> <p>Here’s a table showing how pointers manifest in golang, by no mean it is complete:</p> <table> <tbody> <tr> <th>Golang tokens</th> <th>Value</th> <th>Stored at address</th> </tr> <tr> <td>var x int</td> <td>7</td> <td>&amp;x</td> </tr> <tr> <td>var y string</td> <td>“foo”</td> <td>&amp;y</td> </tr> <tr> <td>var z bool</td> <td>true</td> <td>&amp;z</td> </tr> <tr> <td>var a []int</td> <td>{1,3}</td> <td>&amp;a</td> </tr> <tr> <td>fmt.Printf(“%p”, a)</td> <td>&amp;a[0]</td> <td>N/A</td> </tr> <tr> <td>a[0]</td> <td>1</td> <td>&amp;a[0]</td> </tr> <tr> <td>a[1]</td> <td>3</td> <td>&amp;a[1]</td> </tr> <tr> <td>var b *[]int</td> <td>&amp;a</td> <td>&amp;b</td> </tr> <tr> <td>var c map[string]int</td> <td>{“a”:1, “b”:2}</td> <td>&amp;c</td> </tr> <tr> <td>fmt.Printf(“%p”, c…</td></tr></tbody></table>"
+    }
+  ]
+}

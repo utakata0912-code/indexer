@@ -1,0 +1,38 @@
+{
+  "url": "https://www.guyrutenberg.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.guyrutenberg.com/2026/06/02/reverse-engineering-the-concept2-utility-to-update-pm5-firmware-on-linux/",
+      "title": "Reverse Engineering the Concept2 Utility to Update PM5 Firmware on Linux",
+      "description": "Concept2’s PM5 monitor firmware can be updated via USB, but the official tool — Concept2 Utility — only runs on Windows. No Linux support, no documented protocol. I wanted to update my PM5 from my Debian machine, so I reverse engineered the Windows binary to figure out exactly what it does. I used the script to update my PM5 from v217.037 to v217.067. The Reverse Engineering Setup I used Ghidra as the disassembly and decompilation platform, combined with the Pi coding agent and a custom Ghidra s",
+      "date": "2026-06-02",
+      "topics": [
+        "firmware",
+        "reverse-engineering"
+      ],
+      "description_html": " <p>Concept2’s <a href=\"https://www.concept2.com/service/monitors/pm5\">PM5 monitor</a> firmware can be updated via USB, but the official tool — <a href=\"https://www.concept2.com/support/software/utility\">Concept2 Utility</a> — only runs on Windows. No Linux support, no documented protocol. I wanted to update my PM5 from my Debian machine, so I reverse engineered the Windows binary to figure out exactly what it does. I used the script to update my PM5 from v217.037 to v217.067.</p> <h2>The Reverse Engineering Setup</h2> <p>I used <a href=\"https://github.com/NationalSecurityAgency/ghidra/\">Ghidra</a> as the disassembly and decompilation platform, combined with the <a href=\"https://pi.dev/\">Pi coding agent</a> and a custom Ghidra s…</p>"
+    },
+    {
+      "link": "https://www.guyrutenberg.com/2026/04/04/web-hr-monitor-heart-rate-and-hrv-in-the-browser/",
+      "title": "Web HR Monitor: Heart Rate and HRV in the Browser",
+      "description": "I’ve been reading about HRV (Heart Rate Variability) for a while and wanted a way to record it on my computer and actually understand the underlying calculations, rather than just consume a number from a proprietary app. I also wanted an excuse to finally play with the Web Bluetooth API , which lets a browser connect directly to Bluetooth LE devices with no native app or server involved. The result is web-hr-monitor , a small app that runs entirely in the browser — no backend, no install. The li",
+      "date": "2026-04-04",
+      "topics": [
+        "health-tracking",
+        "monitoring"
+      ],
+      "description_html": " <p>I’ve been reading about HRV (Heart Rate Variability) for a while and wanted a way to record it on my computer and actually understand the underlying calculations, rather than just consume a number from a proprietary app. I also wanted an excuse to finally play with the <a href=\"https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API\">Web Bluetooth API</a>, which lets a browser connect directly to Bluetooth LE devices with no native app or server involved. The result is <a href=\"https://github.com/guyru/web-hr-monitor/\">web-hr-monitor</a>, a small app that runs entirely in the browser — no backend, no install.</p> <p>The live…</p>"
+    },
+    {
+      "link": "https://www.guyrutenberg.com/2026/03/30/the-cost-of-currency-hedging-in-tase-index-funds/",
+      "title": "The Cost of Currency Hedging in TASE Index Funds",
+      "description": "I wanted to quantify the actual cost of currency hedging (USD/ILS) for index-tracking ETFs and mutual funds on the Tel Aviv Stock Exchange (TASE). Many Israeli investors face the choice between hedged (“מנוטרלת מט\"ח”) and unhedged versions of the same fund, and the hedging cost is rarely stated explicitly by the fund providers. Methodology For each hedged/unhedged pair, I fetched historical closing prices from the TASE API and USD/ILS exchange rates from Yahoo Finance. The hedging cost is derive",
+      "date": "2026-03-30",
+      "topics": [
+        "investing",
+        "currency"
+      ],
+      "description_html": " <p>I wanted to quantify the actual cost of currency hedging (USD/ILS) for index-tracking ETFs and mutual funds on the Tel Aviv Stock Exchange (TASE). Many Israeli investors face the choice between hedged (“מנוטרלת מט\"ח”) and unhedged versions of the same fund, and the hedging cost is rarely stated explicitly by the fund providers.</p> <h2>Methodology</h2> <p>For each hedged/unhedged pair, I fetched historical closing prices from the TASE API and USD/ILS exchange rates from Yahoo Finance. The hedging cost is derive…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://mrkaran.dev/posts/atom.xml",
+  "posts": [
+    {
+      "link": "https://mrkaran.dev/posts/self-hosted-opentofu-control-plane/",
+      "title": "Why I'd rather run my own IaC control plane",
+      "description": "For the past few months I’ve been building Writ , a self-hosted control plane for OpenTofu. It sits between Git, CI, and your cloud account. CI asks it for plans, people review and apply them in a web UI or CLI, and Writ keeps the state and an audit log of every change. It’s a single Go binary backed by Postgres, and the source is on GitHub under Apache 2.0. Earlier this month, HashiCorp suspended HCP Terraform for over five days after finding unauthorized access. Only a small subset of customer",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>For the past few months I’ve been building <a href=\"https://writ.mrkaran.dev\">Writ</a>, a self-hosted control plane for OpenTofu. It sits between Git, CI, and your cloud account. CI asks it for plans, people review and apply them in a web UI or CLI, and Writ keeps the state and an audit log of every change. It’s a single Go binary backed by Postgres, and the <a href=\"https://github.com/mr-karan/writ\">source is on GitHub</a> under Apache 2.0.</p> <p>Earlier this month, HashiCorp <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844\">suspended HCP Terraform</a> for over five days after finding unauthorized access. Only a small subset of customers…</p>"
+    },
+    {
+      "link": "https://mrkaran.dev/posts/opencode-cliproxy-account-routing/",
+      "title": "Explicit Account Routing in OpenCode with CLIProxyAPI",
+      "description": "I juggle between personal and work accounts for both Claude and Codex, and I wanted all of them available in OpenCode . Most people set up local LLM proxies to pool their accounts into one bucket and auto-failover when a rate limit hits. I wanted the exact opposite. If I’m working on a company repo and hit a usage cap, the request should just fail. It should never quietly fall back to my personal account in the background. I use CLIProxyAPI to handle the OAuth logins, token refreshes, and upstre",
+      "date": "2026-10-21",
+      "topics": [
+        "ai-coding",
+        "oauth"
+      ],
+      "description_html": "<p>I juggle between personal and work accounts for both Claude and Codex, and I wanted all of them available in <a href=\"https://opencode.ai/v2/docs/\">OpenCode</a>.</p> <p>Most people set up local LLM proxies to pool their accounts into one bucket and auto-failover when a rate limit hits. I wanted the exact opposite. If I’m working on a company repo and hit a usage cap, the request should just fail. It should never quietly fall back to my personal account in the background.</p> <p>I use <a href=\"https://github.com/router-for-me/CLIProxyAPI\">CLIProxyAPI</a> to handle the OAuth logins, token refreshes, and upstrea…</p>"
+    },
+    {
+      "link": "https://mrkaran.dev/posts/karakeep-kindle/",
+      "title": "Jailbreaking a Kindle to Read My Bookmarks",
+      "description": "My Kindle Oasis mostly sat on the nightstand while I doomscrolled on the phone next to it. Meanwhile I kept saving articles to Karakeep , my self-hosted bookmark manager. Saving had become a way of closing tabs without guilt: everything was tagged and searchable, and I read almost none of it. One weekend I decided to fix that. The usual ways of getting an article onto a Kindle are emailing it to an @kindle.com address or dragging files over a USB cable, and I wasn’t going to do that every time I",
+      "date": "2026-08-09",
+      "topics": [
+        "kindle",
+        "bookmarks"
+      ],
+      "description_html": "<p>My Kindle Oasis mostly sat on the nightstand while I doomscrolled on the phone next to it. Meanwhile I kept saving articles to <a href=\"https://karakeep.app/\">Karakeep</a>, my self-hosted bookmark manager. Saving had become a way of closing tabs without guilt: everything was tagged and searchable, and I read almost none of it.</p> <p>One weekend I decided to fix that. The usual ways of getting an article onto a Kindle are emailing it to an <code>@kindle.com</code> address or dragging files over a USB cable, and I wasn’t going to do that every time I…</p>"
+    }
+  ]
+}

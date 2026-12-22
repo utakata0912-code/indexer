@@ -1,0 +1,38 @@
+{
+  "url": "https://thorsell.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://thorsell.io/2026/12/18/are-llms-good.html",
+      "title": "Are LLMs good (enough)?",
+      "description": "There’s a shiny new tool in the toolbox: Large Language Models, and over the past couple of weeks I have spent a lot of time talking to people about whether LLMs are good or not. In these conversations I have noticed that people have very different opinions on the metrics by which they evaluate LLMs. LLMs are good, because they can write code super fast and make me more productive. LLMs are bad, because they write code in a way that I don’t like. LLMs are good, because they help me solve novel p",
+      "date": "2026-12-17",
+      "topics": [
+        "llms",
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "<p>There’s a shiny new tool in the toolbox: Large Language Models, and over the past couple of weeks I have spent a lot of time talking to people about whether LLMs are good or not. In these conversations I have noticed that people have very different opinions on the metrics by which they evaluate LLMs.</p> <blockquote> <p>LLMs are good, because they can write code super fast and make me more productive.</p> </blockquote> <blockquote> <p>LLMs are bad, because they write code in a way that I don’t like.</p> </blockquote> <blockquote> <p>LLMs are good, because they help me solve novel p…</p></blockquote>"
+    },
+    {
+      "link": "https://thorsell.io/2026/10/16/gitops.html",
+      "title": "Why is GitOps so good?",
+      "description": "I have done my fair share of tinkering. Poking around in servers and fixing things ; iterating through and trying different settings until it finally worked ; not to mention clicking around in various cloud portals, only to realise I have no idea how I ended up with the deployment I now have in front of me… “At least it works”, some might say and be content, but not me. What if I need to do this again? Or what if something stops working and I don’t remember exactly how things were configured and",
+      "date": "2026-10-15",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>I have done my fair share of tinkering. Poking around in servers and <em>fixing things</em>; iterating through and trying different settings until <em>it finally worked</em>; not to mention clicking around in various cloud portals, only to realise I have no idea how I ended up with the deployment I now have in front of me… “At least it works”, some might say and be content, but not me. What if I need to do this again? Or what if something stops working and I don’t remember exactly how things were configured and t…</p>"
+    },
+    {
+      "link": "https://thorsell.io/2026/07/21/github-ssh-keys.html",
+      "title": "GitHub suddenly rejected my SSH key (the fix was a .pub file?!)",
+      "description": "Today, git pull stopped working on my main laptop. Permission denied (publickey) , out of nowhere. I had changed nothing, the key was still registered on GitHub, and pulling the same repository from another laptop (with another key) worked fine. The rabbit hole I’ll spare you the full troubleshooting session 1 . The key was mathematically sound ( openssl rsa -check said RSA key ok ), the signature algorithm was the modern rsa-sha2-512 , my ~/.ssh/config was clean, and GitHub’s status page was al",
+      "date": "2026-07-20",
+      "topics": [
+        "credentials",
+        "git"
+      ],
+      "description_html": "<p>Today, <code>git pull</code> stopped working on my main laptop. <code>Permission denied (publickey)</code>, out of nowhere. I had changed nothing, the key was still registered on GitHub, and pulling the same repository from another laptop (with another key) worked fine.</p> <h2>The rabbit hole</h2> <p>I’ll spare you the full troubleshooting session<a href=\"https://thorsell.io/2026/07/21/github-ssh-keys.html#fn:session\">1</a>. The key was mathematically sound (<code>openssl rsa -check</code> said <code>RSA key ok</code>), the signature algorithm was the modern <code>rsa-sha2-512</code>, my <code>~/.ssh/config</code> was clean, and GitHub’s status page was all gree…</p>"
+    }
+  ]
+}

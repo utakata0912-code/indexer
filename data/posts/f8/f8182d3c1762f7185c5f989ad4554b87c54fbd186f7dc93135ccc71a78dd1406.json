@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.cf8.gg/rss/",
+  "posts": [
+    {
+      "link": "https://blog.cf8.gg/mpack-faster-more-flexible-integer-compression/",
+      "title": "μpack: Faster & more flexible integer compression",
+      "description": "Efficient integer compression is a key component of any search engine, columnar file format, OLAP workload and more. Furthermore, unlike the more generic LZ (Lempel-Ziv) family of data compressors, SIMD-based optimisations can often allow integer compression algorithms to be an order of magnitude faster, compressing and decompressing tens of GB/s of integer data on a single CPU core. However, popular existing algorithms like Daniel Lemire's simdcomp require fixed-sized integer blocks that interl",
+      "date": "2026-02-27",
+      "topics": [
+        "compression",
+        "low-level-programming"
+      ],
+      "description_html": "<p>Efficient integer compression is a key component of any search engine, columnar file format, OLAP workload and more. Furthermore, unlike the more generic LZ (Lempel-Ziv) family of data compressors, SIMD-based optimisations can often allow integer compression algorithms to be an order of magnitude faster, compressing and decompressing tens of GB/s of integer data on a single CPU core.</p><p>However, popular existing algorithms like Daniel Lemire's <a href=\"https://github.com/fast-pack/simdcomp?ref=blog.cf8.gg\">simdcomp</a> require fixed-sized integer blocks that interle…</p>"
+    },
+    {
+      "link": "https://blog.cf8.gg/surrealdbs-ch/",
+      "title": "SurrealDB is sacrificing data durability to make benchmarks look better",
+      "description": "🚨 TL;DR: If you are a SurrealDB user running any SurrealDB instance backed by the RocksDB or SurrealKV storage backends you MUST EXPLICITLY set SURREAL_SYNC_DATA=true in your environment variables otherwise your instance is NOT crash safe and can very easily corrupt. If you're familiar with Rust or follow what new hype databases are gaining a following, you might have heard of SurrealDB , a jack-of-all-trades database that does it all... So they say. SurrealDB is the ultimate database for tomorr",
+      "date": "2025-08-23",
+      "topics": [
+        "databases"
+      ],
+      "description_html": "🚨TL;DR: If you are a SurrealDB user running any SurrealDB instance backed by the RocksDB or SurrealKV storage backends you <i><b><strong>MUST EXPLICITLY</strong></b></i> set <code>SURREAL_SYNC_DATA=true</code> in your environment variables otherwise your instance is <i><em>NOT</em></i> crash safe and can very easily corrupt.<p>If you're familiar with Rust or follow what new hype databases are gaining a following, you might have heard of <a href=\"https://surrealdb.com/?ref=blog.cf8.gg\">SurrealDB</a>, a jack-of-all-trades database that does it all... So they say.</p><blockquote>SurrealDB is the ultimate database for tomorrow's…</blockquote>"
+    },
+    {
+      "link": "https://blog.cf8.gg/jetbrains-youre-scaring-me/",
+      "title": "JetBrains, You're scaring me. The Rust plugin deprecation situation.",
+      "description": "It's been a day since JetBrains announced their new IDE RustRover in an announcement I welcomed with open arms at first, but now I'm worried about the future of developing Rust on JetBrains products, I feel like we're almost going backwards rather than forwards. A new announcement with a bitter-sweet taste For those who haven't read the JetBrains blog post, a new IDE specifically for Rust is coming to their already extensive commercial IDE offering. 🎉 Alongside the main announcement, they also a",
+      "date": "2023-09-14",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>It's been a day since JetBrains announced their new IDE <a href=\"https://blog.jetbrains.com/rust/2023/09/13/introducing-rustrover-a-standalone-rust-ide-by-jetbrains/?ref=blog.cf8.gg\">RustRover</a> in an announcement I welcomed with open arms at first, but now I'm worried about the future of developing Rust on JetBrains products, I feel like we're almost going backwards rather than forwards.</p><h2>A new announcement with a bitter-sweet taste</h2><p>For those who haven't read the JetBrains blog post, a new IDE specifically for Rust is coming to their already extensive commercial IDE offering. 🎉 Alongside the main announcement, they also ann…</p>"
+    }
+  ]
+}

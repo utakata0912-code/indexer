@@ -1,0 +1,37 @@
+{
+  "url": "https://dubeykartikay.com/index.xml",
+  "posts": [
+    {
+      "link": "https://dubeykartikay.com/posts/opencalorietracker-recipe-data-pipeline/",
+      "title": "How Do You Fit Messy Real-World Data into a Strict Schema?",
+      "description": "TL;DR While building my own calorie tracker app, OpenCalorieTracker , I needed a large, high quality food database. I could not find an open one that was up to my expectations, so I pulled 333,196 raw scraped recipes (plus 19 restaurant nutrition PDFs) and built a pipeline to turn unstructured recipe text into something usable. Self-reported calories on recipe sites turned out to be pretty wrong. So I discarded them and built a five-stage data pipeline: deterministic text normalization –> multil",
+      "date": "2026-12-16",
+      "topics": [
+        "data-modeling"
+      ],
+      "description_html": " <h2>TL;DR</h2> <p>While building my own calorie tracker app, <a href=\"https://github.com/dubeyKartikay/OpenCalorieTracker\">OpenCalorieTracker</a>, I needed a large, high quality food database. I could not find an open one that was up to my expectations, so I pulled <strong>333,196 raw scraped recipes</strong> (plus 19 restaurant nutrition PDFs) and built a pipeline to turn unstructured recipe text into something usable.</p> <p>Self-reported calories on recipe sites turned out to be pretty wrong. So I discarded them and built a five-stage data pipeline: deterministic text normalization –&gt; multili…</p>"
+    },
+    {
+      "link": "https://dubeykartikay.com/posts/vamana-progressive-alpha-saturation/",
+      "title": "Two Undocumented DiskANN Tricks That Fixed My Vector Search Accuracy",
+      "description": "TL;DR I built a vector search engine ( sembed-engine ) straight from Microsoft’s DiskANN paper . When I tested it on real word vectors, accuracy got stuck at 82.5% , and you could not even reach thousands of points in the graph. Then I read Microsoft’s C++ code and found two small tricks that are not in the paper. Once I added them, accuracy jumped to 93.4% , and you could reach every point. How graph search works If you have not worked with vector search before, here is the short version. You t",
+      "date": "2026-12-13",
+      "topics": [
+        "search"
+      ],
+      "description_html": " <h2>TL;DR</h2> <p>I built a vector search engine (<a href=\"https://github.com/dubeyKartikay/sembed-engine\"><code>sembed-engine</code></a>) straight from Microsoft’s <a href=\"https://proceedings.neurips.cc/paper_files/paper/2019/file/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Paper.pdf#page=4\">DiskANN paper</a>.</p> <p>When I tested it on real word vectors, accuracy got stuck at <strong>82.5%</strong>, and you could not even reach thousands of points in the graph.</p> <p>Then I read <a href=\"https://github.com/microsoft/DiskANN/blob/4b013729edbf7a5acb36c0634557355b4d8201d7/src/index.cpp#L525-L605\">Microsoft’s C++ code</a> and found two small tricks that are not in the paper. Once I added them, accuracy jumped to <strong>93.4%</strong>, and you could reach every point.</p> <h2>How graph search works</h2> <p>If you have not worked with vector search before, here is the short version.</p> <p>You turn w…</p>"
+    },
+    {
+      "link": "https://dubeykartikay.com/posts/ai-agent-rearchitecture-lessons/",
+      "title": "DeepSeek 1017 Re-architected My App in 60 Hours",
+      "description": "DeepSeek V4.1 Flash 1017 is the first model that made a solo session feel like managing an engineering team. An $80 spend limit on a $10 OpenCode Go subscription removes the usual hesitation to delegate. I gave it a real Electron application, a GPT architect, and 56 worker sessions. After 60 hours of active agent time and nearly 7 billion accounted tokens, it produced 306 commits and restructured almost the entire codebase. The broader job was estimated at 8–14 weeks for a senior engineer. Then",
+      "date": "2026-11-03",
+      "topics": [
+        "open-source-ai",
+        "ai-coding",
+        "commit-stats"
+      ],
+      "description_html": "<p>DeepSeek V4.1 Flash 1017 is the first model that made a solo session feel like managing an engineering team. An $80 spend limit on a $10 OpenCode Go subscription removes the usual hesitation to delegate. I gave it a real Electron application, a GPT architect, and 56 worker sessions. After 60 hours of active agent time and nearly 7 billion accounted tokens, it produced 306 commits and restructured almost the entire codebase. The broader job was estimated at 8–14 weeks for a senior engineer. Then…</p>"
+    }
+  ]
+}

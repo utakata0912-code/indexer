@@ -1,0 +1,40 @@
+{
+  "url": "https://dnitza.com/feeds/rss",
+  "posts": [
+    {
+      "link": "https://dnitza.com/posts/week-106-nearly-time-to-wrap",
+      "title": "Week 106 — Nearly time to wrap 🎁",
+      "description": "We're in the home stretch of the work year! I am so so ready for a break and excited to visit some family for Christmas :) I finished reading \"A Short Stay In Hell\" this week. A short novella about a man who ends up in hell (but not the fire and brimstone kind). His only way out and into heaven is to find a book that details his life's story without any mistakes. The only catch is, he's basically in the Library of Babel. Every book is a fixed length, and every book that could possibly be written",
+      "date": "2026-12-14",
+      "topics": [
+        "books",
+        "heaven-and-hell",
+        "book-reviews"
+      ],
+      "description_html": " <p></p><ul><li><p>We're in the home stretch of the work year! I am so so ready for a break and excited to visit some family for Christmas :)</p></li><li><p>I finished reading \"A Short Stay In Hell\" this week. A short novella about a man who ends up in hell (but not the fire and brimstone kind). His only way out and into heaven is to find a book that details his life's story without any mistakes. The only catch is, he's basically in the Library of Babel. Every book is a fixed length, and every book that could possibly be written…</p></li></ul>"
+    },
+    {
+      "link": "https://dnitza.com/posts/advent-of-code-2026-day-04",
+      "title": "Advent of Code 2026: Day 04",
+      "description": "Day 4 took me way too long to work out! But I did bet there in the end! We were tasked with taking a set of barcodes: rgbrgbrgbr ?rv o??v???y ??bg?v?? ??b????? ??? and working out what the shortest repeatable sequence was for each barcode (so that the printer could print the cheapest barcode, you see). A sequence can repeat off the end, so rgbrgbr would have a sequence of rgb where the last bg are cut off. def smallest_repeat(str) (1..str.length).find do |pattern_len| (0...pattern_len).all? do |",
+      "date": "2026-12-07",
+      "topics": [
+        "advent-of-code",
+        "encoding-decoding",
+        "digital-color"
+      ],
+      "description_html": " <p>Day 4 took me way too long to work out! But I did bet there in the end!</p><p></p><p>We were tasked with taking a set of barcodes:</p><pre><code>rgbrgbrgbr\n?rv\no??v???y\n??bg?v??\n??b?????\n???\n</code></pre><p>and working out what the shortest repeatable sequence was for each barcode (so that the printer could print the cheapest barcode, you see). A sequence can repeat off the end, so <code>rgbrgbr</code> would have a sequence of <code>rgb</code> where the last <code>bg</code> are cut off.</p><pre><code>def smallest_repeat(str)\n  (1..str.length).find do |pattern_len|\n    (0...pattern_len).all? do |gro…</code></pre>"
+    },
+    {
+      "link": "https://dnitza.com/posts/advent-of-code-2026-day-03",
+      "title": "Advent of Code 2026: Day 03",
+      "description": "Already a bit behind, but we have all month, so should be fine? Day 3 has us examining a forrest of trees # s in a sea of soil . . Our job is to find how many grid-aligned squares are made up of trees in each forrest map. #...# ..... ..... ..... #...# .#..# ..... ..... .#..# ..... ..... ..... .##.. .##.. ..... #.### .##.# ##.## .#.#. .##.# Each of these has 1 square, and this one has 5: #.#.# ..... #.#.# ..... #.#.# Part 1 was simple enough: ⭐️ In each row, look for a tree. Then if one is found,",
+      "date": "2026-12-07",
+      "topics": [
+        "advent-of-code",
+        "forests"
+      ],
+      "description_html": " <p>Already a bit behind, but we have all month, so should be fine?</p><p></p><p>Day 3 has us examining a forrest of trees <code>#</code> s in a sea of soil <code>.</code> .</p><p></p><p>Our job is to find how many grid-aligned squares are made up of trees in each forrest map.</p><p></p><pre><code>#...#\n.....\n.....\n.....\n#...#\n\n.#..#\n.....\n.....\n.#..#\n\n.....\n.....\n.....\n.##..\n.##..\n.....\n\n#.###\n.##.#\n##.##\n.#.#.\n.##.#</code></pre><p>Each of these has 1 square, and this one has 5:</p><pre><code>#.#.#\n.....\n#.#.#\n.....\n#.#.#</code></pre><p>Part 1 was simple enough:</p><p></p><p>⭐️ In each row, look for a tree. Then if one is found, go out…</p>"
+    }
+  ]
+}

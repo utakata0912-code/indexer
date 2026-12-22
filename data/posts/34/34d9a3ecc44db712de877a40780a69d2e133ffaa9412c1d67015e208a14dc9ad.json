@@ -1,0 +1,36 @@
+{
+  "url": "https://www.securesql.info/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.securesql.info/2026/12/17/kimi-swarms-wasi-capabilities/",
+      "title": "2M Context Hallucinations vs. Client-Side WASI Capabilities",
+      "description": "Scaling context windows to 2 million tokens ( Moonshot Kimi ) and wrapping cloud APIs in datacenter HSMs ( Tencent Hunyuan TI ) solve server-side throughput problems—while amplifying client-side blast radius. UNSEGMENTED 2M SWARM WINDOW: [50 Parallel Web/Repo Tools] ---> [Single 2M Context] ---> [Client Executor] ^-- Any single poisoned tool output steers all sibling tool calls! HEIMDALL COMPARTMENTALIZED SUB-AGENTS: [Coordinator UID 501] --Biscuit(read:./pkg/a)--> [WASI 0.2 Arena #1] --Biscuit(",
+      "date": "2026-12-17",
+      "topics": [
+        "scalability"
+      ],
+      "description_html": "<p>Scaling context windows to 2 million tokens (<code>Moonshot Kimi</code>) and wrapping cloud APIs in datacenter HSMs (<code>Tencent Hunyuan TI</code>) solve server-side throughput problems—while amplifying client-side blast radius.</p> <pre><code>UNSEGMENTED 2M SWARM WINDOW:\n[50 Parallel Web/Repo Tools] ---&gt; [Single 2M Context] ---&gt; [Client Executor]\n  ^-- Any single poisoned tool output steers all sibling tool calls!\n\nHEIMDALL COMPARTMENTALIZED SUB-AGENTS:\n[Coordinator UID 501] --Biscuit(read:./pkg/a)--&gt; [WASI 0.2 Arena #1]\n                      --Biscuit(read…</code></pre>"
+    },
+    {
+      "link": "https://www.securesql.info/2026/12/16/deepseek-r1-think-leakage/",
+      "title": "Chain-of-Thought Data Exfiltration: The Hidden Flaw in DeepSeek-R1",
+      "description": "Test-time compute scaling ( DeepSeek-R1 , QwQ , reasoning distillations) dramatically improves code synthesis and static analysis—by externalizing an unaligned scratchpad directly into the output token stream. In a monolithic local server ( ollama serve or vllm ), collapsing <think> tags in a web UI is purely cosmetic: the underlying HTTP SSE stream still emits every raw scratchpad token to client logs, crash reporters, and sibling agent turns. STANDARD OLLAMA / vLLM STREAM: [Untrusted PR] -> [R",
+      "date": "2026-12-16",
+      "topics": [
+        "open-source-ai",
+        "linux-kernel"
+      ],
+      "description_html": "<p>Test-time compute scaling (<code>DeepSeek-R1</code>, <code>QwQ</code>, reasoning distillations) dramatically improves code synthesis and static analysis—by externalizing an unaligned scratchpad directly into the output token stream.</p> <p>In a monolithic local server (<code>ollama serve</code> or <code>vllm</code>), collapsing <code>&lt;think&gt;</code> tags in a web UI is purely cosmetic: the underlying HTTP SSE stream still emits every raw scratchpad token to client logs, crash reporters, and sibling agent turns.</p> <pre><code>STANDARD OLLAMA / vLLM STREAM:\n[Untrusted PR] -&gt; [R1 Mod…</code></pre>"
+    },
+    {
+      "link": "https://www.securesql.info/2026/12/15/sep-touch-id-custody/",
+      "title": "Zero Plaintext on Disk: Decrypting LLM Output on the Secure Display",
+      "description": "When an autonomous agent proposes a production Terraform plan, rotates an API secret, or pushes commits to main , clicking “Allow” in an Electron window proves only that a mouse event occurred in user space—not that a human operator inspected and authorized that exact payload. +----------------------- APPLICATION PROCESSOR (XNU) -----------------------+ | [UID 502 Proposal] -> [Canonical AST SHA-256] -> [LAContext + CoreAuthUI] | +------------------------------------|----------------------------",
+      "date": "2026-12-15",
+      "topics": [
+        "cryptography"
+      ],
+      "description_html": "<p>When an autonomous agent proposes a production Terraform plan, rotates an API secret, or pushes commits to <code>main</code>, clicking “Allow” in an Electron window proves only that a mouse event occurred in user space—not that a human operator inspected and authorized that exact payload.</p> <pre><code>+----------------------- APPLICATION PROCESSOR (XNU) -----------------------+\n| [UID 502 Proposal] -&gt; [Canonical AST SHA-256] -&gt; [LAContext + CoreAuthUI] |\n+------------------------------------|-----------------------------…</code></pre>"
+    }
+  ]
+}

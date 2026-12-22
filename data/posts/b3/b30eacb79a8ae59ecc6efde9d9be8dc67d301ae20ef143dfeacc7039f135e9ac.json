@@ -1,0 +1,37 @@
+{
+  "url": "https://rhardih.io/feed/atom/",
+  "posts": [
+    {
+      "link": "https://rhardih.io/2026/02/resurrecting-email-notifications-on-a-legacy-nas/",
+      "title": "Resurrecting Email Notifications on a Legacy NAS",
+      "description": "My QNAP TS-559 Pro+ has been running faithfully since around 2010. It’s well past its end-of-life, but still perfectly capable of serving files. What it can’t do anymore is send email notifications. Not because the feature is broken, but because the internet moved on without it. I used to have email notifications set up through my Google account, but some time around 2023-2024, this silently stopped working. I believe it was due to Google sunsetting basic authentication for SMTP in favor of OAut",
+      "date": "2026-02-02",
+      "topics": [
+        "email",
+        "nas",
+        "notifications"
+      ],
+      "description_html": " <p>My QNAP TS-559 Pro+ has been running faithfully since around 2010. It’s well past its end-of-life, but still perfectly capable of serving files. What it can’t do anymore is send email notifications. Not because the feature is broken, but because the internet moved on without it.</p> <p>I used to have email notifications set up through my Google account, but some time around 2023-2024, this <em>silently</em> stopped working. I believe it was due to Google <a href=\"https://support.google.com/a/answer/14114704?hl=en#:~:text=Autumn%20of%202024%3A,legacy%20passwords%20(basic%20authentication)\">sunsetting basic authentication for SMTP in favor of OAut…</a></p>"
+    },
+    {
+      "link": "https://rhardih.io/2021/04/listing-the-contents-of-a-remote-zip-archive-without-downloading-the-entire-file/",
+      "title": "Listing the contents of a remote ZIP archive, without downloading the entire file",
+      "description": "Why I needed to do this is a longer story, but this was a question I was looking for an answer to. Initially it led me to the following SO question: Is it possible to download just part of a ZIP archive (e.g. one file)? Not exactly the same problem but close enough. The suggestion here is to mount the archive using HTTPFS and use normal zip tools. The part of the answer that caught my eye was this: This way the unzip utility’s I/O calls are translated to HTTP range gets https://stackoverflow.com",
+      "date": "2021-05-21",
+      "topics": [
+        "zip-files"
+      ],
+      "description_html": " <p>Why I needed to do this is a longer story, but this was a question I was looking for an answer to.</p> <p>Initially it led me to the following SO question:</p> <blockquote><p><a href=\"https://stackoverflow.com/questions/8543214/is-it-possible-to-download-just-part-of-a-zip-archive-e-g-one-file\">Is it possible to download just part of a ZIP archive (e.g. one file)?</a></p></blockquote> <p>Not exactly the same problem but close enough. The suggestion here is to mount the archive using <a href=\"http://httpfs.sourceforge.net\">HTTPFS</a> and use normal zip tools. The part of the answer that caught my eye was this:</p> <blockquote><p>This way the unzip utility’s I/O calls are translated to HTTP range gets</p>https://stackoverflow.com/…</blockquote>"
+    },
+    {
+      "link": "https://rhardih.io/2020/12/spelunking-advent-of-code-some-assembly-required-part-3-of-4-the-observer-pattern/",
+      "title": "Spelunking Advent of Code, Some Assembly Required – part 3 of 4 – The Observer Pattern",
+      "description": "Part 1: Using a queue Part 2: Sorting Part 3: The observer pattern Part 4: Go channels This post is the third in a series, exploring a random assortment of techniques, data-structures etc. Each of which can be used to solve a puzzle from the 2015 edition of Advent Of Code , namely the first part of Day 7: Some Assembly Required . See Part 1 for details on Advent of Code in general, as well as a summary introduction to the puzzle itself. In this post we’ll take a look at how the observer pattern",
+      "date": "2021-04-18",
+      "topics": [
+        "advent-of-code"
+      ],
+      "description_html": " <ul><li><a href=\"https://rhardih.io/2020/12/spelunking-advent-of-code-some-assembly-required-part-3-of-4-the-observer-pattern/\">Part 1: Using a queue</a></li><li><a href=\"https://rhardih.io/2020/11/spelunking-advent-of-code-some-assembly-required-part-2-of-4-sorting/\">Part 2: Sorting</a></li><li><a href=\"https://rhardih.io/2020/12/spelunking-advent-of-code-some-assembly-required-part-3-of-4-the-observer-pattern/\">Part 3: The observer pattern</a></li><li>Part 4: Go channels</li></ul> <p>This post is the third in a series, exploring a random assortment of techniques, data-structures etc. Each of which can be used to solve a puzzle from the 2015 edition of <a href=\"https://adventofcode.com/2020/about\">Advent Of Code</a>, namely the first part of <strong><a href=\"https://adventofcode.com/2015/day/7\">Day 7: Some Assembly Required</a></strong>.</p> <p>See <a href=\"https://rhardih.io/2020/11/spelunking-advent-of-code-some-assembly-required-part-1-of-4-using-a-queue/\">Part 1</a> for details on Advent of Code in general, as well as a summary introduction to the puzzle itself.</p> <p>In this post we’ll take a look at how the <a href=\"https://en.wikipedia.org/wiki/Observer_pattern\">observer pattern</a> can b…</p>"
+    }
+  ]
+}

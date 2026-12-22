@@ -1,0 +1,38 @@
+{
+  "url": "https://osa1.net/rss.xml",
+  "posts": [
+    {
+      "link": "http://osa1.net/posts/2026-09-26-presence-polymorphism.html",
+      "title": "Presence polymorphism",
+      "description": "I’ve been blogging about row polymorphism since 2013 (a life wasted?) but I only learned about presence polymorphism, which is a very related concept, recently. For types with labels like records and variants, row polymorphism allows adding more labels, presence polymorphism allows removing labels. Similar to row type variables, presence type variables have their own kinds. In this post we’ll use p prefixed type variables for presence variables, r prefixed types variables for row variables. Ther",
+      "date": "2026-09-26",
+      "topics": [
+        "type-systems"
+      ],
+      "description_html": "<p>I’ve been blogging about row polymorphism since <a href=\"https://osa1.net/posts/2013-04-15-internship.report.html\">2013</a> (a life wasted?) but I only learned about presence polymorphism, which is a very related concept, recently.</p> <p>For types with labels like records and variants, row polymorphism allows adding more labels, presence polymorphism allows removing labels.</p> <p>Similar to row type variables, presence type variables have their own kinds. In this post we’ll use <code>p</code> prefixed type variables for presence variables, <code>r</code> prefixed types variables for row variables.</p> <p>Ther…</p>"
+    },
+    {
+      "link": "http://osa1.net/posts/2026-08-29-coherence-and-orphans.html",
+      "title": "Coherence and orphan instance rules",
+      "description": "Typeclasses are an overloading mechanism that allows compile time or runtime polymorphism. A typeclass method call like m a b ... (or a.m(b, ...) in Rust) resolves to a concrete method based on the type arguments passed to the method. class ToString t where toString :: t -> String instance ToString Bool where toString = undefined instance ToString Int where toString = undefined f = toString (123 :: Int) g = toString True toString here is overloaded: the two calls to the same method actually call",
+      "date": "2026-08-29",
+      "topics": [
+        "type-systems",
+        "formal-logic",
+        "rust"
+      ],
+      "description_html": "<p>Typeclasses are an overloading mechanism that allows compile time or runtime polymorphism. A typeclass method call like <code>m a b ...</code> (or <code>a.m(b, ...)</code> in Rust) resolves to a concrete method based on the type arguments passed to the method.</p> <pre><code>class ToString t where\n    toString :: t -&gt; String\n\ninstance ToString Bool where\n    toString = undefined\n\ninstance ToString Int where\n    toString = undefined\n\nf = toString (123 :: Int)\n\ng = toString True</code></pre> <p><code>toString</code> here is overloaded: the two calls to the same method actually call…</p>"
+    },
+    {
+      "link": "http://osa1.net/posts/2026-07-31-impl-search-unification.html",
+      "title": "Unification and impl search",
+      "description": "At a high level Haskell’s typeclasses and Rust’s traits are the same feature, but they also differ quite a bit in details. Here’s an example: struct A; trait C<T> {} impl<T> C<T> for Option<T> {} // ∀ T . C<Option<T>, T> fn f<P, Q>(p: P, q: Q) where P: C<Q> {} fn main() { f(None, A); } - {-# LANGUAGE FlexibleInstances, MultiParamTypeClasses #-} data A = A class C a b instance C (Maybe t) t f :: C p q => p -> q -> () f _ _ = () main :: IO () main = pure (f Nothing A) The Rust code type checks, bu",
+      "date": "2026-07-31",
+      "topics": [
+        "type-systems",
+        "rust"
+      ],
+      "description_html": "<p>At a high level Haskell’s typeclasses and Rust’s traits are the same feature, but they also differ quite a bit in details. Here’s an example:</p> <pre><code>struct A;\n\ntrait C&lt;T&gt; {}\n\nimpl&lt;T&gt; C&lt;T&gt; for Option&lt;T&gt; {}   // ∀ T . C&lt;Option&lt;T&gt;,   T&gt;\n\nfn f&lt;P, Q&gt;(p: P, q: Q) where P: C&lt;Q&gt; {}\n\nfn main() {\n    f(None, A);\n}</code></pre> <p>-</p> <pre><code>{-# LANGUAGE FlexibleInstances, MultiParamTypeClasses #-}\n\ndata A = A\n\nclass C a b\n\ninstance C (Maybe t) t\n\nf :: C p q =&gt; p -&gt; q -&gt; ()\nf _ _ = ()\n\nmain :: IO ()\nmain = pure (f Nothing A)</code></pre> <p>The Rust code type checks, bu…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://altunenes.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://altunenes.github.io/posts/multitalker/",
+      "title": "Overlapping speakers with Parakeet TDT",
+      "description": "When two people talk at the same time, speech recognition models write one sentence out of both, or one of them just disappears. In parakeet-rs the usual way to get speakers is diarization. Nemotron-3 Diarization says who speaks when, and every word goes to whoever was speaking at its timestamp. This works fine until people talk over each other. Then a sentence gets cut between two speakers and the quieter person is lost. NVIDIA has a model for exactly this, the multitalker Parakeet , but it is",
+      "date": "2026-11-15",
+      "topics": [
+        "speakers",
+        "public-speaking",
+        "speech-to-text"
+      ],
+      "description_html": "<p>When two people talk at the same time, speech recognition models write one sentence out of both, or one of them just disappears.</p> <p>In <a href=\"https://github.com/altunenes/parakeet-rs\">parakeet-rs</a> the usual way to get speakers is diarization. <a href=\"https://huggingface.co/nvidia/Nemotron-3-Diarization\">Nemotron-3 Diarization</a> says who speaks when, and every word goes to whoever was speaking at its timestamp. This works fine until people talk over each other. Then a sentence gets cut between two speakers and the quieter person is lost.</p> <p>NVIDIA has a model for exactly this, the <a href=\"https://huggingface.co/nvidia/multitalker-parakeet-streaming-0.6b-v1\">multitalker Parakeet</a>, but it is E…</p>"
+    },
+    {
+      "link": "https://altunenes.github.io/posts/codeandart/",
+      "title": "Reading brushstrokes, reading code",
+      "description": "People welcome AI writing code and resent AI making \"art\" (images, 3d models, music etc...), even though both come from the same models. We judge them differently because anyone can see the craft in a painting, and almost nobody can see it in source code. Writing code works a lot like painting once you are inside it. You start with a rough sketch, hit constraints, throw away bad abstractions, and paint over earlier choices, much like the revised limbs visible under X rays of old canvases ( Graha",
+      "date": "2026-11-13",
+      "topics": [
+        "ai-art"
+      ],
+      "description_html": "<p>People welcome AI writing code and resent AI making \"art\" (images, 3d models, music etc...), even though both come from the same models. We judge them differently because anyone can see the craft in a painting, and almost nobody can see it in source code.</p> <p>Writing code works a lot like painting once you are inside it. You start with a rough sketch, hit constraints, throw away bad abstractions, and paint over earlier choices, much like the revised limbs visible under X rays of old canvases <em>(<a href=\"https://paulgraham.com/hp.html\">Graham…</a></em></p>"
+    },
+    {
+      "link": "https://altunenes.github.io/posts/coarsetofine/",
+      "title": "Coarse to fine in language models",
+      "description": "Human vision has an old theory called coarse to fine: grab the blurry gist of a scene first from low spatial frequencies, then use it to guide slower processing of fine details (I covered it in an earlier post ). This week I read Next-Concept Modeling (Kumbong et al., 2026), which brings the same idea to text. Instead of writing one word after another, the model compresses text into a few levels of codes. The first level is short and holds the rough global structure, and each next level adds det",
+      "date": "2026-11-07",
+      "topics": [
+        "llms",
+        "transformers"
+      ],
+      "description_html": "<p>Human vision has an old theory called coarse to fine: grab the blurry gist of a scene first from low spatial frequencies, then use it to guide slower processing of fine details (I covered it in an <a href=\"https://altunenes.github.io/posts/pareidolia/\">earlier post</a>).</p> <p>This week I read <a href=\"https://arxiv.org/abs/2610.14162\">Next-Concept Modeling</a> (Kumbong et al., 2026), which brings the same idea to text. Instead of writing one word after another, the model compresses text into a few levels of codes. The first level is short and holds the rough global structure, and each next level adds deta…</p>"
+    }
+  ]
+}

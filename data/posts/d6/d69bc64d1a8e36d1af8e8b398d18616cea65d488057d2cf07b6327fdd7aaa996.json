@@ -1,0 +1,38 @@
+{
+  "url": "https://www.msully.net/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.msully.net/blog/2026/07/24/several-compilers-for-unlambda/",
+      "title": "Several Compilers for Unlambda",
+      "description": "Introduction Unlambda is a venerable part of the esoteric programming languages canon. Billed as “Your Functional Programming Language Nightmares Come True”, Unlambda big distinction from most prior esolangs is that it is functional and based on a combinator calculus. Much of the focus on the Unlambda page is on how to implement Unlambda, and it includes a question: “ Can Unlambda be compiled?” Despite the Unlambda document suggesting “I don’t think it is possible to compile Unlambda”, this post",
+      "date": "2026-07-24",
+      "topics": [
+        "compilers",
+        "programming-languages"
+      ],
+      "description_html": " <h1>Introduction</h1> <p><a href=\"http://www.madore.org/~david/programs/unlambda/\">Unlambda </a>is a venerable part of the esoteric programming languages canon. Billed as “Your Functional Programming Language Nightmares Come True”, Unlambda big distinction from most prior esolangs is that it is functional and based on a combinator calculus. </p> <p>Much of the focus on the Unlambda page is on how to implement Unlambda, and it includes a question: “<strong>Can</strong> <strong>Unlambda be compiled?” </strong>Despite the Unlambda document suggesting “I don’t think it is possible to compile Unlambda”, this post…</p>"
+    },
+    {
+      "link": "https://www.msully.net/blog/2015/02/26/microkanren-%ce%bckanren-in-haskell/",
+      "title": "MicroKanren (μKanren) in Haskell",
+      "description": "Our PL reading group read the paper “ μKanren: A Minimal Functional Core for Relational Programming ” this week. It presents a minimalist logic programming language in Scheme in 39 lines of code. Since none of us are really Schemers, a bunch of us quickly set about porting the code to our personal pet languages. Chris Martens produced this SML version . I hacked up a version in Haskell. The most interesting part about this was the mistake I made in the initial version. To deal with recursion and",
+      "date": "2015-02-26",
+      "topics": [
+        "programming-languages",
+        "haskell"
+      ],
+      "description_html": "<p>Our PL reading group read the paper “<a href=\"http://webyrd.net/scheme-2013/papers/HemannMuKanren2013.pdf\">μKanren: A Minimal Functional Core for Relational Programming</a>” this week. It presents a minimalist logic programming language in Scheme in 39 lines of code. Since none of us are really Schemers, a bunch of us quickly set about porting the code to our personal pet languages. Chris Martens produced <a href=\"https://github.com/chrisamaphone/ml-mukanren/blob/master/mukanren.sml\">this SML version</a>. I hacked up a version in Haskell.</p> <p>The most interesting part about this was the mistake I made in the initial version. To deal with recursion and po…</p>"
+    },
+    {
+      "link": "https://www.msully.net/blog/2015/02/25/parallelizing-compiles-without-parallelizing-linking-using-make/",
+      "title": "Parallelizing compiles without parallelizing linking – using make",
+      "description": "I have to build LLVM and Clang a lot for my research. Clang/LLVM is quite large and takes a long time to build if I don’t use -j8 or so to parallelize the build; but I also quickly discovered that parallelizing the build didn’t work either! I work on a laptop with 8gb of RAM and while this can easily handle 8 parallel compiles, 8 parallel links plus Firefox and Emacs and everything else is a one way ticket to swap town. So I set about finding a way to parallelize the compiles but not the links.",
+      "date": "2015-02-25",
+      "topics": [
+        "build-systems",
+        "clang-llvm"
+      ],
+      "description_html": "<p>I have to build LLVM and Clang a lot for my research. Clang/LLVM is quite large and takes a long time to build if I don’t use -j8 or so to parallelize the build; but I also quickly discovered that parallelizing the build didn’t work either! I work on a laptop with 8gb of RAM and while this can easily handle 8 parallel compiles, 8 parallel links plus Firefox and Emacs and everything else is a one way ticket to swap town.</p> <p>So I set about finding a way to parallelize the compiles but not the links.…</p>"
+    }
+  ]
+}

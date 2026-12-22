@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.iany.me/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.iany.me/2026/09/install-plannotator-for-claude-code-without-touching-global-config/",
+      "title": "Install Plannotator for Claude Code Without Touching Global Config",
+      "description": "Plannotator gives Claude Code a browser UI for marking up plans, files, and pull requests. It ships as three separate things—a CLI , a Claude Code plugin , and a set of skills —and the obvious install path for each one drops it into your user-level environment, where it loads in every project forever. You can keep the whole thing inside one repo instead. Trying it out shouldn’t cost you a permanent resident in ~/.claude . Install the CLI, minimally The plugin and the skills both shell out to a p",
+      "date": "2026-09-22",
+      "topics": [
+        "ai-coding",
+        "claude-code",
+        "claude"
+      ],
+      "description_html": "<p><a href=\"https://github.com/backnotprop/plannotator\">Plannotator</a> gives Claude Code a browser UI for marking up plans, files, and pull requests. It ships as three separate things—a <strong>CLI</strong>, a Claude Code <strong>plugin</strong>, and a set of <strong>skills</strong>—and the obvious install path for each one drops it into your user-level environment, where it loads in every project forever. You can keep the whole thing inside one repo instead. Trying it out shouldn’t cost you a permanent resident in <code>~/.claude</code>.</p> <h2>Install the CLI, minimally</h2> <p>The plugin and the skills both shell out to a <code>plann…</code></p>"
+    },
+    {
+      "link": "https://blog.iany.me/2026/09/vibe-coding-a-pixel-clock/",
+      "title": "Vibe Coding a Pixel Clock",
+      "description": "The Ulanzi TC002 Pixbar Smart Pixel Clock II is a clock with a 16×52 LED pixel canvas and a built-in battery. What makes it interesting to me is the HTTP API: I can send it GIFs and text, so I can decide what belongs on that little screen. I vibe coded ulanzi-tc002 to work with it. Two uses have become part of my day: animated pixel art from my Grok Bot, and a display that tells me whether my coding agents are still working. For the pixel art, I ask my Grok Bot to generate a random animated GIF",
+      "date": "2026-09-09",
+      "topics": [
+        "vibe-coding",
+        "pixel-art"
+      ],
+      "description_html": "<p>The <a href=\"https://www.ulanzi.com/products/tc002-pixbar-smart-pixel-clock-ii\">Ulanzi TC002 Pixbar Smart Pixel Clock II</a> is a clock with a 16×52 LED pixel canvas and a built-in battery. What makes it interesting to me is the HTTP API: I can send it GIFs and text, so I can decide what belongs on that little screen.</p> <p>I vibe coded <a href=\"https://github.com/doitian/ulanzi-tc002\">ulanzi-tc002</a> to work with it. Two uses have become part of my day: animated pixel art from my Grok Bot, and a display that tells me whether my coding agents are still working.</p> <p>For the pixel art, I ask my Grok Bot to generate a random animated GIF…</p>"
+    },
+    {
+      "link": "https://blog.iany.me/2026/09/forwarding-desktop-notifications-to-pushover/",
+      "title": "Forwarding Desktop Notifications to Pushover",
+      "description": "I already forwarded mako notifications to Pushover on Linux. The hook is tiny: mako runs a command with the notification id, the script reads makoctl list -j , skips loops and Pushover itself, and POSTs to the Pushover API. Windows has no equivalent of on-notify=exec . I wanted one binary, dn-pushover , that does the same job on both desktops: titles become [DN][hostname] … so a notification that bounces back is easy to drop. Linux stayed simple. Windows did not. How it works Linux. dn-pushover",
+      "date": "2026-09-08",
+      "topics": [
+        "notifications",
+        "windows-apps"
+      ],
+      "description_html": "<p>I already forwarded <strong>mako</strong> notifications to Pushover on Linux. The hook is tiny: mako runs a command with the notification id, the script reads <code>makoctl list -j</code>, skips loops and Pushover itself, and POSTs to the Pushover API.</p> <p>Windows has no equivalent of <code>on-notify=exec</code>. I wanted one binary, <code>dn-pushover</code>, that does the same job on both desktops: titles become <code>[DN][hostname] …</code> so a notification that bounces back is easy to drop.</p> <p>Linux stayed simple. Windows did not.</p> <h2>How it works</h2> <img alt=\"Notification Forwarding Setup Paths\" src=\"https://blog.iany.me/2026/09/forwarding-desktop-notifications-to-pushover/Notification%20forwarding%20setup%20paths.svg\"> <p><strong>Linux.</strong> <code>dn-pushover set…</code></p>"
+    }
+  ]
+}

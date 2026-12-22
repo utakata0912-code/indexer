@@ -1,0 +1,35 @@
+{
+  "url": "https://jorianwoltjer.com/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://jorianwoltjer.com/blog/p/ctf/x3-ctf-2026/the-x3-daily",
+      "title": "The x3 Daily",
+      "description": "This was a \"leet\" challenge getting only 1 single solve near the end of the CTF by 🧙 ♂️ Alemmi . It was part of the yearly x3 CTF 2026 which was a ton of fun to help with and see players attempt and flag your challenges! The following one involves a few fun tricks that have been laying in my \"CTF Challenges TODO\" list for a while, that took a lot of iteration to get right. But in the end I managed to get all the intended tricks into a simple piece of code. The Challenge The entirety of this chal",
+      "date": "2026-12-13",
+      "topics": [
+        "ctf"
+      ],
+      "description_html": "<p>This was a \"leet\" challenge getting only 1 single solve near the end of the CTF by <a href=\"https://x.com/Alemmi_\">🧙‍♂️ Alemmi</a>. It was part of the yearly <a href=\"https://x3c.tf/archive/2026/\">x3 CTF 2026</a> which was a ton of fun to help with and see players attempt and flag your challenges! The following one involves a few fun tricks that have been laying in my \"CTF Challenges TODO\" list for a while, that took a lot of iteration to get right. But in the end I managed to get all the intended tricks into a simple piece of code.</p> <h2><a href=\"https://jorianwoltjer.com/blog/p/ctf/x3-ctf-2026/the-x3-daily#the-challenge\">The Challenge</a></h2> <p>The entirety of this chall…</p>"
+    },
+    {
+      "link": "https://jorianwoltjer.com/blog/p/ctf/x3-ctf-2026/tier-list",
+      "title": "Tier List",
+      "description": "I had the idea of this challenge from a pentest 2 years ago. It's about an n/0day in the GridJS library. But before we get to that, let's start with the challenge. The Challenge The source code looks quite simple. It imports version gridjs@6.2.0 (latest) and reads a ?data= query parameter as JSON to fill the rows with. JavaScript const data = JSON . parse ( new URLSearchParams ( location . search ) . get ( \" data \" ) ) ; ... const rows = data . rows . map ( ( { rank , items } ) => [ rank , items",
+      "date": "2026-12-13",
+      "topics": [
+        "json"
+      ],
+      "description_html": "<p>I had the idea of <a href=\"https://github.com/JorianWoltjer/challenges/tree/main/x3ctf-2026/tier-list\">this challenge</a> from a pentest 2 years ago. It's about an n/0day in the <a href=\"https://gridjs.io/\">GridJS</a> library. But before we get to that, let's start with the challenge.</p> <h2><a href=\"https://jorianwoltjer.com/blog/p/ctf/x3-ctf-2026/tier-list#the-challenge\">The Challenge</a></h2> <p>The source code looks quite simple. It imports version <a href=\"https://www.npmjs.com/package/gridjs\"><code>gridjs@6.2.0</code></a> (latest) and reads a <code>?data=</code> query parameter as JSON to fill the rows with.</p> JavaScript<i></i><pre><code>const data = JSON.parse(new URLSearchParams(location.search).get(\"data\"));\n...\nconst rows = data.rows.map(({ rank, items }) =&gt; [\n  rank,\n  items.map((item) =&gt; gridjs.h(\"span…</code></pre>"
+    },
+    {
+      "link": "https://jorianwoltjer.com/blog/p/ctf/lakectf-quals-2026/archive",
+      "title": "archive",
+      "description": "The application archives a submitted URL by passing it to wget : Python url = request . form [ ' url ' ] directory = session [ ' directory ' ] result = subprocess . run ( [ ' wget ' , url ] , cwd = directory ) There is no shell injection because subprocess.run() receives an argument list. However, our input is still the first argument after wget , so a value starting with - is interpreted as an option. We should look at the wget --help page to find all useful options. Shell $ wget -- help GNU Wg",
+      "date": "2026-12-11",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p><a href=\"https://github.com/JorianWoltjer/challenges/tree/main/lakectf-quals-2026/archive/src\">The application</a> archives a submitted URL by passing it to <code>wget</code>:</p> Python<i></i><pre><code>url = request.form['url']\ndirectory = session['directory']\n\nresult = subprocess.run(['wget', url], cwd=directory)\n</code></pre> <p>There is no shell injection because <code>subprocess.run()</code> receives an argument list. However, our input is still the first argument after <code>wget</code>, so a value starting with <code>-</code> is interpreted as an option. We should look at the <code>wget --help</code> page to find all useful options.</p> Shell<i></i><pre><code>$ wget --help\nGNU Wget 1.25.0, a non-interactive n…</code></pre>"
+    }
+  ]
+}

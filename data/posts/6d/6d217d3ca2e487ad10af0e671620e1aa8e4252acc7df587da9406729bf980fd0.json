@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.codemon.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.codemon.me/the-tech-industry-in-2026-what-engineers-should-prepare-for",
+      "title": "The Tech Industry in 2026: What Engineers Should Prepare For",
+      "description": "The tech industry is changing fast—but not in the way most people think. By 2026, success in engineering won’t be about chasing the newest tools or stacking buzzwords on a résumé. It will be about depth, ownership, and usefulness . Here’s a grounded look at what the tech industry is likely to look like in 2026—and the advice every engineer should take seriously. 1. AI Will Become Infrastructure, Not a Product By 2026, AI will no longer feel “special.” It won’t just be a standalone product you bu",
+      "date": "2025-12-23",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>The tech industry is changing fast—but not in the way most people think. By 2026, success in engineering won’t be about chasing the newest tools or stacking buzzwords on a résumé. It will be about <strong>depth, ownership, and usefulness</strong>. Here’s a grounded look at what the tech industry is likely to look like in 2026—and the advice every engineer should take seriously.</p> <h2><strong>1. AI Will Become Infrastructure, Not a Product</strong></h2> <p>By 2026, AI will no longer feel “special.”</p> <p>It won’t just be a standalone product you bui…</p>"
+    },
+    {
+      "link": "https://blog.codemon.me/grpc-streaming-patterns",
+      "title": "gRPC Streaming Patterns",
+      "description": "1. Server Streaming RPC: Description : In this type of RPC, the client sends a single request to the server, and the server responds with a stream of messages. The client reads from this stream of responses until there are no more messages. Use Case Example : Real-time Market Data Feed . Scenario : A client requests live market data (e.g., stock prices) from a server. The client sends a request for data about a specific stock, and the server streams updated stock prices as they change over time.",
+      "date": "2024-10-23",
+      "topics": [
+        "client-server"
+      ],
+      "description_html": "<h3>1. <strong>Server Streaming RPC:</strong></h3> <ul> <li><p><strong>Description</strong>: In this type of RPC, the client sends a single request to the server, and the server responds with a stream of messages. The client reads from this stream of responses until there are no more messages.</p> </li> <li><p><strong>Use Case Example</strong>: <strong>Real-time Market Data Feed</strong>.</p> <ul> <li><p><strong>Scenario</strong>: A client requests live market data (e.g., stock prices) from a server. The client sends a request for data about a specific stock, and the server streams updated stock prices as they change over time.</p> </li> <li><p><strong>Exa…</strong></p></li></ul></li></ul>"
+    },
+    {
+      "link": "https://blog.codemon.me/sending-raw-emails-with-attachments-using-aws-ses-in-go",
+      "title": "Sending Raw Emails with Attachments using AWS SES in Go",
+      "description": "Email communication is a crucial aspect of many applications, and Amazon Simple Email Service (SES) provides a reliable and scalable solution for sending emails in the Amazon Web Services (AWS) environment. I've created a go package that facilitates sending raw emails with attachments using AWS SES. Full Code package oaws import ( \"fmt\" \"io/ioutil\" \"os\" \"github.com/aws/aws-sdk-go/aws/session\" \"github.com/rs/zerolog/log\" \"github.com/aws/aws-sdk-go/aws\" \"github.com/aws/aws-sdk-go/aws/awserr\" \"gith",
+      "date": "2024-01-16",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<p>Email communication is a crucial aspect of many applications, and Amazon Simple Email Service (SES) provides a reliable and scalable solution for sending emails in the Amazon Web Services (AWS) environment. I've created a go package that facilitates sending raw emails with attachments using AWS SES.</p> <h1>Full Code</h1> <pre><code>package oaws\n\nimport (\n    \"fmt\"\n    \"io/ioutil\"\n    \"os\"\n\n    \"github.com/aws/aws-sdk-go/aws/session\"\n    \"github.com/rs/zerolog/log\"\n    \"github.com/aws/aws-sdk-go/aws\"\n    \"github.com/aws/aws-sdk-go/aws/awserr\"\n    \"gith…</code></pre>"
+    }
+  ]
+}

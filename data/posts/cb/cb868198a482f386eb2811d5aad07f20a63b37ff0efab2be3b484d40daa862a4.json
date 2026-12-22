@@ -1,0 +1,32 @@
+{
+  "url": "https://rpallas.xyz/feed.xml",
+  "posts": [
+    {
+      "link": "https://rpallas.xyz/good-night-and-good-luck/",
+      "title": "Good Night, and Good Luck: AI, fear and what the job data says",
+      "description": "Hi all, A couple of weeks ago, an email reminded me of Good Night, and Good Luck (2005), the film by George Clooney. It tells the story of Edward R. Murrow, the CBS journalist who stood up to Senator Joseph McCarthy in 1954. McCarthy accused people of being disloyal to their country, and claimed he had a secret list of 205 names working in the State Department ( Wikipedia ). Being accused was enough to lose your job. McCarthy did not need proof. He only needed people to be scared. Fear got atten",
+      "date": "2026-10-21",
+      "topics": []
+    },
+    {
+      "link": "https://rpallas.xyz/zero-copy-serde/",
+      "title": "Fast Data Persistence: GrausDB + Zero-Copy Serialization",
+      "description": "Fast Data Persistence: GrausDB + Zero-Copy Serialization Table of Contents Introduction GrausDB Summary The Problem with Traditional Serialization Zero-Copy Serialization Example: The Product Struct Product Stock Update Results Zero-Copy vs Traditional JSON Serialization Important Caveats and Pitfalls Conclusion Introduction Experiment with short pieces of code to make it fast is a fun hobby. A while ago, I wrote about Optimizing a simple math parser , and the obsession hasn’t faded. Today, I wa",
+      "date": "2025-09-27",
+      "topics": [
+        "databases",
+        "serialization"
+      ]
+    },
+    {
+      "link": "https://rpallas.xyz/math-parser/",
+      "title": "Optimizing a Math Expression Parser in Rust",
+      "description": "Optimizing a Math Expression Parser in Rust Table of contents Baseline implementation (43.1 s) How it works Parser Example: (1 + 2) - 3 It works! But we can do better Optimizations for speed and memory Optimization 1: Do not allocate a Vector when tokenizing (43.1 s → 6.45 s, –85% improvement) Optimization 2: Zero allocations — parse directly from the input bytes (6.45 s → 3.68 s, –43% improvement) Optimization 3: Do not use Peekable (3.68 s → 3.21 s, –13% improvement) Optimization 4: Multithrea",
+      "date": "2025-06-30",
+      "topics": [
+        "rust",
+        "performance"
+      ]
+    }
+  ]
+}

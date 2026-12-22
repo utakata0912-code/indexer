@@ -1,0 +1,38 @@
+{
+  "url": "https://austen.info/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://austen.info/blog/github-universe-2026",
+      "title": "GitHub Universe 2026",
+      "description": "Another GitHub Universe, and this one's all about AI and GitHub Copilot. I'm starting with the Actions changes and will add things I learn and launches I like as the event goes on. Four changes to Actions One budget for more compute Your monthly included compute can now cover larger runners on Team and Enterprise Cloud, not just standard runners. Enterprise Cloud’s allowance is $300 per month; other plans get different amounts. This changes what the allowance covers, not how much you get. Cloud",
+      "date": "2026-10-28",
+      "topics": [
+        "github",
+        "github-actions"
+      ],
+      "description_html": "<p>Another GitHub Universe, and this one's all about AI and GitHub Copilot. I'm starting with the Actions changes and will add things I learn and launches I like as the event goes on.</p> <h2>Four changes to Actions<a href=\"https://austen.info/blog/github-universe-2026#Four-changes-to-Actions\">​</a></h2> <h3>One budget for more compute<a href=\"https://austen.info/blog/github-universe-2026#One-budget-for-more-compute\">​</a></h3> <p>Your monthly included compute can now cover larger runners on Team and Enterprise Cloud, not just standard runners. Enterprise Cloud’s allowance is $300 per month; other plans get different amounts. This changes what the allowance covers, not how much you get. Clou…</p>"
+    },
+    {
+      "link": "https://austen.info/blog/couple-to-artifacts-not-source",
+      "title": "Stop Checking Out Other People's Repos in CI",
+      "description": "Almost every enterprise CI conversation I have starts with the same question: \"my build needs code from another repo, how do I get access to it?\" That's the wrong question. And answering it is how you end up with an org-wide PAT checking out 14 repos at main on every build. The better question is what does that repo publish? And right behind it, who runs whose tests? Answer those two and the rest of your pipeline design mostly falls out. The Default Everyone Builds It usually looks like this: ya",
+      "date": "2026-10-13",
+      "topics": [
+        "ci-cd",
+        "git"
+      ],
+      "description_html": "<p>Almost every enterprise CI conversation I have starts with the same question: \"my build needs code from another repo, how do I get access to it?\"</p> <p>That's the wrong question. And answering it is how you end up with an org-wide PAT checking out 14 repos at <code>main</code> on every build.</p> <p>The better question is <strong>what does that repo publish?</strong> And right behind it, <strong>who runs whose tests?</strong> Answer those two and the rest of your pipeline design mostly falls out.</p> <h2>The Default Everyone Builds<a href=\"https://austen.info/blog/couple-to-artifacts-not-source#The-Default-Everyone-Builds\">​</a></h2> <p>It usually looks like this:</p> y…"
+    },
+    {
+      "link": "https://austen.info/blog/beyond-the-oidc-silver-bullet",
+      "title": "Beyond the OIDC Silver Bullet: Why \"Keyless\" GitHub Actions Aren't Enough",
+      "description": "If you've modernized a CI/CD pipeline in the last couple of years, you've heard the gospel of OpenID Connect : stop hardcoding long-lived AWS IAM keys in your repository secrets . Your workflow requests a short-lived token, the cloud verifies the claims, you deploy. It's a real upgrade. It's also where most teams stop thinking, and that's the problem. OIDC solves one thing: credential persistence . No more static keys sitting in a secret store waiting to leak. But it does nothing about the actua",
+      "date": "2026-06-03",
+      "topics": [
+        "github-actions",
+        "aws"
+      ],
+      "description_html": "<p>If you've modernized a CI/CD pipeline in the last couple of years, you've heard the gospel of <a href=\"https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect\">OpenID Connect</a>: stop hardcoding long-lived <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html\">AWS IAM keys</a> in your <a href=\"https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions\">repository secrets</a>. Your workflow requests a short-lived token, the cloud verifies the claims, you deploy. It's a real upgrade. It's also where most teams stop thinking, and that's the problem.</p> <p><img alt=\"A silver bullet shattering against a layered glass shield\" src=\"https://austen.info/assets/images/hero-97dfb604c0a657d4b528c1d36aabb596.png\"></p> <p>OIDC solves one thing: <a href=\"https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect#benefits-of-using-openid-connect\">credential persistence</a>. No more static keys sitting in a secret store waiting to leak. But it does nothing about the actual j…</p>"
+    }
+  ]
+}

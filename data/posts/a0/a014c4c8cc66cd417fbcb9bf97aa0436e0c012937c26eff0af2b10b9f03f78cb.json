@@ -1,0 +1,35 @@
+{
+  "url": "https://rrwick.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://rrwick.github.io/2026/12/15/badread-rust.html",
+      "title": "Badread: Python-to-Rust AI rewrite",
+      "description": "As AI coding agents grow in capability, using them to rewrite bioinformatics tools (e.g. from a slower language like Python to a faster language like Rust) has become a hot topic of discussion. So I decided to take the plunge and do an AI-assisted Python-to-Rust rewrite of my long-read simulator tool Badread . It was written in single-threaded Python and was quite slow, making it a good candidate for a Rust-based reimplementation. Pitfalls to avoid The rewrites.bio manifesto lists these potentia",
+      "date": "2026-12-15",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p><a href=\"https://doi.org/10.5281/zenodo.25221054\"><img src=\"https://zenodo.org/badge/DOI/10.5281/zenodo.25221054.svg\" alt=\"DOI\"></a></p> <p>As AI coding agents grow in capability, using them to rewrite bioinformatics tools (e.g. from a slower language like Python to a faster language like Rust) has become a hot topic of discussion. So I decided to take the plunge and do an AI-assisted Python-to-Rust rewrite of my long-read simulator tool <a href=\"https://github.com/rrwick/Badread\">Badread</a>. It was written in single-threaded Python and was quite slow, making it a good candidate for a Rust-based reimplementation.</p> <h2>Pitfalls to avoid</h2> <p>The <a href=\"https://rewrites.bio\">rewrites.bio manifesto</a> lists these potential…</p>"
+    },
+    {
+      "link": "https://rrwick.github.io/2026/12/03/benchmark-update.html",
+      "title": "Benchmark update: GoldRush, Shasta and new versions",
+      "description": "Since my last update to the Autocycler paper benchmarks, some tools have gotten new versions: Autocycler : v0.6.2 → v0.6.3 → v0.7.0 → v0.8.0 → v0.8.1 Flye : v2.9.6 → v2.9.7 Hybracter : v0.14.0 → v0.14.1 Ilesta : v1.2.1 → v1.3.0 → v1.4.0 → v1.5.0 → v1.5.1 Myloasm : v0.6.0 → v0.7.0 → v0.7.1 Plassembler : v1.8.3 → v1.8.4 → v1.8.5 → v1.8.6 → v1.9.0 1 I also added two new assemblers to the benchmark: GoldRush v1.2.2 Shasta v0.14.0 GoldRush has been around for a while, but I had missed it, so it’s new",
+      "date": "2026-12-03",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "<p><a href=\"https://doi.org/10.5281/zenodo.24766431\"><img src=\"https://zenodo.org/badge/DOI/10.5281/zenodo.24766431.svg\" alt=\"DOI\"></a></p> <p>Since my <a href=\"https://rrwick.github.io/2026/07/24/benchmark-update.html\">last update</a> to the <a href=\"https://doi.org/10.1093/bioinformatics/btaf474\">Autocycler paper</a> benchmarks, some tools have gotten new versions:</p> <ul> <li><a href=\"https://github.com/rrwick/Autocycler\">Autocycler</a>: v0.6.2 → v0.6.3 → v0.7.0 → v0.8.0 → v0.8.1</li> <li><a href=\"https://github.com/mikolmogorov/Flye\">Flye</a>: v2.9.6 → v2.9.7</li> <li><a href=\"https://github.com/gbouras13/hybracter\">Hybracter</a>: v0.14.0 → v0.14.1</li> <li><a href=\"https://github.com/yvlaere/Ilesta\">Ilesta</a>: v1.2.1 → v1.3.0 → v1.4.0 → v1.5.0 → v1.5.1</li> <li><a href=\"https://github.com/bluenote-1577/myloasm\">Myloasm</a>: v0.6.0 → v0.7.0 → v0.7.1</li> <li><a href=\"https://github.com/gbouras13/plassembler\">Plassembler</a>: v1.8.3 → v1.8.4 → v1.8.5 → v1.8.6 → v1.9.0<a href=\"https://rrwick.github.io/2026/12/03/benchmark-update.html#fn:plassembler\">1</a></li> </ul> <p>I also added two new assemblers to the benchmark:</p> <ul> <li><a href=\"https://github.com/BirolLab/goldrush\">GoldRush</a> v1.2.2</li> <li><a href=\"https://github.com/paoloshasta/shasta\">Shasta</a> v0.14.0</li> </ul> <p>GoldRush has been around for a while, but I had missed it, so it’s new to me.…</p>"
+    },
+    {
+      "link": "https://rrwick.github.io/2026/11/24/dorado-v2.2.html",
+      "title": "Dorado v2.2.0: new hac and polishing models",
+      "description": "Earlier this year, ONT released a new hac basecalling model: hac@v6.0.0 . But in some previous posts , I saw that it performed quite poorly on my Klebsiella test sample. The reason was unclear until Michael Biggel contacted me with a plausible explanation: 7-deazaguanine modifications. Michael’s preprint shows how the hac@v6.0.0 basecalling model struggles with both 7-deazaguanine and phosphorothioation. ONT has now released Dorado v2.2.0 , which has an updated model to address these problems: h",
+      "date": "2026-11-24",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<p><a href=\"https://doi.org/10.5281/zenodo.24487906\"><img src=\"https://zenodo.org/badge/DOI/10.5281/zenodo.24487906.svg\" alt=\"DOI\"></a></p> <p>Earlier this year, ONT released a new hac basecalling model: <code>hac@v6.0.0</code>. But in some <a href=\"https://rrwick.github.io/2026/06/11/dorado-v2.html\">previous</a> <a href=\"https://rrwick.github.io/2026/06/19/dorado-v2-polishing.html\">posts</a>, I saw that it performed quite poorly on my <em>Klebsiella</em> test sample. The reason was unclear until Michael Biggel contacted me with a plausible explanation: 7-deazaguanine modifications. <a href=\"https://www.biorxiv.org/content/10.64898/2026.03.20.713089v2\">Michael’s preprint</a> shows how the <code>hac@v6.0.0</code> basecalling model struggles with both 7-deazaguanine and phosphorothioation.</p> <p>ONT has now released <a href=\"https://github.com/nanoporetech/dorado/releases/tag/v2.2.0\">Dorado v2.2.0</a>, which has an updated model to address these problems: <code>hac@…</code></p>"
+    }
+  ]
+}

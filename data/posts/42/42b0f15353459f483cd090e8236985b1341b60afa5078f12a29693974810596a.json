@@ -1,0 +1,33 @@
+{
+  "url": "https://blog.ipspace.net/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.ipspace.net/2026/12/netlab-26-13/?utm_source=atom_feed",
+      "title": "netlab 26.13: EVPN on cRPD, LAG on FortiOS, Better Error Messages",
+      "description": "A few minutes ago, I pushed out the Baker’s Dozen netlab release (release 26.13). Claude helped me improve so many error messages that it didn’t make sense to wait before releasing them. Before going into those details, here are the more relevant improvements: @ssasso added EVPN (with VXLAN and MPLS transport) to cRPD. @a-v-popov added LAG support to FortiOS I fixed VLAN MTU handling based on an error report by @a-v-popov (more about that in a minute). Now for those error messages ;) Read more …",
+      "date": "2026-12-18",
+      "topics": [
+        "network-troubleshooting"
+      ],
+      "description_html": "<p>A few minutes ago, I pushed out the <a href=\"https://en.wikipedia.org/wiki/Dozen#Baker's_dozen\">Baker’s Dozen</a> netlab release (release 26.13). <a href=\"https://netlab.tools/dev/ai/\">Claude helped me</a> improve so many error messages that it didn’t make sense to wait before releasing them. Before going into those details, here are the more relevant improvements:</p> <ul> <li><a href=\"https://github.com/ssasso\">@ssasso</a> added EVPN (with VXLAN and MPLS transport) to cRPD.</li> <li><a href=\"https://github.com/a-v-popov\">@a-v-popov</a> added LAG support to FortiOS</li> <li>I fixed VLAN MTU handling based on an error report by <a href=\"https://github.com/a-v-popov\">@a-v-popov</a> (more about that in a minute).</li> </ul> <p>Now for those error messages ;)</p><a href=\"https://blog.ipspace.net/2026/12/netlab-26-13/\">Read more …</a>"
+    },
+    {
+      "link": "https://blog.ipspace.net/2026/12/bgp-landing-page/?utm_source=atom_feed",
+      "title": "New BGP Landing Page",
+      "description": "Over the years, I wrote over ~380 blog posts about BGP. Finding anything in that pile of content was Mission Impossible (OK, you could have asked AI these days what blog.ipspace.net says about X). I knew I’d have to organize them one day, but kept postponing it for years until Claude Code got to the point where I could offload 90% of the work and get back a decent-enough job. The results have been gradually published over the last week on the completely reorganized BGP page . I hope you’ll find",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": "<p>Over the years, I wrote over ~380 blog posts about BGP. Finding anything in that pile of content was Mission Impossible (OK, you could have asked AI these days what blog.ipspace.net says about X).</p> <p>I knew I’d have to organize them one day, but kept postponing it for years until Claude Code got to the point where I could offload 90% of the work and get back a decent-enough job.</p> <p>The results have been gradually published over the last week on the <a href=\"https://blog.ipspace.net/tag/bgp/\">completely reorganized BGP page</a>. I hope you’ll find i…</p>"
+    },
+    {
+      "link": "https://blog.ipspace.net/2026/12/cisco-ios-xe-ripng-ospf-externals/?utm_source=atom_feed",
+      "title": "Redistributing OSPFv3 External Routes into RIPng on Cisco IOS",
+      "description": "It seems like every time I test a slightly unusual combination of device features, some implementation quirk (I should have known about in retrospect) inevitably trips me up. This time, Cisco IOS failed to redistribute OSPFv3 external routes into RIPng. The Background While I was testing which devices don’t redistribute OSPF external routes into RIP due to suboptimal netlab configuration templates, Cisco IOS XE consistently failed the IPv6 portion of the OSPF-to-RIP redistribution tests. The dev",
+      "date": "2026-12-16",
+      "topics": [
+        "ipv6"
+      ],
+      "description_html": "<p>It seems like every time I test a slightly unusual combination of device features, some implementation quirk (I should have known about in retrospect) inevitably trips me up. This time, Cisco IOS failed to redistribute OSPFv3 external routes into RIPng.</p> <h3>The Background</h3> <p>While I was testing which devices <a href=\"https://blog.ipspace.net/2026/12/ospf-redistribute-external/\">don’t redistribute OSPF external routes into RIP</a> due to suboptimal <em>netlab</em> configuration templates, Cisco IOS XE consistently failed the IPv6 portion of the OSPF-to-RIP redistribution tests. The dev…</p>"
+    }
+  ]
+}

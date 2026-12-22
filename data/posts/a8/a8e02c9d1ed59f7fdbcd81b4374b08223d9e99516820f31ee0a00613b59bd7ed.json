@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.peng.ly/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.peng.ly/zone-identifier-empties-windows-clones/",
+      "title": "35,000 GitHub repos check out empty on Windows",
+      "description": "Here’s a file from a public repo on GitHub. It’s called main.py:Zone.Identifier , and it sits right next to main.py : main.py:Zone.Identifier [ZoneTransfer] ZoneId= 3 ReferrerUrl= https://claude.ai/chat/... HostUrl= https://claude.ai/.../download-file? path= ...%2Foutputs%2Fmain.py Windows wrote that. Whenever you download something on Windows, a note like this gets pinned to the file, saying it’s from the internet (that’s zone 3) and usually which site. Here, the note points at a chat with Clau",
+      "date": "2026-12-19",
+      "topics": [
+        "github"
+      ],
+      "description_html": "<p>Here’s a file from a public repo on GitHub. It’s called <code>main.py:Zone.Identifier</code>, and it sits right next to <code>main.py</code>:</p> main.py:Zone.Identifier<pre><code>[ZoneTransfer]\nZoneId=3\nReferrerUrl=https://claude.ai/chat/...\nHostUrl=https://claude.ai/.../download-file?path=...%2Foutputs%2Fmain.py</code></pre> <p>Windows wrote that. Whenever you download something on Windows, a note like this gets pinned to the file, saying it’s from the internet (that’s zone 3) and usually which site. Here, the note points at a chat with Claude. It’s…</p>"
+    },
+    {
+      "link": "https://blog.peng.ly/did-anyone-vote-for-the-em-dash/",
+      "title": "Did anyone actually vote for the em dash?",
+      "description": "In July 2025, Theo Von asked Sam Altman why ChatGPT has “that hyphen thing”. Here’s Altman, from the episode’s transcript : A lot of users like em dashes, so we added more em dashes. And now I think we have too many em dashes. But that’s the answer is it was just like users liked it, we put more in. That’s the only explanation I’ve found from someone who actually makes one of these models. Everyone else is guessing: old books in the training data, Medium’s auto-formatting, the people paid to rat",
+      "date": "2026-12-18",
+      "topics": [
+        "em-dashes"
+      ],
+      "description_html": "<p>In July 2025, Theo Von asked Sam Altman why ChatGPT has “that hyphen thing”. Here’s Altman, from the <a href=\"https://rosetta.to/u/theovon/sam-altman-this-past-weekend-w-theo-von-599\">episode’s transcript</a>:</p> <blockquote> <p>A lot of users like em dashes, so we added more em dashes. And now I think we have too many em dashes. But that’s the answer is it was just like users liked it, we put more in.</p> </blockquote> <p>That’s the only explanation I’ve found from someone who actually makes one of these models. Everyone else is guessing: old books in the training data, Medium’s auto-formatting, the people paid to rate…</p>"
+    },
+    {
+      "link": "https://blog.peng.ly/restic-cant-find-nas-local/",
+      "title": "Why restic can't find nas.local when ping can",
+      "description": "Same machine, same NAS, a few seconds apart: $ ping -c1 nas.local PING nas.local (10.89.0.1) 56(84) bytes of data. 64 bytes from 10.89.0.1: icmp_seq=1 ttl=64 time=0.122 ms $ restic -r rest:http://nas.local:8000/repo/ --insecure-no-password snapshots Stat(<config/>) returned error, retrying after 693.771372ms: Head \"http://:***@nas.local:8000/repo/config\": dial tcp: lookup nas.local on 127.0.0.53:53: server misbehaving The “machine” is a Debian 13 container with Avahi and systemd-resolved set up",
+      "date": "2026-12-17",
+      "topics": [
+        "nas"
+      ],
+      "description_html": "<p>Same machine, same NAS, a few seconds apart:</p> <pre><code>$ ping -c1 nas.local\nPING nas.local (10.89.0.1) 56(84) bytes of data.\n64 bytes from 10.89.0.1: icmp_seq=1 ttl=64 time=0.122 ms\n\n$ restic -r rest:http://nas.local:8000/repo/ --insecure-no-password snapshots\nStat(&lt;config/&gt;) returned error, retrying after 693.771372ms:\nHead \"http://:***@nas.local:8000/repo/config\": dial tcp:\nlookup nas.local on 127.0.0.53:53: server misbehaving</code></pre> <p>The “machine” is a Debian 13 container with Avahi and systemd-resolved set up…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://devlog.hexops.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://devlog.hexops.org/2026/announcing-pkgmirror/",
+      "title": "Announcing pkgmirror: self-host your own Zig mirror",
+      "description": "pkgmirror is an open-source, self-hosted Zig toolchain and package mirror service so your builds no longer rely on third-party services or Microsoft GitHub. Mach now hosts its own pkgmirror at pkg.hexops.org . Features Zig toolchain mirroring : acts as a caching reverse proxy for Zig toolchain downloads from ziglang.org Package mirroring (optional) - instead of writing GitHub URLs in your project’s build.zig.zon , use your own server and have it mirror GitHub, Codeberg, or your project host of c",
+      "date": "2026-03-26",
+      "topics": [
+        "zig"
+      ],
+      "description_html": "<p><a href=\"https://code.hexops.org/hexops/pkgmirror\">pkgmirror</a> is an open-source, self-hosted Zig toolchain and package mirror service so your builds no longer rely on third-party services or Microsoft GitHub.</p> <p><a href=\"https://machengine.org\">Mach</a> now hosts its own pkgmirror at <a href=\"https://pkg.hexops.org\">pkg.hexops.org</a>.</p> <h2>Features</h2> <ul> <li><strong>Zig toolchain mirroring</strong>: acts as a caching reverse proxy for Zig toolchain downloads from ziglang.org</li> <li><strong>Package mirroring (optional)</strong> - instead of writing GitHub URLs in your project’s <code>build.zig.zon</code>, use your own server and have it mirror GitHub, Codeberg, or your project host of choi…</li></ul>"
+    },
+    {
+      "link": "https://devlog.hexops.org/2024/building-the-directx-shader-compiler-better-than-microsoft/",
+      "title": "Building the DirectX shader compiler better than Microsoft?",
+      "description": "This is a story nightmare about the messy state of Microsoft’s DirectX shader compiler, and trying to wrangle it into a nicer experience for game developers. In some respects, we now build the DXC compiler better than how Microsoft does. Setting the stage For Mach engine we’ve been building an experimental graphics API called sysgpu using Zig, aiming to be a successor and descendant of WebGPU for native graphics. It will support Metal, Vulkan, Direct3D, and OpenGL backends. As part of this, we n",
+      "date": "2024-02-09",
+      "topics": [
+        "shaders",
+        "graphics-programming",
+        "compilers"
+      ],
+      "description_html": "<p>This is a story nightmare about the messy state of Microsoft’s DirectX shader compiler, and trying to wrangle it into a nicer experience for game developers. In some respects, we now build the DXC compiler better than how Microsoft does.</p> <h2>Setting the stage</h2> <p>For <a href=\"https://machengine.org\">Mach engine</a> we’ve been building an <a href=\"https://devlog.hexops.org/2024/mach-v0.3-released/#sysgpu\">experimental graphics API called sysgpu</a> using Zig, aiming to be a <em>successor</em> and <em>descendant</em> of WebGPU for native graphics. It will support Metal, Vulkan, Direct3D, and OpenGL backends. As part of this, we n…</p>"
+    },
+    {
+      "link": "https://devlog.hexops.org/2024/mach-v0.3-released/",
+      "title": "Mach v0.3 released - Zig game engine & graphics toolkit",
+      "description": "Mach is a Zig game engine & graphics toolkit for building high-performance & modular games, visualizations, and desktop/mobile apps. Learn more We are working towards Mach 1, and have just released v0.3 which includes 6 months of work - here are the highlights! Coming soon: intro to 2D gamedev workshop The first-ever intro to 2D gamedev workshop using Mach will be hosted at the Software You Can Love conference in Milan, Italy, May 14-17. The workshop will use Mach’s currently in-development high",
+      "date": "2024-02-02",
+      "topics": [
+        "game-development"
+      ],
+      "description_html": "<p>Mach is a Zig game engine &amp; graphics toolkit for building high-performance &amp; modular games, visualizations, and desktop/mobile apps. <a href=\"https://machengine.org/\">Learn more</a></p> <p>We are working towards Mach 1, and have just released v0.3 which includes <a href=\"https://github.com/hexops/mach/milestone/5?closed=1\">6 months of work</a> - here are the highlights!</p> <h2>Coming soon: intro to 2D gamedev workshop</h2> <p>The first-ever <strong>intro to 2D gamedev workshop using Mach</strong> will be hosted at the <a href=\"https://sycl.it/\">Software You Can Love</a> conference in Milan, Italy, May 14-17. The workshop will use Mach’s currently in-development high…</p>"
+    }
+  ]
+}

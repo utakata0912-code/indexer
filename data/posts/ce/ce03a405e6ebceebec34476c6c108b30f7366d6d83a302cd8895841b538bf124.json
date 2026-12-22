@@ -1,0 +1,33 @@
+{
+  "url": "https://benniemosher.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://benniemosher.com/learning/2026/11/09/error-budget-policy.html",
+      "title": "The Error Budget Policy",
+      "description": "The first three posts in this series covered the budget , the alerts on it , and the runbooks and postmortems that follow an alert. There’s one question left: what do I do differently once the budget is gone? The answer goes in an error budget policy, and without one an SLO is just a graph. flowchart TD A(\"Error budget<br/>100% minus the SLO\") --> B{\"Budget left?\"} B -- yes --> C(\"Ship changes as normal\") B -- no --> D{\"What spent it?\"} D -- \"Outside my control:<br/>power, ISP, a bad probe\" -->",
+      "date": "2026-11-09",
+      "topics": [
+        "budgeting"
+      ],
+      "description_html": "<p>The first three posts in this series covered the <a href=\"https://benniemosher.com/learning/2026/10/06/slis-slos-and-error-budgets.html\">budget</a>, the <a href=\"https://benniemosher.com/learning/2026/10/08/burn-rate-alerts.html\">alerts on it</a>, and the <a href=\"https://benniemosher.com/learning/2026/10/11/runbooks-and-postmortems.html\">runbooks and postmortems</a> that follow an alert. There’s one question left: what do I do differently once the budget is gone? The answer goes in an error budget policy, and without one an SLO is just a graph.</p> <pre><code>flowchart TD\n    A(\"Error budget&lt;br/&gt;100% minus the SLO\") --&gt; B{\"Budget left?\"}\n    B -- yes --&gt; C(\"Ship changes as normal\")\n    B -- no --&gt; D{\"What spent it?\"}\n    D -- \"Outside my control:&lt;br/&gt;power, ISP, a bad probe\" --&gt; E(…</code></pre>"
+    },
+    {
+      "link": "https://benniemosher.com/learning/2026/10/11/runbooks-and-postmortems.html",
+      "title": "Runbooks and Postmortems",
+      "description": "The last post ended with an alert that pages me. That’s only useful if I know what to do when it goes off, and if the team learns something once it’s over. Those are two different documents, read at two different times: a runbook and a postmortem. flowchart LR A(\"Alert fires\") --> B(\"Runbook<br/>what to do now\") B --> C{\"Incident?\"} C -- no --> D(\"Fix it, note what the runbook missed\") C -- yes --> E(\"Postmortem<br/>what we learned\") E --> F(\"Action items\") F -. \"better alerts, runbooks, and SLO",
+      "date": "2026-10-11",
+      "topics": [
+        "postmortems"
+      ],
+      "description_html": "<p>The <a href=\"https://benniemosher.com/learning/2026/10/08/burn-rate-alerts.html\">last post</a> ended with an alert that pages me. That’s only useful if I know what to do when it goes off, and if the team learns something once it’s over. Those are two different documents, read at two different times: a runbook and a postmortem.</p> <pre><code>flowchart LR\n    A(\"Alert fires\") --&gt; B(\"Runbook&lt;br/&gt;what to do now\")\n    B --&gt; C{\"Incident?\"}\n    C -- no --&gt; D(\"Fix it, note what the runbook missed\")\n    C -- yes --&gt; E(\"Postmortem&lt;br/&gt;what we learned\")\n    E --&gt; F(\"Action items\")\n    F -. \"better alerts, runbooks, and SLO…</code></pre>"
+    },
+    {
+      "link": "https://benniemosher.com/learning/2026/10/08/burn-rate-alerts.html",
+      "title": "Burn-Rate Alerts",
+      "description": "Last time I wrote down what an SLI, an SLO, and an error budget are. An SLO doesn’t do anything on its own, though. Something has to watch the budget and tell you when you’re burning through it too fast. That’s a burn-rate alert, and the part that took me the longest to get was where the time window comes in. Burn rate Burn rate is how fast you’re using up the error budget. If you’re failing at exactly the rate your SLO allows, the burn rate is 1, and the budget lasts the whole period, which is",
+      "date": "2026-10-08",
+      "topics": [],
+      "description_html": "<p>Last time I wrote down what an SLI, an SLO, and an error budget are. An SLO doesn’t do anything on its own, though. Something has to watch the budget and tell you when you’re burning through it too fast. That’s a burn-rate alert, and the part that took me the longest to get was where the time window comes in.</p> <h2>Burn rate</h2> <p>Burn rate is how fast you’re using up the error budget. If you’re failing at exactly the rate your SLO allows, the burn rate is 1, and the budget lasts the whole period, which is…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://www.ludovicocaldara.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.ludovicocaldara.net/blog/pg-oracle-dependencies-who-owns-the-complexity/",
+      "title": "Database extensions and dependencies: who owns the complexity?",
+      "description": "AI-generated image inspired by the work of Fortunato Depero - designer of the iconic Campari Soda bottle - remembering him on the 66th anniversary of his death. Disclaimer Part of my work as a Product Manager at Oracle is keeping up with how Postgres works, how its ecosystem evolves, and how it compares and competes with Oracle AI Database technologies. One reason, as I’ve mentioned many times before, is that I’ve worked extensively with production Postgres systems, and I don’t want to lose that",
+      "date": "2026-11-29",
+      "topics": [
+        "postgresql",
+        "databases"
+      ],
+      "description_html": " <img src=\"https://www.ludovicocaldara.net/images/og/pg-oracle-dependencies-who-owns-the-complexity.png\" alt=\"Vintage poster illustration of a man owning a database with components connected in a dependency graph. Inspired by Fortunato Depero's artwork.\"> AI-generated image inspired by the work of Fortunato Depero - designer of the iconic Campari Soda bottle - remembering him on the 66th anniversary of his death. <h2>Disclaimer</h2> <p>Part of my work as a Product Manager at Oracle is keeping up with how Postgres works, how its ecosystem evolves, and how it compares and competes with Oracle AI Database technologies. One reason, as I’ve mentioned many times before, is that I’ve worked extensively with production Postgres systems, and I don’t want to lose that…</p>"
+    },
+    {
+      "link": "https://www.ludovicocaldara.net/blog/two-step-switchover-syntax-deprecation/",
+      "title": "Deprecation of Legacy Oracle Data Guard Switchover SQL Syntax in 26ai",
+      "description": "Since Oracle Database 12c Release 1 (12.1), Oracle Data Guard has provided the simplified role transition commands: ALTER DATABASE SWITCHOVER ALTER DATABASE FAILOVER At the same time, the legacy two-step syntax based on ALTER DATABASE COMMIT TO SWITCHOVER ... was retained for backward compatibility. For more than a decade, our documentation has referred to this as the old syntax and has recommended using the newer commands instead. However, while the documentation clearly identified the legacy c",
+      "date": "2026-09-09",
+      "topics": [
+        "oracle-database"
+      ],
+      "description_html": "<p>Since Oracle Database 12c Release 1 (12.1), Oracle Data Guard has provided the simplified role transition commands:</p> <ul> <li><code>ALTER DATABASE SWITCHOVER</code></li> <li><code>ALTER DATABASE FAILOVER</code></li> </ul> <p>At the same time, the legacy two-step syntax based on <code>ALTER DATABASE COMMIT TO SWITCHOVER ...</code> was retained for backward compatibility. For more than a decade, our documentation has referred to this as the <strong>old syntax</strong> and has recommended using the newer commands instead.</p> <p>However, while the documentation clearly identified the legacy c…</p>"
+    },
+    {
+      "link": "https://www.ludovicocaldara.net/blog/mvcc-oracle-postgres/",
+      "title": "MVCC: not all trade-offs are equal",
+      "description": "Over the last month I’ve seen many posts about Oracle and Postgres MVCC implementations, that try to explain that yes, Postgres has some trade-offs due to how it stores tuple versions inside the heap, but hey!, Oracle also has trade-offs, so “there’s no free lunch.” Here are some links to the posts I’ve read: PostgreSQL’s MVCC is bad. So is everyone else’s. - by Radim Marek PostgreSQL Multi-Version: From Time Travel to Concurrency Control - By Franck Pachot This LinkedIn post - By Franck Pachot",
+      "date": "2026-08-25",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": "<p>Over the last month I’ve seen many posts about Oracle and Postgres MVCC implementations, that try to explain that yes, Postgres has some trade-offs due to how it stores tuple versions inside the heap, but hey!, Oracle also has trade-offs, so “there’s no free lunch.”</p> <p>Here are some links to the posts I’ve read:</p> <ul> <li><a href=\"https://boringsql.com/posts/mvcc-bad-bad/\">PostgreSQL’s MVCC is bad. So is everyone else’s.</a> - by Radim Marek</li> <li><a href=\"https://dev.to/franckpachot/postgresql-multi-version-from-time-travel-to-concurrency-control-b5\">PostgreSQL Multi-Version: From Time Travel to Concurrency Control</a> - By Franck Pachot</li> <li><a href=\"https://lnkd.in/p/ewjT_q4Y\">This LinkedIn post</a> - By Franck Pachot</li> <li><a href=\"https://postgres.fm/episodes/mvcc\">…</a></li></ul>"
+    }
+  ]
+}

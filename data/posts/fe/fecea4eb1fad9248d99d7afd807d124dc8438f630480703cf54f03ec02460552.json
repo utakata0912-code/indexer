@@ -1,0 +1,39 @@
+{
+  "url": "https://www.ethanepperly.com/index.php/feed/",
+  "posts": [
+    {
+      "link": "https://www.ethanepperly.com/index.php/2026/05/20/low-rank-approximation-toolbox-generalized-nystrom-approximation/",
+      "title": "Low-Rank Approximation Toolbox: Generalized Nyström Approximation",
+      "description": "Today, I want to talk about the generalized Nyström approximation, which I regard as the one of the “big three” approaches to constructing a low-rank approximation to matrix. 1 Understanding this approximation, under what conditions it works and the sharpest possible error bounds for it, is a subject of two recent papers of mine: Faster Randomized Linear Algebra with Structured Random Matrices , joint with Chris Camaño , Raphael Meyer , and Joel Tropp . Sharp analysis of sketched least squares a",
+      "date": "2026-05-20",
+      "topics": [
+        "optimization",
+        "linear-algebra",
+        "applied-math"
+      ],
+      "description_html": " <p>Today, I want to talk about the generalized Nyström approximation, which I regard as the one of the “big three” approaches to constructing a low-rank approximation to matrix.1 Understanding this approximation, under what conditions it works and the sharpest possible error bounds for it, is a subject of two recent papers of mine:</p> <ul> <li><em><a href=\"https://arxiv.org/abs/2508.21189\">Faster Randomized Linear Algebra with Structured Random Matrices</a></em>, joint with <a href=\"https://chriscamano.github.io\">Chris Camaño</a>, <a href=\"https://ram900.com\">Raphael Meyer</a>, and <a href=\"https://tropp.caltech.edu\">Joel Tropp</a>. </li> <li><em><a href=\"https://arxiv.org/abs/2605.19096\">Sharp analysis of sketched least squares and ra…</a></em></li></ul>"
+    },
+    {
+      "link": "https://www.ethanepperly.com/index.php/2026/03/03/note-to-self-trace-estimation-with-tensor-products/",
+      "title": "Note to Self: Trace Estimation with Tensor Products",
+      "description": "Let be random vectors and let denote their tensor product . Assume the vectors are isotropic , in the sense that The vector inherits the isotropy property as well . As a consequence, we can use the vector to form an unbiased estimator for the matrix trace . Trace estimation has been a frequent topic on this blog . What is the variance of the trace estimate ? This question was addressed by Raphael Meyer and Haim Avron . The variance of the trace estimator is As such, bounding the variance is equi",
+      "date": "2026-03-03",
+      "topics": [
+        "linear-algebra",
+        "statistics",
+        "estimation"
+      ],
+      "description_html": " <p>Let <img src=\"https://www.ethanepperly.com/wp-content/ql-cache/quicklatex.com-4a30fd460ebcae9acde30fb90ec21014_l3.png\" alt=\"x_1,\\ldots,x_\\ell\"> be random vectors and let <img src=\"https://www.ethanepperly.com/wp-content/ql-cache/quicklatex.com-928fe916a8e99408cccc5949de79a6c6_l3.png\" alt=\"x = x_1 \\otimes \\cdots \\otimes x_\\ell\"> denote their <a href=\"https://en.wikipedia.org/wiki/Kronecker_product\">tensor product</a>. Assume the vectors <img src=\"https://www.ethanepperly.com/wp-content/ql-cache/quicklatex.com-44092f757392a8bd31d874dabe451fd3_l3.png\" alt=\"x_i\"> are <a href=\"https://en.wikipedia.org/wiki/Isotropy\">isotropic</a>, in the sense that </p><p> </p>The vector inherits the isotropy property as well . As a consequence, we can use the vector to form an <a href=\"https://en.wikipedia.org/wiki/Bias_(statistics)#Bias_of_an_estimator\">unbiased</a> estimator for the matrix <a href=\"https://en.wikipedia.org/wiki/Trace_(linear_algebra)\">trace</a> . Trace estimation has been a frequent topic <a href=\"https://www.ethanepperly.com/index.php/2023/01/26/stochastic-trace-estimation/\">on</a> <a href=\"https://www.ethanepperly.com/index.php/2024/01/04/how-good-can-stochastic-trace-estimates-be/\">this</a> <a href=\"https://www.ethanepperly.com/index.php/2024/01/28/dont-use-gaussians-in-stochastic-trace-estimation/\">blog</a>.<p></p> <p>What is the variance of the trace estimate ? This question <a href=\"https://arxiv.org/abs/2309.04952\">was addressed</a> by <a href=\"https://ram900.com\">Raphael Meyer</a> and <a href=\"http://www.math.tau.ac.il/~haimav/\">Haim Avron</a>. The <a href=\"https://en.wikipedia.org/wiki/Variance\">variance</a> of the trace estimator is </p><p> </p>As such, bounding the variance is equivale…"
+    },
+    {
+      "link": "https://www.ethanepperly.com/index.php/2026/01/16/the-other-markovs-inequality/",
+      "title": "The Other Markov’s Inequality",
+      "description": "If a polynomial function is trapped in a box, how much can it wiggle? This question is answered by Markov’s inequality , which states that for a degree- polynomial that maps into , it holds that (1) That is, if a polynomial is trapped within a square box , the fastest it can wiggle—as measured by its first derivative —is the square of its degree. How tight is this inequality? Do polynomials we know and love come close to saturating it, or is this bound very loose for them? A first polynomial whi",
+      "date": "2026-01-16",
+      "topics": [
+        "numerical-methods"
+      ],
+      "description_html": " <p>If a polynomial function is trapped in a box, how much can it wiggle? This question is answered by <a href=\"https://en.wikipedia.org/wiki/Markov_brothers%27_inequality\">Markov’s inequality</a>, which states that for a degree-<img src=\"https://www.ethanepperly.com/wp-content/ql-cache/quicklatex.com-75a5652acadcd645b180a972b75a9d09_l3.png\" alt=\"n\"> <a href=\"https://en.wikipedia.org/wiki/Polynomial\">polynomial</a> <img src=\"https://www.ethanepperly.com/wp-content/ql-cache/quicklatex.com-726e7ac82690902493102f577788aa40_l3.png\" alt=\"p\"> that maps <img src=\"https://www.ethanepperly.com/wp-content/ql-cache/quicklatex.com-634fe4705a526f221e312cffd3ceda93_l3.png\" alt=\"[-1,1]\"> into , it holds that </p><p> (1) </p>That is, if a polynomial is trapped within a square box , the fastest it can wiggle—as measured by its first <a href=\"https://en.wikipedia.org/wiki/Derivative\">derivative</a>—is the square of its degree.<p></p> <p>How tight is this inequality? Do polynomials we know and love come close to saturating it, or is this bound very loose for them? A first polynomial which…</p>"
+    }
+  ]
+}

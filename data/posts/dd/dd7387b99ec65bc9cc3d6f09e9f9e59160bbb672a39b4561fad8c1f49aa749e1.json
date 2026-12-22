@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.samirparikh.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://blog.samirparikh.com/2026/04/options-in-fsharp.html.html",
+      "title": "Options in F#",
+      "description": "One type of discriminated union that is commonly used in F# is the Option type. The Option type is used to represent a value that may be present or absent. It is defined as follows: type Option<'T> = | Some of 'T | None The Option type is generic; we can use with any value type but it’s more like a wrapper around a value, rather than a value itself. Let’s see how it works: > let aNumber = 5;; // regular int val aNumber: int = 5 > let maybeNumber = Some 10;; // optional int that is present val ma",
+      "date": "2026-04-15",
+      "topics": [
+        "type-systems"
+      ],
+      "description_html": "<p>One type of discriminated union that is commonly used in F# is the <code>Option</code> type. The <code>Option</code> type is used to represent a value that may be present or absent. It is defined as follows:</p> <pre><code>type Option&lt;'T&gt; =\n    | Some of 'T\n    | None</code></pre> <p>The <code>Option</code> type is generic; we can use with any value type but it’s more like a wrapper around a value, rather than a value itself. Let’s see how it works:</p> <pre><code>&gt; let aNumber = 5;;                       // regular int\nval aNumber: int = 5\n\n&gt; let maybeNumber = Some 10;;             // optional int that is present\nval ma…</code></pre>"
+    },
+    {
+      "link": "https://blog.samirparikh.com/2026/03/deck-of-cards.html",
+      "title": "Deck of Cards",
+      "description": "In my last post , I used the analogy of creating a deck of cards to illustrate the relationship between discriminated unions and pattern matching. That example was taken from Chris Smith’s “Programming in F# 3.0” . I know that the approach taken there was more to serve as a teaching example but a few things about the way we constructed the PlayingCard type bothered me: > type PlayingCard = - | Ace of Suit - | King of Suit - | Queen of Suit - | Jack of Suit - | ValueCard of int * Suit;; type Play",
+      "date": "2026-03-29",
+      "topics": [
+        "card-games"
+      ],
+      "description_html": "<p>In my <a href=\"https://blog.samirparikh.com/2026/discriminated-unions-and-pattern-matching-in-fsharp.html\">last post</a>, I used the analogy of creating a deck of cards to illustrate the relationship between discriminated unions and pattern matching. That example was taken from Chris Smith’s <a href=\"https://www.oreilly.com/library/view/programming-f-3-0/9781449326036/\">“Programming in F# 3.0”</a>. I know that the approach taken there was more to serve as a teaching example but a few things about the way we constructed the <code>PlayingCard</code> type bothered me:</p> <pre><code>&gt; type PlayingCard =\n-     | Ace of Suit\n-     | King of Suit\n-     | Queen of Suit\n-     | Jack of Suit\n-     | ValueCard of int * Suit;;\ntype Playin…</code></pre>"
+    },
+    {
+      "link": "https://blog.samirparikh.com/2026/03/higher-order-functions-in-f.html",
+      "title": "Higher Order Functions in F#",
+      "description": "One of the things about F# that I am still trying to better understand is the concept of treating functions as “first class citizens”, especially when it comes to passing functions to other functions or having functions return another function. Functions that can take another function as an argument or return a function as a result are called higher-order functions . Coming from more mainstream programming languages, this idea really makes my head explode! Here’s a simple example. Suppose we def",
+      "date": "2026-03-28",
+      "topics": [
+        "functions",
+        "programming-languages"
+      ],
+      "description_html": "<p>One of the things about F# that I am still trying to better understand is the concept of treating functions as “first class citizens”, especially when it comes to passing functions to other functions or having functions return another function. Functions that can take another function as an argument or return a function as a result are called <a href=\"https://en.wikipedia.org/wiki/Higher-order_function\">higher-order functions</a>.</p> <p>Coming from more mainstream programming languages, this idea really makes my head explode!</p> <p>Here’s a simple example. Suppose we defi…</p>"
+    }
+  ]
+}

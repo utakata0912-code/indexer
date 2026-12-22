@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.davidedmundson.co.uk/feed/",
+  "posts": [
+    {
+      "link": "https://blog.davidedmundson.co.uk/blog/malware-found-disguised-as-3rd-party-plasma-extension-neonova-wallpaper/",
+      "title": "Malware found disguised as 3rd party Plasma Extension: Neonova wallpaper",
+      "description": "It has been brought to the attention of the KDE security team that NeoNova Animated Wallpaper ( https://github.com/abbygraceton1992/NeoNova-KDE-Wallpaper ) is shipping malware. This report came from Serg Star who spotted it reviewing this code. It's great that we have people spotting this stuff, though it may be too late for some. The Malware The package looks very legit, its an animating wallpaper that works as advertised, they even did later commits on top adding configuration options! However",
+      "date": "2026-11-11",
+      "topics": [
+        "malware",
+        "security"
+      ]
+    },
+    {
+      "link": "https://blog.davidedmundson.co.uk/blog/whats-happening-in-kde-remote-desktop-improved-unattended-mode-and-more/",
+      "title": "What’s Happening In KDE Remote Desktop – Improved Unattended Mode and More",
+      "description": "Remote desktop has been one of the weaker areas of the transition to Wayland. There's a lot of software written exclusively for X that has a direct Wayland equivalent. Within KDE, we already have a Plasma-native RDP and VNC solution for Wayland, but we're aware that it hasn't yet reached the level we want it to. Throughout the path to Plasma 6.8 it has been an area of focus, with contributions from me, Shouvik Kar, Nick Haghiri, Oliver Beard and Wensheng Tang. Improved Unattended mode There are",
+      "date": "2026-08-25",
+      "topics": [
+        "wayland",
+        "kde",
+        "remote-desktop"
+      ]
+    },
+    {
+      "link": "https://blog.davidedmundson.co.uk/blog/wayland-and-kgamma/",
+      "title": "Wayland pain points – kgamma",
+      "description": "In the feedback about dropping X11 support, one very surprisingly common comment is from users saying they \"need\" kgamma, a simple tool that allows the user to adjust the gamma, red, blue and green that gets drawn to the screen operating directly on the X server. On our Wayland session we have colour management that blows simple gamma adjustment out of the water, so on the face of it it seems weird that this would come up. However at the same time, I get it. ICC profiles are very confusing and i",
+      "date": "2026-08-03",
+      "topics": [
+        "colors",
+        "wayland"
+      ]
+    }
+  ]
+}

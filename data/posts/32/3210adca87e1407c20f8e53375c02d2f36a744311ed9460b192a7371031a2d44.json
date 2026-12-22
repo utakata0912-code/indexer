@@ -1,0 +1,37 @@
+{
+  "url": "https://alangrow.com/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://alangrow.com/blog/a-decade-of-kill-bugs?from=atom",
+      "title": "A Decade of Kill Bugs",
+      "description": "On the morning of September 24th 2026, Endcrawl had a brief outage. I'd just typed: sudo kill -TERM -1490947 And instantly all services went down. Right away I blamed myself. Maybe I mistyped that number! Maybe my code had a signal handling bug. Maybe I don't understand Unix as well as I think I do. Maybe I'm an idiot! As it turned out, the outage was caused by a bug in kill(1) . This is really surprising. The kill program is 50 years old. Its spec is simple and stable. It's probably exercised a",
+      "date": "2026-09-24",
+      "topics": [
+        "outages"
+      ],
+      "description_html": "<p>On the morning of September 24th 2026, <a href=\"https://endcrawl.com\">Endcrawl</a> had a brief outage. I'd just typed:</p><pre>sudo kill -TERM -1490947\n</pre> <p>And instantly all services went down.</p> <p>Right away I blamed myself. Maybe I mistyped that number! Maybe my code had a signal handling bug. Maybe I don't understand Unix as well as I think I do. Maybe I'm an idiot!</p> <p>As it turned out, the outage was caused by a bug in <a href=\"https://man7.org/linux/man-pages/man1/kill.1.html\"><code>kill(1)</code></a>.</p> <p>This is really surprising. The <code>kill</code> program is 50 years old. Its <a href=\"https://pubs.opengroup.org/onlinepubs/9699919799/utilities/kill.html\">spec</a> is simple and stable. It's probably exercised a b…</p>"
+    },
+    {
+      "link": "https://alangrow.com/blog/rose-tinted-classes?from=atom",
+      "title": "Rose Tinted Classes: An SVG Filter Function CSS Trick",
+      "description": "In this post, we'll use CSS and SVG filter functions to tint an element's content Rose Quartz, Pantone's 2016 Color of the Year . The exact hex triplet for Rose Quartz is probably a trade secret, so I'll be using and praying I don't get sued by Big Color. Here's the content we're trying to rose tint: Homesteading in Pie Town Faro and Doris Caudill, homesteaders, Pie Town, New Mexico. Faro and Doris got divorced a couple years after this picture was taken; she ended up homesteading in Alaska. Kod",
+      "date": "2025-08-12",
+      "topics": [
+        "colors",
+        "svg",
+        "pantone"
+      ],
+      "description_html": "<p>In this post, we'll use CSS and SVG filter functions to tint an element's content Rose Quartz, <a href=\"https://www.pantone.com/articles/color-of-the-year/color-of-the-year-2016\">Pantone's 2016 Color of the Year</a>.</p> <p>The exact hex triplet for Rose Quartz is probably a trade secret, so I'll be using and praying I don't get sued by Big Color.</p> <p>Here's the content we're trying to rose tint:</p> <h3>Homesteading in Pie Town</h3> <img src=\"https://alangrow.com/images/blog/caudill-homesteaders.jpg\"> <i>Faro and Doris Caudill, homesteaders, Pie Town, New Mexico.</i> Faro and Doris got divorced a couple years after this picture was taken; she ended up homesteading in Alaska. Koda…"
+    },
+    {
+      "link": "https://alangrow.com/blog/mental-models-and-potemkin-understanding-in-llms?from=atom",
+      "title": "Mental Models and Potemkin Understanding in LLMs",
+      "description": "When you count \"one, two, three...\" what's actually happening in your head? Maybe you see or hear something. Does your best friend use that same mental model? Now what about an LLM? (What's that you say, your best friend is an LLM? Pardon me for assuming!) Let Me Count the Ways to Count During grad school Feynman went through an obsessive counting phase . At first, he was curious whether he could count in his head at a steady rate, or if not, what variables might affect the rate. Disproving a cr",
+      "date": "2025-06-28",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>When you count \"one, two, three...\" what's actually happening in your head? Maybe you see or hear something. Does your best friend use that same mental model? Now what about an LLM?</p> <p>(What's that you say, your best friend is an LLM? Pardon me for assuming!)</p> <h3>Let Me Count the Ways to Count</h3> <p>During grad school Feynman went through an <a href=\"https://calteches.library.caltech.edu/607/2/Feynman.pdf\">obsessive counting phase</a>. At first, he was curious whether he could count in his head at a steady rate, or if not, what variables might affect the rate. Disproving a cra…</p>"
+    }
+  ]
+}

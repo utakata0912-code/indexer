@@ -1,0 +1,38 @@
+{
+  "url": "https://lisk.in/atom.xml",
+  "posts": [
+    {
+      "link": "https://lisk.in/2026/11/11/technogym-skillbike-update.html",
+      "title": "Technogym Skillbike update: Garmin watch now works",
+      "description": "Back in 2022, I wrote about my struggles with the Technogym Skillbike smart trainer . Only Zwift and Rouvy worked with it, neither of which runs well on a small screen. My Garmin Fenix 7S watch couldn’t connect to it either. Now, a few years later, I have some updates. (I also updated the original post .) After a long break from using the Skillbike, I finally tried connecting it to my Garmin watch again. 1 This time, it worked! I was able to pair the Skillbike with my Garmin Fenix 7S, and it sta",
+      "date": "2026-11-11",
+      "topics": [
+        "gps",
+        "watches"
+      ],
+      "description_html": "<p>Back in 2022, I wrote about <a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html\">my struggles with the Technogym Skillbike smart trainer</a>. Only Zwift and Rouvy worked with it, neither of which runs well on a small screen. My Garmin Fenix 7S watch couldn’t connect to it either. Now, a few years later, I have some updates.</p> <p>(I also <a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#appendix-b-update-2026-11-11-garmin-works\">updated the original post</a>.)</p> <p>After a long break from using the Skillbike, I finally tried connecting it to my Garmin watch again.<a href=\"https://lisk.in/2026/11/11/technogym-skillbike-update.html#fn:qz\">1</a> This time, it worked! I was able to pair the Skillbike with my Garmin Fenix 7S, and it stayed…</p>"
+    },
+    {
+      "link": "https://lisk.in/2023/10/19/side-by-side-git-range-diff.html",
+      "title": "Side by side git-range-diff",
+      "description": "git range-diff compares two commit ranges (two versions of a branch, e.g. before and after a rebase). Its output is difficult to comprehend, though. It’s a diff between diffs, presented in one dimension using two columns of pluses/ minuses/ spaces. Wouldn’t it be better if we used two dimensions and some nice colors? Table of Contents Motivation/Example Implementation Next steps Motivation/Example To illustrate my point, let’s take a work-in-progress 1 pull request from xmonad-contrib , git reba",
+      "date": "2023-10-19",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p><a href=\"https://git-scm.com/docs/git-range-diff\"><code>git range-diff</code></a> compares two commit ranges (two versions of a branch, e.g. before and after a rebase). Its output is difficult to comprehend, though. It’s a diff between diffs, presented in one dimension using two columns of pluses/​minuses/​spaces. Wouldn’t it be better if we used two dimensions and some nice colors?</p> Table of Contents <ul> <li><a href=\"https://lisk.in/2023/10/19/side-by-side-git-range-diff.html#motivationexample\">Motivation/Example</a></li> <li><a href=\"https://lisk.in/2023/10/19/side-by-side-git-range-diff.html#implementation\">Implementation</a></li> <li><a href=\"https://lisk.in/2023/10/19/side-by-side-git-range-diff.html#next-steps\">Next steps</a></li> </ul> <h2>Motivation/Example</h2> <p>To illustrate my point, let’s take a work-in-progress<a href=\"https://lisk.in/2023/10/19/side-by-side-git-range-diff.html#fn:at-the-time-of-writing\">1</a> <a href=\"https://github.com/xmonad/xmonad-contrib/pull/836\">pull request from xmonad-contrib</a>, <code>git rebase</code>…</p>"
+    },
+    {
+      "link": "https://lisk.in/2022/08/29/technogym-skillbike.html",
+      "title": "Technogym Skillbike: smart trainer usage and trying to get useful data out of it",
+      "description": "We recently moved to an apartment building in London that happens to include a gym as a shared amenity. There’s Technogym equipment, including the Skillbike , a stationary bike somewhat capable of speaking the smart trainer ANT+/BTLE protocols . As it happens, getting it to actually do something useful isn’t straightforward, so here’s a summary of my attempts. Table of Contents Goal Skillbike Attempts Skillbike itself Garmin watch Zwift Rouvy TrainerRoad Wahoo SYSTM Wahoo RGT Skillbike itself re",
+      "date": "2022-08-29",
+      "topics": [
+        "ergonomics",
+        "gps",
+        "fitness"
+      ],
+      "description_html": "<p>We recently moved to an apartment building in London that happens to include a gym as a shared amenity. There’s <a href=\"https://www.technogym.com/\">Technogym</a> equipment, including the <a href=\"https://www.technogym.com/int/skillbike.html\">Skillbike</a>, a <a href=\"https://en.wikipedia.org/wiki/Stationary_bicycle\">stationary bike</a> somewhat capable of speaking the <a href=\"https://www.dcrainmaker.com/2016/07/everything-wanted-trainers.html\">smart trainer ANT+/BTLE protocols</a>. As it happens, getting it to actually do something useful isn’t straightforward, so here’s a summary of my attempts.</p> Table of Contents <ul> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#goal\">Goal</a></li> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#skillbike\">Skillbike</a></li> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#attempts\">Attempts</a> <ul> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#skillbike-itself\">Skillbike itself</a></li> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#garmin-watch\">Garmin watch</a></li> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#zwift\">Zwift</a></li> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#rouvy\">Rouvy</a></li> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#trainerroad\">TrainerRoad</a></li> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#wahoo-systm\">Wahoo SYSTM</a></li> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#wahoo-rgt\">Wahoo RGT</a></li> <li><a href=\"https://lisk.in/2022/08/29/technogym-skillbike.html#skillbike-itself-revisited\">Skillbike itself revi…</a></li></ul></li></ul>"
+    }
+  ]
+}

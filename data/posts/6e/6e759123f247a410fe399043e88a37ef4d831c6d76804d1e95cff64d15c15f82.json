@@ -1,0 +1,38 @@
+{
+  "url": "https://www.crisluengo.net/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://www.crisluengo.net/archives/1148",
+      "title": "Robust estimation of shift, scale and rotation",
+      "description": "A frequent problem in image processing is aligning two or more images together. Maybe you have a series of images that partially overlap and need to stitch them into a single, larger image. Maybe you have a video sequence and need to estimate and remove the movement. Maybe you have images of the same subject but in different modalities that you need to combine. In all these cases, the transformation you need to apply to one image to match it to the other is only translation (or shift), rotation,",
+      "date": "2026-02-10",
+      "topics": [
+        "image-processing"
+      ],
+      "description_html": "<p>A frequent problem in image processing is aligning two or more images together. Maybe you have a series of images that partially overlap and need to stitch them into a single, larger image. Maybe you have a video sequence and need to estimate and remove the movement. Maybe you have images of the same subject but in different modalities that you need to combine. In all these cases, the transformation you need to apply to one image to match it to the other is only translation (or shift), rotation,…</p>"
+    },
+    {
+      "link": "https://www.crisluengo.net/archives/1147",
+      "title": "DIPlib 3.5.2 released",
+      "description": "Today we released DIPlib version 3.5.2. This release has quite a lot of changes, see the change log . In my last blog post I discussed the graph cut algorithm. This is the largest addition (effort wise) in this release, together with the changes to the dip::Graph class and the new (but similar) dip::DirectedGraph class. The other major change is in documentation, both for DIPimage (the MATLAB toolbox) and for PyDIP (the Python bindings). In DIPimage, all the references to DIPlib functions are no",
+      "date": "2024-12-27",
+      "topics": [
+        "graphs",
+        "python"
+      ],
+      "description_html": "<p>Today we released DIPlib version 3.5.2. This release has quite a lot of changes, see <a href=\"https://diplib.org/changelogs/diplib_3.5.2.html\">the change log</a>. In <a href=\"https://www.crisluengo.net/archives/1146\">my last blog post</a> I discussed the graph cut algorithm. This is the largest addition (effort wise) in this release, together with the changes to the <a href=\"https://diplib.org/diplib-docs/dip-Graph.html\"><code>dip::Graph</code></a> class and the new (but similar) <a href=\"https://diplib.org/diplib-docs/dip-DirectedGraph.html\"><code>dip::DirectedGraph</code></a> class.</p> <p>The other major change is in documentation, both for DIPimage (the MATLAB toolbox) and for PyDIP (the Python bindings).</p> <p>In DIPimage, all the references to DIPlib functions are now…</p>"
+    },
+    {
+      "link": "https://www.crisluengo.net/archives/1146",
+      "title": "Graph cut segmentation",
+      "description": "For a while I’ve been interested in adding the popular graph cut segmentation algorithm to DIPlib. But I was not able to find an implementation I could adopt (the most commonly used implementation has an incompatible open-source license). So I finally sat down and re-implemented the algorithm myself from scratch. I learned a lot about the algorithm, hopefully with this blog post you’ll learn something too. The graph cut segmentation algorithm sees the image as a weighted graph, where each pixel",
+      "date": "2024-12-01",
+      "topics": [
+        "segmentation",
+        "algorithms",
+        "image-processing"
+      ],
+      "description_html": "<p>For a while I’ve been interested in adding the popular graph cut segmentation algorithm to DIPlib. But I was not able to find an implementation I could adopt (the most commonly used implementation has an incompatible open-source license). So I finally sat down and re-implemented the algorithm myself from scratch. I learned a lot about the algorithm, hopefully with this blog post you’ll learn something too.</p> <p>The graph cut segmentation algorithm sees the image as a weighted graph, where each pixel…</p>"
+    }
+  ]
+}

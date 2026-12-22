@@ -1,0 +1,37 @@
+{
+  "url": "https://nikiforovall.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://nikiforovall.blog/dotnet/2026/10/17/noisy-neighbor-adaptive-rate-limiting.html",
+      "title": "Noisy Neighbors and Adaptive Rate Limiting in .NET",
+      "description": "TL;DR : Your workers share an API quota, and you cannot see its limit. Then another client starts to eat part of it. A fixed client-side limit is wrong in both directions. Set it high and you collect 429s. Set it low and you leave quota on the table. Nall.RateLimiting.Adaptive sets the rate of each HttpClient from what the server sends back. I built a small Aspire app to watch this happen for real. Three workers, a k6 “noisy neighbor” and a Grafana dashboard. When the neighbor shows up, the work",
+      "date": "2026-10-17",
+      "topics": [
+        "rate-limiting"
+      ],
+      "description_html": " <p><strong>TL;DR</strong>: Your workers share an API quota, and you cannot see its limit. Then another client starts to eat part of it. A fixed client-side limit is wrong in both directions. Set it high and you collect 429s. Set it low and you leave quota on the table.</p> <p><code>Nall.RateLimiting.Adaptive</code> sets the rate of each <code>HttpClient</code> from what the server sends back. I built a small Aspire app to watch this happen for real. Three workers, a k6 “noisy neighbor” and a Grafana dashboard. When the neighbor shows up, the worke…</p>"
+    },
+    {
+      "link": "https://nikiforovall.blog/ai/2026/10/02/claude-code-hub-1-0.html",
+      "title": "Claude Code Hub 1.0: Your Own Command Center",
+      "description": "TL;DR : Claude Code Hub 1.0 is out. You run Claude Code sessions inside the hub now, in a terminal next to the Kanban board. You drive all of it from the keyboard. And every tool in it is yours to change. Patch a few lines, fork the source, or write a new app with its own tab. Or install the hub-builder skill and ask Claude to do it for you. Source : github.com/NikiforovAll/claude-code-hub . Docs: nikiforovall.blog/claude-code-hub . npx claude-code-hub --open What was missing In April I introduc",
+      "date": "2026-10-02",
+      "topics": [
+        "claude-code",
+        "ai-coding",
+        "claude"
+      ],
+      "description_html": "<p><strong>TL;DR</strong>: Claude Code Hub 1.0 is out. You run Claude Code sessions inside the hub now, in a terminal next to the Kanban board. You drive all of it from the keyboard. And every tool in it is yours to change. Patch a few lines, fork the source, or write a new app with its own tab. Or install the <code>hub-builder</code> skill and ask Claude to do it for you.</p> <p><strong>Source</strong>: <a href=\"https://github.com/NikiforovAll/claude-code-hub\">github.com/NikiforovAll/claude-code-hub</a>. Docs: <a href=\"https://nikiforovall.blog/claude-code-hub/\">nikiforovall.blog/claude-code-hub</a>.</p> <pre><code>npx claude-code-hub --open\n</code></pre> <p><img src=\"https://nikiforovall.blog/assets/2026/claude-code-hub-1-0/terminal.webp\" alt=\"Claude Code Hub with a Claude Code session running in the terminal next to the Kanban session list\"></p> <h2>What was missing</h2> <p>In April I <a href=\"https://nikiforovall.blog/productivity/ai/2026/04/08/claude-code-hub.html\">introduced t…</a></p>"
+    },
+    {
+      "link": "https://nikiforovall.blog/ai/2026/09/13/redline.html",
+      "title": "Redline: Claude Code Review with a Human in the Loop",
+      "description": "TL;DR : Redline is a two-way code review between you and Claude Code, inside VS Code. Claude posts its review of a diff as comment threads on the lines. You answer, add your own threads, and click Submit. The Claude Code session wakes, works through every thread, edits the code, and replies in the thread. It is a VS Code extension plus a Claude Code plugin, local only, no account. Source : github.com/nikiforovall/redline . Docs: nikiforovall.blog/redline . Problem: chat on one side, code on the",
+      "date": "2026-09-13",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "<p><strong>TL;DR</strong>: <a href=\"https://github.com/nikiforovall/redline\">Redline</a> is a two-way code review between you and Claude Code, inside VS Code. Claude posts its review of a diff as comment threads on the lines. You answer, add your own threads, and click Submit. The Claude Code session wakes, works through every thread, edits the code, and replies in the thread. It is a VS Code extension plus a Claude Code plugin, local only, no account.</p> <p><strong>Source</strong>: <a href=\"https://github.com/nikiforovall/redline\">github.com/nikiforovall/redline</a>. Docs: <a href=\"https://nikiforovall.blog/redline/\">nikiforovall.blog/redline</a>.</p> <p> </p> <h2>Problem: chat on one side, code on the othe…</h2>"
+    }
+  ]
+}

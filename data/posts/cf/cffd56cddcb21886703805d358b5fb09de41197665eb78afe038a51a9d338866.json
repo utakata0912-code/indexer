@@ -1,0 +1,39 @@
+{
+  "url": "https://steefhegeman.com/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://steefhegeman.com/blog/python-server-charset/",
+      "title": "Python http.server with charset=utf-8",
+      "description": "When I quickly need a local web server, I use python -m http.server : it comes with Python 3 (usually already installed), renders directory indices or index.html when available, and logs requests to the terminal. It’s pretty customizable as well (see python -m http.server --help ). Perfect in a pinch, except that it does not set a charset encoding in its HTML Content-Type header, turning touchés into touchÃ©s. The reason is that HTML5 still falls back to the windows-1252 encoding . I could set t",
+      "date": "2026-11-26",
+      "topics": [
+        "http",
+        "unicode",
+        "python"
+      ],
+      "description_html": " <p> When I quickly need a local web server, I use <a href=\"https://docs.python.org/3/library/http.server.html#command-line-interface\"><code>python -m http.server</code></a>: it comes with Python 3 (usually already installed), renders directory indices or <code>index.html</code> when available, and logs requests to the terminal. It’s pretty customizable as well (see <code>python -m http.server --help</code>). Perfect in a pinch, except that it does not set a charset encoding in its HTML Content-Type header, turning touchés into touchÃ©s. </p><p> The reason is that <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#determining-the-character-encoding\"> HTML5 still falls back to the windows-1252 encoding</a>. I could set the…</p>"
+    },
+    {
+      "link": "https://steefhegeman.com/blog/site-by-html-rewriting/",
+      "title": "Static site by HTML rewriting",
+      "description": "Setting up static site generators is fun; making changes later is not. Having tried several, and always ending up hacking around other people’s code, I decided to write my own based on HTML rewriting. Elevator pitch: Write blog post content in HTML (no Markdown or whatever) Do all preprocessing with a simple, single-pass HTML rewriter Concretely: Posts are stored in ./blog/slug/index.html, at their desired path A post starts with a <meta> tag with metadata like title, date The rest is the post b",
+      "date": "2025-12-27",
+      "topics": [
+        "html",
+        "static-sites",
+        "static-site-generators"
+      ],
+      "description_html": " <p> Setting up static site generators is fun; making changes later is not. Having tried several, and always ending up hacking around other people’s code, I decided to write my own based on HTML rewriting. </p><p> Elevator pitch: </p><ol> <li>Write blog post content in HTML (no Markdown or whatever) </li><li>Do all preprocessing with a simple, single-pass HTML rewriter </li></ol> <p> Concretely: </p><ol> <li>Posts are stored in ./blog/slug/index.html, at their desired path </li><li>A post starts with a <code>&lt;meta&gt;</code> tag with metadata like title, date </li><li>The rest is the post b…</li></ol>"
+    },
+    {
+      "link": "https://steefhegeman.com/blog/cuda-tricks/",
+      "title": "CUDA tricks",
+      "description": "Getting into CUDA, I found that the general architecture is well explained, but did not find much in the form of best practices for CUDA C++. Below are some tips and tricks that I use. Feedback most welcome! 0. Check for kernel errors You might expect errors during kernel execution to crash your program. They don't. Use some error checking wrapper as described here . 1. Use --expt-relaxed-constexpr (and secretly use some STL) The --expt-relaxed-constexpr flag for nvcc allows the usage of unannot",
+      "date": "2024-03-29",
+      "topics": [
+        "cuda"
+      ],
+      "description_html": " <p>Getting into CUDA, I found that the general architecture is well explained, but did not find much in the form of best practices for CUDA C++. Below are some tips and tricks that I use.</p> <p>Feedback most welcome!</p> <h2>0. Check for kernel errors</h2> <p>You might expect errors during kernel execution to crash your program. They don't. Use some error checking wrapper as described <a href=\"https://stackoverflow.com/questions/14038589/what-is-the-canonical-way-to-check-for-errors-using-the-cuda-runtime-api\">here</a>.</p> <h2>1. Use <code>--expt-relaxed-constexpr</code> (and secretly use some STL)</h2> <p>The <a href=\"https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#constexpr-functions-and-function-templates\"><code>--expt-relaxed-constexpr</code></a> flag for nvcc allows the usage of unannota…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://pacoxu.wordpress.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://pacoxu.wordpress.com/2026/04/28/one-diagram-for-model-distribution-hugging-face-matrixhub-harbor-dragonfly-modelpack-and-modelexpress/",
+      "title": "One Diagram for Model Distribution: Hugging Face, MatrixHub, Harbor, Dragonfly, ModelPack, and ModelExpress",
+      "description": "This page puts several frequently mixed-up projects on a single diagram. The goal is to separate the model source , private registry , cluster distribution , and runtime acceleration layers. As matrixhub is not published yet, you may try v0.0.2-rc.7 . This is a preview of matrixhub and comparison of solutions like dragonfly + ModelPack + harbor and dynamo modelexpress. The Stack in One Diagram Read the Diagram by Role See https://github.com/pacoxu/AI-Infra/blob/main/docs/inference/model-distribu",
+      "date": "2026-04-28",
+      "topics": [
+        "diagrams",
+        "llms"
+      ],
+      "description_html": " <p>This page puts several frequently mixed-up projects on a single diagram. The goal is to separate the <strong>model source</strong>, <strong>private registry</strong>, <strong>cluster distribution</strong>, and <strong>runtime acceleration</strong> layers.<br><strong>As matrixhub is not published yet, you may try <a href=\"https://github.com/matrixhub-ai/matrixhub/releases/tag/v0.0.2-rc.7\">v0.0.2-rc.7</a>. This is a preview of matrixhub and comparison of solutions like dragonfly + ModelPack + harbor and dynamo modelexpress.</strong></p> <h2>The Stack in One Diagram</h2> <p>Read the Diagram by Role</p> <p>See <a href=\"https://github.com/pacoxu/AI-Infra/blob/main/docs/inference/model-distribution-stack.md#the-stack-in-one-diagram\">https://github.com/pacoxu/AI-Infra/blob/main/docs/inference/model-distribution-…</a></p>"
+    },
+    {
+      "link": "https://pacoxu.wordpress.com/2025/10/21/the-shift-to-cgroups-v2-in-kubernetes-what-you-need-to-know/",
+      "title": "The Shift to cgroups v2 in Kubernetes: What You Need to Know",
+      "description": "As v1.35 will announce the cgroup v1 deprecation, kubelet will fail on cgroup v1 with default configuration. FailCgroupV1 will be set to true by default. See more in coming blog https://github.com/kubernetes/website/pull/52814 . Blow is what I wrote after cgroup v1 was announced to enter maintenance mode. As I linked a lot and can not finish is pretty complete, I stopped update https://github.com/kubernetes/website/pull/47342 . Just publish it here for users who want to know more about why we sh",
+      "date": "2026-03-03",
+      "topics": [
+        "kubernetes"
+      ],
+      "description_html": " <blockquote> <p>As v1.35 will announce the cgroup v1 deprecation, kubelet will fail on cgroup v1 with default configuration. <code>FailCgroupV1</code> will be set to true by default. See more in coming blog <a href=\"https://github.com/kubernetes/website/pull/52814\">https://github.com/kubernetes/website/pull/52814</a>. Blow is what I wrote after cgroup v1 was announced to enter maintenance mode. As I linked a lot and can not finish is pretty complete, I stopped update <a href=\"https://github.com/kubernetes/website/pull/47342\">https://github.com/kubernetes/website/pull/47342</a>. Just publish it here for users who want to know more about why we shou…</p></blockquote>"
+    },
+    {
+      "link": "https://pacoxu.wordpress.com/2025/11/26/kubernetes-introduces-native-gang-scheduling-support-to-better-serve-ai-ml-workloads/",
+      "title": "Kubernetes Introduces Native Gang Scheduling Support to Better Serve AI/ML Workloads",
+      "description": "中文 https://mp.weixin.qq.com/s/EO0yfdVQMNgKI7nqkJ18Yw Kubernetes 支持原生 Gang Scheduling ： 适应 AI/ML 工作负载 Introduction Scheduling large workloads in Kubernetes has always been challenging. When you need to run distributed training jobs, batch processing tasks, or other multi-pod applications, the traditional pod-by-pod scheduling approach can lead to resource wastage, deadlocks, and inefficiencies. Today, we’re excited to share insights about the Workload Aware Scheduling initiative that’s transformi",
+      "date": "2026-03-03",
+      "topics": [
+        "kubernetes",
+        "containers"
+      ],
+      "description_html": " <h6>中文 <a href=\"https://mp.weixin.qq.com/s/EO0yfdVQMNgKI7nqkJ18Yw\">https://mp.weixin.qq.com/s/EO0yfdVQMNgKI7nqkJ18Yw</a> Kubernetes 支持原生 Gang Scheduling ： 适应 AI/ML 工作负载<br><a href=\"https://github.com/pacoxu/AI-Infra/blob/main/docs/blog/2025-11-25/gang-scheduling.md#gang-scheduling-comes-to-kubernetes-a-game-changer-for-aiml-workloads\"></a></h6> <h2>Introduction<a href=\"https://github.com/pacoxu/AI-Infra/blob/main/docs/blog/2025-11-25/gang-scheduling.md#introduction\"></a></h2> <p>Scheduling large workloads in Kubernetes has always been challenging. When you need to run distributed training jobs, batch processing tasks, or other multi-pod applications, the traditional pod-by-pod scheduling approach can lead to resource wastage, deadlocks, and inefficiencies. Today, we’re excited to share insights about the <strong>Workload Aware Scheduling</strong> initiative that’s transformi…</p>"
+    }
+  ]
+}

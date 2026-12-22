@@ -1,0 +1,37 @@
+{
+  "url": "https://datosh.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://datosh.github.io/post/nixos_vex/",
+      "title": "The unreasonable effectiveness of VEX in NixOS",
+      "description": "Triggered by the flood of LLM-assisted vulnerability reports this year, we have heard a lot about the struggles that maintainers of popular (open-source) projects face to cope with them. Most projects have slowed down feature development to focus on vulnerability triage; others are still looking for ways to combat the flood itself. While we tend to hear many reports from maintainers, we have heard less about the people on the other side of the process: SysAdmins, SREs and AppSec teams are equall",
+      "date": "2026-10-11",
+      "topics": [
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p>Triggered by the flood of LLM-assisted vulnerability reports this year, we have heard a lot about the struggles that maintainers of popular (open-source) projects face to cope with them. Most projects have slowed down feature development to focus on vulnerability triage; others are still looking for ways to combat the flood itself.</p> <p>While we tend to hear many reports from maintainers, we have heard less about the people on the other side of the process: SysAdmins, SREs and AppSec teams are equall…</p>"
+    },
+    {
+      "link": "https://datosh.github.io/post/kubernetes_coredns_insecure/",
+      "title": "Kubernetes' Default CoreDNS Configuration is *insecure*",
+      "description": "CoreDNS is the DNS server that powers most (all?) Kubernetes distributions, ever since it was made the default in v1.13 in December 2018. Chances are, you’ve never heard of or used its predecessor: kube-dns . Lucky for us, CoreDNS still has a config option to remind us. pods insecure is the default configuration option for most (again - all?) Kubernetes distributions, and was introduced as an option to provide “backward compatibility with kube-dns” . The simple fact that the option’s value is in",
+      "date": "2026-05-18",
+      "topics": [
+        "kubernetes",
+        "dns"
+      ],
+      "description_html": "<p><a href=\"https://github.com/coredns/coredns\">CoreDNS</a> is the DNS server that powers most (all?) Kubernetes distributions, ever since it was made the default in <a href=\"https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.13.md#sig-network\">v1.13</a> in December 2018.</p> <p>Chances are, you’ve never heard of or used its predecessor: <a href=\"https://github.com/kubernetes/dns\">kube-dns</a>. Lucky for us, CoreDNS still has a config option to remind us. <code>pods insecure</code> is the <a href=\"https://github.com/kubernetes/kubernetes/blob/release-1.35/cmd/kubeadm/app/phases/addons/dns/manifests.go#L178\">default configuration option</a> for most (again - all?) Kubernetes distributions, and was introduced as an option to provide <a href=\"https://coredns.io/plugins/kubernetes/\">“backward compatibility with kube-dns”</a>. The simple fact that the option’s value is <strong>inse…</strong></p>"
+    },
+    {
+      "link": "https://datosh.github.io/post/github_action_scanner/",
+      "title": "Comparison of GitHub Action Scanners",
+      "description": "GitHub Actions are a powerful way to automate your software development workflows, and manage them right in your repository. Even though they are becoming ever more popular, there is little movement to invest in tooling to make them more secure… at least until recently. In the last few weeks I have seen posts about zizmor and poutine . After a bit of digging I was also able to find octoscan , as well as a research project from Snyk called github-actions-scanner . All of them are static code anal",
+      "date": "2025-05-17",
+      "topics": [
+        "github-actions",
+        "github"
+      ],
+      "description_html": "<p><a href=\"https://docs.github.com/en/actions\">GitHub Actions</a> are a powerful way to automate your software development workflows, and manage them right in your repository. Even though they are becoming ever more popular, there is little movement to invest in tooling to make them more secure… at least until recently. In the last few weeks I have seen posts about <a href=\"https://github.com/zizmorcore/zizmor\">zizmor</a> and <a href=\"https://github.com/boostsecurityio/poutine\">poutine</a>. After a bit of digging I was also able to find <a href=\"https://github.com/synacktiv/octoscan\">octoscan</a>, as well as a research project from Snyk called <a href=\"https://github.com/snyk-labs/github-actions-scanner\">github-actions-scanner</a>.</p> <p>All of them are static code analysi…</p>"
+    }
+  ]
+}

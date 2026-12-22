@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.dbrgn.ch/feed.atom",
+  "posts": [
+    {
+      "link": "https://blog.dbrgn.ch/2026/1/2/install-brother-mfc9330-driver-on-fedora43/",
+      "title": "Installing Brother MFC9330CDW Driver on Fedora 43",
+      "description": "Brother fortunately provides Linux printer drivers for their printers, but – at least for older models – these are only available for 32bit systems and in an outdated packaging format with broken RPMs. You can still get the driver installed on a modern Fedora 43 though. The guide might work for other models as well, but I have only tested with this one. Download RPMs From the Brother website , download RPMs: LPR printer driver (rpm package) CUPSwrapper printer driver (rpm package) Scanner driver",
+      "date": "2026-01-01",
+      "topics": [
+        "printers",
+        "fedora"
+      ],
+      "description_html": "<p>Brother fortunately provides Linux printer drivers for their printers, but – at least for older models – these are only available for 32bit systems and in an outdated packaging format with broken RPMs. You can still get the driver installed on a modern Fedora 43 though.</p> <p>The guide might work for other models as well, but I have only tested with this one.</p> <h2>Download RPMs</h2> <p>From <a href=\"https://support.brother.com/g/b/downloadtop.aspx?c=us&amp;lang=en&amp;prod=mfc9330cdw_us_eu_as\">the Brother website</a>, download RPMs:</p> <ul> <li>LPR printer driver (rpm package)</li> <li>CUPSwrapper printer driver (rpm package)</li> <li>Scanner driver…</li></ul>"
+    },
+    {
+      "link": "https://blog.dbrgn.ch/2024/6/30/fdroid-sign-with-hsm/",
+      "title": "Signing F-Droid Repository with (Yubi)HSM",
+      "description": "At Threema (my employer), we publish a custom F-Droid repository . Every time a new app is published to such a repository, metadata needs to be updated and cryptographically signed. Normally this is done using a signing keypair stored in regular files on the file system. For improved security, we instead store the signing key securely on a HSM (Hardware Security Module). We picked the YubiHSM 2 . I've been asked on multiple occasions how we set up this HSM based repo signing. When we first got o",
+      "date": "2024-06-29",
+      "topics": [
+        "security-keys"
+      ],
+      "description_html": "<p>At Threema (my employer), we <a href=\"https://threema.ch/en/blog/posts/threema-libre\">publish</a> a <a href=\"https://f-droid.org/docs/Setup_an_F-Droid_App_Repo/\">custom F-Droid repository</a>. Every time a new app is published to such a repository, metadata needs to be updated and cryptographically signed. Normally this is done using a signing keypair stored in regular files on the file system. For improved security, we instead store the signing key securely on a <a href=\"https://en.wikipedia.org/wiki/Hardware_security_module\">HSM</a> (Hardware Security Module). We picked the <a href=\"https://www.yubico.com/ch/product/yubihsm-2/\">YubiHSM 2</a>.</p> <p>I've been asked on multiple occasions how we set up this HSM based repo signing. When we first got our…</p>"
+    },
+    {
+      "link": "https://blog.dbrgn.ch/2023/1/14/threema/",
+      "title": "Some thoughts on the ETH's Threema Analysis",
+      "description": "Let's start with a disclaimer: I work at Threema. I'm a software engineer there, working on various systems. I'm not a founder or part of the management, but joined the company a few years ago. In this blog, I'm only speaking for myself, not for my employer. I'm obviously not impartial, but this blog post contains purely my own views, it was not commissioned, written or altered by my employer. Contents Intro Where's Threema Coming From? Protocol Choices Expectations Towards Messengers The Findin",
+      "date": "2023-01-13",
+      "topics": [
+        "protocols"
+      ],
+      "description_html": "<p><em>Let's start with a disclaimer: I work at Threema. I'm a software engineer there, working on various systems. I'm not a founder or part of the management, but joined the company a few years ago. In this blog, I'm only speaking for myself, not for my employer. I'm obviously not impartial, but this blog post contains purely my own views, it was not commissioned, written or altered by my employer.</em></p> <h2>Contents</h2> <ul> <li><a href=\"https://blog.dbrgn.ch/2023/1/14/threema/#intro\">Intro</a></li> <li><a href=\"https://blog.dbrgn.ch/2023/1/14/threema/#history\">Where's Threema Coming From?</a></li> <li><a href=\"https://blog.dbrgn.ch/2023/1/14/threema/#choices\">Protocol Choices</a></li> <li><a href=\"https://blog.dbrgn.ch/2023/1/14/threema/#expectations\">Expectations Towards Messengers</a></li> <li><a href=\"https://blog.dbrgn.ch/2023/1/14/threema/#findings\">The Findin…</a></li></ul>"
+    }
+  ]
+}

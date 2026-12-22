@@ -1,0 +1,37 @@
+{
+  "url": "https://rastamouse.me/rss/",
+  "posts": [
+    {
+      "link": "https://rastamouse.me/detection-engineering-wsb/",
+      "title": "Detection Engineering with the Windows Sandbox",
+      "description": "The Windows Sandbox is a temporary desktop environment that lets you run untrusted apps and open sketchy files in isolation from your main computer. Installation is very straight-forward with just a single command: Enable-WindowsOptionalFeature -FeatureName \"Containers-DisposableClientVM\" -All -Online Run the sandbox for the first time by finding Windows Sandbox in the start menu. default sandbox The default sandbox you get is barebones but you can configure the environment using .wsb files, whi",
+      "date": "2026-12-15",
+      "topics": [
+        "sandboxing"
+      ],
+      "description_html": "<p>The <a href=\"https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/\">Windows Sandbox</a> is a temporary desktop environment that lets you run untrusted apps and open sketchy files in isolation from your main computer.</p><p>Installation is very straight-forward with just a single command:</p><pre><code>Enable-WindowsOptionalFeature -FeatureName \"Containers-DisposableClientVM\" -All -Online</code></pre><p>Run the sandbox for the first time by finding <strong>Windows Sandbox</strong> in the start menu.</p><img src=\"https://storage.ghost.io/c/36/91/36918caa-651a-469a-9d4d-1ba06e2217bf/content/images/2026/12/image.png\" alt=\"\">default sandbox<p>The default sandbox you get is barebones but you can configure the environment using <code>.wsb</code> files, which ar…</p>"
+    },
+    {
+      "link": "https://rastamouse.me/coff-mixing/",
+      "title": "COFF Mixing - Hiding in Plain Sight",
+      "description": "Capabilities written to PICO conventions can be output as PIC, PICOs, or COFFs. These formats typically require some sort of 'runner' to inject them into memory - whether that's a shellcode runner, PICO runner, or COFF/BOF runner. There are several challenges with memory-injected content, including: RW/RX memory allocation/flux. Unbacked RX memory or janky module stomping. Call stack analysis of WinAPI calls. The Simple Loader takes a COFF, turns it into a PICO, and pairs it with a loader. The f",
+      "date": "2026-07-28",
+      "topics": [
+        "computer-memory"
+      ],
+      "description_html": "<p>Capabilities written to PICO conventions can be output as PIC, PICOs, or COFFs. These formats typically require some sort of 'runner' to inject them into memory - whether that's a shellcode runner, PICO runner, or COFF/BOF runner. There are several challenges with memory-injected content, including:</p><ul><li>RW/RX memory allocation/flux.</li><li>Unbacked RX memory or janky module stomping.</li><li>Call stack analysis of WinAPI calls.</li></ul><p>The <a href=\"https://tradecraftgarden.org/simpleobj.html\">Simple Loader</a> takes a COFF, turns it into a PICO, and pairs it with a loader. The follo…</p>"
+    },
+    {
+      "link": "https://rastamouse.me/crystal-palace-user-intrinsics/",
+      "title": "Crystal Palace User Intrinsics",
+      "description": "Intrinsics are functions used in code that are later replaced - typically with compiler-generated instructions. Examples of intrinsics include __movsb , which generates a rep movsb instruction; and __stosb , which generates a rep stosb instruction. Crystal Palace provides a handful of built-in intrinsics, such as __resolve_hook , __tag_x , and __ror13_x ; but recently introduced a new feature called user-defined intrinsics. Users can now declare a function and call it anywhere they like. void __",
+      "date": "2026-07-17",
+      "topics": [
+        "programming-languages",
+        "compilers",
+        "functions"
+      ],
+      "description_html": "<p>Intrinsics are functions used in code that are later replaced - typically with compiler-generated instructions. Examples of intrinsics include <code>__movsb</code>, which generates a <code>rep movsb</code> instruction; and <code>__stosb</code>, which generates a <code>rep stosb</code> instruction.</p><p>Crystal Palace provides a handful of built-in intrinsics, such as <code>__resolve_hook</code>, <code>__tag_x</code>, and <code>__ror13_x</code>; but recently <a href=\"https://aff-wg.org/2026/07/16/lsh-delish/\">introduced</a> a new feature called user-defined intrinsics.</p><p>Users can now declare a function and call it anywhere they like.</p><pre><code>void __my_intri…</code></pre>"
+    }
+  ]
+}

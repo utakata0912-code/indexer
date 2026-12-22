@@ -1,0 +1,35 @@
+{
+  "url": "https://mnot.net/blog/index.atom",
+  "posts": [
+    {
+      "link": "https://mnot.net/blog/2026/linting_the_web",
+      "title": "Informing HTTP Extension Design with Data",
+      "description": "A while back, I refactored REDbot to separate out a HTTP message linting library. httplint checks about 325 aspects of HTTP messages, covering the syntax and semantics of almost 200 HTTP header fields. Then, I got curious: what happens when you point it at Common Crawl ? Its availability on AWS brings the opportunity to do a large-scale survey of how HTTP is used and abused. With the help of Claude Code, the result is cc-lint . Pointed at over 120 million responses from nearly 50,000 sites, the",
+      "date": "2026-08-07",
+      "topics": [
+        "http",
+        "web-crawlers"
+      ]
+    },
+    {
+      "link": "https://mnot.net/blog/2026/well_known_uris",
+      "title": "So You Want To Define a Well-Known URI",
+      "description": "As one of the authors of the Well-Known URI specification and current Designated Expert for the registry , I field a lot of questions about how they should be used, and end up coaching a lot of folks on how to best use them. Below, I’ve summarised how I think about them. Note that these aren’t all requirements for registration – just what I consider good practice. What Well-Known Locations are Good For Well-known locations work best when the client – whether it’s a browser, bot, or other softwar",
+      "date": "2026-06-19",
+      "topics": [
+        "geolocation",
+        "urls"
+      ]
+    },
+    {
+      "link": "https://mnot.net/blog/2026/feed-survey",
+      "title": "Web Feeds in 2026: A Survey",
+      "description": "A couple of weeks ago, I made a straw-man proposal for a new Web feed autodiscovery mechanism. I got some encouragement and some pushback (usual for this sort of thing). One of the issues raised was regarding internationalisation – a few people said that I should support multiple languages in the format, rather than relying on HTTP content negotiation. I felt my approach was adequate, given the specifics of the use case. However, it bugged me: I didn’t have data to back me up – AFAICT there’s no",
+      "date": "2026-05-10",
+      "topics": [
+        "rss",
+        "localization"
+      ]
+    }
+  ]
+}

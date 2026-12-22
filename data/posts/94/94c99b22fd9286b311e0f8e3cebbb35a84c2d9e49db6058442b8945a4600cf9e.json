@@ -1,0 +1,32 @@
+{
+  "url": "https://secret.club/feed.xml",
+  "posts": [
+    {
+      "link": "https://secret.club/2026/05/21/striga.html",
+      "title": "Striga: Lifting x86 to LLVM IR with Python",
+      "description": "Background While discussing with eversinc33 about lifting BinaryShield to LLVM IR I decided it would be useful to write a basic lifter in Python that can lift x86_64 instructions to LLVM IR. He has since released his blog post: Writing a Naive LLVM-based Devirtualizer, which I highly recommend you check out! This post assumes familiarity with the basics of LLVM IR. You can find some references at the end of this post. Over the years I noticed that a lot of people get stuck exploring lifters, bec",
+      "date": "2026-05-21",
+      "topics": [
+        "python"
+      ]
+    },
+    {
+      "link": "https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html",
+      "title": "Hypervisors for Memory Introspection and Reverse Engineering",
+      "description": "Introduction In this article, we explore the design and implementation of Rust-based hypervisors for memory introspection and reverse engineering on Windows. We cover two projects - illusion-rs , a UEFI-based hypervisor, and matrix-rs , a Windows kernel driver-based hypervisor. Both leverage Extended Page Tables (EPT) to implement stealthy control flow redirection without modifying guest memory. We begin by identifying how to reliably detect when the System Service Descriptor Table (SSDT) is ful",
+      "date": "2025-06-02",
+      "topics": [
+        "reverse-engineering"
+      ]
+    },
+    {
+      "link": "https://secret.club/2024/10/21/unnecessarily-exhaustice-rca.html",
+      "title": "‘Reflections on Trusting Trust’, but completely by accident this time",
+      "description": "Compilers are complicated. You just won’t believe how vastly, hugely, mind-bogglingly complicated they are. I mean, you may think C build systems are painful, but they’re just peanuts to compilers. - Douglas Adams, probably This blog post assumes you have some knowledge of LLVM internals - I’ll try to fill in some of the lesser-known gaps but there are likely some other, better resources out there for learning about that. I have only one other post on this blog at the time of writing. It describ",
+      "date": "2024-10-21",
+      "topics": [
+        "compilers"
+      ]
+    }
+  ]
+}

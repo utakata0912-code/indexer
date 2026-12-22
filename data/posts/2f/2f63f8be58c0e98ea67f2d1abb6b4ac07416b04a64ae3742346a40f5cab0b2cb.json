@@ -1,0 +1,37 @@
+{
+  "url": "https://ahoneybun.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://ahoneybun.net/posts/mobile-linux-2025/",
+      "title": "A 2025 review of Mobile Linux with postmarketOS v25.12",
+      "description": "Note This was tested on a OnePlus 6T using Phosh as the desktop/shell. I purchased this phone from Swappa just for running Mobile Linux. Donations I'd like to start this post off by saying I HIGHLY recommend donating to postmarketOS if you want devices to have a second life once Android support is dropped or if you want them to be Linux first (not Android) first! postmarketOS Donation page Hardware This is an updated table based on my testing with v25.12: Core Feature Status Wi-Fi/Bluetooth Work",
+      "date": "2025-12-31",
+      "topics": [
+        "android"
+      ],
+      "description_html": "<blockquote> <p><strong>Note</strong></p> <p>This was tested on a OnePlus 6T using Phosh as the desktop/shell. I purchased this phone from <a href=\"https://swappa.com\">Swappa</a> just for running Mobile Linux.</p> </blockquote><h2>Donations<a href=\"https://ahoneybun.net/posts/mobile-linux-2025/#donations\"></a> </h2> <p>I'd like to start this post off by saying I HIGHLY recommend donating to postmarketOS if you want devices to have a second life once Android support is dropped or if you want them to be Linux first (not Android) first!</p> <ul> <li><a href=\"https://opencollective.com/postmarketos/contribute\">postmarketOS Donation page</a></li> </ul> <h2>Hardware<a href=\"https://ahoneybun.net/posts/mobile-linux-2025/#hardware\"></a> </h2> <p>This is an updated table based on my testing with v25.12:</p> <table><thead><tr><th>Core Feature</th><th>Status</th></tr></thead><tbody> <tr><td>Wi-Fi/Bluetooth</td><td>Works</td></tr> <tr><td>…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://ahoneybun.net/posts/forgejo-runners/",
+      "title": "Welcome to Forgejo and it's Runners",
+      "description": "CI (Continuous Integration system) I have been using some form of a CI either in GitHub or recently GitLab with it's CI but not with Forgejo/Gitea (they both use the same runner process since Forgejo is a hard fork of Gitea) so I thought it was time to change that! My Forgejo instance NixOS Service Getting it going on a NixOS install is pretty easy (without using a secret management tool like agenix): 1 { config , pkgs , lib , ... } : 2 3 let 4 cfg = config . services . forgejo ; 5 srv = cfg . s",
+      "date": "2025-12-19",
+      "topics": [
+        "forgejo",
+        "ci-cd",
+        "nix"
+      ],
+      "description_html": "<h1>CI (Continuous Integration system)<a href=\"https://ahoneybun.net/posts/forgejo-runners/#ci-continuous-integration-system\"></a> </h1> <p>I have been using some form of a CI either in GitHub or recently GitLab with it's CI but not with Forgejo/Gitea (they both use the same runner process since Forgejo is a hard fork of Gitea) so I thought it was time to change that!</p> <p><a href=\"https://git.ahoneybun.net/ahoneybun/\">My Forgejo instance</a></p> <h1>NixOS Service<a href=\"https://ahoneybun.net/posts/forgejo-runners/#nixos-service\"></a> </h1> <p>Getting it going on a NixOS install is pretty easy (without using a secret management tool like agenix):</p> <pre><code><table><tbody><tr><td>1</td><td>{ config, pkgs, lib, ... }:\n</td></tr><tr><td>2</td><td>\n</td></tr><tr><td>3</td><td>let\n</td></tr><tr><td>4</td><td>  cfg = config.services.forgejo;\n</td></tr><tr><td>5</td><td>  srv = cfg.settings.serve…</td></tr></tbody></table></code></pre>"
+    },
+    {
+      "link": "https://ahoneybun.net/posts/hydra-ci-images/",
+      "title": "Using Hydra to build custom images",
+      "description": "Building custom images You can build images with either the legacy (non-flake) and flake method, there are a few great resources such as nix.dev and NixOS Wiki . For example if we wanted a minimal (CLI only) ISO for x86_64 with helix and git we can do that here: 1 { 2 description = \" Minimal NixOS installation media \" ; 3 inputs . nixpkgs . url = \" github:NixOS/nixpkgs/nixos-25.05 \" ; 4 outputs = { self , nixpkgs } : { 5 nixosConfigurations = { 6 exampleIso = nixpkgs . lib . nixosSystem { 7 syst",
+      "date": "2025-07-31",
+      "topics": [
+        "nix"
+      ],
+      "description_html": "<h1>Building custom images<a href=\"https://ahoneybun.net/posts/hydra-ci-images/#building-custom-images\"></a> </h1> <p>You can build images with either the legacy (non-flake) and flake method, there are a few great resources such as <a href=\"https://nix.dev/tutorials/nixos/building-bootable-iso-image\">nix.dev</a> and <a href=\"https://nixos.wiki/wiki/Creating_a_NixOS_live_CD\">NixOS Wiki</a>. For example if we wanted a minimal (CLI only) ISO for x86_64 with helix and git we can do that here:</p> <pre><code><table><tbody><tr><td>1</td><td>{\n</td></tr><tr><td>2</td><td>  description = \"Minimal NixOS installation media\";\n</td></tr><tr><td>3</td><td>  inputs.nixpkgs.url = \"github:NixOS/nixpkgs/nixos-25.05\";\n</td></tr><tr><td>4</td><td>  outputs = { self, nixpkgs }: {\n</td></tr><tr><td>5</td><td>    nixosConfigurations = {\n</td></tr><tr><td>6</td><td>      exampleIso = nixpkgs.lib.nixosSystem {\n</td></tr><tr><td>7</td><td>        system = \"x86_64-linux…</td></tr></tbody></table></code></pre>"
+    }
+  ]
+}

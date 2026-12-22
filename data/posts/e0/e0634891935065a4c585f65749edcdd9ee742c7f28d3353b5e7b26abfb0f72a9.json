@@ -1,0 +1,39 @@
+{
+  "url": "https://juripakaste.fi/atom.xml",
+  "posts": [
+    {
+      "link": "https://juripakaste.fi/parse3339-swar/",
+      "title": "Parse3339: Faster parsing with fixed locations and number packing",
+      "description": "I maintain a Swift library for parsing (a subset of) RFC 3339 time stamps, Parse3339 . It's always been pretty fast, thanks to restricting the supported formats and using straightforward Swift that operates on UTF-8 bytes. I've known it has left some performance on the table compared to parsers that use SIMD tricks, but I've opted to keep it simple. Then I saw A Very Fast IPv4 Parser, in Swift . In it, the author describes an IPv4 address parser that achieves very respectable performance using t",
+      "date": "2026-10-27",
+      "topics": [
+        "parsing",
+        "swift",
+        "performance"
+      ],
+      "description_html": "<p>I maintain a Swift library for parsing (a subset of) RFC 3339 time stamps, <a href=\"https://github.com/juri/Parse3339\">Parse3339</a>. It's always been pretty fast, thanks to restricting the supported formats and using straightforward Swift that operates on UTF-8 bytes. I've known it has left some performance on the table compared to parsers that use SIMD tricks, but I've opted to keep it simple.</p> <p>Then I saw <a href=\"https://blog.mahdibm.com/posts/a-very-fast-ipv4-parser-in-swift/\">A Very Fast IPv4 Parser, in Swift</a>. In it, the author describes an IPv4 address parser that achieves very respectable performance using two…</p>"
+    },
+    {
+      "link": "https://juripakaste.fi/swift-do-typed/",
+      "title": "TIL: Typed do in Swift",
+      "description": "TL;DR: Swift has do throws(MyError) . It's helpful. This is one of those \"I can't believe I had missed that\" things. I've been pretty enthusiastic about adopting typed throws in Swift. If you need to process certain kinds of errors, it just makes sense to me. However, it was always a bit painful. You have this: do { // throwing code here } catch { // error is precisely typed here, assuming // the block above throws just one type } … and all is fine and good, except that the \"throwing code\" doesn",
+      "date": "2026-08-15",
+      "topics": [
+        "swift",
+        "error-handling",
+        "swiftui"
+      ],
+      "description_html": "<p>TL;DR: Swift has <code>do throws(MyError)</code>. It's helpful.</p> <p>This is one of those \"I can't believe I had missed that\" things.</p> <p>I've been pretty enthusiastic about adopting typed throws in Swift. If you need to process certain kinds of errors, it just makes sense to me. However, it was always a bit painful. You have this:</p> <pre><code>do {\n    // throwing code here\n} catch {\n    // error is precisely typed here, assuming\n    // the block above throws just one type\n}</code></pre> <p>… and all is fine and good, except that the \"throwing code\" doesn'…</p>"
+    },
+    {
+      "link": "https://juripakaste.fi/sql-update-multiple-rows/",
+      "title": "Updating multiple rows with SQL and avoiding collisions",
+      "description": "I ran into an interesting problem with SQL the other day: how do you update multiple rows while maintaining an uniqueness constraint? I have a table where each row describes an item in an ordered list. Each row has a position value. They are integers, not necessarily contiguous but each unique. A larger position means the row is further down the list. For reordering the rows, I sometimes need to make space between two positions. How do you do that? Well, the obvious answer is a simple update sta",
+      "date": "2025-04-30",
+      "topics": [
+        "data-duplication"
+      ],
+      "description_html": "<p>I ran into an interesting problem with SQL the other day: how do you update multiple rows while maintaining an uniqueness constraint?</p> <p>I have a table where each row describes an item in an ordered list. Each row has a <code>position</code> value. They are integers, not necessarily contiguous but each unique. A larger <code>position</code> means the row is further down the list. For reordering the rows, I sometimes need to make space between two positions.</p> <p>How do you do that? Well, the obvious answer is a simple update sta…</p>"
+    }
+  ]
+}

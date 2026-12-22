@@ -1,0 +1,33 @@
+{
+  "url": "https://bostick.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://bostick.github.io/blog/2026/09/fused-multiply-add/",
+      "title": "Fused multiply-add instructions can be counter-intuitive",
+      "description": "Example: 0.1 * 10.0 - 1.0 Normally, there are 2 operations done here and there are 2 roundings that occur. FMA instructions do multiply and add operations with a single rounding operation and results can be counter-intuitive. We know: mathematically, the result is exactly 0.0 in floating-point, 0.1 cannot be represented exactly (it is 0.10000000149011612) Done normally as 2 operations: First, 0.10000000149011612 * 10.0 is 1.0000000149011612 and is rounded to 1.0 ( 1.0 is the closest float that c",
+      "date": "2026-09-23",
+      "topics": [
+        "floating-point",
+        "arithmetic"
+      ]
+    },
+    {
+      "link": "https://bostick.github.io/blog/2026/02/what-happened/",
+      "title": "What happened on January 1, 1981 at 1:01:02?",
+      "description": "Today I noticed that files extracted from an APK file all have a modification date time of January 1, 1981 1:01. Actually, including seconds, it is January 1, 1981 1:01:02. brenton@Brentons-Pieces-M3-MacBook-Pro spacehockey % ls -alT app/build/outputs/apk/release/app-release/ total 2944 drwx------@ 14 brenton staff 448 Feb 23 16:20:36 2026 . drwxr-xr-x@ 7 brenton staff 224 Feb 23 16:19:43 2026 .. -rw-r--r--@ 1 brenton staff 6148 Feb 23 16:20:36 2026 .DS_Store -rw-rw-r-- 1 brenton staff 10572 Jan",
+      "date": "2026-02-23",
+      "topics": []
+    },
+    {
+      "link": "https://bostick.github.io/blog/2025/09/what-have-i/",
+      "title": "What have I been working on?",
+      "description": "Precisely one year ago, I started working in earnest on an idea that I have been thinking about for a long time. Elevator pitch Imagine that you are sitting at a table with friends, like in a dining room or at a bar. You lay your mobile devices side-by-side and start playing a game. Something like Air Hockey or Breakout being played across the screens of your devices. This is Space Hockey, and it’s what I’ve been working on. My vision Inspired by the multiplayer games of my youth, I want to crea",
+      "date": "2025-09-30",
+      "topics": [
+        "gaming",
+        "retro-gaming",
+        "indie-games"
+      ]
+    }
+  ]
+}

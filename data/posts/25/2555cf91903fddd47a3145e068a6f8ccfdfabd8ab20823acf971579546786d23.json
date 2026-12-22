@@ -1,0 +1,28 @@
+{
+  "url": "https://hnyu.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://hnyu.org/blog/2026/08/10/three-tools-for-terminal-slurm-and-vasp.html",
+      "title": "从终端图像到 Slurm 和 VASP：我们最近做的三个工具",
+      "description": "本文由 AI 生成。 最近我们把几个原本只服务于自己工作流的小工具，整理成了可以交给新用户使用的版本：一个终端图像与结构预览工具链 icat / ovicat ，一个 Slurm 集群 TUI turm ，以及一个 VASP 输入文件 LSP vasp-lsp 。 它们解决的是三种不同的摩擦：在 SSH 终端里看图、在集群上管理作业、在编辑 INCAR 时尽早发现错误。共同点是，它们都不是为了“再做一个大而全的平台”，而是把已经存在的工具接到日常科研工作最顺手的位置上。 本文会重点说明：上游工具是什么，我们的版本到底改了什么，新用户需要准备什么，以及哪些场景下不应该使用它们。 先看结论 工具 解决的问题 我们的版本与上游/相似工具的区别 icat / ovicat 在终端内看图片、结构和轨迹 icat 直接发送 Kitty graphics protocol； ovicat 把结构文件交给 OVITO 渲染后再交给 icat ，形成一条命令的预览链 turm 查看、筛选、取消 Slurm 作业 基于 karimknaebel/turm 的个人 fork，加入进入作业目录、节点监控、复制",
+      "date": "2026-08-09",
+      "topics": []
+    },
+    {
+      "link": "https://hnyu.org/blog/2026/08/03/esp32-gymtime.html",
+      "title": "Big Brother Is Watching You",
+      "description": "最开始，我只是想复刻 Hacker News 上的 ESP32-AI 项目 ，原型很快就 跑了起来 。 后来我搬到客厅和大屋，小屋空了下来。把小屋的床立起来，在下面垫几块哑铃片，正好可以当作柜子使用；空间变大以后，又把哑铃和杠铃搬了进去，变成了一个很适合训练的健身房。既然为这部分空间付了房租，我希望它真的被使用起来，于是我想把原来的 ESP32-S3 再改造成一个房间存在计时器可供查看。 让 Codex 写的无聊技术细节，总之就是做成了 :) 硬件很简单：一个 0.96 英寸、128×64 的 SSD1306 I²C OLED，以及一个 HLK-LD2410C 24 GHz 人体存在传感器。传感器的数字 OUT 作为第一版的主要输入，OLED 显示当前状态和累计时间；UART 则保留给传感器调试和校准使用。 软件上，设备不是看到一次高电平就立刻开始计时，而是用一个非阻塞状态机处理抖动：连续检测到人在场约 5 秒才开始一次会话，连续离开 90 秒才结束会话。短暂离开只会暂停累计，不会把同一次训练拆成很多段。当前会话、上次完整会话、当天和本周的在场时间，都按真实的在场时长累计，而不是简单计",
+      "date": "2026-08-02",
+      "topics": []
+    },
+    {
+      "link": "https://hnyu.org/blog/2025/04/05/on-insomnia.html",
+      "title": "There is no such thing as sleep",
+      "description": "“Ninety percent of success in life is just showing up.” ― Woody Allen For a long time I was troubled by insomnia. I always tried to find a state called sleep. If not, I probably go check my phone or something, put myself in another state. Last night was basically the same except I remind my good old childhood days, which I may not fell asleep but who cares, you are not allowed to wake, just be there. And guess what, I slept just well, woke up at 6am. I think that’s the answer, maybe I just go to",
+      "date": "2025-04-04",
+      "topics": [
+        "sleep"
+      ]
+    }
+  ]
+}

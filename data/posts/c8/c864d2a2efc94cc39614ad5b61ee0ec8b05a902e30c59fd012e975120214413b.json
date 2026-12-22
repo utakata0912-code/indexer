@@ -1,0 +1,34 @@
+{
+  "url": "https://elatov.github.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://elatov.github.io/2026/12/autonomous-sre-email-triage-with-langgraph/",
+      "title": "Autonomous SRE & Email Triage with LangGraph",
+      "description": "In two previous posts, I built an automated Gmail triage and human-in-the-loop learning pipeline using n8n and later re-implemented it natively in Dify . Both worked, but running a full visual workflow platform for a homelab SRE use case came with real friction: heavy multi-pod stacks, opaque JSON/YAML DSL exports, and limited control over when to skip the LLM versus when to run multi-step diagnostics. To solve that, I replaced the orchestration layer with a lightweight, code-first LangGraph ser",
+      "date": "2026-12-10",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p>In two previous posts, I built an automated Gmail triage and human-in-the-loop learning pipeline using <a href=\"https://elatov.github.io/2026/11/managing-email-with-n8n-workflows/\"><strong>n8n</strong></a> and later re-implemented it natively in <a href=\"https://elatov.github.io/2026/12/ai-workflow-with-dify-and-mcp/\"><strong>Dify</strong></a>. Both worked, but running a full visual workflow platform for a homelab SRE use case came with real friction: heavy multi-pod stacks, opaque JSON/YAML DSL exports, and limited control over when to skip the LLM versus when to run multi-step diagnostics.</p> <p>To solve that, I replaced the orchestration layer with a lightweight, code-first <strong>LangGraph</strong> serv…</p>"
+    },
+    {
+      "link": "https://elatov.github.io/2026/12/ai-workflow-with-dify-and-mcp/",
+      "title": "AI friendly workflows with Dify, Ollama, Qdrant, and MCP on Kubernetes",
+      "description": "In a previous post , I built an automated Gmail triage and human-in-the-loop learning pipeline using n8n , Ollama , Qdrant , and Open WebUI . That setup worked well for deterministic orchestration, but I wanted to evaluate Dify as a unified alternative—one where the workflow engine, multi-step AI agents, MCP tool integration, and human-in-the-loop chat UI ( Dify Explore ) all live under a single platform. Everything below is deployed 100% declaratively via ArgoCD + Kustomize + Helm on a home Kub",
+      "date": "2026-12-06",
+      "topics": [],
+      "description_html": "<p>In a <a href=\"https://elatov.github.io/2026/11/managing-email-with-n8n-workflows/\">previous post</a>, I built an automated Gmail triage and human-in-the-loop learning pipeline using <strong>n8n</strong>, <strong>Ollama</strong>, <strong>Qdrant</strong>, and <strong>Open WebUI</strong>. That setup worked well for deterministic orchestration, but I wanted to evaluate <a href=\"https://dify.ai/\"><strong>Dify</strong></a> as a unified alternative—one where the workflow engine, multi-step AI agents, MCP tool integration, and human-in-the-loop chat UI (<strong>Dify Explore</strong>) all live under a single platform.</p> <p>Everything below is deployed <strong>100% declaratively via ArgoCD + Kustomize + Helm</strong> on a home Kubernetes…</p>"
+    },
+    {
+      "link": "https://elatov.github.io/2026/11/managing-email-with-n8n-workflows/",
+      "title": "Managing Emails with n8n, Ollama, Open WebUI, and Qdrant",
+      "description": "After experimenting with autonomous MCP agents (like kagent with a Gmail MCP server) running against local LLMs in Ollama , I kept running into the same reliability wall: small-to-medium local models (8B–14B) struggle when asked to handle inbox polling, tool selection, JSON argument schemas, draft creation, and memory management all inside one open-ended agent loop. I decided to split deterministic plumbing from probabilistic text generation using four services I already run (or can deploy clean",
+      "date": "2026-11-27",
+      "topics": [
+        "email",
+        "mcp"
+      ],
+      "description_html": "<p>After experimenting with autonomous MCP agents (like <code>kagent</code> with a Gmail MCP server) running against local LLMs in <a href=\"https://ollama.com/\">Ollama</a>, I kept running into the same reliability wall: small-to-medium local models (8B–14B) struggle when asked to handle inbox polling, tool selection, JSON argument schemas, draft creation, and memory management all inside one open-ended agent loop.</p> <p>I decided to split <strong>deterministic plumbing</strong> from <strong>probabilistic text generation</strong> using four services I already run (or can deploy cleanl…</p>"
+    }
+  ]
+}

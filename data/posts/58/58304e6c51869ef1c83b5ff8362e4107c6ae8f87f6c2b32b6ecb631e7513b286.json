@@ -1,0 +1,32 @@
+{
+  "url": "https://dave.cheney.net/feed",
+  "posts": [
+    {
+      "link": "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
+      "title": "Avent of TinyGo: compiler, build thyself",
+      "description": "Ken Thompson's 1984 paper, Reflections on Trusting Trust , established the benchmark for any serious compiler; the ability to compile itself. With a few outstanding patches, for Linux and Mac, the TinyGo compiler can now compile itself . Linux % ls -l build/stage*/tinygo -rwxr-xr-x 1 dfc dfc 23687184 Dec 14 05:31 build/stage1/tinygo -rwxr-xr-x 1 dfc dfc 48896504 Dec 14 05:32 build/stage2/tinygo -rwxr-xr-x 1 dfc dfc 48897680 Dec 14 05:35 build/stage3/tinygo % build/stage1/tinygo version tinygo ve",
+      "date": "2026-12-14",
+      "topics": [
+        "compilers"
+      ],
+      "description_html": "<p>Ken Thompson's 1984 paper, <em>Reflections on Trusting Trust</em>, established the benchmark for any serious compiler; the ability to compile itself.</p> <p>With a few outstanding patches, for Linux and Mac, the <a href=\"https://github.com/davecheney/tinygo/tree/self-host/tools/selfhost\">TinyGo compiler can now compile itself</a>.</p> <h2>Linux</h2> <pre><code>% ls -l build/stage*/tinygo\n-rwxr-xr-x 1 dfc dfc 23687184 Dec 14 05:31 build/stage1/tinygo\n-rwxr-xr-x 1 dfc dfc 48896504 Dec 14 05:32 build/stage2/tinygo\n-rwxr-xr-x 1 dfc dfc 48897680 Dec 14 05:35 build/stage3/tinygo\n% build/stage1/tinygo version\ntinygo vers…</code></pre>"
+    },
+    {
+      "link": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
+      "title": "Avent of TinyGo: //go:inline",
+      "description": "Inlining is a key optimisation because it allows a compiler to see beyond the function as written. This extra visibility allows the compiler to then prove parameters are constant, return values do not escape their caller, the outcome of conditions becomes known, the bounds of array accesses become provable, and many more. Like its bigger sibling, TinyGo supports automatic inlining because LLVM provides strong support for it. This post explores how the various optimisation flags tinygo offers, an",
+      "date": "2026-12-06",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p>Inlining is a key optimisation because it allows a compiler to see beyond the function as written. This extra visibility allows the compiler to then prove parameters are constant, return values do not escape their caller, the outcome of conditions becomes known, the bounds of array accesses become provable, and many more.</p> <p>Like its bigger sibling, TinyGo supports automatic inlining because LLVM provides strong support for it. This post explores how the various optimisation flags tinygo offers, an…</p>"
+    },
+    {
+      "link": "https://dave.cheney.net/2026/12/06/please-excuse-our-mess",
+      "title": "Please excuse our mess",
+      "description": null,
+      "date": "2026-12-06",
+      "topics": []
+    }
+  ]
+}

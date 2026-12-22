@@ -1,0 +1,37 @@
+{
+  "url": "https://aklein.bearblog.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://aklein.bearblog.dev/zebra/",
+      "title": "ZEBRA (WIP)",
+      "description": "TLDR Latent reasoning can be framed as a hierarchical VAE where each token is a latent level. Using an IAF encoder, we can train these models entirely in parallel while maintaining serial inference and its benefits. New regularization techniques make it possible to scale HVAEs to unprecedented depth (384 levels) without posterior collapse. Outperforms a matched 1.7B LLM baseline by an average 2.1% on reasoning benchmarks after only 4B tokens of adaptation. Links Code: aklein4/zebra @ github Intr",
+      "date": "2026-11-24",
+      "topics": [
+        "llms",
+        "machine-learning"
+      ],
+      "description_html": " <h2>TLDR</h2><ul> <li>Latent reasoning can be framed as a hierarchical VAE where each token is a latent level.</li> <li>Using an IAF encoder, we can train these models entirely in parallel while maintaining serial inference and its benefits.</li> <li>New regularization techniques make it possible to scale HVAEs to unprecedented depth (384 levels) without posterior collapse.</li> <li>Outperforms a matched 1.7B LLM baseline by an average 2.1% on reasoning benchmarks after only 4B tokens of adaptation.</li> </ul> <p><img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/aklein/drawio.webp\" alt=\"A diagram of the ZEBRA architecture\"></p> <h2>Links</h2><p>Code: <a href=\"https://github.com/aklein4/zebra\">aklein4/zebra @ github</a></p> <h2>Intro…</h2>"
+    },
+    {
+      "link": "https://aklein.bearblog.dev/monarc/",
+      "title": "MonArc",
+      "description": "TLDR Energy-based models enable native test-time scaling by focusing on each possible output one-at-a-time. Token-level negative sampling is much more parallelizable than sequence-level sampling. Token-level EBMs are significantly more data efficient in pretraining than standard autoregressive language models. Links Code: aklein4/MonArc @ github Overview MonArc is a practical method to train energy-based language models (ELMs) using a token-level residual energy framework. In this setup, we have",
+      "date": "2026-10-05",
+      "topics": [
+        "llms"
+      ],
+      "description_html": " <h2>TLDR</h2><ul> <li>Energy-based models enable native test-time scaling by focusing on each possible output one-at-a-time.</li> <li>Token-level negative sampling is much more parallelizable than sequence-level sampling.</li> <li>Token-level EBMs are significantly more data efficient in pretraining than standard autoregressive language models.</li> </ul> <p><img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/aklein/monarc-1.webp\" alt=\"A diagram explaining the MonArc residual EBM architecture\"></p> <h2>Links</h2><p>Code: <a href=\"https://github.com/aklein4/MonArc\">aklein4/MonArc @ github</a></p> <h2>Overview</h2><p>MonArc is a practical method to train energy-based language models (ELMs) using a token-level residual energy framework. In this setup, we have a…</p>"
+    },
+    {
+      "link": "https://aklein.bearblog.dev/noisesearch/",
+      "title": "NoiseSearch",
+      "description": "Metaheuristic search over diffusion model noise achieves better performance than best-of-N sampling (early work on test-time scaling). Links Paper: PDF (much more information can be found in the paper) Code: aklein4/NoiseSearch @ github Attribution Note This work was publicly released to GitHub on April 20th 2024 , and also possibly through the Stanford CS236 project directory. Other research, including this 2025 paper from Google , that explores similar methods and perform comparable experiment",
+      "date": "2026-06-27",
+      "topics": [
+        "optimization",
+        "diffusion-models"
+      ],
+      "description_html": "<p><em>Metaheuristic search over diffusion model noise achieves better performance than best-of-N sampling (early work on test-time scaling).</em></p> <h2>Links</h2><p>Paper: <a href=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/aklein/noisesearch_paper.pdf\">PDF</a> <strong>(much more information can be found in the paper)</strong></p> <p>Code: <a href=\"https://github.com/aklein4/NoiseSearch\">aklein4/NoiseSearch @ github</a></p> <h2>Attribution Note</h2><p>This work was publicly released to GitHub on <a href=\"https://github.com/aklein4/NoiseSearch/commit/060a4efd585ad239b489184c931b968fc45ac44e\">April 20th 2024</a>, and also possibly through the Stanford CS236 project directory. Other research, including <a href=\"https://arxiv.org/abs/2501.09732v1\">this 2025 paper from Google</a>, that explores similar methods and perform comparable experiments ca…</p>"
+    }
+  ]
+}

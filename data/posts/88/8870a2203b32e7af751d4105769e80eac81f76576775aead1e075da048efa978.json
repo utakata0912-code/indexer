@@ -1,0 +1,36 @@
+{
+  "url": "https://mattrighetti.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://mattrighetti.com/2026/01/12/tty-and-buffering.html",
+      "title": "TTY and Buffering",
+      "description": "Every developer has at least once in their career stumbled upon the scenario where a program would not print something as they initially thought. A few years ago, you would search for an answer on StackOverflow and find a page stating the dreaded you have to flush the buffer I’d never been curious enough to dig into the 'why' until recently. Let’s take a look at a quick example: #include <stdio.h> #include <unistd.h> int main() { for (int i = 1; i <= 5; i++) { printf(\"line %d\\n\", i); sleep(1); }",
+      "date": "2026-01-12",
+      "topics": [
+        "buffers",
+        "c-programming"
+      ],
+      "description_html": " <p>Every developer has at least once in their career stumbled upon the scenario where a program would not print something as they initially thought. A few years ago, you would search for an answer on StackOverflow and find a page stating the dreaded</p> <blockquote> <p>you have to flush the buffer</p> </blockquote> <p>I’d never been curious enough to dig into the 'why' until recently. Let’s take a look at a quick example:</p> <pre><code>#include &lt;stdio.h&gt;\n#include &lt;unistd.h&gt;\n\nint main() {\n    for (int i = 1; i &lt;= 5; i++) {\n        printf(\"line %d\\n\", i);\n        sleep(1);\n    }…</code></pre>"
+    },
+    {
+      "link": "https://mattrighetti.com/2025/06/04/too-many-files-open.html",
+      "title": "Too Many Open Files",
+      "description": "Recently I’ve been working on a pretty big rust project and to my surprise I couldn’t get tests to work properly. Running cargo test would start running all the tests in the repo and after a couple of milliseconds every single test would start to fail because of an error that I’m not very familiar with Io(Os { code: 24, kind: Other, message: \"Too many open files\" }) Fortunately, the error is pretty explicit and straightfoward so I was able to understand what was going on in a reasonable time. I’",
+      "date": "2025-06-04",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <p>Recently I’ve been working on a pretty big rust project and to my surprise I couldn’t get tests to work properly.</p> <p>Running <code>cargo test</code> would start running all the tests in the repo and after a couple of milliseconds every single test would start to fail because of an error that I’m not very familiar with</p> <pre><code>Io(Os { code: 24, kind: Other, message: \"Too many open files\" })</code></pre> <p>Fortunately, the error is pretty explicit and straightfoward so I was able to understand what was going on in a reasonable time. I’…</p>"
+    },
+    {
+      "link": "https://mattrighetti.com/2025/05/03/authentication-with-axum.html",
+      "title": "Authentication with Axum",
+      "description": "Consider this scenario: you’re building a website that has a classic navbar at the top, this navbar has a button that reflects the user authentication status, showing a \"Profile\" button if the user is authenticated and showing a \"Login\" button in case the user is unauthenticated. This is a very common scenario, let’s sketch something quick using axum and askama. <!DOCTYPE html> <html lang=\"en\"> <head> <title>{% block title %}{% endblock %}</title> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" c",
+      "date": "2025-05-03",
+      "topics": [
+        "authentication"
+      ],
+      "description_html": " <p>Consider this scenario: you’re building a website that has a classic navbar at the top, this navbar has a button that reflects the user authentication status, showing a \"Profile\" button if the user is authenticated and showing a \"Login\" button in case the user is unauthenticated.</p> <p>This is a very common scenario, let’s sketch something quick using axum and askama.</p> <pre><code>&lt;!DOCTYPE html&gt;\n&lt;html lang=\"en\"&gt;\n\n&lt;head&gt;\n    &lt;title&gt;{% block title %}{% endblock %}&lt;/title&gt;\n    &lt;meta charset=\"UTF-8\" /&gt;\n    &lt;meta name=\"viewport\" c…</code></pre>"
+    }
+  ]
+}

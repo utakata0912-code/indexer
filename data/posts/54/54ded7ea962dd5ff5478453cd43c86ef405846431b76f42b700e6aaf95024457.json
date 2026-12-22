@@ -1,0 +1,35 @@
+{
+  "url": "https://www.pisoni.ai/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.pisoni.ai/posts/sinter-ssl/",
+      "title": "Ditching the Hypersphere: Sinter-SSL and the Physics of Flat Euclidean Embeddings",
+      "description": "What happens when you throw away L2 normalization, momentum teachers, prototype banks, and weight decay, and let a single Vision Transformer learn via a three-way tug-of-war in flat Euclidean space. If you have trained a self-supervised vision model in the last six years (SimCLR, MoCo, SwAV, DINO, iBOT, DINOv2, pick your favorite), you have almost certainly done two things on autopilot: You slapped an $\\ell_2$-normalization layer onto the output to squish every embedding onto the skin of a unit",
+      "date": "2026-12-16",
+      "topics": [
+        "transformers"
+      ],
+      "description_html": "<p><img alt=\"Sinter-SSL Header: Glowing sintered feature clusters orbiting a quiet central origin\" src=\"https://www.pisoni.ai/images/sinter-ssl/hero_v1_crystalline_sinter.jpg\"></p> <p><em>What happens when you throw away L2 normalization, momentum teachers, prototype banks, and weight decay, and let a single Vision Transformer learn via a three-way tug-of-war in flat Euclidean space.</em></p> <p>If you have trained a self-supervised vision model in the last six years (SimCLR, MoCo, SwAV, DINO, iBOT, DINOv2, pick your favorite), you have almost certainly done two things on autopilot:</p> <ol> <li>You slapped an $\\ell_2$-normalization layer onto the output to squish every embedding onto the skin of a unit…</li></ol>"
+    },
+    {
+      "link": "https://www.pisoni.ai/posts/ssog/",
+      "title": "A Few Gaussians Is All You Need: SSOG-Attention That Steers Instead of Scores",
+      "description": "I swapped the transformer's matchmaking service for a handful of Gaussians, and it beat content scoring without comparing a single pair of tokens. Crack open any vision transformer and you'll find the same machinery humming at its core: scaled dot-product attention (SDPA). Every token asks every other token \"how much do I care about you?\", and the answer is a big $N \\times N$ matrix of similarity scores, computed from the content of the tokens themselves. We rarely second-guess this. I know, bec",
+      "date": "2026-08-15",
+      "topics": [
+        "computer-vision"
+      ],
+      "description_html": "<p><img alt=\"A field of Gaussian blobs steering toward a bird\" src=\"https://www.pisoni.ai/images/ssog/fig_hero_v5.jpeg\"></p> <p><em>I swapped the transformer's matchmaking service for a handful of Gaussians, and it beat content scoring without comparing a single pair of tokens.</em></p> <p>Crack open any vision transformer and you'll find the same machinery humming at its core: scaled dot-product attention (SDPA). Every token asks every other token \"how much do I care about you?\", and the answer is a big $N \\times N$ matrix of similarity scores, computed from the content of the tokens themselves.</p> <p>We rarely second-guess this. I know, bec…</p>"
+    },
+    {
+      "link": "https://www.pisoni.ai/posts/halo/",
+      "title": "Soap Bubbles and Attention Sinks: The Theory and History of the HALO-Loss",
+      "description": "The standard Cross-Entropy loss has a well-known flaw: it forces neural networks to push their features toward infinity just to reach full confidence. The result is a messy latent space and models that confidently hallucinate when fed absolute garbage data. This post breaks down my attempt to fix this with the HALO-Loss. It covers the weird geometry of high-dimensional \"soap bubbles\", how wiring a parameter-free \"I don't know\"-button directly into the classification head can significantly reduce",
+      "date": "2026-04-06",
+      "topics": [
+        "loss-functions"
+      ],
+      "description_html": "<p><img alt=\"Soap Bubbles and Attention Sinks\" src=\"https://www.pisoni.ai/images/halo/soapbubbles.jpeg\"></p> <p>The standard Cross-Entropy loss has a well-known flaw: it forces neural networks to push their features toward infinity just to reach full confidence. The result is a messy latent space and models that confidently hallucinate when fed absolute garbage data.</p> <p>This post breaks down my attempt to fix this with the HALO-Loss. It covers the weird geometry of high-dimensional \"soap bubbles\", how wiring a parameter-free \"I don't know\"-button directly into the classification head can significantly reduce…</p>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.tiserbox.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.tiserbox.com//posts/2026-09-09-ultimate-dev-environment-for-playwright-nix-os-vm-tests.html",
+      "title": "Ultimate dev environment for Playwright NixOS VM tests",
+      "description": "Posted on September 9, 2026 Tags: nix , testing , playwright , selfhostblocks My project SelfHostBlocks (SHB), pushes the boundaries for setting up features declaratively through nix. For example, in SHB, you can find NixOS modules for Nextcloud, Jellyfin, Immich, Home Assistant and others with a fully declarative integration with an LDAP and SSO server. I test those integrations by driving a real browser in NixOS VM tests with Playwright . In a previous blog post I explain the machinery and tes",
+      "date": "2026-09-09",
+      "topics": [
+        "nix",
+        "testing"
+      ],
+      "description_html": " Posted on September 9, 2026 Tags: <a href=\"https://blog.tiserbox.com/tags/nix.html\">nix</a>, <a href=\"https://blog.tiserbox.com/tags/testing.html\">testing</a>, <a href=\"https://blog.tiserbox.com/tags/playwright.html\">playwright</a>, <a href=\"https://blog.tiserbox.com/tags/selfhostblocks.html\">selfhostblocks</a> <p>My project <a href=\"https://github.com/ibizaman/selfhostblocks\">SelfHostBlocks</a> (SHB), pushes the boundaries for setting up features declaratively through nix. For example, in SHB, you can find NixOS modules for Nextcloud, Jellyfin, Immich, Home Assistant and others with a fully declarative integration with an LDAP and SSO server.</p> <p>I test those integrations by driving a real browser in NixOS VM tests with <a href=\"https://playwright.dev/\">Playwright</a>. In a <a href=\"https://blog.tiserbox.com/posts/2026-08-22-testing-ldap-and-sso-integrations-in-nix-os-with-playwright.html\">previous blog post</a> I explain the machinery and test fr…</p>"
+    },
+    {
+      "link": "https://blog.tiserbox.com//posts/2026-09-01-using-build-fhs-env-for-dynamically-linked-libraries.html",
+      "title": "Using buildFHSEnv for dynamically linked libraries",
+      "description": "Posted on September 1, 2026 Tags: nix , esp , iot Context The problem The fix Conclusion Bonus I must admit I never understood the purpose of buildFHSEnv … Until I bumped into the issue that it solved! I’m writing this blog post so you’re aware buildFHSEnv exists and hopefully you’ll think of it if you need it. Comments can be found in the discourse post . Context I wanted to flash espcontrol on a touchscreen / display frame I just bought. The display is a seeed reTerminal D1001 , an 8 inch touc",
+      "date": "2026-09-01",
+      "topics": [
+        "software-libraries",
+        "build-systems"
+      ],
+      "description_html": " Posted on September 1, 2026 Tags: <a href=\"https://blog.tiserbox.com/tags/nix.html\">nix</a>, <a href=\"https://blog.tiserbox.com/tags/esp.html\">esp</a>, <a href=\"https://blog.tiserbox.com/tags/iot.html\">iot</a> <ul> <li><a href=\"https://blog.tiserbox.com//posts/2026-09-01-using-build-fhs-env-for-dynamically-linked-libraries.html#context\">Context</a></li> <li><a href=\"https://blog.tiserbox.com//posts/2026-09-01-using-build-fhs-env-for-dynamically-linked-libraries.html#the-problem\">The problem</a></li> <li><a href=\"https://blog.tiserbox.com//posts/2026-09-01-using-build-fhs-env-for-dynamically-linked-libraries.html#the-fix\">The fix</a></li> <li><a href=\"https://blog.tiserbox.com//posts/2026-09-01-using-build-fhs-env-for-dynamically-linked-libraries.html#conclusion\">Conclusion</a></li> <li><a href=\"https://blog.tiserbox.com//posts/2026-09-01-using-build-fhs-env-for-dynamically-linked-libraries.html#bonus\">Bonus</a> </li> </ul> <p>I must admit I never understood the purpose of <code>buildFHSEnv</code>… Until I bumped into the issue that it solved!</p> <p>I’m writing this blog post so you’re aware <code>buildFHSEnv</code> exists and hopefully you’ll think of it if you need it.</p> <blockquote> <p>Comments can be found in the <a href=\"https://discourse.nixos.org/t/using-buildfhsenv-for-dynamically-linked-libraries-with-esphome-as-example/79990\">discourse post</a>.</p> </blockquote> <h1>Context</h1> <p>I wanted to flash <a href=\"https://jtenniswood.github.io/espcontrol/\">espcontrol</a> on a touchscreen / display frame I just bought.</p> <p>The display is a <a href=\"https://wiki.seeedstudio.com/getting_started_with_reterminal_d1001/\">seeed reTerminal D1001</a>, an 8 inch touchscre…</p>"
+    },
+    {
+      "link": "https://blog.tiserbox.com//posts/2026-09-01-connect-home-assistant-to-nextcloud-calendar.html",
+      "title": "Connect Home Assistant to Nextcloud Calendar",
+      "description": "Posted on September 1, 2026 Tags: home-assistant , nextcloud Home-Assistant can connect to “subscription calendars” and you can then use those events to trigger automations. I wanted to connect HA to my Nextcloud server so I could use my personal calendar this way too. But it wasn’t that obvious how to do it. So here are the step by step instructions. Locate calendar in Nextcloud First, pick one calendar to share and click on its “Edit and share calendar”: Edit and share calendar button is focus",
+      "date": "2026-09-01",
+      "topics": [
+        "calendars",
+        "smart-home",
+        "nextcloud"
+      ],
+      "description_html": " Posted on September 1, 2026 Tags: <a href=\"https://blog.tiserbox.com/tags/home-assistant.html\">home-assistant</a>, <a href=\"https://blog.tiserbox.com/tags/nextcloud.html\">nextcloud</a> <p>Home-Assistant can connect to “subscription calendars” and you can then use those events to trigger automations.</p> <p>I wanted to connect HA to my Nextcloud server so I could use my personal calendar this way too. But it wasn’t that obvious how to do it. So here are the step by step instructions.</p> <h2>Locate calendar in Nextcloud</h2> <p>First, pick one calendar to share and click on its “Edit and share calendar”:</p> <img src=\"https://blog.tiserbox.com/images/2026-09-01-connect-home-assistant-to-nextcloud-calendar/Edit%20link.png\" alt=\"Edit and share calendar button is focused for the calendar named Personal\"> Edit and share calendar button is focuse…"
+    }
+  ]
+}

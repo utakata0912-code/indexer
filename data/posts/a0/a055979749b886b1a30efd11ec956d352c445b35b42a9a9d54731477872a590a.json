@@ -1,0 +1,37 @@
+{
+  "url": "https://thefrontierlab.ai/rss/",
+  "posts": [
+    {
+      "link": "https://thefrontierlab.ai/i-recommended-the-96-gib-vram-carveout-then-a-21-gib-model-hung-on-load/",
+      "title": "I Recommended the 96 GiB VRAM Carveout. Then a 21 GiB Model Hung on Load.",
+      "description": "In May I published a setup for this box that said, in so many words: give the iGPU the maximum, 96 GiB, because \"the math is one-sided: more VRAM, more options\", and run llama.cpp with --no-mmap , because \"standard mmap behavior is incompatible with how Strix Halo's BIOS-allocated VRAM works in practice.\" The carveout advice was wrong. With 96 GiB reserved as VRAM, a 21 GiB model would not load through mmap on this box, and the --no-mmap flag only worked around that failure; I had presented the",
+      "date": "2026-08-27",
+      "topics": [
+        "gpu",
+        "pc-hardware"
+      ],
+      "description_html": "<p>In May I published <a href=\"https://thefrontierlab.ai/what-96gb-of-vram-on-unified-memory-hardware-actually-gets-you-for-local-llm-inference/\">a setup for this box</a> that said, in so many words: give the iGPU the maximum, 96 GiB, because \"the math is one-sided: more VRAM, more options\", and run llama.cpp with <code>--no-mmap</code>, because \"standard mmap behavior is incompatible with how Strix Halo's BIOS-allocated VRAM works in practice.\"</p><p>The carveout advice was wrong. With 96 GiB reserved as VRAM, a 21 GiB model would not load through mmap on this box, and the <code>--no-mmap</code> flag only worked around that failure; I had presented the fl…</p>"
+    },
+    {
+      "link": "https://thefrontierlab.ai/strix-halo-mtp-fleet-sweep/",
+      "title": "Speculative Decoding Across My Fleet: Gains From +200% to -80%, and No Single Setting Fits Every Model",
+      "description": "Seven current models on the bench, five speculative paths that could actually be measured, one build, one evening. Speculative decoding runs from tripling a model's speed to making it five times slower, the sweet spots spread from depth 3 to depth 5, and the gain depends as much on your workload as on your hardware. Also: DeepSeek V4's sidecar drafter works on Vulkan, which I have not seen measured anywhere else yet. Speculative decoding is the trick where a small, cheap predictor drafts a few t",
+      "date": "2026-08-20",
+      "topics": [
+        "llm-inference",
+        "vulkan"
+      ],
+      "description_html": "<p><em>Seven current models on the bench, five speculative paths that could actually be measured, one build, one evening. Speculative decoding runs from tripling a model's speed to making it five times slower, the sweet spots spread from depth 3 to depth 5, and the gain depends as much on your workload as on your hardware. Also: DeepSeek V4's sidecar drafter works on Vulkan, which I have not seen measured anywhere else yet.</em></p><p>Speculative decoding is the trick where a small, cheap predictor drafts a few to…</p>"
+    },
+    {
+      "link": "https://thefrontierlab.ai/strix-halo-nine-models-kv-cache-split/",
+      "title": "Quantized KV Cache Helps Six of My Nine Models and Actively Hurts the Two Newest Ones",
+      "description": "The usual advice is to quantize your KV cache because it is nearly free. That holds for six of the models I keep on this box, and it is wrong for the two with the newest attention designs, one of which loses 37 percent of its prompt speed. Every few weeks somebody asks what actually runs on a 128GB Strix Halo box and how fast. I have been answering that from memory, or from numbers measured on different builds weeks apart, which is not an answer at all. So I put every model I keep on this machin",
+      "date": "2026-08-13",
+      "topics": [
+        "kv-cache"
+      ],
+      "description_html": "<p><em>The usual advice is to quantize your KV cache because it is nearly free. That holds for six of the models I keep on this box, and it is wrong for the two with the newest attention designs, one of which loses 37 percent of its prompt speed.</em></p><p>Every few weeks somebody asks what actually runs on a 128GB Strix Halo box and how fast. I have been answering that from memory, or from numbers measured on different builds weeks apart, which is not an answer at all. So I put every model I keep on this machine…</p>"
+    }
+  ]
+}

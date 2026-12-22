@@ -1,0 +1,40 @@
+{
+  "url": "https://blairnangle.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blairnangle.com/blog/hyperloglog/",
+      "title": "An intuitive explanation of HyperLogLog",
+      "description": "This is my attempt at writing a conceptual explainer for the HyperLogLog algorithm, using minimal maths and no code, for my future self. Why Say you need to count the unique values from a very large collection of data. Let's use user ids as an example. Suppose we get a billion page views per day, and we want to work out the number of unique visitors. Naively pulling this data into something like a set and then taking the length uses too much memory - storing hundreds of millions of user ids can",
+      "date": "2026-12-03",
+      "topics": [
+        "logging",
+        "data-processing"
+      ],
+      "description_html": "<p>This is my attempt at writing a conceptual explainer for the HyperLogLog algorithm, using minimal maths and no code, for my future self.</p> <h2>Why</h2> <p>Say you need to count the unique values from a very large collection of data.</p> <p>Let's use user ids as an example. Suppose we get a billion page views per day, and we want to work out the number of unique visitors.</p> <p>Naively pulling this data into something like a set and then taking the length uses too much memory - storing hundreds of millions of user ids can…</p>"
+    },
+    {
+      "link": "https://blairnangle.com/blog/dotfiles/",
+      "title": "dotfiles",
+      "description": "Just show me the code . I recently decided it was time to give my dotfiles an early spring-clean and upgrade. While doing so, I felt compelled to write up an explanation of what remained. That explanation is below. Foundations I use Z shell and macOS's default Terminal app. Stumbling upon Ben Kuhn's 2015 exposition on autocomplete a couple of months ago helped me to feel vindicated in my choices. I'll probably be using GitHub Copilot on the command line before the urge to switch to fish gets the",
+      "date": "2023-02-13",
+      "topics": [
+        "dotfiles",
+        "terminals",
+        "autocomplete"
+      ],
+      "description_html": "<p><a href=\"https://github.com/blairnangle/dotfiles/\">Just show me the code</a>.</p> <p>I recently decided it was time to give my dotfiles an early spring-clean and upgrade. While doing so, I felt <em>compelled</em> to write up an explanation of what remained. That explanation is below.</p> <h2>Foundations</h2> <p>I use Z shell and macOS's default <em>Terminal</em> app. Stumbling upon <a href=\"https://www.benkuhn.net/autocomplete/\">Ben Kuhn's 2015 exposition on autocomplete</a> a couple of months ago helped me to feel vindicated in my choices.</p> <p>I'll probably be using GitHub Copilot on the command line before the urge to switch to fish gets the…</p>"
+    },
+    {
+      "link": "https://blairnangle.com/blog/restoring-a-production-redshift-cluster-in-another-environment-from-snapshot/",
+      "title": "Restoring a production Redshift cluster in another environment from snapshot",
+      "description": "Just show me the code . Goal Come up with an easy way to replicate production Redshift data in another environment. Problem The native AWS solution involves a Redshift data share. Unfortunately this means being restricted to certain underlying EC2 instance classes for both the source and target cluster. Solution N.B.: This is not a production-ready solution! Corners have been cut for concision. Choices such as management by inference of a VPC's default security group, skipping final snapshots an",
+      "date": "2023-01-13",
+      "topics": [
+        "aws",
+        "compute-clusters",
+        "terraform"
+      ],
+      "description_html": "<p><a href=\"https://github.com/blairnangle/redshift-restore\">Just show me the code</a>.</p> <h2>Goal</h2> <p>Come up with an easy way to replicate production Redshift data in another environment.</p> <h2>Problem</h2> <p>The <em>native</em> AWS solution involves a Redshift data share. Unfortunately this means being <a href=\"https://docs.aws.amazon.com/redshift/latest/dg/considerations.html\">restricted</a> to certain underlying EC2 instance classes for both the source and target cluster.</p> <h2>Solution</h2> <p><strong>N.B.:</strong> This is not a production-ready solution! Corners have been cut for concision. Choices such as management by inference of a VPC's default security group, skipping final snapshots and…</p>"
+    }
+  ]
+}

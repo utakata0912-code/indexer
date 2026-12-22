@@ -1,0 +1,38 @@
+{
+  "url": "https://vincent.bernat.ch/en/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://vincent.bernat.ch/en/blog/2026-web-typography#source=RSS",
+      "title": "Steering browser line breaks with invisible characters",
+      "description": "Good typography is difficult to achieve on the web. Compared to typesetting engines like LaTeX or Typst, the web still lacks a good line-breaking algorithm. The CSS directive text-wrap: pretty tries to improve the situation but is still not implemented in Firefox and produces eerie narrower paragraphs with Safari. Various good implementations of the Knuth-Plass algorithm exist in JavaScript, but they either reflow the text or delay its display. Instead, I taught my static site generator to manua",
+      "date": "2026-11-26",
+      "topics": [
+        "typography",
+        "css"
+      ],
+      "description_html": " <p>Good typography is difficult to achieve on the web. Compared to typesetting engines like <a href=\"https://www.latex-project.org/\">LaTeX</a> or <a href=\"https://typst.app/\">Typst</a>, the web still lacks a good line-breaking algorithm. The CSS directive <code>text-wrap: pretty</code> tries to improve the situation but is still <a href=\"https://bugzilla.mozilla.org/show_bug.cgi?id=1960910\">not implemented in Firefox</a> and <a href=\"https://mjtsai.com/blog/2025/04/11/css-text-wrap-pretty-in-webkit/\">produces eerie narrower paragraphs with Safari</a>. <a href=\"https://github.com/robertknight/tex-linebreak\">Various</a> <a href=\"https://justif.lyall.co/\">good</a> <a href=\"https://github.com/egilll/tex-linebreak2\">implementations</a> of the <a href=\"https://gwern.net/doc/design/typography/tex/1981-knuth.pdf\">Knuth-Plass algorithm</a> exist in JavaScript, but they either reflow the text or delay its display. Instead, I taught my static site generator to manua…</p>"
+    },
+    {
+      "link": "https://vincent.bernat.ch/en/blog/2026-linux-performance-ipv4-ipv6-route-lookup#source=RSS",
+      "title": "Performance evolution of route lookup on Linux",
+      "description": "In previous articles, I explained how the Linux kernel implements IPv4 and IPv6 routing tables, and I showed the performance improvement of route lookups from Linux 2.6.32 to 4.16 for IPv4—including the impact of the Meltdown and Spectre mitigations—as well as from Linux 2.6.39 to 4.18 for IPv6. This article updates the numbers through Linux 7.3 and investigates the perpetrator responsible for the performance regressions! 🕵️ ♂️ I ran the following benchmarks on an AMD EPYC 8024P, a Zen 4c CPU, r",
+      "date": "2026-11-09",
+      "topics": [
+        "ipv6",
+        "benchmarks"
+      ],
+      "description_html": " <p>In previous articles, I explained how the Linux kernel implements <a href=\"https://vincent.bernat.ch/en/blog/2017-ipv4-route-lookup-linux\">IPv4</a> and <a href=\"https://vincent.bernat.ch/en/blog/2017-ipv6-route-lookup-linux\">IPv6</a> routing tables, and I showed the performance improvement of route lookups <a href=\"https://vincent.bernat.ch/en/blog/2017-performance-progression-ipv4-route-lookup-linux\">from Linux 2.6.32 to 4.16 for IPv4</a>—including the impact of the <a href=\"https://meltdownattack.com/\">Meltdown and Spectre mitigations</a>—as well as <a href=\"https://vincent.bernat.ch/en/blog/2017-performance-progression-ipv6-route-lookup-linux\">from Linux 2.6.39 to 4.18 for IPv6</a>. This article updates the numbers through Linux 7.3 and investigates the perpetrator responsible for the performance regressions! 🕵️‍♂️</p> <p>I ran the following benchmarks on an <a href=\"https://www.amd.com/en/products/processors/server/epyc/4th-generation-9004-and-8004-series/amd-epyc-8024p.html\"><strong>AMD EPYC 8024P</strong></a>, a <a href=\"https://en.wikipedia.org/wiki/Zen_4#Zen_4c\">Zen 4c CPU</a>, r…</p>"
+    },
+    {
+      "link": "https://vincent.bernat.ch/en/blog/2026-bunny-geodns#source=RSS",
+      "title": "Scriptable GeoDNS: leaving AWS for Bunny",
+      "description": "To optimize the performance metrics of this blog, I relied on Amazon CloudFront to serve the assets,1 and Route 53 for the geo-aware DNS2 to direct readers to the closest host serving the content. But Route 53 is expensive: US$0.50 per zone per month, US$0.70 per million geolocation queries, and US$0.75 per healthcheck per month, plus US$1 per month for the KMS key needed to sign zones with DNSSEC. When I discovered that Bunny DNS is almost free for up to 500 domains and features scriptable answ",
+      "date": "2026-11-06",
+      "topics": [
+        "dns",
+        "aws"
+      ],
+      "description_html": " <p>To optimize the performance metrics of this blog, I relied on <em>Amazon CloudFront</em> to serve the assets,<a href=\"https://vincent.bernat.ch/en/blog/2026-bunny-geodns#fn:cloudfront\">1</a> and <em>Route 53</em> for the geo-aware DNS<a href=\"https://vincent.bernat.ch/en/blog/2026-bunny-geodns#fn:route53\">2</a> to direct readers to the closest host serving the content. But Route 53 is expensive: <a href=\"https://aws.amazon.com/route53/pricing/\">US$0.50 per zone per month, US$0.70 per million geolocation queries, and US$0.75 per healthcheck per month</a>, plus <a href=\"https://aws.amazon.com/kms/pricing/\">US$1 per month for the KMS key</a> needed to sign zones with DNSSEC. When I discovered that Bunny DNS is <a href=\"https://bunny.net/blog/were-making-bunny-dns-free/\">almost free</a> for up to 500 domains and features scriptable answ…</p>"
+    }
+  ]
+}

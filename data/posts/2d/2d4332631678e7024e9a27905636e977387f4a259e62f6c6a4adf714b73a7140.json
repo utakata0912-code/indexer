@@ -1,0 +1,33 @@
+{
+  "url": "https://mil.ad/feed.xml",
+  "posts": [
+    {
+      "link": "https://mil.ad/blog/2026/wl-pick.html",
+      "title": "wl-pick: a live window picker for Sway",
+      "description": "I’ve had a keyboard-driven window switcher in my window manager for a long time. It started as a shell script piping i3’s window list into dmenu, and over the years I tweaked it slightly as I moved to Sway/Wayland and rofi . That was enough until a new use case turned up: sharing a single window in a video call. Until recently Sway could only share a whole display, but sharing windows is now possile thanks to the xdg-desktop-portal-wlr backend, which lets you nominate an external program for pic",
+      "date": "2026-09-20",
+      "topics": [
+        "gui"
+      ]
+    },
+    {
+      "link": "https://mil.ad/blog/2026/latex-in-markdown.html",
+      "title": "Rendering markdown with LaTeX in the terminal",
+      "description": "Even when I’m not using Claude Code, most of my chatting with LLMs happens in the terminal. I use my fork of mods, the (now sunsetted) LLM CLI client from Charm , to which I’ve added an interactive mode and a handful of other niceties for the majority of my day-to-day LLM interactions. LLMs output markdown constantly, and Charm’s tools have some of the best terminal markdown rendering around, powered by their glamour library. Occasionally I reach for Simon Willison ’s llm CLI tool instead, which",
+      "date": "2026-06-27",
+      "topics": [
+        "markdown"
+      ]
+    },
+    {
+      "link": "https://mil.ad/blog/2026/kitcat-2.0.html",
+      "title": "kitcat 2.0",
+      "description": "I released kitcat a while back: a matplotlib backend that draws plots directly into your terminal instead of opening a GUI window. The original release was barely a hundred lines and dead simple, and I’ve ended up reaching for it almost every day since. The 2.0 release addresses the two things people asked for most: Plots that behave inside tmux Better default sizing Both rely on features only kitty and Ghostty support, and better sizing needs kitty specifically. Everywhere else gets the old beh",
+      "date": "2026-06-21",
+      "topics": [
+        "tmux",
+        "terminals"
+      ]
+    }
+  ]
+}

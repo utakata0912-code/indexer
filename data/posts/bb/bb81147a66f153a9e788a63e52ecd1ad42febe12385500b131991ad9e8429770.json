@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.plip.com/feed/",
+  "posts": [
+    {
+      "link": "https://blog.plip.com/2026/09/30/lxd-container-wont-start-zpool-is-missing-after-ubuntu-upgrade-to-26-04/",
+      "title": "LXD container won’t start, “zpool is missing” after Ubuntu upgrade to 26.04",
+      "description": "1 minute, 0 seconds This is a quick PSA post to maybe help someone who is stuck trying to start an a LXD container after upgrading from Ubuntu 24 to Ubuntu 26 and you get an error: Required tool ‘zpool’ is missing My first many searches found folks upgrading alright, but upgrading to like Ubuntu 18?! Or another post was someone on Ubuntu 20 ? While they had the same error, their mention of a fix of setting zfs.external=true did not work for me. While I would love to eventually migrate to Incus ,",
+      "date": "2026-10-01",
+      "topics": [
+        "ubuntu",
+        "zfs"
+      ],
+      "description_html": "<p>1 minute, 0 seconds</p> <p>This is a quick PSA post to maybe help someone who is stuck trying to start an a LXD container after upgrading from Ubuntu 24 to Ubuntu 26 and you get an error:</p> <pre><code>Required tool ‘zpool’ is missing</code></pre> <p>My first many searches found folks upgrading alright, but <a href=\"https://discuss.linuxcontainers.org/t/lxd-5-12-zfs-stopped-working-in-lxd-error-required-tool-zpool-is-missing-when-kernel-zfs-module-version-0-8/16753/8\">upgrading to like Ubuntu 18?!</a> Or another post was someone on <a href=\"https://discuss.linuxcontainers.org/t/ubuntu-22-04-lxd-5-0-2-required-tool-zpool-is-missing-after-apt-upgrade/18791/14\">Ubuntu 20</a>? While they had the same error, their mention <a href=\"https://pieterbakker.com/lxd-snap-zfs-zpool-missing-fix/\">of a fix of</a> setting <code>zfs.external=true</code> did not work for me. </p> <p>While I would love to eventually migrate to <a href=\"https://linuxcontainers.org/incus/\">Incus</a>, I…</p>"
+    },
+    {
+      "link": "https://blog.plip.com/2026/06/26/bash-script-to-list-and-delete-images-in-amazons-ecr/",
+      "title": "Bash script to list and delete images in Amazon’s ECR",
+      "description": "3 minutes, 22 seconds At work I was tasked with implementing a retention policy for our images in Amazon Elastic Container Registry (ECR). I first wanted to see how many images were in there, how many had tags and how much space they were taking up. While this information is available via the AWS Web GUI, it involved a lot of clicking back and forth when trying to tally up all the different repos and their images. I asked a friend who does a lot of AWS work what he recommended and he replied: I",
+      "date": "2026-06-26",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<p>3 minutes, 22 seconds</p> <p>At work I was tasked with implementing a <a href=\"https://docs.aws.amazon.com/AmazonECR/latest/userguide/LifecyclePolicies.html\">retention policy</a> for our images in Amazon <a href=\"https://aws.amazon.com/ecr/\">Elastic Container Registry</a> (ECR). I first wanted to see how many images were in there, how many had tags and how much space they were taking up. While this information is available via the AWS Web GUI, it involved a lot of clicking back and forth when trying to tally up all the different repos and their images. </p> <p>I asked a friend who does a lot of AWS work what he recommended and he replied:</p> <blockquote> <p>I…</p></blockquote>"
+    },
+    {
+      "link": "https://blog.plip.com/2026/03/01/psa-trouble-with-wireguard-on-cellular-data-check-your-mtu/",
+      "title": "PSA: Trouble with Wireguard on Cellular data? Check your MTU!",
+      "description": "0 minutes, 47 seconds tl;dr Change your MTU from 1420 to 1280 if your Android device is having issues connecting to your Wireguard VPN over cellular data. This MTU value should work on both WiFi and cellular data. Slowly discovering the solution For some time now I’ve been baffled why my Wireguard VPN doesn’t work on my phone. I was a looser and not actively troubleshooting it, so instead I spent months slowly unraveling what is going on with these discoveries: I found my phone VPN didn’t work –",
+      "date": "2026-03-01",
+      "topics": [
+        "network-troubleshooting",
+        "vpn",
+        "mobile-networks"
+      ],
+      "description_html": "<p>0 minutes, 47 seconds</p> <a href=\"https://blog.plip.com/wp-content/uploads/sites/23/2026/02/image.png\"><img src=\"https://blog.plip.com/wp-content/uploads/sites/23/2026/02/image-516x1024.png\" alt=\"\"></a> <h2>tl;dr</h2> <p>Change your MTU from <code>1420</code> to <code>1280</code> if your Android device is having issues connecting to your Wireguard VPN over cellular data. This MTU value should work on both WiFi and cellular data.</p> <h2>Slowly discovering the solution</h2> <p>For some time now I’ve been baffled why my Wireguard VPN doesn’t work on my phone. I was a looser and not actively troubleshooting it, so instead I spent months slowly unraveling what is going on with these discoveries:</p> <ul> <li>I found my phone VPN didn’t work –…</li></ul>"
+    }
+  ]
+}

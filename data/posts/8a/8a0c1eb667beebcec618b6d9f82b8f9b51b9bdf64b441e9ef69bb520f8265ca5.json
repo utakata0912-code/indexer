@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.xkeeper.net/feed/",
+  "posts": [
+    {
+      "link": "https://blog.xkeeper.net/thoughts/rants/hidden-palace-sonic-1-slop-analysis/",
+      "title": "Hidden Palace releases a “Sonic 1 Source Code Analysis”",
+      "description": "We’ve occasionally seen source code leak. Nintendo’s infamous Giga- and Tera- leaks contained source code for various games, including my favorite Link’s Awakening , complete with original developer comments. So, this would be like Christmas. We have something special for you today.We present, an analysis of the original Sonic the Hedgehog source code.hiddenpalace.org/Sonic_Source…Enjoy! — The Hidden Palace (@hiddenpalace.org) 2026-12-06T22:42:42.807Z But, this isn’t the source code. We received",
+      "date": "2026-12-07",
+      "topics": [
+        "code",
+        "sonic-the-hedgehog"
+      ],
+      "description_html": " <p>We’ve occasionally seen source code leak. Nintendo’s infamous Giga- and Tera- leaks contained source code for various games, including my favorite <em>Link’s Awakening</em>, complete with original developer comments.</p> <p>So, this would be like Christmas.</p> <blockquote><p>We have something special for you today.We present, an analysis of the original Sonic the Hedgehog source code.hiddenpalace.org/Sonic_Source…Enjoy!</p>— <a href=\"https://bsky.app/profile/did:plc:zmo7tj2pumk5anrkub52yqvp?ref_src=embed\">The Hidden Palace (@hiddenpalace.org)</a> <a href=\"https://bsky.app/profile/did:plc:zmo7tj2pumk5anrkub52yqvp/post/3n3zvdwfnas2g?ref_src=embed\">2026-12-06T22:42:42.807Z</a></blockquote> <p>But, this isn’t the source code. </p> <blockquote> <p>We received a…</p></blockquote>"
+    },
+    {
+      "link": "https://blog.xkeeper.net/the-cutting-room-floor/tcrf-2026-ddos-postmortem/",
+      "title": "August 27 TCRF DDoS Attack Postmortem",
+      "description": "…but first, a quick digression about what likely started it. Our stance on AI / LLMs and agents isn’t much of a secret , and recently I discovered Claude Code was evading our block : it would encounter our block page, disguise its user agent, and then try again, evading the ban. Because of that, I added a new feature to our wiki, The Cutting Room Floor : If you visit the site with a “Claude-code” user agent… it adds you to a Claude user ban list . Then, if you try and visit the site later, witho",
+      "date": "2026-09-24",
+      "topics": [
+        "ddos",
+        "ai-coding",
+        "claude-code"
+      ],
+      "description_html": " <p>…but first, a quick digression about what likely started it.</p> <p>Our stance on AI / LLMs and agents isn’t <a href=\"https://blog.xkeeper.net/thoughts/rants/arguing-against-inevitability/\">much of a secret</a>, and recently <a href=\"https://blog.xkeeper.net/the-cutting-room-floor/self-hosting-and-junk-traffic/\">I discovered Claude Code was evading our block</a>: it would encounter our block page, disguise its user agent, and then try again, evading the ban.</p> <p>Because of that, I added a new feature to our wiki, <em><a href=\"https://tcrf.net/The_Cutting_Room_Floor\">The Cutting Room Floor</a></em>: If you visit the site with a “Claude-code” user agent… it adds you to a Claude user <a href=\"https://tcrf.net/the-sign.png\">ban list</a>. Then, if you try and visit the site later, <em>without</em> C…</p>"
+    },
+    {
+      "link": "https://blog.xkeeper.net/the-cutting-room-floor/self-hosting-and-junk-traffic/",
+      "title": "Self-hosting in the era of LLMs and cheap compute",
+      "description": "A followup to last year’s post about DDoSes . In that post, I covered what was, at the time, fairly new and novel (to me) attacks on our wiki, The Cutting Room Floor . In the time since, I’ve had to observe and defend against various new and ongoing attacks. Some background Our wiki is hosted on an 8GB Linode (with a few extras, like daily backups), running a tight stack of nginx, php, and mariadb. We don’t utilize any kind of edge providers, CDNs, cloud scaling, whatever . What you see is what",
+      "date": "2026-08-08",
+      "topics": [
+        "self-hosting"
+      ],
+      "description_html": " <p>A followup to <a href=\"https://blog.xkeeper.net/uncategorized/tcrf-has-been-getting-ddosed/\">last year’s post about DDoSes</a>. In that post, I covered what was, at the time, fairly new and novel (to me) attacks on our wiki, <a href=\"https://tcrf.net/The_Cutting_Room_Floor\">The Cutting Room Floor</a>. In the time since, I’ve had to observe and defend against various new and ongoing attacks.</p> <h3>Some background</h3> <p>Our wiki is hosted on an <a href=\"https://www.akamai.com/cloud/pricing/north-america\">8GB Linode</a> (with a few extras, like daily backups), running a tight stack of nginx, php, and mariadb. We don’t utilize any kind of edge providers, CDNs, cloud scaling, <em>whatever</em>. What you see is what you…</p>"
+    }
+  ]
+}

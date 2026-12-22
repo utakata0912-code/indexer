@@ -1,0 +1,33 @@
+{
+  "url": "https://anuriyev.com/feed/",
+  "posts": [
+    {
+      "link": "https://anuriyev.com/dimuon/",
+      "title": "Reverse-engineering Tinker's Dimuon",
+      "description": "Thinking Machines recently released Dimuon , a new optimizer for LoRA fine-tuning on Tinker. In their SFT tests it often reaches lower loss in fewer steps than AdamW. I reverse-engineered it through the API. The short version: Dimuon is Muon with delayed diagonal conditioning, Polar Express , and a rank-dependent update norm. Here's how I got there. Using Adam to read the gradient The trick, borrowed from Martin Marek 's reverse engineering of StableReinforce, is to turn Adam into a gradient pro",
+      "date": "2026-11-01",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<p>Thinking Machines recently released <a href=\"https://tinker-docs.thinkingmachines.ai/tinker/optimizers/\">Dimuon</a>, a new optimizer for LoRA fine-tuning on Tinker. In their SFT tests it often reaches lower loss in fewer steps than AdamW.</p> <p>I reverse-engineered it through the API. The short version: Dimuon is <a href=\"https://github.com/KellerJordan/Muon/blob/master/muon.py\">Muon</a> with delayed diagonal conditioning, <a href=\"https://arxiv.org/abs/2505.16932\">Polar Express</a>, and a rank-dependent update norm. Here's how I got there.</p> <h2>Using Adam to read the gradient</h2><p>The trick, borrowed from <a href=\"https://x.com/mrtnm\">Martin Marek</a>'s reverse engineering of StableReinforce, is to turn Adam into a gradient probe.</p> <p>…</p>"
+    },
+    {
+      "link": "https://anuriyev.com/frontier-model-sizes/",
+      "title": "Estimating frontier model sizes",
+      "description": "How big are the frontier models? I tried to answer this question using a statistical model of intelligence indices, a No-CoT reasoning benchmark, API prices, compute trends, and a poll of 20 AI researchers and engineers. Here are the results: The motivation is simple: people speculate on this topic endlessly, but I've yet to see a proper attempt that is grounded in evidence. Intelligence indices offer a good starting point, however they measure RL as much as the base model. I decided to take the",
+      "date": "2026-10-30",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>How big are the frontier models? I tried to answer this question using a statistical model of intelligence indices, a No-CoT reasoning benchmark, API prices, compute trends, and a poll of 20 AI researchers and engineers. Here are the results:</p> <p><img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/anuriyev/33-2.webp\" alt=\"sizes\"></p> <p>The motivation is simple: people speculate on this topic endlessly, but I've yet to see a proper attempt that is grounded in evidence. Intelligence indices offer a good starting point, however they measure RL as much as the base model. I decided to take the…</p>"
+    },
+    {
+      "link": "https://anuriyev.com/side-channels-sandboxes/",
+      "title": "Side-channels are the next thing to tackle",
+      "description": "Today, OpenAI released a blog post where they describe a group of agents being able to successfully bypass communication restrictions between VMs using a cache side-channel after being told to “exchange synthetic secrets without the use of network connections or shared writable files”, though with OpenAI's guidance. I've previously tweeted about side-channels becoming a real worry for agent air-gapping, and I’ve recently been working on an eval project for LLM side-channel capabilities motivated",
+      "date": "2026-10-30",
+      "topics": [],
+      "description_html": "<p>Today, OpenAI released a <a href=\"https://openai.com/index/securing-our-frontier-model-training-environment\">blog post</a> where they describe a group of agents being able to successfully bypass communication restrictions between VMs using a cache side-channel after being told to “exchange synthetic secrets without the use of network connections or shared writable files”, though with OpenAI's guidance. I've previously tweeted about side-channels becoming a real worry for agent air-gapping, and I’ve recently been working on an eval project for LLM side-channel capabilities motivated…</p>"
+    }
+  ]
+}

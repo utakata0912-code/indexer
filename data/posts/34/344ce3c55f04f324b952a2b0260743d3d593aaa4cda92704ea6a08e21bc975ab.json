@@ -1,0 +1,35 @@
+{
+  "url": "https://rosesecurity.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://rosesecurity.dev/2026/12/07/hiding-in-plain-sight.html",
+      "title": "Hiding in Plain Sight: A Supply Chain Attack on HashiCorp",
+      "description": "On December 5, 2026, a HashiCorp automation account began creating branches and opening pull requests across developer tooling, Terraform providers, and Vault. If you look at the titles and descriptions, the pull requests look like routine CI maintenance, but under the hood, the commits show code collecting runner information, searching for credentials, and testing whether an identity could reach HashiCorp’s internal Vault service. This attack occurred in plain sight, and the trail that led from",
+      "date": "2026-12-07",
+      "topics": [
+        "supply-chain-security"
+      ],
+      "description_html": "<p>On December 5, 2026, a HashiCorp automation account began creating branches and opening pull requests across developer tooling, Terraform providers, and Vault. If you look at the titles and descriptions, the pull requests look like routine CI maintenance, but under the hood, the commits show code collecting runner information, searching for credentials, and testing whether an identity could reach HashiCorp’s internal Vault service. This attack occurred in plain sight, and the trail that led from…</p>"
+    },
+    {
+      "link": "https://rosesecurity.dev/2026/10/09/why-we-do-what-we-do.html",
+      "title": "Why We Do What We Do",
+      "description": "“Simplicity means that the smallest solution that solves the entire problem is the best solution. It keeps the systems easy to understand and reduces complex component interactions that can cause debugging nightmares.” -The Practice of System and Network Administration In every infrastructure codebase I maintain, there’s a directory called docs/adr . It’s where I keep the architectural decision records (and regrets) that have accumulated over the years. The topics range from VPC CIDR allocations",
+      "date": "2026-10-09",
+      "topics": [],
+      "description_html": "<blockquote> <p><em>“Simplicity means that the smallest solution that solves the entire problem is the best solution. It keeps the systems easy to understand and reduces complex component interactions that can cause debugging nightmares.”</em> -The Practice of System and Network Administration</p> </blockquote> <p>In every infrastructure codebase I maintain, there’s a directory called <code>docs/adr</code>. It’s where I keep the architectural decision records (and regrets) that have accumulated over the years. The topics range from VPC CIDR allocations…</p>"
+    },
+    {
+      "link": "https://rosesecurity.dev/2026/08/21/aws-backups-for-everyone.html",
+      "title": "AWS Backups for Everyone",
+      "description": "A few days ago, I was poking around AWS Organizations and came across backup policies. I’ve written plenty of backup plans and schedules over the years, but I didn’t realize I could roll them out across an entire organization with a centrally managed policy. Wouldn’t it be handy if workload teams could simply tag resources for daily, weekly, or monthly backups while platform teams managed the policy centrally? After digging through the documentation, I found plenty of clickops and CloudFormation",
+      "date": "2026-08-21",
+      "topics": [
+        "backups",
+        "aws",
+        "terraform"
+      ],
+      "description_html": "<p>A few days ago, I was poking around AWS Organizations and came across backup policies. I’ve written plenty of backup plans and schedules over the years, but I didn’t realize I could roll them out across an entire organization with a centrally managed policy. Wouldn’t it be handy if workload teams could simply tag resources for daily, weekly, or monthly backups while platform teams managed the policy centrally? After digging through the documentation, I found plenty of clickops and CloudFormation…</p>"
+    }
+  ]
+}

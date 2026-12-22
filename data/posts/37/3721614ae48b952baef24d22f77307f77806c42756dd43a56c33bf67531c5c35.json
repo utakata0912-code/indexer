@@ -1,0 +1,36 @@
+{
+  "url": "https://arifordsham.com/feed",
+  "posts": [
+    {
+      "link": "https://arifordsham.com/rust-is-permissive/",
+      "title": "Rust is more permissive than C, but C has better concurrency support",
+      "description": "f() + g(); What happens if f and g touch the same bit of state? In Rust , this is perfectly valid, and f runs strictly before g . In C , this construct is not legal - it is ‘undefined behaviour.’ Your compiler won’t (can’t) disallow it, but it is allowed to assume that it never happens. This means that theoretically , a C compiler is allowed to automatically parallelize this code, but in Rust , we must wait for f to complete before g is able to run. Enjoy the rest of your day.",
+      "date": "2026-01-07",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<pre><code>f() + g();\n</code></pre> <p>What happens if <code>f</code> and <code>g</code> touch the same bit of state?</p> <ul> <li> <p>In <strong>Rust</strong>, this is perfectly valid, and <code>f</code> runs strictly before <code>g</code>.</p> </li> <li> <p>In <strong>C</strong>, this construct is not legal - it is ‘undefined behaviour.’ Your compiler won’t (can’t) disallow it, but it is allowed to assume that it never happens.</p> </li> </ul> <p>This means that <em>theoretically</em>, a <strong>C</strong> compiler is allowed to automatically parallelize this code, but in <strong>Rust</strong>, we must wait for <code>f</code> to complete before <code>g</code> is able to run.</p> <p>Enjoy the rest of your day.</p>"
+    },
+    {
+      "link": "https://arifordsham.com/run-linux-commands-without-installing/",
+      "title": "How to run Linux commands without installing",
+      "description": "Maybe you want to try out a Linux command, or use it as a one-off. If you’re like me, it makes you vaguely uneasy to have your machine littered with software you forgot why you installed. Wouldn’t it be nice if there was some way of running commands, from the Internet, without having them leaving residue on your machine? Sounds impossible, no? (Github Copilt is sitting on my shoulder, and it suggested Docker. Nice try, but not quite. Besides for the trouble of getting it set up, what if I want e",
+      "date": "2023-07-31",
+      "topics": [
+        "command-line",
+        "docker"
+      ],
+      "description_html": "<p>Maybe you want to try out a Linux command, or use it as a one-off. If you’re like me, it makes you vaguely uneasy to have your machine littered with software you forgot why you installed. Wouldn’t it be nice if there was some way of running commands, from the Internet, without having them leaving residue on your machine? Sounds impossible, no?</p> <p>(Github Copilt is sitting on my shoulder, and it suggested Docker. Nice try, but not quite. Besides for the trouble of getting it set up, what if I want e…</p>"
+    },
+    {
+      "link": "https://arifordsham.com/how-to-set-up-your-wfh-office/",
+      "title": "How To Set Up Your WFH Office",
+      "description": "Remote working brings a new level of work flexibility, but it does mean a lot of communication by video call. Video calling introduces challenges that are not present in trad face-to-face communication. Research shows that a huge proportion of the information exchange in a verbal conversation is non-verbal, including body language. Video calling either eliminates or reduces the fidelity of much of this ‘out of band’ information. If you talk with your hands, like I do, this can be left out of the",
+      "date": "2023-04-23",
+      "topics": [
+        "conversations"
+      ],
+      "description_html": "<p>Remote working brings a new level of work flexibility, but it does mean a lot of communication by video call.</p> <p>Video calling introduces challenges that are not present in trad face-to-face communication. Research shows that a huge proportion of the information exchange in a verbal conversation is non-verbal, including body language. Video calling either eliminates or reduces the fidelity of much of this ‘out of band’ information. If you talk with your hands, like I do, this can be left out of the…</p>"
+    }
+  ]
+}

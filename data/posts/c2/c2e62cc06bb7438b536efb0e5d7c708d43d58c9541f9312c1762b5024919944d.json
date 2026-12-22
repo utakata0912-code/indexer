@@ -1,0 +1,38 @@
+{
+  "url": "https://aconz2.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://aconz2.github.com/2026/09/09/muldiv.html",
+      "title": "BOGO div",
+      "description": "I read A faster way to convert a timestamp ➜ Hour, Min, Sec the other day and coincidentally I had been messing around with another problem involving the multiply by a magic number instead of division trick. In my problem I was trying to do this for a u16 in SIMD. AVX2 has mulhi_epu16 but not mulhi_epu32 so then you have to go all the way to mul_epu32 which takes us from 16 lanes down to just 4 if we have to do a full 32x32->64 bit multiply. So I was tinkering around trying to see what the small",
+      "date": "2026-09-09",
+      "topics": [
+        "low-level-programming"
+      ],
+      "description_html": "<p>I read <a href=\"https://www.benjoffe.com/fast-time-of-day\">A faster way to convert a timestamp ➜ Hour, Min, Sec</a> the other day and coincidentally I had been messing around with another problem involving the multiply by a magic number instead of division trick. In my problem I was trying to do this for a u16 in SIMD. AVX2 has <code>mulhi_epu16</code> but not <code>mulhi_epu32</code> so then you have to go all the way to <code>mul_epu32</code> which takes us from 16 lanes down to just 4 if we have to do a full 32x32-&gt;64 bit multiply.</p> <p>So I was tinkering around trying to see what the small…</p>"
+    },
+    {
+      "link": "https://aconz2.github.com/2026/08/07/Building-Python-Wheels-For-Raspberry-Pi-Zero.html",
+      "title": "Building Python Wheels For Raspberry Pi Zero",
+      "description": "It can be a pain if you need to install python packages on a Pi Zero and there are no wheels available because of the low memory and slow CPU. This is relevant for things that use Cython etc. There are a few things I came across in searching about this problem and here is what works well for me: Setup We’ll use qemu’s binfmt capability to translate binaries on the fly to let us run on amd64 with all our host memory. # I'm not positive qemu-user-static is necessary, I'm writing this up a few week",
+      "date": "2026-08-07",
+      "topics": [
+        "python",
+        "virtualization"
+      ],
+      "description_html": "<p>It can be a pain if you need to install python packages on a Pi Zero and there are no wheels available because of the low memory and slow CPU. This is relevant for things that use Cython etc.</p> <p>There are a few things I came across in searching about this problem and here is what works well for me:</p> <h1>Setup</h1> <p>We’ll use qemu’s binfmt capability to translate binaries on the fly to let us run on amd64 with all our host memory.</p> <pre><code># I'm not positive qemu-user-static is necessary, I'm writing this up a few week…</code></pre>"
+    },
+    {
+      "link": "https://aconz2.github.com/2026/04/15/Normalized-Cross-Correlation.html",
+      "title": "Normalized Cross Correlation",
+      "description": "I spent some time recently on a tool to OCR images which have been rendered (ie. Print To PDF not photographs) with a known font. I call that tool font-ocr or focr. Some fonts are particularly tricky with the difference between 1 (one) and lowercase l (letter el) like Courier or Courier New. So my approach was to take the known font, render each letter, and compare with the input image. Approach 1 My first approach required the user to specify the starting coordinates, font size, line height, an",
+      "date": "2026-04-15",
+      "topics": [
+        "fonts",
+        "ocr",
+        "unicode"
+      ],
+      "description_html": "<p>I spent some time recently on a tool to OCR images which have been rendered (ie. Print To PDF not photographs) with a known font. I call that tool <a href=\"https://github.com/aconz2/font-ocr\">font-ocr</a> or focr. Some fonts are particularly tricky with the difference between 1 (one) and lowercase l (letter el) like Courier or Courier New. So my approach was to take the known font, render each letter, and compare with the input image.</p> <h2>Approach 1</h2> <p>My first approach required the user to specify the starting coordinates, font size, line height, an…</p>"
+    }
+  ]
+}

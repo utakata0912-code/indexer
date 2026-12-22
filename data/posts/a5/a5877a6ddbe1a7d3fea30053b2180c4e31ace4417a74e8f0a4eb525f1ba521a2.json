@@ -1,0 +1,37 @@
+{
+  "url": "https://benfattori.com/atom/",
+  "posts": [
+    {
+      "link": "https://benfattori.com/upcast-and-avx2/",
+      "title": "UPCAST and AVX2",
+      "description": "Background One of tinygrad's AST axis optimizations is UPCAST (the yellow axes in DEBUG=2 output). To UPCAST an axis is to perform some amount of unrolling in the rendered code (thus increasing the amount of work done per core / thread). Once some of the operations have been unrolled, depending on the contiguity and alignment of the data, the loads and stores can also be vectorized. Upcasting is applied as a SPLIT OptOp , taking in the axis to apply the upcast to as well as the amount to upcast.",
+      "date": "2026-11-30",
+      "topics": [],
+      "description_html": "<h2>Background</h2><p>One of tinygrad's AST axis optimizations is <code>UPCAST</code> (the yellow axes in <code>DEBUG=2</code> output). To <code>UPCAST</code> an axis is to perform some amount of unrolling in the rendered code (thus increasing the amount of work done per core / thread). Once some of the operations have been unrolled, depending on the contiguity and alignment of the data, the loads and stores can also be vectorized.</p> <p>Upcasting is applied as a <code>SPLIT</code> <code>OptOp</code>, taking in the axis to apply the upcast to as well as the amount to upcast. T…</p>"
+    },
+    {
+      "link": "https://benfattori.com/profiled-ddpm/",
+      "title": "Profiling and Optimizing a CIFAR10 DDPM Training Loop",
+      "description": "TL;DR: I have a simple DDPM UNet training loop in PyTorch on CIFAR-10 that looks like this: ... running_loss = 0.0 for step in tqdm ( range ( n_train_steps ), total = n_train_steps ): batch , _ = next ( train_loader ) model . train () batch = batch . to ( \"cuda\" , non_blocking = True ) with torch . autocast ( device_type = \"cuda\" , dtype = torch . bfloat16 ): loss = ddpm . forward_batch ( batch ) loss . backward () running_loss += loss . item () torch . nn . utils . clip_grad_norm_ ( model . par",
+      "date": "2026-11-09",
+      "topics": [
+        "cuda",
+        "machine-learning",
+        "benchmarks"
+      ],
+      "description_html": "<p><strong>TL;DR:</strong> <img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/fattorib/ddpm_optimization_runtimes-1.webp\" alt=\"ddpm_optimization_runtimes\"></p> <p>I have a simple DDPM UNet training loop in PyTorch on CIFAR-10 that looks like this:</p> <pre>...\nrunning_loss = 0.0\nfor step in tqdm(range(n_train_steps), total=n_train_steps):\n    batch, _ = next(train_loader)\n\n    model.train()\n    batch = batch.to(\"cuda\", non_blocking=True)\n    with torch.autocast(device_type=\"cuda\", dtype=torch.bfloat16):\n        loss = ddpm.forward_batch(batch)\n    loss.backward()\n    running_loss += loss.item()\n    torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)\n    optimizer.step()\n    optimizer.zero…</pre>"
+    },
+    {
+      "link": "https://benfattori.com/overview-of-a-24-sparse-gemm/",
+      "title": "Implementing a 2:4 Sparse GEMM Kernel with Tensor Cores",
+      "description": "TL;DR: I have spent the last few months learning about and implementing a 2:4 bfloat16 Sparse GEMM kernel in CUDA. On a range of (nice) problem sizes it achieves between 94% and 98% the throughput of cuSPARSE. There are many excellent posts covering dense GEMM optimization in CUDA, building up the final kernel piece-by-piece, this post is not that. Instead, we will provide an overview of how sparse tensor cores work and then go over the details of the sparse GEMM kernel. The kernel code discusse",
+      "date": "2026-01-14",
+      "topics": [
+        "cuda",
+        "performance",
+        "cpu-cores"
+      ],
+      "description_html": "<p><strong>TL;DR:</strong> I have spent the last few months learning about and implementing a 2:4 bfloat16 Sparse GEMM kernel in CUDA. On a range of (nice) problem sizes it achieves between 94% and 98% the throughput of cuSPARSE. There are <a href=\"https://siboehm.com/articles/22/CUDA-MMM\">many</a> <a href=\"https://alexarmbr.github.io/2024/08/10/How-To-Write-A-Fast-Matrix-Multiplication-From-Scratch-With-Tensor-Cores.html\">excellent</a> <a href=\"https://www.spatters.ca/mma-matmul\">posts</a> covering dense GEMM optimization in CUDA, building up the final kernel piece-by-piece, this post is not that. Instead, we will provide an overview of how sparse tensor cores work and then go over the details of the sparse GEMM kernel.</p> <p>The kernel code discusse…</p>"
+    }
+  ]
+}

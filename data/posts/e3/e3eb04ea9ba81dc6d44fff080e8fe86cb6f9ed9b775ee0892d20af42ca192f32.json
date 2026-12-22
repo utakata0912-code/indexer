@@ -1,0 +1,34 @@
+{
+  "url": "https://chico.dev/feed.xml",
+  "posts": [
+    {
+      "link": "http://chico.dev/Compute-Has-A-Turkey-Problem/",
+      "title": "Compute has a turkey problem",
+      "description": "We are not used to seeing charts like this one. Most of us have spent our careers assuming that CPUs are abundant and will cost less next year. In 2026 that stopped being true, at least for a while. Hetzner raised its prices, citing component costs , and OVHcloud told customers to expect increases too . Further down the supply chain, Intel raised prices on CPUs it launched three years ago , and TSMC is charging more for all of its advanced nodes . Things were not always this way. The computer th",
+      "date": "2026-08-25",
+      "topics": [
+        "cpus"
+      ]
+    },
+    {
+      "link": "http://chico.dev/Mirror-Bridge-Open3D-71-Lines/",
+      "title": "Porting Open3D with mirror_bridge: 25,262 hand-written binding lines → 71 auto-generated",
+      "description": "Every point cloud above was computed in plain C++ and reached Python through a binding I didn’t write. No .def() , no trampoline classes, no keyword-arg boilerplate. Just bind_class<PointCloud>(m, \"PointCloud\") . Reflection fills in the rest at compile time. pybind11 mirror_bridge Hand-written binding lines (Open3D geom) 3,610 71 (51× less, auto-generated) PointCloud(list_of_1M_points) ctor 585 ms 19.6 ms (30× faster, §3) TL;DR 47 Open3D geometry classes bind with 0 hand-written lines . mirror_b",
+      "date": "2026-04-24",
+      "topics": [
+        "python"
+      ]
+    },
+    {
+      "link": "http://chico.dev/Mirror-Hash/",
+      "title": "std::hash Boilerplate Is Dead",
+      "description": "“I Love to Specialize Hash Functions for My C++ Classes” (No One, Ever) TL;DR: mirror_hash uses C++26 reflection to automatically generate hash functions for any class/struct. No macros, no annotations, no manual member lists. A trivially copyable Point{int, int} hashes in under 2ns. Passes all SMHasher tests. Works today with clang-p2996 . Writing std::hash specializations is one of those C++ rituals that nobody enjoys. You’ve probably done something like: struct Point { int x , y ; bool operat",
+      "date": "2025-12-20",
+      "topics": [
+        "hashing",
+        "c++",
+        "clang-llvm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://mareksuppa.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://mareksuppa.com/links/sk-bench-a-native-first-slovak-llm-benchmark/",
+      "title": "sk-bench: A native-first Slovak LLM benchmark",
+      "description": "Native-first benchmark for evaluating large language models in Slovak. Presented at EMNLP 2026.",
+      "date": "2026-10-24",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>Native-first benchmark for evaluating large language models in Slovak. Presented at EMNLP 2026.</p>"
+    },
+    {
+      "link": "https://mareksuppa.com/til/hermes-agent-formats-output-by-platform/",
+      "title": "Hermes Agent formats its output based on the platform you connect as",
+      "description": "I ran into this while building a chat UI against Hermes Agent , Nous Research’s self-hosted agent gateway. Replies over its HTTP API came back as plain text with bare URLs – no **bold** , no ## headings, no [label](url) – even though my UI renders Markdown. The same agent formats answers with Markdown when used from Slack. The reason why is that Hermes injects a per-platform hint into the system prompt depending on which platform adapter you connect through. Here is a short snippet from agent/sy",
+      "date": "2026-06-16",
+      "topics": [
+        "ai-agents",
+        "html",
+        "markdown"
+      ],
+      "description_html": "<p>I ran into this while building a chat UI against <a href=\"https://github.com/NousResearch/hermes-agent\">Hermes Agent</a>, Nous Research’s self-hosted agent gateway. Replies over its HTTP API came back as plain text with bare URLs – no <code>**bold**</code>, no <code>##</code> headings, no <code>[label](url)</code> – even though my UI renders Markdown. The same agent formats answers with Markdown when used from Slack.</p> <p>The reason why is that Hermes injects a per-platform hint into the system prompt depending on which platform adapter you connect through. Here is a short snippet from <a href=\"https://github.com/NousResearch/hermes-agent/blob/fd674af47fa6f6599bc83f639cab166529796b3c/agent/system_prompt.py#L321-L323\"><code>agent/syst…</code></a></p>"
+    },
+    {
+      "link": "https://mareksuppa.com/til/bash-dev-tcp-http-without-curl/",
+      "title": "Making HTTP requests from a container that has no curl, using bash /dev/tcp",
+      "description": "Edit: This has generated a nice discussion on Hacker News – check it out too! I needed to check that one container could reach another over an internal Docker network: a plain GET /health against a service on a shared network. The obvious move is curl http://service:8642/health . But this app image was stripped right down, with no curl or wget and nothing else around that I could use to open a socket.",
+      "date": "2026-06-16",
+      "topics": [
+        "curl",
+        "docker"
+      ],
+      "description_html": "<p><strong>Edit:</strong> This has generated a nice discussion on <a href=\"https://news.ycombinator.com/item?id=48558018\">Hacker News</a> – check it out too!</p> <p>I needed to check that one container could reach another over an internal Docker network: a plain <code>GET /health</code> against a service on a shared network. The obvious move is <code>curl http://service:8642/health</code>. But this app image was stripped right down, with no <code>curl</code> or <code>wget</code> and nothing else around that I could use to open a socket.</p>"
+    }
+  ]
+}

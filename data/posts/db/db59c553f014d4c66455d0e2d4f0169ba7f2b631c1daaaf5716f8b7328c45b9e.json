@@ -1,0 +1,37 @@
+{
+  "url": "http://panticz.de/rss.xml?destination=/&_exception_statuscode=404",
+  "posts": [
+    {
+      "link": "https://panticz.de/lego2",
+      "title": "LEGO - Automatic Certificates and HTTPS for everyone.",
+      "description": "LEGO - Automatic Certificates and HTTPS for everyone. ssl letsencrypt panticz 13. September 2026 - 23:35 Install LEGO LEGO_VERSION=$(curl -s https://api.github.com/repos/go-acme/lego/releases/latest | grep '\"tag_name\"' | cut -d'\"' -f4) curl -L \"https://github.com/go-acme/lego/releases/download/ ${LEGO_VERSION} /lego_ ${LEGO_VERSION} _linux_amd64.tar.gz\" | tar -xz sudo mv lego /usr/local/sbin sudo chown root:root /usr/local/sbin sudo chmod 644 /usr/local/sbin/lego LEGO with Hetzner # https://cons",
+      "date": "2026-09-13",
+      "topics": [
+        "tls",
+        "https"
+      ],
+      "description_html": " LEGO - Automatic Certificates and HTTPS for everyone. <ul> <li><a href=\"https://panticz.de/taxonomy/term/325\">ssl</a></li> <li><a href=\"https://panticz.de/taxonomy/term/360\">letsencrypt</a></li> </ul> panticz 13. September 2026 - 23:35 <p><strong>Install LEGO</strong></p> <pre><code>LEGO_VERSION=$(curl -s https://api.github.com/repos/go-acme/lego/releases/latest | grep '\"tag_name\"' | cut -d'\"' -f4)\ncurl -L \"https://github.com/go-acme/lego/releases/download/${LEGO_VERSION}/lego_${LEGO_VERSION}_linux_amd64.tar.gz\" | tar -xz\nsudo mv lego /usr/local/sbin\nsudo chown root:root /usr/local/sbin\nsudo chmod 644 /usr/local/sbin/lego</code></pre><p> <strong>LEGO with Hetzner</strong></p> <pre><code># https://console.…</code></pre>"
+    },
+    {
+      "link": "https://panticz.de/incus/wireguard",
+      "title": "Create Incus WireGuard container",
+      "description": "Create Incus WireGuard container incus wireguard panticz 28. August 2026 - 13:47 Create container CONTAINER=wireguard # Create Incus container incus launch images:ubuntu/ 26 . 04 ${CONTAINER} # update APT packages incus exec ${CONTAINER} -- bash -c \" export http_proxy= ${http_proxy} && apt update && apt -y dist-upgrade && apt -y autoremove\" # Install WireGuard incus exec ${CONTAINER} -- bash -c \" export http_proxy= ${http_proxy} && apt install -y wireguard iptables iputils-ping\" Configure UDP po",
+      "date": "2026-08-28",
+      "topics": [
+        "vpn"
+      ],
+      "description_html": " Create Incus WireGuard container <ul> <li><a href=\"https://panticz.de/taxonomy/term/434\">incus</a></li> <li><a href=\"https://panticz.de/taxonomy/term/396\">wireguard</a></li> </ul> panticz 28. August 2026 - 13:47 <p><strong>Create container</strong></p> <pre><code>CONTAINER=wireguard\n\n# Create Incus container\nincus launch images:ubuntu/26.04 ${CONTAINER}\n\n# update APT packages\nincus exec ${CONTAINER} -- bash -c \"export http_proxy=${http_proxy} &amp;&amp; apt update &amp;&amp; apt -y dist-upgrade &amp;&amp; apt -y autoremove\"\n\n# Install WireGuard\nincus exec ${CONTAINER} -- bash -c \"export http_proxy=${http_proxy} &amp;&amp; apt install -y wireguard iptables iputils-ping\"</code></pre><p> <strong>Configure UDP port forw…</strong></p>"
+    },
+    {
+      "link": "https://panticz.de/designate-letsencrypt",
+      "title": "Create LetsEncrypt wildcard certificate with LEGO and OpenStack Designate",
+      "description": "Create LetsEncrypt wildcard certificate with LEGO and OpenStack Designate letsencrypt panticz 15. August 2026 - 13:40 Download LEGO binary https://github.com/go-acme/lego/releases/ LEGO_VERSION=$(curl -s https://api.github.com/repos/go-acme/lego/releases/latest | grep '\"tag_name\"' | cut -d'\"' -f4) curl -L \"https://github.com/go-acme/lego/releases/download/ ${LEGO_VERSION} /lego_ ${LEGO_VERSION} _linux_amd64.tar.gz\" | tar -xz #sudo mv lego /usr/local/sbin mv lego ~/.local/bin/ #sudo chown root:ro",
+      "date": "2026-08-15",
+      "topics": [
+        "tls",
+        "lego"
+      ],
+      "description_html": " Create LetsEncrypt wildcard certificate with LEGO and OpenStack Designate <ul> <li><a href=\"https://panticz.de/taxonomy/term/360\">letsencrypt</a></li> </ul> panticz 15. August 2026 - 13:40 <p><strong>Download LEGO binary</strong><br> <a href=\"https://github.com/go-acme/lego/releases/\">https://github.com/go-acme/lego/releases/</a></p> <pre><code>LEGO_VERSION=$(curl -s https://api.github.com/repos/go-acme/lego/releases/latest | grep '\"tag_name\"' | cut -d'\"' -f4)\ncurl -L \"https://github.com/go-acme/lego/releases/download/${LEGO_VERSION}/lego_${LEGO_VERSION}_linux_amd64.tar.gz\" | tar -xz\n\n#sudo mv lego /usr/local/sbin\nmv lego ~/.local/bin/\n#sudo chown root:root /…</code></pre>"
+    }
+  ]
+}

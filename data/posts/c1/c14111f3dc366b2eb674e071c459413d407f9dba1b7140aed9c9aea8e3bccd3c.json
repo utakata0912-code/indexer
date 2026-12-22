@@ -1,0 +1,37 @@
+{
+  "url": "https://mariusbancila.ro/blog/feed/",
+  "posts": [
+    {
+      "link": "https://mariusbancila.ro/blog/2026/11/11/understanding-cpp26-hazard_pointers/",
+      "title": "Understanding C++26 hazard pointers",
+      "description": "The C++26 standard features a new header called <hazard_pointer> and a new class with the same name, which, together with hazard_pointer_obj_base , provides safe memory reclamation for lock-free data structures. In this article, we’ll see how all this works. The memory reclamation problem To understand why hazard_pointer exists, we first need to look at what makes memory management in concurrent code so difficult. Imagine a container, such as a linked list shared by dozens of threads. Most of th",
+      "date": "2026-11-11",
+      "topics": [
+        "pointers",
+        "concurrency"
+      ],
+      "description_html": "<p>The C++26 standard features a new header called <code>&lt;hazard_pointer&gt;</code> and a new class with the same name, which, together with <code>hazard_pointer_obj_base</code>, provides safe memory reclamation for lock-free data structures. In this article, we’ll see how all this works.</p> <h2>The memory reclamation problem</h2> <p>To understand why <code>hazard_pointer</code> exists, we first need to look at what makes memory management in concurrent code so difficult.</p> <p>Imagine a container, such as a linked list shared by dozens of threads. Most of the…</p>"
+    },
+    {
+      "link": "https://mariusbancila.ro/blog/2026/10/24/the-cpp26-inplace_vector-container/",
+      "title": "The C++26 inplace_vector container",
+      "description": "The C++26 standard features a new container called std::inplace_vector , that sits in between the std::array and std::vector containers. It’s a container with a compiled-time fix capacity – like std::array , but a runtime variable size – like std::vector . In this article, we will discuss how it works and when to use it. A tale of two containers Before we discuss std::inplace_vector , let’s briefly look at the other two mentioned containers: std::array is a container with a fixed size and capaci",
+      "date": "2026-10-24",
+      "topics": [
+        "c++"
+      ],
+      "description_html": "<p>The C++26 standard features a new container called <code>std::inplace_vector</code>, that sits in between the <code>std::array</code> and <code>std::vector</code> containers. It’s a container with a compiled-time fix capacity – like <code>std::array</code>, but a runtime variable size – like <code>std::vector</code>. In this article, we will discuss how it works and when to use it.</p> <h2>A tale of two containers</h2> <p>Before we discuss <code>std::inplace_vector</code>, let’s briefly look at the other two mentioned containers:</p> <ul> <li><code>std::array</code> is a container with a fixed size and capacity k…</li></ul>"
+    },
+    {
+      "link": "https://mariusbancila.ro/blog/2026/10/18/composite-objects-and-cpp26-the-stdpolymorphic-type/",
+      "title": "Composite objects and C++26 the std::polymorphic type",
+      "description": "In a previous article , I discussed the C++ std::indirect type and how it helps implementing the PImpl idiom. However, the std::indirect type was inducted in the standard alongside another type called std::polymorphic . This helps implementing composite classes, where composite means a class composed of member objects in an has-a relation, where the composite own the components which are part of its values. Examples include strategy objects, AST/expression-tree nodes, shapes-style hierarchies, p",
+      "date": "2026-10-18",
+      "topics": [
+        "c++",
+        "object-oriented"
+      ],
+      "description_html": "<p>In a <a href=\"https://mariusbancila.ro/blog/2026/07/23/the-pimpl-idiom-and-the-cpp26-stdindirect-type/\">previous article</a>, I discussed the C++ <code>std::indirect</code> type and how it helps implementing the PImpl idiom. However, the <code>std::indirect</code> type was inducted in the standard alongside another type called <code>std::polymorphic</code>. This helps implementing composite classes, where composite means a class composed of member objects in an has-a relation, where the composite own the components which are part of its values. Examples include strategy objects, AST/expression-tree nodes, shapes-style hierarchies, plu…</p>"
+    }
+  ]
+}

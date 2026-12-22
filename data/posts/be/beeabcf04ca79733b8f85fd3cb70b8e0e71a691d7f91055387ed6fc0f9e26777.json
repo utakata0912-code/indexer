@@ -1,0 +1,35 @@
+{
+  "url": "https://arkadiyt.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://arkadiyt.com/2026/05/13/removing-the-modem-and-gps-from-my-rav4/",
+      "title": "Removing the Modem and GPS from my 2024 RAV4 Hybrid",
+      "description": "Modern cars are computers on wheels - they have more sensors than you can count and are constantly phoning home with telemetry data like your location, speed, fuel levels, sudden accelerations/decelerations, video footage, driver attention data from eye monitoring systems, and hundreds of other data points. Cars have inward- and outward-facing cameras. They have microphones. They have always-on modems. It’s all enabled by default with difficult or meaningless opt-outs, and your data is monetized",
+      "date": "2026-05-13",
+      "topics": [
+        "modems"
+      ],
+      "description_html": "<p>Modern cars are computers on wheels - they have more sensors than you can count and are constantly phoning home with telemetry data like your location, speed, fuel levels, sudden accelerations/decelerations, video footage, driver attention data from eye monitoring systems, and hundreds of other data points. Cars have inward- and outward-facing cameras. They have microphones. They have always-on modems. It’s all enabled by default with difficult or meaningless opt-outs, and your data is monetized…</p>"
+    },
+    {
+      "link": "https://arkadiyt.com/2024/03/03/reverse-engineering-protobuf-definitiions-from-compiled-binaries/",
+      "title": "Reverse Engineering Protobuf Definitions From Compiled Binaries",
+      "description": "A few years ago I released protodump , a CLI for extracting full source protobuf definitions from compiled binaries (regardless of the target architecture). This can come in handy if you’re trying to reverse engineer an API used by a closed source binary, for instance. In this post I’ll explain how it works, but first, a demo: How does it work? To understand how it works, lets take a look at a small test.proto example: syntax = \"proto3\" ; option go_package = \"./;helloworld\" ; message HelloWorld",
+      "date": "2024-03-03",
+      "topics": [
+        "binaries"
+      ],
+      "description_html": "<p>A few years ago I released <a href=\"https://github.com/arkadiyt/protodump\">protodump</a>, a CLI for extracting full source protobuf definitions from compiled binaries (regardless of the target architecture). This can come in handy if you’re trying to reverse engineer an API used by a closed source binary, for instance. In this post I’ll explain how it works, but first, a demo:</p> <p><img src=\"https://raw.githubusercontent.com/arkadiyt/protodump/main/demo/demo.gif\" alt=\"Demo of protodump\"></p> <h3>How does it work?</h3> <p>To understand how it works, lets take a look at a small <code>test.proto</code> example:</p> <pre><code>syntax = \"proto3\";\n\noption go_package = \"./;helloworld\";\n\nmessage HelloWorld {\n  s…</code></pre>"
+    },
+    {
+      "link": "https://arkadiyt.com/2024/02/18/detecting-manual-aws-actions-an-update/",
+      "title": "Detecting Manual AWS Actions: An Update!",
+      "description": "Back in 2019 I published Detecting Manual AWS Console Actions , which continues to be one of the more popular articles on this blog. In this post I’ll do a refresh with what’s changed in my approach over the last 5 years. The primary 3 updates are: A new trigger mechanism An updated list of filtered IAM actions , and Detecting session name bypasses Note that this post assumes you have context from the prior post, so if you haven’t read that then I recommend at least giving it a skim first. The p",
+      "date": "2024-02-18",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<p>Back in 2019 I published <a href=\"https://arkadiyt.com/2019/11/12/detecting-manual-aws-console-actions/\">Detecting Manual AWS Console Actions</a>, which continues to be one of the more popular articles on this blog. In this post I’ll do a refresh with what’s changed in my approach over the last 5 years.</p> <p>The primary 3 updates are:</p> <ul> <li><a href=\"https://arkadiyt.com/2024/02/18/detecting-manual-aws-actions-an-update/#a-new-trigger-mechanism\">A new trigger mechanism</a></li> <li><a href=\"https://arkadiyt.com/2024/02/18/detecting-manual-aws-actions-an-update/#an-updated-list-of-filtered-iam-actions\">An updated list of filtered IAM actions</a>, and</li> <li><a href=\"https://arkadiyt.com/2024/02/18/detecting-manual-aws-actions-an-update/#detecting-session-name-bypasses\">Detecting session name bypasses</a></li> </ul> <p>Note that this post assumes you have context from the prior post, so if you haven’t read that then I recommend at least giving it a skim first. The pre…</p>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://aviadhaham.me/index.xml",
+  "posts": [
+    {
+      "link": "https://aviadhaham.me/posts/headless-obsidian-sync-ai-vault/",
+      "title": "Headless Obsidian Sync for an AI Vault",
+      "description": "I wanted my agent to write into the same Obsidian vault I use on my laptop, without giving the container direct access to my desktop. The setup ended up being pretty simple: a host-owned vault directory on the VPS a headless Obsidian Sync container the Hermes container mounting that same vault path a couple of basic permission guards That keeps Hermes inside the same note-taking flow I already use, while still keeping the host boundary clean. The storage model Hermes mounts the host tree directl",
+      "date": "2026-05-29",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I wanted my agent to write into the same Obsidian vault I use on my laptop, without giving the container direct access to my desktop. The setup ended up being pretty simple:</p> <ul> <li>a host-owned vault directory on the VPS</li> <li>a headless Obsidian Sync container</li> <li>the Hermes container mounting that same vault path</li> <li>a couple of basic permission guards</li> </ul> <p>That keeps Hermes inside the same note-taking flow I already use, while still keeping the host boundary clean.</p> <h2>The storage model</h2> <p>Hermes mounts the host tree directl…</p>"
+    },
+    {
+      "link": "https://aviadhaham.me/posts/implementing-gitops-with-argo-cd-and-applicationsets/",
+      "title": "Implementing Scalable GitOps With Argo CD and ApplicationSets: A Case Study",
+      "description": "This infrastructure was developed at Nexxen , where I’m currently employed. Transitioning from the inefficient “ App of Apps ” model, we adopted GitOps with Argo CD and ApplicationSet s for improved efficiency and reliability. The old system, with its hunderds of declarative Argo Application s and frequent manual changes them, was operationally taxing, error-prone and not scalable. The shift to a declarative GitOps approach using ApplicationSet s has significantly minimized manual interventions,",
+      "date": "2024-04-28",
+      "topics": [
+        "hardware-hacking"
+      ],
+      "description_html": "<blockquote> <p><em>This infrastructure was developed at <a href=\"https://nexxen.com\">Nexxen</a>, where I’m currently employed.</em></p> </blockquote> <p>Transitioning from the inefficient “<a href=\"https://argo-cd.readthedocs.io/en/stable/operator-manual/cluster-bootstrapping/#app-of-apps-pattern\">App of Apps</a>” model, we adopted GitOps with Argo CD and <code>ApplicationSet</code>s for improved efficiency and reliability. The old system, with its hunderds of declarative Argo <code>Application</code>s and frequent manual changes them, was operationally taxing, error-prone and not scalable.</p> <p>The shift to a declarative GitOps approach using <code>ApplicationSet</code>s has significantly minimized manual interventions, enhan…</p>"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://cipherlog.blogspot.com/feeds/posts/default?alt=atom",
+  "posts": [
+    {
+      "link": "https://cipherlog.blogspot.com/2026/09/chatgpt-again-designs-neo-angle-corner.html",
+      "title": "ChatGPT (again) designs a neo-angle corner shower stall",
+      "description": "Model: GPT-5.6 Sol I am designing a neo-angle corner shower stall that must fit within a 3ft x 3ft area. Because it's in the corner, two of the walls will be the full 36 inches. How wide should the remaining walls and the door be, if they are of equal size? Each of the two short walls and the door should be 21.09 inches wide. S=√2(36−S) S=36(2−√2)≈21.09\" That's it. That's the conversation. Obviously much smarter than GPT-4.",
+      "date": "2026-09-18",
+      "topics": [
+        "doors"
+      ]
+    },
+    {
+      "link": "https://cipherlog.blogspot.com/2022/07/installing-minimal-emacs-on-macos.html",
+      "title": "Installing a minimal emacs on macOS",
+      "description": "UPDATED 20260918 : Upstream source can be built with: CC=/usr/bin/clang CFLAGS='-arch arm64 -arch x86_64' LDFLAGS='-arch arm64 -arch x86_64' ./configure --disable-build-details --without-all --without-ns --without-modules --without-threads --with-xml2 --with-dumping=none --prefix=/usr/local Sadly, the folks over at Homebrew have decided not to maintain the emacs-nox package, which gave us a nice Terminal-only emacs editor. I spent some time playing with configurations today and got it to build j",
+      "date": "2026-09-18",
+      "topics": [
+        "emacs",
+        "clang-llvm"
+      ]
+    },
+    {
+      "link": "https://cipherlog.blogspot.com/2025/03/decrqm-how-to-issue-requests-with-dec.html",
+      "title": "DECRQM: How to issue requests with DEC Request Mode and get responses back",
+      "description": "Anyone who has gotten into the weeds regarding terminal emulators knows about ANSI escape sequences. These are useful for, say, printing out bold text from your program on the terminal. However, escape sequences are not only for controlling output. Escape sequences via STDIN and STDOUT form a communications channel between your program and the terminal it's running in. You can use this to get the cursor position , for example. One thing that took me a minute to connect the dots on, however, was",
+      "date": "2025-03-04",
+      "topics": [
+        "command-line"
+      ]
+    }
+  ]
+}

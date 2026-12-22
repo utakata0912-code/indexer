@@ -1,0 +1,39 @@
+{
+  "url": "https://hritik.sh/index.xml",
+  "posts": [
+    {
+      "link": "https://hritik.sh/posts/bad-inheritance/",
+      "title": "What happens when your child inherits a breakpoint",
+      "description": "If a process fork() s while debugging, will the child inherit the breakpoint ? In a rush ? Go to takeaways How does a debugger attach to a running process forking into 2 ? Will it automatically attach to two processes ? What if we change a function while we have a breakpoint, will it affect child and parent both ? Let’s try it out. #include<stdio.h> #include <unistd.h> #include <sys/types.h> void answer(){ // breakpoint int ans = 42; printf(\"the answer to life is %d\\n\", ans); } int main(){ int n",
+      "date": "2025-12-25",
+      "topics": [
+        "debugging",
+        "unix-processes"
+      ],
+      "description_html": "<blockquote> <p>If a process <code>fork()</code>s while debugging, will the child inherit the breakpoint ?</p></blockquote> <p><em>In a rush ? Go to <a href=\"https://hritik.sh/posts/bad-inheritance/#takeaways\">takeaways</a></em></p> <p>How does a debugger attach to a running process forking into 2 ? Will it automatically attach to two processes ? What if we change a function while we have a breakpoint, will it affect child and parent both ? Let’s try it out.</p> <pre><code>#include&lt;stdio.h&gt;\n#include &lt;unistd.h&gt;\n#include &lt;sys/types.h&gt;\n\nvoid answer(){\n  // breakpoint\n  int ans = 42;\n  printf(\"the answer to life is %d\\n\", ans);\n}\n\nint main(){\n  int na…</code></pre>"
+    },
+    {
+      "link": "https://hritik.sh/posts/airtel-ipv6-opening-ports/",
+      "title": "Open ports on local ipv6 devices to the internet",
+      "description": "I remember the days when I used to play with metasploit reverse_tcp but would never be able to get a connection while on the internet. It worked, but always on the local network. I later realized, the reason was CGNAT . My ISP never routed any open ports on my public IP. The world moved forward and IPv6 adoption increased. Now, both Airtel and Jio support IPv6. It is now easier than ever to expose local ports to the internet. Test if ipv6 is working ; curl -6 ipv6.google.com Listen on the ipv6 i",
+      "date": "2025-09-23",
+      "topics": [
+        "ipv6",
+        "network-ports",
+        "home-networking"
+      ],
+      "description_html": "<p>I remember the days when I used to play with metasploit <code>reverse_tcp</code> but would never be able to get a connection while on the internet. It worked, but always on the local network.</p> <p>I later realized, the reason was <a href=\"https://en.wikipedia.org/wiki/Carrier-grade_NAT\">CGNAT</a>. My ISP never routed any open ports on my public IP.</p> <p>The world moved forward and <code>IPv6</code> adoption increased. Now, both Airtel and Jio support IPv6. It is now easier than ever to expose local ports to the internet.</p> <ol> <li> <p>Test if ipv6 is working</p> <pre><code>; curl -6 ipv6.google.com</code></pre></li> <li> <p>Listen on the ipv6 in…</p></li></ol>"
+    },
+    {
+      "link": "https://hritik.sh/posts/rescue-me/",
+      "title": "Rescue me always",
+      "description": "My arch install broke because of a module rename . All I would see was something like Failed to open lvm (initramfs) Cannot open access to console, the root account is locked. See sulogin(8) man page for more details. See journal for logs - yada yada Since root was unable to be mounted, no journal persisted. Hence, I cannot see the journal logs, can I ? Anyway, the fix was simple. Get a rescue boot media like grml and regenerate initramfs using lvm2 instead of sd-lvm2 . Now, I was able to get gr",
+      "date": "2025-09-14",
+      "topics": [
+        "booting",
+        "arch-linux"
+      ],
+      "description_html": "<p>My arch install broke because of a <a href=\"https://bugs.archlinux.org/task/69591\">module rename</a>. All I would see was something like</p> <pre><code>Failed to open lvm\n(initramfs) Cannot open access to console, the root account is locked.\nSee sulogin(8) man page for more details.\n\nSee journal for logs - yada yada</code></pre><p>Since root was unable to be mounted, no journal persisted. Hence, I cannot see the journal logs, can I ?</p> <p>Anyway, the fix was simple. Get a rescue boot media like <a href=\"https://grml.org/\">grml</a> and regenerate <code>initramfs</code> using <code>lvm2</code> instead of <code>sd-lvm2</code>.</p> <p>Now, I was able to get <code>grml</code>…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://simonbc.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://simonbc.com/writing/do-agent-skills-matter/",
+      "title": "Do agent skills matter?",
+      "description": "I ran a quick test to find out. The short answer is yes, but a plain AGENTS.md matters almost as much, and it costs nothing. The experiment I'm building the fourth version of Skelcrew, a tool that runs coding agents unattended. When it was time to build the core, the part that decides what agents are allowed to do, I stopped to run a small experiment. Three agents, all Claude Opus 5.5 in Claude Code, built the same core from the same design docs, with no human in the loop. Each got a different s",
+      "date": "2026-10-09",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://simonbc.com/writing/factory-engineers/",
+      "title": "We are all becoming factory engineers",
+      "description": "\"We are all becoming factory engineers.\" That line is from Zach Lloyd's talk on software factories, which I highly recommend. Building the thing that builds the product In a software factory, agents do each step, from spec to code to review to ship. Each step has a clear job and a clear handover to the next. As a programmer, you are no longer building the product. You are building the thing that builds the product: the steps, the checks between them, and the rules the agents follow. Which basica",
+      "date": "2026-10-07",
+      "topics": [
+        "product-management",
+        "software-factories",
+        "industry"
+      ]
+    },
+    {
+      "link": "https://simonbc.com/writing/my-ai-shed/",
+      "title": "My AI shed",
+      "description": "This morning I finally got around to building myself an AI shed, as David Heinemeier Hansson calls it: a small server of my own where the agents live and work. The setup It's a small Hetzner server behind Tailscale, with Herdr and Skelcrew on it. Tailscale puts the server on a private network with my own devices, so I can reach it from my laptop or my phone without opening it up to the internet. Herdr and Skelcrew run on the server itself, so the agents keep working whether or not I'm connected.",
+      "date": "2026-10-05",
+      "topics": [
+        "ai-agents"
+      ]
+    }
+  ]
+}

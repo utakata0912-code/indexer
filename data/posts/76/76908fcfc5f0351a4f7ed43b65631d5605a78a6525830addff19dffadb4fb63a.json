@@ -1,0 +1,37 @@
+{
+  "url": "https://melchi.me/index.xml",
+  "posts": [
+    {
+      "link": "https://melchi.me/posts/kv-cache/",
+      "title": "Understanding KV Cache: The Hidden Memory Cost of Serving LLMs",
+      "description": "How attention architectures evolved to keep KV cache from eating your GPU, and what that means if you self-host. Already comfortable with KV cache and attention? Skip the theory and jump straight to the interactive KV Cache Calculator to size VRAM for your model, batch size, and target GPU. If you’re planning to self-host a large language model, you’ve probably sized VRAM based on parameters alone. A 70B model in BF16 needs roughly 140 GB just for weights. That’s the easy part: 70 billion parame",
+      "date": "2026-05-19",
+      "topics": [
+        "kv-cache",
+        "computer-memory"
+      ],
+      "description_html": "<p><em>How attention architectures evolved to keep KV cache from eating your GPU, and what that means if you self-host.</em></p> <blockquote> <p><strong>Already comfortable with KV cache and attention?</strong> Skip the theory and jump straight to the <a href=\"https://melchi.me/tools/kv-cache-calculator/\">interactive <strong>KV Cache Calculator</strong></a> to size VRAM for your model, batch size, and target GPU.</p> </blockquote> <p>If you’re planning to self-host a large language model, you’ve probably sized VRAM based on parameters alone. A 70B model in BF16 needs roughly <strong>140 GB</strong> just for weights. That’s the easy part: 70 billion parame…</p>"
+    },
+    {
+      "link": "https://melchi.me/posts/cloud/",
+      "title": "Cloud cost management",
+      "description": "TL;DR — Compute is usually the largest line item on your cloud bill. Bills tell you what you spent, not what you used. Measure utilisation with percentiles (P95/P99), not averages. Prefer always-on elastic infrastructure over scheduled shutdowns, and let Kubernetes bin-pack workloads to squeeze more value out of every node. Back in 2015, public cloud services were not well understood. Large enterprises debated whether migrating to the cloud would meet their security requirements, paralysed by fe",
+      "date": "2020-07-27",
+      "topics": [
+        "cloud"
+      ],
+      "description_html": "<blockquote> <p><strong>TL;DR</strong> — Compute is usually the largest line item on your cloud bill. Bills tell you what you spent, not what you used. Measure utilisation with percentiles (P95/P99), not averages. Prefer always-on elastic infrastructure over scheduled shutdowns, and let Kubernetes bin-pack workloads to squeeze more value out of every node.</p> </blockquote> <p>Back in 2015, public cloud services were not well understood. Large enterprises debated whether migrating to the cloud would meet their security requirements, paralysed by fe…</p>"
+    },
+    {
+      "link": "https://melchi.me/posts/golang/",
+      "title": "Rate limiting in Golang HTTP client",
+      "description": "I’ve been doing some interesting work with the team at MFlow writing HTTP clients that consume financial data, and it’s been eye-opening to see how different API platforms choose to protect their resources. Best practices for client-side rate limiting seem to be scarce when compared to server-side, so here are my thoughts on the subject and some code samples. TL;DR — wrap *http.Client and call limiter.Wait(ctx) before every request, where limiter is a *rate.Limiter from golang.org/x/time/rate .",
+      "date": "2019-12-01",
+      "topics": [
+        "rate-limiting",
+        "apis"
+      ],
+      "description_html": "<p>I’ve been doing some interesting work with the team at MFlow writing HTTP clients that consume financial data, and it’s been eye-opening to see how different API platforms choose to protect their resources. Best practices for <em>client-side</em> rate limiting seem to be scarce when compared to server-side, so here are my thoughts on the subject and some code samples.</p> <blockquote> <p><strong>TL;DR</strong> — wrap <code>*http.Client</code> and call <code>limiter.Wait(ctx)</code> before every request, where <code>limiter</code> is a <code>*rate.Limiter</code> from <a href=\"https://pkg.go.dev/golang.org/x/time/rate\"><code>golang.org/x/time/rate</code></a> .…</p></blockquote>"
+    }
+  ]
+}

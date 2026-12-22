@@ -1,0 +1,36 @@
+{
+  "url": "https://dmitrii.app/rss/",
+  "posts": [
+    {
+      "link": "https://dmitrii.app/typed-conversations-make-illegal-agent-dialogues-unrepresentable/",
+      "title": "Typed Conversations: Make Illegal Agent Dialogues Unrepresentable",
+      "description": "One Contract. Three Languages. Zero Illegal Dialogues. One 56-line contract file describes a booking dialogue: the phases, the edges between them, the form each phase puts in front of the user. Code generation turns it into Rust typestate for the server, Dart sealed classes for a Flutter client, and the JSON Schema the server publishes — 905 lines nobody writes, and nobody maintains, and CI fails if the three ever drift. Next to it sit eight dialogues that must not compile, each with the compile",
+      "date": "2026-08-07",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<h2>One Contract. Three Languages. Zero Illegal Dialogues.</h2><img src=\"https://dmitrii.app/content/images/2026/08/image.webp\" alt=\"Typed Conversations: Make Illegal Agent Dialogues Unrepresentable\"><p>One 56-line contract file describes a booking dialogue: the phases, the edges between them, the form each phase puts in front of the user. Code generation turns it into Rust typestate for the server, Dart sealed classes for a Flutter client, and the JSON Schema the server publishes — 905 lines nobody writes, and nobody maintains, and CI fails if the three ever drift. Next to it sit eight dialogues that must not compile, each with the compiler…</p>"
+    },
+    {
+      "link": "https://dmitrii.app/stateless-servers-stateful-payloads-sessions-vs-continuations-measured-in-rust/",
+      "title": "Stateless Servers, Stateful Payloads: Sessions vs Continuations, Measured in Rust",
+      "description": "One Protocol, Three Places to Keep State One rmcp v3 server — the SDK was three days old at measurement. Three state policies behind one trait (sticky memory, Redis store, sealed continuation), plus a held gRPC stream as reference (different transport and codec). 74,550 samples, six replicates; kill matrix, time-travel fork, 22 security tests; every raw CSV committed. Part 1 of the Typed Agents series. Source Code : github.com/zs-dima/sessions-vs-continuations Raw Data : results/ — every measure",
+      "date": "2026-07-30",
+      "topics": [
+        "concurrency"
+      ],
+      "description_html": "<h2>One Protocol, Three Places to Keep State</h2><img src=\"https://dmitrii.app/content/images/2026/07/Image_no-watermark.png\" alt=\"Stateless Servers, Stateful Payloads: Sessions vs Continuations, Measured in Rust\"><p>One rmcp v3 server — the SDK was three days old at measurement. Three state policies behind one trait (sticky memory, Redis store, sealed continuation), plus a held gRPC stream as reference (different transport and codec). 74,550 samples, six replicates; kill matrix, time-travel fork, 22 security tests; every raw CSV committed. Part 1 of the <em>Typed Agents</em> series.</p><p><strong>Source Code</strong>: <a href=\"https://github.com/zs-dima/sessions-vs-continuations?ref=dmitrii.app\">github.com/zs-dima/sessions-vs-continuations</a><br><strong>Raw Data</strong>: <a href=\"https://github.com/zs-dima/sessions-vs-continuations/tree/fc8007de50503cc28f6faa97f6f252e80d7beaa0/results?ref=dmitrii.app\">results/</a> — every measured rou…</p>"
+    },
+    {
+      "link": "https://dmitrii.app/api-first-design-grpc-rest-and-sse-from-a-single-source-of-truth-rust-flutter/",
+      "title": "API-First Design: gRPC, REST, and SSE from a Single Source of Truth — Rust & Flutter",
+      "description": "Define API once and get gRPC for mobile and desktop, REST with Server-Sent Events for browsers, and a complete OpenAPI 3.1 specification — all generated at build time, with zero drift. No single protocol serves every client well. Mobile and desktop thrive on gRPC; browsers expect REST. Maintaining two separate API contracts for the same service is a liability that grows with every endpoint and every release. We will explore the tension between gRPC and REST , evaluate existing bridging approache",
+      "date": "2026-02-14",
+      "topics": [
+        "apis",
+        "openapi"
+      ],
+      "description_html": "<blockquote>Define API once and get gRPC for mobile and desktop, REST with Server-Sent Events for browsers, and a complete OpenAPI 3.1 specification — all generated at build time, with zero drift.</blockquote><img src=\"https://dmitrii.app/content/images/2026/02/imgA.png\" alt=\"API-First Design: gRPC, REST, and SSE from a Single Source of Truth — Rust &amp; Flutter\"><p>No single protocol serves every client well. Mobile and desktop thrive on gRPC; browsers expect REST. Maintaining two separate API contracts for the same service is a liability that grows with every endpoint and every release.</p><p>We will explore the tension between <strong>gRPC</strong> and <strong>REST</strong>, evaluate existing bridging approaches,…</p>"
+    }
+  ]
+}

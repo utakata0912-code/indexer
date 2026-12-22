@@ -1,0 +1,34 @@
+{
+  "url": "https://carthage.software/en/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://carthage.software/blog/article/PHP-on-a-Whim-3-Who-Is-Allowed-to-Implement-This",
+      "title": "PHP, on a Whim #3: Who Is Allowed to Implement This?",
+      "description": "Interfaces are open by default, and that is usually a good thing. If I publish an interface like this: interface Logger { public function log(string $message): void; } anyone may implement it. A library can provide one logger, an application can provide another, and some poor bastard can write a logger that sends every message to the office printer if that is what the business requires. The interface describes a capability. It does not own every possible implementation of that capability. Some i",
+      "date": "2026-09-23",
+      "topics": [
+        "php",
+        "logging"
+      ]
+    },
+    {
+      "link": "https://carthage.software/blog/article/PHP-on-a-Whim-2-Stop-Calling-Everything-an-Array",
+      "title": "PHP, on a Whim #2: Stop Calling Everything an Array",
+      "description": "PHP has one data structure that does basically everything. $names = ['Mina', 'Ada']; $scores = ['Mina' => 97, 'Ada' => 91]; $player = ['Mina', 97]; $user = ['name' => 'Mina', 'score' => 97]; $seen = ['Mina' => true, 'Ada' => true]; Those values are doing five different jobs. The first is a list. The second is a dictionary. The third is pretending to be a tuple. The fourth is pretending to be a record. The fifth is pretending to be a set by storing a meaningless true beside every value. PHP calls",
+      "date": "2026-09-20",
+      "topics": [
+        "php"
+      ]
+    },
+    {
+      "link": "https://carthage.software/blog/article/PHP-on-a-Whim-1-What-If-Files-Had-Attributes",
+      "title": "PHP, on a Whim #1: What If Files Had Attributes?",
+      "description": "In the first post of this series, I said I wanted to look at Whim features beyond the usual reaction of “that syntax looks neat, I want it in PHP.” File attributes are a pretty good place to start. I added them for one fairly boring reason: I wanted to configure the Whim linter for an entire file. To do that properly, I first had to make files visible through reflection. Then, after the feature was already working, I realized that the combination of file attributes and file reflection could be u",
+      "date": "2026-09-18",
+      "topics": [
+        "php",
+        "files"
+      ]
+    }
+  ]
+}

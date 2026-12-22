@@ -1,0 +1,34 @@
+{
+  "url": "https://blog.mikebourgeous.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.mikebourgeous.com/2026/06/10/the-power-of-the-domain-specific-language/",
+      "title": "The power of the domain-specific language",
+      "description": "1 2 3 4 5 6 7 play synth ( 'midi.mid' ) { | midi | midi . env * midi . tone . ramp . filter ( :lowpass , cutoff : midi . frequency + midi . env ( range : 300 .. 1200 ), quality : midi . cc ( 1 , range : 2 .. 10 ) ) } The mb-sound synthesizer DSL Hey everyone! In this post I want to talk about a long-standing idea in software engineering for making development easier, called domain-specific languages , or DSLs. The term DSL can apply to diagramming layouts, document markup formats, and more, but",
+      "date": "2026-06-11",
+      "topics": [],
+      "description_html": " <table><tbody><tr><td><pre>1\n2\n3\n4\n5\n6\n7\n</pre></td><td><pre><code>play synth('midi.mid') { |midi|\n  midi.env * midi.tone.ramp.filter(\n    :lowpass,\n    cutoff: midi.frequency + midi.env(range: 300..1200),\n    quality: midi.cc(1, range: 2..10)\n  )\n}\n</code></pre></td></tr></tbody></table> <p>The <a href=\"https://github.com/mike-bourgeous/mb-sound\">mb-sound</a> synthesizer DSL</p> <p>Hey everyone! In this post I want to talk about a long-standing idea in software engineering for making development easier, called <a href=\"https://en.wikipedia.org/wiki/Domain-specific_language\">domain-specific languages</a>, or DSLs. The term DSL can apply to diagramming layouts, document markup formats, and more, but I want to focus specifically on domai…</p>"
+    },
+    {
+      "link": "https://blog.mikebourgeous.com/2026/02/21/from-midi-to-memory-corruption-how-one-typo-uncovered-two-bugs-in-ruby/",
+      "title": "From missing parentheses to memory corruption: how one typo crashed Ruby and uncovered two core bugs",
+      "description": "Ruby bug #21220 TLDR: Click here if you just want the highlights Ruby's range syntax has lower precedence than method invocation, so 1..16.size returns the Range 1..8 (probably 1..4 on 32-bit systems), while (1..16).size returns the Integer 16 . Because of this, we need to wrap a range in parentheses or store it in a variable when we want to call a method on the range. I missed the parentheses around a range during a late night coding session. Ruby parsed this as a flip-flop operator but my prog",
+      "date": "2026-02-21",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": " <p><a href=\"https://bugs.ruby-lang.org/issues/21220\"></a></p><a href=\"https://bugs.ruby-lang.org/issues/21220\"><img src=\"https://blog.mikebourgeous.com/images/2026/02/21/from-midi-to-memory-corruption-how-one-typo-uncovered-two-bugs-in-ruby/ruby_bug_21220.png\" alt=\"Ruby bug $21220\">Ruby bug #21220</a><p></p> <a href=\"https://blog.mikebourgeous.com/2026/02/21/from-midi-to-memory-corruption-how-one-typo-uncovered-two-bugs-in-ruby/#tldrsummary-content\">TLDR: Click here if you just want the highlights</a> <ul> <li>Ruby's range syntax has lower precedence than method invocation, so <code>1..16.size</code> returns the <code>Range</code> <code>1..8</code> (probably <code>1..4</code> on 32-bit systems), while <code>(1..16).size</code> returns the <code>Integer</code> <code>16</code>. Because of this, we need to wrap a range in parentheses or store it in a variable when we want to call a method on the range.</li> <li>I missed the parentheses around a range during a late night coding session.</li> <li>Ruby parsed this as a <a href=\"https://docs.ruby-lang.org/en/3.4/syntax/control_expressions_rdoc.html#label-Flip-Flop\">flip-flop operator</a> but my progr…</li></ul>"
+    },
+    {
+      "link": "https://blog.mikebourgeous.com/2026/02/15/can-ruby-do-audio-yes/",
+      "title": "Can Ruby do audio? Yes, yes it can. This video proves it.",
+      "description": "This video is about reverb. This post is about Ruby. Yet they are also part of a lifelong quest to find and redefine the edges of what people consider possible. A change of perspective can reveal the inherent simplicity within the apparently complex. This quest is incomplete and I don’t yet have the neat, packaged answer that ties everything together, but keep this idea in mind while you read and watch. Something you should know about me is that I like to learn about my tools by making them do t",
+      "date": "2026-02-15",
+      "topics": [
+        "ruby",
+        "audio"
+      ],
+      "description_html": " <p></p>This video is about reverb. This post is about Ruby. Yet they are also part of a lifelong quest to find and redefine the edges of what people consider possible. A change of perspective can reveal the inherent simplicity within the apparently complex. This quest is incomplete and I don’t yet have the neat, packaged answer that ties everything together, but keep this idea in mind while you read and watch.<p></p> <p>Something you should know about me is that I like to learn about my tools by making them do t…</p>"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://littlemaninmyhead.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://littlemaninmyhead.wordpress.com/2026/12/06/the-security-of-2048-bit-rsa-keys/",
+      "title": "The security of 2048-bit RSA keys",
+      "description": "On 2 December 2026, the NSA published the advisory Immediate Actions to Push Toward Post-Quantum , which has been the subject of a lot of interpretation on the internet (especially What to Make of the NSA Advisory ). What has been most talked about, which now seems to be increasingly believable , is an algorithmic advance in breaking elliptic curve cryptography. Less talked about is the statement that 3,072-bit RSA keys are acceptable in the interim but 2,048-bit keys are not . So I’m going to u",
+      "date": "2026-12-06",
+      "topics": [
+        "public-key-crypto",
+        "post-quantum",
+        "elliptic-curves"
+      ],
+      "description_html": " <p>On 2 December 2026, the NSA published the advisory <a href=\"https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF\">Immediate Actions to Push Toward Post-Quantum</a>, which has been the subject of a lot of interpretation on the internet (especially <a href=\"https://words.filippo.io/nsa-advisory/\">What to Make of the NSA Advisory</a>). What has been most talked about, which now seems to be increasingly <a href=\"https://runtimewire.com/article/bruce-schneier-says-a-reliable-source-told-him-ecc-p-256-was-broken\">believable</a>, is an algorithmic advance in breaking elliptic curve cryptography. Less talked about is the statement that <strong>3,072-bit RSA keys are acceptable in the interim but 2,048-bit keys are not</strong>. So I’m going to use t…</p>"
+    },
+    {
+      "link": "https://littlemaninmyhead.wordpress.com/2025/09/07/lessons-learned-from-doing-cryptographic-research-with-chatgpt/",
+      "title": "Lessons learned from doing cryptographic research with ChatGPT",
+      "description": "Following an earlier mostly successful experiment of vibe coding to build a simple JavaScript game , I decided to take it to the next level: see if I can use ChatGPT to assist me in discovering a new and improved algorithm for reversing JavaScript’s Math.rand( ) function . Specifically the research showed a new way to invert Xorshift128+ , and a way to translate that into a full inversion of Math.random( ) . There still needs to be more optimisations to make it practical (work in progress), but",
+      "date": "2025-09-07",
+      "topics": [
+        "chatgpt",
+        "random-numbers"
+      ],
+      "description_html": " <p>Following an earlier mostly successful experiment of vibe coding to build <a href=\"https://littlemaninmyhead.wordpress.com/2025/07/12/a-hobbyists-take-on-vibe-programming/\">a simple JavaScript game</a>, I decided to take it to the next level: see if I can use ChatGPT to assist me in discovering a new and improved algorithm for <a href=\"https://littlemaninmyhead.wordpress.com/2025/08/31/inverting-the-xorshift128-random-number-generator\">reversing JavaScript’s Math.rand( ) function</a>. Specifically the research showed a new way to invert <code>Xorshift128+</code>, and a way to translate that into a full inversion of <code>Math.random( )</code>. There still needs to be more optimisations to make it practical (work in progress), but it i…</p>"
+    },
+    {
+      "link": "https://littlemaninmyhead.wordpress.com/2025/08/31/inverting-the-xorshift128-random-number-generator/",
+      "title": "Inverting the Xorshift128+ random number generator",
+      "description": "CVE-2025-7783 is a very recent vulnerability affecting a lot of applications in the Node.js ecosystem including those which use axios or the deprecated request library. In all honesty, this vulnerability is really an edge case that is extremely unlikely to be exploited: it is dependent upon a number of events that are not normally present. One of those events is the attacker having access to five consecutive outputs of JavaScript Math.random( ) , which allows the attacker to predict future outpu",
+      "date": "2025-08-31",
+      "topics": [
+        "random-numbers",
+        "cve",
+        "security-vulnerabilities"
+      ],
+      "description_html": " <p><a href=\"https://hackerone.com/reports/2913312\">CVE-2025-7783</a> is a very recent vulnerability affecting a lot of applications in the Node.js ecosystem including those which use <a href=\"https://github.com/axios/axios/pull/6970\">axios</a> or the deprecated request library. In all honesty, this vulnerability is really an edge case that is extremely unlikely to be exploited: it is dependent upon a number of events that are not normally present. One of those events is the attacker having access to <em>five</em> consecutive outputs of JavaScript <code>Math.random( )</code>, which allows the attacker to predict future output…</p>"
+    }
+  ]
+}

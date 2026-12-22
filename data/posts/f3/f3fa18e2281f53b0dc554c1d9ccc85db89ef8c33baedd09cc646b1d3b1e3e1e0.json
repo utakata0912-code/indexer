@@ -1,0 +1,38 @@
+{
+  "url": "https://frogwizard.bearblog.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://frogwizard.bearblog.dev/reaper-tape-tempo-map/",
+      "title": "Map a drifting tape tempo onto the REAPER grid",
+      "description": "Demo takes from drummers and other players arrive as cassette recordings. Tape speed wobbles and the band drifts, so no single BPM fits and the grid slides off the music within a minute. To write and record new parts to a click, I tap along to a few beats and two ReaScripts build a tempo map that bends every 16 beats to follow the recording. B drop a \"beat\" marker on the beat (works while playing) Shift+B map the tempo in the time selection from those markers Ctrl+Shift+B remove all markers in t",
+      "date": "2026-12-15",
+      "topics": [
+        "tapes",
+        "music"
+      ],
+      "description_html": "<p>Demo takes from drummers and other players arrive as cassette recordings. Tape speed wobbles and the band drifts, so no single BPM fits and the grid slides off the music within a minute. To write and record new parts to a click, I tap along to a few beats and two ReaScripts build a tempo map that bends every 16 beats to follow the recording.</p> <pre>B             drop a \"beat\" marker on the beat (works while playing)\nShift+B       map the tempo in the time selection from those markers\nCtrl+Shift+B  remove all markers in t…</pre>"
+    },
+    {
+      "link": "https://frogwizard.bearblog.dev/customer-accounts-that-deploy-from-the-inside/",
+      "title": "Customer accounts that deploy from the inside",
+      "description": "Each customer gets its own AWS account, and everything that customer runs lives inside it. The usual setup puts the deploy tool outside and opens a path in: a bastion, a VPN, an SSH key on the Jenkins box. This one opens nothing. Jenkins never connects to a customer host. It asks AWS to start a build inside the customer's own network, and that build runs Terraform and Ansible from there. The pieces ┌─ git ───────────────┐ ┌─ jenkins account ─────┐ │ customers.yaml │ push │ │ │ bootstrap.yml ├───",
+      "date": "2026-12-08",
+      "topics": [
+        "aws",
+        "deployment"
+      ],
+      "description_html": "<p>Each customer gets its own AWS account, and everything that customer runs lives inside it.</p> <p>The usual setup puts the deploy tool outside and opens a path in: a bastion, a VPN, an SSH key on the Jenkins box. This one opens nothing. Jenkins never connects to a customer host. It asks AWS to start a build inside the customer's own network, and that build runs Terraform and Ansible from there.</p> <h2>The pieces</h2><pre> ┌─ git ───────────────┐       ┌─ jenkins account ─────┐\n │ customers.yaml      │ push  │                       │\n │ bootstrap.yml       ├───…</pre>"
+    },
+    {
+      "link": "https://frogwizard.bearblog.dev/no-api-bearblog-cli/",
+      "title": "Driving an API-less blog from a Python CLI",
+      "description": "This blog is a git repo of markdown files, pushed live by a single-file Python CLI. Bear Blog has no public API, so the CLI logs in with account credentials, keeps the session cookie, and drives the same dashboard forms the web UI uses. This page describes it in enough detail that a coding agent can rebuild it without the source. python bearblog.py list # uid + title of every post python bearblog.py get <uid> -o post.md # download a post python bearblog.py new post.md # create and publish from a",
+      "date": "2026-12-08",
+      "topics": [
+        "bear-blog",
+        "python"
+      ],
+      "description_html": "<p>This blog is a git repo of markdown files, pushed live by a single-file Python CLI. Bear Blog has no public API, so the CLI logs in with account credentials, keeps the session cookie, and drives the same dashboard forms the web UI uses. This page describes it in enough detail that a coding agent can rebuild it without the source.</p> <pre>python bearblog.py list                 # uid + title of every post\npython bearblog.py get &lt;uid&gt; -o post.md # download a post\npython bearblog.py new post.md          # create and publish from a…</pre>"
+    }
+  ]
+}

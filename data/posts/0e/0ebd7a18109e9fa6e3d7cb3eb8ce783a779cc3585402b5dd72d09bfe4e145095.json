@@ -1,0 +1,36 @@
+{
+  "url": "https://thinkingeek.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://thinkingeek.com/2026/12/12/initial-experiment-with-jj/",
+      "title": "Initial experimentation with jj",
+      "description": "Jujutsu, jj for short, is a new tool in the space of version control systems (VCS) that builds on top of the very well-established git . At my day job, a colleague and I have been running a small experiment using jj to see whether it fits our usual workflows. Git is good git as a VCS is a powerful tool. I don’t consider myself a power user of git, after all, I only use a reduced set of its functionality, but when you drive a tool daily, you quickly identify the rough edges. In recent years, a nu",
+      "date": "2026-12-12",
+      "topics": [
+        "jj-vcs",
+        "git"
+      ],
+      "description_html": "<p>Jujutsu, <code>jj</code> for short, is a new tool in the space of version control systems (VCS) that builds on top of the very well-established <code>git</code>. At my day job, a colleague and I have been running a small experiment using <code>jj</code> to see whether it fits our usual workflows.</p> <h1>Git is good</h1> <p><code>git</code> as a VCS is a powerful tool. I don’t consider myself a power user of git, after all, I only use a reduced set of its functionality, but when you drive a tool daily, you quickly identify the rough edges.</p> <p>In recent years, a num…</p>"
+    },
+    {
+      "link": "https://thinkingeek.com/2026/06/06/compute-vlast-part-3/",
+      "title": "The last bit – Part 3",
+      "description": "In the first instalment of this series, we saw a few alternatives to compute the last bit of a mask. Turns out there is yet another way to do compute it, but it relies on a policy of RVV. Let’s see this approach and use it to talk about why RVV has policies. The last bit Recall, from the first part , that we want to compute the last bit in a mask, that is, the highest numbered element that is set (enabled) in the mask. | element number | | | | 7 6 5 4 3 2 1 0 | vlast.m -------+------------------",
+      "date": "2026-06-06",
+      "topics": [
+        "binary-bits"
+      ],
+      "description_html": "<p>In the first instalment of this series, we saw a few alternatives to compute the last bit of a mask. Turns out there is yet another way to do compute it, but it relies on a policy of RVV. Let’s see this approach and use it to talk about why RVV has policies.</p> <h1>The last bit</h1> <p>Recall, from the <a href=\"https://thinkingeek.com/2026/05/28/compute-vlast-part-1/\">first part</a>, that we want to compute the last bit in a mask, that is, the highest numbered element that is set (enabled) in the mask.</p> <pre><code>       | element number   |\n       |                  |\n       | 7 6 5 4 3 2 1 0  | vlast.m\n-------+------------------+…</code></pre>"
+    },
+    {
+      "link": "https://thinkingeek.com/2026/05/30/compute-vlast-part-2/",
+      "title": "The last bit – Part 2",
+      "description": "In the previous part we ended with a nifty way of computing the last bit of a mask using the prefix sum. The key of the approch is based on the fact that the last element of the prefix sum of a mask is either the population count or population count minus one. Let’s prove that using Lean. What we want to prove Given the following two definitions, we want to prove the presented Theorem. 0 \\end{array} \\right. ~ \\\\ ~ \\\\ \\mathbf{Theorem}. k > 0 \\rightarrow w_{k-1} = \\mathrm{popc}~v \\vee w_{k-1} = \\m",
+      "date": "2026-05-30",
+      "topics": [
+        "math-proofs"
+      ],
+      "description_html": "<p>In the <a href=\"https://thinkingeek.com/2026/05/28/compute-vlast-part-1/\">previous part</a> we ended with a nifty way of computing the last bit of a mask using the prefix sum. The key of the approch is based on the fact that the last element of the prefix sum of a mask is either the population count or population count minus one.</p> <p>Let’s prove that using Lean.</p> <h1>What we want to prove</h1> <p>Given the following two definitions, we want to prove the presented Theorem.</p> <img src=\"https://thinkingeek.com/assets/images/popc-theorem.svg\" alt=\"Definifitions of popc and prefixsum\"> <p>This is pretty obvious after thinking about it for a bit but we will prove it anyways.</p> <h1>Lean</h1> <p>Lean is a functiona…</p>"
+    }
+  ]
+}

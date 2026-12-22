@@ -1,0 +1,34 @@
+{
+  "url": "https://yurikoval.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://yurikoval.com/blog/managing-development-secrets-on-a-mac.html",
+      "title": "Managing Development Secrets on a Mac: Keychain, 1Password CLI, and direnv",
+      "description": "I once pushed a real API key to a public GitHub repo. It was in a “temporary” config that I hadn’t touched in a while. Thankfully, GitHub’s secret scanning emailed me, and nothing bad came of it. This problem is becoming more relevant in recent years with AI skills requiring machine-wide configs for external access to MCPs and APIs, which would otherwise end up in regular rc dotfiles . That scare forced me to clean up and rethink how I store secrets on my Mac, and I’ve been running the same setu",
+      "date": "2026-07-06",
+      "topics": [
+        "secrets-management",
+        "github"
+      ]
+    },
+    {
+      "link": "https://yurikoval.com/blog/manage-ai-config-with-dotfiles.html",
+      "title": "Manage Your Claude Code Config with Dotfiles and GNU Stow",
+      "description": "Track your coding agent’s config in a dotfiles repo. I did this using git with GNU Stow , and it helps me in two ways: I can roll back a skill that broke after one edit too many, and I can clone my setup on a new dev machine with one command. Here’s how you can do the same. Your AI config is a codebase now “Claude Code config” used to mean a settings file and maybe a CLAUDE.md . Mine now holds skills, hooks, plugins, slash commands, subagents, workflows, and MCP server definitions. I’m probably",
+      "date": "2026-07-02",
+      "topics": [
+        "claude-code",
+        "ai-coding"
+      ]
+    },
+    {
+      "link": "https://yurikoval.com/blog/lyra-prompt.html",
+      "title": "Lyra Prompt: A Simple Way to Write Better AI Prompts",
+      "description": "AI is changing fast. What started out as API calls became chat UIs. Prompt engineering turned into context engineering, then agentic coding, then harness engineering, all within about two years. Sometimes the new replaces the old, sometimes it just stacks on top. Through all of it, the thing I keep coming back to is prompt engineering (context engineering, by extension). One prompt in particular: the Lyra prompt. What is the Lyra prompt? Lyra is a meta-prompt: a prompt optimizer you paste into C",
+      "date": "2026-07-01",
+      "topics": [
+        "prompt-engineering"
+      ]
+    }
+  ]
+}

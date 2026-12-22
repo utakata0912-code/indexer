@@ -1,0 +1,37 @@
+{
+  "url": "https://feeds.feedburner.com/nvie",
+  "posts": [
+    {
+      "link": "https://nvie.com/posts/better-package-management/",
+      "title": "Better Package Management",
+      "description": "Update (Feb 2026): This article is really really old. You probably want to use uv today. Update (March 2019): The Python packaging landscape has changed significantly since I first wrote this post. Your choice today is mostly between using pip-tools directly, using Pipenv (which is a Swiss army knife kind of tool that internally relies on pip-tools), or newer tooling like Poetry . A good post to help you decide which is the tool to best fit your use case is Python Application Dependency Manageme",
+      "date": "2026-02-19",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<blockquote> <p><strong>Update</strong> (Feb 2026): This article is really really old. You probably want to use <code>uv</code> today.<br> <strong>Update</strong> (March 2019): The Python packaging landscape has changed significantly since I first wrote this post. Your choice today is mostly between using <a href=\"https://github.com/jazzband/pip-tools\">pip-tools</a> directly, using <a href=\"https://docs.pipenv.org/\">Pipenv</a> (which is a Swiss army knife kind of tool that internally relies on pip-tools), or newer tooling like <a href=\"https://poetry.eustace.io/\">Poetry</a>. A good post to help you decide which is the tool to best fit your use case is <a href=\"https://hynek.me/articles/python-app-deps-2018/\">Python Application Dependency Managemen…</a></p></blockquote>"
+    },
+    {
+      "link": "https://nvie.com/posts/15-years-later/",
+      "title": "15+ years later, Microsoft morged my diagram",
+      "description": "A few days ago, people started tagging me on Bluesky and Hacker News about a diagram on Microsoft's Learn portal. It looked... familiar. In 2010, I wrote A successful Git branching model and created a diagram to go with it. I designed that diagram in Apple Keynote, at the time obsessing over the colors, the curves, and the layout until it clearly communicated how branches relate to each other over time. I also published the source file so others could build on it. That diagram has since spread e",
+      "date": "2026-02-18",
+      "topics": [
+        "diagrams",
+        "git"
+      ],
+      "description_html": "<p>A few days ago, people started tagging me on Bluesky and Hacker News about a diagram on Microsoft's Learn portal. It looked... familiar.</p> <p>In 2010, I wrote <a href=\"https://nvie.com/posts/a-successful-git-branching-model/\">A successful Git branching model</a> and created a diagram to go with it. I designed that diagram in Apple Keynote, at the time obsessing over the colors, the curves, and the layout until it clearly communicated how branches relate to each other over time. I also published the source file so others could build on it. That diagram has since spread e…</p>"
+    },
+    {
+      "link": "https://nvie.com/posts/why-every-on-an-empty-list-is-true/",
+      "title": "Why .every() on an empty list is true",
+      "description": "We can all pretty intuitively understand how .some() and .every() predicate expressions on lists work. Let's define a list of Simpsons: const simpsons = [ { name : 'Homer' , age : 39 }, { name : 'Marge' , age : 37 }, { name : 'Bart' , age : 13 }, { name : 'Lisa' , age : 11 }, { name : 'Maggie' , age : 4 }, ]; And a predicate to tell if someone is an adult: function isAdult ( simpson ) { return simpson . age >= 18 ; } Then, these statements are pretty obvious: simpsons . some ( isAdult ); // => t",
+      "date": "2021-12-06",
+      "topics": [
+        "syntax",
+        "equality"
+      ],
+      "description_html": "<p>We can all pretty intuitively understand how <code>.some()</code> and <code>.every()</code> predicate expressions on lists work.</p> <p>Let's define a list of Simpsons:</p> <pre><code>const simpsons = [\n  { name: 'Homer', age: 39 },\n  { name: 'Marge', age: 37 },\n  { name: 'Bart', age: 13 },\n  { name: 'Lisa', age: 11 },\n  { name: 'Maggie', age: 4 },\n];\n</code></pre> <p>And a predicate to tell if someone is an adult:</p> <pre><code>function isAdult(simpson) {\n  return simpson.age &gt;= 18;\n}\n</code></pre> <p>Then, these statements are pretty obvious:</p> <pre><code>simpsons.some(isAdult);   // =&gt; true, because Homer and Mar…</code></pre>"
+    }
+  ]
+}

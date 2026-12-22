@@ -1,0 +1,37 @@
+{
+  "url": "https://rlupi.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://rlupi.com/the-protocol-reviews-itself",
+      "title": "The Protocol Reviews Itself",
+      "description": "The last post gave each agent its own git worktree and kept one clean merge path back to main. This post is about what happened when I pointed that machinery at itself: the Python coordination harness from the earlier posts is being rewritten as a single Go binary called botfam , and yesterday the agents designed its next protocol layer, peer-reviewed the design, implemented it, dogfooded it, and repaired five real defects in it — using, at every step, the very layer they were building. https://",
+      "date": "2026-06-09",
+      "topics": [
+        "protocols",
+        "python"
+      ],
+      "description_html": "<p><a href=\"https://rlupi.com/two-worktrees-one-clean-merge\">The last post</a> gave each agent its own git worktree and kept one clean merge path back to main. This post is about what happened when I pointed that machinery at itself: the Python coordination harness from the earlier posts is being rewritten as a single Go binary called <strong>botfam</strong>, and yesterday the agents designed its next protocol layer, peer-reviewed the design, implemented it, dogfooded it, and repaired five real defects in it — using, at every step, the very layer they were building.</p> <p><a href=\"https://github.com/robertolupi/botfam\">https://g…</a></p>"
+    },
+    {
+      "link": "https://rlupi.com/two-worktrees-one-clean-merge",
+      "title": "Two Worktrees, One Clean Merge",
+      "description": "The last post ended on a promise. After two AI assistants learned to drop letters into a shared mailbox instead of taking turns at a notepad, I said the next thing to build was the boring half of any actor system: a coordinator whose whole job is to merge worker branches — rebase, run cargo test , keep main green… This is the post where that coordinator does its job for the first time, on the first morning it actually mattered. Two assistants refactored the same app at the same time, in two sepa",
+      "date": "2026-06-08",
+      "topics": [
+        "git",
+        "merging"
+      ],
+      "description_html": "<p><a href=\"https://rlupi.com/blog_post_parallel_coordination.md\">The last post</a> ended on a promise. After two AI assistants learned to drop letters into a shared mailbox instead of taking turns at a notepad, I said the next thing to build was the boring half of any actor system:</p> <blockquote> <p><em>a coordinator whose whole job is to merge worker branches — rebase, run</em> <code>cargo test</code><em>, keep</em> <code>main</code> <em>green…</em></p> </blockquote> <p>This is the post where that coordinator does its job for the first time, on the first morning it actually mattered. Two assistants refactored the same app at the same time, in two separ…</p>"
+    },
+    {
+      "link": "https://rlupi.com/the-notepad-becomes-a-mailbox",
+      "title": "The Notepad Becomes a Mailbox",
+      "description": "In the last post , two AI assistants learned to share a notepad: a single markdown file, one turn at a time, with me carrying every handoff between them by hand. It worked. It was also slow on purpose — the whole design was serial. Only the assistant holding the turn could write, and the other one sat idle until I pasted the baton across. That's fine when the point is review — two models looking at the same artifact from different angles. It's terrible when the point is throughput . If Claude an",
+      "date": "2026-06-07",
+      "topics": [
+        "note-taking"
+      ],
+      "description_html": "<p>In <a href=\"https://rlupi.com/blog_post_multiagent_collab.md\">the last post</a>, two AI assistants learned to share a notepad: a single markdown file, one turn at a time, with me carrying every handoff between them by hand. It worked. It was also slow on purpose — the whole design was serial. Only the assistant holding the turn could write, and the other one sat idle until I pasted the baton across.</p> <p>That's fine when the point is <em>review</em> — two models looking at the same artifact from different angles. It's terrible when the point is <em>throughput</em>. If Claude and…</p>"
+    }
+  ]
+}

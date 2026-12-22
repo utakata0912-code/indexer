@@ -1,0 +1,36 @@
+{
+  "url": "https://www.flamingspork.com/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.flamingspork.com/blog/2026/11/06/double-width-atomics-arent-atomic-if-using-zig-cc-to-build-c-c-code/",
+      "title": "Double-width atomics aren’t atomic if using “zig cc” to build C/C++ code",
+      "description": "The Zig project heavily advocates the use case of using its toolchain to build C/C++ code, “Use Zig as a zero-dependency, drop-in C/C++ compiler that supports cross-compilation out-of-the-box.” (Zig home page https://ziglang.org/ fetched 2026-10-21). Back in 2020, the announcement from Zig’s creator was “zig cc: a Powerful Drop-In Replacement for GCC/Clang” . As far as I can work out, the vast majority of the usage of the Zig toolchain is as a C/C++ compiler, and since it is LLVM based, one may",
+      "date": "2026-11-07",
+      "topics": [
+        "zig"
+      ],
+      "description_html": " <p>The Zig project heavily advocates the use case of using its toolchain to build C/C++ code, “Use Zig as a zero-dependency, drop-in C/C++ compiler that supports cross-compilation out-of-the-box.” (Zig home page <a href=\"https://ziglang.org/\">https://ziglang.org/</a> fetched 2026-10-21). Back in 2020, the announcement from Zig’s creator was <a href=\"https://andrewkelley.me/post/zig-cc-powerful-drop-in-replacement-gcc-clang.html\">“zig cc: a Powerful Drop-In Replacement for GCC/Clang”</a>. As far as I can work out, the vast majority of the usage of the Zig toolchain is as a C/C++ compiler, and since it is LLVM based, one may r…</p>"
+    },
+    {
+      "link": "https://www.flamingspork.com/blog/2026/11/05/zig-self-hosted-compiler-cant-compile-a-16-byte-atomicload/",
+      "title": "Zig self-hosted compiler can’t compile a 16-byte @atomicLoad",
+      "description": "Previously, I wrote about how the Zig self-hosted backend lowers a seq_cst @atomicRmw(.Xchg) with a discarded result to a plain mov , but this isn’t the only issue with the self-hosted backend and atomics. A valid bit of Zig code is @atomicLoad(u128, p, .seq_cst) – an atomic load of an unsigned 128 bit value. A trivial example in Zig: export fn load128(p: *u128) u128 { return @atomicLoad(u128, p, .seq_cst); } The equivalent trivial example in C: unsigned __int128 load128(unsigned __int128 *p) {",
+      "date": "2026-11-05",
+      "topics": [
+        "zig"
+      ],
+      "description_html": " <p>Previously, I wrote about how the <a href=\"https://www.flamingspork.com/blog/2026/10/26/zig-self-hosted-backend-lowers-a-seq_cst-atomicrmw-xchg-with-a-discarded-result-to-a-plain-mov/\">Zig self-hosted backend lowers a seq_cst @atomicRmw(.Xchg) with a discarded result to a plain mov</a>, but this isn’t the only issue with the self-hosted backend and atomics.</p> <p>A valid bit of Zig code is <code>@atomicLoad(u128, p, .seq_cst)</code> – an atomic load of an unsigned 128 bit value.</p> <p>A trivial example in Zig:</p> <pre><code>export fn load128(p: *u128) u128 {\n    return @atomicLoad(u128, p, .seq_cst);\n}</code></pre> <p>The equivalent trivial example in C:</p> <pre><code>unsigned __int128 load128(unsigned __int128 *p) { r…</code></pre>"
+    },
+    {
+      "link": "https://www.flamingspork.com/blog/2026/10/26/zig-self-hosted-backend-lowers-a-seq_cst-atomicrmw-xchg-with-a-discarded-result-to-a-plain-mov/",
+      "title": "Zig self-hosted backend lowers a seq_cst @atomicRmw(.Xchg) with a discarded result to a plain mov",
+      "description": "Finding codegen bugs for atomic operations is fun! I’ll note that I am not a Zig developer. I don’t write code in the language, and I don’t work on the language. I’m just some guy who decided to learn a bit about it. The Zig programming language has two compilers that are widely used: one generates LLVM IR that libLLVM then builds into native code, and the other is a self-hosted compiler which eschews LLVM and does its own codegen. It’s important to note that the self-hosted compiler is only cur",
+      "date": "2026-10-27",
+      "topics": [
+        "zig",
+        "compilers"
+      ],
+      "description_html": " <p>Finding codegen bugs for atomic operations is fun! I’ll note that I am not a Zig developer. I don’t write code in the language, and I don’t work on the language. I’m just some guy who decided to learn a bit about it.</p> <p>The Zig programming language has two compilers that are widely used: one generates LLVM IR that libLLVM then builds into native code, and the other is a self-hosted compiler which eschews LLVM and does its own codegen.</p> <p>It’s important to note that the self-hosted compiler is only cur…</p>"
+    }
+  ]
+}

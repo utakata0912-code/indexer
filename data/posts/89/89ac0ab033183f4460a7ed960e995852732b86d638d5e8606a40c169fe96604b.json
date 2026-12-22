@@ -1,0 +1,38 @@
+{
+  "url": "https://agniva.me/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "An ode to the old ways",
+      "description": "When I was a kid in middle school (Class VI in the Indian education system), I can vividly remember learning about the “Five Generations of Computer”. The first few generations were about vacuum tubes and transistors, then came the integrated circuit. The current generation was the fourth - the age of microprocessors. But there was a fifth generation - the age of Artificial Intelligence. At that time, it was just something to learn in a chapter. A piece of syllabus trivia to be memorized for an",
+      "date": "2026-07-19",
+      "topics": [
+        "computer-memories",
+        "computer-history"
+      ],
+      "description_html": "<p>When I was a kid in middle school (Class VI in the Indian education system), I can vividly remember learning about the “Five Generations of Computer”. The first few generations were about vacuum tubes and transistors, then came the integrated circuit. The current generation was the fourth - the age of microprocessors. But there was a fifth generation - the age of Artificial Intelligence. At that time, it was just something to learn in a chapter. A piece of syllabus trivia to be memorized for an…</p>"
+    },
+    {
+      "link": null,
+      "title": "An adventure with whisper, wasi, and wazero",
+      "description": "Introduction It all started after I came across this brilliant article: https://yklcs.com/blog/universal-libs-with-wasm . At my day job, we use the whisper library to transcribe audio calls and generate subtitles. Since our stack is entirely Go based, we use the CGo API to interact with it. However, after reading the article, I had a desperate urge to see whether the same can be done here as well! The idea was to compile the whisper library to a WASI build, and then load the binary via wazero an",
+      "date": "2023-12-09",
+      "topics": [
+        "speech-to-text",
+        "javascript"
+      ],
+      "description_html": "<h3>Introduction</h3> <p>It all started after I came across this brilliant article: <a href=\"https://yklcs.com/blog/universal-libs-with-wasm\">https://yklcs.com/blog/universal-libs-with-wasm</a>. At my day job, we use the <a href=\"https://github.com/ggerganov/whisper.cpp\">whisper</a> library to transcribe audio calls and generate subtitles. Since our stack is entirely Go based, we use the CGo <a href=\"https://github.com/ggerganov/whisper.cpp/tree/master/bindings/go\">API</a> to interact with it. However, after reading the article, I had a desperate urge to see whether the same can be done here as well!</p> <p>The idea was to compile the whisper library to a WASI build, and then load the binary via <a href=\"https://github.com/tetratelabs/wazero\">wazero</a> and…</p>"
+    },
+    {
+      "link": null,
+      "title": "Encrypting your root partition in-place without reinstalling Ubuntu",
+      "description": "Introduction Last month my workplace enforced the requirement to have our laptop disks to be fully encypted. The only niggle was that I had already been using my laptop for several years and wasn’t terribly looking forward to setting up everything from scratch. I was left with two options: Set a weekend aside, take a full backup and reinstall everything, along with encryption this time. Take a braver approach and try to encrypt in-place. It doesn’t take a genius to figure out that it doesn’t hur",
+      "date": "2023-05-09",
+      "topics": [
+        "disk-encryption",
+        "cryptography"
+      ],
+      "description_html": "<h3>Introduction</h3> <p>Last month my workplace enforced the requirement to have our laptop disks to be fully encypted. The only niggle was that I had already been using my laptop for several years and wasn’t terribly looking forward to setting up everything from scratch. I was left with two options:</p> <ol> <li>Set a weekend aside, take a full backup and reinstall everything, along with encryption this time.</li> <li>Take a braver approach and try to encrypt in-place.</li> </ol> <p>It doesn’t take a genius to figure out that it doesn’t hur…</p>"
+    }
+  ]
+}

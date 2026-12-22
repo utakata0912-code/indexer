@@ -1,0 +1,32 @@
+{
+  "url": "https://thuum7.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://thuum7.blogspot.com/2019/11/most-efficient-bucket.html",
+      "title": "Most Efficient Bucket",
+      "description": "A bucket is a truncated cone (also called frustum of a cone or a conic bowl) with open top to store stuff (mostly liquids) in it: Given constant area (side+base), what is the bucket geometry that yields maximum volume? Let's find out by first defining some variables: \\(q:\\) radius of the top, open side \\(r:\\) radius of the base \\(h:\\) height of the bucket Then volume and area respectively are: $$ V={\\pi\\over 3}h(q^2+qr+r^2) $$ $$ A=\\pi(r^2+(q+r)\\sqrt{h^2+(q-r)^2}) $$ We can discard the constants",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": " A bucket is a truncated cone (also called frustum of a cone or a conic bowl) with open top to store stuff (mostly liquids) in it: Given <b>constant area</b> (side+base), what is the bucket geometry that yields maximum volume?<br> <br> Let's find out by first defining some variables: \\(q:\\) radius of the top, open side<br> \\(r:\\) radius of the base<br> \\(h:\\) height of the bucket Then volume and area respectively are: $$ V={\\pi\\over 3}h(q^2+qr+r^2) $$ $$ A=\\pi(r^2+(q+r)\\sqrt{h^2+(q-r)^2}) $$ We can discard the constants…"
+    },
+    {
+      "link": "https://thuum7.blogspot.com/2026/12/experiments-on-foundations.html",
+      "title": "Experiments on Foundations",
+      "description": "What would be the least amount of math required in Isabelle/HOL to prove $$ n k=1 \\implies n=1 \\land k=1 $$ for natural numbers \\(n\\) and \\(k\\) starting from foundations and building your way up? You can only use basic properties of natural numbers (Suc, ordering etc.) as defined in Isabelle/HOL's \"Main\" theory. You have to prove any properties of arithmetic operations yourself, no cheating! Great exercise, give it a shot :) fun add :: \"nat ⇒ nat ⇒ nat\" where \"add 0 n = n\" | \"add (Suc k) n = Suc",
+      "date": "2026-12-08",
+      "topics": [
+        "proof-assistants",
+        "numbers"
+      ],
+      "description_html": " <p>What would be the least amount of math required in <a href=\"https://isabelle.in.tum.de/\">Isabelle/HOL</a> to prove $$ n k=1 \\implies n=1 \\land k=1 $$ for natural numbers \\(n\\) and \\(k\\) starting from foundations and building your way up?<br> You can only use basic properties of natural numbers (Suc, ordering etc.) as defined in Isabelle/HOL's \"Main\" theory. You have to prove any properties of arithmetic operations yourself, no cheating!<br> Great exercise, give it a shot :)</p> <pre>fun add :: \"nat ⇒ nat ⇒ nat\" where\n  \"add 0 n = n\" |\n  \"add (Suc k) n = Suc…</pre>"
+    },
+    {
+      "link": "https://thuum7.blogspot.com/2020/04/efficient-fences.html",
+      "title": "Efficient Fences",
+      "description": "Farmers and Fences Think of a farmer enclosing her piece of land with a fence. She is considering square and circle as possible shapes for her land: She wants to save money, of course, on fence building expenses. She comes up with a scale-independent metric to compare these shapes, enclosing efficiency : $$2\\sqrt{\\pi A}\\over F$$ where \\(F\\) is the length of the fence used and \\(A\\) is the area of the enclosed region. Higher enclosing efficiency means enclosing more area with less fence. Square a",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": " <h2>Farmers and Fences</h2> Think of a farmer enclosing her piece of land with a fence. She is considering square and circle as possible shapes for her land: She wants to save money, of course, on fence building expenses. She comes up with a scale-independent metric to compare these shapes, <b>enclosing efficiency</b>: $$2\\sqrt{\\pi A}\\over F$$ where \\(F\\) is the length of the fence used and \\(A\\) is the area of the enclosed region. Higher enclosing efficiency means enclosing more area with less fence. Square an…"
+    }
+  ]
+}

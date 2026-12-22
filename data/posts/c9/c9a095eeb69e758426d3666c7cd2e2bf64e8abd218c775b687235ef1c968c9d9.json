@@ -1,0 +1,40 @@
+{
+  "url": "https://artingh.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://artingh.com/posts/htc-with-deriv-part-I/index.html",
+      "title": "How HTC builds derivation trees (part 1)",
+      "description": "1 Overall idea In the previous post , we talked about how the type-inference algorithm implemented in the HTC typechecker directly implements the inference rules of the corresponding paper. Now, we want to take advantage of this fact and generate a derivation tree that corresponds to the program we are typechecking. But how can we do this nicely? We can do this by building the tree of our typechecking functions’ execution order. In fact, the mechanism described here could be utilized to build th",
+      "date": "2026-12-18",
+      "topics": [
+        "compilers",
+        "formal-logic",
+        "type-systems"
+      ],
+      "description_html": "<h2>1 Overall idea</h2> <p>In the <a href=\"https://artingh.com/posts/introducing-htc/index.html\">previous post</a>, we talked about how the type-inference algorithm implemented in the HTC typechecker directly implements the inference rules of the corresponding paper. Now, we want to take advantage of this fact and generate a derivation tree that corresponds to the program we are typechecking. But how can we do this nicely? We can do this by building the tree of our typechecking functions’ execution order. In fact, the mechanism described here could be utilized to build the…</p>"
+    },
+    {
+      "link": "https://artingh.com/posts/htc-adding-or-pats/index.html",
+      "title": "Adding OrPatterns to HTC",
+      "description": "1 Introduction to OrPatterns OrPatterns is a new GHC extension, available from 9.12.1 onward [ 1 ] . It lets us group multiple patterns together in a single match-expression. Simply speaking, a match-expression is either a single equation or a single case-expression branch. Here are two examples of match-expressions. Haskell definitions are just a group of match-expressions belonging to a binding. Example: f 3 = 5 f 4 = 6 f _ = 0 fCase x = case x of 3 -> 5 4 -> 6 _ -> 0 In the examples above, ea",
+      "date": "2026-12-17",
+      "topics": [
+        "syntax",
+        "haskell",
+        "regex"
+      ],
+      "description_html": "<h2>1 Introduction to OrPatterns</h2> <p><code>OrPatterns</code> is a new GHC extension, available from 9.12.1 onward [<a href=\"https://artingh.com/posts/htc-adding-or-pats/index.html#ref-ghc_proposal_522\">1</a>]. It lets us group multiple patterns together in a single match-expression. Simply speaking, a match-expression is either a single equation or a single case-expression branch. Here are two examples of match-expressions. Haskell definitions are just a group of match-expressions belonging to a binding. Example:</p> <pre><code><a href=\"https://artingh.com/posts/htc-adding-or-pats/index.html#cb1-1\"></a>f 3 = 5\n<a href=\"https://artingh.com/posts/htc-adding-or-pats/index.html#cb1-2\"></a>f 4 = 6\n<a href=\"https://artingh.com/posts/htc-adding-or-pats/index.html#cb1-3\"></a>f _ = 0\n<a href=\"https://artingh.com/posts/htc-adding-or-pats/index.html#cb1-4\"></a>\n<a href=\"https://artingh.com/posts/htc-adding-or-pats/index.html#cb1-5\"></a>fCase x = case x of\n<a href=\"https://artingh.com/posts/htc-adding-or-pats/index.html#cb1-6\"></a> 3 -&gt; 5\n<a href=\"https://artingh.com/posts/htc-adding-or-pats/index.html#cb1-7\"></a> 4 -&gt; 6\n<a href=\"https://artingh.com/posts/htc-adding-or-pats/index.html#cb1-8\"></a> _ -&gt; 0</code></pre> <p>In the examples above, each…</p>"
+    },
+    {
+      "link": "https://artingh.com/posts/productive-doom-scrolling/index.html",
+      "title": "Productive doom scrolling",
+      "description": "I want to admit something I’m not proud of: Parts of HTC were written with the help of LLMs. The reason I’m not proud of it has to do with the quality, and the feeling I had while writing them. The parts in question are hviz (the web app), htc-server, and hbuild, the build system. I’ve been using LLMs ever since GPT4, but as a glorified search engine and nothing more. Nowadays they can do a lot more than that, and that’s the biggest problem of them all. The parts I listed were edited and pasted",
+      "date": "2026-12-15",
+      "topics": [
+        "llms",
+        "ai-coding"
+      ],
+      "description_html": "<p>I want to admit something I’m not proud of: Parts of <a href=\"https://gitlab.haskell.org/Ei30metry/haskell/-/tree/wip/pat-con-check-givens?ref_type=heads\">HTC</a> were written with the help of LLMs. The reason I’m not proud of it has to do with the quality, and the feeling I had while writing them. The parts in question are hviz (the web app), htc-server, and hbuild, the build system. I’ve been using LLMs ever since GPT4, but as a glorified search engine and nothing more. Nowadays they can do a lot more than that, and that’s the biggest problem of them all. The parts I listed were edited and pasted…</p>"
+    }
+  ]
+}

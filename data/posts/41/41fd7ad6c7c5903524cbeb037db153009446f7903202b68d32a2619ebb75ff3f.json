@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.vaishnavs.is-a.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.vaishnavs.is-a.dev/scripts/",
+      "title": "Some custom scripts I use everyday",
+      "description": "I'm sure most of the people who have used the terminal must have run some command like this: git log --graph --pretty=format: ' %Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset ' --abbrev-commit --date=relative Or curl -s https://api.github.com/repos/:owner/:repo/issues?state=open \\& per_page= 100 | jq -r ' .[] | \"\\(.number)\\t\\(.title)\\t\\(.user.login)\\t\\(.created_at)\" ' | column -t -s $' \\t ' Then they discover aliases and now they run commands like prettylog Or gits",
+      "date": "2026-11-27",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>I'm sure most of the people who have used the terminal must have run some command like this:</p> <pre><code>git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)&lt;%an&gt;%Creset' --abbrev-commit --date=relative</code></pre> <p>Or</p> <pre><code>curl -s https://api.github.com/repos/:owner/:repo/issues?state=open\\&amp;per_page=100 | jq -r '.[] | \"\\(.number)\\t\\(.title)\\t\\(.user.login)\\t\\(.created_at)\"' | column -t -s $'\\t'</code></pre> <p>Then they discover aliases and now they run commands like</p> <pre><code>prettylog</code></pre> <p>Or</p> <pre><code>gitstats</code></pre> <p>Which…</p>"
+    },
+    {
+      "link": "https://blog.vaishnavs.is-a.dev/why-miru-in-c/",
+      "title": "Why I wrote my zooming daemon in C",
+      "description": "When I started writing miru 1 . I had a very scientific decision making process: It needs to talk to Wayland It should be easy to build on Linux I thought, \"You know what, let us do this shit in C\". Huh ? Why though ? Cause why not ? I mean the 3rd reason carried most of the weight, but there were also some slightly more defendable reasons. Wayland without the middle managers miru needs to interact with Wayland at a fairly low level. And the lowest-level language I knew was C. I mean you're clos",
+      "date": "2026-11-23",
+      "topics": [
+        "wayland",
+        "linux"
+      ],
+      "description_html": "<p>When I started writing <code>miru</code> <a href=\"https://blog.vaishnavs.is-a.dev/why-miru-in-c/#1\">1</a>. I had a very scientific decision making process:</p> <ol> <li>It needs to talk to Wayland</li> <li>It should be easy to build on Linux</li> <li>I thought, \"You know what, let us do this shit in C\".</li> </ol> <p>Huh ? Why though ?</p> <p>Cause why not ?</p> <p>I mean the 3rd reason carried most of the weight, but there were also some slightly more defendable reasons.</p> <h2>Wayland without the middle managers</h2> <p><code>miru</code> needs to interact with Wayland at a fairly low level. And the lowest-level language I knew was C. I mean you're close…</p>"
+    },
+    {
+      "link": "https://blog.vaishnavs.is-a.dev/nvim-emacs-1/",
+      "title": "Part 1: My experience with Emacs as a Neovim user",
+      "description": "If you have watched Tsoding streams, the way he moves thorough emacs is kinda mesmerizing. He raw-dogs code at lightning speed. Now looking at him go made me wanna try emacs. So I did try emacs and I have been using it for the past few days. So how is it ? It was pretty neat actually. As a nvim user, who mainly uses the terminal, Emacs looked like a bloated, slow, prehistoric dinosaur to me (GUI's amirite ?). But well I wanted to broaden my horizons so to speak and I was curious to see why peopl",
+      "date": "2026-08-13",
+      "topics": [
+        "emacs",
+        "neovim"
+      ],
+      "description_html": "<p>If you have watched <a href=\"https://www.youtube.com/channel/UCrqM0Ym_NbK1fqeQG2VIohg\">Tsoding</a> streams, the way he moves thorough emacs is kinda mesmerizing. He raw-dogs code at lightning speed.</p> <p>Now looking at him go made me wanna try emacs.</p> <p>So I did try emacs and I have been using it for the past few days.</p> <p>So how is it ?</p> <p>It was pretty neat actually.</p> <p>As a <code>nvim</code> user, who mainly uses the terminal, Emacs looked like a bloated, slow, prehistoric dinosaur to me (GUI's amirite ?). But well I wanted to broaden my horizons so to speak and I was curious to see why peopl…</p>"
+    }
+  ]
+}

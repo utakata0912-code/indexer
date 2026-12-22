@@ -1,0 +1,39 @@
+{
+  "url": "https://paolo.scaramuzza.me/atom.xml",
+  "posts": [
+    {
+      "link": "https://paolo.scaramuzza.me/articles/cortex-m-beyond-stm32/",
+      "title": "Beyond STM32: Programming Other Cortex-M Families from Linux",
+      "description": "Introduction I like exploring new microcontroller architectures and their peripherals, even though I rarely have a project that needs them. When a project idea does come along, I want to know quickly what each family does well and badly, which tools I need to get started, and how easy those tools are to obtain. It is even better if I can reuse something I already own, such as the stack of cheap ST-Link V2 clones in my drawer. Most of my habits come from STM32, which I know well. I find vendor ID",
+      "date": "2026-12-01",
+      "topics": [
+        "operating-systems",
+        "hardware-hacking",
+        "linux"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>I like exploring new microcontroller architectures and their peripherals, even though I rarely have a project that needs them. When a project idea does come along, I want to know quickly what each family does well and badly, which tools I need to get started, and how easy those tools are to obtain. It is even better if I can reuse something I already own, such as the stack of cheap ST-Link V2 clones in my drawer.</p> <p>Most of my habits come from STM32, which I know well. I find vendor ID…</p>"
+    },
+    {
+      "link": "https://paolo.scaramuzza.me/articles/avrdude-notes/",
+      "title": "Modern AVR Programming with AVRDUDE: UPDI and Toolchain Integration",
+      "description": "Introduction avrdude is the standard command-line utility to program Atmel/Microchip AVR microcontrollers. It supports multiple programmers, including: serialUPDI (for new ATtiny/mega0/1-series with UPDI interface) AVRISP mkII (ISP/PDI/TPI programmer, see Appendix A for legacy setup) This article collects practical usage notes, examples, and troubleshooting tips when working with avrdude on GNU/Linux. Example Session with SerialUPDI (ATtiny816) Using Port : /dev/ttyUSB0 Using Programmer : serial",
+      "date": "2025-09-01",
+      "topics": [
+        "software",
+        "malware",
+        "hardware-hacking"
+      ],
+      "description_html": "<h2>Introduction</h2> <p><a href=\"http://www.nongnu.org/avrdude/\">avrdude</a> is the standard command-line utility to program Atmel/Microchip AVR microcontrollers. It supports multiple programmers, including:</p> <ul> <li><strong>serialUPDI</strong> (for new ATtiny/mega0/1-series with UPDI interface)</li> <li><strong>AVRISP mkII</strong> (ISP/PDI/TPI programmer, see Appendix A for legacy setup)</li> </ul> <p>This article collects practical usage notes, examples, and troubleshooting tips when working with avrdude on GNU/Linux.</p> <h2>Example Session with SerialUPDI (ATtiny816)</h2> <pre><code>     Using Port                    : /dev/ttyUSB0                           \n     Using Programmer              : serial…</code></pre>"
+    },
+    {
+      "link": "https://paolo.scaramuzza.me/articles/bind9-tsig-keys/",
+      "title": "Guide to Configuring Dynamic DNS with BIND9 Using TSIG Keys",
+      "description": "This guide will walk you through the process of setting up dynamic DNS updates in BIND9 [1] using a TSIG key. Previously, the most common authentication method for BIND was to use SIG(0) for authentication [2] , but SIG(0) support has been removed from BIND9. SIG(0) is an older method of authenticating DNS updates, and BIND9 no longer supports it in favor of TSIG [3] . I learned this the hard way since my dynamic DNS update script was no longer working and I could not understand why. Enabling fu",
+      "date": "2024-08-01",
+      "topics": [
+        "dns"
+      ],
+      "description_html": "<p>This guide will walk you through the process of setting up dynamic DNS updates in BIND9 <a href=\"https://docstore.mik.ua/orelly/networking_2ndEd/dns/ch10_02.htm\">[1]</a> using a TSIG key.</p> <p>Previously, the most common authentication method for BIND was to use SIG(0) for authentication <a href=\"https://blog.hqcodeshop.fi/archives/76-Doing-secure-dynamic-DNS-updates-with-BIND.html\">[2]</a>, but SIG(0) support has been removed from BIND9. SIG(0) is an older method of authenticating DNS updates, and BIND9 no longer supports it in favor of TSIG <a href=\"https://bind9.readthedocs.io/en/v9.18.13/chapter7.html#tsig\">[3]</a>.</p> <p>I learned this the hard way since my dynamic DNS update script was no longer working and I could not understand why. Enabling furt…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://glaucocustodio.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://glaucocustodio.github.io/2026/01/15/a-neat-trick-for-splitting-strings/",
+      "title": "A Neat Trick for Splitting Strings",
+      "description": "You probably needed to split a full name into first and last name at some point. How would you split the string Ayrton Senna da Silva into Ayrton as the first name and Senna da Silva as the last name? What if the name contains inconsistent amounts of whitespace in between the words? Eg: Ayrton Senna da Silva . \"Ayrton Senna da Silva\" . split ( \" \" ) # => [\"Ayrton\", \"Senna\", \"da\", \"Silva\"] Splitting by space is a good start, but it doesn't finish the job. Solution I learned recently we can pass a",
+      "date": "2026-01-15",
+      "topics": [
+        "strings",
+        "personal-life",
+        "naming"
+      ],
+      "description_html": "<p>You probably needed to split a full name into first and last name at some point.</p> <p>How would you split the string <code>Ayrton Senna da Silva</code> into <code>Ayrton</code> as the first name and <code>Senna da Silva</code> as the last name?</p> <p>What if the name contains inconsistent amounts of whitespace in between the words? Eg: <code>Ayrton Senna da Silva</code>.</p> <pre><code>\"Ayrton Senna da  Silva\".split(\" \")\n# =&gt; [\"Ayrton\", \"Senna\", \"da\", \"Silva\"]</code></pre> <p>Splitting by space is a good start, but it doesn't finish the job.</p> <h2>Solution</h2> <p>I learned recently we can pass a secon…</p>"
+    },
+    {
+      "link": "https://glaucocustodio.github.io/2026/01/02/rspec-satisfy-matcher/",
+      "title": "RSpec Satisfy Matcher",
+      "description": "I've recently discovered (or at least found a good use case for it) the satisfy matcher in RSpec. My intention was to ensure an attribute contained a string and not another string (within have_attributes ). I tried a few variations of the code below, but none of them worked: message = Message . first expect ( message ). to have_attributes ( conversation_id: conversation . id , customer: \"customer@example.com\" , response: include ( \"Hello, world!\" ). and ( not_to ( include ( \"Subject:\" ))) ) Whil",
+      "date": "2026-01-02",
+      "topics": [
+        "ruby-on-rails",
+        "messaging"
+      ],
+      "description_html": "<p>I've recently discovered (or at least found a good use case for it) the <a href=\"https://rspec.info/features/3-13/rspec-expectations/built-in-matchers/satisfy/\">satisfy</a> matcher in RSpec.</p> <p>My intention was to ensure an attribute contained a string and not another string (within <code>have_attributes</code>).</p> <p>I tried a few variations of the code below, but none of them worked:</p> <pre><code>message = Message.first\nexpect(message).to have_attributes(\n  conversation_id: conversation.id,\n  customer: \"customer@example.com\",\n  response: include(\"Hello, world!\").and(not_to(include(\"Subject:\")))\n)</code></pre> <p>While inspecting <a href=\"https://rubygems.org/gems/rspec-expectations\">rspec-expe…</a></p>"
+    },
+    {
+      "link": "https://glaucocustodio.github.io/2025/11/20/new-in-rails-8.1-bring-your-favorite-editor-to-error-pages/",
+      "title": "New in Rails 8.1: Bring Your Favorite Editor to Error Pages",
+      "description": "Rails 8.1.0 (released on October 22, 2025) brings a new feature that allows you to open the file that caused the error in your favorite editor. To enable this feature, you need to set either EDITOR or RAILS_EDITOR environment variable with the path to your editor, for example: # .bashrc / .zshrc export RAILS_EDITOR = \"cursor\" Then, when you are taken to the error page, click on the pencil icon to open it in your editor: A new ActiveSupport::Editor class has been added to handle the editor functi",
+      "date": "2025-11-20",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": "<p>Rails 8.1.0 (released on October 22, 2025) brings a new feature that allows you to open the file that caused the error in your favorite editor.</p> <p>To enable this feature, you need to set either <code>EDITOR</code> or <code>RAILS_EDITOR</code> environment variable with the path to your editor, for example:</p> <pre><code># .bashrc / .zshrc\nexport RAILS_EDITOR=\"cursor\"</code></pre> <p>Then, when you are taken to the error page, click on the pencil icon to open it in your editor:</p> <img alt=\"Demo: opening file from error page in Rails 8.1\" src=\"https://glaucocustodio.github.io/assets/opening-file-from-error-page-rails-8.1.png\"> <p>A new <code>ActiveSupport::Editor</code> class has been added to handle the editor function…</p>"
+    }
+  ]
+}

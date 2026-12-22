@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.threatuniverse.co.uk/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.threatuniverse.co.uk/posts/asyncrat-bitmap-steganography-dropper/",
+      "title": "Pixels to Payload: Dissecting a Four-Stage Bitmap-Steganography Dropper Delivering AsyncRAT",
+      "description": "Note: The bulk of this analysis and write-up was produced with the Kimi K3 large language model. Summary The sample analysed here is a four-stage .NET delivery chain that deploys AsyncRAT version 0.5.8. The outer binary poses as an Armenian-language water-cycle simulation, complete with a functioning particle engine, control panel, and live charts. Its two bitmap resources are not artwork. They are payload carriers, and the code that reads them uses Bitmap.GetPixel as a steganographic carving to",
+      "date": "2026-07-18",
+      "topics": [
+        "binary-encoding"
+      ],
+      "description_html": "<p><strong>Note:</strong> The bulk of this analysis and write-up was produced with the Kimi K3 large language model.</p> <h1>Summary</h1> <p>The sample analysed here is a four-stage .NET delivery chain that deploys AsyncRAT version 0.5.8. The outer binary poses as an Armenian-language water-cycle simulation, complete with a functioning particle engine, control panel, and live charts. Its two bitmap resources are not artwork. They are payload carriers, and the code that reads them uses <code>Bitmap.GetPixel</code> as a steganographic carving to…</p>"
+    },
+    {
+      "link": "https://blog.threatuniverse.co.uk/posts/usersyncworker-macos-infostealer/",
+      "title": "Dissecting a Multi-Stage macOS Infostealer",
+      "description": "Summary I recently obtained a sample of a macOS infostealer that caught my attention for its operational sophistication. What initially appeared to be a straightforward Swift downloader revealed itself to be a well-engineered three-stage attack chain with some interesting anti-analysis and evasion techniques. Concurrent analysis by Jamf Threat Labs has confirmed this sample is a variant of MacSync Stealer , a macOS infostealer operating under the Malware-as-a-Service (MaaS) model. The threat act",
+      "date": "2025-12-23",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<h1>Summary</h1> <p>I recently obtained a sample of a macOS infostealer that caught my attention for its operational sophistication. What initially appeared to be a straightforward Swift downloader revealed itself to be a well-engineered three-stage attack chain with some interesting anti-analysis and evasion techniques.</p> <p>Concurrent analysis by <a href=\"https://www.jamf.com/blog/macsync-stealer-evolution-code-signed-swift-malware-analysis/\">Jamf Threat Labs</a> has confirmed this sample is a variant of <strong>MacSync Stealer</strong>, a macOS infostealer operating under the Malware-as-a-Service (MaaS) model. The threat acto…</p>"
+    },
+    {
+      "link": "https://blog.threatuniverse.co.uk/posts/deerstealer-qihoo-360-trojan/",
+      "title": "DeerStealer's Qihoo 360 Trojan Horse",
+      "description": "Summary Analysis of a trojanized MSI installer revealed an atypical antivirus evasion technique. The malware did not merely bypass detection. It weaponized a legitimately signed component from Qihoo 360 Safe, one of China’s largest security suites, to establish persistence and attempt kernel-level access. DeerStealer, a commodity infostealer sold for $200-$3,000/month on dark web forums, demonstrates how threat actors can turn trusted security software into an attack vector. The implications ext",
+      "date": "2025-12-06",
+      "topics": [
+        "malware",
+        "security"
+      ],
+      "description_html": "<h1>Summary</h1> <p>Analysis of a trojanized MSI installer revealed an atypical antivirus evasion technique. The malware did not merely bypass detection. It weaponized a legitimately signed component from Qihoo 360 Safe, one of China’s largest security suites, to establish persistence and attempt kernel-level access.</p> <p>DeerStealer, a commodity infostealer sold for $200-$3,000/month on dark web forums, demonstrates how threat actors can turn trusted security software into an attack vector. The implications ext…</p>"
+    }
+  ]
+}

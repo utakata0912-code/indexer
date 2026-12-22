@@ -1,0 +1,38 @@
+{
+  "url": "https://flow-control.dev/devlog/index.xml",
+  "posts": [
+    {
+      "link": "https://flow-control.dev/devlog/2026/#2026-11-20T11:42:00+01:00",
+      "title": "Using flow as a terminal",
+      "description": "Using flow as a terminal Flow can now run as a standalone terminal. flow --terminal opens a GUI window with one maximized terminal, and flow -e CMD ARGS... runs a command in it. Flow quits when the terminal exits in this mode, unless you have switched to editing files. Flow also accepts common terminal options, so launchers and scripts that start a terminal work: -e , --run-command : run the rest of the command line in the terminal. -H , --hold : keep the terminal open after the command exits. -",
+      "date": "2026-11-20",
+      "topics": [
+        "command-line",
+        "terminals"
+      ],
+      "description_html": "<h2><a href=\"https://flow-control.dev/devlog/2026/#2026-11-20T11:42:00+01:00\">Using flow as a terminal</a></h2><p>Flow can now run as a standalone terminal. <code>flow --terminal</code> opens a GUI window with one maximized terminal, and <code>flow -e CMD ARGS...</code> runs a command in it. Flow quits when the terminal exits in this mode, unless you have switched to editing files.</p><p>Flow also accepts common terminal options, so launchers and scripts that start a terminal work:</p><ul><li><code>-e</code>, <code>--run-command</code>: run the rest of the command line in the terminal.</li><li><code>-H</code>, <code>--hold</code>: keep the terminal open after the command exits.</li><li><code>--title NA…</code></li></ul>"
+    },
+    {
+      "link": "https://flow-control.dev/devlog/2026/#2026-11-19T09:16:44+01:00",
+      "title": "Inline diffs in the editor",
+      "description": "Inline diffs in the editor The editor now shows your uncommitted changes inline. Changed lines get the same background as in flow’s diff views, and the changed words inside them are highlighted. Deleted words show as a red underline at the place where they were, as wide as the deleted text. Toggle inline diffs with ctrl+shift+g d . The git status overlay ( ctrl+shift+g s ) can now also browse diffs in the editor. Press e to switch to editor browse mode: moving through the files and hunks then sh",
+      "date": "2026-11-19",
+      "topics": [
+        "files",
+        "changelogs",
+        "git"
+      ],
+      "description_html": "<h2><a href=\"https://flow-control.dev/devlog/2026/#2026-11-19T09:16:44+01:00\">Inline diffs in the editor</a></h2><p>The editor now shows your uncommitted changes inline. Changed lines get the same background as in flow’s diff views, and the changed words inside them are highlighted. Deleted words show as a red underline at the place where they were, as wide as the deleted text.</p><p>Toggle inline diffs with <code>ctrl+shift+g d</code>.</p><p><img src=\"https://flow-control.dev/devlog/2026/2026-11-19_inline_diffs.png\"></p><p>The git status overlay (<code>ctrl+shift+g s</code>) can now also browse diffs in the editor. Press <code>e</code> to switch to editor browse mode: moving through the files and hunks then shows ea…</p>"
+    },
+    {
+      "link": "https://flow-control.dev/devlog/2026/#2026-11-12T21:12:38+01:00",
+      "title": "Smooth scrolling",
+      "description": "Smooth scrolling Flow’s GUI renderer now supports pixel smooth scrolling (for delta scroll capable devices). This works in the editor, the info panel, the terminal scrollback, the file list, the palettes and the completion dropdown. Set easing with scroll_animation_curve . If you prefer whole rows, set scroll_motion \"cells\" . The timing stays the same. Touchpad scrolling is also more sensitive now. scroll_delta_multiplier (default 4.0 ) scales the touchpad distance, and scroll_pixels_per_step (d",
+      "date": "2026-11-12",
+      "topics": [
+        "scrolling"
+      ],
+      "description_html": "<h2><a href=\"https://flow-control.dev/devlog/2026/#2026-11-12T21:12:38+01:00\">Smooth scrolling</a></h2><p>Flow’s GUI renderer now supports pixel smooth scrolling (for delta scroll capable devices). This works in the editor, the info panel, the terminal scrollback, the file list, the palettes and the completion dropdown.</p><p>Set easing with <code>scroll_animation_curve</code>. If you prefer whole rows, set <code>scroll_motion \"cells\"</code>. The timing stays the same.</p><p>Touchpad scrolling is also more sensitive now. <code>scroll_delta_multiplier</code> (default <code>4.0</code>) scales the touchpad distance, and <code>scroll_pixels_per_step</code> (default…</p>"
+    }
+  ]
+}

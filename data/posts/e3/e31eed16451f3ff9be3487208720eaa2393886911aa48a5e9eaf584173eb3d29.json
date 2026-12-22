@@ -1,0 +1,38 @@
+{
+  "url": "https://www.modernescpp.com/index.php/feed/",
+  "posts": [
+    {
+      "link": "https://www.modernescpp.com/index.php/most-valuable-std-variant-part-1/",
+      "title": "Most Valuable std::variant (Part 1)",
+      "description": "Most std::variant tutorials introduce it as a way to store wildly different types in a single variable – the canonical example being a JSON-like value type that can hold a number, a bool, a string, or a null. using value_t = std :: variant < std :: monostate, int , double , bool , std :: string > ; While this is a valid use case, it has always been my pet peeve to see examples like this one in articles introducing std::variant . They miss what I consider the most important application of std::va",
+      "date": "2026-11-29",
+      "topics": [
+        "c++",
+        "type-systems"
+      ],
+      "description_html": " <p>Most <code>std::variant</code> tutorials introduce it as a way to store wildly different types in a single variable – the canonical example being a JSON-like value type that can hold a number, a bool, a string, or a null.</p> <pre>using value_t = std::variant&lt;\n    std::monostate,\n    int,\n    double,\n    bool,\n    std::string\n&gt;;\n</pre> <p>While this is a valid use case, it has always been my pet peeve to see examples like this one in articles introducing <code>std::variant</code>. They miss what I consider the most important application of <code>std::variant</code> – impr…</p>"
+    },
+    {
+      "link": "https://www.modernescpp.com/index.php/cpp-and-memory-safety-part-2/",
+      "title": "The Problem with C++ Safety (Part 2): Modern C++ Is a Mindset, Not a Standard",
+      "description": "In the first part of this article, we have taken a look at two attempts to decide whether a given string is a palindrome. Both implementations were written in “Classic C++” and didn’t feel great: the code was difficult to read, hard to understand and consequently the defects were difficult to detect. Now it’s time to continue the story and to take a look at a better solution, the “Modern C++” solution. A Modern C++ Solution So let’s take a look at a modern C++ solution. [[nodiscard]] bool is_pal",
+      "date": "2026-11-01",
+      "topics": [
+        "c++",
+        "strings"
+      ],
+      "description_html": " <p>In the <a href=\"https://www.modernescpp.com/index.php/cpp-and-memory-safety-part-1/\">first part</a> of this article, we have taken a look at two attempts to decide whether a given string is a palindrome. Both implementations were written in “Classic C++” and didn’t feel great: the code was difficult to read, hard to understand and consequently the defects were difficult to detect. Now it’s time to continue the story and to take a look at a better solution, the “Modern C++” solution.</p> <h2>A Modern C++ Solution</h2> <p>So let’s take a look at a modern C++ solution.</p> <pre>[[nodiscard]] bool is_pal…</pre>"
+    },
+    {
+      "link": "https://www.modernescpp.com/index.php/cpp-and-memory-safety-part-1/",
+      "title": "The Problem with C++ Safety (Part 1): Why “It Works” Isn’t Good Enough",
+      "description": "In Memory of Rainer Grimm Welcome back to the blog of Rainer Grimm! This is the first of hopefully many new C++-related articles in Rainer’s blog. Since you are reading this, you have potentially read many of his articles and have gotten an idea of his passion and his devotion to the C++ community. In this blog, for more than a decade, Rainer has provided the C++ community with countless articles about the latest and greatest of C++. With deep sadness you may have already heard the news: Rainer",
+      "date": "2026-10-18",
+      "topics": [
+        "c++",
+        "pointers"
+      ],
+      "description_html": " <h2>In Memory of Rainer Grimm</h2> <p>Welcome back to the blog of Rainer Grimm! This is the first of hopefully many new C++-related articles in Rainer’s blog. Since you are reading this, you have potentially read many of his articles and have gotten an idea of his passion and his devotion to the C++ community. In this blog, for more than a decade, Rainer has provided the C++ community with countless articles about the latest and greatest of C++.</p> <p>With deep sadness you may have already heard the news: Rainer…</p>"
+    }
+  ]
+}

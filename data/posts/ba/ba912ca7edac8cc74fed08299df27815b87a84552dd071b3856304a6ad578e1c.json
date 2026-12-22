@@ -1,0 +1,36 @@
+{
+  "url": "https://akshayd.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://akshayd.dev/posts/thinking-in-concentric-circles/",
+      "title": "Thinking in Concentric Circles",
+      "description": "I recently had an interesting, nerdy discussion with a friend about an idea that we later named “thinking in concentric circles.” The discussion started with a question: How are certain people—founders, systems thinkers are good at speaking in a language that is close to their audience? It is easy to call this an oratory skill. But I think there is more to it. It is not just about speaking well; it is about thinking well with the audience in mind.",
+      "date": "2026-08-29",
+      "topics": [
+        "public-speaking"
+      ],
+      "description_html": "<p>I recently had an interesting, nerdy discussion with a friend about an idea that we later named <strong>“thinking in concentric circles.”</strong></p> <p>The discussion started with a question: How are certain people—founders, systems thinkers are good at speaking in a language that is close to their audience?</p> <p>It is easy to call this an oratory skill. But I think there is more to it. It is not just about speaking well; it is about thinking well with the audience in mind.</p>"
+    },
+    {
+      "link": "https://akshayd.dev/posts/how-llms-work-inside-a-transformer-block/",
+      "title": "How LLMs Work, Part 2: Inside a Transformer Block",
+      "description": "The previous write-up ended with the output from the embedding lookup (1 and 2 below). The previous write-up showed that the output from the embedding layer gives the numerical representation for the token IDs, but these embeddings themselves are not yet contextual. Details are in this section of the previous write-up: https://akshayd.dev/posts/how-llms-work-tokenization-and-embeddings/#initial-embeddings-are-not-yet-contextual This write-up covers the Transformer block (Attention module / MLP)",
+      "date": "2026-08-10",
+      "topics": [
+        "embeddings",
+        "transformers"
+      ],
+      "description_html": "<p>The previous write-up ended with the output from the embedding lookup (1 and 2 below).</p> <p><img alt=\"High-level Transformer architecture showing embeddings, repeated Transformer blocks, and the output layer\" src=\"https://akshayd.dev/posts/how-llms-work-inside-a-transformer-block/images/transformer-block-overview.png\"></p> <p>The previous write-up showed that the output from the embedding layer gives the numerical representation for the token IDs, but these embeddings themselves are not yet contextual. Details are in this section of the previous write-up: <a href=\"https://akshayd.dev/posts/how-llms-work-tokenization-and-embeddings/#initial-embeddings-are-not-yet-contextual\">https://akshayd.dev/posts/how-llms-work-tokenization-and-embeddings/#initial-embeddings-are-not-yet-contextual</a></p> <p>This write-up covers the Transformer block (Attention module / MLP)…</p>"
+    },
+    {
+      "link": "https://akshayd.dev/posts/how-llms-work-tokenization-and-embeddings/",
+      "title": "How LLMs Work, Part 1: Tokenization and Embeddings",
+      "description": "When a new model is announced, we often see a description like this: Llama 2 7B: 4096 dimensions, 32 attention heads, 32 Transformer blocks What do those numbers mean? And when you send a prompt like this: The cat sat on the mat what actually happens under the hood? Those questions sent me down the rabbit hole of trying to understand the internals of large language models. This post is my attempt to explain the first part of that journey in plain language.",
+      "date": "2026-07-28",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>When a new model is announced, we often see a description like this:</p> <pre><code>Llama 2 7B: 4096 dimensions, 32 attention heads, 32 Transformer blocks\n</code></pre><p>What do those numbers mean?</p> <p>And when you send a prompt like this:</p> <pre><code>The cat sat on the mat\n</code></pre><p>what actually happens under the hood?</p> <p>Those questions sent me down the rabbit hole of trying to understand the internals of large language models. This post is my attempt to explain the first part of that journey in plain language.</p>"
+    }
+  ]
+}

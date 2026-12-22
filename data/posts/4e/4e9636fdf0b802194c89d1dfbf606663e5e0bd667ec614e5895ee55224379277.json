@@ -1,0 +1,36 @@
+{
+  "url": "https://luke.hsiao.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://luke.hsiao.dev/blog/intel-hdmi-black-flashes/",
+      "title": "Debugging Linux HDMI blackouts by pointing a laptop's webcam at the TV",
+      "description": "I have a Samsung 4K TV in a conference room that I often use to present from my ThinkPad T14 Gen 4 (Intel Raptor Lake-P) running Omarchy 4.6. However, it does something obnoxious: it frequently flashes black for a couple of seconds at a time, which makes it completely unusable for presenting. So, up until today, I’ve used an HDMI-to-USB-C adapter that runs through DisplayPort instead, and that works fine. I’ve seen debugging stories like this on X, but I’d never tried it myself until now, and I’",
+      "date": "2026-12-06",
+      "topics": [
+        "smart-tvs",
+        "displays"
+      ],
+      "description_html": "<p>I have a Samsung 4K TV in a conference room that I often use to present from my ThinkPad T14 Gen 4 (Intel Raptor Lake-P) running Omarchy 4.6. However, it does something obnoxious: it <em>frequently</em> flashes black for a couple of seconds at a time, which makes it completely unusable for presenting. So, up until today, I’ve used an HDMI-to-USB-C adapter that runs through DisplayPort instead, and that works fine.</p> <p>I’ve seen debugging stories like this on X, but I’d never tried it myself until now, and I’…</p>"
+    },
+    {
+      "link": "https://luke.hsiao.dev/blog/omarchy-browser-kiosk/",
+      "title": "Prompting Omarchy into a FamilySearch kiosk",
+      "description": "It’s no surprise I’m a fan of Omarchy as a developer operating system. What I have found surprising is that it often ends up being the most convenient and easy choice for other non-developer purposes, like single-purpose appliances. Previously, I used it to turn a $40 Surface Go into an always-on camera monitor . Now I’m using it again for a small computer lab of walk-up computers at a local church family history center. It’s kind of a sweet spot. The rolling releases actually make maintenance e",
+      "date": "2026-12-05",
+      "topics": [],
+      "description_html": "<p>It’s no surprise I’m a fan of Omarchy as a developer operating system. What I have found surprising is that it often ends up being the most convenient and easy choice for other non-developer purposes, like single-purpose appliances. Previously, I used it to turn a <a href=\"https://luke.hsiao.dev/blog/rtsp-kiosk/\">$40 Surface Go into an always-on camera monitor</a>. Now I’m using it again for a small computer lab of walk-up computers at a local church family history center.</p> <p>It’s kind of a sweet spot. The rolling releases actually make maintenance ea…</p>"
+    },
+    {
+      "link": "https://luke.hsiao.dev/blog/gpg-to-age/",
+      "title": "Switching from GPG to age",
+      "description": "Post-quantum update This post has been refreshed for post-quantum age . Per age’s post-quantum guidance , legacy non-PQ keys ( age1… without a second 1 , age1yubikey1… , and SSH keys) are no longer considered safe for long-term confidentiality. If you followed an earlier version of this post, generate new post-quantum keys ( age1pq1… or age1tagpq1… ) with age v1.4.0+ or rage 0.13.0+ and re-encrypt your files. Note that any legacy-encrypted file that was ever public or recorded by an attacker sho",
+      "date": "2026-12-05",
+      "topics": [
+        "public-key-crypto",
+        "pgp",
+        "security-keys"
+      ],
+      "description_html": " Post-quantum update <p>This post has been refreshed for post-quantum <code>age</code>. Per <a href=\"https://age-encryption.org/pq-warning\">age’s post-quantum guidance</a>, legacy non-PQ keys (<code>age1…</code> without a second <code>1</code>, <code>age1yubikey1…</code>, and SSH keys) are no longer considered safe for long-term confidentiality. If you followed an earlier version of this post, generate new post-quantum keys (<code>age1pq1…</code> or <code>age1tagpq1…</code>) with <code>age</code> v1.4.0+ or <code>rage</code> 0.13.0+ and re-encrypt your files. Note that any legacy-encrypted file that was ever public or recorded by an attacker should be…</p>"
+    }
+  ]
+}

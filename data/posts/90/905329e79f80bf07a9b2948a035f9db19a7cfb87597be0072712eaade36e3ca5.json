@@ -1,0 +1,38 @@
+{
+  "url": "https://raynmetal.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://raynmetal.github.io/blog/technical/2026/10/26/fun-with-c++-templates-signals.html",
+      "title": "Fun With C++ Templates – Signals",
+      "description": "Signals are a popular pattern that help you decouple systems that publish notifications about some event taking place, from systems that need to be notified when that event takes place. Introduction Scenario #1: ECommerce Transaction Processor Say you’re writing a server application for a storefront. Your customer has just made a purchase online, money has left their account, and you’ve received confirmation from your payment provider that it’s entered yours. void TransactionProcessor :: process",
+      "date": "2026-10-26",
+      "topics": [
+        "transactions",
+        "c++"
+      ],
+      "description_html": "<p>Signals are a popular pattern that help you decouple systems that publish notifications about some event taking place, from systems that need to be notified <em>when</em> that event takes place.</p> <h2>Introduction</h2> <h3>Scenario #1: ECommerce Transaction Processor</h3> <p>Say you’re writing a server application for a storefront. Your customer has just made a purchase online, money has left their account, and you’ve received confirmation from your payment provider that it’s entered yours.</p> <pre><code>void TransactionProcessor::process(T…</code></pre>"
+    },
+    {
+      "link": "https://raynmetal.github.io/blog/technical/2026/10/21/fun-with-c++-templates-self-registering-factories.html",
+      "title": "Fun With C++ Templates – Self Registering Factories",
+      "description": "In this article, I talk about how I create and maintain a centralized, augmentable list of deserialization methods for resources used by ToyMaker. You can try out my code here, on godbolt. In case the link expires, the same code is available in a file on my C++ snippets github repo. The Problem At some point, the situation I found myself in was this: I had a number of resources, each very different from the next, that I wanted to use in my engine. 3D models, sounds, fonts, images, etc. Each reso",
+      "date": "2026-10-21",
+      "topics": [
+        "c++",
+        "serialization"
+      ],
+      "description_html": "<p>In this article, I talk about how I create and maintain a centralized, augmentable list of deserialization methods for resources used by <a href=\"https://raynmetal.github.io/project/personal/2026/10/14/toymaker-engine.html\">ToyMaker.</a></p> <p>You can try out my code <a href=\"https://godbolt.org/z/dx1on394s\">here, on godbolt.</a> In case the link expires, the same code is available in a file on my <a href=\"https://github.com/raynmetal/cpp-experiment-snippets/blob/main/SelfRegisteringFactory.cpp\">C++ snippets github repo.</a></p> <h2>The Problem</h2> <p>At some point, the situation I found myself in was this: I had a number of resources, each very different from the next, that I wanted to use in my engine. 3D models, sounds, fonts, images, etc. Each reso…</p>"
+    },
+    {
+      "link": "https://raynmetal.github.io/project/personal/2026/10/14/toymaker-engine.html",
+      "title": "ToyMaker Game Engine (2023 onwards)",
+      "description": "ToyMaker is an open source, extensible, single-threaded 3D game engine written in C++ on top of SDL3 and OpenGL. In ToyMaker, scene data is described in JSON and managed through a combination of ECS and scene tree APIs. Demo projects using ToyMaker have been compiled successfully for Windows and Linux. ToyMaker GitHub Repository ToyMaker Documentation ToyMaker Trello Board Examples/FillContainer – shows spheres spawning at a steady rate filling an invisible container, with several collision chec",
+      "date": "2026-10-14",
+      "topics": [
+        "game-development",
+        "toys"
+      ],
+      "description_html": "<p><a href=\"https://www.github.com/raynmetal/toymaker\">ToyMaker</a> is an open source, extensible, single-threaded 3D game engine written in <em>C++</em> on top of <a href=\"https://wiki.libsdl.org/SDL3/FrontPage\">SDL3</a> and <a href=\"https://www.opengl.org/\">OpenGL.</a></p> <p>In ToyMaker, scene data is described in JSON and managed through a combination of ECS and scene tree APIs. Demo projects using ToyMaker have been compiled successfully for Windows and Linux.</p> <ul> <li><strong><em><a href=\"https://www.github.com/raynmetal/toymaker\">ToyMaker GitHub Repository</a></em></strong></li> <li><strong><em><a href=\"https://raynmetal.github.io/toymaker/index.html\">ToyMaker Documentation</a></em></strong></li> <li><strong><em><a href=\"https://trello.com/b/ALP2KjNp/toymaker-engine\">ToyMaker Trello Board</a></em></strong></li> </ul> <p><img src=\"https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGpmMGI1bWF0eHVpanplMGVmcXdyc2cybHpidDB0Z2l1eXQ4MmdxeiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HLqkqke2YgdZUamEdI/giphy.gif\" alt=\"Fill Container 1\"></p> <p><img src=\"https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnVsNzU3c2QyOWtkamUxemNyOGR3Mml1YzJjMjRlaWFiZnB5ZzF1NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YzVg8ozl9jqvc6I6c3/giphy.gif\" alt=\"Fill Container 2\"></p> <p><img src=\"https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDAyZmh5djV0NWo3Nm13OGVyaGp2dWFxOW5pNXBoM243NXBnc3NqcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/oaH2X6j6iVvN1c4tIp/giphy.gif\" alt=\"Fill Container 3\"></p> <p><code>Examples/FillContainer</code> – shows spheres spawning at a steady rate filling an invisible container, with several collision chec…</p>"
+    }
+  ]
+}

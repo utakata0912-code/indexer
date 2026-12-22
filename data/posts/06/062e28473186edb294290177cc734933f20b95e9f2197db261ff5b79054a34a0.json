@@ -1,0 +1,39 @@
+{
+  "url": "https://rajivshah.com/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://rajivshah.com/blog/more-agents-better-keyboards.html",
+      "title": "Experimenting with Agent Swarms Building a Visual App",
+      "description": "I asked teams of up to 48 AI agents to build an interactive product configurator from a shared specification. The app needed 3D rendering, configurable options, pricing, and saved state. The product was a mechanical keyboard. I wanted to see whether adding agents led to better results and how they coordinated the work. In my earlier swarm experiment , I could check answers with an exact solver. A web app is harder to evaluate. The agents can write a lot of code and still leave you with an empty",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-agents",
+        "swarms",
+        "ai-coding"
+      ],
+      "description_html": " <p>I asked teams of up to 48 AI agents to build an interactive product configurator from a shared specification. The app needed 3D rendering, configurable options, pricing, and saved state. The product was a mechanical keyboard. I wanted to see whether adding agents led to better results and how they coordinated the work.</p> <p>In my earlier <a href=\"https://rajivshah.com/blog/every-swarm-needs-a-leader-and-a-notebook.html\">swarm experiment</a>, I could check answers with an exact solver. A web app is harder to evaluate. The agents can write a lot of code and still leave you with an empty p…</p>"
+    },
+    {
+      "link": "https://rajivshah.com/blog/every-swarm-needs-a-leader-and-a-notebook.html",
+      "title": "Every Swarm Needs a Leader and a Notebook?",
+      "description": "I’ve been getting more interested in multi-agent swarms. If I give the same coding task to 24 agents instead of one, how much sooner do they finish? How much better does the code get, and what does it cost in tokens? One inspiration was Ben Burtenshaw and Kashif Rasul’s swarm work at Hugging Face. They trained four agents using the same small model to share private numbers and sort them. I wanted to try the coordination question on a coding task that one agent could also attempt. I kept the mode",
+      "date": "2026-12-06",
+      "topics": [
+        "ai-agents",
+        "swarms"
+      ],
+      "description_html": " <p>I’ve been getting more interested in multi-agent swarms. If I give the same coding task to 24 agents instead of one, how much sooner do they finish? How much better does the code get, and what does it cost in tokens?</p> <p>One inspiration was Ben Burtenshaw and Kashif Rasul’s swarm work at Hugging Face. They trained four agents using the same small model to share private numbers and sort them. I wanted to try the coordination question on a coding task that one agent could also attempt. I kept the mode…</p>"
+    },
+    {
+      "link": "https://rajivshah.com/blog/building-a-better-ai-agent.html",
+      "title": "Building a Better AI Agent",
+      "description": "Start with the same model and the same bug. Give that model to three different coding agents and watch what happens. One batches its shell commands, one reads files separately, and one adds behavioral checks. They can arrive at the same patch with very different evidence about whether it works. That difference is what I mean by harness engineering . The harness is the software that loads context, exposes tools, executes actions, and decides what evidence is required before the agent can finish.",
+      "date": "2026-11-28",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": " <p>Start with the same model and the same bug. Give that model to three different coding agents and watch what happens. One batches its shell commands, one reads files separately, and one adds behavioral checks. They can arrive at the same patch with very different evidence about whether it works.</p> <p>That difference is what I mean by <strong>harness engineering</strong>. The harness is the software that loads context, exposes tools, executes actions, and decides what evidence is required before the agent can finish. B…</p>"
+    }
+  ]
+}

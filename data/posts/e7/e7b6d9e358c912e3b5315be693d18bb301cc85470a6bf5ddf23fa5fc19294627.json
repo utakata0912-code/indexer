@@ -1,0 +1,38 @@
+{
+  "url": "https://www.thyngster.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.thyngster.com/leveraging-google-tag-built-in-geolocation-data",
+      "title": "Leveraging Google Tag's Built-in Geolocation Data",
+      "description": "In this quick post, we’ll learn how to leverage Google Tag to geolocate users for free, without the need to use any external or paid services. Since at least 13 June, 2022, Google has been geolocating users on hjis tagging infraestructure, this was origianl introduced to support the Regional Data Collection requeriments, (for those unfamiliar with the concept, I’m referring to the region1.* endpoints). After all, Google needs to know a user’s country to route data collection requests to the appr",
+      "date": "2026-11-10",
+      "topics": [
+        "google-tag-manager",
+        "geolocation"
+      ],
+      "description_html": "<p>In this quick post, we’ll learn how to leverage <code>Google Tag</code> to geolocate users for free, without the need to use any external or paid services.<br> <br> Since at least 13 June, 2022, Google has been geolocating users on hjis tagging infraestructure, this was origianl introduced to support the Regional Data Collection requeriments, (for those unfamiliar with the concept, I’m referring to the <code>region1.*</code> endpoints).</p> <p>After all, Google needs to know a user’s country to route data collection requests to the appr…</p>"
+    },
+    {
+      "link": "https://www.thyngster.com/google-consent-mode-internals-consent-decision-chain-and-the-gcd-string",
+      "title": "Google Consent Mode Internals: Consent Decision Chain and the gcd String",
+      "description": "Introduction # Staying compliant with regulations is becoming harder every day. What started years ago as a simple “notification alert” about the cookies usage, has evolved into the need to deal with dozens of fidderente pieces of legsitaltion, and this isn’t going to change in a near future. In this post we’ll walk through Google’s approach for dealing with these challenges, we’ll explore how the effective consent is modelled and how this data is passed to pixels. Be prepared for a really techn",
+      "date": "2026-11-05",
+      "topics": [
+        "consent",
+        "cookies",
+        "google"
+      ],
+      "description_html": "<h2>Introduction<a href=\"https://www.thyngster.com/google-consent-mode-internals-consent-decision-chain-and-the-gcd-string#introduction\">#</a></h2> <p>Staying compliant with regulations is becoming harder every day. What started years ago as a simple “notification alert” about the cookies usage, has evolved into the need to deal with dozens of fidderente pieces of legsitaltion, and this isn’t going to change in a near future.</p> <p>In this post we’ll walk through Google’s approach for dealing with these challenges, we’ll explore how the effective consent is modelled and how this data is passed to pixels. Be prepared for a really techni…</p>"
+    },
+    {
+      "link": "https://www.thyngster.com/gtm-template-consent-string-parser",
+      "title": "GTM Server-Side Template: Consent String Parser",
+      "description": "This server-side GTM variable template parses the &gcd parameter into a readable format, so you can use the consent state directly in your tags, triggers and variables. It doesn’t rely on a lookup table. It reads the actual bits of the gcd string to extract each consent state, so it keeps working as long as Google keeps the same encoding. If you want to know how the string is built, check my post on Google Consent Mode internals: the consent decision chain and the GCD string . What you can get o",
+      "date": "2025-08-11",
+      "topics": [
+        "consent"
+      ],
+      "description_html": "<p>This <strong>server-side GTM variable template</strong> parses the <code>&amp;gcd</code> parameter into a readable format, so you can use the consent state directly in your tags, triggers and variables.</p> <p>It doesn’t rely on a lookup table. It reads the actual bits of the <code>gcd</code> string to extract each consent state, so it keeps working as long as Google keeps the same encoding. If you want to know how the string is built, check my post on <a href=\"https://thyngster.com/google-consent-mode-internals-consent-decision-chain-and-the-gcd-string\">Google Consent Mode internals: the consent decision chain and the GCD string</a>.</p> <h2>What you can get ou…</h2>"
+    }
+  ]
+}

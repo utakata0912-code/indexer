@@ -1,0 +1,34 @@
+{
+  "url": "https://aroberge.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://aroberge.blogspot.com/2026/09/breaking-four-year-hiatus-to-talk-about.html",
+      "title": "Breaking a four year hiatus to talk about the export keyword (PEPs 842 and 843)",
+      "description": "I started writing this blog in 2004 and, every year I published at least one post until 2022. So four years of not writing about Python ... and, actually, four years of (essentially) not writing any code. It is time for me to start writing and coding again, this time about a proposed new Python keyword: export . Sources of frustration If you've ever written code and made it available for others to use, you might have encountered one or more of the following sources of frustration: You change the",
+      "date": "2026-09-21",
+      "topics": [
+        "python",
+        "data-export"
+      ],
+      "description_html": "<p>I started writing this blog in 2004 and, every year I published at least one post until 2022. So four years of not writing about Python ... and, actually, four years of (essentially) not writing any code. It is time for me to start writing and coding again, this time about a proposed new Python keyword: <b>export</b>.</p><h3>Sources of frustration</h3>If you've ever written code and made it available for others to use, you might have encountered one or more of the following sources of frustration:<ul><li>You change the nam…</li></ul>"
+    },
+    {
+      "link": "https://aroberge.blogspot.com/2022/10/better-nameerror-messages-for-python.html",
+      "title": "Better NameError messages for Python",
+      "description": "Python 3.11 is barely out and already the 3.12 alpha has some improvements for NameError messages. I suspect that these will be backported to 3.11 in time for the next release. On Ideas Python Discussion , Pamela Fox suggested that it might be useful to consider potential missing import when a NameError was raised. Thus, instead of having >>> stream = io.StringIO() Traceback (most recent call last): File \"<stdin>\", line 1, in <module> NameError: name 'io' is not defined. Did you mean 'id'? one w",
+      "date": "2022-10-27",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>Python 3.11 is barely out and already the 3.12 alpha has some improvements for NameError messages. I suspect that these will be backported to 3.11 in time for the next release. </p><p>On <a href=\"https://discuss.python.org/t/suggestions-could-consider-standard-library-module-names-as-well/19348\">Ideas Python Discussion</a>, <a href=\"https://twitter.com/pamelafox\">Pamela Fox</a> suggested that it might be useful to consider potential missing import when a NameError was raised. Thus, instead of having</p> <pre>&gt;&gt;&gt; stream = io.StringIO()\nTraceback (most recent call last):\n  File \"&lt;stdin&gt;\", line 1, in &lt;module&gt;\nNameError: name 'io' is not defined. Did you mean 'id'?\n</pre> <p>one wo…</p>"
+    },
+    {
+      "link": "https://aroberge.blogspot.com/2022/10/pandas-settingwithcopywarning-did-i-get.html",
+      "title": "pandas' SettingWithCopyWarning: did I get it right?",
+      "description": "I am just beginning to learn pandas and am looking to provide some automated help. From what I read, it appears that SettingWithCopyWarning is something that confuse many people. Is the following correct? In [2]: df = pd . DataFrame ([[ 10 , 20 , 30 ], [ 40 , 50. , 60 ]], index = list ( \"ab\" ), columns = list ( \"xyz\" )) In [3]: df . loc [ \"b\" ][ \"x\" ] = 99 `SettingWithCopyWarning`: A value is trying to be set on a copy of a slice from a DataFrame See the caveats in the documentation: https://pan",
+      "date": "2022-10-18",
+      "topics": [],
+      "description_html": "<p> I am just beginning to learn pandas and am looking to provide some automated help. From what I read, it appears that SettingWithCopyWarning is something that confuse many people. Is the following correct?</p> In [2]: <pre>df = pd.DataFrame([[10, 20, 30], [40, 50., 60]],\n                  index=list(\"ab\"),\n                  columns=list(\"xyz\"))\n</pre> In [3]: <pre>df.loc[\"b\"][\"x\"] = 99\n</pre> <pre>`SettingWithCopyWarning`: \nA value is trying to be set on a copy of a slice from a DataFrame\n\nSee the caveats in the documentation: https://pandas.pydata.org/pandas-docs/s…</pre>"
+    }
+  ]
+}

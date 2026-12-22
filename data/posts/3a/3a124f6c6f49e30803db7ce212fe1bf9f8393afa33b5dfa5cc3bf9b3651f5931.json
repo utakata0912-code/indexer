@@ -1,0 +1,38 @@
+{
+  "url": "https://tromp.github.io/blog/atom.xml",
+  "posts": [
+    {
+      "link": "http://tromp.github.io/blog/2026/01/28/largest-number-revised",
+      "title": "The largest number representable in 64 bits",
+      "description": "This post is a rewrite of my earlier blog post from Nov 2023 with new insights and updates. A paper based on this blog post has been published in the journal Entropy at MDPI . ┬─┬ ┬─┬────────── ┬─┬─┬ ┬─┬──────────── └─┤ │ │ ──┬────── └─┤ │ │ │ ──┬──────── │ │ │ ┬─┼────── └─┤ │ │ ──┼─┬────── │ │ │ └─┤ ┬─┬── │ │ │ ┬─┼─┼────── │ │ │ │ ┼─┼─┬ │ │ │ └─┤ │ ┬─┬── │ │ │ │ │ ├─┘ │ │ │ └─┤ ┼─┼─┬ │ │ │ │ ├─┘ │ │ │ │ │ ├─┘ │ │ │ ├─┘ │ │ │ │ ├─┘ │ │ ├───┘ │ │ │ ├─┘ │ ├─┘ │ │ ├─────┘ └─┘ │ ├─┘ └─┘ Most people",
+      "date": "2026-01-28",
+      "topics": [
+        "low-level-programming"
+      ],
+      "description_html": "<p>This post is a rewrite of my earlier blog post from <a href=\"https://tromp.github.io/blog/2023/11/24/largest-number\">Nov 2023</a> with new insights and updates.</p> <p>A paper based on this blog post has been published in the journal Entropy at <a href=\"https://www.mdpi.com/1099-4300/28/5/494\">MDPI</a>.</p> <pre><code>┬─┬ ┬─┬──────────                                  ┬─┬─┬ ┬─┬────────────\n└─┤ │ │ ──┬──────                                  └─┤ │ │ │ ──┬────────\n  │ │ │ ┬─┼──────                                    └─┤ │ │ ──┼─┬──────\n  │ │ │ └─┤ ┬─┬──                                      │ │ │ ┬─┼─┼──────\n  │ │ │   │ ┼─┼─┬                                      │ │ │ └─┤ │ ┬─┬──\n  │ │ │   │ │ ├─┘                                      │ │ │   └─┤ ┼─┼─┬\n  │ │ │   │ ├─┘                                        │ │ │     │ │ ├─┘\n  │ │ │   ├─┘                                          │ │ │     │ ├─┘  \n  │ │ ├───┘                                            │ │ │     ├─┘    \n  │ ├─┘                                                │ │ ├─────┘      \n  └─┘                                                  │ ├─┘            \n                                                       └─┘              \n</code></pre> <p>Most people b…</p>"
+    },
+    {
+      "link": "http://tromp.github.io/blog/2026/01/16/nesting-interpreters",
+      "title": "Nesting interpreters",
+      "description": "Nesting interpreters A friend of mine enquired about my experience with Lévy-optimal evaluation of lambda calculus, to which I replied: I've tried various others and found them horribly slow on actual benchmarks despite their optimality. So I prefer simple (and hence non-opimal) runtimes that are pretty quick in practice, namely combinator graph reduction such as https://github.com/augustss/MicroHs or my own https://github.com/tromp/AIT/blob/master/uni.c There's one thing that I really would lik",
+      "date": "2026-01-16",
+      "topics": [
+        "programming-languages",
+        "benchmarks",
+        "compilers"
+      ],
+      "description_html": "<h1>Nesting interpreters</h1> <p>A friend of mine enquired about my experience with Lévy-optimal evaluation of lambda calculus, to which I replied:</p> <pre><code>I've tried various others and found them horribly slow\non actual benchmarks despite their optimality.\nSo I prefer simple (and hence non-opimal) runtimes that are pretty\nquick in practice, namely combinator graph reduction such as\nhttps://github.com/augustss/MicroHs or my own\nhttps://github.com/tromp/AIT/blob/master/uni.c\n\nThere's one thing that I really would lik…</code></pre>"
+    },
+    {
+      "link": "http://tromp.github.io/blog/2024/04/15/gaming-the-coordinates",
+      "title": "Gaming the coordinates",
+      "description": "Sensei’s library [1] lists several coordinate systems for the standard 19x19 size Go board. The system shown above must rank as one of the more unusual ones. It was inspired by a recent email from fellow games researcher Ryan Hayward [2], in which he noticed that a triangle shaped board on just 3 points, has precisely 19 legal positions, as well as 3439 legal games (under the Logical rules [3]). Having studied Hamiltonian games in our Combinatorics of Go paper [4], I was naturally curious to see",
+      "date": "2024-04-15",
+      "topics": [
+        "board-games",
+        "geometry"
+      ],
+      "description_html": " <p>Sensei’s library [1] lists several coordinate systems for the standard 19x19 size Go board. The system shown above must rank as one of the more unusual ones.</p> <p>It was inspired by a recent email from fellow games researcher Ryan Hayward [2], in which he noticed that a triangle shaped board on just 3 points, has precisely 19 legal positions, as well as 3439 legal games (under the Logical rules [3]).</p> <p>Having studied Hamiltonian games in our Combinatorics of Go paper [4], I was naturally curious to see…</p>"
+    }
+  ]
+}

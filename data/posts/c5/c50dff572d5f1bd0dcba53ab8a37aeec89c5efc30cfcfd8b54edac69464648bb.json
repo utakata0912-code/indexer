@@ -1,0 +1,37 @@
+{
+  "url": "https://pberba.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://pberba.github.io/security/2026/12/01/applescript-emulation/",
+      "title": "Using AppleScript Emulation to Analyze Malware Samples",
+      "description": "TLDR Back in 2025, I started working on an AppleScript decompiler . The project has since grown into an AppleScript emulator, which I am releasing as pberba/applescript-tools , also available on PyPI . The emulator addresses some pain points I’ve had: No macOS sandbox needed. If I analyze samples on a Linux box/container, I can analyze them right there, without spinning up a macOS sandbox. Sandbox reports can be incomplete. Some samples I’ve seen use basic anti-VM checks, so VirusTotal’s sandbox",
+      "date": "2026-12-01",
+      "topics": [
+        "javascript",
+        "malware"
+      ],
+      "description_html": "<h2>TLDR</h2> <p>Back in 2025, I started working on an <a href=\"https://pberba.github.io/security/2025/12/14/decompiling-run-only-applescripts/\">AppleScript decompiler</a>. The project has since grown into an AppleScript emulator, which I am releasing as <a href=\"https://github.com/pberba/applescript-tools/\">pberba/applescript-tools</a>, also available on <a href=\"https://pypi.org/project/applescript-tools/\">PyPI</a>.</p> <p>The emulator addresses some pain points I’ve had:</p> <ol> <li><strong>No macOS sandbox needed.</strong> If I analyze samples on a Linux box/container, I can analyze them right there, without spinning up a macOS sandbox.</li> <li><strong>Sandbox reports can be incomplete.</strong> Some samples I’ve seen use basic anti-VM checks, so VirusTotal’s sandbox re…</li></ol>"
+    },
+    {
+      "link": "https://pberba.github.io/security/2026/10/20/amos-keychain/",
+      "title": "MacOS Infostealer “adapts” to new Keychain Protection",
+      "description": "TLDR A recent sample I’ve analyzed changed it’s behaviour depending on the macOS version it is running on: < 26.4 : it does the typical fake password dialog flow. >= 26.4 and has Google Chrome: it will use security find-generic-password This is probably as a direct response to Apple’s additional keychain protections on 26.4 which prevents keychains from being decrypted when it copied out of the machine. Background Since the first wave of macOS infostealers in 2023 ( MacStealer , then AMOS ), the",
+      "date": "2026-10-20",
+      "topics": [
+        "security-keys"
+      ],
+      "description_html": "<h3>TLDR</h3> <p>A recent <a href=\"https://www.virustotal.com/gui/file/3a7f5fdf0716ffa57e0a32f1f9ff37ae07c7617040ce57aba93f232b57e081b7/\">sample</a> I’ve analyzed changed it’s behaviour depending on the macOS version it is running on:</p> <ul> <li><code>&lt; 26.4</code>: it does the typical fake password dialog flow.</li> <li><code>&gt;= 26.4</code> and has Google Chrome: it will use <code>security find-generic-password</code></li> </ul> <p>This is probably as a direct response to <a href=\"https://appleinsider.com/articles/26/09/13/macos-tahoe-264-update-stops-you-from-copying-your-login-keychain\">Apple’s additional keychain protections on 26.4</a> which prevents keychains from being decrypted when it copied out of the machine.</p> <h3>Background</h3> <p>Since the first wave of macOS infostealers in 2023 (<a href=\"https://www.uptycs.com/blog/threat-research-report-team/macstealer-command-and-control-c2-malware\">MacStealer</a>, then <a href=\"https://cyble.com/blog/threat-actor-selling-new-atomic-macos-amos-stealer-on-telegram/\">AMOS</a>), the mac…</p>"
+    },
+    {
+      "link": "https://pberba.github.io/security/2026/10/14/silent-vscode/",
+      "title": "Silently Install VSCode Extensions",
+      "description": "TLDR On macOS, VSCodium-based IDEs store their config in ~/.(vscode|cursor|antigravity-ide)/ directory. This directory isn’t protected by TCC and has no integrity checks. This allows arbitrary processes to install extensions silently. no command line parameters persistent immediately executed without any IDE restarts or UI prompts spoofed verified badge hidden from regular extension list UI Easy and convenient to install persistence or gain additional privileges in a post-exploitation scenario.",
+      "date": "2026-10-14",
+      "topics": [
+        "visual-studio-code",
+        "extensions"
+      ],
+      "description_html": "<h3>TLDR</h3> <p>On macOS, VSCodium-based IDEs store their config in <code>~/.(vscode|cursor|antigravity-ide)/</code> directory. This directory isn’t protected by TCC and has no integrity checks. This allows arbitrary processes to install extensions silently.</p> <ul> <li>no command line parameters</li> <li>persistent</li> <li>immediately executed without any IDE restarts or UI prompts</li> <li>spoofed verified badge</li> <li>hidden from regular extension list UI</li> </ul> <p>Easy and convenient to install persistence or gain additional privileges in a post-exploitation scenario.</p> <p>…</p>"
+    }
+  ]
+}

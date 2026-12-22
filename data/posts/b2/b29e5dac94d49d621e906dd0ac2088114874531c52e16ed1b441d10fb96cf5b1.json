@@ -1,0 +1,34 @@
+{
+  "url": "https://nilsschulte.de/posts/atom.xml",
+  "posts": [
+    {
+      "link": "https://nilsschulte.de/posts/3d-printer-shelly/",
+      "title": "Shelly script to turn off device on standby",
+      "description": "I wrote a small script for a Shelly Plug S Gen 3 to turn off a device 1 when its power consumption is lower then a threshold for a specific amount of time. let threshold = 18 ; /* watts */ let duration = 1 * 60 * 60 ; /* seconds */ let belowThresholdSince = null ; print ( JSON . stringify ( Shelly . getDeviceInfo ())); Shelly . call ( \"Switch.GetStatus\" , { id : 0 }, function ( res ) { print ( \"Current switch status:\" , JSON . stringify ( res )); }); Timer . set ( 60 * 100 , true , function () {",
+      "date": "2026-02-28",
+      "topics": [
+        "timers"
+      ]
+    },
+    {
+      "link": "https://nilsschulte.de/posts/framework-gamepad/",
+      "title": "Framework joystick",
+      "description": "I attended 38c3 last year and it was amazing as always. I brought a modified robot vacuum to the event (it has BLDC motors and goes fast). But I forgot the gamepad so I chouldn’t even drive it around :/ So instead of goofing around I goofed around in KiCad and make this 1 : It is an extension module for Framework computers. I own a Framework 13 laptop which has 4 slots to put extension cards in. My configuration is now 1 green USB-C, 1 USB-A, 1 HDMI and 1 Joystick. I ordered the PCBs just before",
+      "date": "2025-07-11",
+      "topics": [
+        "usb"
+      ]
+    },
+    {
+      "link": "https://nilsschulte.de/posts/home-server/",
+      "title": "Building a home-server",
+      "description": "In my ongoing effort to decrease my dependence on other people’s computers, I finally pulled the trigger and build myself a home-server. That way I can move all my personal data from the so-called cloud to my home. The server is build out of my old desktop computer, which saw little to no usage after I bought myself a new notebook to be more portable for uni. All hardware but the case and power supply is repurposed from my old computer. I also could have used the case but since the server would",
+      "date": "2020-06-17",
+      "topics": [
+        "servers",
+        "self-hosting",
+        "computers"
+      ]
+    }
+  ]
+}

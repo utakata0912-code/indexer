@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.marcusdenker.de/feed.rss",
+  "posts": [
+    {
+      "link": "https://blog.marcusdenker.de/constant-blocks-and-cull",
+      "title": "Constant Blocks and #cull:",
+      "description": "Back in 2023 I wrote about Constant Blocks in Pharo11 : blocks like [2] or [] are compiled as instances of ConstantBlockClosure, which implement all the #value methods to just return the literal: value ^literal There was one thing missing: #cull:. Look at this: aDictionary at: key ifPresent: [ true ] ifAbsent: [ false ] Both blocks are constant blocks. The [ false ] is evaluated with #value, so that is fast. But the [ true ] is evaluated by Dictionary>>#at:ifPresent:ifAbsent: with #cull:, as the",
+      "date": "2026-12-17",
+      "topics": [
+        "syntax"
+      ],
+      "description_html": " <p>Back in 2023 I wrote about <a href=\"https://blog.marcusdenker.de/constant-blocks-in-pharo11\">Constant Blocks in Pharo11</a>: blocks like [2] or [] are compiled as instances of ConstantBlockClosure, which implement all the #value methods to just return the literal:</p> <pre><code>value\n\t^literal</code></pre> <p>There was one thing missing: #cull:.</p> <p>Look at this:</p> <pre><code>aDictionary at: key ifPresent: [ true ] ifAbsent: [ false ]</code></pre> <p>Both blocks are constant blocks. The [ false ] is evaluated with #value, so that is fast. But the [ true ] is evaluated by Dictionary&gt;&gt;#at:ifPresent:ifAbsent: with #cull:, as the…</p>"
+    },
+    {
+      "link": "https://blog.marcusdenker.de/ann-soil-v6-is-released-resident-eval",
+      "title": "[ANN] Soil v6 is released: Resident eval",
+      "description": "We released Soil v6! No migration from v5 is needed, the on-disk format is unchanged. Highlights: Windows support : Soil now runs on Windows, and Windows is officially supported from now on Backup, read-only mode and recovery : improved stream handling, read-only mode now works as intended New visitors and tracking : revamped traversal infrastructure, with a tracking visitor that walks the heap (consistency checks, collecting migratable objects) Residents : the biggest change. Objects that need",
+      "date": "2026-11-21",
+      "topics": [
+        "soil"
+      ],
+      "description_html": " <p>We released Soil v6!</p> <p>No migration from v5 is needed, the on-disk format is unchanged. Highlights:</p> <ul> <li><strong>Windows support</strong>: Soil now runs on Windows, and Windows is officially supported from now on</li> <li><strong>Backup, read-only mode and recovery</strong>: improved stream handling, read-only mode now works as intended</li> <li><strong>New visitors and tracking</strong>: revamped traversal infrastructure, with a tracking visitor that walks the heap (consistency checks, collecting migratable objects)</li> <li><strong>Residents</strong>: the biggest change. Objects that need to o…</li></ul>"
+    },
+    {
+      "link": "https://blog.marcusdenker.de/ann-soil-v5-is-released",
+      "title": "[ANN] Soil v5 is released!",
+      "description": "We released Soil v5! Norbert wrote a Blog Post with some more infos on what changed Offical Announce page on github If you want to see Soil in action, the starter tier of ApptiveGrid is now free. Apptivegrid uses Soil to store all the data. See https://www.apptivegrid.de .",
+      "date": "2026-07-30",
+      "topics": [
+        "soil"
+      ],
+      "description_html": " <p>We released Soil v5!</p> <ul> <li>Norbert wrote a <a href=\"https://norbert.hartl.name/blog/2026-07-29_soil-v5-released.html\">Blog Post</a> with some more infos on what changed</li> <li>Offical Announce page on <a href=\"https://github.com/ApptiveGrid/Soil/blob/main/docs/versions/ann-v5.md\">github</a></li> </ul> <p>If you want to see Soil in action, the starter tier of ApptiveGrid is now free. Apptivegrid uses Soil to store all the data. See <a href=\"https://www.apptivegrid.de\">https://www.apptivegrid.de</a>.</p> "
+    }
+  ]
+}

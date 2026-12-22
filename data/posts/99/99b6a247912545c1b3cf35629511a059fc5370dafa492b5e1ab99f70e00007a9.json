@@ -1,0 +1,38 @@
+{
+  "url": "https://baldur.dk/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "ARTEX, go hack yourself: How we got RCE in ARTEX",
+      "description": "Introduction Everyone is panicking about ARTEX, but have you asked it nicely to go hack itself? For those who have not had the pleasure, ARTEX is one of those fully autonomous \"AI pentesting\" panels. You seed it with a domain, wire up an LLM, and it happily plans and executes an entire attack chain all by itself. No human in the loop. What could possibly go wrong. Setup for the test ARTEX GLM-5.3 as the base model through openrouter baldur.dk as the target. Scenario we are assuming The scenario",
+      "date": "2026-11-27",
+      "topics": [
+        "ai-coding",
+        "llms"
+      ],
+      "description_html": "<h3>Introduction</h3> <p>Everyone is panicking about ARTEX, but have you asked it nicely to go hack itself?</p> <p>For those who have not had the pleasure, ARTEX is one of those fully autonomous \"AI pentesting\" panels. You seed it with a domain, wire up an LLM, and it happily plans and executes an entire attack chain all by itself. No human in the loop. What could possibly go wrong.</p> <h5>Setup for the test</h5> <ol> <li><code>ARTEX</code></li> <li><code>GLM-5.3</code> as the base model through openrouter</li> <li><code>baldur.dk</code> as the target.</li> </ol> <h5>Scenario we are assuming</h5> <p>The scenario…</p>"
+    },
+    {
+      "link": null,
+      "title": "CVE-2026-121529 - Fortinet FortiClient (Origin Validation Error)",
+      "description": "Origin validation error (CWE-346) in a local API endpoint of Fortinet FortiClient Windows, FortiClient Mac and FortiClient Windows PAM. Summary The local API endpoint did not properly validate the origin of incoming requests. A remote, unauthenticated attacker could use this to run unauthorized code or commands on the victim's machine. Exploitation requires the victim to interact with the attacker, and only applies when the FortiPAM service is installed. Impact Escalation of privilege. CVSS 9.1",
+      "date": "2026-11-09",
+      "topics": [
+        "cve",
+        "security"
+      ],
+      "description_html": "<p>Origin validation error (CWE-346) in a local API endpoint of Fortinet FortiClient Windows, FortiClient Mac and FortiClient Windows PAM.</p> <h2>Summary</h2> <p>The local API endpoint did not properly validate the origin of incoming requests. A remote, unauthenticated attacker could use this to run unauthorized code or commands on the victim's machine. Exploitation requires the victim to interact with the attacker, and only applies when the FortiPAM service is installed.</p> <h2>Impact</h2> <p>Escalation of privilege. CVSS 9.1…</p>"
+    },
+    {
+      "link": null,
+      "title": "CVE-2026-84388 - Fortinet FortiPAM Chrome Extension",
+      "description": "Improper authentication in the Fortinet FortiPAM privileged-access Chrome extension (the Privileged Access Agent). Summary A malicious website could register itself as a trusted FortiPAM server and invoke the privileged-access extension without valid JWT authentication. A remote, unauthenticated attacker could then supply a malicious privileged-session configuration that changed the browser proxy, opened an attacker-selected tab, auto-approved the extension's consent prompt, and streamed a recor",
+      "date": "2026-07-31",
+      "topics": [
+        "chrome",
+        "security"
+      ],
+      "description_html": "<p>Improper authentication in the Fortinet FortiPAM privileged-access Chrome extension (the Privileged Access Agent).</p> <h2>Summary</h2> <p>A malicious website could register itself as a trusted FortiPAM server and invoke the privileged-access extension without valid JWT authentication. A remote, unauthenticated attacker could then supply a malicious privileged-session configuration that changed the browser proxy, opened an attacker-selected tab, auto-approved the extension's consent prompt, and streamed a recor…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://anubis.techaro.lol/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://anubis.techaro.lol/blog/2026/anubis-wasm",
+      "title": "It took a year to ship WebAssembly in Anubis",
+      "description": "After a year of work, hundreds of commits, 5 generations of pull requests, dozens of tests, rewriting part of Anubis in Rust, the first compiler bug of my career, and at least three times making my tower run out of ram I think I have finally done it. The next version of Anubis will ship with WebAssembly-based proof of work checks that admins can enable in their thresholds or bot rules: thresholds : - name : moderate - suspicion expression : all : - weight > = 10 - weight < 20 action : CHALLENGE",
+      "date": "2026-09-06",
+      "topics": [
+        "rust",
+        "webassembly"
+      ]
+    },
+    {
+      "link": "https://anubis.techaro.lol/blog/release/v1.27.0",
+      "title": "Anubis v1.27.0 is now available!",
+      "description": "Anubis v1.27.0 (Moenbryda Wilfsunnwyn) is now available via Docker and direct download from GitHub releases. This release adds Windows Server support, automatically renames cookies based on settings to avoid infinite challenge loops, adds two new localizations, and more. Breaking change: cookie names are dynamically created based on cookie settings Anubis tries to avoid breaking changes as much as possible, but sometimes we have to make them for the sake of the users. This is technically a break",
+      "date": "2026-08-08",
+      "topics": [
+        "cookies",
+        "software-releases"
+      ]
+    },
+    {
+      "link": "https://anubis.techaro.lol/blog/2025/file-abuse-reports",
+      "title": "Taking steps to end abusive traffic from cloud providers",
+      "description": "As part of Anubis's ongoing development, I've been working to reduce friction for legitimate users by minimizing unnecessary challenge pages. While this improves the user experience, it can potentially expose services to increased abuse from public cloud infrastructure. To help administrators better protect their services, I want to share my strategies for filing abuse reports with IP space owners, enabling us to address malicious scraping at its source. In general, there are two kinds of IP add",
+      "date": "2025-10-31",
+      "topics": [
+        "ip-addresses",
+        "web-scraping"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://www.reflectionit.nl/blog/rss",
+  "posts": [
+    {
+      "link": "https://www.reflectionit.nl/blog/2026/intro-propertythrowgenerator",
+      "title": "Introducing ReflectionIT.PropertyThrowGenerator - Add compile‑time validated properties to your C# classes with zero boilerplate",
+      "description": ".NET 6, 7 and 8 introduced a set of powerful Argument...Exception.ThrowIf... helper methods. They’re fast, they’re clean, and they eliminate a ton of repetitive guard‑clause code. But let’s be honest: writing validation logic in every property setter still gets old quickly. So I built ReflectionIT.PropertyThrowGenerator — a Roslyn source generator that injects validation logic directly into your partial properties using simple [ThrowIf...] attributes. You declare what should be validated, and th",
+      "date": "2026-06-01",
+      "topics": [
+        "dotnet"
+      ],
+      "description_html": "<p>.NET 6, 7 and 8 introduced a set of powerful <code>Argument...Exception.ThrowIf...</code> helper methods. They’re fast, they’re clean, and they eliminate a ton of repetitive guard‑clause code. But let’s be honest: writing validation logic in every property setter still gets old quickly.</p> <p>So I built <strong>ReflectionIT.PropertyThrowGenerator</strong> — a Roslyn source generator that injects validation logic directly into your partial properties using simple <code>[ThrowIf...]</code> attributes. You declare <em>what</em> should be validated, and th…</p>"
+    },
+    {
+      "link": "https://www.reflectionit.nl/blog/2026/intro-disposegenerator",
+      "title": "Introducing ReflectionIT.DisposeGenerator — A Modern Source Generator for the Dispose Pattern",
+      "description": "Over the years I’ve implemented the Dispose pattern in C# more times than I can count. And if you’ve done the same, you know the drill: boilerplate, subtle rules, edge cases, async variants, thread‑safety, unmanaged resources, inheritance… and the constant risk of getting one tiny detail wrong. So I decided to fix that. Today I’m happy to introduce a new open‑source project: ReflectionIT.DisposeGenerator A C# Source Generator that automatically implements the full dispose and async‑dispose patte",
+      "date": "2026-04-29",
+      "topics": [
+        "waste",
+        "dotnet"
+      ],
+      "description_html": "<p>Over the years I’ve implemented the <a href=\"https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/implementing-dispose\"><em>Dispose pattern</em></a> in C# more times than I can count. And if you’ve done the same, you know the drill: boilerplate, subtle rules, edge cases, async variants, thread‑safety, unmanaged resources, inheritance… and the constant risk of getting one tiny detail wrong.</p> <p>So I decided to fix that.</p> <p>Today I’m happy to introduce a new open‑source project:</p> <h2>ReflectionIT.DisposeGenerator</h2> <p>A C# Source Generator that automatically implements the full <a href=\"https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/implementing-dispose\">dispose</a> and <a href=\"https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/implementing-disposeasync\">async‑dispose</a> patte…</p>"
+    },
+    {
+      "link": "https://www.reflectionit.nl/blog/2024/csharp-13-params-collections",
+      "title": "C# 13 Params Collections",
+      "description": "With the version 17.10.0 Preview 3.0 of Visual Studio Preview you can test some new C# 13 features. In this blog I will explain the params Collection feature as documented in this proposal . To use this feature you have to set the LangVersion in your csproj file to preview . <Project Sdk=\"Microsoft.NET.Sdk\"> <PropertyGroup> <OutputType>Exe</OutputType> <TargetFramework>net8.0</TargetFramework> <ImplicitUsings>enable</ImplicitUsings> <Nullable>enable</Nullable> <LangVersion>preview</LangVersion>",
+      "date": "2024-04-16",
+      "topics": [
+        "dotnet"
+      ],
+      "description_html": "<p>With the version 17.10.0 Preview 3.0 of <a href=\"https://visualstudio.microsoft.com/vs/preview/\">Visual Studio Preview</a> you can test some new C# 13 features. In this blog I will explain the <strong>params Collection</strong> feature as documented in this <a href=\"https://github.com/dotnet/csharplang/blob/main/proposals/params-collections.md\">proposal</a>. To use this feature you have to set the <strong>LangVersion</strong> in your csproj file to <strong>preview</strong>.</p> <pre>&lt;Project Sdk=\"Microsoft.NET.Sdk\"&gt;\n\t&lt;PropertyGroup&gt;\n\t\t&lt;OutputType&gt;Exe&lt;/OutputType&gt;\n\t\t&lt;TargetFramework&gt;net8.0&lt;/TargetFramework&gt;\n\t\t&lt;ImplicitUsings&gt;enable&lt;/ImplicitUsings&gt;\n\t\t&lt;Nullable&gt;enable&lt;/Nullable&gt;\n\t\t&lt;LangVersion&gt;preview&lt;/LangVersion&gt;\n\t&lt;/…</pre>"
+    }
+  ]
+}

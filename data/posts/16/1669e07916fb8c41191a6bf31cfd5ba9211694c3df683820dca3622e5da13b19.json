@@ -1,0 +1,35 @@
+{
+  "url": "https://fline.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://fline.dev/blog/my-top-5-ai-wishes-for-wwdc26/",
+      "title": "My Top 5 AI Wishes for WWDC26",
+      "description": "We’re truly living in crazy times. New AI tools and ideas reshape how developers work almost daily — the moment I invest time into improving my AI workflow, something new comes out and makes the workflow I just built feel outdated. That’s the opposite of how Apple-platform development used to feel. New tooling traditionally landed in a single annual reveal, and WWDC week was, for me at least, a kind of Christmas-during-work-hours: comfortable, plannable, and exciting. That comfort had been erodi",
+      "date": "2026-04-25",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "<p><img src=\"https://fline.dev/assets/images/blog/my-top-5-ai-wishes-for-wwdc26/hero.webp\" alt=\"An illustrated WWDC26 wishlist notebook surrounded by small icons of a laptop, a calendar, a conference lanyard, and curved campus architecture.\"></p><p>We’re truly living in crazy times. New AI tools and ideas reshape how developers work almost daily — the moment I invest time into improving my AI workflow, something new comes out and makes the workflow I just built feel outdated. That’s the opposite of how Apple-platform development used to feel. New tooling traditionally landed in a single annual reveal, and WWDC week was, for me at least, a kind of Christmas-during-work-hours: comfortable, plannable, and exciting.</p><p>That comfort had been erodin…</p>"
+    },
+    {
+      "link": "https://fline.dev/blog/tandemkit-pair-programming-for-ai-agents/",
+      "title": "Pair Programming for Claude and Codex, Without the Copy-Paste",
+      "description": "For the past several months, my development workflow looked like this: I’d run Claude Code and Codex side by side. Same prompt, same goal, both investigating the codebase independently. When it was time to plan, Claude would draft the plan and I’d copy it over to Codex for review. Codex would spot things Claude had missed — edge cases, wrong assumptions, overlooked files. I’d relay the findings back, let Claude revise, copy the revision back to Codex, iterate until both agreed. Sometimes I’d sta",
+      "date": "2026-04-14",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p><img src=\"https://fline.dev/assets/images/blog/tandemkit-pair-programming-for-ai-agents/hero.webp\" alt=\"Pair Programming for Claude and Codex, Without the Copy-Paste\"></p><p>For the past several months, my development workflow looked like this: I’d run Claude Code and Codex side by side. Same prompt, same goal, both investigating the codebase independently. When it was time to plan, Claude would draft the plan and I’d copy it over to Codex for review. Codex would spot things Claude had missed — edge cases, wrong assumptions, overlooked files. I’d relay the findings back, let Claude revise, copy the revision back to Codex, iterate until both agreed. Sometimes I’d sta…</p>"
+    },
+    {
+      "link": "https://fline.dev/snippets/vapor-maximum-active-connections/",
+      "title": "Vapor's maximumActiveConnections Is Per Event Loop, Not Per Worker",
+      "description": "The Misleading Configuration When configuring connection pools in Vapor – whether for Redis, PostgreSQL, or other databases – you encounter a parameter called maximumActiveConnections . The natural assumption is that this sets the total maximum connections for your application. It does not. It sets the maximum per NIO EventLoop . This distinction matters enormously in production. The Math That Surprised Me On a typical server, Swift NIO creates one EventLoop per CPU core. So the actual maximum c",
+      "date": "2025-12-29",
+      "topics": [
+        "redis"
+      ],
+      "description_html": "<h2>The Misleading Configuration</h2><p>When configuring connection pools in Vapor – whether for Redis, PostgreSQL, or other databases – you encounter a parameter called <code>maximumActiveConnections</code>. The natural assumption is that this sets the total maximum connections for your application. It does not. It sets the maximum per NIO <code>EventLoop</code>.</p><p>This distinction matters enormously in production.</p><h2>The Math That Surprised Me</h2><p>On a typical server, Swift NIO creates one <code>EventLoop</code> per CPU core. So the actual maximum connect…</p>"
+    }
+  ]
+}

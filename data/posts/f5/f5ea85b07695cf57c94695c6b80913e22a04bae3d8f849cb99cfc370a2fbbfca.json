@@ -1,0 +1,36 @@
+{
+  "url": "https://omar.bet/feed.xml",
+  "posts": [
+    {
+      "link": "https://omar.bet/2026/02/17/Power-Steering/",
+      "title": "Power Steering: Behavior Steering via Layer-to-Layer Jacobian Singular Vectors",
+      "description": "Update March 12, 2026: Larger rewrite for improved clarity TLDR The map of how the activations of one ‘source’ layer in an LLM impact the activations in some later ‘target’ layer can provide vectors for steering LLM behavior. Computing this map, or the Jacobian, is costly but the top high rank components can be determined in just ~15 forward passes in a process called power iteration. This method is cheap enough that every source/target pair in the model can be examined producing a sensitivity m",
+      "date": "2026-02-17",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p><em>Update March 12, 2026: Larger rewrite for improved clarity</em></p> <h2>TLDR</h2> <p>The map of how the activations of one ‘source’ layer in an LLM impact the activations in some later ‘target’ layer can provide vectors for steering LLM behavior. Computing this map, or the Jacobian, is costly but the top high rank components can be determined in just ~15 forward passes in a process called power iteration. This method is cheap enough that every source/target pair in the model can be examined producing a <a href=\"https://omar.bet/dashboard/\">sensitivity m…</a></p>"
+    },
+    {
+      "link": "https://omar.bet/2026/01/17/What-I-Learned-Steering-Qwen3-Models/",
+      "title": "What I Learned (And Didn’t) Steering Qwen3 Models",
+      "description": "Recent discussion about the tension between mechanistic understanding and applied safety outcomes got me interested in steering vectors. They offer behavioral control without requiring mechanistic insight: a low-compute way to shift model behavior, even if you don’t fully understand why it works. Probes have been deployed in Anthropic’s systems with remarkable success, and steering vectors have shown promise for changing model personas and steering models away from evaluation awareness . But the",
+      "date": "2026-01-17",
+      "topics": [
+        "llms",
+        "car-handling"
+      ],
+      "description_html": "<p><a href=\"https://www.lesswrong.com/s/AtTZjoDm8q3DbDT8Z/p/StENzDcD3kpfGJssR\">Recent discussion</a> about the tension between mechanistic understanding and applied safety outcomes got me interested in steering vectors. They offer behavioral control without requiring mechanistic insight: a low-compute way to shift model behavior, even if you don’t fully understand why it works. Probes have been <a href=\"https://www.anthropic.com/research/next-generation-constitutional-classifiers\">deployed in Anthropic’s systems</a> with remarkable success, and steering vectors have shown promise for <a href=\"https://arxiv.org/abs/2507.21509\">changing model personas</a> and steering models away from <a href=\"https://arxiv.org/abs/2510.20487\">evaluation awareness</a>. But they…</p>"
+    },
+    {
+      "link": "https://omar.bet/2025/07/17/Discovering-Player-Tracking-in-a-Minimal-Tic-Tac-Toe-Transformer/",
+      "title": "Discovering Player Tracking in a Minimal Tic-Tac-Toe Transformer",
+      "description": "Interpreting Machine Learned Models Mechanistic interpretability has been gaining prominence as the technical approach to AI safety and alignment. Mapping the algorithms used by models would lead to tools for understanding, analyzing, and manipulating model decision making and risks. The results so far have been promising! Anthropic pushed their LLM, Claude, into constantly discussing the golden gate bridge through these mechanistic understandings and in another investigation decomposed the high",
+      "date": "2025-07-17",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<h3>Interpreting Machine Learned Models</h3> <p>Mechanistic interpretability has been gaining prominence as the technical approach to AI safety and alignment. Mapping the algorithms used by models would lead to tools for understanding, analyzing, and manipulating model decision making and risks. The results so far have been promising! Anthropic pushed their LLM, Claude, into constantly discussing <a href=\"https://www.anthropic.com/news/golden-gate-claude\">the golden gate bridge</a> through these mechanistic understandings and in another investigation decomposed the high…</p>"
+    }
+  ]
+}

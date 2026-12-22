@@ -1,0 +1,36 @@
+{
+  "url": "https://www.brendanlong.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://www.brendanlong.com/which-tokens-lead-to-emergent-misalignment.html",
+      "title": "Which Tokens Lead to Emergent Misalignment?",
+      "description": "This post was originally published on the EleutherAI blog . This work was done as part of the SPAR program . Fine-tuning a model on narrowly bad advice makes it broadly misaligned. This is called emergent misalignment (EM). We used influence functions to find which individual tokens in the training data cause it. A small share of training data causes most of the EM. If we leave 20% of reply tokens out of the loss, most EM goes away. Removing whole documents does much less. The effect is predicta",
+      "date": "2026-12-14",
+      "topics": [
+        "llms",
+        "llm-tokens",
+        "mistakes"
+      ],
+      "description_html": "<p><em>This post was originally published on the <a href=\"https://blog.eleuther.ai/em-tokens/\">EleutherAI blog</a>. This work was done as part of the</em> <a href=\"https://sparai.org/\"><em>SPAR program</em></a><em>.</em></p> <p>Fine-tuning a model on narrowly bad advice makes it broadly misaligned. This is called emergent misalignment (EM). We used influence functions to find which individual tokens in the training data cause it.</p> <ul> <li><strong>A small share of training data causes most of the EM.</strong> If we leave 20% of reply tokens out of the loss, most EM goes away. Removing whole documents does much less.</li> <li><strong>The effect is predictabl…</strong></li></ul>"
+    },
+    {
+      "link": "https://www.brendanlong.com/instilling-behavior-by-not-training-on-specific-random-numbers.html",
+      "title": "Instilling Behavior by Not Training on Specific Random Numbers",
+      "description": "Subliminal learning is the phenomenon where a language model can learn a behavior from semantically unrelated training data. While previous research generates training data using a teacher model with the target behavior, we train a series of models to predict lists of uniform random numbers , and find that we can change the models' reported favorite animals by selectively masking numbers from the loss during training. This works best on models that tokenize multi-digit numbers as single tokens .",
+      "date": "2026-11-13",
+      "topics": [],
+      "description_html": "<p><a href=\"https://www.lesswrong.com/posts/cGcwQDKAKbQ68BGuR/subliminal-learning-llms-transmit-behavioral-traits-via\">Subliminal learning</a> is the phenomenon where a language model can learn a behavior from semantically unrelated training data. While previous research generates training data using a teacher model with the target behavior, we train a series of models to predict lists of <strong>uniform random numbers</strong>, and find that we can change the models' reported favorite animals by selectively masking numbers from the loss during training.</p> <p>This <a href=\"https://www.brendanlong.com/instilling-behavior-by-not-training-on-specific-random-numbers.html#other-models\">works best on models that tokenize multi-digit numbers as single tokens</a>. W…</p>"
+    },
+    {
+      "link": "https://www.brendanlong.com/my-paranoid-coding-machine-setup.html",
+      "title": "My Paranoid Coding Machine Setup",
+      "description": "The combination of running AI agents which can install and run anything with supply chain attacks / the Hackening has made me much more paranoid about my personal machine than I used to be. I've been slowly improving this, and finally moved all of my AI agents into a VM today. I'm sharing this to show how far you can take this, even if you have requirements like GPU access or the ability to run (something close enough to) Docker. This is a follow-up / longer version of a recent shortform . Goals",
+      "date": "2026-11-10",
+      "topics": [
+        "ai-security",
+        "ai-agents"
+      ],
+      "description_html": "<p>The combination of running AI agents which can install and run anything with supply chain attacks / <a href=\"https://www.lesswrong.com/posts/iqgZaJMnmyDCYfnuC/the-hackening-1\">the Hackening</a> has made me much more paranoid about my personal machine than I used to be. I've been slowly improving this, and finally moved all of my AI agents into a VM today. I'm sharing this to show how far you can take this, even if you have requirements like GPU access or the ability to run (something close enough to) Docker.</p> <p><em>This is a follow-up / longer version of</em> <a href=\"https://www.lesswrong.com/posts/kS5efcTP86EDTDbGh/brendan-long-s-shortform?commentId=wb8i468tNgdmmKqhY\"><em>a recent shortform</em></a><em>.</em></p> <p><img alt=\"Diagram of a workstation (host). Outside it are two boxes: &quot;My devices (Tailscale)&quot; and &quot;Internet&quot;.      Inside the host, an agent VM (KVM, 20 vCPU, 64 GB), whose QEMU process runs unprivileged and AppArmor-confined. It contains: agents and their web UI, as a user without root; rootless Podman for their containers; their credentials; a separate admin account agents can't reach; its own Tailscale node serving the web UIs; and a phone passed through over USB. Its firewall allows the internet and one port to the GPU box.      Next to it, a GPU box: its own no-login account running rootless Podman, containing a gVisor sandbox with SSH reachable only from this machine, a GPU job queue and jobs, a storage key scoped to one bucket, and nvproxy to the GPU driver. Its firewall allows the internet only.      Along the bottom: my account (desktop and browser, not in the docker or libvirt groups, sudo needs a password); text-to-speech (Docker, GPU worker in gVisor, no network); and the GPU (8 GB, shared with the desktop).      Arrows: my devices to the VM, labeled &quot;web UIs over Tailscale&quot;; the VM and the GPU box each to the internet; the VM to the GPU box through an SSH proxy; the VM to text-to-speech; the GPU box and text-to-speech to the GPU.      Footer: Secure Boot, Livepatch, unused kernel modules blocked, firewall inbound only over Tailscale.\" src=\"https://www.brendanlong.com/images/my-paranoid-coding-machine-setup/image-00.png\"></p> <h2>Goals</h2> <p>…</p>"
+    }
+  ]
+}

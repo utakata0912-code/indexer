@@ -1,0 +1,34 @@
+{
+  "url": "https://www.johbo.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://www.johbo.com/2026/localsend-sharing-across-operating-systems.html",
+      "title": "LocalSend: Sharing across operating systems",
+      "description": "I realized how tricky it can be to be in two different ecosystems while switching from Apple-based hardware to a Framework notebook running Linux. Sending a photo from the phone was suddenly difficult, no shared clipboard anymore. Moving a file suddenly had to go through all sorts of odd channels: a chat message to myself, a cloud folder, an email. LocalSend addresses this problem by allowing simple direct transfer between devices on the same network. It is open source, runs on Android, iOS, Win",
+      "date": "2026-09-18",
+      "topics": [
+        "local-computing",
+        "files"
+      ],
+      "description_html": "<p>I realized how tricky it can be to be in two different ecosystems while switching from Apple-based hardware to a Framework notebook running Linux. Sending a photo from the phone was suddenly difficult, no shared clipboard anymore.</p> <p>Moving a file suddenly had to go through all sorts of odd channels: a chat message to myself, a cloud folder, an email.</p> <p>LocalSend addresses this problem by allowing simple direct transfer between devices on the same network. It is open source, runs on Android, iOS, Win…</p>"
+    },
+    {
+      "link": "https://www.johbo.com/2025/refreshing-ssh-known-hosts-after-reinstall.html",
+      "title": "Refreshing SSH known hosts after reinstall",
+      "description": "Why the warning appears When a machine is reinstalled or an SSH service is rebuilt, its host key changes. Your local ~/.ssh/known_hosts still holds the old key, so the next login fails with: @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ @ WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED! @ @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ Remove the stale key Use ssh-keygen -R to drop the outdated entry for the host (IP or DNS name): ssh-keygen -R HOST_IP This edits ~/.ssh",
+      "date": "2025-12-02",
+      "topics": [
+        "ssh"
+      ],
+      "description_html": " <h2>Why the warning appears</h2> <p>When a machine is reinstalled or an SSH service is rebuilt, its host key changes. Your local ~/.ssh/known_hosts still holds the old key, so the next login fails with:</p> <pre>@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @\n@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n</pre> <h2>Remove the stale key</h2> <p>Use ssh-keygen -R to drop the outdated entry for the host (IP or DNS name):</p> <pre>ssh-keygen -R HOST_IP\n</pre> <p>This edits ~/.ssh…</p>"
+    },
+    {
+      "link": "https://www.johbo.com/2024/using-emacs-batch-mode-in-spacemacs.html",
+      "title": "Using Emacs batch mode in Spacemacs",
+      "description": "Rendering a presentation out of an Org file is a snap when working in Emacs. On the command line there is an option too by using the batch mode of Emcas: emacs --batch my-presentation.org -l ~/.emacs.d/init.el -f org-re-reveal-export-to-html Or have watchmedo help out to automate parts: watchmedo shell-command -p '*.org' -i '.#*' \\ -c 'Emacs \"${watch_src_path}\" --batch -l ~/.emacs.d/init.el -f org-re-reveal-export-to-html' Updates 2025-07-04, corrected the first example command.",
+      "date": "2025-07-04",
+      "topics": [],
+      "description_html": "<p>Rendering a presentation out of an Org file is a snap when working in Emacs.</p> <p>On the command line there is an option too by using the batch mode of Emcas:</p> <pre>emacs --batch my-presentation.org -l ~/.emacs.d/init.el -f org-re-reveal-export-to-html\n</pre> <p>Or have watchmedo help out to automate parts:</p> <pre>watchmedo shell-command -p '*.org' -i '.#*' \\\n  -c 'Emacs \"${watch_src_path}\" --batch -l ~/.emacs.d/init.el -f org-re-reveal-export-to-html'\n</pre> <h2>Updates</h2> <ul> <li>2025-07-04, corrected the first example command.</li> </ul> "
+    }
+  ]
+}

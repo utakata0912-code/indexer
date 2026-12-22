@@ -1,0 +1,37 @@
+{
+  "url": "https://duswnchl.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://duswnchl.github.io/posts/smarter-chromium-gn-in-vim-with-gn-language-server/",
+      "title": "Smarter Chromium GN in Vim with gn-language-server",
+      "description": "GN Language Server for Chromium development was announced on chromium-dev . It’s very easy to install in VSCode, NeoVim or Emacs. But how can we configure it with classic Vim + YCM ? Setup First, install the language server with Cargo. cargo install --locked gn-language-server Then, add this to your vimrc. let g:ycm_language_server = [ \\ { \\ 'name' : 'gn' , \\ 'cmdline' : [ 'gn-language-server' ] , \\ 'filetypes' : [ 'gn' ] , \\ } \\ ] That easy, right? What’s Working Hover Documentation Go To Impor",
+      "date": "2026-03-10",
+      "topics": [
+        "vim"
+      ],
+      "description_html": "<p>GN Language Server for Chromium development was announced on <a href=\"https://groups.google.com/a/chromium.org/g/chromium-dev/c/uTa5mrlvbvw/m/vTVpKZPVDwAJ\">chromium-dev</a>. It’s very easy to install in VSCode, NeoVim or Emacs. But how can we configure it with classic Vim + <a href=\"https://github.com/ycm-core/YouCompleteMe\">YCM</a>?</p> <h2>Setup</h2> <p>First, install the language server with Cargo.</p> <pre><code>cargo install --locked gn-language-server\n</code></pre> <p>Then, add this to your vimrc.</p> <pre><code>let g:ycm_language_server = [\n      \\ {\n      \\   'name': 'gn',\n      \\   'cmdline': [ 'gn-language-server' ],\n      \\   'filetypes': [ 'gn' ],\n      \\ }\n  \\ ]\n</code></pre> <p>That easy, right?</p> <h2>What’s Working</h2> <h3>Hover Documentation</h3> <p><img src=\"https://duswnchl.github.io/assets/posts/smarter-chromium-gn-in-vim-with-gn-language-server/hover.gif\" alt=\"hover\"></p> <h3>Go To Imports</h3> <p><img src=\"https://duswnchl.github.io/assets/posts/smarter-chromium-gn-in-vim-with-gn-language-server/jump_import.gif\" alt=\"jump_import\"></p> <h3>Go To…</h3>"
+    },
+    {
+      "link": "https://duswnchl.github.io/posts/your-chromium-browser-needs-approval-for-google-password-manager/",
+      "title": "Your Chromium browser needs approval for Google Password Manager",
+      "description": "A few weeks ago, I worked on a Chromium-based browser on Android. I tried signing in a website using credential managers such as Google Password Manager, MS authenticator, and 1Password. However it didn’t work, and I spent quite a bit time debugging until I found the following line in logs: 01-21 11:58:19.051 27926 27926 E cr_ChromiumWebauthn: com.google.android.gms.common.api.ApiException: 17: API: Fido.FIDO2_PRIVILEGED_API is not available on this device. Connection failed with: ConnectionResu",
+      "date": "2026-01-30",
+      "topics": [
+        "authentication",
+        "google",
+        "passwords"
+      ],
+      "description_html": "<p>A few weeks ago, I worked on a Chromium-based browser on Android.</p> <p>I tried signing in a website using credential managers such as Google Password Manager, MS authenticator, and 1Password. However it didn’t work, and I spent quite a bit time debugging until I found the following line in logs:</p> <pre><code>01-21 11:58:19.051 27926 27926 E cr_ChromiumWebauthn: com.google.android.gms.common.api.ApiException: 17: API: Fido.FIDO2_PRIVILEGED_API is not available on this device. Connection failed with: ConnectionResu…</code></pre>"
+    },
+    {
+      "link": "https://duswnchl.github.io/posts/tips-for-using-vim-when-developing-chromium/",
+      "title": "Tips for using Vim when developing Chromium",
+      "description": "There are lots of powerful IDEs which are broadly used by developers. Vim is a text editor, but it can be turned into a good IDE with awesome plugins and a little bit of configuration. Many people already prefer using Vim to develop software because of its lightness and availability. I am one of them, and always use Vim to develop Chromium. However, someone would think that it’s hard to get Vim to reach the same performance as other IDEs, since Chromium is a very huge project. For those potentia",
+      "date": "2023-01-30",
+      "topics": [
+        "vim"
+      ],
+      "description_html": "<p>There are lots of powerful IDEs which are broadly used by developers. Vim is a text editor, but it can be turned into a good IDE with awesome plugins and a little bit of configuration.</p> <p>Many people already prefer using Vim to develop software because of its lightness and availability. I am one of them, and always use Vim to develop Chromium. However, someone would think that it’s hard to get Vim to reach the same performance as other IDEs, since Chromium is a very huge project.</p> <p>For those potentia…</p>"
+    }
+  ]
+}

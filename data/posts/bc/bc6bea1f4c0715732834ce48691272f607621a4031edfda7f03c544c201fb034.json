@@ -1,0 +1,38 @@
+{
+  "url": "https://janlavicka.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://janlavicka.com/blog/beat-npm-supply-chain-attacks-by-doing-nothing",
+      "title": "Beat NPM Supply Chain Attacks by Doing Nothing",
+      "description": "Another month, another NPM supply chain attack. The latest one hit TanStack , where 42 packages were hijacked through a poisoned CI cache and an extracted OIDC token, then republished with malware that harvested cloud credentials and SSH keys. The interesting part is how short the window was. The malicious versions lived for only a few hours before they were deprecated and pulled from the registry. That short window is exactly what we can use to defend ourselves. The idea Most supply chain attac",
+      "date": "2026-05-22",
+      "topics": [
+        "supply-chain-security",
+        "security"
+      ],
+      "description_html": "<p>Another month, another NPM supply chain attack. The latest one hit <a href=\"https://tanstack.com/blog/npm-supply-chain-compromise-postmortem\">TanStack</a>, where 42 packages were hijacked through a poisoned CI cache and an extracted OIDC token, then republished with malware that harvested cloud credentials and SSH keys.</p> <p><img src=\"https://janlavicka.com/images/posts/supply-chain-attack-meme.jpg\" alt=\"I wake up, there's a new supply-chain attack\"></p> <p>The interesting part is how short the window was. The malicious versions lived for only a few hours before they were deprecated and pulled from the registry. That short window is exactly what we can use to defend ourselves.</p> <h2>The idea</h2> <p>Most supply chain attack…</p>"
+    },
+    {
+      "link": "https://janlavicka.com/blog/i-let-a-bot-update-my-dependencies-every-night",
+      "title": "I Let a Bot Update My Dependencies Every Night",
+      "description": "Dependabot ships with GitHub and gets the basics done, but the moment I wanted grouped updates and lock file maintenance, I started fighting it. So I moved this site to Renovate , running it self-hosted on GitHub Actions. No app to install, no third party touching the repo beyond a token I control. Why Renovate A few things Dependabot either can't do or makes painful: More than npm : it updates Docker images, GitHub Actions and more, not just my package dependencies. Grouping : related packages",
+      "date": "2025-08-25",
+      "topics": [
+        "github",
+        "dependency-management",
+        "github-actions"
+      ],
+      "description_html": "<p>Dependabot ships with GitHub and gets the basics done, but the moment I wanted grouped updates and lock file maintenance, I started fighting it. So I moved this site to <a href=\"https://docs.renovatebot.com/\">Renovate</a>, running it self-hosted on GitHub Actions. No app to install, no third party touching the repo beyond a token I control.</p> <h2>Why Renovate</h2> <p>A few things Dependabot either can't do or makes painful:</p> <ul> <li><strong>More than npm</strong>: it updates Docker images, GitHub Actions and more, not just my package dependencies.</li> <li><strong>Grouping</strong>: related packages lan…</li></ul>"
+    },
+    {
+      "link": "https://janlavicka.com/blog/self-host-your-own-heroku-with-dokku",
+      "title": "Self-Host Your Own Heroku With Dokku",
+      "description": "Like many other developers, I tried to deploy Heroku , and the whole process from setting up the database to push to deploy was a real wow moment. The only negative and quite crucial is the price, which is several times higher than the comparably powerful VPS servers at DigitalOcean, Vultr, Linode and others. Fortunately, there is a solution called Dokku that provides UX of Heroku on its own server in docker containers. Main features Apps and addons concept same as Heroku Support for Buildpacks",
+      "date": "2021-06-05",
+      "topics": [
+        "heroku"
+      ],
+      "description_html": "<p>Like many other developers, I tried to deploy <a href=\"https://heroku.com\">Heroku</a>, and the whole process from setting up the database to push to deploy was a real wow moment. The only negative and quite crucial is the price, which is several times higher than the comparably powerful VPS servers at DigitalOcean, Vultr, Linode and others.</p> <p>Fortunately, there is a solution called <a href=\"https://dokku.com\">Dokku</a> that provides UX of Heroku on its own server in docker containers.</p> <h2>Main features</h2> <ul> <li>Apps and addons concept same as Heroku</li> <li>Support for <a href=\"https://devcenter.heroku.com/articles/buildpacks\">Buildpacks</a> f…</li></ul>"
+    }
+  ]
+}

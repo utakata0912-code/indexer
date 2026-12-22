@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.antsu.net/rss/",
+  "posts": [
+    {
+      "link": "https://blog.antsu.net/getting-notified-about-stale-sensors-in-home-assistant/",
+      "title": "Getting Notified About Stale Sensors in Home Assistant",
+      "description": "Quick one to share a little useful automation. I have a ton of ZigBee devices spread around the house, several of which are temperature and humidity sensors, and I make use of these sensors in Home Assistant to calculate the average temperature in the house, which is then fed into a DIYLESS OpenTherm Thermostat 3 via MQTT to control the heating. So in summary, it's pretty important to make sure these sensors are always working, specially during winter. While my ZigBee network is rock solid, ther",
+      "date": "2026-09-07",
+      "topics": [
+        "sensors",
+        "smart-home"
+      ],
+      "description_html": "<p>Quick one to share a little useful automation.</p><p>I have a ton of ZigBee devices spread around the house, several of which are temperature and humidity sensors, and I make use of these sensors in Home Assistant to calculate the average temperature in the house, which is then fed into a <a href=\"https://diyless.com/product/opentherm-thermostat3\">DIYLESS OpenTherm Thermostat 3</a> via MQTT to control the heating. So in summary, it's pretty important to make sure these sensors are always working, specially during winter.</p><p>While my ZigBee network is rock solid, there…</p>"
+    },
+    {
+      "link": "https://blog.antsu.net/finally-got-activitypub-in-ghost/",
+      "title": "Finally got ActivityPub in Ghost!",
+      "description": "Mini post to celebrate and share a solution I stumbled on. For anyone struggling to get ActivityPub (hosted) working in Ghost 6 (self-hosted), getting errors about it being \"not properly configured\" in the Network even after adding the extra paths to your reverse proxy's configuration, try this: Make sure you have added the ActivityPub subpaths correctly to your reverse proxy. These must all be proxied to ap.ghost.org over HTTPS: /.ghost/activitypub/* /.well-known/webfinger /.well-known/nodeinfo",
+      "date": "2025-08-17",
+      "topics": [
+        "ghosts",
+        "network-troubleshooting"
+      ],
+      "description_html": "<p>Mini post to celebrate and share a solution I stumbled on.</p><p>For anyone struggling to get ActivityPub (hosted) working in Ghost 6 (self-hosted), getting errors about it being \"not properly configured\" in the Network even after adding the extra paths to your reverse proxy's configuration, try this:</p><ul><li>Make sure you have added the ActivityPub subpaths correctly to your reverse proxy. These must all be proxied to <code>ap.ghost.org</code> over HTTPS:<ul><li><code>/.ghost/activitypub/*</code></li><li><code>/.well-known/webfinger</code></li><li><code>/.well-known/nodeinfo</code></li></ul></li><li>Go to…</li></ul>"
+    },
+    {
+      "link": "https://blog.antsu.net/configuring-turn-with-tls-on-synapse-with-eturnal/",
+      "title": "Configuring TURN with TLS on Synapse with Eturnal",
+      "description": "This is a post I was not expecting to make, but after I mentioned in an online community about my Matrix setup for video calls with my family, there was some interest in it, and so I've decided to document it here as it may help others to achieve the same. What are STUN and TURN? tl;dr: STUN and TURN are workarounds against the long-term damage caused to the internet (IPv4 NAT) by the horrible horrible people who refuse to learn IPv6 . STUN is, as far as I can tell, not used by Matrix/Synapse, s",
+      "date": "2025-08-03",
+      "topics": [
+        "tls"
+      ],
+      "description_html": "<p>This is a post I was not expecting to make, but after I mentioned in an online community about my Matrix setup for video calls with my family, there was some interest in it, and so I've decided to document it here as it may help others to achieve the same.</p><h2>What are STUN and TURN?</h2><p><strong>tl;dr:</strong> <a href=\"https://en.wikipedia.org/wiki/STUN\">STUN</a> and <a href=\"https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT\">TURN</a> are workarounds against the long-term damage caused to the internet (IPv4 NAT) by the horrible horrible people who refuse to <a href=\"https://blog.antsu.net/ipv6-for-people-who-hate-ipv6/\">learn IPv6</a>.</p><p>STUN is, as far as I can tell, not used by Matrix/Synapse, so I…</p>"
+    }
+  ]
+}

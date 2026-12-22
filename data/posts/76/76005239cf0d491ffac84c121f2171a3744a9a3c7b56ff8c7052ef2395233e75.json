@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.farzon.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.farzon.org/2026/05/compiling-past-and-linking-dots.html",
+      "title": "Compiling the Past and Linking the Dots",
+      "description": "\"You can't connect the dots looking forward; you can only connect them looking backward.\" When Steve Jobs said that, he was talking about calligraphy classes and typography. For me, it was buffer overflows, rendering equations, and the Chromium project. If you had looked at my career path a decade ago, you wouldn't have seen a straight line. You would have seen a sharp, arguably foolish, jagged edge. I was established in a high-paying, comfortable career in computer security. I knew how to break",
+      "date": "2026-05-04",
+      "topics": [
+        "careers"
+      ],
+      "description_html": "<p> \"You can't connect the dots looking forward; you can only connect them looking backward.\"</p><p>When Steve Jobs said that, he was talking about calligraphy classes and typography. For me, it was buffer overflows, rendering equations, and the Chromium project.</p><p></p><a href=\"https://blogger.googleusercontent.com/img/a/AVvXsEiQqIm-GGUt88QFLS0T0oqfDvIQpT_1Yy9ocTLUkbICtJKjFIBcQpBiwSVAT9CP915NKqFhSZ_iDwXfPSG98auj-P_ZKJteLL26Xc4tQIuNGB8OMt165GCd_wpRtnWn90d8U4dWXnLEq42IKtAz1oWhOluAwBqr2pxdO3Ac1PCrdMxATjdsdD-4xVEZYik\"><img alt=\"\" src=\"https://blogger.googleusercontent.com/img/a/AVvXsEiQqIm-GGUt88QFLS0T0oqfDvIQpT_1Yy9ocTLUkbICtJKjFIBcQpBiwSVAT9CP915NKqFhSZ_iDwXfPSG98auj-P_ZKJteLL26Xc4tQIuNGB8OMt165GCd_wpRtnWn90d8U4dWXnLEq42IKtAz1oWhOluAwBqr2pxdO3Ac1PCrdMxATjdsdD-4xVEZYik\"></a><p></p><p>If you had looked at my career path a decade ago, you wouldn't have seen a straight line. You would have seen a sharp, arguably foolish, jagged edge. I was established in a high-paying, comfortable career in computer security. I knew how to break t…</p>"
+    },
+    {
+      "link": "https://blog.farzon.org/2026/05/the-geometry-of-dragon-ball-deep-dive.html",
+      "title": "The Geometry of Dragon Ball: A Deep Dive into SDFs and Raymarching",
+      "description": "Today we are deconstructing the 4-Star Dragon Ball shader (available on Shadertoy here ). This shader is a good example of using 2D math to drive 3D optical effects. To understand it, we must reference the fundamental building blocks provided by Inigo Quilez . This shader is more than just a piece of fan art. I built this 4-Star Dragon Ball shader as a bridge between simple 2D shapes and complex 3D optics. If you’re looking for an introductory shader to study, this is a perfect playground becaus",
+      "date": "2026-05-02",
+      "topics": [
+        "shaders",
+        "3d-graphics"
+      ],
+      "description_html": " Today we are deconstructing the 4-Star Dragon Ball shader (available on <a href=\"https://www.shadertoy.com/view/7c2SWc\">Shadertoy here</a>). This shader is a good example of using 2D math to drive 3D optical effects. To understand it, we must reference the fundamental building blocks provided by <strong><a href=\"https://iquilezles.org/\">Inigo Quilez</a></strong>. <p>This shader is more than just a piece of fan art. I built this <a href=\"https://www.shadertoy.com/view/7c2SWc\">4-Star Dragon Ball shader</a> as a bridge between simple 2D shapes and complex 3D optics. If you’re looking for an introductory shader to study, this is a perfect playground because…</p>"
+    },
+    {
+      "link": "https://blog.farzon.org/2026/04/testing-hlsl-with-llvm-offload-test.html",
+      "title": "Testing HLSL with the LLVM Offload Test Suite in WSL 2",
+      "description": "If you are a developer working with HLSL or GPU compilers you likely prefer working in Linux. You might have felt sidelined because Linux lacks a dedicated DirectX device. However, if you are on Windows, you have a powerful tool at your disposal: Windows Subsystem for Linux (WSL) 2 . Since 2020, WSL 2 has supported DirectX, exposing the DxCore ( libdxcore.so ) and D3D12 ( libd3d12.so ) APIs. This bridge allows you to run the Offload test suite directly within your Linux environment by leveraging",
+      "date": "2026-05-02",
+      "topics": [
+        "wsl",
+        "linux",
+        "testing"
+      ],
+      "description_html": " <p>If you are a developer working with HLSL or GPU compilers you likely prefer working in Linux. You might have felt sidelined because Linux lacks a dedicated DirectX device. However, if you are on Windows, you have a powerful tool at your disposal: <strong>Windows Subsystem for Linux (WSL) 2</strong>.</p><p></p><a href=\"https://blogger.googleusercontent.com/img/a/AVvXsEgceHkpGjAeJSJBYc_aHp9HdA4LeY5Lo4wpfLmaHUarQHXAyEu7GWPYYf_dn9dyxExatSgjGAmgi6Lhu3mt94joK6Ju6YOH0KahazMEAKhXQMw9v5hRNKzH6nDicgLOqzScAEMW2iSRWbVDnfjusqCLsR6NETYSerJFW_tfTvlxY3pX8d2i_hJvSSS6x6E\"><img alt=\"\" src=\"https://blogger.googleusercontent.com/img/a/AVvXsEgceHkpGjAeJSJBYc_aHp9HdA4LeY5Lo4wpfLmaHUarQHXAyEu7GWPYYf_dn9dyxExatSgjGAmgi6Lhu3mt94joK6Ju6YOH0KahazMEAKhXQMw9v5hRNKzH6nDicgLOqzScAEMW2iSRWbVDnfjusqCLsR6NETYSerJFW_tfTvlxY3pX8d2i_hJvSSS6x6E=w640-h125\"></a><br>Since 2020, WSL 2 has supported DirectX, exposing the <code>DxCore</code> (<code><i>libdxcore.so</i></code>) and <code>D3D12</code> (<code><i>libd3d12.so</i></code>) APIs. This bridge allows you to run the Offload test suite directly within your Linux environment by leveraging the u…"
+    }
+  ]
+}

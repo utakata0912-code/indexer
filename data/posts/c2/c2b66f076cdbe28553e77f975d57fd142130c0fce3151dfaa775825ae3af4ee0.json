@@ -1,0 +1,40 @@
+{
+  "url": "https://peterroelants.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://peterroelants.github.io/posts/post_02_multi_armed_bandits/",
+      "title": "From A/B to RL (2/3): Bandits and Thompson Sampling",
+      "description": "From A/B to RL (2/3): Bandits and Thompson Sampling Learn and adapt online instead of choosing once at the end. In the first post of this series , we used a fixed randomized A/B test to compare two variants. We collected the data first, then used the posterior probability $P(B > A \\mid \\mathrm{data})$ to make one final decision at the end of the experiment. Here we change the decision problem while keeping the same statistical model. We move to a class of problems commonly known as multi-armed b",
+      "date": "2026-09-06",
+      "topics": [
+        "reinforcement-learning",
+        "bayesian-statistics",
+        "decision-models"
+      ],
+      "description_html": " <h1>From A/B to RL (2/3): Bandits and Thompson Sampling<a href=\"https://peterroelants.github.io/posts/post_02_multi_armed_bandits/#From-A/B-to-RL-(2/3):-Bandits-and-Thompson-Sampling\"><i></i></a></h1><p><em>Learn and adapt online instead of choosing once at the end.</em></p> <p>In <a href=\"https://peterroelants.github.io/posts/post_01_bayesian_ab_testing/\">the first post of this series</a>, we used a fixed randomized A/B test to compare two variants. We collected the data first, then used the posterior probability $P(B &gt; A \\mid \\mathrm{data})$ to make one final decision at the end of the experiment.</p> <p>Here we change the decision problem while keeping the same statistical model. We move to a class of problems commonly known as <a href=\"https://en.wikipedia.org/wiki/Multi-armed_bandit\">multi-armed ban…</a></p>"
+    },
+    {
+      "link": "https://peterroelants.github.io/posts/post_01_bayesian_ab_testing/",
+      "title": "From A/B to RL (1/3): Bayesian A/B Testing",
+      "description": "From A/B to RL (1/3): Bayesian A/B Testing Before policies learn, experiments assign. This series connects A/B testing (randomized comparisons between variants A and B) with reinforcement learning (RL) through a Bayesian view of decision-making. We start with a fixed experiment, where options are assigned in advance. Then we move to situations where each observed result helps determine what to try next. The aim is not to give a complete introduction to RL. Instead, we use a sequence of small exa",
+      "date": "2026-08-19",
+      "topics": [
+        "bayesian-statistics",
+        "reinforcement-learning",
+        "decision-making"
+      ],
+      "description_html": " <h1>From A/B to RL (1/3): Bayesian A/B Testing<a href=\"https://peterroelants.github.io/posts/post_01_bayesian_ab_testing/#From-A/B-to-RL-(1/3):-Bayesian-A/B-Testing\"><i></i></a></h1><p><em>Before policies learn, experiments assign.</em></p> <p>This series connects <a href=\"https://en.wikipedia.org/wiki/A/B_testing\">A/B testing</a> (randomized comparisons between variants A and B) with <a href=\"https://en.wikipedia.org/wiki/Reinforcement_learning\">reinforcement learning</a> (RL) through a <a href=\"https://en.wikipedia.org/wiki/Bayesian_inference\">Bayesian</a> view of decision-making. We start with a fixed experiment, where options are assigned in advance. Then we move to situations where each observed result helps determine what to try next.</p> <p>The aim is not to give a complete introduction to RL. Instead, we use a sequence of small exam…</p>"
+    },
+    {
+      "link": "https://peterroelants.github.io/posts/post_03_delayed_feedback_menace/",
+      "title": "From A/B to RL (3/3): MENACE and Delayed Rewards",
+      "description": "From A/B to RL (3/3): MENACE and Delayed Rewards Learning state-dependent policies with MENACE, matchboxes, and beads. In the previous post in this series , the learner selected among actions online in a one-step bandit. It kept a posterior over each action's expected immediate reward $\\theta_a$, and that uncertainty determined how often each action was chosen. We keep the bandit's idea of choosing actions online, but add two elements of a richer RL problem: the choice now depends on the current",
+      "date": "2026-08-19",
+      "topics": [
+        "reinforcement-learning",
+        "game-ai"
+      ],
+      "description_html": " <h1>From A/B to RL (3/3): MENACE and Delayed Rewards<a href=\"https://peterroelants.github.io/posts/post_03_delayed_feedback_menace/#From-A/B-to-RL-(3/3):-MENACE-and-Delayed-Rewards\"><i></i></a></h1><p><em>Learning state-dependent policies with MENACE, matchboxes, and beads.</em></p> <p>In the <a href=\"https://peterroelants.github.io/posts/post_02_multi_armed_bandits/\">previous post in this series</a>, the learner selected among actions online in a one-step bandit. It kept a posterior over each action's expected immediate reward $\\theta_a$, and that uncertainty determined how often each action was chosen.</p> <p>We keep the bandit's idea of choosing actions online, but add two elements of a richer RL problem: the choice now depends on the current b…</p>"
+    }
+  ]
+}

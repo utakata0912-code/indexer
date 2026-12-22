@@ -1,0 +1,38 @@
+{
+  "url": "https://sebastianraschka.com/rss_feed.xml",
+  "posts": [
+    {
+      "link": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "description": "How much time does each extra pass through the same 12 layers add per token? And how much RAM can we save by keeping Qwen4’s n-gram table on disk?",
+      "date": "2026-12-19",
+      "topics": [
+        "llm-tokens",
+        "llms"
+      ],
+      "description_html": "How much time does each extra pass through the same 12 layers add per token? And how much RAM can we save by keeping Qwen4’s n-gram table on disk?"
+    },
+    {
+      "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "title": "Mistral 5 Architecture Notes",
+      "description": "What a week (again)! Just 3 days after DeepSeek-V4.1-Flash-1214 came out, Mistral released two models in their new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B) . I added both models to my LLM Architecture Gallery . Let’s take a look at the larger one first. Figure 1. Mistral 5 Flash Preview . Of the 422B parameters, about 24B are active for each token. I omitted the vision encoder and the multi-token prediction head in both drawings. By the way, why does t",
+      "date": "2026-12-18",
+      "topics": [
+        "open-source-ai"
+      ],
+      "description_html": "<p>What a week (again)! Just 3 days after <a href=\"https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html\">DeepSeek-V4.1-Flash-1214</a> came out, Mistral <a href=\"https://mistral.ai/news/mistral-5/\">released two models</a> in their new Mistral 5 series, <a href=\"https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview\">Mistral 5 Flash (422B-A24B)</a> and a smaller <a href=\"https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview\">Mistral 5 Nano (95B-A7B)</a>.</p> <p>I added both models to my <a href=\"https://sebastianraschka.com/llm-architecture-gallery/?compare=mistral-5-flash-preview-422b-a24b,mistral-5-nano-preview-95b-a7b#architecture-diff-tool\">LLM Architecture Gallery</a>. Let’s take a look at the larger one first.</p> <a href=\"https://sebastianraschka.com/llm-architecture-gallery/images/architectures/mistral-5-flash-preview-422b-a24b.webp\"><img src=\"https://sebastianraschka.com/llm-architecture-gallery/images/architectures/mistral-5-flash-preview-422b-a24b.webp\" alt=\"Mistral 5 Flash has 52 decoder blocks with 40 Gated DeltaProduct layers and 12 sparse multi-query attention layers. The routed experts use a shortcut.\"></a> Figure 1. <a href=\"https://sebastianraschka.com/llm-architecture-gallery/models/mistral-5-flash-preview-422b-a24b/\">Mistral 5 Flash Preview</a>. Of the 422B parameters, about 24B are active for each token. I omitted the vision encoder and the multi-token prediction head in both drawings. <p>By the way, why does the…</p>"
+    },
+    {
+      "link": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+      "title": "Kimi Wins on Intelligence, DeepSeek on Efficiency",
+      "description": "The independent numbers are in. Kimi K3.1 Pro still leads the open-weight models on the Artificial Analysis (AA) Intelligence Index, and DeepSeek V4.1 Flash 1214 is quite a bit cheaper per task. As of December 16, the best open-weight model was 106 days behind the proprietary frontier. How did I arrive at the 106 days? Since the benchmarks in the Intelligence Index change between versions, I used AA’s Progress Index v1 to compare models over time. Claude Fable 5.1 was the first publicly availabl",
+      "date": "2026-12-16",
+      "topics": [
+        "open-source-ai",
+        "ai",
+        "benchmarks"
+      ],
+      "description_html": "<p>The independent numbers are in. Kimi K3.1 Pro still leads the open-weight models on the Artificial Analysis (AA) Intelligence Index, and DeepSeek V4.1 Flash 1214 is quite a bit cheaper per task. As of December 16, the best open-weight model was 106 days behind the proprietary frontier.</p> <p>How did I arrive at the 106 days? Since the benchmarks in the Intelligence Index change between versions, I used AA’s <a href=\"https://artificialanalysis.ai/evaluations/artificial-analysis-progress-index\">Progress Index v1</a> to compare models over time.</p> <p>Claude Fable 5.1 was the first publicly availabl…</p>"
+    }
+  ]
+}

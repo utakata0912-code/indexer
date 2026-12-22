@@ -1,0 +1,36 @@
+{
+  "url": "https://www.vegardstikbakke.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://vegardstikbakke.com/llm-evolution-2026/",
+      "title": "How frontier LLM behavior changed in 2026",
+      "description": "I've spent most of 2026 at Earendil, working on the Pi coding agent and Radius , both TypeScript codebases. I've been using Pi the whole time, mainly changing which frontier models I used. With that roughly controlled experiment setup, I looked through 4k sessions and 94k Bash calls across the 6 models I used daily to see how their behavior changed over the year. In short, models have evolved to use Bash more, as they're putting more and more stuff into each tool call. At the same time, each lab",
+      "date": "2026-12-02",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>I've spent most of 2026 at Earendil, working on the <a href=\"https://pi.dev\">Pi coding agent</a> and <a href=\"https://radius.earendil.com\">Radius</a>, both TypeScript codebases. I've been using Pi the whole time, mainly changing which frontier models I used. With that roughly controlled experiment setup, I looked through 4k sessions and 94k Bash calls across the 6 models I used daily to see how their behavior changed over the year.</p> <p>In short, models have evolved to use Bash more, as they're putting more and more stuff into each tool call. At the same time, each lab…</p>"
+    },
+    {
+      "link": "https://vegardstikbakke.com/earendil-pi-compaction/",
+      "title": "Compaction in Pi",
+      "description": "A blog post I wrote for Earendil, where I'm currently working: How Compaction Works in Pi",
+      "date": "2026-08-13",
+      "topics": [
+        "pi"
+      ],
+      "description_html": "<p>A blog post I wrote for Earendil, where I'm currently working: <a href=\"https://earendil.com/posts/compaction-in-pi/\">How Compaction Works in Pi</a></p> "
+    },
+    {
+      "link": "https://vegardstikbakke.com/kqueue/",
+      "title": "Detecting file changes on macOS with kqueue",
+      "description": "A while ago I wrote a small file watcher in Go for my own use with an accompanying blog post . I needed a tool that I could just plop in front of the command I was running as part of my iteration loop. I use it for recompiling C files when I modify them, reload gcc main.c -o main && ./main and for rebuilding and reloading my static site on file changes. reload make It has two modes. If one or more explicit files are mentioned in the command, it will watch those files. If it does not find any fil",
+      "date": "2026-03-24",
+      "topics": [
+        "files",
+        "file-search"
+      ],
+      "description_html": "<p>A while ago I wrote <a href=\"https://github.com/vegarsti/reload\">a small file watcher in Go for my own use</a> with an <a href=\"https://vegardstikbakke.com/file-watcher\">accompanying blog post</a>. I needed a tool that I could just plop in front of the command I was running as part of my iteration loop. I use it for recompiling C files when I modify them,</p> <pre><code>reload gcc main.c -o main &amp;&amp; ./main\n</code></pre><p>and for rebuilding and reloading my static site on file changes.</p> <pre><code>reload make\n</code></pre><p>It has two modes.</p> <ol> <li>If one or more explicit files are mentioned in the command, it will watch those files.</li> <li>If it does not find any file…</li></ol>"
+    }
+  ]
+}

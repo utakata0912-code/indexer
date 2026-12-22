@@ -1,0 +1,37 @@
+{
+  "url": "https://hamstergene.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://hamstergene.github.io/posts/2026-03-12-elephant-in-your-backlog/",
+      "title": "The Elephant in Your Backlog: Sorites Prioritization Paradox",
+      "description": "Recently I saw a few blog posts complaining about companies not fixing old bugs in products for decades, which immediately reminded me of a project management flaw I’ve noticed everywhere I’ve worked. A picture is worth a thousand words, behold: The current approach to prioritization in business is overwhelmingly dominated by the principle “do the few things that matter most and ignore the rest.” It appears in many slightly varying forms, taught by endless business, management, startup, time man",
+      "date": "2026-03-12",
+      "topics": [
+        "prioritization"
+      ],
+      "description_html": "<p>Recently I saw a few blog posts complaining about companies not fixing old bugs in products for decades, which immediately reminded me of a project management flaw I’ve noticed everywhere I’ve worked.</p> <p>A picture is worth a thousand words, behold:</p> <p><img src=\"https://hamstergene.github.io/img/posts/elephant_in_your_backlog.svg\" alt=\"Elephant in Your Backlog\"></p> <p>The current approach to prioritization in business is overwhelmingly dominated by the principle “do the few things that matter most and ignore the rest.” It appears in many slightly varying forms, taught by endless business, management, startup, time man…</p>"
+    },
+    {
+      "link": "https://hamstergene.github.io/posts/2025-12-15-libraries-should-ship-own-mocks/",
+      "title": "Libraries should ship their own mocks",
+      "description": "Most complex or volatile libraries should ship with two extra things: an abstract interface or protocol (whatever the language has), and a mock that implements it. Standard libraries of programming languages should lead by example, as engineers often look up to them when designing libraries. This should become normal practice. Today, every serious codebase ends up mocking the same dependencies: HTTP clients, filesystems, clocks. Each team rewrites roughly the same test doubles, with slightly dif",
+      "date": "2025-12-15",
+      "topics": [
+        "mocks",
+        "testing"
+      ],
+      "description_html": "<p>Most complex or volatile libraries should ship with two extra things: an abstract interface or protocol (whatever the language has), and a mock that implements it. Standard libraries of programming languages should lead by example, as engineers often look up to them when designing libraries.</p> <p>This should become normal practice.</p> <p>Today, every serious codebase ends up mocking the same dependencies: HTTP clients, filesystems, clocks. Each team rewrites roughly the same test doubles, with slightly dif…</p>"
+    },
+    {
+      "link": "https://hamstergene.github.io/posts/2021-10-30-do-not-use-unsigned-for-nonnegativity/",
+      "title": "Do not use unsigned for non-negativity",
+      "description": "It is common to find C/C++ code using unsigned types for no better reason than to annotate non-negativity of an integer. C++ Core Guidelines and Google Style Guide advise against that, but do not elaborate enough why. Clearly, the name “unsigned integers” makes many developers feel like unsigned types and non-negative values are meant for each other. They are not, and that feeling is false: unsigned integers are not quite the same thing as integers, and using them to represent integer values wil",
+      "date": "2021-10-30",
+      "topics": [
+        "numbers",
+        "pointers"
+      ],
+      "description_html": "<p>It is common to find C/C++ code using unsigned types for no better reason than to annotate non-negativity of an integer. <a href=\"https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Res-nonnegative\">C++ Core Guidelines</a> and <a href=\"https://google.github.io/styleguide/cppguide.html#Integer_Types\">Google Style Guide</a> advise against that, but do not elaborate enough why.</p> <p>Clearly, the name “unsigned integers” makes many developers feel like unsigned types and non-negative values are meant for each other. They are not, and that feeling is false: unsigned integers are not quite the same thing as integers, and using them to represent integer values wil…</p>"
+    }
+  ]
+}

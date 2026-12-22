@@ -1,0 +1,36 @@
+{
+  "url": "https://wapl.es/atom.xml",
+  "posts": [
+    {
+      "link": "https://wapl.es/haas-ngc-vice-corner-probe-tool-number/",
+      "title": "Fixing 941 POCKET-TOOL TABLE ERROR and 1106 OMP40 NEEDS CALIBRATION on Haas NGC",
+      "description": "My Haas tech had originally set up my WIPS spindle probe as T31 , however I wanted it in T1 to match my other machines. The process went as follows: Move probe in the tool table as you would a normal tool, i.e. zero out the old T31 , fill in tool details in T1 . Edit the calibration routines to calibrate vector probing, if you have it Do the whole spindle and tool probe setup dance using the VPS/macros as described in this YouTube video by Haas . 941 POCKET-TOOL TABLE ERROR The probe should be f",
+      "date": "2026-07-04",
+      "topics": [
+        "calibration",
+        "bugs"
+      ],
+      "description_html": "<p>My Haas tech had originally set up my WIPS spindle probe as <code>T31</code>, however I wanted it in <code>T1</code> to match my other machines. The process went as follows:</p> <ul> <li>Move probe in the tool table as you would a normal tool, i.e. zero out the old <code>T31</code>, fill in tool details in <code>T1</code>.</li> <li>Edit the calibration routines to calibrate vector probing, if you have it</li> <li>Do the whole spindle and tool probe setup dance using the VPS/macros as described in <a href=\"https://www.youtube.com/watch?v=VUY2c39jykM&amp;list=PLezLpo9qXy2dV_qRH7eH2DvvpdjY2K06f&amp;index=3\">this YouTube video by Haas</a>.</li> </ul> <h2><a href=\"https://wapl.es/haas-ngc-vice-corner-probe-tool-number/#941-pocket-tool-table-error\">941 POCKET-TOOL TABLE ERROR</a></h2> <p>The probe should be fine…</p>"
+    },
+    {
+      "link": "https://wapl.es/ethercrab-0-7/",
+      "title": "EtherCrab 0.7 Released",
+      "description": "EtherCrab 0.7.0 ( lib.rs ) is out as the next release of this pure Rust EtherCAT MainDevice! There are some minor breaking changes, but nothing too difficult to migrate. Otherwise, not much to report as this is a release to get a couple of features out in the wild before some larger breaking changes in future EtherCrab versions. Full changelog is available here .",
+      "date": "2026-03-16",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "<p><a href=\"https://crates.io/crates/ethercrab/0.7.0\">EtherCrab 0.7.0</a> (<a href=\"https://lib.rs/crates/ethercrab\">lib.rs</a>) is out as the next release of this pure Rust EtherCAT MainDevice! There are some minor breaking changes, but nothing too difficult to migrate. Otherwise, not much to report as this is a release to get a couple of features out in the wild before some larger breaking changes in future EtherCrab versions. Full changelog is available <a href=\"https://github.com/ethercrab-rs/ethercrab/blob/main/CHANGELOG.md\">here</a>.</p>"
+    },
+    {
+      "link": "https://wapl.es/ethercrab-0-6/",
+      "title": "EtherCrab 0.6 Released",
+      "description": "EtherCrab 0.6.0 ( lib.rs ) is out as the next release of this pure Rust EtherCAT MainDevice! I'll go over some of the bigger features in this post, and for the full changelog you can check it out here . The MSRV has been bumped from 1.77 to 1.81.",
+      "date": "2025-03-29",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "<p><a href=\"https://crates.io/crates/ethercrab/0.6.0\">EtherCrab 0.6.0</a> (<a href=\"https://lib.rs/crates/ethercrab\">lib.rs</a>) is out as the next release of this pure Rust EtherCAT MainDevice! I'll go over some of the bigger features in this post, and for the full changelog you can check it out <a href=\"https://github.com/ethercrab-rs/ethercrab/blob/master/CHANGELOG.md\">here</a>. The MSRV has been bumped from 1.77 to 1.81.</p>"
+    }
+  ]
+}

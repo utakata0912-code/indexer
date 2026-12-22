@@ -1,0 +1,39 @@
+{
+  "url": "https://zepworks.com/index.xml",
+  "posts": [
+    {
+      "link": "https://zepworks.com/posts/ubuntu-26-04-blank-login-screen-apparmor-bwrap/",
+      "title": "Fixing the blank login screen after upgrading Ubuntu 24.04 to 26.04",
+      "description": "TLDR TLDR; I upgraded from Ubuntu 24.04 LTS to 26.04 LTS and ended up with a login screen that had no users and no password box. The top bar worked, but there was no way to log in. After spending too much time reinstalling GNOME and GDM packages, I found that an extra AppArmor profile for bwrap was preventing GNOME from loading images. Moving that profile out of the way and rebooting fixed the problem. If you have the same symptoms, don’t disable AppArmor or delete profiles blindly . Check wheth",
+      "date": "2026-10-08",
+      "topics": [
+        "ubuntu",
+        "login",
+        "authentication"
+      ],
+      "description_html": " <h2>TLDR <a href=\"https://zepworks.com/posts/ubuntu-26-04-blank-login-screen-apparmor-bwrap/#tldr\"></a></h2><p>TLDR; I upgraded from Ubuntu 24.04 LTS to 26.04 LTS and ended up with a login screen that had no users and no password box. The top bar worked, but there was no way to log in. After spending too much time reinstalling GNOME and GDM packages, I found that an extra AppArmor profile for <code>bwrap</code> was preventing GNOME from loading images. Moving that profile out of the way and rebooting fixed the problem.</p> <p>If you have the same symptoms, <strong>don’t disable AppArmor or delete profiles blindly</strong>. Check whethe…</p>"
+    },
+    {
+      "link": "https://zepworks.com/posts/deepdiff-9-0-0-released/",
+      "title": "DeepDiff 9.0.0 Is Released",
+      "description": "I’m happy to announce that DeepDiff 9.0.0 is released. Major releases are always a little tricky. On one hand, they are exciting because you get to clean up behavior, fix long-standing issues, and move the project forward. On the other hand, even small backward incompatible changes can surprise people. This release has a few of those changes, especially around cases where ignore_order=True is enabled. The results can be slightly different than before, and in this case that is a good thing becaus",
+      "date": "2026-03-29",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": " <p>I’m happy to announce that DeepDiff 9.0.0 is released.</p> <p>Major releases are always a little tricky. On one hand, they are exciting because you get to clean up behavior, fix long-standing issues, and move the project forward. On the other hand, even small backward incompatible changes can surprise people.</p> <p>This release has a few of those changes, especially around cases where <code>ignore_order=True</code> is enabled. The results can be slightly different than before, and in this case that is a good thing becaus…</p>"
+    },
+    {
+      "link": "https://zepworks.com/posts/persist-pod-logs-on-minikube/",
+      "title": "How to persist pod logs on Minikube",
+      "description": "TLDR TLDR; I had a brilliant idea to write logs to a file on Minikube and have those logs persist between the restarts. I had to jump through some hoops. The main one was realizing that I had to change the folder ownership of where the files will persist within Minikube itself and use hostPath volume type on the pod so that I could persist the logs in Minikube. Why you don’t need this on a managed k8s cluster Normally, on a managed Kubernetes cluster, you write the logs to stdout/stderr. The log",
+      "date": "2024-09-17",
+      "topics": [
+        "containers",
+        "kubernetes",
+        "logging"
+      ],
+      "description_html": " <h2>TLDR <a href=\"https://zepworks.com/posts/persist-pod-logs-on-minikube/#tldr\"></a></h2><p>TLDR; I had a brilliant idea to write logs to a file on Minikube and have those logs persist between the restarts. I had to jump through some hoops. The main one was realizing that I had to change the folder ownership of where the files will persist within Minikube itself and use <code>hostPath</code> volume type on the pod so that I could persist the logs in Minikube.</p> <h2>Why you don’t need this on a managed k8s cluster <a href=\"https://zepworks.com/posts/persist-pod-logs-on-minikube/#why-you-dont-need-this-on-a-managed-k8s-cluster\"></a></h2><p>Normally, on a managed Kubernetes cluster, you write the logs to stdout/stderr. The log…</p>"
+    }
+  ]
+}

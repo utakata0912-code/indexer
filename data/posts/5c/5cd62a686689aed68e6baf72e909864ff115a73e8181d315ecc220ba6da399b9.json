@@ -1,0 +1,36 @@
+{
+  "url": "https://wiredspace.de/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://wiredspace.de/blog/planning-off-site-backups.html",
+      "title": "Planning off-site backups",
+      "description": "It’s been quite some time since I’ve set up my own server and NAS at home. Since then I’ve thought a bit about backups. On the NAS I not only store mine and my partner’s personal files but also a media collection that we share: primarily music and movies. Because the media collection was already significantly bigger than the personal files when I set the whole thing up, I decided to set up backups for the personal files first and figure out how to back up the media files later on. And I guess “l",
+      "date": "2026-05-24",
+      "topics": [
+        "backups",
+        "data-storage",
+        "nas"
+      ],
+      "description_html": "<p>It’s been quite some time since I’ve set up my own server and NAS at home. Since then I’ve thought a bit about backups.</p> <p>On the NAS I not only store mine and my partner’s personal files but also a media collection that we share: primarily music and movies. Because the media collection was already significantly bigger than the personal files when I set the whole thing up, I decided to set up backups for the personal files first and figure out how to back up the media files later on. And I guess “l…</p>"
+    },
+    {
+      "link": "https://wiredspace.de/blog/migrating-primary-hard-drive-openbsd.html",
+      "title": "Migrating the primary hard drive in OpenBSD",
+      "description": "My web server is running on an OpenBSD VM that had to be upgraded from 7.7 to 7.8, but it turned out that the default OpenBSD drive labels created with disklabel(8)’s -A option made the /usr partition on the 16GB big drive too small to automatically update with sysupgrade(8). After having looked around a bit for some way to still do this, I first stumbled upon sysclean(8). While nice, it didn’t help as there were essentially no files I could delete from /usr without bricking the system, so I was",
+      "date": "2026-05-09",
+      "topics": [],
+      "description_html": "<p>My web server is running on an OpenBSD VM that had to be upgraded from 7.7 to 7.8, but it turned out that the default OpenBSD drive labels created with disklabel(8)’s <code>-A</code> option made the /usr partition on the 16GB big drive too small to automatically update with sysupgrade(8).</p> <p>After having looked around a bit for some way to still do this, I first stumbled upon sysclean(8). While nice, it didn’t help as there were essentially no files I could delete from /usr without bricking the system, so I was…</p>"
+    },
+    {
+      "link": "https://wiredspace.de/blog/flashing-liatris-microcontroller.html",
+      "title": "Flashing a Liatris Microcontroller",
+      "description": "Last year I built myself a Lily58 split keyboard after already having built a crkbd before. The fact that I never really finished the software is apparent by my local qmk_firmware branch still being called aurora-lily58-test . For the Lily58 I used a Liatris Microcontroller , which is pin-compatible with the Pro Micro . Because I never finished writing any documentation for the keyboard, controller, or my layout, I slightly struggled to figure out how to flash it again. So, maybe the following i",
+      "date": "2026-01-01",
+      "topics": [
+        "firmware",
+        "booting"
+      ],
+      "description_html": "<p>Last year I built myself a <a href=\"https://splitkb.com/products/halcyon-lily58\">Lily58</a> split keyboard after already having built a <a href=\"https://wiredspace.de/blog/building-a-corne-keyboard-crkbd.html\">crkbd</a> before. The fact that I never really finished the software is apparent by my local <a href=\"https://github.com/qmk/qmk_firmware\">qmk_firmware</a> branch still being called <a href=\"https://git.sr.ht/~witcher/qmk_firmware/tree/aurora-lily58-test\"><code>aurora-lily58-test</code></a>.</p> <p>For the Lily58 I used a <a href=\"https://splitkb.com/products/liatris\">Liatris Microcontroller</a>, which is pin-compatible with the <a href=\"https://splitkb.com/products/pro-micro-atmega32u4-5v-16mhz\">Pro Micro</a>. Because I never finished writing any documentation for the keyboard, controller, or my layout, I slightly struggled to figure out how to flash it again.</p> <p>So, maybe the following inst…</p>"
+    }
+  ]
+}

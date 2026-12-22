@@ -1,0 +1,35 @@
+{
+  "url": "http://smalldatum.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://smalldatum.blogspot.com/2026/06/cpu-bound-sysbench-on-large-server.html",
+      "title": "CPU-bound sysbench on a large server: Postgres 12 to 19 beta1",
+      "description": "This has results from sysbench on a small server with Postgres versions 12 through 19 beta1. Sysbench is run with high concurrency (40 connections) and a cached database. The purpose is to search for changes in performance. Postgres remains boring, it is hard to find performance regressions. tl;dr for Postgres 17 to 19 there are no regressions throughput on the read-only-count test improves by ~3X in 19 beta1 thanks to a better query plan tl;dr for Postgres 12 to 19 there are few regressions, th",
+      "date": "2026-06-20",
+      "topics": [
+        "postgresql",
+        "cpus"
+      ]
+    },
+    {
+      "link": "http://smalldatum.blogspot.com/2026/06/the-insert-benchmark-on-small-server-io.html",
+      "title": "The insert benchmark on a small server, IO-bound workload : Postgres 19 beta1",
+      "description": "This has results for Postgres versions 19 beta1, 18.4 and 17.10 with the Insert Benchmark on a small server using a cached and CPU-bound workload. I also used MySQL 8.4.8 to see where performance was different. Postgres continues to be boring in a good way. It is hard to find performance regressions. tl;dr create index (the l.x step) is faster in Postgres 19beta1. A Postgres expert told me that the sort algorithm was changed to be more CPU efficient the write heavy steps (l.i1, l.i2) are 15% and",
+      "date": "2026-06-17",
+      "topics": [
+        "postgresql",
+        "benchmarks"
+      ]
+    },
+    {
+      "link": "http://smalldatum.blogspot.com/2026/02/hammerdb-tproc-c-on-large-server.html",
+      "title": "HammerDB tproc-c on a large server, Postgres and MySQL",
+      "description": "This has results for HammerDB tproc-c on a small server using MySQL and Postgres. I am new to HammerDB and still figuring out how to explain and present results so I will keep this simple and just share graphs without explaining the results. The comparison might favor Postgres for the IO-bound workloads because I used smaller buffer pools than normal to avoid OOM. I have to do this because RSS for the HammerDB client grows over time as it buffers more response time stats. And while I used buffer",
+      "date": "2026-06-13",
+      "topics": [
+        "postgresql",
+        "database-performance"
+      ]
+    }
+  ]
+}

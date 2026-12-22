@@ -1,0 +1,30 @@
+{
+  "url": "https://www.alicecaml.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.alicecaml.org/blog/alice-v0-6-0/",
+      "title": "Alice v0.6.0",
+      "description": "Announcing the release of Alice v0.6.0 ! This change introduces several new features needed to build a small collection of packages from the Opam repository which I've been manually porting to Alice's package format in alice-ports . New Features Access built-in modules from the standard library Alice packages may now refer to modules from the standard library which are excluded from the prelude, such as Unix and Str . A new builtins section in Alice.kdl can be used to list the built-in modules a",
+      "date": "2026-11-21",
+      "topics": [
+        "packaging"
+      ]
+    },
+    {
+      "link": "https://www.alicecaml.org/blog/alice-v0-5-0/",
+      "title": "Alice v0.5.0",
+      "description": "Announcing the release of Alice v0.5.0 ! This change introduces parallel builds of packages. Install Alice v0.5.0 On all platforms that support opam , install Alice v0.5.0 with: opam update && opam install alice.0.5.0 On Windows, Alice v0.5.0 can be installed with WinGet : winget install OCaml.Alice - -version 0.5.0 On macOS and Linux, the latest version of Alice can be installed with Homebrew : brew install alicecaml/homebrew-tap/alice Alternatively, on macOS and Linux, Alice v0.5.0 can be inst",
+      "date": "2026-02-25",
+      "topics": []
+    },
+    {
+      "link": "https://www.alicecaml.org/blog/parallel-alice-without-eio/",
+      "title": "Parallel Alice without Eio",
+      "description": "In my previous post I wrote about adding support for parallel builds to Alice using concurrency primitives from the Eio library. Eio doesn't support spawning processes on Windows, and depending on Eio meant that I could no longer build Alice on Windows using Dune package management, which complicated development and CI workflows. It's important to me that Windows users aren't treated as second-class citizens, so I've dropped Eio as a dependency and implemented some parallel subprocess management",
+      "date": "2026-02-25",
+      "topics": [
+        "parallel-computing"
+      ]
+    }
+  ]
+}

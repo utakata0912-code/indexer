@@ -1,0 +1,37 @@
+{
+  "url": "https://cephei8.dev/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://cephei8.dev/blog/emacs-things/",
+      "title": "Things that made me come back to Emacs",
+      "description": "TLDR: Neovim was good, I just personally like Emacs better (especially Org-Mode). I think I can call my experiment to try out Neovim finished, and I am happy to be back to Emacs. I used to be a GUI Emacs user. The motivation to try out Neovim was the rise of AI agentic workflows, and that the AI agent harnesses worked best in the “proper” terminals (Claude Code was flickering and jumping around in Emacs’s vterm, and it wasn’t a good experience). Thus, I had to move my terminal out of my editor a",
+      "date": "2026-07-18",
+      "topics": [
+        "neovim",
+        "emacs"
+      ],
+      "description_html": "<p>TLDR: Neovim was good, I just personally like Emacs better (especially Org-Mode).</p> <p>I think I can call my experiment to try out Neovim finished, and I am happy to be back to Emacs.</p> <p>I used to be a GUI Emacs user.<br> The motivation to try out Neovim was the rise of AI agentic workflows, and that the AI agent harnesses worked best in the “proper” terminals (Claude Code was flickering and jumping around in Emacs’s vterm, and it wasn’t a good experience).<br> Thus, I had to move my terminal out of my editor a…</p>"
+    },
+    {
+      "link": "https://cephei8.dev/blog/neovim-odin/",
+      "title": "Neovim setup for Odin",
+      "description": "Recently I have been experimenting with Neovim. This post is about how to set it up for Odin programming. I will cover: syntax highlighting building/testing/formatting Odin code from Neovim LSP autocomplete debugging Prerequisites Install Odin Install ols and odinfmt (LSP + formatting) Install tree-sitter-cli (for installing Odin Tree-sitter grammar) Install latest llvm and make sure lldb-dap is accessible (for debugging) Set up lazy.nvim Syntax highlighting I recommend using Tree-sitter for syn",
+      "date": "2026-05-14",
+      "topics": [
+        "neovim"
+      ],
+      "description_html": "<p>Recently I have been experimenting with Neovim.<br> This post is about how to set it up for Odin programming.</p> <p>I will cover:</p> <ul> <li>syntax highlighting</li> <li>building/testing/formatting Odin code from Neovim</li> <li>LSP</li> <li>autocomplete</li> <li>debugging</li> </ul> <h2>Prerequisites</h2> <ul> <li>Install <a href=\"https://odin-lang.org\">Odin</a></li> <li>Install <a href=\"https://github.com/DanielGavin/ols\">ols and odinfmt</a> (LSP + formatting)</li> <li>Install <code>tree-sitter-cli</code> (for installing Odin Tree-sitter grammar)</li> <li>Install latest llvm and make sure lldb-dap is accessible (for debugging)</li> <li>Set up <a href=\"https://github.com/folke/lazy.nvim\">lazy.nvim</a></li> </ul> <h2>Syntax highlighting</h2> <p>I recommend using Tree-sitter for syn…</p>"
+    },
+    {
+      "link": "https://cephei8.dev/blog/large-array-odin/",
+      "title": "My Large Array of Things in Odin",
+      "description": "Background If you are not familiar with the concept of Large Array of Things, I highly recommend watching Avoiding Modern C++ | Anton Mikhailov on Wookash Podcast, both for educational purposes and for inspiration. In two words - it’s an array of fat structs, with intrusive data structures to implement hierarchies. In this post I will show my implementation of the concept in Odin, demonstrating some nice features that Odin has to offer. Particularly:",
+      "date": "2026-04-05",
+      "topics": [
+        "c++",
+        "structs"
+      ],
+      "description_html": "<h2>Background</h2> <p>If you are not familiar with the concept of Large Array of Things, I highly recommend watching <a href=\"https://youtu.be/ShSGHb65f3M?si=yp0go2e1-pHUlJCY\">Avoiding Modern C++ | Anton Mikhailov</a> on Wookash Podcast, both for educational purposes and for inspiration.<br> In two words - it’s an array of fat structs, with intrusive data structures to implement hierarchies.</p> <p>In this post I will show my implementation of the concept in Odin, demonstrating some nice features that Odin has to offer. Particularly:</p>"
+    }
+  ]
+}

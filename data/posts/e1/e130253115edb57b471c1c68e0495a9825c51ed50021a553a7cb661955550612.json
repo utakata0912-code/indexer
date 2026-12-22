@@ -1,0 +1,35 @@
+{
+  "url": "https://www.vmunix.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.vmunix.com/posts/post-quantum-signatures-in-thruput",
+      "title": "Post-quantum signatures in Thruput: first numbers",
+      "description": "We shipped support for “post-quantum” signatures (PQC) on day 1 in Stellar Project Thruput , but with the recent news about timelines possibly moving forward on the death of elliptic curve cryptography, we’ve been debating if we should just make the fancy PQC sigs the default. Like, now. The question, of course, is will system performance go down catastrophically, which would be a real bummer, or will Project Thruput’s distributed validator architecture just “shrug it off”? TL;DR: bit of both! T",
+      "date": "2026-12-04",
+      "topics": [
+        "post-quantum"
+      ],
+      "description_html": "<p>We shipped support for <a href=\"https://www.thruput.network/docs/contracts/authorization/#signature-schemes\">“post-quantum” signatures (PQC) on day 1 in Stellar Project Thruput</a>, but with the recent news about timelines possibly moving forward on the death of elliptic curve cryptography, we’ve been debating if we should just make the fancy PQC sigs the default. Like, now.</p> <p>The question, of course, is will system performance go down catastrophically, which would be a real bummer, or will Project Thruput’s distributed validator architecture just “shrug it off”? TL;DR: bit of both!</p> <p>Th…</p>"
+    },
+    {
+      "link": "https://www.vmunix.com/posts/ed25519-woah",
+      "title": "ed25519, woah",
+      "description": "Was doing some work in a Rust project and realized I’d somehow ended up with both ed25519-compact and ed25519-dalek in the mix. Which.. didn’t feel ideal, and then Geoff sent me Henry de Valence’s It’s 255:19AM. Do you know what your validation criteria are? . Umm. Woah. I don’t really have a smart conclusion here beyond that. Just one of those posts where you get a few paragraphs in and your confidence in the shape of a thing starts evaporating. “Ed25519” was feeling to me like a much more stab",
+      "date": "2026-04-08",
+      "topics": [
+        "vehicle-maintenance"
+      ],
+      "description_html": "<p>Was doing some work in a Rust project and realized I’d somehow ended up with both <code>ed25519-compact</code> and <code>ed25519-dalek</code> in the mix. Which.. didn’t feel ideal, and then <a href=\"https://www.scs.stanford.edu/~geoff/\">Geoff</a> sent me Henry de Valence’s <a href=\"https://hdevalence.ca/blog/2020-10-04-its-25519am/\">It’s 255:19AM. Do you know what your validation criteria are?</a>.</p> <p>Umm. Woah.</p> <p>I don’t really have a smart conclusion here beyond that. Just one of those posts where you get a few paragraphs in and your confidence in the shape of a thing starts evaporating. “Ed25519” was feeling to me like a much more stabl…</p>"
+    },
+    {
+      "link": "https://www.vmunix.com/posts/slugr",
+      "title": "slugr - a tiny file renaming tool",
+      "description": "I released slugr tonight. It’s a small Rust CLI with almost no deps that renames files and directories into clean, URL-safe slugs. My Résumé (Final).pdf becomes my-resume-final.pdf . That’s basically it. I built it because I kept running into the same annoyance. Downloads folder full of Screen Shot 2024-01-15 at 3.42.17 PM.png and Invoice (2) FINAL final.pdf and whatever other garbage macOS and the web conspire to produce. I sometimes want to work with these files in the shell and it’s a PITA to",
+      "date": "2026-02-26",
+      "topics": [
+        "files"
+      ],
+      "description_html": "<p>I released <a href=\"https://github.com/vmunix/slugr\">slugr</a> tonight. It’s a small Rust CLI with almost no deps that renames files and directories into clean, URL-safe slugs. <code>My Résumé (Final).pdf</code> becomes <code>my-resume-final.pdf</code>. That’s basically it.</p> <p>I built it because I kept running into the same annoyance. Downloads folder full of <code>Screen Shot 2024-01-15 at 3.42.17 PM.png</code> and <code>Invoice (2) FINAL final.pdf</code> and whatever other garbage macOS and the web conspire to produce. I sometimes want to work with these files in the shell and it’s a PITA to…</p>"
+    }
+  ]
+}

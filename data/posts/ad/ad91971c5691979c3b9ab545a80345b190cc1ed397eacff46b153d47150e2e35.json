@@ -1,0 +1,37 @@
+{
+  "url": "https://grahamdumpleton.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://grahamdumpleton.me/posts/2026/11/muru-working-with-coding-agents/",
+      "title": "Muru: working with coding agents",
+      "description": "When I wrote about twenty years of mod_wsgi and why I had started on Muru, part of the answer was AI coding tools. They are what made it practical for me to build something this size. The flip side is that coding agents are now often the ones running a web application while it is being worked on. They start it, poke at it, read what went wrong and change the code, and they do all of that through whatever the server gives them. With gunicorn or uvicorn, what the server gives them is not much. An",
+      "date": "2026-11-23",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>When I wrote about <a href=\"https://grahamdumpleton.me/posts/2026/11/twenty-years-of-mod-wsgi/\">twenty years of mod_wsgi</a> and why I had started on Muru, part of the answer was AI coding tools. They are what made it practical for me to build something this size. The flip side is that coding agents are now often the ones running a web application while it is being worked on. They start it, poke at it, read what went wrong and change the code, and they do all of that through whatever the server gives them.</p> <p>With gunicorn or uvicorn, what the server gives them is not much. An…</p>"
+    },
+    {
+      "link": "https://grahamdumpleton.me/posts/2026/11/muru-when-lazy-imports-help/",
+      "title": "Muru: when lazy imports help",
+      "description": "Lazy imports are having a moment. Python 3.15 adds a lazy import statement, from PEP 810 , and a module can name imports it wants deferred in a __lazy_modules__ list. A deferred import binds its name straight away, but the module isn't loaded until the code first uses it. Most of the excitement is about command line tools. A tool which imports everything it might ever need, just to print its --help , can start in a fraction of the time when most of those imports are deferred. A web application s",
+      "date": "2026-11-22",
+      "topics": [
+        "module-imports"
+      ],
+      "description_html": "<p>Lazy imports are having a moment. Python 3.15 adds a <code>lazy import</code> statement, from <a href=\"https://peps.python.org/pep-0810/\">PEP 810</a>, and a module can name imports it wants deferred in a <code>__lazy_modules__</code> list. A deferred import binds its name straight away, but the module isn't loaded until the code first uses it. Most of the excitement is about command line tools. A tool which imports everything it might ever need, just to print its <code>--help</code>, can start in a fraction of the time when most of those imports are deferred.</p> <p>A web application ser…</p>"
+    },
+    {
+      "link": "https://grahamdumpleton.me/posts/2026/11/muru-tracing-in-the-toolbar/",
+      "title": "Muru: tracing in the toolbar",
+      "description": "The last post was about the development toolbar Muru adds to each HTML page under muructl run , with the record Muru keeps of each request. That record can say a lot about how a request was served, how long it waited for a worker, how long the application took, what it logged and what went wrong. What it can't say is what the application did with its time, because Muru only sees the application from the outside. For that, Muru uses wrapture , the package I wrote for monkey patching, testing and",
+      "date": "2026-11-21",
+      "topics": [
+        "logging",
+        "syscall-tracing"
+      ],
+      "description_html": "<p>The <a href=\"https://grahamdumpleton.me/posts/2026/11/muru-a-toolbar-on-every-page/\">last post</a> was about the development toolbar Muru adds to each HTML page under <code>muructl run</code>, with the record Muru keeps of each request. That record can say a lot about how a request was served, how long it waited for a worker, how long the application took, what it logged and what went wrong. What it can't say is what the application did with its time, because Muru only sees the application from the outside.</p> <p>For that, Muru uses <a href=\"https://wrapture.readthedocs.io/\">wrapture</a>, the package I wrote for monkey patching, testing and tr…</p>"
+    }
+  ]
+}

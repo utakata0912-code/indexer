@@ -1,0 +1,38 @@
+{
+  "url": "https://ipetkov.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://ipetkov.dev/blog/installing-nixos-and-zfs-on-my-desktop/",
+      "title": "Installing NixOS and ZFS on my Desktop",
+      "description": "This write up was originally published within my dotfiles . NixOS is a great tool for declaratively managing system configurations (namely what packages and other config files are available), but there are still a number of imperative steps to run when setting up a brand new machine before installation. (Okay, there are some projects which seek to automate this process as well, but unless you are constantly (re-)provisioning new machines, it is probably overkill...). There's a number of availabl",
+      "date": "2026-06-19",
+      "topics": [
+        "nix",
+        "linux"
+      ],
+      "description_html": "<p><em>This write up was originally published within my <a href=\"https://github.com/ipetkov/dotfiles/blob/9cb14e00f4e31eb427fc5f2da2cc3c7aa6016d8d/docs/machine_init.md\">dotfiles</a></em>.</p> <p>NixOS is a great tool for declaratively managing system configurations (namely what packages and other config files are available), but there are still a number of imperative steps to run when setting up a brand new machine before installation. (Okay, there <em>are</em> some projects which seek to automate this process as well, but unless you are constantly (re-)provisioning new machines, it is probably overkill...). There's a number of available…</p>"
+    },
+    {
+      "link": "https://ipetkov.dev/blog/correcting-my-nixos-luks-mistakes/",
+      "title": "Correcting my NixOS LUKS mistakes",
+      "description": "I have previously written about how I setup full disk encryption via LUKS on my NixOS machines. There I made the mistake of not initializing a filesystem on the (encrypted) partition meant to hold the key to unlock the other disks. This apparently only worked on NixOS on the happenstance that systemd was patched up to make it work. Recently (just before the NixOS 26.05 release) that patch was dropped which ends up breaking this setup (systemd will decrypt the device but other units depending on",
+      "date": "2026-06-09",
+      "topics": [
+        "disk-encryption",
+        "nix"
+      ],
+      "description_html": "<p>I <a href=\"https://ipetkov.dev/blog/installing-nixos-and-zfs-on-my-desktop/\">have</a> previously <a href=\"https://ipetkov.dev/blog/nixos-on-the-pibox/\">written</a> about how I setup full disk encryption via LUKS on my NixOS machines. There I made the mistake of not initializing a filesystem on the (encrypted) partition meant to hold the key to unlock the other disks.</p> <p>This apparently only worked on NixOS on the happenstance that systemd was patched up to make it work. Recently (just before the NixOS 26.05 release) that patch <a href=\"https://github.com/NixOS/nixpkgs/pull/488508\">was dropped</a> which ends up breaking this setup (systemd will decrypt the device but other units depending on…</p>"
+    },
+    {
+      "link": "https://ipetkov.dev/blog/nixos-on-the-pibox/",
+      "title": "NixOS on the PiBox",
+      "description": "The PiBox is a small personal server powered by a Raspberry Pi CM4. It comes in a nice enclosure which has a fan, an LCD screen, and has two bays for SATA SSDs. KubeSail , the company behind it, offers backup storage and proxy traffic as a service. They also support a bunch of templates for easily self hosting apps like Jellyfin or NextCloud. But, since I'm already very comfortable with NixOS and deploy a bunch of custom workloads with it, I wanted to try using it instead of the OS that ships wi",
+      "date": "2026-06-08",
+      "topics": [
+        "nix",
+        "self-hosting"
+      ],
+      "description_html": "<p>The <a href=\"https://web.archive.org/web/20230219020959/https://pibox.io/\">PiBox</a> is a small personal server powered by a Raspberry Pi CM4. It comes in a nice enclosure which has a fan, an LCD screen, and has two bays for SATA SSDs. <a href=\"https://web.archive.org/web/20230219021025/https://kubesail.com/homepage\">KubeSail</a>, the company behind it, offers backup storage and proxy traffic as a service. They also support a bunch of templates for easily self hosting apps like Jellyfin or NextCloud.</p> <p>But, since I'm already very comfortable with NixOS and deploy a bunch of custom workloads with it, I wanted to try using it instead of the OS that ships wit…</p>"
+    }
+  ]
+}

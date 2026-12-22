@@ -1,0 +1,39 @@
+{
+  "url": "https://zozoo.io/rss/",
+  "posts": [
+    {
+      "link": "https://zozoo.io/aether-platform-is-now-norkeel/",
+      "title": "Aether Platform is now Norkeel",
+      "description": "Aether Platform is now Norkeel. The managed Kubernetes service I have been writing about on this blog since April has a new name and a new address: norkeel.com . It is the same company, the same service and the same prices. Only the name and the domains changed. If you came here searching for Aether Platform or aetherplatform.cloud: you are in the right place, and the product now lives at norkeel.com . Why I renamed it Nobody could find Aether by its name. Between late September and early Novemb",
+      "date": "2026-11-29",
+      "topics": [
+        "kubernetes",
+        "cloud"
+      ],
+      "description_html": "<img src=\"https://zozoo.io/content/images/2026/11/feature-image-2400x1260.png\" alt=\"Aether Platform is now Norkeel\"><p><strong>Aether Platform is now Norkeel.</strong> The managed Kubernetes service I have been writing about on this blog since April has a new name and a new address: <a href=\"https://norkeel.com/?ref=zozoo.io\">norkeel.com</a>. It is the same company, the same service and the same prices. Only the name and the domains changed.</p><p>If you came here searching for Aether Platform or aetherplatform.cloud: you are in the right place, and the product now lives at <a href=\"https://norkeel.com/?ref=zozoo.io\">norkeel.com</a>.</p><h3>Why I renamed it</h3><p>Nobody could find Aether by its name. Between late September and early November, S…</p>"
+    },
+    {
+      "link": "https://zozoo.io/i-got-tired-of-cloud-pricing-surprises-so-i-built-my-own-kubernetes-platform/",
+      "title": "I got tired of cloud pricing surprises, so I built my own Kubernetes platform",
+      "description": "Reason I have been using different cloud providers along the years and each and every one of them comes with its own frustration. Either the documentation is not clear, end up paying more than a billing calculator would show. Lots of hidden configurations that can take you down the rabbit hole quite fast. I also had people asking what platform do I recommend to run a kubernetes cluster and I was always struggling suggesting one against the other because there was a catch on every provider. There",
+      "date": "2026-09-09",
+      "topics": [
+        "kubernetes",
+        "cloud"
+      ],
+      "description_html": "<p><strong>Reason</strong></p><p>I have been using different cloud providers along the years and each and every one of them comes with its own frustration. Either the documentation is not clear, end up paying more than a billing calculator would show. Lots of hidden configurations that can take you down the rabbit hole quite fast. I also had people asking what platform do I recommend to run a kubernetes cluster and I was always struggling suggesting one against the other because there was a catch on every provider. Theref…</p>"
+    },
+    {
+      "link": "https://zozoo.io/aether-shared-filesystem-faster-than-block-storage/",
+      "title": "Why Aether's shared filesystem commits writes faster than its block storage",
+      "description": "Aether is live, which means I finally have a cluster I can point fio at without apologising for the numbers. So I did the obvious thing and benchmarked both storage classes — aether-block , which is Ceph RBD with ext4 on top, and aether-shared , which is CephFS mounted ReadWriteMany. I expected the block volume to win on everything except the ability to be mounted from two nodes at once. That is the standard trade: you take a shared filesystem when you need shared, and you pay for it in latency.",
+      "date": "2026-09-01",
+      "topics": [
+        "storage-writes",
+        "filesystems",
+        "data-storage"
+      ],
+      "description_html": "<img src=\"https://zozoo.io/content/images/2026/09/aether-storage-benchmark-featured.png\" alt=\"Why Aether's shared filesystem commits writes faster than its block storage\"><p>Aether is live, which means I finally have a cluster I can point fio at without apologising for the numbers. So I did the obvious thing and benchmarked both storage classes — <code>aether-block</code>, which is Ceph RBD with ext4 on top, and <code>aether-shared</code>, which is CephFS mounted ReadWriteMany. I expected the block volume to win on everything except the ability to be mounted from two nodes at once. That is the standard trade: you take a shared filesystem when you need shared, and you pay for it in latency.</p><p>It…</p>"
+    }
+  ]
+}

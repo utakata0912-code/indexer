@@ -1,0 +1,37 @@
+{
+  "url": "https://calabro.io/rss",
+  "posts": [
+    {
+      "link": "https://calabro.io/ohbf",
+      "title": "One Hash Bloom Filters",
+      "description": "Note: as always, all my public writing is written by hand by me. Overview A bloom filter is a probabilistic data structure that allows you to quickly and cheaply answer the question \"is key X in this set?\" with either \"definitely not\" or \"probably\" . You pick a false positive rate that is acceptable for your workload and hardware, add keys to the set, and check for their existence later on. Bloom filters use a small amount of memory compared to the cardinality of the set, and are computationally",
+      "date": "2026-10-17",
+      "topics": [
+        "hashing",
+        "databases"
+      ],
+      "description_html": "<p><em>Note: as always, all my public writing is written by hand by me.</em></p> <h4>Overview</h4> <p>A <a href=\"https://en.wikipedia.org/wiki/Bloom_filter\">bloom filter</a> is a probabilistic data structure that allows you to quickly and cheaply answer the question <em>\"is key X in this set?\"</em> with either <em>\"definitely not\"</em> or <em>\"probably\"</em>.</p> <p>You pick a false positive rate that is acceptable for your workload and hardware, add keys to the set, and check for their existence later on.</p> <p>Bloom filters use a small amount of memory compared to the cardinality of the set, and are computationally…</p>"
+    },
+    {
+      "link": "https://calabro.io/zig-cgo",
+      "title": "Building Statically Linked Go Executables with CGO and Zig",
+      "description": "This is a short post about how to create a statically linked Go executable that calls in to CGO dependencies using Zig. The full code for this post is available in this repo . By default, if you're using CGO, the executable you generate dynamically links, but I frequently want to statically link to avoid runtime errors. First, let's create a zig library, with zig init , then trim back the excess stuff it generates so we're left just with a simple static library. You can rm src/main.zig since we'",
+      "date": "2025-03-28",
+      "topics": [
+        "zig",
+        "golang"
+      ],
+      "description_html": "<p>This is a short post about how to create a statically linked Go executable that calls in to CGO dependencies using Zig. The full code for this post is available in <a href=\"https://github.com/jcalabro/zig-cgo-example\">this repo</a>.</p> <p>By default, if you're using CGO, the executable you generate dynamically links, but I frequently want to statically link to avoid runtime errors.</p> <p>First, let's create a zig library, with <strong>zig init</strong>, then trim back the excess stuff it generates so we're left just with a simple static library. You can <strong>rm src/main.zig</strong> since we're…</p>"
+    },
+    {
+      "link": "https://calabro.io/uscope-update-2",
+      "title": "uscope Update #2",
+      "description": "Hello again! It's been a bit since I've posted an update, and I've been pretty quiet in open source work during that time, despite a lot happening. If you find this work compelling, please consider supporting my work . This is a strong signal to me that I'm on the right track. Updates Last month, I didn't make a ton of progress on uscope to be perfectly honest. Life has been busy. Here are the updates: Upgraded to Zig 0.14.0 . Congrats to the zig team on a great release! Worked on adding Go supp",
+      "date": "2025-03-20",
+      "topics": [
+        "zig"
+      ],
+      "description_html": "<p>Hello again! It's been a bit since I've posted an update, and I've been pretty quiet in open source work during that time, despite a lot happening.</p> <p>If you find this work compelling, please consider <a href=\"https://github.com/sponsors/jcalabro\">supporting my work</a>. This is a strong signal to me that I'm on the right track.</p> <h4>Updates</h4> <p>Last month, I didn't make a ton of progress on <a href=\"https://github.com/jcalabro/uscope\">uscope</a> to be perfectly honest. Life has been busy. Here are the updates:</p> <ul> <li>Upgraded to <a href=\"https://ziglang.org/download/0.14.0/release-notes.html\">Zig 0.14.0</a>. Congrats to the zig team on a great release!</li> <li>Worked on adding Go suppor…</li></ul>"
+    }
+  ]
+}

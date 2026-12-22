@@ -1,0 +1,37 @@
+{
+  "url": "https://haseebeqx.com/posts/index.xml",
+  "posts": [
+    {
+      "link": "https://haseebeqx.com/posts/ai-coding-agents-ruby-on-rails/",
+      "title": "AI Coding Agents for Ruby on Rails: Benchmarks and Best Practices",
+      "description": "AI coding agents can inspect a Rails repository, edit several files, run tests, interpret failures, and revise their work. That makes them more useful than autocomplete, but it also makes their mistakes harder to see. A generated method can look reasonable while missing a migration, using the wrong Rails abstraction, introducing an N+1 query, or implementing only the visible part of a feature. The Rails Foundation’s Agents on Rails benchmark gives us useful evidence about that gap. In its first",
+      "date": "2026-09-18",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>AI coding agents can inspect a Rails repository, edit several files, run tests, interpret failures, and revise their work. That makes them more useful than autocomplete, but it also makes their mistakes harder to see. A generated method can look reasonable while missing a migration, using the wrong Rails abstraction, introducing an N+1 query, or implementing only the visible part of a feature.</p> <p>The Rails Foundation’s <a href=\"https://rubyonrails.org/ai\">Agents on Rails benchmark</a> gives us useful evidence about that gap. In its first…</p>"
+    },
+    {
+      "link": "https://haseebeqx.com/posts/benchmarking-rails-performance-changes/",
+      "title": "How to Benchmark a Rails Performance Fix",
+      "description": "When I optimize a slow Rails endpoint, I create a small profile_compare script for that specific workload. The script does six things: runs the slow request against a known baseline revision; warms the application before collecting results; records request duration and the metrics related to the suspected problem; runs the same workload against the proposed fix; verifies that both responses still contain the expected data; and produces before-and-after tables for review. This gives me a fast fee",
+      "date": "2026-09-17",
+      "topics": [
+        "benchmarks",
+        "database-performance"
+      ],
+      "description_html": "<p>When I optimize a slow Rails endpoint, I create a small <code>profile_compare</code> script for that specific workload.</p> <p>The script does six things:</p> <ol> <li>runs the slow request against a known baseline revision;</li> <li>warms the application before collecting results;</li> <li>records request duration and the metrics related to the suspected problem;</li> <li>runs the same workload against the proposed fix;</li> <li>verifies that both responses still contain the expected data; and</li> <li>produces before-and-after tables for review.</li> </ol> <p>This gives me a fast fee…</p>"
+    },
+    {
+      "link": "https://haseebeqx.com/posts/using-speedscope-to-profile-ruby-and-rails/",
+      "title": "Using speedscope.app to Profile Ruby and Rails",
+      "description": "A request that takes 900 ms tells us that something is slow, but not where the time went. A call-stack profiler supplies the missing data, and speedscope turns that data into an interactive flamegraph. This guide is for Rails developers and progresses through three levels: Quick diagnosis: profile one Rails request with rack-mini-profiler. Focused investigation: profile a service, script, or job with StackProf. Reliable analysis: choose the right sampling mode, reduce noise, and validate an opti",
+      "date": "2026-09-12",
+      "topics": [
+        "ruby-on-rails",
+        "profiling"
+      ],
+      "description_html": "<p>A request that takes 900 ms tells us <strong>that</strong> something is slow, but not <strong>where</strong> the time went. A call-stack profiler supplies the missing data, and <a href=\"https://www.speedscope.app/\">speedscope</a> turns that data into an interactive flamegraph.</p> <p>This guide is for Rails developers and progresses through three levels:</p> <ol> <li><strong>Quick diagnosis:</strong> profile one Rails request with rack-mini-profiler.</li> <li><strong>Focused investigation:</strong> profile a service, script, or job with StackProf.</li> <li><strong>Reliable analysis:</strong> choose the right sampling mode, reduce noise, and validate an opti…</li></ol>"
+    }
+  ]
+}

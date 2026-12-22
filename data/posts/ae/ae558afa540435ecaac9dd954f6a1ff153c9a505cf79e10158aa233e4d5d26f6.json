@@ -1,0 +1,36 @@
+{
+  "url": "https://adamjohnston.blog/feed/",
+  "posts": [
+    {
+      "link": "https://adamjohnston.blog/securing-wordpress-with-docker-and-aws-lightsail/",
+      "title": "Securing WordPress with Docker and AWS Lightsail",
+      "description": "Summary In this chapter, we will improve the security of our WordPress stack by moving the database passwords out of the main docker-compose.yml file. Instead of storing passwords directly inside the Compose file, we will use Docker Secrets in conjunction with Docker Swarm. This allows the mysql , wordpress , and wpcli services to read password values from files mounted inside the running containers. Sample folder for this chapter: cd wordpressawslightsailsamples/Securing_WordPress_with_Docker_a",
+      "date": "2026-08-03",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<h2>Summary</h2> <p>In this chapter, we will improve the security of our WordPress stack by moving the database passwords out of the main <code>docker-compose.yml</code> file.</p> <p>Instead of storing passwords directly inside the Compose file, we will use Docker Secrets in conjunction with Docker Swarm. This allows the <code>mysql</code>, <code>wordpress</code>, and <code>wpcli</code> services to read password values from files mounted inside the running containers.</p> <p>Sample folder for this chapter:</p> <pre><code>cd wordpressawslightsailsamples/Securing_WordPress_with_Docker_and…</code></pre>"
+    },
+    {
+      "link": "https://adamjohnston.blog/docker-compose-and-wordpress/",
+      "title": "Docker Compose and WordPress",
+      "description": "Summary This chapter walks through building and deploying a WordPress stack with Docker. It begins with a local development environment using Docker Desktop, then moves the same stack to AWS Lightsail using Docker’s remote SSH connection support. The stack includes three main components: WordPress for the website application. MySQL for the database. WP-CLI for managing WordPress from the command line. These services are managed together using Docker Compose. WordPress Docker Compose Stack Clone",
+      "date": "2026-07-25",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<h2>Summary</h2> <p>This chapter walks through building and deploying a WordPress stack with Docker. It begins with a local development environment using Docker Desktop, then moves the same stack to AWS Lightsail using Docker’s remote SSH connection support.</p> <p>The stack includes three main components:</p> <ul> <li><strong>WordPress</strong> for the website application.</li> <li><strong>MySQL</strong> for the database.</li> <li><strong>WP-CLI</strong> for managing WordPress from the command line.</li> </ul> <p>These services are managed together using Docker Compose.</p> <h2>WordPress Docker Compose Stack</h2> <h3>Clone…</h3>"
+    },
+    {
+      "link": "https://adamjohnston.blog/aws-lightsail-docker-volume/",
+      "title": "AWS Lightsail Docker Volume",
+      "description": "Summary This guide shows you how to attach an AWS Lightsail block storage disk to an Ubuntu instance, format and mount it at /data , and configure Docker so its named volumes live on that disk. This keeps your WordPress and database data on the larger block storage volume and ensures it persists across reboots (and can survive instance rebuilds if you reattach the disk). 1. Confirm your Region and Availability Zone Before you create the disk, you need the instance’s Availability Zone (AZ). The A",
+      "date": "2026-07-19",
+      "topics": [
+        "aws",
+        "data-storage"
+      ],
+      "description_html": "<h2>Summary</h2> <p>This guide shows you how to attach an AWS Lightsail block storage disk to an Ubuntu instance, format and mount it at <strong>/data</strong>, and configure Docker so its named volumes live on that disk. This keeps your WordPress and database data on the larger block storage volume and ensures it persists across reboots (and can survive instance rebuilds if you reattach the disk).</p> <h3>1. Confirm your Region and Availability Zone</h3> <p>Before you create the disk, you need the instance’s Availability Zone (AZ). The AW…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://mrgecko.org/blog.atom",
+  "posts": [
+    {
+      "link": "https://mrgecko.org/blog/2026/enable-us-5g-xperia-1-vi-from-linux",
+      "title": "Re-enabling US 5G on a SEA Xperia 1 VI from Linux",
+      "description": "I run a Southeast Asia Xperia 1 VI (XQ-EC72) on T-Mobile in the US. Sony never sold a US model, so the SEA firmware ships a modem band policy that leaves most US 5G NR off. The old workaround was the DSDS toggle in *#*#4636#*#* . I wasn't able to get that to work, so I ended up trying a different approach: editing the modem's band policy directly. Every firmware flash wipes it, because the flash rewrites modemst1 and modemst2 , so this is a thing I now have to redo after every update. The XDA gu",
+      "date": "2026-08-27",
+      "topics": [
+        "mobile-networks",
+        "modems",
+        "firmware"
+      ]
+    },
+    {
+      "link": "https://mrgecko.org/blog/2026/reformatting-hp-3par-hgst-ssds",
+      "title": "Reformatting HP 3PAR HGST SSD1600MR SSDs to 512/4096 byte sectors",
+      "description": "HP 3PAR arrays format their drives with 520 byte sectors, which are incompatible with standard operating systems. There are many guides online for reformatting 520 byte drives to 512 using sg_format , but HP 3PAR HGST drives with FIPS encryption (model HSCP0920S5xnFMRI) are particularly stubborn. The custom 3PAR firmware ( 3P02 ) blocks FORMAT UNIT and SANITIZE commands, and the FIPS TCG Enterprise encryption adds another layer of write protection on top of that. After a lot of research and fail",
+      "date": "2026-03-11",
+      "topics": [
+        "disk-partitions",
+        "ssds",
+        "hard-drives"
+      ]
+    },
+    {
+      "link": "https://mrgecko.org/blog/2024/add-btrfs-support-to-rocky-and-alma-linux",
+      "title": "Add BTRFS support to Rocky and Alma Linux",
+      "description": "RedHat Enterprise Linux, and distrobutions based on it such as Rocky and Alma Linux, do not come by default with a kernel that supports BTRFS. This is easily added via a Special Interest Group (SIG) kernel repository, which supplies both a newer kernel release and the needed btrfs-progs package. Steps to install is simple: # Install the SIG RPM key. sudo rpm --import https://www.centos.org/keys/RPM-GPG-KEY-CentOS-SIG-Kmods # Install the repository. cat > /etc/yum.repos.d/centos-kmods-kernel-late",
+      "date": "2024-08-19",
+      "topics": [
+        "btrfs",
+        "software-installation"
+      ]
+    }
+  ]
+}

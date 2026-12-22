@@ -1,0 +1,38 @@
+{
+  "url": "https://rng0.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://rng0.io/blog/a-dev-server-on-the-network-is-a-production-server/",
+      "title": "A Dev Server on the Network Is a Production Server",
+      "description": "Attackers have been exploiting a bug in Vite's dev server since at least December 1, planting a backdoor and taking the Claude Code, Codex, Gemini CLI and Antigravity logins off the machine. The bug only works when the dev server listens on the network. A dev server that listens on the network is a production server , and a scan that skips dev dependencies doesn't see it at all. What Happened The advisory (GHSA-p4f5-76q4-ffq7, CVSS v4 9.1) went out on November 10. Per StepSecurity , the dev serv",
+      "date": "2026-12-19",
+      "topics": [
+        "security",
+        "cve"
+      ],
+      "description_html": "<p>Attackers have been exploiting a bug in Vite's dev server since at least December 1, planting a backdoor and taking the Claude Code, Codex, Gemini CLI and Antigravity logins off the machine. The bug only works when the dev server listens on the network. <strong>A dev server that listens on the network is a production server</strong>, and a scan that skips dev dependencies doesn't see it at all.</p> <h2>What Happened</h2> <p>The advisory (GHSA-p4f5-76q4-ffq7, CVSS v4 9.1) went out on November 10. Per <a href=\"https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce\">StepSecurity</a>, the dev server…</p>"
+    },
+    {
+      "link": "https://rng0.io/blog/a-token-for-a-release-you-dont-make/",
+      "title": "A Token for a Release You Don't Make Is Only a Liability",
+      "description": "Redis's statement on this week's CI attack says its credential review covers the crates.io publishing token for jsonpath_rs , a crate whose last release was 0.0.3, in April 2022. That token is the part worth taking apart: a publish credential for releases you don't make can only be used by someone else. Redis describes the chain like this. On December 13 the attacker got into a service Redis uses to manage software test results and \"used a compromised access key to read stored credentials.\" On D",
+      "date": "2026-12-17",
+      "topics": [
+        "auth-tokens",
+        "redis",
+        "security"
+      ],
+      "description_html": "<p><a href=\"https://redis.io/blog/security-incident-redis-development-systems-122026/\">Redis's statement</a> on this week's CI attack says its credential review covers the crates.io publishing token for <code>jsonpath_rs</code>, a crate whose <a href=\"https://lib.rs/crates/jsonpath_rs\">last release</a> was 0.0.3, in April 2022. <strong>That token is the part worth taking apart: a publish credential for releases you don't make can only be used by someone else.</strong></p> <p>Redis describes the chain like this. On December 13 the attacker got into a service Redis uses to manage software test results and \"used a compromised access key to read stored credentials.\" On De…</p>"
+    },
+    {
+      "link": "https://rng0.io/blog/an-mcp-server-is-a-client-inside-your-network/",
+      "title": "An MCP Server Is a Client Inside Your Network",
+      "description": "PostHog published a detailed timeline of an attack that ran from December 6 to December 8. The first step was a bug in PostHog's MCP server that let the attacker send requests to PostHog's internal services. From there: a deprecated internal endpoint with a SQL injection bug, 32 queries against the US database, a validation bug that raised the account's access, and a data warehouse server holding 14 days of query logs and AI traces. The attacker left with 329 third-party AI provider keys found i",
+      "date": "2026-12-15",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<p>PostHog <a href=\"https://posthog.com/blog/posthog-attack-dec-2026\">published</a> a detailed timeline of an attack that ran from December 6 to December 8. The first step was a bug in PostHog's MCP server that let the attacker send requests to PostHog's internal services. From there: a deprecated internal endpoint with a SQL injection bug, 32 queries against the US database, a validation bug that raised the account's access, and a data warehouse server holding 14 days of query logs and AI traces. The attacker left with 329 third-party AI provider keys found i…</p>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://www.chadduffey.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.chadduffey.com/linux/security/2026/11/28/shirudo-shield.html",
+      "title": "Trying Shirudo from WSL2",
+      "description": "A quick note: I’m just trying this stuff out for myself and writing down what I learned along the way to help it sink in. If I’ve got anything wrong, please give me a shout so I can fix it. it’s not official documentation, not written for work, and i dont work directly on the team who are working on/with this technology If you’re not familiar with eBPF, here’s the oversimplified version: Linux can load and run small BPF programs at specific points inside its kernel without a reboot. Here we’re i",
+      "date": "2026-11-28",
+      "topics": [
+        "wsl",
+        "ebpf",
+        "linux"
+      ],
+      "description_html": "<p><strong><em>A quick note:</em></strong> <em>I’m just trying this stuff out for myself and writing down what I learned along the way to help it sink in. If I’ve got anything wrong, please give me a shout so I can fix it. it’s not official documentation, not written for work, and i dont work directly on the team who are working on/with this technology</em></p> <p>If you’re not familiar with eBPF, here’s the oversimplified version: Linux can load and run small <a href=\"https://docs.shirudo.dev/concepts/background/bpf.html\">BPF programs</a> at specific points inside its kernel without a reboot. Here we’re i…</p>"
+    },
+    {
+      "link": "https://www.chadduffey.com/windows/windbg/security/2026/11/23/debugger-quits-before-stage.html",
+      "title": "Why does my program exit right away when WinDbg is attached? What did it check?",
+      "description": "Nothing new in this post, but I wanted to try this for myself and kept notes along the way. In this lab, the EXE runs from PowerShell, but quits in WinDbg before doing the interesting bit. The tl;dr: this app uses two common debugger checks, IsDebuggerPresent and CheckRemoteDebuggerPresent . Examples from real malware: Cisco Talos found IsDebuggerPresent and CheckRemoteDebuggerPresent in an October 2026 Windows implant that exited silently on detection. Kaspersky found the same pair in GenieLock",
+      "date": "2026-11-23",
+      "topics": [
+        "debugging",
+        "reverse-engineering"
+      ],
+      "description_html": "<p>Nothing new in this post, but I wanted to try this for myself and kept notes along the way.</p> <p>In this lab, the EXE runs from PowerShell, but quits in WinDbg before doing the interesting bit.</p> <p>The tl;dr: this app uses two common debugger checks, <code>IsDebuggerPresent</code> and <code>CheckRemoteDebuggerPresent</code>.</p> <p>Examples from real malware: <a href=\"https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/\">Cisco Talos found</a> <code>IsDebuggerPresent</code> and <code>CheckRemoteDebuggerPresent</code> in an October 2026 Windows implant that exited silently on detection. <a href=\"https://securelist.com/genielocker-ransomware-for-windows-linux-and-esxi/120843/\">Kaspersky found</a> the same pair in GenieLocke…</p>"
+    },
+    {
+      "link": "https://www.chadduffey.com/windows/powershell/windbg/2026/11/11/script-hanging.html",
+      "title": "My script is hanging after the command finished",
+      "description": "For this one, assume your script runs a command and captures the output. Normally it takes a second. This time the last progress message stays on screen for ages. The CPU looks quiet, and nothing comes back. To take a look, we’ll attach to PowerShell and find the call that hasn’t returned. Get set up You’ll need Windows 11 x64 and WinDbg . Use Windows PowerShell 5.1 , powershell.exe , for the commands below. It runs on .NET Framework; PowerShell 7 uses a different runtime. Extract the lab ZIP to",
+      "date": "2026-11-11",
+      "topics": [
+        "powershell",
+        "unix-processes"
+      ],
+      "description_html": "<p>For this one, assume your script runs a command and captures the output. Normally it takes a second. This time the last progress message stays on screen for ages. The CPU looks quiet, and nothing comes back.</p> <p>To take a look, we’ll attach to PowerShell and find the call that hasn’t returned.</p> <h2>Get set up</h2> <p>You’ll need Windows 11 x64 and <a href=\"https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/\">WinDbg</a>. Use <strong>Windows PowerShell 5.1</strong>, <code>powershell.exe</code>, for the commands below. It runs on .NET Framework; PowerShell 7 uses a different runtime.</p> <p>Extract the <a href=\"https://www.chadduffey.com/assets/demos/script-hang-lab/script-hang-lab.zip\">lab ZIP</a> to <code>C:…</code></p>"
+    }
+  ]
+}

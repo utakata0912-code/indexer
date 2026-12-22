@@ -1,0 +1,31 @@
+{
+  "url": "https://blog.fraggod.net/feeds/atom.xml",
+  "posts": [
+    {
+      "link": "http://blog.fraggod.net/2026/07/05/ordered-early-exit-matchverdirct-decision-lists.html",
+      "title": "Ordered early exit match=verdirct decision lists",
+      "description": "While updating an old hacky audit-follow script to do more long-term monitoring recently, found that I wanted to add a filtering mini-language/ DSL there, and after trying a couple options with having blacklist/whitelist and such, quickly arrived at using a seemingly unnamed but somewhat popular list type for this again. Something that looks like this: - apparmor=DENIED && profile~!/^chromium(-.*)?/ # drop common noise + uid=myuser # include everything with this parameter - auid=myuser && uid=ro",
+      "date": "2026-07-05",
+      "topics": [],
+      "description_html": "<p>While updating an old hacky <a href=\"https://github.com/mk-fg/fgtk#hdr-audit-follow\">audit-follow</a> script to do more long-term monitoring recently, found that I wanted to add a filtering mini-language/<a href=\"https://en.wikipedia.org/wiki/Domain-specific_language\">DSL</a> there, and after trying a couple options with having blacklist/whitelist and such, quickly arrived at using a seemingly unnamed but somewhat popular list type for this again.</p> <p>Something that looks like this:</p> <pre>- apparmor=DENIED &amp;&amp; profile~!/^chromium(-.*)?/  # drop common noise\n+ uid=myuser  # include everything with this parameter\n- auid=myuser &amp;&amp; uid=roo…</pre>"
+    },
+    {
+      "link": "http://blog.fraggod.net/2026/05/20/notes-from-text-file-in-gimp-on-startup.html",
+      "title": "Notes from text file in GIMP on startup",
+      "description": "Since GIMP (aka GNU Image Manupulation Program) is still a complicated raster graphics editor, kinda like Photoshop , it has same problem of having a ton of tools and options which can be easy to forget. And especially for some same-y but rare tasks, like going back to update/export specific .xcf once in a while - kinda like making a software release - it's always nice to make a doc/notes or checklist for the procedure, so that you don't need to bother remembering all the fine details of the tas",
+      "date": "2026-05-20",
+      "topics": [],
+      "description_html": "<p>Since <a href=\"https://www.gimp.org/\">GIMP</a> (aka GNU Image Manupulation Program) is still a complicated raster graphics editor, kinda like <a href=\"https://www.adobe.com/products/photoshop.html\">Photoshop</a>, it has same problem of having a ton of tools and options which can be easy to forget.</p> <p>And especially for some same-y but rare tasks, like going back to update/export specific .xcf once in a while - kinda like making a software release - it's always nice to make a doc/notes or checklist for the procedure, so that you don't need to bother remembering all the fine details of the task…</p>"
+    },
+    {
+      "link": "http://blog.fraggod.net/2026/05/15/blocking-ddos-from-scraper-bots-the-easy-way-via-http-401-basic-auth.html",
+      "title": "Blocking DDoS from scraper bots the easy way via HTTP-401 Basic Auth",
+      "description": "Bot traffic on the internet was always comparatively high, with search engine scrapers and whatever odd research tools doing their thing, but that changed massively in recent few years with LLM-training-content-scaping bots. Those don't care about robots.txt and are designed to be unblockable, running on regular users' machines, faking browser user-agents and doing their thing from a giant massively-distributed IP pools by now (used to have somewhat blockable net ranges, but not anymore). This i",
+      "date": "2026-05-15",
+      "topics": [
+        "bots"
+      ],
+      "description_html": "<p>Bot traffic on the internet was always comparatively high, with search engine scrapers and whatever odd research tools doing their thing, but that changed massively in recent few years with LLM-training-content-scaping bots.</p> <p>Those don't care about robots.txt and are designed to be unblockable, running on regular users' machines, faking browser user-agents and doing their thing from a giant massively-distributed IP pools by now (used to have somewhat blockable net ranges, but not anymore).</p> <p>This i…</p>"
+    }
+  ]
+}

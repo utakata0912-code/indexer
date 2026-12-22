@@ -1,0 +1,39 @@
+{
+  "url": "https://nathom.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://www.nathom.dev/continual-learning/",
+      "title": "Continual Learning is not Continual Midtraining",
+      "description": "Many have caught onto the truth that AGI-through-pure-LLM-scaling is probably not going to happen. And many have identified continual learning as the key difference between LLMs and a generally intelligent agent. If you’ve ever used Claude Code, you will be acutely aware of how effective context length limits LLMs’ general utility, and if only we had something that wouldn’t run out of context , we could all finally be unemployed. A tempting (and sensible) attempt to solve this is continual midtr",
+      "date": "2026-01-07",
+      "topics": [
+        "ai-agents",
+        "llms"
+      ],
+      "description_html": "<p>Many have caught onto the truth that AGI-through-pure-LLM-scaling is probably not going to happen. And many have identified <em>continual learning</em> as the key difference between LLMs and a generally intelligent agent. If you’ve ever used Claude Code, you will be acutely aware of how effective context length limits LLMs’ general utility, and <em>if only</em> we had something that <strong>wouldn’t run out of context</strong>, we could all finally be unemployed.</p> <p>A tempting (and sensible) attempt to solve this is continual midtra…</p>"
+    },
+    {
+      "link": "https://www.nathom.dev/notes/aoc2025/",
+      "title": "Advent of Code 2025 in Haskell",
+      "description": "It’s that time of year again. You can try out the solutions here . Day 1 module Main where import Common ( parseFile ) import Control.Applicative (( <|> )) import Data.List ( foldl' , scanl ) import Data.Text qualified as T import Data.Void ( Void ) import Text.Megaparsec import Text.Megaparsec.Char import Text.Megaparsec.Char.Lexer qualified as Lex import Text.Printf data Dir = L | R deriving ( Show , Eq ) data Rot = Rot Dir Int deriving ( Show , Eq ) type Parser = Parsec Void T . Text dirSign",
+      "date": "2025-12-01",
+      "topics": [
+        "parsing",
+        "haskell"
+      ],
+      "description_html": "<p>It’s <em>that</em> time of year again.</p> <p>You can try out the solutions <a href=\"https://github.com/nathom/aoc25\">here</a>.</p> <h2>Day 1</h2> <pre><code>module Main where\n\nimport Common (parseFile)\nimport Control.Applicative ((&lt;|&gt;))\nimport Data.List (foldl', scanl)\nimport Data.Text qualified as T\nimport Data.Void (Void)\nimport Text.Megaparsec\nimport Text.Megaparsec.Char\nimport Text.Megaparsec.Char.Lexer qualified as Lex\nimport Text.Printf\n\ndata Dir = L | R\n  deriving (Show, Eq)\n\ndata Rot = Rot Dir Int\n  deriving (Show, Eq)\n\ntype Parser = Parsec Void T.Text\n\ndirSign :: Dir -&gt; Int\ndirS…</code></pre>"
+    },
+    {
+      "link": "https://www.nathom.dev/llm-data-formats/",
+      "title": "Comparing Structured Data Formats for LLMs",
+      "description": "As we start training LLMs as Agents, we must think about how to best pass information to and from the real-world environment. If it calls an external function, how should arguments be passed? How should data from the environment be fed to the model? The simplest (and most general) solution uses structured data formats , such as JSON. These formats can encode arbitrarily nested, heterogeneously typed data structures. But is JSON the right choice? We have many options, such as TOML, YAML, XML, et",
+      "date": "2025-10-12",
+      "topics": [
+        "llms",
+        "data-modeling",
+        "json"
+      ],
+      "description_html": "<p>As we start training LLMs as Agents, we must think about how to best pass information to and from the real-world environment. If it calls an external function, how should arguments be passed? How should data from the environment be fed to the model? The simplest (and most general) solution uses <em>structured data formats</em>, such as JSON. These formats can encode arbitrarily nested, heterogeneously typed data structures.</p> <p>But is JSON the right choice? We have many options, such as TOML, YAML, XML, et a…</p>"
+    }
+  ]
+}

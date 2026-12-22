@@ -1,0 +1,35 @@
+{
+  "url": "https://suhas.org/feed",
+  "posts": [
+    {
+      "link": "https://suhas.org/buddhism-and-dvaita/",
+      "title": "Buddhism and Dvaita",
+      "description": "This paper proposes a novel hermeneutic framework, based on Dvaita, for interpreting the metaphysical commitments of the historical Buddha as preserved in the earliest strata of the Pali Canon. Dvaita, or dualism, treated allegoricaly, posits a real ontological distinction between two orders of existence: the dependent individual self (analogous to ātman in its relational, non-substantivist sense) and the independent totality of reality itself (analogous to Brahman understood not as an anthropom",
+      "date": "2026-12-11",
+      "topics": [
+        "buddhism"
+      ],
+      "description_html": "<p>This paper proposes a novel hermeneutic framework, based on Dvaita, for interpreting the metaphysical commitments of the historical Buddha as preserved in the earliest strata of the Pali Canon. Dvaita, or dualism, treated allegoricaly, posits a real ontological distinction between two orders of existence: the dependent individual self (analogous to <em>ātman</em> in its relational, non-substantivist sense) and the independent totality of reality itself (analogous to <em>Brahman</em> understood not as an anthropom…</p>"
+    },
+    {
+      "link": "https://suhas.org/infinite-sink/",
+      "title": "Every phenomenon in our observable universe is an infinite sink",
+      "description": "A couple's argument \"I know that you know\". \"I know that you know that I know.\" \"I know that you know that I know that you know.\" \"...\" A poker game \"Maybe he's bluffing.\" \"Maybe he knows that I think he's bluffing.\" \"Maybe he is double bluffing.\" \"Maybe he knows that I think he's double bluffing.\" \"Is he triple bluffing?\" \"...\" The two general's problem [1] \"Attack at dawn.\" \"I know you said to attack at dawn.\" \"I know that you know that I know you said to attack at dawn.\" \"...\" The texting-cou",
+      "date": "2026-12-11",
+      "topics": [
+        "infinity"
+      ],
+      "description_html": "<p><strong>A couple's argument</strong><br> \"I know that you know\".<br> \"I know that you know that I know.\"<br> \"I know that you know that I know that you know.\"<br> \"...\"</p> <p><strong>A poker game</strong><br> \"Maybe he's bluffing.\"<br> \"Maybe he knows that I think he's bluffing.\"<br> \"Maybe he is double bluffing.\"<br> \"Maybe he knows that I think he's double bluffing.\"<br> \"Is he triple bluffing?\"<br> \"...\"</p> <p><strong>The two general's problem</strong> <a href=\"https://suhas.org/infinite-sink/#ref-1\">[1]</a><br> \"Attack at dawn.\"<br> \"I know you said to attack at dawn.\"<br> \"I know that you know that I know you said to attack at dawn.\"<br> \"...\"</p> <p><strong>The texting-cou…</strong></p>"
+    },
+    {
+      "link": "https://suhas.org/advent-of-code-2025/",
+      "title": "Advent of code 2025",
+      "description": "Day 1 part 1 p = 50 puts $ <. count { | i | p = ( p + ( i [ 0 ] == ? R ? 1 : - 1 ) * i [ 1. .]. to_i ) % 100 p . zero ? } Day 1 part 2 p = 50 puts $ <. sum { | i | r = i [ 1. .]. to_i d = i [ 0 ] == ? R ? 1 : - 1 c = ( r + p * d % 100 ) / 100 p = ( p + d * r ) % 100 c } Day 2 part 1 puts $ <. read . split ( ',' ) . sum { | r | a , b = r . split ( '-' ) . map ( & :to_i ) ( a .. b ) . sum { | n | n . to_s =~ / ^ ( .+ ) \\ 1 $ / ? n : 0 } } Day 2 part 2 puts $ <. read . split ( ',' ) . sum { | r | a",
+      "date": "2026-12-11",
+      "topics": [
+        "advent-of-code"
+      ],
+      "description_html": "<p>Day 1 part 1</p> <pre>p = 50\nputs $&lt;.count { |i|\n  p = (p + (i[0] == ?R ? 1 : -1) * i[1..].to_i) % 100\n  p.zero?\n}\n</pre> <p>Day 1 part 2</p> <pre>p = 50\nputs $&lt;.sum { |i|\n  r = i[1..].to_i\n  d = i[0] == ?R ? 1 : -1\n  c = (r + p * d % 100) / 100\n  p = (p + d * r) % 100\n  c\n}\n</pre> <p>Day 2 part 1</p> <pre>puts $&lt;.read.split(',').sum { |r|\n  a, b = r.split('-').map(&amp;:to_i)\n  (a..b).sum { |n|\n    n.to_s =~ /^(.+)\\1$/ ? n : 0\n  }\n}\n</pre> <p>Day 2 part 2</p> <pre>puts $&lt;.read.split(',').sum { |r|\n  a, b = r.split('-').map(&amp;:to_i)\n  (a..b).sum { |n|\n    n.to_s =~ /^(.+)\\1+$/ ? n : 0\n  }\n}\n</pre> <p>Day 3 p…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://protocols-made-fun.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://protocols-made-fun.com/who-checks-the-model-checkers.html?utm_source=protocols_made_fun&utm_medium=feed&utm_campaign=pmf_feed",
+      "title": "Who checks the model checkers? Hardened testing of TLA+ tools",
+      "description": "In 2026, AI tools became much better at writing code. A lot of code. When people started prompting Claude to rewrite all kinds of systems, I began to think about the day when people would generate new verification tools with AI. It did not take long. I experimented with Wunderspec , a framework for writing specifications and new model checkers in Python and Rust. Early prototypes that wanted to take the place of TLC (the state-enumerating model checker for TLA + ) appeared in January-February 20",
+      "date": "2026-12-05",
+      "topics": [
+        "ai-coding",
+        "formal-verification"
+      ],
+      "description_html": "<p>In 2026, AI tools became much better at writing code. A lot of code. When people started prompting Claude to rewrite all kinds of systems, I began to think about the day when people would generate new verification tools with AI. It did not take long. I experimented with <a href=\"https://github.com/wunderspec/wunderspec?utm_source=protocols_made_fun&amp;utm_medium=feed&amp;utm_campaign=pmf_feed\">Wunderspec</a>, a framework for writing specifications and new model checkers in Python and Rust. Early prototypes that wanted to take the place of <a href=\"https://github.com/tlaplus/tlaplus?utm_source=protocols_made_fun&amp;utm_medium=feed&amp;utm_campaign=pmf_feed\">TLC</a> (the state-enumerating model checker for TLA+) appeared in January-February 2026.…</p>"
+    },
+    {
+      "link": "https://protocols-made-fun.com/tendermint-safety.html?utm_source=protocols_made_fun&utm_medium=feed&utm_campaign=pmf_feed",
+      "title": "Proving safety of Tendermint consensus with Apalache and AI",
+      "description": "Update (2026-07-28): Add Lean 4 proofs This text is artisanally typed using Das Keyboard, with occasional suggestions by Copilot (most of them ignored anyways). The figures are generated with ChatGPT 5.5. If you read my previous blog post , you know that I was impressed by the ability of the frontier AI tools to write complete proofs of safety for the Ben-Or's consensus using Lean 4 and TLAPS. Not everything went smoothly. Also, I gave the tools an inductive invariant in TLA + as a starting poin",
+      "date": "2026-07-23",
+      "topics": [
+        "lean-prover"
+      ],
+      "description_html": "<p><strong>Update (2026-07-28): Add Lean 4 proofs</strong></p> <p><em>This text is artisanally typed using Das Keyboard, with occasional suggestions by Copilot (most of them ignored anyways). The figures are generated with ChatGPT 5.5.</em></p> <p>If you read my <a href=\"https://protocols-made-fun.com/proofs-are-closer.html?utm_source=protocols_made_fun&amp;utm_medium=feed&amp;utm_campaign=pmf_feed\">previous blog post</a>, you know that I was impressed by the ability of the frontier AI tools to write complete proofs of safety for the Ben-Or's consensus using Lean 4 and TLAPS. Not everything went smoothly. Also, I gave the tools an inductive invariant in TLA+ as a starting point.…</p>"
+    },
+    {
+      "link": "https://protocols-made-fun.com/proofs-are-closer.html?utm_source=protocols_made_fun&utm_medium=feed&utm_campaign=pmf_feed",
+      "title": "Formal proofs for distributed protocols with AI may be closer than you think",
+      "description": "This text is artisanally typed using Das Keyboard, with occasional suggestions by Copilot (most of them ignored anyways). The figures are generated with ChatGPT 5.5. In November 2024, I wrote a blog post about checking safety of the Ben-Or consensus protocol using TLA + and Apalache . The last section of the blog post introduces an inductive invariant IndInv that is used to prove protocol safety for executions of arbitrary length. Two things are important to note about this inductive invariant:",
+      "date": "2026-06-26",
+      "topics": [
+        "math-proofs",
+        "distributed-systems"
+      ],
+      "description_html": "<p><em>This text is artisanally typed using Das Keyboard, with occasional suggestions by Copilot (most of them ignored anyways). The figures are generated with ChatGPT 5.5.</em></p> <p>In November 2024, I wrote a <a href=\"https://protocols-made-fun.com/ben-or.html?utm_source=protocols_made_fun&amp;utm_medium=feed&amp;utm_campaign=pmf_feed\">blog post</a> about checking safety of the Ben-Or consensus protocol using TLA+ and <a href=\"https://apalache-mc.org/?utm_source=protocols_made_fun&amp;utm_medium=feed&amp;utm_campaign=pmf_feed\">Apalache</a>. The <a href=\"https://protocols-made-fun.com/ben-or.html?utm_source=protocols_made_fun&amp;utm_medium=feed&amp;utm_campaign=pmf_feed#5.-checking-unbounded-executions-via-an-inductive-invariant\">last section</a> of the blog post introduces an inductive invariant <code>IndInv</code> that is used to prove protocol safety for executions of arbitrary length. Two things are important to note about this inductive invariant:</p> <ol> <li> <p>Ba…</p></li></ol>"
+    }
+  ]
+}

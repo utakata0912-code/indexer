@@ -1,0 +1,38 @@
+{
+  "url": "https://rtpg.co/feed.xml",
+  "posts": [
+    {
+      "link": "http://rtpg.co/2026/02/03/fitting-some-files-through-a-stdout-shaped-hole/",
+      "title": "Fitting Some Files Through A Stdout-Shaped Hole",
+      "description": "This is a short one, and an obvious one, but I feel like I should have absorbed it much earlier in my \"I'm not an SRE I just need to get my problem solved\" career. The other day I needed to run some command on a production box. The command does some stuff, then spits out a handful of CSVs including records of what it did. You know, for record keeping. So I logged onto the box, ran my_command , pulled out the three CSVs by hand with some kubectl cp calls, and called it a day. A day later somebody",
+      "date": "2026-02-03",
+      "topics": [
+        "csv"
+      ],
+      "description_html": " <p>This is a short one, and an obvious one, but I feel like I should have absorbed it much earlier in my \"I'm not an SRE I just need to get my problem solved\" career.</p> <p>The other day I needed to run some command on a production box. The command does some stuff, then spits out a handful of CSVs including records of what it did. You know, for record keeping.</p> <p>So I logged onto the box, ran <code>my_command</code>, pulled out the three CSVs by hand with some <code>kubectl cp</code> calls, and called it a day.</p> <p>A day later somebody…</p>"
+    },
+    {
+      "link": "http://rtpg.co/2025/06/28/checking-out-sys-remote-exec/",
+      "title": "Checking Out CPython 3.14's remote debugging protocol",
+      "description": "From Python 3.14, python -m pdb -p pid lets you connect a pdb session to a running Python process. This post goes into a part of what makes this possible. The barrier to entry for writing general debugging tools for Python programs has always been quite low. Unlike many languages, you're rarely finding yourself working with weird internals. Instead, debugging tools can be built off of pretty straightforward knowledge of the language. This is powered by the languages treating things like exceptio",
+      "date": "2025-06-28",
+      "topics": [
+        "debugging",
+        "python"
+      ],
+      "description_html": " <p> From Python 3.14, <code>python -m pdb -p pid</code> lets you connect a <code>pdb</code> session to a running Python process. <br><br> This post goes into a part of what makes this possible. </p> <p>The barrier to entry for writing general debugging tools for Python programs has always been quite low. Unlike many languages, you're rarely finding yourself working with weird internals. Instead, debugging tools can be built off of pretty straightforward knowledge of the language.</p> <p>This is powered by the languages treating things like exceptio…</p>"
+    },
+    {
+      "link": "http://rtpg.co/2025/01/10/designing-for-forward-progress/",
+      "title": "Designing Code For Forward Progress",
+      "description": "Sometimes you're looking at a snippet of code, and want to change it. my_data my_data . some_attr When going from the first line to the second, I needed to put my cursor near the end, and then add the attribute access. Especially when working in a REPL where the previous line was just above me, this is pretty nice! my_data . some_attr json . loads ( my_data . some_attr ) This is less nice. I have to jump backwards, add json.loads , and wrap the thing I care about! And here I'm assuming we had im",
+      "date": "2025-01-10",
+      "topics": [
+        "json",
+        "snippets",
+        "ruby-on-rails"
+      ],
+      "description_html": " <p>Sometimes you're looking at a snippet of code, and want to change it.</p> <pre><code>my_data\nmy_data.some_attr\n</code></pre> <p>When going from the first line to the second, I needed to put my cursor near the end, and then add the attribute access. Especially when working in a REPL where the previous line was just above me, this is pretty nice!</p> <pre><code>my_data.some_attr\njson.loads(my_data.some_attr)\n</code></pre> <p>This is less nice. I have to jump backwards, add <code>json.loads</code>, and wrap the thing I care about! And here I'm assuming we had <code>import json</code>.</p> <p>T…</p>"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://www.morling.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://www.morling.dev/notes/making-snappy-java-faster-with-a-current-compiler/",
+      "title": "Making snappy-java 2-3x Faster With a Current Compiler",
+      "description": "Table of Contents How this was measured If you are using snappy-java for decompressing Snappy payloads on the JVM, you can likely speed things up by 2x or even 3x (and save CPU resources) just by building its native library with a current compiler. Turns out snappy-java’s Linux x86-64 library is currently built with an ancient version of GCC (4.8.3, more than ten years old), which lacks many optimizations of current compilers. Moving to GCC 16 makes decompression 1.6x–2.1x faster, compiling with",
+      "date": "2026-12-18",
+      "topics": [
+        "performance"
+      ],
+      "description_html": " Table of Contents <ul> <li><a href=\"https://www.morling.dev/notes/making-snappy-java-faster-with-a-current-compiler/#_how_this_was_measured\">How this was measured</a></li> </ul> <p>If you are using snappy-java for decompressing Snappy payloads on the JVM, you can likely speed things up by 2x or even 3x (and save CPU resources) just by building its native library with a current compiler.</p> <p>Turns out snappy-java’s Linux x86-64 library is currently built with an ancient version of GCC (4.8.3, more than ten years old), which lacks many optimizations of current compilers. Moving to GCC 16 makes decompression 1.6x–2.1x faster, compiling with…</p>"
+    },
+    {
+      "link": "https://www.morling.dev/notes/performance-regression-testing-for-hardwood/",
+      "title": "Performance Regression Testing for Hardwood",
+      "description": "Table of Contents Machines Measuring Provenance and Comparability Detecting Changes Some notes on continuous performance testing, based on the performance regression test suite for Hardwood , a JVM library for reading and writing Parquet. It runs every night at 3:00 am on two dedicated machines: a small Intel N300 box (8 Gracemont E-cores, AVX2) and an AMD Ryzen 9 9950X (16 Zen 5 cores, AVX-512), covering ~45 contenders of representative Parquet workloads. The goal is to track performance improv",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": " Table of Contents <ul> <li><a href=\"https://www.morling.dev/notes/performance-regression-testing-for-hardwood/#_machines\">Machines</a></li> <li><a href=\"https://www.morling.dev/notes/performance-regression-testing-for-hardwood/#_measuring\">Measuring</a></li> <li><a href=\"https://www.morling.dev/notes/performance-regression-testing-for-hardwood/#_provenance_and_comparability\">Provenance and Comparability</a></li> <li><a href=\"https://www.morling.dev/notes/performance-regression-testing-for-hardwood/#_detecting_changes\">Detecting Changes</a></li> </ul> <p>Some notes on continuous performance testing, based on the <a href=\"https://github.com/hardwood-hq/hardwood-benchmarks\">performance regression test suite</a> for <a href=\"https://hardwood.dev\">Hardwood</a>, a JVM library for reading and writing Parquet.</p> <p>It runs every night at 3:00 am on two dedicated machines: a small Intel N300 box (8 Gracemont E-cores, AVX2) and an AMD Ryzen 9 9950X (16 Zen 5 cores, AVX-512), covering ~45 contenders of representative Parquet workloads. The goal is to track performance improve…</p>"
+    },
+    {
+      "link": "https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/",
+      "title": "Vector Columns, Faster Nested Reads: Hardwood 1.1.0.CR2 Is Out",
+      "description": "Table of Contents Vector Columns Declaring Columns by Their Logical Type Performance Also in This Release What’s Next The second release candidate of Hardwood 1.1 is out! With this release, the public API of Hardwood 1.1 is in its final shape. On top of that, CR2 adds support for vector columns such as embeddings, simplifies how writer schemas are declared, makes reads of nested and wide schemas substantially faster, and fixes a number of bugs. As always, you can retrieve the Hardwood library JA",
+      "date": "2026-12-16",
+      "topics": [
+        "data-modeling"
+      ],
+      "description_html": " Table of Contents <ul> <li><a href=\"https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/#_vector_columns\">Vector Columns</a></li> <li><a href=\"https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/#_declaring_columns_by_their_logical_type\">Declaring Columns by Their Logical Type</a></li> <li><a href=\"https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/#_performance\">Performance</a></li> <li><a href=\"https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/#_also_in_this_release\">Also in This Release</a></li> <li><a href=\"https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/#_whats_next\">What’s Next</a></li> </ul> <p>The second release candidate of Hardwood 1.1 is out! With this release, the public API of Hardwood 1.1 is in its final shape. On top of that, CR2 adds support for vector columns such as embeddings, simplifies how writer schemas are declared, makes reads of nested and wide schemas substantially faster, and fixes a number of bugs.</p> <p>As always, you can retrieve the Hardwood library JA…</p>"
+    }
+  ]
+}

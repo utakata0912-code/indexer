@@ -1,0 +1,36 @@
+{
+  "url": "https://www.juliendesrosiers.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.juliendesrosiers.com/2026/03/11/track-web-page-views-with-prometheus.php",
+      "title": "Track Web pageviews with Prometheus",
+      "description": "I wanted to try my new Prometheus setup with some useful data, and since I want to learn how to use Prometheus, I thought it would be fun and useful to do this. In case you're not familiar with it, Prometheus is a server app that gathers metrics in a database. Metrics that are then displayed in some specialized web app such as Grafana (the most popular for this usage). I won't go into details of how to install prometheus, since this can be found in many places on the Web. The JavaScript Here's t",
+      "date": "2026-03-11",
+      "topics": [
+        "prometheus"
+      ],
+      "description_html": "<p>I wanted to try my new Prometheus setup with some useful data, and since I want to learn how to use Prometheus, I thought it would be fun and useful to do this.</p> <p>In case you're not familiar with it, <a href=\"https://prometheus.io\">Prometheus</a> is a server app that gathers metrics in a database. Metrics that are then displayed in some specialized web app such as <a href=\"https://grafana.com\">Grafana</a> (the most popular for this usage).</p> <p>I won't go into details of how to install prometheus, since this can be found in many places on the Web.</p> <h2>The JavaScript</h2> <p>Here's t…</p>"
+    },
+    {
+      "link": "https://www.juliendesrosiers.com/2025/04/05/minimum-viable-oauth2-login-with-php.php",
+      "title": "Minimum viable OpenID Connect with PHP",
+      "description": "As we've seen in a previous post , you can install your own SSO, using Keycloak. In this post, we'll see how you can connect to that SSO using only one page of PHP. The dependencies Install these composer packages: composer install stevenmaguire/oauth2-keycloak composer install firebase/php-jwt The code Put this in your index.php at the root of your publicly-available web folder: <?php require 'vendor/autoload.php'; use Stevenmaguire\\OAuth2\\Client\\Provider\\Keycloak; use Firebase\\JWT\\JWT; use Fir",
+      "date": "2025-04-05",
+      "topics": [
+        "single-sign-on",
+        "php"
+      ],
+      "description_html": "<p>As we've seen in a <a href=\"https://www.juliendesrosiers.com/2025/03/22/host-keycloak-server.php\">previous post</a>, you can install your own SSO, using Keycloak.</p> <p>In this post, we'll see how you can connect to that SSO using only one page of PHP.</p> <h2>The dependencies</h2> <p>Install these composer packages:</p> <pre><code>composer install stevenmaguire/oauth2-keycloak\ncomposer install firebase/php-jwt\n</code></pre> <h2>The code</h2> <p>Put this in your <code>index.php</code> at the root of your publicly-available web folder:</p> <pre><code>&lt;?php\n\nrequire 'vendor/autoload.php';\n\nuse Stevenmaguire\\OAuth2\\Client\\Provider\\Keycloak;\nuse Firebase\\JWT\\JWT;\nuse Fire…</code></pre>"
+    },
+    {
+      "link": "https://www.juliendesrosiers.com/2025/03/22/host-keycloak-server.php",
+      "title": "Host your own Keycloak SSO",
+      "description": "First, you'll need Keycloak. Server specs requirements I'm installing this on Ubuntu 24.04. Look at this page for more details . TL;DR: Have at least 2 vCPU and 2 GB of RAM for a start. Installing Keycloak First need to install the dependencies Start here: https://www.keycloak.org/getting-started/getting-started-zip Basically you'll: # install software sudo apt install openjdk-21-jdk wget unzip -y # get keycloak wget https://github.com/keycloak/keycloak/releases/download/26.1.4/keycloak-26.1.4.z",
+      "date": "2025-03-22",
+      "topics": [
+        "security-keys"
+      ],
+      "description_html": "<h2>First, you'll need Keycloak.</h2> <h3>Server specs requirements</h3> <p>I'm installing this on Ubuntu 24.04.</p> <p>Look at <a href=\"https://www.keycloak.org/high-availability/concepts-memory-and-cpu-sizing\">this page for more details</a>. TL;DR: Have at least 2 vCPU and 2 GB of RAM for a start.</p> <h3>Installing Keycloak</h3> <p>First need to install the dependencies</p> <p>Start here: https://www.keycloak.org/getting-started/getting-started-zip</p> <p>Basically you'll:</p> <pre><code># install software\nsudo apt install openjdk-21-jdk wget unzip -y\n# get keycloak\nwget https://github.com/keycloak/keycloak/releases/download/26.1.4/keycloak-26.1.4.zi…</code></pre>"
+    }
+  ]
+}

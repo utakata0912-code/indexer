@@ -1,0 +1,36 @@
+{
+  "url": "https://grack.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://grack.com/blog/2026/06/25/dissecting-a-failed-nation-state-attack/",
+      "title": "Anatomy of a Failed (Nation-State?) Attack",
+      "description": "Disclosures 🧠 This post is fully human-written: all prose with the exception of the IoC information. Because it was time-sensitive, Claude was used to accelerate the RAT analysis and build an IoC-detection script. As I live in Canada, this information was reported to the appropriate Canadian agencies (CCCS et al). The payload-laden image does not trigger any AV engines on VirusTotal . The attacker’s identity is fictitious, but there are uninvolved individuals with the same name that they may be",
+      "date": "2026-06-25",
+      "topics": [
+        "terrorism"
+      ],
+      "description_html": " <p><strong>Disclosures</strong></p> <p>🧠 This post is fully human-written: all prose with the exception of the IoC information. Because it was time-sensitive, Claude was used to accelerate the RAT analysis and build an IoC-detection script.</p> <p>As I live in Canada, this information was reported to the appropriate Canadian agencies (CCCS et al). The payload-laden image does not trigger any AV engines <a href=\"https://www.virustotal.com/gui/file/7af7864333f5d6dec2a137e2c123019dea27cae8c30b0f293b310c969635c90e/detection\">on VirusTotal</a>.</p> <p>The attacker’s identity is fictitious, but there are uninvolved individuals with the same name that they may be c…</p>"
+    },
+    {
+      "link": "https://grack.com/blog/2026/06/11/life-before-main/",
+      "title": "There Is Life Before Main in Rust",
+      "description": "Disclosures 🧠 This post is 100% human-written . Claude was used for feedback and to assist with the linker symbol diagram. Cursor was used for feedback and to ensure examples were compilable. The author of this post is deeply interested in the topic of life-before-main: he is the author of the ctor crate, and the creator of the linktime project that we’ll be using in the examples below. Every Rust binary has one thing in common: fn main() . If you come from the C world, that might be more famili",
+      "date": "2026-06-11",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <p><strong>Disclosures</strong></p> <p>🧠 This post is <a href=\"https://grack.com/assets/2026/06/remarkable_life_after_main.pdf\">100% human-written</a>. Claude was used for feedback and to assist with the linker symbol diagram. Cursor was used for feedback and to ensure examples were compilable.</p> <p>The author of this post is deeply interested in the topic of life-before-main: he is the author of the <a href=\"https://crates.io/crates/ctor\"><code>ctor</code></a> crate, and the creator of the <a href=\"https://github.com/mmastrac/linktime\"><code>linktime</code></a> project that we’ll be using in the examples below.</p> <p>Every Rust binary has one thing in common: <code>fn main()</code>. If you come from the C world, that might be more familiar…</p>"
+    },
+    {
+      "link": "https://grack.com/blog/2022/12/20/deriving-a-bit-twiddling-hack/",
+      "title": "Deriving a Bit-Twiddling Hack: Signed Integer Overflow",
+      "description": "As a thin layer on top of assembly language, C’s integer arithmetic APIs have always been minimal, effectively just mapping the underlying assembly opcodes to the C arithmetic operators. In addition, while unsigned arithmetic can safely overflow in C, signed arithmetic overflow is considered undefined behaviour, and UB can end up in heartache for C developers . More modern languages like Rust have a much richer integer API, however. By default, using the standard addition and subtraction operato",
+      "date": "2022-12-20",
+      "topics": [
+        "binary-bits",
+        "pointers"
+      ],
+      "description_html": "<p>As a thin layer on top of assembly language, C’s integer arithmetic APIs have always been minimal, effectively just mapping the underlying assembly opcodes to the C arithmetic operators. In addition, while unsigned arithmetic can safely overflow in C, signed arithmetic overflow is considered undefined behaviour, and UB <a href=\"https://blog.tchatzigiannakis.com/undefined-behavior-can-literally-erase-your-hard-disk/\">can end up in heartache for C developers</a>.</p> <p>More modern languages like Rust have a much richer integer API, however. By default, using the standard addition and subtraction operator…</p>"
+    }
+  ]
+}

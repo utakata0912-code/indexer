@@ -1,0 +1,37 @@
+{
+  "url": "https://estada.ch/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://estada.ch/2026/6/14/dns-resolution-weirdness-with-some-resolvers-updated/",
+      "title": "DNS Resolution Weirdness with some Resolvers (Updated)",
+      "description": "While updating my DNS debugger at dynamic.estada.ch I noticed that Google did not resolve some of my IPv6 records correctly, google would just zero out the bytes in the network portion apart from fe80::/64 which is part of the fe80::/10 Link-Local Range from RFC 4291 : Update: It looks like they fixed it this week. I used the DNS Checker Tool to get a better idea of how many resolvers would see my service and spotted a couple of other hosts that did exactly the same: Mexico, Universidad Latino A",
+      "date": "2026-06-18",
+      "topics": [
+        "dns",
+        "ipv6"
+      ],
+      "description_html": "<p>While updating my <a href=\"https://dynamic.estada.ch\">DNS debugger at dynamic.estada.ch</a> I noticed that Google did not resolve some of my IPv6 records correctly, google would just zero out the bytes in the network portion apart from <code>fe80::/64</code> which is part of the <code>fe80::/10</code> Link-Local Range from <a href=\"https://datatracker.ietf.org/doc/rfc4291/\">RFC 4291</a>:</p> <p><strong>Update:</strong> It looks like they fixed it this week.</p> <p><img alt=\"Quad9 vs. Google\" src=\"https://estada.ch/2026/6/14/dns-resolution-weirdness-with-some-resolvers-updated/2026-06-14_dns-resolution-weirdness/Screenshot 2026-06-14 at 17-14-07 Quad9 vs Google.png\"></p> <p>I used the <a href=\"https://dnschecker.org/#AAAA/time.dynamic.estada.ch\">DNS Checker Tool</a> to get a better idea of how many resolvers would see my service and spotted a couple of other hosts that did exactly the same:</p> <ul> <li>Mexico, Universidad Latino Am…</li></ul>"
+    },
+    {
+      "link": "https://estada.ch/2026/1/23/trying-rss-feeds-again-with-miniflux/",
+      "title": "Trying rss feeds again with miniflux",
+      "description": "After reading the (tech) news for a while I noticed that I spent a lot of time re-checking sites. Everything has a \"for you page\" or a \"feed\" these days. Being able to subscribe was great on my laptop, but switching devices more often theses days requires an online service. After some searching I found miniflux that aims to be good at being self-hosted. So, I registered a new sub-domain and tried it. miniflux setup Thanks to their excellent docs it was relatively simple to setup. Just make sure",
+      "date": "2026-01-22",
+      "topics": [
+        "rss",
+        "subscriptions"
+      ],
+      "description_html": "<p>After reading the (tech) news for a while I noticed that I spent a lot of time re-checking sites. Everything has a \"for you page\" or a \"feed\" these days.</p> <p>Being able to subscribe was great on my laptop, but switching devices more often theses days requires an online service.</p> <p>After some searching I found <a href=\"https://miniflux.app/\">miniflux</a> that aims to be good at being self-hosted. So, I registered a new sub-domain and tried it.</p> <h1>miniflux setup</h1> <p>Thanks to their excellent docs it was relatively simple to setup.</p> <p>Just make sure…</p>"
+    },
+    {
+      "link": "https://estada.ch/2025/12/4/store-it-in-ceph/",
+      "title": "Store it in Ceph",
+      "description": "I gave a talk at Rust Zürisee about how to connect with a ceph cluster directly. Enjoy!",
+      "date": "2025-12-03",
+      "topics": [
+        "compute-clusters"
+      ],
+      "description_html": "<p><a href=\"https://youtu.be/TrPyUVundbM\"><img alt=\"Store it in Ceph Video Thumbnail\" src=\"https://estada.ch/2025/12/4/store-it-in-ceph/2025-12-04_video-ceph-rust/architecture.webp\"></a></p> <p>I gave a talk at <a href=\"http://xn--rust-zrisee-yhb.ch/\">Rust Zürisee</a> about how to connect with a ceph cluster directly.</p> <p>Enjoy!</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://www.codedump.info/en/index.xml",
+  "posts": [
+    {
+      "link": "https://www.codedump.info/en/post/20261121-lance-3/",
+      "title": "Understanding Lance (3): Intra-Page Layout",
+      "description": "Overview # In the previous article we took a detailed look at the design of Lance data files, but did not yet explain the layout of the data within a page. In Lance, one page = a set of buffers + a PageLayout description . Buffers are just bytes; the layout tells the reader how to interpret this pile of buffers . Recall that ColumnMetadata stores the metadata of a column, and its pages field holds the per-page information:",
+      "date": "2026-11-28",
+      "topics": [
+        "database-tables"
+      ],
+      "description_html": "<h2> Overview <a href=\"https://www.codedump.info/en/post/20261121-lance-3/#overview\">#</a> </h2> <p>In the previous article we took a detailed look at the design of Lance data files, but did not yet explain the layout of the data within a page. In Lance, <code>one page = a set of buffers + a PageLayout description</code>. Buffers are just bytes; the layout tells the reader <strong>how to interpret this pile of buffers</strong>.</p> <p>Recall that <code>ColumnMetadata</code> stores the metadata of a column, and its <code>pages</code> field holds the per-page information:</p>"
+    },
+    {
+      "link": "https://www.codedump.info/en/post/20261121-lance-2/",
+      "title": "Understanding Lance (2): Data File Format",
+      "description": "The previous article analyzed the organization and roles of the various files in Lance. This article takes a detailed look at the data file structure (that is, the files with the .lance suffix) and compares it with Parquet. It should be noted that this article will mention Lance’s intra-page encodings (such as MiniBlock, FullZip, etc.); the details of that part will be explained in a later article. Lance Data File Structure # As shown below, a data file is usually divided into the following majo",
+      "date": "2026-11-21",
+      "topics": [
+        "files",
+        "parquet"
+      ],
+      "description_html": "<p>The previous article analyzed the organization and roles of the various files in Lance. This article takes a detailed look at the data file structure (that is, the files with the <code>.lance</code> suffix) and compares it with Parquet. It should be noted that this article will mention Lance’s intra-page encodings (such as MiniBlock, FullZip, etc.); the details of that part will be explained in a later article.</p> <h2> Lance Data File Structure <a href=\"https://www.codedump.info/en/post/20261121-lance-2/#lance-data-file-structure\">#</a> </h2> <p>As shown below, a data file is usually divided into the following majo…</p>"
+    },
+    {
+      "link": "https://www.codedump.info/en/post/20261118-lance-1/",
+      "title": "Understanding Lance (1): File Organization",
+      "description": "Characteristics of Object Storage # Lance is a columnar storage format that primarily targets S3 object storage. Compared with local disk storage, object storage has the following characteristics: Constraint Consequence There are no real directories Directories are just key prefixes; tree/ and _indices/{uuid}/ are naming conventions No transactions across objects You cannot “write multiple files at once and have them take effect atomically” Only single-object operations are atomic PUT / PUT-if-n",
+      "date": "2026-11-18",
+      "topics": [
+        "data-storage"
+      ],
+      "description_html": "<h1> Characteristics of Object Storage <a href=\"https://www.codedump.info/en/post/20261118-lance-1/#characteristics-of-object-storage\">#</a> </h1> <p>Lance is a columnar storage format that primarily targets S3 object storage. Compared with local disk storage, object storage has the following characteristics:</p> <table> <thead> <tr> <th>Constraint</th> <th>Consequence</th> </tr> </thead> <tbody> <tr> <td>There are no real directories</td> <td>Directories are just key prefixes; <code>tree/</code> and <code>_indices/{uuid}/</code> are naming conventions</td> </tr> <tr> <td>No transactions across objects</td> <td>You cannot “write multiple files at once and have them take effect atomically”</td> </tr> <tr> <td>Only single-object operations are atomic</td> <td><code>PUT</code> / <code>PUT-if-n…</code></td></tr></tbody></table>"
+    }
+  ]
+}

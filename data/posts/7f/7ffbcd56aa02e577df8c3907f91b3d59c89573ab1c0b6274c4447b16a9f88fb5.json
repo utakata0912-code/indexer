@@ -1,0 +1,34 @@
+{
+  "url": "https://experimentalworks.net/index.xml",
+  "posts": [
+    {
+      "link": "https://experimentalworks.net/posts/2026-06-19-patterns/",
+      "title": "Patterns",
+      "description": "I did a lot of little projects when I started programming. Small websites that explored a concept. They were simple, they were meaningless, and most importantly, they were fun. I miss that. I need to start this again. Pattern is a first step: A simple 320x320px grid, for everyone to write to by picking their favorite color. Try it. Pattern",
+      "date": "2026-06-19",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "<p>I did a lot of little projects when I started programming. Small websites that explored a concept. They were simple, they were meaningless, and most importantly, they were fun. I miss that. I need to start this again.</p> <p><a href=\"https://pattern.experimentalworks.net\">Pattern</a> is a first step: A simple 320x320px grid, for everyone to write to by picking their favorite color.</p> <p>Try it. <a href=\"https://pattern.experimentalworks.net\">Pattern</a></p>"
+    },
+    {
+      "link": "https://experimentalworks.net/posts/2026-01-27-yubikey-k3s/",
+      "title": "Fun with Yubikeys: Hardware-Backed Kubernetes Auth",
+      "description": "The private key that grants admin access to your Kubernetes cluster shouldn’t live in ~/.kube/config . It shouldn’t live on your filesystem at all. I built a proxy that keeps my k8s client credentials locked inside a YubiKey . TL;DR: If you just want the tool: yubikey-kube-proxy . Read on for how it works. The Problem: Secrets on Disk I’m running a single-node k3s cluster on a Hetzner root server, reachable from my laptop via Tailscale . The standard way to access it is to SSH to it and access i",
+      "date": "2026-01-27",
+      "topics": [
+        "kubernetes",
+        "security-keys"
+      ],
+      "description_html": "<p>The private key that grants admin access to your Kubernetes cluster shouldn’t live in <code>~/.kube/config</code>. It shouldn’t live on your filesystem at all. I built a proxy that keeps my k8s client credentials locked inside a <a href=\"https://www.yubico.com/\">YubiKey</a>.</p> <p><strong>TL;DR:</strong> If you just want the tool: <a href=\"https://github.com/dsp/yubikey-kube-proxy\">yubikey-kube-proxy</a>. Read on for how it works.</p> <h1>The Problem: Secrets on Disk</h1> <p>I’m running a single-node k3s cluster on a Hetzner root server, reachable from my laptop via <a href=\"https://tailscale.com\">Tailscale</a>. The standard way to access it is to SSH to it and access it as…</p>"
+    },
+    {
+      "link": "https://experimentalworks.net/posts/2024-03-18-a-history-of-vcs-part1/",
+      "title": "A History of Source Control Systems: SCCS and RCS (Part 1)",
+      "description": "Updates April 7th, 2024 I received an email from Marc Rochkind. He recounts some details of the creation of SCCS. I attached the email at the end of the article and made corrections inside the article. Most importantly, check out Marc’s original paper . Thank you all for the kind comments and interesting discussion Hacker News and Lobste.rs. HN Thread and lobste.rs thread . A History of Source Control Systems: SCCS and RCS Source Control Management (SCM) Systems, have a long and rich history. As",
+      "date": "2024-04-05",
+      "topics": [],
+      "description_html": "<h3>Updates</h3> <h4>April 7th, 2024</h4> <p>I received an email from Marc Rochkind. He recounts some details of the creation of SCCS. I attached the email at the end of the article and made corrections inside the article. Most importantly, check out Marc’s <a href=\"https://mrochkind.com/aup/talks/SCCS-Slideshow.pdf\">original paper</a>.</p> <p>Thank you all for the kind comments and interesting discussion Hacker News and Lobste.rs.</p> <p><em><a href=\"https://news.ycombinator.com/item?id=39950712\">HN Thread</a> and <a href=\"https://lobste.rs/s/i3eg8u/history_source_control_systems_sccs_rcs\">lobste.rs thread</a>.</em></p> <h1>A History of Source Control Systems: SCCS and RCS</h1> <p>Source Control Management (SCM) Systems, have a long and rich history. As t…</p>"
+    }
+  ]
+}

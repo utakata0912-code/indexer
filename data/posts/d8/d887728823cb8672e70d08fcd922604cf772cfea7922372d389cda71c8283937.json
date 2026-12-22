@@ -1,0 +1,33 @@
+{
+  "url": "http://crisal.io/words/feed.xml",
+  "posts": [
+    {
+      "link": "http://crisal.io/words/2026/08/03/code-review-thoughts.html",
+      "title": "Thoughts on code reviews",
+      "description": "Welp, long time no see. I just wanted to dump some thoughts I had on code reviews. I don’t expect them to be revolutionary or anything, but I’ve found it useful to have a snapshot of what I thought about a topic in the past, and code reviews are something that (for better or worse) I’m doing a lot of lately. Where I am right now According to some stats by my colleague Paul Adenot, over the last year I’ve reviewed a bit more than 5200 Firefox patches in our Phabricator instance, doing a total of",
+      "date": "2026-08-03",
+      "topics": [
+        "code-review"
+      ]
+    },
+    {
+      "link": "http://crisal.io/words/2023/03/30/xul-layout-is-gone.html",
+      "title": "XUL Layout is gone",
+      "description": "So this week I landed a few patches that completely removed XUL layout from the Firefox codebase. This means that (modulo a few exceptions documented below) all the Firefox UI is using regular web technology to render (mostly CSS flexbox). This was a rather big effort (first filed 9 years ago in bug 1033225 ), and I wanted to document some of the things that I learned during the process, some of the things and decisions that made it possible, and some of the things that I would’ve maybe done dif",
+      "date": "2023-03-30",
+      "topics": [
+        "firefox"
+      ]
+    },
+    {
+      "link": "http://crisal.io/words/2022/11/22/msys2-firefox-development.html",
+      "title": "Developing Firefox on Windows on MSYS2 with zsh and the Windows Terminal",
+      "description": "I’ve been looking at how to get a more familiar set-up on Windows, something more similar to what I have on Linux or macOS. The default bash terminal that comes with mozilla-build is not great for me (I’m used to zsh). Also, mozilla-build comes without a package manager, which means that software I need for managing e.g., my dotfiles doesn’t work. It’s documented that you can invoke mach outside mozilla-build , and that page does have a bunch of interesting tips, but nothing too concrete. So whi",
+      "date": "2022-11-22",
+      "topics": [
+        "firefox",
+        "terminals"
+      ]
+    }
+  ]
+}

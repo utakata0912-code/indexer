@@ -1,0 +1,37 @@
+{
+  "url": "https://davidchicopham.com/writing/feed.xml",
+  "posts": [
+    {
+      "link": "https://davidchicopham.com/this-is-my-next/2026-03-3-day-2-atproto-talk-june-2025-todos/",
+      "title": null,
+      "description": "Set up atproto project section Create the markdown file Add the video embed and screenshots Update workflow in adding images to posts with cloundinary and pre-commit hook Write the upload script Add the pre-commit hook with husky Php fundementals Developer Notebook set up Third Newsroom buy domain set up codebase sanity backend AstroJS frontend Postgres DB deploy to netlify and render",
+      "date": "2026-11-18",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<ul> <li> Set up atproto project section <ul> <li> Create the markdown file</li> <li> Add the video embed and screenshots</li> </ul> </li> <li> Update workflow in adding images to posts with cloundinary and pre-commit hook <ul> <li> Write the upload script</li> <li> Add the pre-commit hook with husky</li> </ul> </li> <li> Php fundementals <ul> <li> Developer Notebook set up</li> </ul> </li> <li> Third Newsroom <ul> <li> buy domain</li> <li> set up codebase <ul> <li> sanity backend</li> <li> AstroJS frontend</li> <li> Postgres DB</li> <li> deploy to netlify and render</li> </ul> </li> </ul> </li> </ul> "
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=3MwcIgBRras",
+      "title": "Rethinking AI - JEV as realtime intellience in code",
+      "description": "Notes on Mega.dev workshop on JEV: The user input does not go into LLM, but into JEV if you give JEV to infer on, you can throw all conditions at the same time. You can discard that don't matter and apply logic that matters. As you preload, as things float the top, you can pick what is most relevant. Support emails to 1 of 4 teams? Haiku v JEV JEV finishes way before Haiku A system one model, after the fast thinking in pyschology Typesafe AI -> Confidence routing Confidence score sets one floor",
+      "date": "2026-10-08",
+      "topics": [
+        "llms",
+        "jev"
+      ],
+      "description_html": "<h1>Notes on Mega.dev workshop on JEV:</h1> <p>The user input does not go into LLM, but into JEV<br> <img src=\"https://res.cloudinary.com/dpham5/image/upload/f_auto,q_auto,w_800/blog/this-is-my-next/image-1.png\" alt=\"image-1|700x480\"></p> <p>if you give JEV to infer on, you can throw all conditions at the same time. You can discard that don't matter and apply logic that matters.</p> <p><img src=\"https://res.cloudinary.com/dpham5/image/upload/f_auto,q_auto,w_800/blog/this-is-my-next/image-2.png\" alt=\"image-2\"></p> <p>As you preload, as things float the top, you can pick what is most relevant.</p> <p>Support emails to 1 of 4 teams?</p> <p><img src=\"https://res.cloudinary.com/dpham5/image/upload/f_auto,q_auto,w_800/blog/this-is-my-next/image-3.png\" alt=\"image-3\"></p> <p></p> <p>Haiku v JEV<br> JEV finishes way before Haiku</p> <p></p> <p>A system one model, after the fast thinking in pyschology</p> <p>Typesafe AI -&gt; Confidence routing</p> <p></p> <p>Confidence score sets one floor…</p>"
+    },
+    {
+      "link": "https://davidchicopham.com/this-is-my-next/rate-limiter/",
+      "title": "How to design a rate limiter",
+      "description": "Token Bucket algo takes two parameters Bucket size: max number of tokens allowed in the bucket. Refill rate: number of tokens put into the second per second How many buckets do we need? It depends! Different buckets for different API endpoints Leaky Bucket Algorithm Leaky bucket takes 2 parameters bucket size: it is equal to the queue size. The queue holds the requests to be processed at a fixed rate outflow rate: it defines how many requests can be processed at a fixed rate, usually in seconds",
+      "date": "2026-10-07",
+      "topics": [
+        "rate-limiting",
+        "queues"
+      ],
+      "description_html": "<p><img src=\"https://res.cloudinary.com/dpham5/image/upload/f_auto,q_auto,w_800/blog/this-is-my-next/image.png\" alt=\"image|700x655\"></p> <h2>Token Bucket algo takes two parameters</h2> <ol> <li>Bucket size: max number of tokens allowed in the bucket.</li> <li>Refill rate: number of tokens put into the second per second</li> </ol> <p>How many buckets do we need? It depends!</p> <ul> <li>Different buckets for different API endpoints</li> </ul> <h2>Leaky Bucket Algorithm</h2> <p><img src=\"https://res.cloudinary.com/dpham5/image/upload/f_auto,q_auto,w_800/blog/this-is-my-next/leaky-bucket-algorithm.png\" alt=\"leaky bucket algorithm|700x300\"></p> <p>Leaky bucket takes 2 parameters</p> <ol> <li>bucket size: it is equal to the queue size. The queue holds the requests to be processed at a fixed rate</li> <li>outflow rate: it defines how many requests can be processed at a fixed rate, usually in seconds</li> </ol> <p>…</p>"
+    }
+  ]
+}

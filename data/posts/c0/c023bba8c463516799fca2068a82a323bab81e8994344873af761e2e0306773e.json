@@ -1,0 +1,36 @@
+{
+  "url": "https://pete.akeo.ie/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://pete.akeo.ie/2026/09/zyxel-how-we-got-there.html",
+      "title": "Zyxel: How we got there",
+      "description": "Preamble This is a follow up on the previous post where I documented how to practically exploit CVE-2026-6952 for affected Zyxel devices , and IMO, the more interesting part, since it details how we got there in the first place. As an Open Source zealot and user freedom/privacy advocate, I am actually using a non-Zyxel device running OpenWRT as my fibre modem (in part so that, my ISP, or, much worse, some attacker, the day they are inevitably hacked, will not be able to easily gain access to my",
+      "date": "2026-09-18",
+      "topics": [
+        "openwrt"
+      ],
+      "description_html": "<h3>Preamble </h3><p>This is a follow up on the <a href=\"https://pete.akeo.ie/2026/09/gaining-root-access-on-zyxel-ee3301-and.html\">previous post</a> where I documented how to practically exploit <a href=\"https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-post-authentication-command-injection-vulnerability-in-certain-dsl-ethernet-cpe-fiber-onts-and-wireless-extenders-07-21-2026\">CVE-2026-6952 for affected Zyxel devices</a>, and IMO, the more interesting part, since it details how we got there in the first place.</p><p>As an Open Source zealot and user freedom/privacy advocate, I am actually using a <b>non-Zyxel</b> device running <a href=\"https://openwrt.org/\">OpenWRT</a> as my fibre modem (in part so that, my ISP, or, much worse, some attacker, the day they are <i>inevitably</i> hacked, will not be able to easily gain access to my ho…</p>"
+    },
+    {
+      "link": "https://pete.akeo.ie/2026/09/gaining-root-access-on-zyxel-ee3301-and.html",
+      "title": "Gaining root access on Zyxel EE3301 and other vulnerable Zyxel devices",
+      "description": "The BIG DISCLAIMER These steps worked on the devices I have, which are an EE3301-00 router running firmware V5.63(ACMU.2)C0 . and a WE3300-00 extension point running firmware V5.70(ACKA.0)C0 . While I strongly suspect that what's described below will work for all the devices/firmwares flagged as affected in the relevant Zyxel advisory , I make NO GUARANTEE that this will be the case. If you are not careful, you can easily brick your device by executing root commands. Therefore, should you choose",
+      "date": "2026-09-16",
+      "topics": [
+        "firmware"
+      ],
+      "description_html": "<p></p><h3>The <b>BIG DISCLAIMER</b></h3><ol><li>These steps worked on the devices I have, which are an EE3301-00 router running firmware <code>V5.63(ACMU.2)C0</code>. and a WE3300-00 extension point running firmware <code>V5.70(ACKA.0)C0</code>.<br>While I strongly suspect that what's described below will work for all the devices/firmwares flagged as affected in the <a href=\"https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-post-authentication-command-injection-vulnerability-in-certain-dsl-ethernet-cpe-fiber-onts-and-wireless-extenders-07-21-2026\">relevant Zyxel advisory</a>, I make <b>NO GUARANTEE</b> that this will be the case.<br><br></li><li>If you are not careful, you can easily <b>brick</b> your device by executing root commands. Therefore, should you choose to fo…</li></ol>"
+    },
+    {
+      "link": "https://pete.akeo.ie/2026/01/authvalpy-python-script-to-validate.html",
+      "title": "authval.py - A python script to validate Secure Boot signed auth variables",
+      "description": "Since I had the displeasure of fighting broken/quirky/limited UEFI Firmware implementations, as part of Mosby , and had to double check whether a signed Secure Boot authvar should be accepted as valid. Usage ./authval.py <var.auth> where var.auth should start with PK , KEK , DB or DBX according to the variable you are trying to check (so that we automatically fill GUID and attributes for the signed payload). Also note that APPEND is assumed for all variables, except PK . #!/bin/env python3 # aut",
+      "date": "2026-01-14",
+      "topics": [
+        "authentication",
+        "uefi"
+      ],
+      "description_html": "<p>Since I had the displeasure of fighting broken/quirky/limited UEFI Firmware implementations, as part of <a href=\"https://github.com/pbatard/Mosby\">Mosby</a>, and had to double check whether a signed Secure Boot authvar <b>should</b> be accepted as valid.</p><p>Usage <code>./authval.py &lt;var.auth&gt;</code> where <code>var.auth</code> should start with <code>PK</code>, <code>KEK</code>, <code>DB</code> or <code>DBX</code> according to the variable you are trying to check (so that we automatically fill GUID and attributes for the signed payload). Also note that <code>APPEND</code> is assumed for all variables, except <code>PK</code>.<br><br></p><pre>#!/bin/env python3\n# authval.p…</pre>"
+    }
+  ]
+}

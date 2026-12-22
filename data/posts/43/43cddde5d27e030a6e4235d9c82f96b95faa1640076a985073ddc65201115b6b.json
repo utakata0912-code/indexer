@@ -1,0 +1,39 @@
+{
+  "url": "https://kaka.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://kaka.bearblog.dev/gpu-debugging-in-mojo/",
+      "title": "Silent Failures: Debugging GPU Kernels (NVIDIA) in Mojo 🔥",
+      "description": "Long-form study notes, written December 2026 for Mojo 1.2.0. Every program, sanitizer and debugger output below comes from a real run on NVIDIA GPUs in Google Colab: a Tesla T4 for the programs and sanitizers, and an L4 for the debugger. The setup was CUDA driver 580.82.07, compute-sanitizer 2025.3.1 and cuda-gdb 13.0. Long sanitizer reports are trimmed where marked with \"…\". GPU programs rarely tell you when they're wrong. A kernel can read memory it doesn't own and still print the right answer",
+      "date": "2026-12-15",
+      "topics": [
+        "nvidia",
+        "cuda",
+        "gpu"
+      ],
+      "description_html": "<p><em>Long-form study notes, written December 2026 for Mojo 1.2.0. Every program, sanitizer and debugger output below comes from a real run on NVIDIA GPUs in Google Colab: a Tesla T4 for the programs and sanitizers, and an L4 for the debugger. The setup was CUDA driver 580.82.07, <code>compute-sanitizer</code> 2025.3.1 and <code>cuda-gdb</code> 13.0. Long sanitizer reports are trimmed where marked with \"…\".</em></p> <p>GPU programs rarely tell you when they're wrong. A kernel can read memory it doesn't own and still print the right answer…</p>"
+    },
+    {
+      "link": "https://kaka.bearblog.dev/most-of-us-are-gpu-poor-but-we-try-not-to-lose-hope/",
+      "title": "Most of Us Are \"GPU-Poor\", but We Try Not to Lose Hope",
+      "description": "Written December 2026 for Mojo 1.2.0, MAX 26.7, pixi, Google Colab CLI 0.8 and the Kaggle API 2.2.5. Every command and output below comes from real runs on December 14, 2026, from a MacBook with an Apple M3 Pro. Kaggle usernames and session IDs are replaced with placeholders. Mojo can program NVIDIA, AMD and Apple GPUs. But if you're learning GPU programming, sooner or later you need an NVIDIA GPU. Most tutorials, profilers and debuggers assume one, and some behavior (warp size, memory errors, w",
+      "date": "2026-12-15",
+      "topics": [
+        "gpu",
+        "nvidia"
+      ],
+      "description_html": "<p><em>Written December 2026 for Mojo 1.2.0, MAX 26.7, pixi, Google Colab CLI 0.8 and the Kaggle API 2.2.5. Every command and output below comes from real runs on December 14, 2026, from a MacBook with an Apple M3 Pro. Kaggle usernames and session IDs are replaced with placeholders.</em></p> <p>Mojo can program NVIDIA, AMD and Apple GPUs. But if you're learning GPU programming, sooner or later you need an <strong>NVIDIA</strong> GPU. Most tutorials, profilers and debuggers assume one, and some behavior (warp size, memory errors, w…</p>"
+    },
+    {
+      "link": "https://kaka.bearblog.dev/parallel-axis-summation-in-mojo/",
+      "title": "A Complete Guide to Parallel Axis Summation in Mojo 🔥",
+      "description": "Updated November 2026 for Mojo 1.2.0. The original post (01 Sep 2025) used GPU APIs that have since moved or been renamed. Both programs below have been compiled and run with Mojo 1.2.0, on an Apple M3 Pro GPU. A summary of what changed is at the end. When working with multidimensional arrays on GPUs, one of the most common operations you'll encounter is axis summation: reducing a tensor along a specific dimension. Today we'll explore two implementations that show the power of shared memory para",
+      "date": "2026-12-14",
+      "topics": [
+        "gpu",
+        "parallel-computing"
+      ],
+      "description_html": "<p><em>Updated November 2026 for Mojo 1.2.0. The original post (01 Sep 2025) used GPU APIs that have since moved or been renamed. Both programs below have been compiled and run with Mojo 1.2.0, on an Apple M3 Pro GPU. A summary of what changed is at the end.</em></p> <p>When working with multidimensional arrays on GPUs, one of the most common operations you'll encounter is axis summation: reducing a tensor along a specific dimension. Today we'll explore two implementations that show the power of shared memory para…</p>"
+    }
+  ]
+}

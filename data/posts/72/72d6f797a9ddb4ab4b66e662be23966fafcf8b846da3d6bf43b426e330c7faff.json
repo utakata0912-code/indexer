@@ -1,0 +1,38 @@
+{
+  "url": "https://www.dearlordylord.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.dearlordylord.com/blog/mandelbugs-and-heisenbugs-as-attention-distractors",
+      "title": "Mandelbugs and Heisenbugs as attention distractors",
+      "description": "A post about human code? In 2026? But don’t worry, it’s all still applicable to AI. Also, no token suffered in vain while I was writing this post. I put them all to good use. function connect() { const socket = new WebSocket(url) socket.onmessage = async ({ data }: MessageEvent<Blob>) => { const message = decode(await data.arrayBuffer()) handleMessage(message) } socket.onclose = () => setTimeout(connect, 0) } There’s code with some async interaction. It fires promises, .then()s or awaits their r",
+      "date": "2026-09-07",
+      "topics": [
+        "bugs",
+        "webhooks-websockets"
+      ],
+      "description_html": "<p>A post about human code? In 2026?</p> <p>But don’t worry, it’s all still applicable to AI.</p> <p>Also, no token suffered in vain while I was writing this post. I put them all to good use.</p> <pre><code>function connect() {\n  const socket = new WebSocket(url)\n\n  socket.onmessage = async ({ data }: MessageEvent&lt;Blob&gt;) =&gt; {\n    const message = decode(await data.arrayBuffer())\n    handleMessage(message)\n  }\n\n  socket.onclose = () =&gt; setTimeout(connect, 0)\n}\n</code></pre> <p>There’s code with some async interaction. It fires promises, .then()s or awaits their r…</p>"
+    },
+    {
+      "link": "https://www.dearlordylord.com/blog/branded-types-connascence-of-execution",
+      "title": "Branded Types and Connascence of Execution",
+      "description": "In memory of Jim Weirich . I didn't know you, but your code smells great. Connascence of Execution There's a great classification of design \"smells\" at connascence.io .[^connascence-smells] Here, I hope to bring it to the community's attention by combining it with my own experience through the prism of one specific code smell and how to battle it. I'll argue that battling it is not just a question of personal preference, but offers a benefit-to-effort ratio too great to ignore. The code smell in",
+      "date": "2026-08-25",
+      "topics": [
+        "smells",
+        "code-quality"
+      ],
+      "description_html": "<blockquote> <p>In memory of <a href=\"https://connascence.io/pages/about.html\">Jim Weirich</a>. I didn't know you, but your code smells great.</p> </blockquote> <h2>Connascence of Execution</h2> <p>There's a great classification of design \"smells\" at <a href=\"https://connascence.io\">connascence.io</a>.[^connascence-smells]</p> <p>Here, I hope to bring it to the community's attention by combining it with my own experience through the prism of one specific code smell and how to battle it.</p> <p>I'll argue that battling it is not just a question of personal preference, but offers a benefit-to-effort ratio too great to ignore.</p> <p>The code smell in q…</p>"
+    },
+    {
+      "link": "https://www.dearlordylord.com/blog/model-based-testing-dnd",
+      "title": "Model-Based Testing for Dungeons & Dragons",
+      "description": "Last time , I modeled a single D&D character. One creature, standing alone in the void, tracking hit points, conditions, and spell slots. The Quint spec (a formal modeling language) for that was around 6,000 lines. Now I added combat. Not just \"a Fighter hits a Goblin with a sword\" kind of combat, but the hard part: Counterspell chains, Shield interrupting mid-attack, readied spells holding concentration, Legendary Resistance flipping saves. Thus, I did the hard part first. Without it, you can't",
+      "date": "2026-04-07",
+      "topics": [
+        "game-combat",
+        "testing"
+      ],
+      "description_html": "<p><a href=\"https://www.dearlordylord.com/blog/dnd-quint\">Last time</a>, I modeled a single D&amp;D character. One creature, standing alone in the void, tracking hit points, conditions, and spell slots. The <a href=\"https://github.com/informalsystems/quint\">Quint</a> spec (a formal modeling language) for that was around 6,000 lines.</p> <p>Now I added combat. Not just \"a Fighter hits a Goblin with a sword\" kind of combat, but the hard part: Counterspell chains, Shield interrupting mid-attack, readied spells holding concentration, Legendary Resistance flipping saves.</p> <p>Thus, I did the hard part first. Without it, you can't…</p>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://dayio.dev/posts/index.xml",
+  "posts": [
+    {
+      "link": "https://dayio.dev/posts/ebpf-docker-monitor/",
+      "title": "eBPF Docker Monitor with Go",
+      "description": "The idea It could be cool to make something that lets us monitor network traffic and/or file access for each Docker container on our machine. This will allow us to mix containers, network, and filesystem events. This way we will make an eBPF application with small eBPF programs that will work together to feed our monitor client. The Architecture Before writing a single line of C or Go, we need to define how our pieces will talk to each other.",
+      "date": "2026-12-08",
+      "topics": [
+        "docker",
+        "containers",
+        "ebpf"
+      ],
+      "description_html": "<h2>The idea</h2> <p>It could be cool to make something that lets us monitor network traffic and/or file access for each Docker container on our machine. This will allow us to mix containers, network, and filesystem events.</p> <p>This way we will make an eBPF application with small eBPF programs that will work together to feed our monitor client.</p> <h2>The Architecture</h2> <p>Before writing a single line of C or Go, we need to define how our pieces will talk to each other.</p>"
+    },
+    {
+      "link": "https://dayio.dev/posts/introduction-to-ebpf-with-go/",
+      "title": "Introduction to eBPF with Go",
+      "description": "Introduction The Linux kernel is awesome! It’s extensive, light, modular, and compatible with almost all CPU architectures. Used by millions of computers, servers, or embedded devices like smartphones, SoCs, and even some SFP ONU/ONT GPON modules have a Linux kernel running inside. Most of its security is provided by the separation of User Space and Kernel Space , preventing unsafe programs from accessing hardware or other processes. Since most of the programs you use run in User Space , if you",
+      "date": "2026-12-01",
+      "topics": [
+        "ebpf",
+        "linux-kernel",
+        "operating-systems"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>The Linux kernel is awesome! It’s extensive, light, modular, and compatible with almost all CPU architectures. Used by millions of computers, servers, or embedded devices like smartphones, SoCs, and even some SFP ONU/ONT GPON modules have a Linux kernel running inside.</p> <p>Most of its security is provided by the separation of <strong>User Space</strong> and <strong>Kernel Space</strong>, preventing unsafe programs from accessing hardware or other processes. Since most of the programs you use run in <strong>User Space</strong>, if you wa…</p>"
+    },
+    {
+      "link": "https://dayio.dev/posts/decoding-gps-signals-with-go-part-4/",
+      "title": "Decoding GPS signal with GO (part 4)",
+      "description": "Previously, we made some improvements in order to speed up the acquisition using Fast Fourier Transforms and find the preamble in a subframe. Refactor A lot of water has flowed under the bridge since the last article. So, before starting to code again, I’ve moved all the signal / DSP-related code into a proper namespace, “signal” ( c688438b0cd73ddee748ce7101b4491ed789878a ). I’ve also switched the direct console output to an event bus with subscribers; it’s more useful and non-blocking for the D",
+      "date": "2026-11-24",
+      "topics": [
+        "gps"
+      ],
+      "description_html": "<p>Previously, we made some improvements in order to speed up the acquisition using Fast Fourier Transforms and find the preamble in a subframe.</p> <h2>Refactor</h2> <p>A lot of water has flowed under the bridge since the last article. So, before starting to code again, I’ve moved all the signal / DSP-related code into a proper namespace, “signal” (<code>c688438b0cd73ddee748ce7101b4491ed789878a</code>). I’ve also switched the direct console output to an event bus with subscribers; it’s more useful and non-blocking for the DSP…</p>"
+    }
+  ]
+}

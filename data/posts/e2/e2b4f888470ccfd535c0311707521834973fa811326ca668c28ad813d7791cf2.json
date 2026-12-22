@@ -1,0 +1,35 @@
+{
+  "url": "https://heypinchy.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://heypinchy.com/blog/day-307-pinchy-0-12/",
+      "title": "Day 307: Pinchy 0.12",
+      "description": "On Day 100 I wrote that I would rather ship MCP a month late and bounded than a month early and open. It took nearly seven. Pinchy 0.12 lets agents use the tools of an MCP server such as GitHub, Linear or Atlassian, and connecting one grants nothing: an admin ticks each tool for each agent, every call lands in the audit trail, and the token stays encrypted in Pinchy instead of reaching the agent. The whole feature is off until you turn it on. Also in: an optional second model for requests your p",
+      "date": "2026-12-21",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "On Day 100 I wrote that I would rather ship MCP a month late and bounded than a month early and open. It took nearly seven. Pinchy 0.12 lets agents use the tools of an MCP server such as GitHub, Linear or Atlassian, and connecting one grants nothing: an admin ticks each tool for each agent, every call lands in the audit trail, and the token stays encrypted in Pinchy instead of reaching the agent. The whole feature is off until you turn it on. Also in: an optional second model for requests your p…"
+    },
+    {
+      "link": "https://heypinchy.com/blog/day-167-pinchy-0-9-1/",
+      "title": "Day 167: Pinchy 0.9.1",
+      "description": "Four days after 0.9.0, a bugfix release that exists because of one finding: on an instance that had locked its domain — the hardening we tell people to do — Pinchy's own plugins were being turned away by Pinchy's own security check. The knowledge base returned nothing on every question, Telegram conversations were never written to Pinchy's store, and an integration with expired credentials could not report it. None of it left a trace, because the rejected requests came from inside the container",
+      "date": "2026-08-03",
+      "topics": [
+        "telegram"
+      ],
+      "description_html": "Four days after 0.9.0, a bugfix release that exists because of one finding: on an instance that had locked its domain — the hardening we tell people to do — Pinchy's own plugins were being turned away by Pinchy's own security check. The knowledge base returned nothing on every question, Telegram conversations were never written to Pinchy's store, and an integration with expired credentials could not report it. None of it left a trace, because the rejected requests came from inside the container…"
+    },
+    {
+      "link": "https://heypinchy.com/blog/day-166-clicking-through-is-not-testing/",
+      "title": "Day 166: Clicking Through Is Not Testing",
+      "description": "Our release checklist used to say the candidate had been clicked through on staging. Clicking through confirms the app boots. So instead I stood up a real knowledge-base agent on the real staging instance: a separate Ollama, an embedding model, a folder of documents, an index run, and then actual questions. Three findings, and none of them could have come from a test suite. The setup guide described a configuration the app refuses. A knowledge-base agent's own operating instructions were pulling",
+      "date": "2026-08-02",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "Our release checklist used to say the candidate had been clicked through on staging. Clicking through confirms the app boots. So instead I stood up a real knowledge-base agent on the real staging instance: a separate Ollama, an embedding model, a folder of documents, an index run, and then actual questions. Three findings, and none of them could have come from a test suite. The setup guide described a configuration the app refuses. A knowledge-base agent's own operating instructions were pulling…"
+    }
+  ]
+}

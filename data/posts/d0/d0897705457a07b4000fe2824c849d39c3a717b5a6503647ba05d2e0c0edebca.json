@@ -1,0 +1,37 @@
+{
+  "url": "https://kaimac.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://kaimac.org/w/blog/update",
+      "title": "blog/Update and some links",
+      "description": "Just a wee update on a few things. I've been playing around with NetBSD recently and that led me to getting it running on the BeagleBoard I found at the EMF swap shop this year. That board is now the latest bit of e-waste that this site is being hosted on. The ESP32 badge served me well, but it's time for a slight upgrade. I'm still very much interested in ideas around permacomputing and simple, low-power, maintenance-free systems. NetBSD has a lot fewer moving parts than most Linux distros so s",
+      "date": "2026-11-20",
+      "topics": [
+        "bsd",
+        "hardware-hacking"
+      ],
+      "description_html": " <p>Just a wee update on a few things. I've been playing around with NetBSD recently and that led me to getting it running on the BeagleBoard I found at the EMF swap shop this year. That board is now the latest bit of e-waste that this site is being hosted on. The ESP32 badge served me well, but it's time for a slight upgrade. I'm still very much interested in ideas around permacomputing and simple, low-power, maintenance-free systems. NetBSD has a lot fewer moving parts than most Linux distros so s…</p>"
+    },
+    {
+      "link": "https://kaimac.org/w/site/reader",
+      "title": "site/A tiny feed reader",
+      "description": "I've got a very minimal RSS/Atom feed reader running on the badge . It's about 150 lines of micropython, excluding this tiny XML tokeniser called xmltok . It's not even a parser, but feeds are simple enough that it works fine. The feed list is just a text file on the server with one URL per line, that I can already edit in the browser. I was inspired by the minimalism of vore.website which I was previously using. I like the idea of just having one combined chronological feed, with no read/unread",
+      "date": "2026-10-08",
+      "topics": [
+        "rss"
+      ],
+      "description_html": " <p>I've got a very minimal RSS/Atom feed reader running on <a href=\"https://kaimac.org/w/site/about\">the badge</a>. It's about 150 lines of micropython, excluding this tiny XML tokeniser called <a href=\"https://github.com/pfalcon/pycopy-lib/blob/master/xmltok/xmltok.py\">xmltok</a>. It's not even a parser, but feeds are simple enough that it works fine. The feed list is just a <a href=\"https://kaimac.org/feeds.txt\">text file</a> on the server with one URL per line, that I can already edit in the browser. I was inspired by the minimalism of <a href=\"https://vore.website\">vore.website</a> which I was previously using. I like the idea of just having one combined chronological feed, with no read/unread m…</p>"
+    },
+    {
+      "link": "https://kaimac.org/w/weaver",
+      "title": "The Weaver web browser",
+      "description": "I think the world needs more web browsers, so I'm making one. It's an experiment - I want to see if you can take a really simple approach to rendering pages. To set your expectations, this is a browser for the \"document-based\" web - no javascript, and so no web apps. Latest screenshot from codeberg The idea We all know the web is in a bit of a state right now. As it has morphed into a web app delivery platform, its complexity has ballooned . Pages have become bloated . If you want to make a new",
+      "date": "2026-05-25",
+      "topics": [
+        "browsers",
+        "web-apps"
+      ],
+      "description_html": " <p>I think the world needs more web browsers, so I'm making one. It's an experiment - I want to see if you can take a really simple approach to rendering pages. To set your expectations, this is a browser for the \"document-based\" web - no javascript, and so no web apps. </p><p></p> <img src=\"https://codeberg.org/kaimac/weaver/media/branch/main/doc/screenshot.png\">Latest screenshot from codeberg <h2>The idea</h2> <p>We all know the web is in a bit of a state right now. As it has morphed into a web app delivery platform, its complexity has <a href=\"https://drewdevault.com/blog/Reckless-limitless-scope/\">ballooned</a>. Pages have become <a href=\"https://danluu.com/slow-device/\">bloated</a>. If you want to make a new br…</p>"
+    }
+  ]
+}

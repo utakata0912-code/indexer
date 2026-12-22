@@ -1,0 +1,36 @@
+{
+  "url": "https://joshlf.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://joshlf.com/posts/netstack-fm-ep-10/",
+      "title": "Netstack.FM Interview",
+      "description": "This is an edited transcript of my October 21, 2025 interview on episode 10 of the Netstack.FM podcast, \"Zerocopy with Joshua Liebow-Feeser\", hosted by Glen De Cauwsemaecker and produced by Plabayo BV. Published here with permission. The transcript has been lightly edited for clarity. In this conversation, Glen and I discuss the origins and design of Netstack3 and zerocopy, along with zero-copy parsing, formal verification, and safe transmutation. We also discuss the broader philosophy behind my",
+      "date": "2026-08-17",
+      "topics": [
+        "network-protocols"
+      ],
+      "description_html": "<p><em>This is an edited transcript of my <a href=\"https://netstack.fm/episodes/zerocopy-with-joshua-liebow-feeser\">October 21, 2025 interview</a> on episode 10 of the Netstack.FM podcast, \"Zerocopy with Joshua Liebow-Feeser\", hosted by Glen De Cauwsemaecker and produced by Plabayo BV. Published here with permission. The transcript has been lightly edited for clarity.</em></p> <p><em>In this conversation, Glen and I discuss the origins and design of Netstack3 and zerocopy, along with zero-copy parsing, formal verification, and safe transmutation. We also discuss the broader philosophy behind my…</em></p>"
+    },
+    {
+      "link": "https://joshlf.com/posts/safety-unsafe-world/",
+      "title": "Safety in an `unsafe { world }`",
+      "description": "This post is a nearly verbatim adaptation of my RustConf 2024 talk. I've kept everything in the present tense as it was in September 2024. Towards the end, I've also included a bit of content that I had planned on presenting but had to skip during the presentation for time. Watch the talk · See the slides · See the full references Netstack3 So what is this talk about? Well, I'm going to bury the lede a bit. First, let's talk about Netstack3. Netstack3 is Fuchsia's next-generation, pure-Rust netw",
+      "date": "2026-07-27",
+      "topics": [
+        "safety"
+      ],
+      "description_html": "<p><em>This post is a nearly verbatim adaptation of my RustConf 2024 talk. I've kept everything in the present tense as it was in September 2024. Towards the end, I've also included a bit of content that I had planned on presenting but had to skip during the presentation for time.</em></p> <p><a href=\"https://www.youtube.com/watch?v=qd3x5MCUrhw\">Watch the talk</a> · <a href=\"https://joshlf.com/files/talks/Safety%20in%20an%20Unsafe%20World.pdf\">See the slides</a> · <a href=\"https://gist.github.com/joshlf/65ccb20e034445a0fc6595f3a270653d\">See the full references</a></p> <h2>Netstack3</h2> <p>So what is this talk about? Well, I'm going to bury the lede a bit.</p> <p>First, let's talk about Netstack3. Netstack3 is Fuchsia's next-generation, pure-Rust netw…</p>"
+    },
+    {
+      "link": "https://joshlf.com/posts/spear-phishing/",
+      "title": "I May Have Been Targeted by a Spear Phishing Attack",
+      "description": "Matthew Mastracci recently published a writeup of an apparent targeted supply-chain attack against Rust maintainers. This was posted to r/rust . I was one of the maintainers who received similar outreach. In my case, I assume the target was my maintainer access to zerocopy . According to Matthew , the payload he received was a remote access trojan (RAT): The drop is a full remote-access trojan that seems to have been put together by someone who knows what they are doing. It sets up an RSA key lo",
+      "date": "2026-06-26",
+      "topics": [
+        "phishing",
+        "supply-chain-security"
+      ],
+      "description_html": "<p>Matthew Mastracci <a href=\"https://grack.com/blog/2026/06/25/dissecting-a-failed-nation-state-attack/\">recently published</a> a writeup of an apparent targeted supply-chain attack against Rust maintainers. This was <a href=\"https://www.reddit.com/r/rust/comments/1ug9pzn/anatomy_of_a_failed_nationstate_attack/\">posted</a> to <a href=\"https://www.reddit.com/r/rust/\">r/rust</a>.</p> <p>I was one of the maintainers who received similar outreach. In my case, I assume the target was my maintainer access to <a href=\"https://crates.io/crates/zerocopy\">zerocopy</a>. <a href=\"https://grack.com/blog/2026/06/25/dissecting-a-failed-nation-state-attack/#what-it-drops\">According to Matthew</a>, the payload he received was a remote access trojan (RAT):</p> <blockquote> <p>The drop is a full remote-access trojan that seems to have been put together by someone who knows what they are doing. It sets up an RSA key local…</p></blockquote>"
+    }
+  ]
+}

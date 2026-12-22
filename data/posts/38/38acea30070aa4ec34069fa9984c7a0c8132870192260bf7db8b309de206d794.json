@@ -1,0 +1,34 @@
+{
+  "url": "https://mitjafelicijan.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://mitjafelicijan.com/tiny-server-dotfiles.html",
+      "title": "Minimal set of dotfiles for remote servers",
+      "description": "~/.tmux.conf set -g default-terminal \"screen-256color\" set-window-option -g automatic-rename on set-window-option -g mode-keys vi set-option -g set-titles on set-option -sg escape-time 10 set-option -g mouse off set -g history-limit 50000 set -g focus-events on set -g base-index 1 set-window-option -g pane-base-index 1 set -g renumber-windows on ~/.vimrc set nocompatible encoding=utf8 spelllang=en_us laststatus=2 tabstop=4 shiftwidth=4 set number autoindent cursorline ignorecase hlsearch incsear",
+      "date": "2026-10-03",
+      "topics": [
+        "tmux"
+      ],
+      "description_html": "<p><code>~/.tmux.conf</code></p> <pre><code>set -g default-terminal \"screen-256color\"\nset-window-option -g automatic-rename on\nset-window-option -g mode-keys vi\nset-option -g set-titles on\nset-option -sg escape-time 10\nset-option -g mouse off\n\nset -g history-limit 50000\nset -g focus-events on\n\nset -g base-index 1\nset-window-option -g pane-base-index 1\nset -g renumber-windows on\n</code></pre><p><code>~/.vimrc</code></p> <pre><code>set nocompatible encoding=utf8 spelllang=en_us laststatus=2 tabstop=4 shiftwidth=4\nset number autoindent cursorline ignorecase hlsearch incsear…</code></pre>"
+    },
+    {
+      "link": "https://mitjafelicijan.com/show-uptime-per-boot-session-on-linux-systems.html",
+      "title": "Show uptime per boot session on Linux systems",
+      "description": "Parses last reboot output to show how long each boot session lasted, sorted longest-first. The -F (full date) and -w (wide) flags give complete timestamps. last reboot -F -w | awk ' /^reboot/ { start = $5\" \"$6\" \"$7\" \"$8\" \"$9 cmd = \"date -d \\\"\" start \"\\\" +%s\" cmd | getline ts close(cmd) if (prev_ts != \"\") { diff = prev_ts - ts days = int(diff / 86400) hours = int((diff % 86400) / 3600) mins = int((diff % 3600) / 60) printf \"%4dd %02dh %02dm booted: %s\\n\", days, hours, mins, start } prev_ts = ts }",
+      "date": "2026-06-08",
+      "topics": [],
+      "description_html": "<p>Parses <code>last reboot</code> output to show how long each boot session lasted, sorted longest-first. The <code>-F</code> (full date) and <code>-w</code> (wide) flags give complete timestamps.</p> <pre><code>last reboot -F -w | awk '\n/^reboot/ {\n    start = $5\" \"$6\" \"$7\" \"$8\" \"$9\n    cmd = \"date -d \\\"\" start \"\\\" +%s\"\n    cmd | getline ts\n    close(cmd)\n\n    if (prev_ts != \"\") {\n        diff = prev_ts - ts\n        days = int(diff / 86400)\n        hours = int((diff % 86400) / 3600)\n        mins = int((diff % 3600) / 60)\n\n        printf \"%4dd %02dh %02dm  booted: %s\\n\", days, hours, mins, start\n    }\n\n    prev_ts = ts\n}…</code></pre>"
+    },
+    {
+      "link": "https://mitjafelicijan.com/nvidia-driver-works-but-the-monitor-stays-black-with-no-signal.html",
+      "title": "Nvidia driver works but the monitor stays black with No Signal error",
+      "description": "Void Linux upgrade caused monitor to show \"No Signal\". Bare in mind that if you manually added the fix, the upgrade can revert your change. TL;DR After a Void Linux upgrade, the monitor showed \"No Signal\" even though the NVIDIA driver loaded correctly and nvidia-smi detected the GPU. The issue was that NVIDIA DRM modesetting was not enabled, causing DRM display connectors (DisplayPort/HDMI) to not be exposed under /sys/class/drm/ . Add the following kernel parameter to Grub config file /etc/defa",
+      "date": "2026-06-04",
+      "topics": [
+        "nvidia",
+        "displays"
+      ],
+      "description_html": "<p>Void Linux upgrade caused monitor to show \"No Signal\".</p> <p><strong>Bare in mind that if you manually added the fix, the upgrade can revert your change.</strong></p> <blockquote> <p><strong>TL;DR</strong></p> <p>After a Void Linux upgrade, the monitor showed <strong>\"No Signal\"</strong> even though the NVIDIA driver loaded correctly and <code>nvidia-smi</code> detected the GPU. The issue was that NVIDIA DRM modesetting was not enabled, causing DRM display connectors (DisplayPort/HDMI) to not be exposed under <code>/sys/class/drm/</code>.</p> <p>Add the following kernel parameter to Grub config file <code>/etc/defau…</code></p></blockquote>"
+    }
+  ]
+}

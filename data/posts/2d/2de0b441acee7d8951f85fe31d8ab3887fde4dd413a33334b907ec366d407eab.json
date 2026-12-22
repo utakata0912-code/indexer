@@ -1,0 +1,36 @@
+{
+  "url": "https://www.janbrennenstuhl.eu/index.xml",
+  "posts": [
+    {
+      "link": "https://www.janbrennenstuhl.eu/projects/speckit-review/",
+      "title": "speckit-review",
+      "description": "speckit-review is an omp plugin that checks the spec.md , plan.md and tasks.md of a Spec Kit feature against the code they will change. speckit-analyze already checks that the three files agree with each other. speckit-review looks for the places where they disagree with the repository, such as an example payload with a field the API doesn’t have, or a change to a global setting that breaks a feature the spec never mentions. The agent skill runs 2 verifiers from different model families. They ch",
+      "date": "2026-12-07",
+      "topics": [
+        "spec-driven-development",
+        "ai-agents"
+      ],
+      "description_html": "<p>speckit-review is an omp plugin that checks the <code>spec.md</code>, <code>plan.md</code> and <code>tasks.md</code> of a Spec Kit feature against the code they will change. <code>speckit-analyze</code> already checks that the three files agree with each other. speckit-review looks for the places where they disagree with the repository, such as an example payload with a field the API doesn’t have, or a change to a global setting that breaks a feature the spec never mentions.</p> <p>The agent skill runs 2 verifiers from different model families. They che…</p>"
+    },
+    {
+      "link": "https://www.janbrennenstuhl.eu/projects/branch-review/",
+      "title": "branch-review",
+      "description": "branch-review is an omp plugin that reviews a branch before a human opens the pull request. It runs 8 reviewers in parallel: correctness, data flow, architecture, spec, security, tests, simplicity, and a second opinion from a different model family that sees only the diff. A separate verifier then tries to refute every candidate against the code. Only the findings that survive reach the report, each with a path:line , the evidence and the smallest fix. In a Spec Kit project, the spec, plan, cont",
+      "date": "2026-12-07",
+      "topics": [
+        "reviewing"
+      ],
+      "description_html": "<p>branch-review is an omp plugin that reviews a branch before a human opens the pull request. It runs 8 reviewers in parallel: correctness, data flow, architecture, spec, security, tests, simplicity, and a second opinion from a different model family that sees only the diff. A separate verifier then tries to refute every candidate against the code. Only the findings that survive reach the report, each with a <code>path:line</code>, the evidence and the smallest fix.</p> <p>In a Spec Kit project, the spec, plan, contr…</p>"
+    },
+    {
+      "link": "https://www.janbrennenstuhl.eu/harness-specific-skills/",
+      "title": "Oh-My-Pi (OMP): Harness-Specific Skills Over Portability",
+      "description": "Reviewing is the hard part of building software with coding agents, and today I regularly have more agents reviewing in parallel than writing code . For the Agentic Identity Broker (AIB) that I co-maintain, we use GitHub’s Spec Kit , so an agent drafts a specification, a technical plan and a task list for each feature before it writes any code. I wanted reviews that use these artifacts: one that checks a feature’s spec, plan and tasks against the code they will change, and one that judges the fi",
+      "date": "2026-12-04",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Reviewing is the hard part of building software with coding agents, and today I regularly have <a href=\"https://www.janbrennenstuhl.eu/agentic-identity-broker/#review-takes-more-agents-than-writing\">more agents reviewing in parallel than writing code</a>. For the <a href=\"https://www.janbrennenstuhl.eu/projects/agentic-identity-broker/\">Agentic Identity Broker</a> (AIB) that I co-maintain, we use GitHub’s <a href=\"https://github.com/github/spec-kit\">Spec Kit</a>, so an agent drafts a specification, a technical plan and a task list for each feature before it writes any code. I wanted reviews that use these artifacts: one that checks a feature’s spec, plan and tasks against the code they will change, and one that judges the fini…</p>"
+    }
+  ]
+}

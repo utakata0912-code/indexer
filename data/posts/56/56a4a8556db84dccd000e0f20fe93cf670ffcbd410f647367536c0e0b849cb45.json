@@ -1,0 +1,38 @@
+{
+  "url": "https://www.andreagrandi.it/index.xml",
+  "posts": [
+    {
+      "link": "https://www.andreagrandi.it/posts/how-i-shrank-book-corners-map-payload/",
+      "title": "How I shrank the Book Corners map payload from 13.85 MB to 7 KB",
+      "description": "Book Corners has grown quite a lot since I introduced it earlier this year. Today it has 37,238 approved public bookcases , and the map is the page people use the most. A few days ago I looked at how much data the map endpoint was sending and I didn’t like what I found. The problem The map page loads its markers from a GeoJSON endpoint: /map/libraries.geojson . The page always sends the current zoom level and the visible area (the “bounds”), and at low zoom levels the server already groups libra",
+      "date": "2026-10-10",
+      "topics": [
+        "maps"
+      ],
+      "description_html": "<img src=\"https://www.andreagrandi.it/posts/how-i-shrank-book-corners-map-payload/cover.png\" alt=\"Featured image of post How I shrank the Book Corners map payload from 13.85 MB to 7 KB\"><p><a href=\"https://www.bookcorners.org/\">Book Corners</a> has grown quite a lot since I <a href=\"https://www.andreagrandi.it/posts/book-corners-discover-little-free-libraries/\">introduced it</a> earlier this year. Today it has <strong>37,238 approved public bookcases</strong>, and the map is the page people use the most. A few days ago I looked at how much data the map endpoint was sending and I didn’t like what I found.</p> <h2>The problem </h2><p>The map page loads its markers from a GeoJSON endpoint: <code>/map/libraries.geojson</code>. The page always sends the current zoom level and the visible area (the “bounds”), and at low zoom levels the server already groups librari…</p>"
+    },
+    {
+      "link": "https://www.andreagrandi.it/posts/claude-code-subagents-to-save-usage/",
+      "title": "How I use Claude Code subagents to make my Claude Pro limits last longer",
+      "description": "Why I pay for Claude Pro, the 20€/month plan, and I use Claude Code almost every day on my side projects, mostly Draft Omen and Book Corners . Pro is a flat fee, so I never pay more than 20€ a month. What I can run out of is usage. Pro gives you a limited amount of usage every 5 hours and every week, and when I hit the limit I have to wait for it to reset before I can keep working. Until last week every session ran on Opus 5.5 from start to finish. Opus read the files, wrote the code, ran the te",
+      "date": "2026-10-07",
+      "topics": [
+        "llms",
+        "claude-code",
+        "claude"
+      ],
+      "description_html": "<img src=\"https://www.andreagrandi.it/posts/claude-code-subagents-to-save-usage/banner.png\" alt=\"Featured image of post How I use Claude Code subagents to make my Claude Pro limits last longer\"><h2>Why </h2><p>I pay for Claude Pro, the 20€/month plan, and I use Claude Code almost every day on my side projects, mostly <a href=\"https://github.com/andreagrandi/draftomen\">Draft Omen</a> and <a href=\"https://github.com/andreagrandi/book-corners\">Book Corners</a>. Pro is a flat fee, so I never pay more than 20€ a month. What I can run out of is usage. Pro gives you a limited amount of usage every 5 hours and every week, and when I hit the limit I have to wait for it to reset before I can keep working.</p> <p>Until last week every session ran on Opus 5.5 from start to finish. Opus read the files, wrote the code, ran the tes…</p>"
+    },
+    {
+      "link": "https://www.andreagrandi.it/posts/introducing-draft-omen-mtg-arena-draft-assistant/",
+      "title": "Introducing Draft Omen, a draft assistant for MTG Arena",
+      "description": "What is Draft Omen I like drafting on MTG Arena, but I am not great at remembering which commons are actually good in a new set. So I built Draft Omen , a desktop app that sits next to Arena while you draft and tells you which cards in the pack are worth taking. It reads Arena’s local Player.log , works out which pack and pick you are on, and ranks the cards in front of you. When the draft is over, it suggests a 40-card deck from your pool. You can still take whatever card you want. The app only",
+      "date": "2026-10-03",
+      "topics": [
+        "card-games",
+        "drafts"
+      ],
+      "description_html": "<img src=\"https://www.andreagrandi.it/posts/introducing-draft-omen-mtg-arena-draft-assistant/draftomen_banner.png\" alt=\"Featured image of post Introducing Draft Omen, a draft assistant for MTG Arena\"><h2>What is Draft Omen </h2><p>I like drafting on MTG Arena, but I am not great at remembering which commons are actually good in a new set. So I built <a href=\"https://www.draftomen.com/\">Draft Omen</a>, a desktop app that sits next to Arena while you draft and tells you which cards in the pack are worth taking.</p> <p>It reads Arena’s local <code>Player.log</code>, works out which pack and pick you are on, and ranks the cards in front of you. When the draft is over, it suggests a 40-card deck from your pool. You can still take whatever card you want. The app only s…</p>"
+    }
+  ]
+}

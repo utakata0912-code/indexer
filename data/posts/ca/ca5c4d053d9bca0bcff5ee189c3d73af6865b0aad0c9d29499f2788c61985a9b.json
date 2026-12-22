@@ -1,0 +1,32 @@
+{
+  "url": "https://jumptuck.com/feed",
+  "posts": [
+    {
+      "link": null,
+      "title": "How to Fix Audio Pop with Pipewire on Linux",
+      "description": "This week I began using my laptop as a battlestation by connection external monitors, keyboard, mouse, microphone, and speakers. The only real headache was that every time I received a chat notification there was a loud popping sound from the speakers, then the audio playback, then another loud popping sound. A bit of searching turned up the root cause–power saving in the sound system–but finding the fix was a bit tricky. Obvious Solutions that Don’t Work There are a few obvious solutions that d",
+      "date": "2026-02-11",
+      "topics": [
+        "audio-problems"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Conditional Configuration for Hyprland",
+      "description": "I like to track all of my Linux dotfiles in a single repository so that it’s easy to restore state, even when completely reinstalling the operating system. Recently, I migrated from Linux Mint running i3 desktop to Linux Arch running Hyprland . There was a fair amount of customization work which went pretty well and now that I have stable installs on my laptop and desktop computers I want to add the new dotfiles to my revision control. This is where the gotcha happened. Hyprland has no mechanism",
+      "date": "2025-05-27",
+      "topics": [
+        "dotfiles"
+      ]
+    },
+    {
+      "link": null,
+      "title": "How to use Twister to cycle test Zephyr devices",
+      "description": "Twister is the test runner tool built into Zephyr RTOS. At Golioth we use it extensively for our Hardware-in-the-Loop testing. I also use it locally for device testing. However, it can be a pain to set up environment variables and remember the test syntax. A couple of weeks ago I wrote a small helper script to assist in cycle testing. It configures everything, calls Twister, and counts the successes. #!/bin/bash SCRIPT_DIR = $( cd -- \" $( dirname -- \" ${ BASH_SOURCE [0] } \" ) \" &> /dev/null && p",
+      "date": "2024-02-10",
+      "topics": [
+        "testing"
+      ]
+    }
+  ]
+}

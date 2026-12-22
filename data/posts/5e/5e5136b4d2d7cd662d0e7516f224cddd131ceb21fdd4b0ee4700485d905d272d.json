@@ -1,0 +1,37 @@
+{
+  "url": "https://nyaa.place/blog.xml",
+  "posts": [
+    {
+      "link": "https://nyaa.place/blog/libadwaita-1-10",
+      "title": "Libadwaita 1.10",
+      "description": "Not a lot of things have landed this cycle, but there's still a bit to list, so let's do that. Android support As part of his effort to port GTK to Android, Florian also ported libadwaita demo. The builds are available from CI and the GTK 4 Android page . He also implemented a settings backend, meaning that libadwaita apps now support system dark mode and accent color on Android (not high contrast or document/monospace fonts though). Ministream AdwAboutDialog can be populated from an AppStream m",
+      "date": "2026-09-17",
+      "topics": [
+        "android",
+        "dark-mode"
+      ],
+      "description_html": " <img src=\"https://nyaa.place/blog/libadwaita-1-10/header.png\" alt=\"Screenshot of libadwaita demo, GTK Inspector and Crosswords\"> <p>Not a lot of things have landed this cycle, but there's still a bit to list, so let's do that.</p> <h1>Android support</h1> <p>As part of his effort to port GTK to Android, <a href=\"https://gitlab.gnome.org/sp1rit/\"><strong>Florian</strong></a> also ported libadwaita demo. The builds are available from CI and <a href=\"https://gtk4android.geopjr.dev/\">the GTK 4 Android page</a>.</p> <img src=\"https://nyaa.place/blog/libadwaita-1-10/android.png\" alt=\"Screenshot of libadwaita demo running on Android\"> <p>He also implemented a settings backend, meaning that libadwaita apps now support system dark mode and accent color on Android (not high contrast or document/monospace fonts though).</p> <h2>Ministream</h2> <p><code>AdwAboutDialog</code> can be populated from an AppStream me…</p>"
+    },
+    {
+      "link": "https://nyaa.place/blog/libadwaita-1-9",
+      "title": "Libadwaita 1.9",
+      "description": "Another slow cycle, same as last time. Still, a few new things to showcase. Sidebars The most visible addition is the new sidebar widget. This is a bit confusing, because we already had widgets for creating windows with sidebars - AdwNavigationSplitView and AdwOverlaySplitView , but nothing to actually put into the sidebar pane. The usual recommendation is to build your own sidebar using GtkListBox or GtkListView , combined with the .navigation-sidebar style class. This isn't too difficult, but",
+      "date": "2026-03-13",
+      "topics": [
+        "ui-components"
+      ],
+      "description_html": " <img src=\"https://nyaa.place/blog/libadwaita-1-9/header.png\" alt=\"Screenshot of Characters, libadwaita demo and Highscore, demoing AdwSidebar in each\"> <p>Another slow cycle, same as last time. Still, a few new things to showcase.</p> <h1>Sidebars</h1> <img src=\"https://nyaa.place/blog/libadwaita-1-9/sidebars.png\" alt=\"Screenshot of the new sidebar in libadwaita demo and Characters\"> <p>The most visible addition is the new sidebar widget. This is a bit confusing, because we already had widgets for creating windows with sidebars - <a href=\"https://gnome.pages.gitlab.gnome.org/libadwaita/doc/main/class.NavigationSplitView.html\"><code>AdwNavigationSplitView</code></a> and <a href=\"https://gnome.pages.gitlab.gnome.org/libadwaita/doc/main/class.OverlaySplitView.html\"><code>AdwOverlaySplitView</code></a>, but nothing to actually put into the sidebar pane. The usual recommendation is to build your own sidebar using <a href=\"https://docs.gtk.org/gtk4/class.ListBox.html\"><code>GtkListBox</code></a> or <a href=\"https://docs.gtk.org/gtk4/class.ListView.html\"><code>GtkListView</code></a>, combined with the <a href=\"https://gnome.pages.gitlab.gnome.org/libadwaita/doc/main/style-classes.html#sidebars\"><code>.navigation-sidebar</code></a> style class.</p> <p>This isn't too difficult, but th…</p>"
+    },
+    {
+      "link": "https://nyaa.place/blog/libadwaita-1-8",
+      "title": "Libadwaita 1.8",
+      "description": "Another six months have passed, and with that comes another libadwaita release to go with GNOME 49. This cycle doesn't have a lot of changes due to numerous IRL circumstances I've been dealing with, but let's look at them anyway. Shortcuts dialog Last cycle GTK deprecated GtkShortcutsWindow and all of the related classes. Unfortunately, this left it with no replacement, despite being widely used. So, now there is a replacement: AdwShortcutsDialog . Same as shortcuts window, it has very minimal A",
+      "date": "2025-09-12",
+      "topics": [
+        "keyboard-shortcuts",
+        "gui"
+      ],
+      "description_html": " <img src=\"https://nyaa.place/blog/libadwaita-1-8/header.png\" alt=\"Screenshot of Fractal with the new .document style class, and Elastic and Papers with the new shortcuts dialogs\"> <p>Another six months have passed, and with that comes another libadwaita release to go with GNOME 49.</p> <p>This cycle doesn't have a lot of changes due to numerous IRL circumstances I've been dealing with, but let's look at them anyway.</p> <h1>Shortcuts dialog</h1> <img src=\"https://nyaa.place/blog/libadwaita-1-8/shortcuts.png\" alt=\"Screenshot of the shortcuts dialog in libadwaita demo\"> <p>Last cycle GTK deprecated <code>GtkShortcutsWindow</code> and all of the related classes. Unfortunately, this left it with no replacement, despite being widely used. So, now there is a replacement: <a href=\"https://gnome.pages.gitlab.gnome.org/libadwaita/doc/main/class.ShortcutsDialog.html\"><code>AdwShortcutsDialog</code></a>. Same as shortcuts window, it has very minimal AP…</p>"
+    }
+  ]
+}

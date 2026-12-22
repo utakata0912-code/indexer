@@ -1,0 +1,34 @@
+{
+  "url": "https://jpountz.github.io/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "An ode to self-optimizing query plans",
+      "description": "Common wisdom is that databases should make decisions at the query planning stage and then hand over the plan to a dumb executor. This has several nice properties. Separation of concerns helps each tool focus on one thing and do it right: computing the cheapest possible plan in the planner, and squeezing the best efficiency out of the hardware in the executor. It’s easy to introspect how the database evaluates a query by simply looking at the produced plan. It’s easier to decompose complex queri",
+      "date": "2026-06-04",
+      "topics": [
+        "queries",
+        "databases"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Why databases store their data differently",
+      "description": "I was recently chatting with a friend about database architecture, and why, for instance, OLTP databases and search engines are implemented very differently. This friend is familiar with computer science concepts, but not with database internals, so I tried to make the explanation as simple as I could. This post is an expanded version of the discussion we had. I focused on the storage layer, which is arguably the most distinctive implementation detail of a database, and shared my mental model of",
+      "date": "2026-04-19",
+      "topics": [
+        "databases"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Vectorized evaluation of disjunctive queries",
+      "description": "In a previous blog post , I explained how Lucene significantly improved query evaluation efficiency by migrating to a vectorized execution model, and described the algorithm that Lucene uses to evaluate conjunctive queries. In this blog post, I’ll describe the algorithm that Lucene uses to evaluate disjunctive queries, which is a bit more sophisticated. Block-max WAND (and its many variants) is the dominant query processing algorithm nowadays. If the metric you’re optimizing for is the number of",
+      "date": "2025-10-11",
+      "topics": [
+        "queries",
+        "database-performance"
+      ]
+    }
+  ]
+}

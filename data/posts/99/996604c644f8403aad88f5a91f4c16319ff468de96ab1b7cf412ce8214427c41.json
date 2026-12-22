@@ -1,0 +1,37 @@
+{
+  "url": "https://www.privateoctopus.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.privateoctopus.com/2026/01/30/cpu_bound.html",
+      "title": "Performance of C4 when CPU bound",
+      "description": "Back in November 2025, when doing tests of C4 on a loopback address, I observed that C4 achieved lower data rates than Cubic or even BBR. Since “performance under loopback” was not a high priority scenario, I filed that in the long pile of issues to deal with later. Then, in early January 2026, I read a preprint of a paper by Kathrin Elmenhorst and Nils Aschenbruck titled “2BRobust – Overcoming TCP BBR Performance Degradation in Virtual Machines under CPU Contention” (see: https://arxiv.org/abs/",
+      "date": "2026-01-30",
+      "topics": [
+        "cpus",
+        "performance"
+      ],
+      "description_html": "<p>Back in November 2025, when doing tests of C4 on a loopback address, I observed that C4 achieved lower data rates than Cubic or even BBR. Since “performance under loopback” was not a high priority scenario, I filed that in the long pile of issues to deal with later. Then, in early January 2026, I read a preprint of a paper by Kathrin Elmenhorst and Nils Aschenbruck titled “2BRobust – Overcoming TCP BBR Performance Degradation in Virtual Machines under CPU Contention” (see: https://arxiv.org/abs/…</p>"
+    },
+    {
+      "link": "https://www.privateoctopus.com/2025/11/11/wifi-jitter.html",
+      "title": "Understanding Wi-Fi jitter",
+      "description": "Our new congestion control algorithm, C4 , is designed to work well in difficult network conditions, and in particular on Wi-Fi networks exhibiting high delay jitter. We noticed the “Wi-Fi jitter” issue two years ago (see the weird case of Wi-Fi latency spikes ). We would see sudden jumps in measured RTT, from 1 or 2 milliseconds to 50 tor even 200ms. Since that, we have been looking for explanations of these observation. Our early hypotheses were that the whole Wi-Fi operation was “suspended” f",
+      "date": "2025-11-11",
+      "topics": [
+        "jitter",
+        "wifi"
+      ],
+      "description_html": "<p>Our new congestion control algorithm, <a href=\"https://www.privateoctopus.com/2025/11/05/c4-introduction.html\">C4</a>, is designed to work well in difficult network conditions, and in particular on Wi-Fi networks exhibiting high delay jitter. We noticed the “Wi-Fi jitter” issue two years ago (see <a href=\"https://www.privateoctopus.com/2023/05/18/the-weird-case-of-wifi-latency-spikes.html\">the weird case of Wi-Fi latency spikes</a>). We would see sudden jumps in measured RTT, from 1 or 2 milliseconds to 50 tor even 200ms. Since that, we have been looking for explanations of these observation. Our early hypotheses were that the whole Wi-Fi operation was “suspended” for…</p>"
+    },
+    {
+      "link": "https://www.privateoctopus.com/2025/11/05/c4-introduction.html",
+      "title": "Introducing C4, Christian's Congestion Control Code",
+      "description": "For the past 6 months, I have been working on a new congestion control algorithm, called C4 for “Christian’s Congestion Control Code”, together with Suhas Nandakumar and Cullen Jennings at Cisco. Our goal is to design a congestion control algorithm that serves well real time communication applications, and is generally suitable for use with QUIC. This leads to the following priorities: Works well with video and other real time applications, which implies good support for “application limited” fl",
+      "date": "2025-11-05",
+      "topics": [
+        "network-protocols"
+      ],
+      "description_html": "<p>For the past 6 months, I have been working on a new congestion control algorithm, called C4 for “Christian’s Congestion Control Code”, together with Suhas Nandakumar and Cullen Jennings at Cisco. Our goal is to design a congestion control algorithm that serves well real time communication applications, and is generally suitable for use with QUIC. This leads to the following priorities:</p> <ul> <li>Works well with video and other real time applications, which implies good support for “application limited” fl…</li></ul>"
+    }
+  ]
+}

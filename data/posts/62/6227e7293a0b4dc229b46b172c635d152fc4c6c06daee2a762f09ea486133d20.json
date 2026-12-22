@@ -1,0 +1,33 @@
+{
+  "url": "https://blog.tschaefer.org/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.tschaefer.org/posts/2026/04/05/zammad-identity-provisioning-an-audit-analysis/",
+      "title": "Zammad Identity Provisioning: An Audit Analysis",
+      "description": "Zammad is widely used for ticketing and case management, including in public services. In those environments, identity correctness is a security requirement : wrong-account linking, unexpected re-activation, or silent identity drift are not “ops problems”, they are audit and incident triggers. This post documents identity and provisioning behaviors that can lead to hard-to-defend security outcomes when Zammad is run with mixed identity sources. Every claim is backed by source code links, verifie",
+      "date": "2026-04-05",
+      "topics": [],
+      "description_html": "<p><a href=\"https://github.com/zammad/zammd\">Zammad</a> is widely used for ticketing and case management, including in public services. In those environments, <strong>identity correctness is a security requirement</strong>: wrong-account linking, unexpected re-activation, or silent identity drift are not “ops problems”, they are audit and incident triggers.</p> <p>This post documents identity and provisioning behaviors that can lead to hard-to-defend security outcomes when Zammad is run with mixed identity sources. Every claim is backed by source code links, verified…</p>"
+    },
+    {
+      "link": "https://blog.tschaefer.org/posts/2026/03/30/beets-store-a-plugin-for-the-music-geeks-media-organizer/",
+      "title": "Beets Store - A plugin for the music geek's media organizer",
+      "description": "If you organise your music with beets you already have a well-tagged, neatly structured library on disk. Beets Store turns that library into a browser-based music player — albums, artists, tracks, playback, and downloads - without standing up a separate media server. A single-page app without a JavaScript framework Every navigation link and search form in the app is carried by HTMX. Clicking Albums , Artists , or Tracks , or submitting a search, swaps only the page content and simultaneously pat",
+      "date": "2026-03-30",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p>If you organise your music with <a href=\"http://beets.radbox.org/\">beets</a> you already have a well-tagged, neatly structured library on disk. <em>Beets Store</em> turns that library into a browser-based music player — albums, artists, tracks, playback, and downloads - without standing up a separate media server.</p> <p><img src=\"https://blog.tschaefer.org/images/beets-view-albums.png\" alt=\"Beets Store Albums View\"></p> <h2>A single-page app without a JavaScript framework</h2> <p>Every navigation link and search form in the app is carried by HTMX. Clicking <em>Albums</em>, <em>Artists</em>, or <em>Tracks</em>, or submitting a search, swaps only the page content and simultaneously patche…</p>"
+    },
+    {
+      "link": "https://blog.tschaefer.org/posts/2026/02/26/finch-the-technical-evolution/",
+      "title": "Finch - The Technical Evolution",
+      "description": "Finch began with a very pragmatic problem: debugging without logs is painful, and turning on the right logs is often impossible once you depend on third-party systems or a production environment you can’t easily change. The original idea was deliberately small get a working logging stack up quickly , then make enrolling machines trivial. Since then, Finch has grown without abandoning the minimal part. The project evolved from logging infrastructure into what it now calls “The Minimal Observabili",
+      "date": "2026-02-26",
+      "topics": [
+        "logging"
+      ],
+      "description_html": "<p>Finch began with a very pragmatic problem: debugging without logs is painful, and turning on the right logs is often impossible once you depend on third-party systems or a production environment you can’t easily change.</p> <p>The original idea was deliberately small <strong>get a working logging stack up quickly</strong>, then make enrolling machines trivial.</p> <p><img src=\"https://blog.tschaefer.org/images/finch-dashboard.png\" alt=\"Finch Dashboard\"></p> <p>Since then, Finch has grown without abandoning the minimal part. The project evolved from <em>logging infrastructure</em> into what it now calls <strong>“The Minimal Observabilit…</strong></p>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://aliirz.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://aliirz.com/full-circle-back-to-a-coding-agent-whose-only-tool-is-bash",
+      "title": "Full circle back to a coding agent whose only tool is bash",
+      "description": "pi, which I use every day, shows ads now, so I’ve come “full circle” back to a tool that just needs bash. The meme I shared about it is the IQ bell curve: The tool I came back to is bashcrab , my Rust port of mini-swe-agent v2.4.6. It’s MIT licensed. I kept mini’s behaviour and changed the terminal UI. One tool, run as a fresh subprocess The model gets one tool, bash. By default it asks for commands through tool calls, and the text-based model classes read fenced commands from the reply instead.",
+      "date": "2026-12-14",
+      "topics": [
+        "command-line",
+        "bash"
+      ],
+      "description_html": "<p>pi, which I use every day, shows ads now, so I’ve come “full circle” back to a tool that just needs bash. The meme I shared about it is the IQ bell curve:</p> <p><img src=\"https://aliirz.com/images/bashcrab-meme.jpg\" alt=\"IQ bell curve meme. Left: &quot;My harness just needs bash&quot;. Middle, crying: &quot;No, it needs memory, skills, my aunt's pancake recipe and a sponsored completion&quot;. Right: &quot;My harness just needs bash&quot;\"></p> <p>The tool I came back to is <a href=\"https://github.com/aliirz/bashcrab\">bashcrab</a>, my Rust port of <a href=\"https://github.com/SWE-agent/mini-swe-agent\">mini-swe-agent</a> v2.4.6. It’s MIT licensed. I kept mini’s behaviour and changed the terminal UI.</p> <h2>One tool, run as a fresh subprocess</h2> <p>The model gets one tool, bash. By default it asks for commands through tool calls, and the text-based model classes read fenced commands from the reply instead.…</p>"
+    },
+    {
+      "link": "https://aliirz.com/the-repo-bundle-that-was-too-big-for-my-build-loop",
+      "title": "The repo bundle that was too big for my build loop",
+      "description": "Dev diary, entry 3: building the loop. Earlier entries: The 5-minute ghost in my build loop and The first live run of my build loop crashed in two seconds . On the evening of December 11, I gave the loop its first real client task, a GitHub issue on a client’s monorepo. The job crashed in the building station with Repository bundle is over the size limit , before the writer started. It retried three times by itself and stopped in “needs attention”. Earlier that day the same client task had been",
+      "date": "2026-12-13",
+      "topics": [
+        "bugs",
+        "git",
+        "build-systems"
+      ],
+      "description_html": "<p><em>Dev diary, entry 3: building the loop. Earlier entries: <a href=\"https://aliirz.com/the-5-minute-ghost-in-my-build-loop\">The 5-minute ghost in my build loop</a> and <a href=\"https://aliirz.com/the-first-live-run-of-my-build-loop\">The first live run of my build loop crashed in two seconds</a>.</em></p> <p>On the evening of December 11, I gave the loop its first real client task, a GitHub issue on a client’s monorepo. The job crashed in the building station with <code>Repository bundle is over the size limit</code>, before the writer started. It retried three times by itself and stopped in “needs attention”. Earlier that day the same client task had been bl…</p>"
+    },
+    {
+      "link": "https://aliirz.com/the-first-live-run-of-my-build-loop",
+      "title": "The first live run of my build loop crashed in two seconds",
+      "description": "Dev diary, entry 2: building the loop. Entry 1 is The 5-minute ghost in my build loop . The loop is the self-hosted engineering platform I’m building under BoostPanda. It’s a Docker stack, and the web UI, the CLI and MCP all call one API. A card goes in, a planner model writes a plan, a writer agent builds it, a reviewer checks it, and a PR opens. Entry 1 was about builds dying at exactly five minutes. This entry goes back six days, to the first time the whole thing ran against a real GitHub rep",
+      "date": "2026-12-12",
+      "topics": [
+        "build-systems",
+        "build-times"
+      ],
+      "description_html": "<p><em>Dev diary, entry 2: building the loop. Entry 1 is <a href=\"https://aliirz.com/the-5-minute-ghost-in-my-build-loop\">The 5-minute ghost in my build loop</a>.</em></p> <p>The loop is the self-hosted engineering platform I’m building under BoostPanda. It’s a Docker stack, and the web UI, the CLI and MCP all call one API. A card goes in, a planner model writes a plan, a writer agent builds it, a reviewer checks it, and a PR opens. Entry 1 was about builds dying at exactly five minutes. This entry goes back six days, to the first time the whole thing ran against a real GitHub repo…</p>"
+    }
+  ]
+}

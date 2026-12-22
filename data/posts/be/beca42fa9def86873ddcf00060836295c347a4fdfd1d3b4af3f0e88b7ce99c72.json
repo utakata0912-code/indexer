@@ -1,0 +1,32 @@
+{
+  "url": "https://vlaaad.github.io/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Codex in the REPL",
+      "description": "As I started using coding agents more, development got faster in general. But as usually happens, when some roadblocks disappear, other inconveniences become more visible and annoying. Yeah… this time it was Clojure startup time. In one of my bigger projects, the Defold editor, lein test can spend 10 to 30 seconds loading namespaces to run a test that itself takes less than a second. This is fine when you run a full test suite, but painful for agent-driven iteration. And yes, I know about Improv",
+      "date": "2026-03-03",
+      "topics": [
+        "ai-coding",
+        "testing",
+        "build-times"
+      ]
+    },
+    {
+      "link": null,
+      "title": "State of Clojure surveys",
+      "description": "I checked the Previous Years links in the latest State of Clojure survey post and wrote down respondent counts by year. Here are the numbers: 2010: 487 2011: 670 2012: 1372 2013: 1061 2014: 1339 2015: 2445 2016: 2420 2017: absent… 2018: 2325 2019: 2461 2020: 2519 2021: 2527 2022: 2382 2023: 1761 2024: 1549 2025: 1545 Or, as a graph: What this suggests There is a very obvious shape: Rapid growth in early years Long plateau Drop in the last 3 years My take: these numbers are not a measure of absol",
+      "date": "2026-02-24",
+      "topics": [
+        "clojure"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Tripping around REPL",
+      "description": "What does it mean, tripping around? Is it about round-tripping values between the REPL and the editor? Or about tripping over obstacles? In this post, I talk about both! Round-tripping In the context of REPL use, round-tripping means a particular property of printed data: the printed string representation of data, if evaluated, produces an equivalent data structure. For example, this map is round-trippable: { :a 1 :b true \"str\" 0 } If you print it, you’ll get the same thing back. This is very us",
+      "date": "2025-09-01",
+      "topics": []
+    }
+  ]
+}

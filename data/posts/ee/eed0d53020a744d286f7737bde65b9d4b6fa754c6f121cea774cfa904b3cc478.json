@@ -1,0 +1,36 @@
+{
+  "url": "https://ericbsd.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://ericbsd.com/how-i-used-sigusr1-to-avoid-python-process-conflicts.html",
+      "title": "How I Used SIGUSR1 To Avoid Python Process Conflicts",
+      "description": "Lately I was looking at a solution to avoid update-station check-now starting a new process that could potentially clash with the tray process. I learned how to use SIGUSR1 for IPC to avoid starting a second instance of Update Station when doing a check-now for updates. The Problem Update Station runs as a system tray daemon. It also accepts a check-now argument to check if updates are available and open the update window. The problem is that if the tray was already running, check-now would star",
+      "date": "2026-02-28",
+      "topics": [
+        "unix-processes",
+        "python"
+      ]
+    },
+    {
+      "link": "https://ericbsd.com/addressing-xlibre-change-and-ghostbsd-future.html",
+      "title": "Addressing XLibre Change and GhostBSD Future",
+      "description": "Why GhostBSD is Moving to XLibre GhostBSD is not Linux. It's a FreeBSD-based system for the desktop. That said, we use desktop environment software from the Linux world. On FreeBSD and GhostBSD, there are things that don't exist, like systemd, which a lot of software depends on. MATE is starting to slowly get tied to it as well. In recent years, Wayland has gained more ground. It seems everything tied to Red Hat is being forced to go with Wayland. I've been concerned about the state of Xorg not",
+      "date": "2026-02-15",
+      "topics": [
+        "bsd",
+        "wayland",
+        "linux"
+      ]
+    },
+    {
+      "link": "https://ericbsd.com/how-i-made-my-blog-pelican-github-pages.html",
+      "title": "How I Made My Blog with Pelican and GitHub Pages",
+      "description": "Introduction In my first post, I mentioned that setting up GitHub Pages would probably be my next article. Well, here it is! This is a detailed walkthrough of how I set up this blog using Pelican and GitHub Pages, from creating the repository to getting it deployed and live. I already touched on the basics of Pelican in my \"Blog Is Back\" post, but this tutorial goes much deeper. I'll show you the complete setup process, including all the configuration steps, GitHub Actions for automated deployme",
+      "date": "2026-02-01",
+      "topics": [
+        "github",
+        "blogging"
+      ]
+    }
+  ]
+}

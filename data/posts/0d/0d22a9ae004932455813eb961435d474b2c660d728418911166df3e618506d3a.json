@@ -1,0 +1,34 @@
+{
+  "url": "https://danheidinga.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "http://danheidinga.github.io/Unsafe-value-chainsaws/",
+      "title": "Juggling chainsaws: Unsafe handling of Value objects",
+      "description": "If you’ve been writing Unsafe code before Java 28, it’s probably time to stop. And to migrate to something easier to use correctly, like Varhandles or FFM. JEP 401 introduced value objects as a preview feature into Java. Value objects are a great example of a “give something up, get something better” tradeoff. You give up identity (which also means giving up mutability), and get better memory density on the stack through scalarization and in the heap for fields and arrays through flattening. Thi",
+      "date": "2026-08-26",
+      "topics": [
+        "java"
+      ]
+    },
+    {
+      "link": "http://danheidinga.github.io/values-and-reachabilityFence/",
+      "title": "Reference.reachabilityFence and JEP 401 value types",
+      "description": "Reference.reachabilityFence(Object ref) came up in discussion when reviewing the pull request to merge JEP 401: Value Classes and Objects (Preview) into the mainline JDK. The key question: what should a reachabilityFence do for an identity-less value type? To answer that question, we need to understand both what value objects are and what reachabilityFence does. And for the impatient, the TLDR is: a value object has no GC lifecycle to observe, but any identity objects reachable from its fields m",
+      "date": "2026-08-18",
+      "topics": [
+        "object-oriented",
+        "java"
+      ]
+    },
+    {
+      "link": "http://danheidinga.github.io/devoxx-be/",
+      "title": "The fast startup landscape is expanding",
+      "description": "This week I gave a talk at Devoxx Belgium titled “The fast startup landscape is expanding!” which shows the set of options for faster startup and how that set is growing. The talk touches on everything from CDS/AppCDS/DynamicCDS & SharedClasses to GraalVM Native Image to CRIU solutions (like Project CRaC and OpenJ9 CRIU Support) and finally to what we need from OpenJDK’s Project Leyden. One of the key points is that any fast startup solution needs to provide 3 key things: Class metadata Heap arc",
+      "date": "2022-10-13",
+      "topics": [
+        "startups",
+        "benchmarks"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://karashiiro.leaflet.pub/atom",
+  "posts": [
+    {
+      "link": "https://blog.karashiiro.moe/3mbfapvdvss2b",
+      "title": "Coding Agents Are Easy, Actually",
+      "description": "Written with extensive review from Philpax ( @philpax.me ) This post made waves a few days ago: As someone who has been both using and (intentionally not under this alias — I make no appeals to authority) contributing to coding agents, this rubbed me the wrong way for a couple of reasons: It feeds the narrative that AI is some all-consuming behemoth that will turn our world into something completely unrecognizable, leaving most of us in the dust. In the context of software engineering, I conside",
+      "date": "2026-01-01",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p><i>Written with extensive review from </i><a href=\"https://philpax.me\"><i>Philpax</i></a><i> (</i><a href=\"https://bsky.app/profile/philpax.me\"><i>@philpax.me</i></a><i>)</i></p> <p><a href=\"https://x.com/karpathy/status/2004607146781278521\">This post</a> made waves a few days ago:</p> <img src=\"https://blog.karashiiro.moe/api/atproto_images?did=did:plc:egymjjk6rg6td4wzhyxqnwlm&amp;cid=bafkreicolxtghc6ss63whhiffnlesgl4rzeczeva4ljcjxs4h6cgmdj2dq&amp;width=1200&amp;format=email&amp;v=2\" alt=\"Andrej Karpathy\n@karpathy\n\nI've never felt this much behind as a programmer. The profession is being dramatically refactored as the bits contributed by the programmer are increasingly sparse and between. I have a sense that I could be 10X more powerful if I just properly string together what has become available over the last ~year and a failure to claim the boost feels decidedly like skill issue. There's a new programmable layer of abstraction to master (in addition to the usual layers below) involving agents, subagents, their prompts, contexts, memory, modes, permissions, tools, plugins, skills, hooks, MCP, LSP, slash commands, workflows, IDE integrations, and a need to build an all-encompassing mental model for strengths and pitfalls of fundamentally stochastic, fallible, unintelligible and changing entities suddenly intermingled with what used to be good old fashioned engineering. Clearly some powerful alien tool was handed around except it comes with no manual and everyone has to figure out how to hold it and operate it, while the resulting magnitude 9 earthquake is rocking the profession. Roll up your sleeves to not fall behind.\n\n10:36 AM Dec 26, 2025\n13.9M Views\"> <p>As someone who has been both using and (intentionally not under this alias — I make no appeals to authority) contributing to coding agents, this rubbed me the wrong way for a couple of reasons:</p> <ul><li>It feeds the narrative that AI is some all-consuming behemoth that will turn our world into something completely unrecognizable, leaving most of us in the dust. In the context of software engineering, I consider…</li></ul>"
+    },
+    {
+      "link": "https://blog.karashiiro.moe/3mas6y4tb6c2r",
+      "title": "Managed MCP in claude.ai",
+      "description": "In November 2024 , Anthropic open-sourced their model interaction protocol, which they named the Model Context Protocol , or MCP. For the uninitiated, MCP enables connecting AI applications, such as claude.ai and ChatGPT , to arbitrary external systems over a single universal protocol. While there were many similar protocols before it—ChatGPT started offering function-calling all the way back in 2023 —MCP represented a democratized way to expose tools to AI models without that interaction having",
+      "date": "2025-12-25",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<p>In <a href=\"https://www.anthropic.com/news/model-context-protocol\">November 2024</a>, Anthropic open-sourced their model interaction protocol, which they named the <a href=\"https://modelcontextprotocol.io\">Model Context Protocol</a>, or MCP. For the uninitiated, MCP enables connecting AI applications, such as <a href=\"https://claude.ai\">claude.ai</a> and <a href=\"https://chatgpt.com\">ChatGPT</a>, to arbitrary external systems over a single universal protocol. While there were many similar protocols before it—ChatGPT started offering function-calling all the way back in <a href=\"https://openai.com/index/function-calling-and-other-api-updates/\">2023</a>—MCP represented a democratized way to expose tools to AI models without that interaction having bee…</p>"
+    },
+    {
+      "link": "https://blog.karashiiro.moe/3m4gf7geefs2l",
+      "title": "A Look at ANTML: The Anthropic Markup Language",
+      "description": "This is what Anthropic API requests look like: { \"model\": \"claude-sonnet-4-5\", \"max_tokens\": 1000, \"messages\": [ { \"role\": \"user\", \"content\": \"What should I search for to find the latest developments in renewable energy?\" } ] } Choose a model, set a token limit, and pass an array of messages. Want to enable extended thinking? Add another parameter: { \"model\": \"claude-sonnet-4-5\", \"max_tokens\": 1000, \"thinking\": { \"type\": \"enabled\", \"budget_tokens\": 500, }, \"messages\": [ { \"role\": \"user\", \"conten",
+      "date": "2025-10-30",
+      "topics": [
+        "apis"
+      ],
+      "description_html": "<p><a href=\"https://docs.claude.com/en/docs/get-started#call-the-api\">This</a> is what Anthropic API requests look like:</p> <pre><code>{\n  \"model\": \"claude-sonnet-4-5\",\n  \"max_tokens\": 1000,\n  \"messages\": [\n    {\n      \"role\": \"user\", \n      \"content\": \"What should I search for to find the latest developments in renewable energy?\"\n    }\n  ]\n}</code></pre> <p>Choose a model, set a token limit, and pass an array of messages. Want to enable extended thinking? Add another parameter:</p> <pre><code>{\n  \"model\": \"claude-sonnet-4-5\",\n  \"max_tokens\": 1000,\n  \"thinking\": {\n    \"type\": \"enabled\",\n    \"budget_tokens\": 500,\n  },\n  \"messages\": [\n    {\n      \"role\": \"user\", \n      \"conten…</code></pre>"
+    }
+  ]
+}

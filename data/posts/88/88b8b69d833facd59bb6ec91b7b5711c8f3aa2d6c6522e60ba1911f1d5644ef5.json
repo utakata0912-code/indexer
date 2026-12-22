@@ -1,0 +1,36 @@
+{
+  "url": "https://www.kuniga.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.kuniga.me/blog/2026/12/13/mst-profiling.html",
+      "title": "PGO Profiling and Maximum Spanning Trees",
+      "description": "One aspect I like about compilers and operating systems is that they often leverage non-trivial data structures and algorithms . And while they might not be as theoretically advanced as those one studies in theoretical computer science, they have broad real-world applications. Case in point, in our previous post about Profile-Guided Optimization , I learned that LLVM uses a maximum spanning tree to reduce the overhead of profiling the code. It wasn’t obvious to me how it works, so I wanted to sp",
+      "date": "2026-12-13",
+      "topics": [
+        "compilers"
+      ],
+      "description_html": " <img src=\"https://www.kuniga.me/resources/blog/2026-12-13-pgo-and-mst/cfg-mst.svg\" alt=\"Diagram of a CFG with the MST edges in red\"> <p>One aspect I like about compilers and operating systems is that they often leverage <a href=\"https://cstheory.stackexchange.com/questions/19759/core-algorithms-deployed/19773#19773\">non-trivial data structures and algorithms</a>. And while they might not be as theoretically advanced as those one studies in theoretical computer science, they have broad real-world applications.</p> <p>Case in point, in our previous post about <a href=\"https://www.kuniga.me/blog/2026/12/10/pgo.html\">Profile-Guided Optimization</a>, I learned that LLVM uses a maximum spanning tree to reduce the overhead of profiling the code. It wasn’t obvious to me how it works, so I wanted to spen…</p>"
+    },
+    {
+      "link": "https://www.kuniga.me/blog/2026/12/10/pgo.html",
+      "title": "Profile-Guided Optimization",
+      "description": "Profile-Guided Optimization or PGO is a technique compilers can use to collect runtime data to generate more efficient binaries. Using runtime data to guide compilation dates back to at least 1971 as seen in Donald Knuth’s paper An empirical study of FORTRAN programs . LLVM first shipped PGO components in March 2004. In this post I’d like to share my notes on PGO. Usage Using PGO is pretty simple. Suppose we have a binary main.rs . We can compile it to emit PGO data via -Cprofile-generate=<direc",
+      "date": "2026-12-10",
+      "topics": [
+        "compilers"
+      ],
+      "description_html": " <img src=\"https://www.kuniga.me/resources/blog/2026-12-10-pgo/rocket.png\" alt=\"AI-generated image of a self-guided rocket\"> <p><em>Profile-Guided Optimization</em> or PGO is a technique compilers can use to collect runtime data to generate more efficient binaries.</p> <p>Using runtime data to guide compilation dates back to at least 1971 as seen in Donald Knuth’s paper <em>An empirical study of FORTRAN programs</em>. LLVM first shipped PGO components in March 2004.</p> <p>In this post I’d like to share my notes on PGO.</p> <h2>Usage</h2> <p>Using PGO is pretty simple. Suppose we have a binary <code>main.rs</code>. We can compile it to emit PGO data via <code>-Cprofile-generate=&lt;directo…</code></p>"
+    },
+    {
+      "link": "https://www.kuniga.me/blog/2026/12/05/learning-in-the-age-of-ai.html",
+      "title": "Learning in the age of AI",
+      "description": "In 2023, I decided to study the book Complex Analysis by Lars V. Ahlfors. It took me until last year to finish it, and I estimate it took me over 250 hours of dedicated time. In hindsight, despite enjoying learning stuff, this was a very inefficient use of my finite time. In this past year, I completely changed how I learn due to AI. In this post, I would like to reflect more on this topic. My Learning Style Despite my challenges with Ahlfors, I have historically found textbooks better for learn",
+      "date": "2026-12-05",
+      "topics": [
+        "learning",
+        "ai-in-education"
+      ],
+      "description_html": " <img src=\"https://www.kuniga.me/resources/blog/2026-12-05-learning-in-the-age-of-ai/robot-teacher.png\" alt=\"AI-generated image of a robot teaching humans\"> <p>In 2023, I decided to study the book <em>Complex Analysis</em> by Lars V. Ahlfors. It took me until last year to finish it, and I estimate it took me over <a href=\"https://www.kuniga.me/blog/2026/04/05/book-complex-analysis.html\">250 hours</a> of dedicated time. In hindsight, despite enjoying learning stuff, this was a very inefficient use of my finite time.</p> <p>In this past year, I completely changed how I learn due to AI. In this post, I would like to reflect more on this topic.</p> <h2>My Learning Style</h2> <p>Despite my challenges with Ahlfors, I have historically found textbooks better for learn…</p>"
+    }
+  ]
+}

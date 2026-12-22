@@ -1,0 +1,39 @@
+{
+  "url": "https://myprogrammingnotes.com/feed",
+  "posts": [
+    {
+      "link": "https://myprogrammingnotes.com/self-closed-html-script-tag.html",
+      "title": "?",
+      "description": "<script src=”test.js”></script> is correct in HTML5. Self-closed script tag is illegal in html5. The following content after <script src=”test.js”/> will be considered as javascript code until </script> is met. So, the script in other <script> tags after <script src=”test.js”/> may not be executed and the content of the webpage may not be displayed. The whole <script src=”test.js”></script>, however, can be put inside <head></head>, or <body></body>, even after <body></body>. Did you like this?",
+      "date": "2026-10-18",
+      "topics": [
+        "html",
+        "javascript",
+        "frontend"
+      ],
+      "description_html": "<p>&lt;script src=”test.js”&gt;&lt;/script&gt; is correct in HTML5. Self-closed script tag is illegal in html5. The following content after &lt;script src=”test.js”/&gt; will be considered as javascript code until &lt;/script&gt; is met. So, the script in other &lt;script&gt; tags after &lt;script src=”test.js”/&gt; may not be executed and the content of the webpage may not be displayed.</p> <p>The whole &lt;script src=”test.js”&gt;&lt;/script&gt;, however, can be put inside &lt;head&gt;&lt;/head&gt;, or &lt;body&gt;&lt;/body&gt;, even after &lt;body&gt;&lt;/body&gt;.</p> <strong>Did you like this?</strong><br>T…"
+    },
+    {
+      "link": "https://myprogrammingnotes.com/how-to-download-a-model-manually-in-ollama.html",
+      "title": "How to download a model manually in Ollama?",
+      "description": "You will download a model automatically if you run “ollama run xxx” for the first time. But I want to download the model directly from a webpage and import it to ollama. How should I do? You can download a model file directly from a webpage (like Hugging Face) in GGUF format and import it into Ollama using a local configuration file called a Modelfile A GGUF file is a single binary file that contains an AI model’s weights and metadata. Ollama is the local tool that runs these models on your comp",
+      "date": "2026-09-29",
+      "topics": [
+        "llms",
+        "files"
+      ],
+      "description_html": " <h3></h3> <p></p> <p>You will download a model automatically if you run “ollama run xxx” for the first time. But I want to download the model directly from a webpage and import it to ollama. How should I do?</p> <p> </p> <p>You can download a model file directly from a webpage (like Hugging Face) in <strong>GGUF</strong> format and import it into Ollama using a local configuration file called a <code>Modelfile</code></p> <p> </p> <p> </p> <p></p> <p>A <strong>GGUF file</strong> is a single binary file that contains an AI model’s weights and metadata. <strong>Ollama</strong> is the local tool that runs these models on your comp…</p>"
+    },
+    {
+      "link": "https://myprogrammingnotes.com/how-to-convert-html-to-pdf-while-preserving-the-meta-information.html",
+      "title": "How to convert html to pdf while preserving the meta information?",
+      "description": "Using browser’s save as pdf function will lose meta information in the html file. Instead, you may use WeasyPrint which preserves the meta information of the html file, i.e., the stuff in <title></title> will become the Title field of the meta information in the converted pdf. pip install weasyprint from weasyprint import HTML HTML('index.html').write_pdf('result.pdf') 1. Standard Metadata (Automatic Mapping) You can specify standard properties like Title, Author, Description (Subject), Keywords",
+      "date": "2026-08-23",
+      "topics": [
+        "pdfs",
+        "html"
+      ],
+      "description_html": "<p>Using browser’s save as pdf function will lose meta information in the html file. Instead, you may use WeasyPrint which preserves the meta information of the html file, i.e., the stuff in &lt;title&gt;&lt;/title&gt; will become the Title field of the meta information in the converted pdf.</p> <pre>pip install weasyprint</pre> <pre>from weasyprint import HTML\n\nHTML('index.html').write_pdf('result.pdf')\n</pre> 1. Standard Metadata (Automatic Mapping) <p>You can specify standard properties like Title, Author, Description (Subject), Keywords…</p>"
+    }
+  ]
+}

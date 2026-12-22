@@ -1,0 +1,35 @@
+{
+  "url": "https://pianykh.com/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://pianykh.com/blog/posts/2026-08-24-ocaml-workshop-json-parsing.html",
+      "title": "JSON parsing in OxCaml: fast, but not too fast",
+      "description": "OCaml Workshop 2026: paper (PDF) · talk slides . This post is the less filtered, longer-form version. TL;DR: I built simdjson-oxcaml using OxCaml’s performance features. It is 5× faster than existing OCaml JSON parsers. I can make it 10× faster when user-defined unboxed variants land. ❤️ Unboxed types and SIMD are brilliant. More, please! 🤔 Ecosystem maturity and support for non-value layouts are still rough. 💀 Templates feel awkward. Layout polymorphism when? And as for a GC’d language with a c",
+      "date": "2026-08-24",
+      "topics": [
+        "ocaml",
+        "json",
+        "performance"
+      ]
+    },
+    {
+      "link": "https://pianykh.com/blog/posts/2026-04-05-eurollvm-coroutine-clones.html",
+      "title": "EuroLLVM '26: Attack of the Clones: Speeding Up Coroutine Compilation",
+      "description": "EuroLLVM 2026: talk slides . This post is the longer-form version of the talk. TL;DR: Compiling C++ coroutines with full debug info made one LLVM pass, CoroSplitPass , 100× slower than with line tables only. The coroutine transformation itself was not the problem. The time went into cloning functions, where handling debug info metadata cost O(compile unit) per clone instead of O(function). After four iterations upstream the pass is 80× faster, and the fix sits in the generic cloning code, so eve",
+      "date": "2026-04-05",
+      "topics": [
+        "compilers",
+        "performance"
+      ]
+    },
+    {
+      "link": "https://pianykh.com/blog/posts/2025-04-15-eurollvm-asan-quadratic.html",
+      "title": "EuroLLVM '25: Accidentally quadratic in compiler-rt/asan",
+      "description": "EuroLLVM 2025 lightning talk: video , slides , demo repository . This post is the longer-form version of the talk. TL;DR: A binary built with AddressSanitizer took seconds to print its first line, and without ASan it started instantly. All of that time went into one runtime function, __asan_register_globals . For every global that some other module had already defined, the ODR checker walked a linked list of all registered globals. In a small reproduction the fix, a map from ODR indicator to glo",
+      "date": "2025-04-15",
+      "topics": [
+        "bugs"
+      ]
+    }
+  ]
+}

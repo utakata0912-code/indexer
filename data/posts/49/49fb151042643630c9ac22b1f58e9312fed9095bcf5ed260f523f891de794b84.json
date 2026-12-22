@@ -1,0 +1,35 @@
+{
+  "url": "https://psalabs.eu/articles/index.xml",
+  "posts": [
+    {
+      "link": "https://psalabs.eu/articles/2026/12/using-ai-coding-skills/",
+      "title": "How to use AI coding skills without losing the design",
+      "description": "I watched Matt’s interview with NetworkChuck and took notes on how he uses skills, how he sets up his repositories, and where he stays in the loop. The question I kept coming back to was how to keep the long view when an agent can handle so much of the tactical work. How to Actually Code with AI (ft. Matt Pocock) A couple of things to start with Use the same language across the frontend, backend, and the rest of the codebase. Use your project’s words and write down what they mean. Give /teach a",
+      "date": "2026-12-02",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>I watched Matt’s interview with NetworkChuck and took notes on how he uses skills, how he sets up his repositories, and where he stays in the loop. The question I kept coming back to was how to keep the long view when an agent can handle so much of the tactical work. <a href=\"https://www.youtube.com/watch?v=mU8WKII1gpk&amp;t=48s\">How to Actually Code with AI (ft. Matt Pocock)</a></p> <h2>A couple of things to start with</h2> <ul> <li>Use the same language across the frontend, backend, and the rest of the codebase. Use your project’s words and write down what they mean.</li> <li>Give <code>/teach</code> a…</li></ul>"
+    },
+    {
+      "link": "https://psalabs.eu/articles/2026/08/omarchy-hyprland-workflow-on-macos/",
+      "title": "Bringing Omarchy's Hyprland workflow to macOS",
+      "description": "I like macOS, but after seeing the keyboard-driven desktop in Omarchy , the standard macOS window workflow started to feel slow. Hyprland makes windows and workspaces feel like parts of one system: open something, put it where it belongs, and move through the desktop without reaching for the mouse. I did not want to reproduce the whole Linux desktop on a Mac. I wanted to keep that behavior while still using macOS, its applications, and its hardware. My dotfiles now do exactly that with AeroSpace",
+      "date": "2026-08-11",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>I like macOS, but after seeing the keyboard-driven desktop in <a href=\"https://github.com/basecamp/omarchy\">Omarchy</a>, the standard macOS window workflow started to feel slow. Hyprland makes windows and workspaces feel like parts of one system: open something, put it where it belongs, and move through the desktop without reaching for the mouse.</p> <p>I did not want to reproduce the whole Linux desktop on a Mac. I wanted to keep that behavior while still using macOS, its applications, and its hardware. My <a href=\"https://github.com/pabumake/dotfiles\">dotfiles</a> now do exactly that with <a href=\"https://github.com/nikitabobko/AeroSpace\">AeroSpace</a>,…</p>"
+    },
+    {
+      "link": "https://psalabs.eu/articles/kb/proxmox-nic-issues/",
+      "title": "proxmox: NIC issues with e1000e network adapters",
+      "description": "Summary Some Intel onboard NICs using the e1000e driver can intermittently lose network connectivity on Proxmox VE and repeatedly log errors like: e1000e … Detected Hardware Unit Hang This can cascade into Linux bridge ports being disabled (VM connectivity loss) and may trigger reboot/recovery automation if present. A commonly used mitigation is to disable specific NIC offloads (especially TSO ) and disable EEE (Energy Efficient Ethernet) , then re-apply those settings on every boot using a syst",
+      "date": "2026-02-08",
+      "topics": [
+        "proxmox"
+      ],
+      "description_html": "<h2>Summary</h2> <p>Some Intel onboard NICs using the <strong>e1000e</strong> driver can intermittently lose network connectivity on Proxmox VE and repeatedly log errors like:</p> <ul> <li><code>e1000e … Detected Hardware Unit Hang</code></li> </ul> <p>This can cascade into Linux bridge ports being disabled (VM connectivity loss) and may trigger reboot/recovery automation if present.</p> <p>A commonly used mitigation is to disable specific NIC offloads (especially <strong>TSO</strong>) and disable <strong>EEE (Energy Efficient Ethernet)</strong>, then re-apply those settings on every boot using a system…</p>"
+    }
+  ]
+}

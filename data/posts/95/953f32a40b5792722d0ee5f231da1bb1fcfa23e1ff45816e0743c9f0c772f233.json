@@ -1,0 +1,38 @@
+{
+  "url": "http://graphicrants.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://graphicrants.blogspot.com/2026/02/nanite-tessellation.html",
+      "title": "Nanite Tessellation",
+      "description": "Nanite Tessellation, aka Nanite Dynamic Tessellation, aka Nanite Dynamic Displacement was the next major feature I worked on after Nanite itself. Initial prototypes started back in 2020, only months after showing Nanite publicly for the first time. UE5 still hadn’t even been released to customers yet. After a couple years of shipping Nanite in things and then a couple of years more of development, Nanite Tessellation finally shipped in UE 5.4 in 2024. I started this write up shortly after but it",
+      "date": "2026-03-15",
+      "topics": [
+        "geometry",
+        "generative-art"
+      ],
+      "description_html": "Nanite Tessellation, aka Nanite Dynamic Tessellation, aka Nanite Dynamic Displacement was the next major feature I worked on after Nanite itself. Initial prototypes started back in 2020, only months after showing Nanite publicly for the first time. UE5 still hadn’t even been released to customers yet. After a couple years of shipping Nanite in things and then a couple of years more of development, Nanite Tessellation finally shipped in UE 5.4 in 2024. I started this write up shortly after but it…"
+    },
+    {
+      "link": "http://graphicrants.blogspot.com/2026/03/variable-sized-work.html",
+      "title": "Variable sized work",
+      "description": "What about small TessFactors? This commonly happens in the form of a base patch with DiceFactor << MaxDiceFactor or during splitting where SplitFactor << MaxSplitFactor. For example if the max factor is 8 then a patch could generate anywhere from 1 to 64 triangles or subpatches. Statically assigning threads to a fixed size means half of them will be idle on average assuming all sizes are equally probable. Alternatively multiple output queues with different fixed sizes can be used. Multiple queue",
+      "date": "2026-03-15",
+      "topics": [
+        "queues",
+        "multi-threading",
+        "parallel-computing"
+      ],
+      "description_html": "What about small TessFactors? This commonly happens in the form of a base patch with DiceFactor &lt;&lt; MaxDiceFactor or during splitting where SplitFactor &lt;&lt; MaxSplitFactor. For example if the max factor is 8 then a patch could generate anywhere from 1 to 64 triangles or subpatches. Statically assigning threads to a fixed size means half of them will be idle on average assuming all sizes are equally probable. Alternatively multiple output queues with different fixed sizes can be used. Multiple queue…"
+    },
+    {
+      "link": "http://graphicrants.blogspot.com/2026/02/nanite-reyes.html",
+      "title": "Nanite + Reyes",
+      "description": "Let's get into the details of how this integrates with Nanite. We aren’t replacing anything Nanite already does. Nothing is changed about the Nanite data structure or how it is built. We are only adding new stages to the rendering pipeline. Instead of directly rasterizing a cluster’s triangles, those triangles are considered to be patches with a displacement function. As such, depending on their size they may need additional tessellation before rasterizing. That means there can be a mix of both",
+      "date": "2026-02-07",
+      "topics": [
+        "geometry"
+      ],
+      "description_html": "Let's get into the details of how this integrates with Nanite. We aren’t replacing anything Nanite already does. Nothing is changed about the Nanite data structure or how it is built. We are only adding new stages to the rendering pipeline. Instead of directly rasterizing a cluster’s triangles, those triangles are considered to be patches with a displacement function. As such, depending on their size they may need additional tessellation before rasterizing.<br> <br> That means there can be a mix of both…"
+    }
+  ]
+}

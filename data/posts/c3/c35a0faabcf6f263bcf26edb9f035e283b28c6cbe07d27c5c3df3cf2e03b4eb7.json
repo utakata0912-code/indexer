@@ -1,0 +1,35 @@
+{
+  "url": "https://jaysherby.com/atom/",
+  "posts": [
+    {
+      "link": "https://jaysherby.com/havok-stops-anything-slower-than-01-ms/",
+      "title": "Havok Stops Anything Slower Than 0.1 m/s",
+      "description": "I was recently playing around with the Havok physics engine, the WASM binary-only release for use with Babylon.js. I discovered that Havok has a built-in rule to drain slowly-moving bodies of their speed until they stop moving. It caught me by surprise and I couldn't find any conclusive documentation about it. There are forum posts that allude to this, but nobody seems to know about this specific behavior. It's sometimes ascribed to floating point imprecision, but I'll show that it's not. The pr",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": "<p>I was recently playing around with the Havok physics engine, the WASM binary-only release for use with Babylon.js. I discovered that Havok has a built-in rule to drain slowly-moving bodies of their speed until they stop moving. It caught me by surprise and I couldn't find any conclusive documentation about it. There are <a href=\"https://forum.babylonjs.com/t/havok-precision/52959\">forum</a> <a href=\"https://forum.babylonjs.com/t/how-to-keep-a-physics-object-moving-havok/49561\">posts</a> that allude to this, but nobody seems to know about this specific behavior. It's sometimes ascribed to floating point imprecision, but I'll show that it's not.</p> <p>The pr…</p>"
+    },
+    {
+      "link": "https://jaysherby.com/podmans-pasta-networking-breaks-hostcontainersinternal-compatibility/",
+      "title": "Podman's pasta networking breaks host.containers.internal compatibility",
+      "description": "Here's my setup in a nutshell. I've got a Plex quadlet running on the host network because Plex is finicky about networks. If I run it on a bridge network, Plex The Service thinks my server is \"remote\" and needs a \"relay connection\" even if I'm trying to stream media on my LAN. And now that Plex The Service charges a subscription to stream remotely, that's not an option for me. I'm using Caddy as a reverse proxy for the various services on my server. For everything except Plex, that means the qu",
+      "date": "2026-07-06",
+      "topics": [
+        "docker",
+        "proxies"
+      ],
+      "description_html": "<p>Here's my setup in a nutshell.</p> <p>I've got a Plex quadlet running on the host network because Plex is finicky about networks. If I run it on a bridge network, Plex The Service thinks my server is \"remote\" and needs a \"relay connection\" even if I'm trying to stream media on my LAN. And now that Plex The Service charges a subscription to stream remotely, that's not an option for me.</p> <p>I'm using Caddy as a reverse proxy for the various services on my server. For everything except Plex, that means the qu…</p>"
+    },
+    {
+      "link": "https://jaysherby.com/reverse-proxying-podman-quadlets-with-caddy/",
+      "title": "Reverse Proxying Podman Quadlets with Caddy",
+      "description": "This is a momentous occasion for me. This evening I was able to finally finish setting up a reverse proxy for my podman quadlets on my home server. It only took about an hour of futzing around... using Caddy. For context, this is the fourth time I've attempted this dream setup of mine over the years. The first three times, I tried using Traefik because it's supposed to be so container-friendly. The allure of your service mesh configuration living in tags on your containers is hard to ignore. Sad",
+      "date": "2026-07-06",
+      "topics": [
+        "proxies",
+        "docker"
+      ],
+      "description_html": "<p>This is a momentous occasion for me. This evening I was able to finally finish setting up a reverse proxy for my podman quadlets on my home server. It only took about an hour of futzing around... using Caddy. For context, this is the fourth time I've attempted this dream setup of mine over the years.</p> <p>The first three times, I tried using Traefik because it's supposed to be so container-friendly. The allure of your service mesh configuration living in tags on your containers is hard to ignore. Sad…</p>"
+    }
+  ]
+}

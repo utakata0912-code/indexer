@@ -1,0 +1,36 @@
+{
+  "url": "https://emacs.dyerdwelling.family/index.xml",
+  "posts": [
+    {
+      "link": "https://emacs.dyerdwelling.family/emacs/20261215081647-emacs--auto-revert-tail-mode-tailing-a-file-without-leaving-emacs/",
+      "title": "auto-revert-tail-mode: Tailing a file in a buffer",
+      "description": "I had never heard of auto-revert-tail-mode until I needed to watch a large log file update in real time. Like auto-revert-mode , it refreshes the buffer automatically, but it’s built specifically for growing files - naturally keeping the point at the end of the buffer as new output is appended. I'm guessing you could set up auto-revert-mode with the point at point-max before the file grows, and then auto-revert-mode would move it to the new point-max after the revert, so a selected window showin",
+      "date": "2026-12-15",
+      "topics": [
+        "buffers",
+        "storage-writes",
+        "files"
+      ],
+      "description_html": "<p> I had never heard of <code>auto-revert-tail-mode</code> until I needed to watch a large log file update in real time. Like <code>auto-revert-mode</code>, it refreshes the buffer automatically, but it’s built specifically for growing files - naturally keeping the point at the end of the buffer as new output is appended. </p> <p><img src=\"https://emacs.dyerdwelling.family/static/emacs/20261215081647-emacs--auto-revert-tail-mode-Tailing-a-File-Without-Leaving-Emacs.jpg\" alt=\"20261215081647-emacs--auto-revert-tail-mode-Tailing-a-File-Without-Leaving-Emacs.jpg\"> </p> <p> I'm guessing you could set up <code>auto-revert-mode</code> with the point at point-max before the file grows, and then <code>auto-revert-mode</code> would move it to the new point-max after the revert, so a selected window showing…</p>"
+    },
+    {
+      "link": "https://emacs.dyerdwelling.family/emacs/20261207110000-emacs--emeld-is-now-on-melpa/",
+      "title": "Emeld - directory comparison - now on MELPA",
+      "description": "Emeld - my Meld-inspired directory diff for Emacs - is now on MELPA. I wrote emeld because the tools I kept reaching for sat just outside Emacs. Meld is excellent for a directory comparison, and for many years now it has been my go-to for directory merges, but it is a GUI application, and of course it doesn't use Emacs! I found the built-in diff directory-comparison tools difficult to understand and not flexible enough. ztree was a package I used for a while, but I felt I kept having to adapt to",
+      "date": "2026-12-07",
+      "topics": [
+        "file-search",
+        "files"
+      ],
+      "description_html": "<p> Emeld - my Meld-inspired directory diff for Emacs - is now on MELPA. </p> <p> I wrote <code>emeld</code> because the tools I kept reaching for sat just outside Emacs. Meld is excellent for a directory comparison, and for many years now it has been my go-to for directory merges, but it is a GUI application, and of course it doesn't use Emacs! </p> <p> I found the built-in <code>diff</code> directory-comparison tools difficult to understand and not flexible enough. <code>ztree</code> was a package I used for a while, but I felt I kept having to adapt to…</p>"
+    },
+    {
+      "link": "https://emacs.dyerdwelling.family/emacs/20261203120000-emacs--doc-view-follow-keeping-the-last-page-on-the-right/",
+      "title": "Doc View Follow: Keeping the Last Page on the Right",
+      "description": "I read a lot of PDFs in Emacs, and most of the time doc-view is perfectly happy showing me one page at a time. The moment I want two pages side by side, though, the built-in tools run out of road. I tried follow-mode in a doc-view buffer more than once, because it is the obvious thing to reach for, and every time I ended up with two windows showing the same page, or one window refusing to move at all. The reason is simple enough: follow-mode works by juggling window-start and window-end in a tex",
+      "date": "2026-12-03",
+      "topics": [],
+      "description_html": "<p> I read a lot of PDFs in Emacs, and most of the time <code>doc-view</code> is perfectly happy showing me one page at a time. The moment I want two pages side by side, though, the built-in tools run out of road. I tried <code>follow-mode</code> in a doc-view buffer more than once, because it is the obvious thing to reach for, and every time I ended up with two windows showing the same page, or one window refusing to move at all. The reason is simple enough: <code>follow-mode</code> works by juggling <code>window-start</code> and <code>window-end</code> in a tex…</p>"
+    }
+  ]
+}

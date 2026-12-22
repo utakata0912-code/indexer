@@ -1,0 +1,34 @@
+{
+  "url": "https://topikettunen.com/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://topikettunen.com/blog/incoherent-ramblings-about-llm-time/",
+      "title": "Incoherent Ramblings About LLM Time",
+      "description": "Fair warning: there’s no point to this post. I’ve had a bunch of half-finished thoughts about LLMs rolling around in my head for a good while now, and they don’t really fit together. So I’m just going to dump them here in whatever order they come out. Part of the blame goes to Graydon Hoare, the original creator of Rust, who wrote a journal entry about what LLMs have done to our profession. The blog has since been cleaned up and the entry is gone, so I can’t link to it. But it stuck with me, and",
+      "date": "2026-12-19",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>Fair warning: there’s no point to this post. I’ve had a bunch of half-finished thoughts about LLMs rolling around in my head for a good while now, and they don’t really fit together. So I’m just going to dump them here in whatever order they come out.</p> <p>Part of the blame goes to Graydon Hoare, the original creator of Rust, who wrote a journal entry about what LLMs have done to our profession. The blog has since been cleaned up and the entry is gone, so I can’t link to it. But it stuck with me, and…</p>"
+    },
+    {
+      "link": "https://topikettunen.com/blog/sila-dev-log-redesigning-syntax/",
+      "title": "Sila Dev Log: Redesigning The Syntax",
+      "description": "I started Sila a few years ago, had essentially working compiler for some very simple syntax compiling down to x86-64, and then left it alone for a couple of years. Life happens. I’m now picking it up again. With a fresh rewrite comes a fresh look at the language itself, and the first thing that didn’t survive the cobweb-dusting was the syntax. The Old Syntax Was Too Familiar This is roughly what Sila looked like before: SumSquares(Xs : [Int]) : Int => { var acc : Int := 0 for x in Xs { acc += x",
+      "date": "2026-12-09",
+      "topics": [
+        "compilers",
+        "programming-languages"
+      ],
+      "description_html": "<p>I started Sila a few years ago, had essentially working compiler for some very simple syntax compiling down to x86-64, and then left it alone for a couple of years. Life happens. I’m now picking it up again.</p> <p>With a fresh rewrite comes a fresh look at the language itself, and the first thing that didn’t survive the cobweb-dusting was the syntax.</p> <h2>The Old Syntax Was Too Familiar</h2> <p>This is roughly what Sila looked like before:</p> <pre>SumSquares(Xs : [Int]) : Int =&gt; {\n  var acc : Int := 0\n  for x in Xs { acc += x…</pre>"
+    },
+    {
+      "link": "https://topikettunen.com/blog/idiot-explores-jit-compilation/",
+      "title": "Idiot (Me!) Explores JIT Compilation",
+      "description": "For some years, I’ve been keeping an eye to Petalisp out of curiosity. Mainly from the point of view on how to do high performance computing in Common Lisp. For those out of the loop, Petalisp is a Common Lisp library for high-performance numerical computing, similar in spirit to Python’s NumPy and JAX, albeit differing in a sense that Petalisp focuses on more fundamental building blocks. So as Marco Heisig describes in the repo’s README.md , that it is not a substitute for these kind of librari",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": "<p>For some years, I’ve been keeping an eye to <a href=\"https://github.com/marcoheisig/Petalisp\">Petalisp</a> out of curiosity. Mainly from the point of view on how to do high performance computing in Common Lisp. For those out of the loop, Petalisp is a Common Lisp library for high-performance numerical computing, similar in spirit to Python’s NumPy and JAX, albeit differing in a sense that Petalisp focuses on more fundamental building blocks. So as Marco Heisig describes in the repo’s <code>README.md</code>, that it is not a substitute for these kind of librarie…</p>"
+    }
+  ]
+}

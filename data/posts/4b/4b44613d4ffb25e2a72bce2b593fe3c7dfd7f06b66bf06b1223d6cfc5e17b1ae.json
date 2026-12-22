@@ -1,0 +1,29 @@
+{
+  "url": "https://extractingcycles.com/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://extractingcycles.com/blog/ipv4-parsing-having-your-cake-and-eating-it-too/article/",
+      "title": "IPv4 Parsing: Having Your Cake and Eating It Too",
+      "description": "SWAR Zig SIMD IPv4 Update: a tuned version of this algorithm is now in Ada ! More on that at the end of the post. Again? Once again I got hooked on the deceptively simple problem of parsing IPv4. This time it happened while reading 192.168.1.1 is too short for SIMD . The gist: the fastest parser in his benchmark, simdzone ’s SSE one, loads 16 bytes at once, but an address can be as short as 7, so unless you can promise some padding at the end of your buffer, it reads out of bounds. Staying in bo",
+      "date": "2026-10-13",
+      "topics": [
+        "parsing",
+        "ip-addresses",
+        "performance"
+      ],
+      "description_html": "<p>SWAR Zig SIMD IPv4</p><blockquote><p><strong>Update:</strong> a tuned version of this algorithm is now in <a href=\"https://github.com/ada-url/ada\"><strong>Ada</strong></a>! More on that at the end of the post.</p></blockquote><h2>Again?</h2><p>Once again I got hooked on the deceptively simple problem of parsing IPv4. This time it happened while reading <a href=\"https://www.yagiz.co/simd-is-the-wrong-way-to-parse-ipv4\"><strong>192.168.1.1 is too short for SIMD</strong></a>. The gist: the fastest parser in his benchmark, <a href=\"https://github.com/NLnetLabs/simdzone\">simdzone</a>’s <code>SSE</code> one, loads 16 bytes at once, but an address can be as short as 7, so unless you can promise some padding at the end of your buffer, it reads out of bounds. Staying in bounds l…</p>"
+    },
+    {
+      "link": "https://extractingcycles.com/blog/the-ipv4-parser-ai-couldnt-have-written/article/",
+      "title": "The IPv4 Parser AI Couldn't Have Written",
+      "description": "SWAR Zig AI IPv4 Update: there’s a sequel! In IPv4 Parsing: Having Your Cake and Eating It Too I try to keep up with SIMD without reading a single byte out of bounds. I was reading Daniel Lemire’s blog, which I highly recommend; specifically: Parsing IP addresses quickly (portably, without SIMD magic) . Reading the title and given his track record, I braced myself for some sort of insane SWAR (SIMD Within A Register) parsing technique, maybe combined with obscure bit twiddling that I’m too stupi",
+      "date": "2026-06-20",
+      "topics": [
+        "parsing",
+        "ip-addresses",
+        "linux-networking"
+      ],
+      "description_html": "<p>SWAR Zig AI IPv4</p><blockquote><p><strong>Update:</strong> there’s a sequel! In <a href=\"https://extractingcycles.com/blog/ipv4-parsing-having-your-cake-and-eating-it-too/article/\"><strong>IPv4 Parsing: Having Your Cake and Eating It Too</strong></a> I try to keep up with SIMD without reading a single byte out of bounds.</p></blockquote><p>I was reading Daniel Lemire’s blog, which I highly recommend; specifically: <a href=\"https://lemire.me/blog/2025/12/27/parsing-ip-addresses-quickly-portably-without-simd-magic/\">Parsing IP addresses quickly (portably, without SIMD magic)</a>.</p><p>Reading the title and given his track record, I braced myself for some sort of insane SWAR (SIMD Within A Register) parsing technique, maybe combined with obscure bit twiddling that I’m too stupid to…</p>"
+    }
+  ]
+}

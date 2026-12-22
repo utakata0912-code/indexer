@@ -1,0 +1,17 @@
+{
+  "url": "https://ayles.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://ayles.github.io/doom-in-kernel/",
+      "title": "DOOM in the kernel, or fibers in eBPF",
+      "description": "DOOM is not supposed to run inside eBPF. Linux should reject a program like that before executing its first instruction. BPF has a tiny stack, five argument registers, and limited call depth. Recursion is forbidden. A loop must be finite not merely because the programmer says so, but in terms the verifier can prove. You cannot simply store a pointer in memory, load it later, and dereference it: the kernel must remember where it came from and what it is allowed to address. And yet an unmodified L",
+      "date": "2026-09-09",
+      "topics": [
+        "pointers",
+        "linux-kernel",
+        "ebpf"
+      ],
+      "description_html": "<p>DOOM is not supposed to run inside eBPF. Linux should reject a program like that before executing its first instruction.</p> <p>BPF has a tiny stack, five argument registers, and limited call depth. Recursion is forbidden. A loop must be finite not merely because the programmer says so, but in terms the verifier can prove. You cannot simply store a pointer in memory, load it later, and dereference it: the kernel must remember where it came from and what it is allowed to address.</p> <p>And yet an unmodified L…</p>"
+    }
+  ]
+}

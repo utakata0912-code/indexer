@@ -1,0 +1,36 @@
+{
+  "url": "https://samlaf.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://samlaf.github.io/programming/design-tradeoffs.html",
+      "title": "Design Tradeoffs",
+      "description": "Some choices show up in every corner of computing. A database, a network, a compiler and a UI framework each face the same choice under a different name, and each field tends to work out its answer alone. This collection gathers those choices. Each post takes one tradeoff and follows it across as many systems as I could find. The posts don’t build on each other. Read them in any order, and skip the ones that don’t interest you. Several of them are compendiums that grow as I find new examples. Op",
+      "date": "2026-12-18",
+      "topics": [
+        "reading"
+      ],
+      "description_html": "<p>Some choices show up in every corner of computing. A database, a network, a compiler and a UI framework each face the same choice under a different name, and each field tends to work out its answer alone. This collection gathers those choices. Each post takes one tradeoff and follows it across as many systems as I could find.</p> <p>The posts don’t build on each other. Read them in any order, and skip the ones that don’t interest you. Several of them are compendiums that grow as I find new examples.</p> <h2>Op…</h2>"
+    },
+    {
+      "link": "https://samlaf.github.io/programming/llm-scaling-cheat-sheet.html",
+      "title": "LLM scaling techniques cheat sheet",
+      "description": "Transformers won the hardware lottery by getting rid of recurrence: the whole sequence becomes one big matmul, and GPUs love big matmuls. What took me longer to notice is that next-token prediction is the same idea applied to the loss . With a causal mask and teacher forcing, a single forward pass over a 4k-token sequence yields 4k training examples, with no sequential rollout. That move — remove a sequential dependency, or hide the cost of one — comes back at every layer of the stack, from pipe",
+      "date": "2026-12-14",
+      "topics": [
+        "llms",
+        "transformers"
+      ],
+      "description_html": "<p>Transformers won the <a href=\"https://arxiv.org/abs/2009.06489\">hardware lottery</a> by getting rid of recurrence: the whole sequence becomes one big matmul, and GPUs love big matmuls. What took me longer to notice is that next-token prediction is the same idea applied to the <em>loss</em>. With a causal mask and teacher forcing, a single forward pass over a 4k-token sequence yields 4k training examples, with no sequential rollout. That move — remove a sequential dependency, or hide the cost of one — comes back at every layer of the stack, from pipel…</p>"
+    },
+    {
+      "link": "https://samlaf.github.io/programming/carving-a-database-at-its-joints.html",
+      "title": "Carving a database at its joints",
+      "description": "[The second principle is] that of dividing things again by classes, where the natural joints are, and not trying to break any part, after the manner of a bad carver. – Plato, Phaedrus 265e Database engine and its interfaces Three choices: replicate, split, validate Replication: where data is copied Splitting: where data divides Validation: where accesses meet Four designs up close Aurora: the log is the database CockroachDB: every range decides for itself DSQL: every layer its own fleet Calvin:",
+      "date": "2026-12-08",
+      "topics": [
+        "databases"
+      ],
+      "description_html": "<blockquote> <p>[The second principle is] that of dividing things again by classes, where the natural joints are, and not trying to break any part, after the manner of a bad carver. – Plato, <em>Phaedrus</em> 265e</p> </blockquote> <ul> <li><a href=\"https://samlaf.github.io/programming/carving-a-database-at-its-joints.html#database-engine-and-its-interfaces\">Database engine and its interfaces</a></li> <li><a href=\"https://samlaf.github.io/programming/carving-a-database-at-its-joints.html#three-choices-replicate-split-validate\">Three choices: replicate, split, validate</a> <ul> <li><a href=\"https://samlaf.github.io/programming/carving-a-database-at-its-joints.html#replication-where-data-is-copied\">Replication: where data is copied</a></li> <li><a href=\"https://samlaf.github.io/programming/carving-a-database-at-its-joints.html#splitting-where-data-divides\">Splitting: where data divides</a></li> <li><a href=\"https://samlaf.github.io/programming/carving-a-database-at-its-joints.html#validation-where-accesses-meet\">Validation: where accesses meet</a></li> </ul> </li> <li><a href=\"https://samlaf.github.io/programming/carving-a-database-at-its-joints.html#four-designs-up-close\">Four designs up close</a> <ul> <li><a href=\"https://samlaf.github.io/programming/carving-a-database-at-its-joints.html#aurora-the-log-is-the-database\">Aurora: the log is the database</a></li> <li><a href=\"https://samlaf.github.io/programming/carving-a-database-at-its-joints.html#cockroachdb-every-range-decides-for-itself\">CockroachDB: every range decides for itself</a></li> <li><a href=\"https://samlaf.github.io/programming/carving-a-database-at-its-joints.html#dsql-every-layer-its-own-fleet\">DSQL: every layer its own fleet</a></li> <li><a href=\"https://samlaf.github.io/programming/carving-a-database-at-its-joints.html#calvin-the-log-comes-first\">Calvin:…</a></li></ul></li></ul>"
+    }
+  ]
+}

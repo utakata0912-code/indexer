@@ -1,0 +1,38 @@
+{
+  "url": "https://niklasbuschmann.github.io/feed",
+  "posts": [
+    {
+      "link": "https://niklasbuschmann.github.io/dark-mode/",
+      "title": "Automatic CSS dark mode",
+      "description": "CSS supports automatic adaptation to the system’s color scheme using the function light-dark() . It can be enabled by applying color-scheme to the root. The color value light-dark($light, $dark) then automatically applies the corresponding color depending the applied mode. A minimal working example would be: body { color-scheme : light dark ; background : light-dark( white , black ); color : light-dark( black , white ); } Light or dark mode can also be forced by applying color-scheme: light or c",
+      "date": "2026-12-13",
+      "topics": [
+        "colors",
+        "dark-mode"
+      ],
+      "description_html": "<p>CSS supports automatic adaptation to <a href=\"https://developer.mozilla.org/en/docs/Web/CSS/Reference/Properties/color-scheme\">the system’s color scheme</a> using <a href=\"https://developer.mozilla.org/en/docs/Web/CSS/Reference/Values/color_value/light-dark\">the function</a> <code>light-dark()</code>. It can be enabled by applying <code>color-scheme</code> to the root. The color value <code>light-dark($light, $dark)</code> then automatically applies the corresponding color depending the applied mode.</p> <p>A minimal working example would be:</p> <pre><code>body {\n  color-scheme: light dark;\n  background: light-dark(white, black);\n  color: light-dark(black, white);\n}</code></pre> <p>Light or dark mode can also be forced by applying <code>color-scheme: light</code> or <code>color-scheme…</code></p>"
+    },
+    {
+      "link": "https://niklasbuschmann.github.io/cramer-rao/",
+      "title": "Proof of the multivariate Cramér-Rao bound",
+      "description": "How accurately can an unknown parameter be estimated from a finite sample? The Cramér-Rao bound provides a lower limit on the variance of an estimator: I ( θ ) ⪰ ∂ θ ⟨ X ⟩ ⊺ Σ − 1 ∂ θ ⟨ X ⟩ \\mathbf I(\\boldsymbol\\theta) \\succeq \\partial_{\\boldsymbol{\\theta}}\\langle\\mathbf X\\rangle^\\intercal\\boldsymbol{\\Sigma}^{-1}\\partial_{\\boldsymbol{\\theta}}\\langle\\mathbf X\\rangle I ( θ ) ⪰ ∂ θ ⟨ X ⟩ ⊺ Σ − 1 ∂ θ ⟨ X ⟩ The multivariate case can be proven by the fact that the mean ⟨ ∂ θ ln P ⟩ = ∂ θ ( 1 ) \\langle",
+      "date": "2026-09-01",
+      "topics": [
+        "statistics",
+        "estimation",
+        "linear-algebra"
+      ],
+      "description_html": "<p>How accurately can an unknown parameter be estimated from a finite sample? The <a href=\"https://en.wikipedia.org/wiki/Cram%C3%A9r%E2%80%93Rao_bound\">Cramér-Rao bound</a> provides a lower limit on the variance of an estimator:</p> I(θ)⪰∂θ​⟨X⟩⊺Σ−1∂θ​⟨X⟩ <p>The multivariate case can be proven by the fact that the mean ⟨∂θ​lnP⟩=∂θ​(1) vanishes and that any covariance matrix is positive semi-definite Σ≡Cov(X,X)⪰0.</p> <p>From this follows the positive semi-definiteness of the following matrix, where δX≡X−⟨X⟩:</p> (⟨(∂θ​lnP)2⟩⟨δX∂θ​lnP⟩​⟨δX∂θ​lnP⟩⊺⟨δXδX⊺⟩​)=(I(θ)∂θ​⟨X⟩​∂θ​⟨X⟩⊺Σ​)⪰0 <p>The diago…</p>"
+    },
+    {
+      "link": "https://niklasbuschmann.github.io/options/",
+      "title": "The Black-Scholes equation",
+      "description": "When writing an option, the market maker will hedge his exposure by buying stock of the amount equal to the first derivative of the option with respect to the underlying ∂ V ∂ S \\frac{\\partial V}{\\partial S} ∂ S ∂ V . When S S S changes by some amount, the change in price of the option will be compensated up to first order by the change of S S S . However, the option price is convex in regard to the stock price, thus the amount of stock held ∂ V ∂ S \\frac{\\partial V}{\\partial S} ∂ S ∂ V decrease",
+      "date": "2026-01-22",
+      "topics": [
+        "equations"
+      ],
+      "description_html": "<p>When writing an option, the market maker will hedge his exposure by buying stock of the amount equal to the first derivative of the option with respect to the underlying ∂S∂V​. When S changes by some amount, the change in price of the option will be compensated up to first order by the change of S.</p> <p>However, the option price is convex in regard to the stock price, thus the amount of stock held ∂S∂V​ decreases when S decreases and increase when S increases. In other words: the market maker always…</p>"
+    }
+  ]
+}

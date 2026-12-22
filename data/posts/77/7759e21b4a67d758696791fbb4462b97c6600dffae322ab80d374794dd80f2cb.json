@@ -1,0 +1,38 @@
+{
+  "url": "https://clay.fyi/atom.xml",
+  "posts": [
+    {
+      "link": "https://clay.fyi/blog/duckdb-is-all-you-need-for-opentelemetry-data/",
+      "title": "How to stream OpenTelemetry data to Iceberg and DuckLake with just DuckDB",
+      "description": "Is duckdb all you need for storing and querying OTel? In a previous post about OpenTelemetry, parquet, and data lakehouses, I mentioned difficulties when you want to push lots of metrics, logs, or traces to object storage with an Iceberg catalog like Amazon S3 Tables. A couple people messaged me, shared expletives, and said the same. Some good news: there has been progress around this in the DuckDB ecosystem with the new DuckLake 1.0 standard, Iceberg extension features , and the Quack Protocol",
+      "date": "2026-06-02",
+      "topics": [
+        "duckdb",
+        "databases"
+      ],
+      "description_html": "<h4>Is duckdb all you need for storing and querying OTel?</h4> <p>In a <a href=\"https://clay.fyi/blog/cheap-opentelemetry-lakehouses-parquet-duckdb-iceberg/\">previous post</a> about OpenTelemetry, parquet, and data lakehouses, I mentioned difficulties when you want to push lots of metrics, logs, or traces to object storage with an Iceberg catalog like Amazon S3 Tables. A couple people messaged me, shared expletives, and said the same.</p> <p>Some good news: there has been progress around this in the DuckDB ecosystem with the new <a href=\"https://ducklake.select/2026/04/13/ducklake-10/\">DuckLake 1.0</a> standard, <a href=\"https://duckdb.org/2026/05/29/new-iceberg-features\">Iceberg extension features</a>, and the <a href=\"https://github.com/smithclay/canardstack\">Quack Protocol</a>.…</p>"
+    },
+    {
+      "link": "https://clay.fyi/blog/build-your-own-claude-code-cloud-swarm/",
+      "title": "New task orchestration in Claude Code 2.1.19 lets you build background agents in the cloud",
+      "description": "Personal background agents in dangerous mode are a few hundred lines of code away with the 2.0.19 release of Claude Code. This matters because running 4+ coding agents at a time, including fully autonomous agents that run for multiple days , is quickly becoming a reality. This post is about some emerging patterns when you want to connect Claude Code sessions together in multiple cloud VMs without going full-on Gastown . The urgency behind all of this is related to security and prompt injection a",
+      "date": "2026-01-27",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Personal background agents in dangerous mode are a few hundred lines of code away with the 2.0.19 release of Claude Code. This matters because running 4+ coding agents at a time, <a href=\"https://www.theregister.com/2026/01/22/cursor_ai_wrote_a_browser/\">including fully autonomous agents that run for multiple days</a>, is quickly becoming a reality.</p> <p>This post is about some emerging patterns when you want to connect Claude Code sessions together in multiple cloud VMs <a href=\"https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04\">without going full-on Gastown</a>. The urgency behind all of this is related to <a href=\"https://medium.com/@peltomakiw/how-a-single-email-turned-my-clawdbot-into-a-data-leak-1058792e783a\">security and prompt injection att…</a></p>"
+    },
+    {
+      "link": "https://clay.fyi/blog/cheap-opentelemetry-lakehouses-parquet-duckdb-iceberg/",
+      "title": "Cheap OpenTelemetry lakehouses with parquet, duckdb and Iceberg",
+      "description": "What if all your observability data was just parquet files? If you work in SRE, DevOps, or observability it might be time to introduce yourself to the data engineers and understand what's going on with lakehouses, columnar storage, and a bewildering number of projects from the Apache Foundation. Some of the most interesting developments in observability in late 2025 are coming from analytics. For people who have tuned out everything related to data warehouses since Hadoop: Columnar storage forma",
+      "date": "2025-12-02",
+      "topics": [
+        "databases",
+        "parquet",
+        "observability"
+      ],
+      "description_html": "<h4>What if all your observability data was just parquet files?</h4> <p>If you work in SRE, DevOps, or observability it might be time to introduce yourself to the data engineers and understand what's going on with lakehouses, columnar storage, and a <a href=\"https://projects.apache.org/projects.html?category#big-data\">bewildering number of projects</a> from the Apache Foundation. Some of the most interesting developments in observability in late 2025 are coming from analytics.</p> <p>For people who have tuned out everything related to data warehouses since Hadoop:</p> <ol> <li>Columnar storage forma…</li></ol>"
+    }
+  ]
+}

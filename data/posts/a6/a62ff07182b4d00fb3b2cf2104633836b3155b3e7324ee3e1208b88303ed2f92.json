@@ -1,0 +1,36 @@
+{
+  "url": "https://taavi.wtf/posts/index.xml",
+  "posts": [
+    {
+      "link": "https://taavi.wtf/posts/grafana-assistant/",
+      "title": "Disabling Grafana Assistant on a self-hosted instance",
+      "description": "In case anyone else has upgraded their self-hosted Grafana instance to 13.4 recently and is looking for the switch to get rid of the ✨️️ Assistant pushing: [plugins] disable_plugins = grafana-assistantonboarding-app or, in environment variable form: GF_PLUGINS_DISABLE_PLUGINS = \"grafana-assistantonboarding-app\"",
+      "date": "2026-12-10",
+      "topics": [
+        "grafana"
+      ],
+      "description_html": "<p>In case anyone else has upgraded their self-hosted Grafana instance to 13.4 recently and is looking for the switch to get rid of the <em>✨️️ Assistant</em> pushing:</p> <pre><code>[plugins]\ndisable_plugins = grafana-assistantonboarding-app\n</code></pre><p>or, in environment variable form:</p> <pre><code>GF_PLUGINS_DISABLE_PLUGINS=\"grafana-assistantonboarding-app\"\n</code></pre>"
+    },
+    {
+      "link": "https://taavi.wtf/posts/edif/",
+      "title": "Monitoring my DNS zones with Prometheus",
+      "description": "Recurring readers might remember that I self-host large portitions of the infrastructure serving my domain names. However, for redundancy my DNS zones are replicated to third-party secondary name server providers 1 , and even if I hosted all the authoritative name servers by myself, there are many ways for things to go wrong outside of systems you control (just ask Codeberg as a singular example). I already use Prometheus for monitoring other parts of my infrastructure, so naturally I wanted to",
+      "date": "2026-12-05",
+      "topics": [
+        "prometheus",
+        "dns"
+      ],
+      "description_html": "<p>Recurring readers <a href=\"https://taavi.wtf/posts/hetzner-auto-revdns/\">might remember</a> that I self-host large portitions of the infrastructure serving my domain names. However, for redundancy my DNS zones are replicated to third-party secondary name server providers<a href=\"https://taavi.wtf/posts/edif/#fn:1\">1</a>, and even if I hosted all the authoritative name servers by myself, there are many ways for things to go wrong outside of systems you control (just <a href=\"https://codeberg.org/Codeberg/Community/issues/3295\">ask Codeberg</a> as a singular example).</p> <p>I already use <a href=\"https://prometheus.io/\">Prometheus</a> for monitoring other parts of my infrastructure, so naturally I wanted to ge…</p>"
+    },
+    {
+      "link": "https://taavi.wtf/posts/wikimedia-hackathon-nwe-2026/",
+      "title": "Wikimedia Hackathon Northwestern Europe 2026",
+      "description": "Wikimedia Nederland organised a new type of event this year, the Wikimedia Hackathon Northwestern Europe 2026 , which was held last weekend in Arnhem , the Netherlands. And I'm very happy they did, since unlike last years , I will unfortunately be missing from the \"main\" Wikimedia Hackathon (which is happening in Milan at the start of May). I continue to believe the primary reason for these events existing is the ability to connect with old and new friends in person. That being said, I did get a",
+      "date": "2026-03-18",
+      "topics": [
+        "wikimedia"
+      ],
+      "description_html": "<p><a href=\"https://meta.wikimedia.org/wiki/Wikimedia_Nederland\">Wikimedia Nederland</a> organised a new type of event this year, the <a href=\"https://www.mediawiki.org/wiki/Wikimedia_Hackathon_Northwestern_Europe_2026\">Wikimedia Hackathon Northwestern Europe 2026</a>, which was held last weekend in <a href=\"https://en.wikipedia.org/wiki/Arnhem\">Arnhem</a>, the Netherlands. And I'm very happy they did, since <a href=\"https://taavi.wtf/posts/wikimedia-hackathon-athens-2023/\">unlike</a> <a href=\"https://taavi.wtf/posts/wikimedia-hackathon-tallinn-2024/\">last</a> <a href=\"https://taavi.wtf/posts/wikimedia-hackathon-istanbul-2025/\">years</a>, I will unfortunately be missing from the \"main\" Wikimedia Hackathon (which is happening in Milan at the start of May).</p> <p>I continue to believe the primary reason for these events existing is the ability to connect with old and new friends in person. That being said, I did get a bi…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.pkh.me/rss.xml",
+  "posts": [
+    {
+      "link": "http://blog.pkh.me/p/49-float-and-integer-arithmetic-follow-two-different-paradigms.html",
+      "title": "Float and integer arithmetic follow two different paradigms",
+      "description": "When working with floats, we tend to reuse the more familiar integer arithmetic patterns. More specifically, we always try to prevent a disaster rather than reacting to it. I keep noticing this pattern over and over again, and seeing that LLMs still get it wrong most of the time means that, either I am wrong, or everyone else is; it's obviously the latter, and I'm going to explain why. Integer arithmetic safety I wrote before about the issue with checking the result of integer arithmetic after t",
+      "date": "2026-10-04",
+      "topics": [
+        "numbers",
+        "floating-point"
+      ],
+      "description_html": "<p>When working with floats, we tend to reuse the more familiar integer arithmetic patterns. More specifically, we always try to prevent a disaster rather than reacting to it. I keep noticing this pattern over and over again, and seeing that LLMs still get it wrong most of the time means that, either I am wrong, or everyone else is; it's obviously the latter, and I'm going to explain why.</p> <h2>Integer arithmetic safety</h2> <p>I wrote before about the issue with <a href=\"http://blog.pkh.me/p/37-gcc-undefined-behaviors-are-getting-wild.html\">checking the result of integer arithmetic <em>after</em> t…</a></p>"
+    },
+    {
+      "link": "http://blog.pkh.me/p/48-a-series-of-tricks-and-techniques-i-learned-doing-tiny-glsl-demos.html",
+      "title": "A series of tricks and techniques I learned doing tiny GLSL demos",
+      "description": "In the past two months or so, I spent some time making tiny GLSL demos. I wrote an article about the first one, Red Alp . There, I went into details about the whole process, so I recommend to check it out first if you're not familiar with the field. We will look at 4 demos: Moonlight , Entrance 3 , Archipelago , and Cutie . But this time, for each demo, we're going to cover one or two things I learned from it. It won't be a deep dive into every aspect because it would be extremely redundant. Ins",
+      "date": "2025-12-07",
+      "topics": [
+        "graphics-programming",
+        "demos"
+      ],
+      "description_html": "<p>In the past two months or so, I spent some time making tiny GLSL demos. I wrote an article about the first one, <a href=\"http://blog.pkh.me/p/45-code-golfing-a-tiny-demo-using-maths-and-a-pinch-of-insanity.html\">Red Alp</a>. There, I went into details about the whole process, so I recommend to check it out first if you're not familiar with the field.</p> <p><img src=\"http://blog.pkh.me/img/demo-tricks/thumb.jpg\" alt=\"preview of the 4 demos\"></p> <p>We will look at 4 demos: <a href=\"http://blog.pkh.me/p/48-a-series-of-tricks-and-techniques-i-learned-doing-tiny-glsl-demos.html#Moonlight\">Moonlight</a>, <a href=\"http://blog.pkh.me/p/48-a-series-of-tricks-and-techniques-i-learned-doing-tiny-glsl-demos.html#Entrance3\">Entrance 3</a>, <a href=\"http://blog.pkh.me/p/48-a-series-of-tricks-and-techniques-i-learned-doing-tiny-glsl-demos.html#Archipelago\">Archipelago</a>, and <a href=\"http://blog.pkh.me/p/48-a-series-of-tricks-and-techniques-i-learned-doing-tiny-glsl-demos.html#Cutie\">Cutie</a>. But this time, for each demo, we're going to cover one or two things I learned from it. It won't be a deep dive into every aspect because it would be extremely redundant. Instead,…</p>"
+    },
+    {
+      "link": "http://blog.pkh.me/p/47-text-rendering-and-effects-using-gpu-computed-distances.html",
+      "title": "Text rendering and effects using GPU-computed distances",
+      "description": "Text rendering is cursed . Anyone who has worked on text will tell you the same; whether it's about layout, bi-directional, shaping, Unicode, or the rendering itself, it's never a completely solved problem. In my personal case, I've been working on trying to render text in the context of a compositing engine for creative content. I needed crazy text effects, and I needed them to be reasonably fast, which implied working with the GPU as much as possible. The distance field was an obvious requirem",
+      "date": "2025-11-01",
+      "topics": [
+        "gpu",
+        "fonts"
+      ],
+      "description_html": "<p>Text rendering is <em>cursed</em>. Anyone who has worked on text will tell you the same; whether it's about layout, bi-directional, shaping, Unicode, or the rendering itself, it's never a completely solved problem. In my personal case, I've been working on trying to render text in the context of a compositing engine for creative content. I needed crazy text effects, and I needed them to be reasonably fast, which implied working with the GPU as much as possible. The distance field was an obvious requireme…</p>"
+    }
+  ]
+}

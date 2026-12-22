@@ -1,0 +1,34 @@
+{
+  "url": "https://citizen428.net/index.xml",
+  "posts": [
+    {
+      "link": "https://citizen428.net/blog/c-like-bit-flags-ruby/",
+      "title": "C-like bit flags in Ruby",
+      "description": "I recently needed some C-like bit flags in Ruby. There’s the bit_flag gem for this, but I didn’t particularly like its API. I also don’t think such a small feature justifies taking on a dependency. So I decided to roll my own. This is how it works: Permission = BitFlags . for ( :execute , :write , :read ) permissions = Permission . read | Permission . execute Permission . read? ( permissions ) #=> true Permission . write? ( permissions ) #=> false Permission . execute? ( permissions ) #=> true I",
+      "date": "2026-11-11",
+      "topics": [
+        "ruby",
+        "binary-bits"
+      ],
+      "description_html": "<p>I recently needed some C-like bit flags in Ruby. There’s the <a href=\"https://rubygems.org/gems/bit_flag/\"><code>bit_flag</code> gem</a> for this, but I didn’t particularly like its API. I also don’t think such a small feature justifies taking on a dependency. So I decided to roll my own. This is how it works:</p> <pre><code>Permission = BitFlags.for(:execute, :write, :read)\n\npermissions = Permission.read | Permission.execute\nPermission.read?(permissions)    #=&gt; true\nPermission.write?(permissions)   #=&gt; false\nPermission.execute?(permissions) #=&gt; true\n</code></pre><p>It also works quite nicely…</p>"
+    },
+    {
+      "link": "https://citizen428.net/blog/x-clacks-overhead-gnu-terry-pratchett/",
+      "title": "X-Clacks-Overhead: GNU Terry Pratchett",
+      "description": "It’s no secret that I’m a big fan of Sir Terry Pratchett’s writing. So I was delighted when I found out that the users of /r/discworld came up with an unofficial HTTP Header to commemorate the author: X-Clacks-Overhead: GNU Terry Pratchett # Going Postal In case the above doesn’t immediately make sense, here’s the explanation: In his excellent 2004 novel Going Postal , Sir Terry describes a system of visual telegraph towers, colloquially referred to as “clacks”. As a tribute to fictitious invent",
+      "date": "2026-10-12",
+      "topics": [],
+      "description_html": "<p>It’s no secret that I’m a big fan of Sir Terry Pratchett’s writing. So I was delighted when I found out that the users of <strong>/r/discworld</strong> <a href=\"https://www.reddit.com/r/discworld/comments/2yt9j6/gnu_terry_pratchett/\">came up</a> with an unofficial HTTP Header to commemorate the author:</p> <pre><code>X-Clacks-Overhead: GNU Terry Pratchett\n</code></pre><h2> <a href=\"https://citizen428.net/blog/x-clacks-overhead-gnu-terry-pratchett/#going-postal\">#</a>Going Postal </h2> <p>In case the above doesn’t immediately make sense, here’s the explanation: In his excellent 2004 novel <a href=\"https://en.wikipedia.org/wiki/Going_Postal\">Going Postal</a>, Sir Terry describes a system of visual telegraph towers, colloquially referred to as “clacks”. As a tribute to fictitious inventor…</p>"
+    },
+    {
+      "link": "https://citizen428.net/blog/writing-ruby-extensions-odin/",
+      "title": "Writing Ruby Extensions in Odin",
+      "description": "Over 15 years ago, I published this short post about how to write a very basic Ruby extension in C. A few weeks ago I got curious what the same extension would look like in Odin , a language I very much enjoy. I just realized that I never published the draft I started back then, so let’s fix that. # Wrapping ruby.h Odin makes it very easy to bind to C . You could do everything in one file, but I decided to split it up and put the wrapper in ext/person/ruby.odin . package person import \"core:c\" /",
+      "date": "2026-07-21",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": "<p>Over 15 years ago, I published <a href=\"https://citizen428.net/blog/ruby-going-to-the-c-side/\">this short post</a> about how to write a very basic Ruby extension in C.</p> <p>A few weeks ago I got curious what the same extension would look like in <a href=\"https://odin-lang.org/\">Odin</a>, a language I very much enjoy. I just realized that I never published the draft I started back then, so let’s fix that.</p> <h2> <a href=\"https://citizen428.net/blog/writing-ruby-extensions-odin/#wrapping-rubyh\">#</a>Wrapping <code>ruby.h</code> </h2> <p>Odin makes it very easy to <a href=\"https://odin-lang.org/news/binding-to-c/\">bind to C</a>. You could do everything in one file, but I decided to split it up and put the wrapper in <code>ext/person/ruby.odin</code>.</p> <pre><code>package person\n\nimport \"core:c\"\n\n// ru…</code></pre>"
+    }
+  ]
+}

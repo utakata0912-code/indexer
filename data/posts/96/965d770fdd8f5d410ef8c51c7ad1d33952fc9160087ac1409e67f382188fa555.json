@@ -1,0 +1,37 @@
+{
+  "url": "https://alexshtf.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://alexshtf.github.io/2026/11/02/PartialMin.html",
+      "title": "The unreasonable effectiveness of partial minimization",
+      "description": "Intro Machine learning researchers typically come with a strong probabilistic background, but are rarely formally educated in optimization. But one simple trick many researchers coming from an optimization background know is the trick of partial minimization - taking a function and minimizing it over one part of its variables: \\[g(\\boldsymbol x) = \\min_{\\boldsymbol y} f(\\boldsymbol x, \\boldsymbol y).\\] Namely, we take a multivariate function, partition its parameters into two blocks, \\(\\boldsymb",
+      "date": "2026-11-02",
+      "topics": [
+        "optimization",
+        "machine-learning"
+      ],
+      "description_html": "<h1>Intro</h1> <p>Machine learning researchers typically come with a strong probabilistic background, but are rarely formally educated in optimization. But one simple trick many researchers coming from an optimization background know is the trick of partial minimization - taking a function and minimizing it over one part of its variables:</p> \\[g(\\boldsymbol x) = \\min_{\\boldsymbol y} f(\\boldsymbol x, \\boldsymbol y).\\] <p>Namely, we take a multivariate function, partition its parameters into two blocks, \\(\\boldsymb…</p>"
+    },
+    {
+      "link": "https://alexshtf.github.io/2026/07/01/Spectrum-Moreau.html",
+      "title": "When Eigenvalues Collide",
+      "description": "📝 This series contents became a paper ( preprint , code )! Intro Up until now in the series we discussed mainly the expressive power of different variants of our model family, \\[f({\\boldsymbol x};{\\boldsymbol A}_{0..n}) = \\lambda_k \\Bigl({\\boldsymbol A}_0 + \\sum_{i=1}^n x_i {\\boldsymbol A}_i\\Bigr),\\] where each \\(\\boldsymbol A_i\\) is a symmetric matrix. In this post we tackle a different angle - the speed of learning from data. The optimization literature is full of results on the rate of conver",
+      "date": "2026-07-01",
+      "topics": [
+        "linear-algebra"
+      ],
+      "description_html": "<p>📝 This series contents became a paper (<a href=\"https://arxiv.org/abs/2608.08003\">preprint</a>, <a href=\"https://github.com/alexshtf/spectral_neuron_paper\">code</a>)!</p> <p> <a href=\"https://colab.research.google.com/github/alexshtf/alexshtf.github.io/blob/master/assets/power_spectrum_moreau.ipynb\"> <img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"> </a> </p> <h1>Intro</h1> <p>Up until now in the series we discussed mainly the expressive power of different variants of our model family,</p> \\[f({\\boldsymbol x};{\\boldsymbol A}_{0..n}) = \\lambda_k \\Bigl({\\boldsymbol A}_0 + \\sum_{i=1}^n x_i {\\boldsymbol A}_i\\Bigr),\\] <p>where each \\(\\boldsymbol A_i\\) is a symmetric matrix. In this post we tackle a different angle - the speed of learning from data.</p> <p>The optimization literature is full of results on the rate of convergen…</p>"
+    },
+    {
+      "link": "https://alexshtf.github.io/2026/03/15/Spectrum-Banded.html",
+      "title": "Cheaper eigenvalue training and inference",
+      "description": "📝 This series contents became a paper ( preprint , code )! Intro In the last post we discussed the meaning of our model family \\[f({\\boldsymbol x};{\\boldsymbol A}_{0..n}) = \\lambda_k \\Bigl({\\boldsymbol A}_0 + \\sum_{i=1}^n x_i {\\boldsymbol A}_i\\Bigr),\\] where each \\(\\boldsymbol A_i\\) is a symmetric matrix. In the last post we discussed what these models predict, and how we can explain them to ourselves and other stakeholders. Before that, we also discussed GPU acceleration to make training and in",
+      "date": "2026-03-15",
+      "topics": [
+        "linear-algebra",
+        "machine-learning"
+      ],
+      "description_html": "<p>📝 This series contents became a paper (<a href=\"https://arxiv.org/abs/2608.08003\">preprint</a>, <a href=\"https://github.com/alexshtf/spectral_neuron_paper\">code</a>)!</p> <p> <a href=\"https://colab.research.google.com/github/alexshtf/alexshtf.github.io/blob/master/assets/spectrum_power_tridiagonal.ipynb\"> <img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"> </a> </p> <h1>Intro</h1> <p>In the last post we discussed the meaning of our model family</p> \\[f({\\boldsymbol x};{\\boldsymbol A}_{0..n}) = \\lambda_k \\Bigl({\\boldsymbol A}_0 + \\sum_{i=1}^n x_i {\\boldsymbol A}_i\\Bigr),\\] <p>where each \\(\\boldsymbol A_i\\) is a symmetric matrix. In the last post we discussed what these models predict, and how we can explain them to ourselves and other stakeholders. Before that, we also discussed GPU acceleration to make training and infer…</p>"
+    }
+  ]
+}

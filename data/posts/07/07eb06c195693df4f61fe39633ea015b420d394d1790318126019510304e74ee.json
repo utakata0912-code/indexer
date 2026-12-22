@@ -1,0 +1,34 @@
+{
+  "url": "http://feeds.feedburner.com/PaulosYibelo-OfficalBlog",
+  "posts": [
+    {
+      "link": "http://www.evil.blog/2015/01/facebooks-oculus-exploiting.html",
+      "title": "Facebook’s Oculus – Cross-Site Content Hijacking (XSCH) to Bypass SOP",
+      "description": "Flash's Same Origin Policy can be relaxed through a crossdomain.xml file. For example, this policy allows Flash content from any origin to read cross-domain responses: <cross-domain-policy> <allow-access-from domain=\"*\" /> </cross-domain-policy> I was hunting on Facebook and I gave the Oculus subdomains a shot. Everything looked fine except developer.oculus.com : <allow-access-from domain=\"*.oculus.com\" secure=\"true\"/> Interestingly, support.oculus.com ran Zendesk, which allowed image attachment",
+      "date": "2026-12-13",
+      "topics": [
+        "website-security",
+        "domain-names"
+      ],
+      "description_html": " <p> Flash's Same Origin Policy can be relaxed through a <code>crossdomain.xml</code> file. For example, this policy allows Flash content from any origin to read cross-domain responses: </p> <pre><code>&lt;cross-domain-policy&gt;\n    &lt;allow-access-from domain=\"*\" /&gt;\n&lt;/cross-domain-policy&gt;</code></pre> <p> I was hunting on Facebook and I gave the Oculus subdomains a shot. Everything looked fine except <code>developer.oculus.com</code>: </p> <pre><code>&lt;allow-access-from domain=\"*.oculus.com\" secure=\"true\"/&gt;</code></pre> <p> Interestingly, <code>support.oculus.com</code> ran Zendesk, which allowed image attachments…</p>"
+    },
+    {
+      "link": "http://www.evil.blog/2015/03/facebook-another-linkshim-bypass.html",
+      "title": "Facebook: Another Linkshim Bypass",
+      "description": "This is the third bug I've found in Facebook's continue parameter in six months. The previous two were a Linkshim bypass and an XSS. I was playing with challenge 4 of prompt.ml . The interesting part was that the regex validated decodeURIComponent(input) , while script.src consumed the original input. Two different interpretations of the same URL. Consider how browsers interpret URL credentials: new URL(\"https://example.com@other.example/\").hostname // \"other.example\" I wondered whether Facebook",
+      "date": "2026-12-13",
+      "topics": [
+        "urls"
+      ],
+      "description_html": " <p> This is the third bug I've found in Facebook's <code>continue</code> parameter in six months. The previous two were a Linkshim bypass and an XSS. </p> <p> I was playing with challenge 4 of <a href=\"https://prompt.ml\">prompt.ml</a>. The interesting part was that the regex validated <code>decodeURIComponent(input)</code>, while <code>script.src</code> consumed the original input. Two different interpretations of the same URL. </p> <p> Consider how browsers interpret URL credentials: </p> <pre><code>new URL(\"https://example.com@other.example/\").hostname\n// \"other.example\"</code></pre> <p> I wondered whether Facebook's…</p>"
+    },
+    {
+      "link": "http://www.evil.blog/2024/12/doubleclickjacking-what.html",
+      "title": "DoubleClickjacking: A New Era of UI Redressing",
+      "description": "Classic clickjacking has become increasingly impractical. Between X-Frame-Options , CSP's frame-ancestors , and browsers defaulting cookies to SameSite=Lax , even if an attacker site can frame a site, the framed site would be unauthenticated. This significantly reduces the risk of successful clickjacking attacks, as most interesting functionality on websites typically require authentication. But what if we didn't need an iframe at all? DoubleClickjacking is a variation on this classic theme: ins",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "<blockquote></blockquote> <p> Classic clickjacking has become increasingly impractical. Between <code>X-Frame-Options</code>, CSP's <code>frame-ancestors</code>, and browsers defaulting cookies to <code>SameSite=Lax</code>, even if an attacker site can frame a site, the framed site would be unauthenticated. This significantly reduces the risk of successful clickjacking attacks, as most interesting functionality on websites typically require authentication. But what if we didn't need an iframe at all? </p> <p> DoubleClickjacking is a variation on this classic theme: instea…</p>"
+    }
+  ]
+}

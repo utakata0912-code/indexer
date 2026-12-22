@@ -1,0 +1,35 @@
+{
+  "url": "https://mwylot.net/index.xml",
+  "posts": [
+    {
+      "link": "https://mwylot.net/post/llm-vs-switch-statement/",
+      "title": "Stop Letting an LLM Decide What a Switch Statement Should",
+      "description": "There’s an “agent” on the architecture slide that you can no longer predict, can no longer budget, and can’t put a reliability date on. Once it’s in, the control flow lives inside a framework you don’t own, and the highest-leverage fix tends to look like a step backward: pull the control flow back into plain code, sometimes by deleting the framework outright. A sports-media company’s broadcast-transcript narrative pipeline — the exact kind of system everyone now insists on calling “agentic” — ra",
+      "date": "2026-12-08",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>There’s an “agent” on the architecture slide that you can no longer predict, can no longer budget, and can’t put a reliability date on. Once it’s in, the control flow lives inside a framework you don’t own, and the highest-leverage fix tends to look like a step backward: pull the control flow back into plain code, sometimes by deleting the framework outright. A sports-media company’s broadcast-transcript narrative pipeline — the exact kind of system everyone now insists on calling “agentic” — ra…</p>"
+    },
+    {
+      "link": "https://mwylot.net/post/trust-a-number-llm-extracted/",
+      "title": "How Do You Trust a Number an LLM Extracted?",
+      "description": "A pipeline returns a perfectly-shaped JSON object. Every field present, every type valid, Pydantic green across the board, not a parse error in sight — and the number inside it is wrong. Not malformed. Wrong. The model misread a figure, or invented one, or pinned it to the wrong entity, and nothing in the system can tell, because nothing in the system was ever built to ask. The output was indistinguishable from a correct output, so it shipped as one. Somewhere downstream, a person made a decisio",
+      "date": "2026-08-10",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>A pipeline returns a perfectly-shaped JSON object. Every field present, every type valid, Pydantic green across the board, not a parse error in sight — and the number inside it is wrong. Not malformed. Wrong. The model misread a figure, or invented one, or pinned it to the wrong entity, and nothing in the system can tell, because nothing in the system was ever built to ask. The output was indistinguishable from a correct output, so it shipped as one. Somewhere downstream, a person made a decisio…</p>"
+    },
+    {
+      "link": "https://mwylot.net/portfolio/incremental-mapreduce-insight-pipeline/",
+      "title": "Incremental Map-Reduce LLM Pipeline with Idempotent State and Prompt-Injection Defense",
+      "description": "For the same leadership-development AI platform I built the production infrastructure for ( ), I designed and built the insight-synthesis layer — the pipeline that reads each user’s entire conversation history and distills it into a small set of durable, personalized insights that evolve as they keep using the product. The system is an incremental map-reduce over an LLM: a MAP stage extracts a structured signal per conversation, a REDUCE stage folds those signals into insights against a bounded,",
+      "date": "2026-07-09",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>For the same leadership-development AI platform I built the production infrastructure for ( ), I designed and built the insight-synthesis layer — the pipeline that reads each user’s entire conversation history and distills it into a small set of durable, personalized insights that evolve as they keep using the product. The system is an incremental map-reduce over an LLM: a MAP stage extracts a structured signal per conversation, a REDUCE stage folds those signals into insights against a bounded,…</p>"
+    }
+  ]
+}

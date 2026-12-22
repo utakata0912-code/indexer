@@ -1,0 +1,39 @@
+{
+  "url": "https://oldmoe.blog/feed/",
+  "posts": [
+    {
+      "link": "https://oldmoe.blog/2026/11/08/tinybits-0-8-0-released/",
+      "title": "TinyBits 0.8.0 Released",
+      "description": "New TinyBits Release I have just released version 0.8.0 of TinyBits which brings bug fixes, adds features and improves performance! Let’s have a quick look at these What’s New [BUG] Fix a lingering off by 1 error in blob encoding [FEATURE] Support keys as symbols in Ruby [PERF] Better hash distribution for faster dedupe strings search [PERF] Native dictionary support The last point is big! since we introduced dictionary support it resulted in much better sizes for smaller documents but since it",
+      "date": "2026-11-08",
+      "topics": [
+        "software-releases",
+        "bugs",
+        "file-sizes"
+      ],
+      "description_html": " <a href=\"https://oldmoe.blog/wp-content/uploads/2026/11/image.png\"><img src=\"https://oldmoe.blog/wp-content/uploads/2026/11/image.png?w=960\" alt=\"\"></a> <h2>New TinyBits Release</h2> <p>I have just released version 0.8.0 of <a href=\"https://github.com/oldmoe/tinybits-rb\">TinyBits</a> which brings bug fixes, adds features and improves performance! Let’s have a quick look at these</p> <h2>What’s New</h2> <ul> <li>[BUG] Fix a lingering off by 1 error in blob encoding</li> <li>[FEATURE] Support keys as symbols in Ruby</li> <li>[PERF] Better hash distribution for faster dedupe strings search</li> <li>[PERF] Native dictionary support</li> </ul> <p>The last point is big! since we <a href=\"https://oldmoe.blog/2025/05/16/tinybits-are-now-more-tiny-with-dictionary-support/\">introduced dictionary support</a> it resulted in much better sizes for smaller documents but since it…</p>"
+    },
+    {
+      "link": "https://oldmoe.blog/2026/10/02/its-about-time/",
+      "title": "It’s about time!",
+      "description": "TL;DR Rails is slow, but Ruby can be fast. A lean Ruby stack works very well, 10x more throughput than Rails in my own benchmarks, and LLMs can help maintain it for you. What’s up? A lot of discussion and, sometimes heated, debate arose from DHH’s latest Rails World keynote presentation. His new found love for both LLM generated code and fast, efficient runtime seem to come as a surprise to many. Especially when combined with what “seems” to be a ditching of Ruby on Rails at 37Signals. Many are",
+      "date": "2026-10-02",
+      "topics": [
+        "ruby-on-rails",
+        "ruby"
+      ],
+      "description_html": " <a href=\"https://oldmoe.blog/wp-content/uploads/2026/10/image.png\"><img src=\"https://oldmoe.blog/wp-content/uploads/2026/10/image.png?w=1024\" alt=\"\"></a> <h2>TL;DR</h2> <p>Rails is slow, but Ruby can be fast. A lean Ruby stack works very well, 10x more throughput than Rails in my own benchmarks, and LLMs can help maintain it for you. </p> <h2>What’s up?</h2> <p>A lot of discussion and, sometimes heated, debate arose from DHH’s latest Rails World keynote presentation. His new found love for both LLM generated code and fast, efficient runtime seem to come as a surprise to many. Especially when combined with what “seems” to be a ditching of Ruby on Rails at 37Signals. Many are…</p>"
+    },
+    {
+      "link": "https://oldmoe.blog/2025/05/16/tinybits-are-now-more-tiny-with-dictionary-support/",
+      "title": "TinyBits are now more tiny with dictionary support",
+      "description": "Introduction TinyBits, as presented in the previous blog , is promising to be a fast and extremely space efficient serializer. Multiple compression techniques contribute to that efficiency, but I reckon that the biggest contributor is the string deduplication feature. The string deduplication removes repeated strings (up to 256 strings per document, between 2 and 128 bytes in length each) and replaces the repetitions with back references to the first occurrence in the packed buffer. String dedup",
+      "date": "2025-05-16",
+      "topics": [
+        "low-level-programming",
+        "compression"
+      ],
+      "description_html": " <a href=\"https://oldmoe.blog/wp-content/uploads/2025/05/image-11.png\"><img src=\"https://oldmoe.blog/wp-content/uploads/2025/05/image-11.png?w=1024\" alt=\"\"></a> <h2>Introduction</h2> <p>TinyBits, as presented in the previous <a href=\"https://oldmoe.blog/2025/05/05/smaller-faster-serialization-for-ruby-apps-and-beyond/\">blog</a>, is promising to be a fast and extremely space efficient serializer. Multiple compression techniques contribute to that efficiency, but I reckon that the biggest contributor is the string deduplication feature. The string deduplication removes repeated strings (up to 256 strings per document, between 2 and 128 bytes in length each) and replaces the repetitions with back references to the first occurrence in the packed buffer.</p> <p>String dedupl…</p>"
+    }
+  ]
+}

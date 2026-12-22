@@ -1,0 +1,37 @@
+{
+  "url": "https://ozkanpakdil.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://ozkanpakdil.github.io/posts/my_collections/2026/2026-12-20-free-domain-name/2026-12-19-free-domain-browser-cef/",
+      "title": "Free Domain Browser: a Chromium browser where the registry comes before DNS",
+      "description": "Every name on the web begins with a lookup you do not control. You type example.com , something in the resolver chain decides what that means, and the page appears — or a parking page does. The name itself was allocated long before you asked, by an industry whose job is to price scarcity. Free Domain Name starts from the other end: a public registry of names that ordinary DNS does not own , reviewed by people, openable by anyone. Names like ozkanpakdil.fdn , or a second route to a domain you alr",
+      "date": "2026-12-19",
+      "topics": [
+        "domain-names"
+      ],
+      "description_html": "<p>Every name on the web begins with a lookup you do not control. You type <code>example.com</code>, something in the resolver chain decides what that means, and the page appears — or a parking page does. The name itself was allocated long before you asked, by an industry whose job is to price scarcity.</p> <p><a href=\"https://free-domain-name.github.io/\">Free Domain Name</a> starts from the other end: a <strong>public registry of names that ordinary DNS does not own</strong>, reviewed by people, openable by anyone. Names like <code>ozkanpakdil.fdn</code>, or a second route to a domain you alread…</p>"
+    },
+    {
+      "link": "https://ozkanpakdil.github.io/posts/my_collections/2026/2026-12-10-nvdriver-test-laptop/2026-12-09-nvdriver-mx450-first-tu117-silicon/",
+      "title": "First silicon boot of the clean-room Rust NVIDIA driver on a GeForce MX450 (TU117) — and a surprise ~7×",
+      "description": "Back in March I bench-marked llama.cpp on this laptop through Vulkan. This post is its kernel-driver twin: I put nvdriver — the clean-room Rust rewrite of the NVIDIA Linux driver ( nvidia_rs.ko ) — on my own hardware , measured it against the stock driver, and wrote down every crash we fixed on the way. Spoiler: the headline is not throughput. It is cold CUDA initialization in about 1/7th the time of the stock driver, with near-parity memory performance — from a driver whose Turing path had neve",
+      "date": "2026-12-10",
+      "topics": [
+        "nvidia",
+        "vulkan"
+      ],
+      "description_html": "<p>Back in <a href=\"https://ozkanpakdil.github.io/posts/my_collections/2026/2026-03-22-vulkan-llamacpp-debian-13/\">March</a> I bench-marked llama.cpp on this laptop through Vulkan. This post is its kernel-driver twin: I put <a href=\"https://github.com/nvdriver/nvdriver\">nvdriver</a> — the clean-room Rust rewrite of the NVIDIA Linux driver (<code>nvidia_rs.ko</code>) — on <strong>my own hardware</strong>, measured it against the stock driver, and wrote down every crash we fixed on the way. Spoiler: the headline is not throughput. It is <strong>cold CUDA initialization in about 1/7th the time of the stock driver, with near-parity memory performance</strong> — from a driver whose Turing path had never t…</p>"
+    },
+    {
+      "link": "https://ozkanpakdil.github.io/posts/my_collections/2026/2026-11-23-github-to-gitlab-mirror-script/",
+      "title": "GitHub changed its dashboard, so I wrote a GitHub→GitLab mirror script",
+      "description": "GitHub’s new dashboard became the default and the automatic repository list on the profile page went with it. The replacement is manual — you pin up to 25 favourites yourself. Separately, I found out that GitLab’s GitHub importer creates a new copy of a project on re-import rather than updating it, so it cannot be used as a mirror on the Free tier. So I wrote gh2gl.sh : 846 lines of bash that compare refs on both sides and force-push only what differs. What GitHub changed Date Change Effect Feb",
+      "date": "2026-11-23",
+      "topics": [
+        "github",
+        "gitlab"
+      ],
+      "description_html": "<p>GitHub’s new dashboard became the default and the automatic repository list on the profile page went with it. The replacement is manual — you pin up to 25 favourites yourself. Separately, I found out that GitLab’s GitHub importer creates a <em>new copy</em> of a project on re-import rather than updating it, so it cannot be used as a mirror on the Free tier.</p> <p>So I wrote <a href=\"https://github.com/ozkanpakdil/ozkanpakdil.github.io/blob/main/scripts/github-to-gitlab/gh2gl.sh\"><code>gh2gl.sh</code></a>: 846 lines of bash that compare refs on both sides and force-push only what differs.</p> <h2>What GitHub changed</h2> <table> <thead> <tr> <th>Date</th> <th>Change</th> <th>Effect</th> </tr> </thead> <tbody> <tr> <td><a href=\"https://github.blog/changelog/2026-02-24-repository-dashboard-is-now-generally-available/\">Feb 2…</a></td></tr></tbody></table>"
+    }
+  ]
+}

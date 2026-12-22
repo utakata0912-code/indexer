@@ -1,0 +1,38 @@
+{
+  "url": "https://guilhermesimoes.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://guilhermesimoes.github.io/blog/the-big-checklist-for-a-small-js-bundle",
+      "title": "The big checklist for a small JavaScript bundle",
+      "description": "This is a list of all the things I know, and all the things we’ve used to reduce the bundle size of the Peacock / SkyShowtime / NOW TV app. You’re more than welcome to use this checklist to improve your own projects. Create target-specific builds (specially relevant when the same codebase is used for PlayStation, Xbox, Nvidia Shield, Fire TV, etc). In a browser context this would mean creating at least two different builds : one for older browsers that you support (IE, Opera Mini, etc) and anoth",
+      "date": "2026-11-21",
+      "topics": [
+        "javascript",
+        "browsers"
+      ],
+      "description_html": "<p>This is a list of all the things I know, and all the things we’ve used to reduce the bundle size of the <a href=\"https://www.peacocktv.com\">Peacock</a> / <a href=\"https://www.skyshowtime.com\">SkyShowtime</a> / <a href=\"https://nowtv.com\">NOW</a> TV app. You’re more than welcome to use this checklist to improve your own projects.</p> <ul> <li> <p>Create target-specific builds (specially relevant when the same codebase is used for PlayStation, Xbox, Nvidia Shield, Fire TV, etc). In a browser context this would mean <a href=\"https://calibreapp.com/blog/bundle-size-optimization#deliver-es6-modules-to-up-to-date-browsers\">creating at least two different builds</a>: one for older browsers that you support (IE, Opera Mini, etc) and anothe…</p></li></ul>"
+    },
+    {
+      "link": "https://guilhermesimoes.github.io/blog/when-to-use-nullish-coalescing-operator-chart",
+      "title": "Nullish Coalescing Operator Chart",
+      "description": "No Yes Yes No Yes No Yes No Yes No When should you use ?? if you care about bundle size? Using ES2020 or above? Doing num ?? 0 ? Sure, use ?? to your heart's content Stop! Use num || 0 Doing str ?? \"\" ? Stop! Use str || \"\" Doing bool ?? false ? Stop! Use bool || false Doing obj ?? {} ? Stop! Use obj || {} Proof : // source code num || 0 // vs num ?? 0 // code transpiled to target < ES2020 num || 0 ; // vs num !== null && num !== void 0 ? num : 0 ;",
+      "date": "2026-10-21",
+      "topics": [
+        "nullability",
+        "syntax",
+        "equality"
+      ],
+      "description_html": " <p><a href=\"https://www.typescriptlang.org/play/?alwaysStrict=false&amp;target=6#code/G4QwTgBAdgrgtgGggZwC5iQIwPbYDZLaYBWA3AFDkD0VEAvA408y62+05bHBAPy8QADNVrBk5bhAA+UoZRr0OS5SoaU0kfhABE2kRDHkN02bvm1Vlq53I58fAQDMQeZAFN9hu3hMRnrj31rYNVKImIHCABvAF9PcXDfWKA\">Proof</a>:</p> <pre><code>// source code\nnum || 0\n// vs\nnum ?? 0\n</code></pre> <pre><code>// code transpiled to target &lt; ES2020\nnum || 0;\n// vs\nnum !== null &amp;&amp; num !== void 0 ? num : 0;\n</code></pre> "
+    },
+    {
+      "link": "https://guilhermesimoes.github.io/blog/making-dark-mode-work-with-bfcache",
+      "title": "Making dark mode play nicely with bfcache",
+      "description": "I try to avoid making this blog be about adding features to the blog, but I recently implemented a dark mode and hit a few snags that I felt might be worth talking about. In addition to the dark mode, I added a toggle button to allow the reader to choose between dark, light and system themes. The button also persists the user preference so the reading experience is consistent across pages. I thought everything was working great, until I noticed what happened when I navigated to a page, changed t",
+      "date": "2026-04-09",
+      "topics": [
+        "dark-mode"
+      ],
+      "description_html": "<p>I try to avoid making this blog be about adding features to the blog, but I recently implemented a <a href=\"https://bnijenhuis.nl/notes/user-friendly-dark-mode/\">dark mode</a> and hit a few snags that I felt might be worth talking about.</p> <p>In addition to the dark mode, I added a toggle button to allow the reader to choose between dark, light and <a href=\"https://kilianvalkhof.com/2020/design/your-dark-mode-toggle-is-broken/\">system</a> themes. The button also <a href=\"https://www.smashingmagazine.com/2024/03/setting-persisting-color-scheme-preferences-css-javascript/\">persists the user preference</a> so the reading experience is consistent across pages.</p> <p>I thought everything was working great, until I noticed what happened when I navigated to a page, changed t…</p>"
+    }
+  ]
+}

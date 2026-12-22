@@ -1,0 +1,31 @@
+{
+  "url": "https://hotwire.club/feed.xml",
+  "posts": [
+    {
+      "link": "https://hotwire.club/blog/2026-07-22-stimulus-promise-returning-outlet-methods/",
+      "title": "Stimulus - Promise-Returning Outlet Methods",
+      "description": "Premise Stimulus controllers usually talk to each other via dispatched events. That works great for fire-and-forget notifications, but events have no return channel. Sometimes you want a request/response shape instead: ask a controller a question, wait for the answer, act on it. Enter the deferred-promise pattern. The trick is simple: create a promise, stash its resolve function on the controller instance, and settle it later from a different event handler. Wrap that in a public method and you’v",
+      "date": "2026-07-22",
+      "topics": []
+    },
+    {
+      "link": "https://hotwire.club/blog/2026-05-26-stimulus-optimistic-toast-auto-save/",
+      "title": "Stimulus - Optimistic Toast Notifications with Auto-Save",
+      "description": "Premise Here’s a pattern you’ll find in any app with inline-editable fields: change a value, auto-save it, show a little toast that confirms the save. It feels polished when it works. The problem is where that toast comes from. The standard Hotwire approach is to let the server send the toast back as a Turbo Stream, something like turbo_stream.append \"toast\" . That works, but the feedback is tied to the round trip latency. If the server takes 800ms to respond (database write, background job, wha",
+      "date": "2026-05-26",
+      "topics": [
+        "notifications",
+        "latency"
+      ]
+    },
+    {
+      "link": "https://hotwire.club/blog/2026-05-12-turbo-drive-shared-element-view-transitions/",
+      "title": "Turbo Drive - Shared Element View Transitions",
+      "description": "Premise This is the third installment in our View Transitions series. In Challenge 35 we built swiper-like page transitions with Turbo Drive, and in Challenge 38 we animated list appends with Turbo Streams. What we haven’t covered yet is the shared element transition , the one you know from native apps where a thumbnail in a grid smoothly morphs into the hero image on the detail page. The View Transitions API makes this surprisingly straightforward. When two elements on different pages share the",
+      "date": "2026-05-12",
+      "topics": [
+        "view-transitions"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.jongerius.me/index.xml",
+  "posts": [
+    {
+      "link": "https://www.jongerius.me/posts/2026/12/07/spring-ai-stop-building-chat-wrappers/",
+      "title": "Spring AI: stop building chat wrappers",
+      "description": "Spring AI becomes interesting the moment you stop treating it like a prompt wrapper. If all I need is a model call that returns a paragraph, I can get quite far with an HTTP client. The design gets more interesting when that response can change something in my application. If a model reads a support ticket and decides it belongs with the identity team, when do we trust that decision? What do we keep while someone reviews it? And where in the code can I see what will actually happen? For me, an A",
+      "date": "2026-12-07",
+      "topics": [
+        "chatbots"
+      ],
+      "description_html": "<p>Spring AI becomes interesting the moment you stop treating it like a prompt wrapper.</p> <p>If all I need is a model call that returns a paragraph, I can get quite far with an HTTP client. The design gets more interesting when that response can change something in my application. If a model reads a support ticket and decides it belongs with the identity team, when do we trust that decision? What do we keep while someone reviews it? And where in the code can I see what will actually happen?</p> <p>For me, an A…</p>"
+    },
+    {
+      "link": "https://www.jongerius.me/posts/2026/12/04/using-opentelemetry-in-spring-boot/",
+      "title": "Using OpenTelemetry in Spring Boot 4 to monitor your application",
+      "description": "When an API gets slow, the request duration tells you how long the client waited, but it is very hard to determine why your application is slow. This is where OpenTelemetry and traces can help to figure out where in the application time was wasted. And when part of the work happens on another thread, you need to carry the trace context across that handoff to see how the work fits together. In my earlier post on OpenTelemetry , I set up the Java SDK by hand. This time I’ll use Spring Boot 4.2 and",
+      "date": "2026-12-04",
+      "topics": [
+        "spring-boot",
+        "backend-performance"
+      ],
+      "description_html": "<p>When an API gets slow, the request duration tells you how long the client waited, but it is very hard to determine why your application is slow. This is where OpenTelemetry and traces can help to figure out where in the application time was wasted. And when part of the work happens on another thread, you need to carry the trace context across that handoff to see how the work fits together.</p> <p>In my <a href=\"https://www.jongerius.me/posts/2025/01/monitoring-performance-using-opentelemetry/\">earlier post on OpenTelemetry</a>, I set up the Java SDK by hand. This time I’ll use Spring Boot 4.2 and…</p>"
+    },
+    {
+      "link": "https://www.jongerius.me/posts/2026/12/01/lazy-constants-with-zgc-in-java/",
+      "title": "Lazy constants in Java 27",
+      "description": "Two changes in the Java ecosystem look unrelated at first glance: lazy constants and ZGC . One is about when values get created. The other is about when memory gets reclaimed. But both are really about the same thing: moving cost away from the hot path without hiding the consequences. That is the hard part of language and runtime design. If a default is too eager, startup and initialization pay for work that may never matter. If a runtime is too aggressive about stopping the world, latency-sensi",
+      "date": "2026-12-01",
+      "topics": [
+        "java",
+        "programming-languages"
+      ],
+      "description_html": "<p>Two changes in the Java ecosystem look unrelated at first glance: <em>lazy constants</em> and <em>ZGC</em>. One is about when values get created. The other is about when memory gets reclaimed. But both are really about the same thing: moving cost away from the hot path without hiding the consequences.</p> <p>That is the hard part of language and runtime design. If a default is too eager, startup and initialization pay for work that may never matter. If a runtime is too aggressive about stopping the world, latency-sensit…</p>"
+    }
+  ]
+}

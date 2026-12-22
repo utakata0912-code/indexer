@@ -1,0 +1,37 @@
+{
+  "url": "https://www.michelebologna.net/posts/index.xml",
+  "posts": [
+    {
+      "link": "https://www.michelebologna.net/2026/two-week-wait-homebrew-mise/",
+      "title": "Keep fresh releases off your laptop: a two-week wait for Homebrew and mise",
+      "description": "Your repositories make every release wait a week, and the laptop you manage them from runs brew upgrade every morning, SSH keys and all. Mine did. Two bash scripts now hold Homebrew and mise back fourteen days, unless the version I have is vulnerable.",
+      "date": "2026-12-19",
+      "topics": [
+        "homebrew",
+        "software-updates"
+      ],
+      "description_html": "Your repositories make every release wait a week, and the laptop you manage them from runs brew upgrade every morning, SSH keys and all. Mine did. Two bash scripts now hold Homebrew and mise back fourteen days, unless the version I have is vulnerable."
+    },
+    {
+      "link": "https://www.michelebologna.net/2026/merge-and-walk-away/",
+      "title": "Merge and walk away: from commit to running container with nobody deploying",
+      "description": "Renovate merged the update, so why is your cluster still running the old version? Because somebody still has to deploy it. I made git the only way to change what runs on my machines, and found a pin that had deployed nothing for five weeks.",
+      "date": "2026-12-12",
+      "topics": [
+        "containers",
+        "compute-clusters"
+      ],
+      "description_html": "Renovate merged the update, so why is your cluster still running the old version? Because somebody still has to deploy it. I made git the only way to change what runs on my machines, and found a pin that had deployed nothing for five weeks."
+    },
+    {
+      "link": "https://www.michelebologna.net/2026/gitops-single-node-ansible-pull/",
+      "title": "GitOps for one VM running Podman, no Kubernetes required",
+      "description": "Argo CD and Flux both want a Kubernetes cluster, and all you have is one small VM running two Podman containers. I gave it GitOps with ansible-pull on a nightly timer: Renovate merges, the VM pulls, and only what changed restarts.",
+      "date": "2026-12-05",
+      "topics": [
+        "kubernetes"
+      ],
+      "description_html": "Argo CD and Flux both want a Kubernetes cluster, and all you have is one small VM running two Podman containers. I gave it GitOps with ansible-pull on a nightly timer: Renovate merges, the VM pulls, and only what changed restarts."
+    }
+  ]
+}

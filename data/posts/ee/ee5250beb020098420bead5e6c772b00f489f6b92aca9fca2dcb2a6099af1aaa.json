@@ -1,0 +1,37 @@
+{
+  "url": "https://putridparrot.com/blog/feed/",
+  "posts": [
+    {
+      "link": "https://putridparrot.com/blog/creating-and-setting-up-a-postgres-user/",
+      "title": "Creating and setting up a Postgres user",
+      "description": "In some cases we want to create a readonly user (for example) for our database access, so let’s walk through the steps etc. to create such a use in Postgresql Before we start, let’s see how we can list the existing users SELECT rolname FROM pg_roles ORDER BY rolname; Create the user CREATE USER readonly_user WITH PASSWORD '<password>'; Allow the user to connect to the database using GRANT CONNECT ON DATABASE <database-name> TO readonly_user; Grant usage on the schema GRANT USAGE ON SCHEMA <schem",
+      "date": "2026-07-16",
+      "topics": [
+        "privileges",
+        "postgresql"
+      ]
+    },
+    {
+      "link": "https://putridparrot.com/blog/deploying-using-keda/",
+      "title": "Deploying & Using KEDA",
+      "description": "We’re often using HPA (Horizontal Pod Autoscaling) or may looked at VPA (Vertical Pod Autoscaling) but there’s also KEDA (Kubernetes Event-driven Autoscaling) which is an operator to scale workloads based upon (as the name suggests) events, for example queue triggers could come from a message bus/queue such as RabbitMQ. KEDA can also be used in such scenarios to scale to 0 pods (almost like the way we might use Azure functions). Installing To install KEDA, just add the repo to helm then update N",
+      "date": "2026-04-12",
+      "topics": [
+        "scalability",
+        "containers",
+        "kubernetes"
+      ]
+    },
+    {
+      "link": "https://putridparrot.com/blog/lets-talk-server-sent-events/",
+      "title": "Let’s talk Server-Sent Events",
+      "description": "Server-Sent Events (SSE) are a lightweight streaming/push technology for pushing updates to a web client over a single long-live HTTP connection. For example as use case where your web client connects to a server and periodically receives events or notifications from the server. Alternates to SSE might be long polling the server for updates, web sockets, Signal R etc. SSE is simpler than setting up web sockets and for C#/.NET developers can be seen to be similar to asynchronous streams. All mode",
+      "date": "2026-04-12",
+      "topics": [
+        "event-driven-architecture",
+        "webhooks-websockets",
+        "client-server"
+      ]
+    }
+  ]
+}

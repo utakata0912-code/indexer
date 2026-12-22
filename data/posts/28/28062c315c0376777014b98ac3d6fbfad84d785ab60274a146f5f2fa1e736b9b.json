@@ -1,0 +1,35 @@
+{
+  "url": "https://rye.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://rye.dev/blog/no-way-to-say-no/",
+      "title": "No Way to Say No",
+      "description": "There's a Gemini capsule out there with an imaginary plant on it. The plant is over 400 days old, its name is Beelzebub, and the plan is to keep watering it until day 666. I know this because the person who tends it wrote a post this week about a tool I built, and reading it sent me wandering around their capsule for half an hour. That half hour of wandering is, honestly, the whole argument against my tool. The tool is gopher-mcp , an MCP server that lets an AI assistant fetch Gopher and Gemini",
+      "date": "2026-09-01",
+      "topics": [
+        "gemini"
+      ],
+      "description_html": "<p><img src=\"https://rye.dev/images/blog/generated/no-way-to-say-no-a-vibrant-imaginary-plant-in-a-featured-1788292341542.jpg\" alt=\"A small glowing green succulent sealed inside a glass geodesic terrarium, with large wireframe network spheres looming in the background.\"></p><p>There's a Gemini capsule out there with an imaginary plant on it. The plant is over 400 days old, its name is Beelzebub, and the plan is to keep watering it until day 666. I know this because the person who tends it wrote <a href=\"https://sava.rocks/blog/when-the-small-web-gets-an-ai-door/\">a post this week</a> about a tool I built, and reading it sent me wandering around their capsule for half an hour.</p> <p>That half hour of wandering is, honestly, the whole argument against my tool.</p> <p>The tool is <a href=\"https://github.com/cameronrye/gopher-mcp\">gopher-mcp</a>, an MCP server that lets an AI assistant fetch Gopher and Gemini p…</p>"
+    },
+    {
+      "link": "https://rye.dev/blog/the-test-wasnt-flaky-the-server-was-quitting/",
+      "title": "The Test Wasn't Flaky. The Server Was Quitting.",
+      "description": "For most of July, the last gate before production on this site failed about four times in ten. It is a Playwright suite I call the prod smoke: it builds the real Worker bundle, serves it with wrangler dev --local , and drives a browser at it. When it goes red, the deploy job is skipped and nothing ships. The failures looked like this. Four specs would go down together — CSP headers, front-door cache, agent terminal, search — all with ECONNREFUSED . Four unrelated parts of the site, broken at onc",
+      "date": "2026-08-06",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p><img src=\"https://rye.dev/images/blog/generated/the-test-wasnt-flaky-the-server-was-quitting-a-visual-metaphor-for-a-comple-featured-1786026602068.jpg\" alt=\"A knot of blue, green and orange network cables tangled together in front of blurred server racks, with one orange cable cleanly severed in the middle and its ends frayed.\"></p><p>For most of July, the last gate before production on this site failed about four times in ten. It is a Playwright suite I call the prod smoke: it builds the real Worker bundle, serves it with <code>wrangler dev --local</code>, and drives a browser at it. When it goes red, the deploy job is skipped and nothing ships.</p> <p>The failures looked like this. Four specs would go down together — CSP headers, front-door cache, agent terminal, search — all with <code>ECONNREFUSED</code>. Four unrelated parts of the site, broken at once,…</p>"
+    },
+    {
+      "link": "https://rye.dev/blog/making-my-portfolio-agent-readable/",
+      "title": "Making My Portfolio Agent-Readable: From Files to an Interface Agents Can Act On",
+      "description": "A few months ago I published an essay arguing that llms.txt is an elegant solution to a problem nobody important is willing to solve. No major AI platform reads it. Not OpenAI, not Google, not Anthropic, not Meta. The standard, I wrote, \"sits unused, waiting for a problem that the powerful have chosen not to solve.\" Then I went back to my portfolio and built more of it. I added an agent card. I added an A2A endpoint that agents can actually POST to. I wrote markdown twins of every page on the si",
+      "date": "2026-06-15",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p><img src=\"https://rye.dev/images/blog/generated/making-my-portfolio-agent-readable-a-visual-metaphor-for-the-shif-featured-1781570042816.png\" alt=\"A split scene: a dark, tangled forest of 'Discovery' signposts on the left and a bright, organized 'Usability' interface on the right, with an AI agent bridging the two along a glowing data road.\"></p><p>A few months ago I published <a href=\"https://rye.dev/blog/llms-txt-standard-elegant-solution-nobody-using/\">an essay</a> arguing that <code>llms.txt</code> is an elegant solution to a problem nobody important is willing to solve. No major AI platform reads it. Not OpenAI, not Google, not Anthropic, not Meta. The standard, I wrote, \"sits unused, waiting for a problem that the powerful have chosen not to solve.\"</p> <p>Then I went back to my portfolio and built more of it.</p> <p>I added an agent card. I added an A2A endpoint that agents can actually POST to. I wrote markdown twins of every page on the si…</p>"
+    }
+  ]
+}

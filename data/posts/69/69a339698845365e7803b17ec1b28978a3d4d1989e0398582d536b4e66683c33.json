@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.ryjones.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.ryjones.org/2026/12/10/claude-memory-in-forgejo",
+      "title": "Keeping Claude Code’s memory in a Forgejo repository",
+      "description": "Claude Code can keep notes between sessions: what a project is, how I like things done, the trap we fell into last month. Out of the box those notes sit in a directory on one machine, per project. Mine are a Git repository on my own Forgejo server instead, shared by every project and every machine I use. Here is how to set that up. The short version: One setting, autoMemoryDirectory , points Claude Code at a directory of your choosing. Make that directory a clone of a private repository. A Sessi",
+      "date": "2026-12-10",
+      "topics": [
+        "claude-code",
+        "git"
+      ],
+      "description_html": "<p>Claude Code can keep notes between sessions: what a project is, how I like things done, the trap we fell into last month. Out of the box those notes sit in a directory on one machine, per project. Mine are a Git repository on my own <a href=\"https://forgejo.org/\">Forgejo</a> server instead, shared by every project and every machine I use. Here is how to set that up.</p> <p>The short version:</p> <ul> <li>One setting, <code>autoMemoryDirectory</code>, points Claude Code at a directory of your choosing. Make that directory a clone of a private repository.</li> <li>A <code>Sessio…</code></li></ul>"
+    },
+    {
+      "link": "https://blog.ryjones.org/2026/12/10/github-as-files",
+      "title": "GitHub teams and rulesets as files, and a read-only Forgejo mirror",
+      "description": "I look after the GitHub enterprise for Linux Foundation Decentralized Trust (LFDT): 69 organizations and a bit under a thousand people. I had a meeting with another org and had promised a cookbook, so here it is. The short version: Teams and repository access live in one YAML file per organization, applied by CLOWarden . Nobody clicks; a change is a pull request. Rulesets live as one JSON file per ruleset, with a 190-line script that compares the files with GitHub and can write in either directi",
+      "date": "2026-12-10",
+      "topics": [
+        "github",
+        "forgejo"
+      ],
+      "description_html": "<p>I look after the GitHub enterprise for Linux Foundation Decentralized Trust (LFDT): 69 organizations and a bit under a thousand people. I had a meeting with another org and had promised a cookbook, so here it is.</p> <p>The short version:</p> <ul> <li><strong>Teams and repository access</strong> live in one YAML file per organization, applied by <a href=\"https://github.com/cncf/clowarden\">CLOWarden</a>. Nobody clicks; a change is a pull request.</li> <li><strong>Rulesets</strong> live as one JSON file per ruleset, with a 190-line script that compares the files with GitHub and can write in either directio…</li></ul>"
+    },
+    {
+      "link": "https://blog.ryjones.org/2026/12/02/landsat",
+      "title": "Looking for Landsat in Playboy",
+      "description": "There is a story that Playboy once ran an ad telling readers how to buy Landsat imagery; Kodak is known to have run one in Scientific American. The Story of the Longest (still) Running Land Imaging Program: Landsat is what made me go looking. The short version: I found one mention, in the March 1973 issue, printed page 178. It is not an ad. It is an item in the “Playboy Potpourri” column headed PEEKABOO, IT SEES YOU . It names the Earth Resources Technology Satellite and tells readers to write t",
+      "date": "2026-12-02",
+      "topics": [
+        "satellites"
+      ],
+      "description_html": "<p>There is a story that Playboy once ran an ad telling readers how to buy Landsat imagery; Kodak is known to have run one in Scientific American. <a href=\"https://www.youtube.com/watch?v=9OJ9BlMONPA\">The Story of the Longest (still) Running Land Imaging Program: Landsat</a> is what made me go looking.</p> <p>The short version:</p> <ul> <li>I found one mention, in the March 1973 issue, printed page 178. It is not an ad. It is an item in the “Playboy Potpourri” column headed <strong>PEEKABOO, IT SEES YOU</strong>.</li> <li>It names the Earth Resources Technology Satellite and tells readers to write to…</li></ul>"
+    }
+  ]
+}

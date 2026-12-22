@@ -1,0 +1,34 @@
+{
+  "url": "https://jaimemartinez.nl/feed",
+  "posts": [
+    {
+      "link": "https://jaimemartinez.nl/blog/2025/12/29/adjusting-and-inject-content-into-tinymce-with-wordpress/",
+      "title": "Quick tip: Adjusting and inject content into tinyMCE with WordPress",
+      "description": "So I have a very activly maintained project that still relies on a tinyMCE here and there. And I needed to process some text and after an AJAX request inject it back into a textarea/tinyMCE field, but couldn’t get it to work. Which was a bit weird, because after calling window.tinymce.editors in de browser console it showed me all the initiated editors that were present on the page… scratches head… and yupp after a console.log(window.tinymce.editors) it only showed 3 of 8 editors in the editors",
+      "date": "2025-12-29",
+      "topics": [
+        "frontend"
+      ]
+    },
+    {
+      "link": "https://jaimemartinez.nl/blog/2025/03/22/facetwp-sorting-order-after-a-filter-action-search/",
+      "title": "Quick tip: FacetWP sorting order after a filter action / search",
+      "description": "TL;DR So I have been tinkering with writing down some solutions I have encountered which I haven’t found a solution for on the internet. Although al lot could be found by using the correct and/or alternative search terms. One of these issues was a simple: “Keep sorting order of FacetWP instead for search relavance”. Background information For IAB , a project I work on with the wonderful Monique Dubbelman and Luc Princen , I built a sweet custom overview of Woocommerce Product Variants. Each prod",
+      "date": "2025-03-22",
+      "topics": [
+        "sorting",
+        "search"
+      ]
+    },
+    {
+      "link": "https://jaimemartinez.nl/blog/2023/07/19/force-re-install-plugins-wp-cli/",
+      "title": "Quick tip: Force re-install all plugins with WP-CLI",
+      "description": "In the category of handy snippets I sometimes use. This one lets you install all plugins. Sometimes a deployment gets cut of or isn’t succesfull for some weird reason and I’m gettings errors while loading WordPress. I’m adding — skip-plugins because most of the times a plugins is borked. And I’m adding --skip-themes just in case a theme is broken. wp plugin install $(wp plugin list --skip-plugins --skip-themes --field=name) --force --skip-plugins --skip-themes To reinstall all WordPress themes i",
+      "date": "2023-07-19",
+      "topics": [
+        "plugins",
+        "system-cleanup"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://sayak.dev/blog.xml",
+  "posts": [
+    {
+      "link": "https://sayak.dev/posts/kv-flow.html",
+      "title": "KV Caching in Flow Models",
+      "description": "KV caching [1] stores the key and value tensors from tokens a transformer has already processed. When generating the next token, the model computes keys and values only for that new token and reuses the cached ones for earlier tokens. This speeds up generation, especially for long sequences, but the cache uses memory that grows with sequence length. Historically, KV caching has always been linked to autoregressive models (like language models) where the token being generated can only attend to t",
+      "date": "2026-10-07",
+      "topics": [
+        "kv-cache",
+        "llms",
+        "caching"
+      ],
+      "description_html": " <p>KV caching [1] stores the key and value tensors from tokens a transformer has already processed. When generating the next token, the model computes keys and values only for that new token and reuses the cached ones for earlier tokens. This speeds up generation, especially for long sequences, but the cache uses memory that grows with sequence length.</p> <p>Historically, KV caching has always been linked to autoregressive models (like language models) where the token being generated can only attend to t…</p>"
+    },
+    {
+      "link": "https://sayak.dev/posts/strix-halo.html",
+      "title": "Up to speed with the AMD Strix Halo",
+      "description": "A few days back, AMD gifted me a GMKtec EVO-X2 so that I could do some of my compute-heavy work locally. NVIDIA did something similar with their DGX Spark a few months back, and using it in my regular tasks has been very productive. For those who’re unfamiliar with EVO-X2, it’s a mini-PC equipped with an AMD Ryzen AI Max+ 395 (also known as “Strix Halo”) processor, ideal for local AI development work. I found the onboarding experience for the EVO-X2 far less seamless than that of the DGX Spark,",
+      "date": "2026-07-07",
+      "topics": [
+        "cpus",
+        "nvidia"
+      ],
+      "description_html": " <p>A few days back, AMD gifted me a <a href=\"https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc?srsltid=AfmBOoruGlHtcnTJ8MRDyFuovuOU90zWPICAUwum6ciE5mp6_2DNISOm\">GMKtec EVO-X2</a> so that I could do some of my compute-heavy work locally. NVIDIA <a href=\"https://x.com/RisingSayak/status/2060990744475898128?s=20\">did something similar</a> with their DGX Spark a few months back, and using it in my regular tasks has been very productive.</p> <p>For those who’re unfamiliar with EVO-X2, it’s a mini-PC equipped with an <a href=\"https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html\">AMD Ryzen AI Max+ 395</a> (also known as “Strix Halo”) processor, ideal for local AI development work.</p> <p>I found the onboarding experience for the EVO-X2 far less seamless than that of the DGX Spark,…</p>"
+    },
+    {
+      "link": "https://sayak.dev/posts/flow-optim.html",
+      "title": "Optimizing the Full Stack: Thoughts with Image and Video Generation Models",
+      "description": "This post has an accompanying talk I gave at the MIT BCS department. Watch the video here . For the past few years, the space of synthetic image and video generation has been on the rise. The results have been nothing short of extraordinary, and they continue to get better. At the center of this revolution lies a class of models – flow-matching – known for its unique framework to connect noise to data through a straight line 1 [1] . Typically, these generative models take different forms of inpu",
+      "date": "2025-08-11",
+      "topics": [
+        "images"
+      ],
+      "description_html": " <i></i> <p>This post has an accompanying talk I gave at the MIT BCS department. <a href=\"https://youtu.be/okgOtuRUCBs?si=g9HrJs0kZ_1cdKZI\">Watch the video here</a>.</p> <p>For the past few years, the space of synthetic image and video generation has been on the rise. The results have been nothing short of extraordinary, and they continue to get better. At the center of this revolution lies a class of models – flow-matching – known for its unique framework to connect noise to data through a straight line1 [1].</p> <p>Typically, these generative models take different forms of input c…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.amilie.dev/feed/",
+  "posts": [
+    {
+      "link": "https://blog.amilie.dev/ublue-update-nvidia/",
+      "title": "Fedora NVIDIA Ublue Update Script",
+      "description": "Save this script, and then run it with SUDO. # Updates Fedora and NVIDIA together using the signed Universal Blue drivers. # Run with sudo. Reboot manually once the update has finished. set -euo pipefail shopt -s nullglob export LC_ALL=C user_home=$(getent passwd \"$SUDO_USER\" | cut -d: -f6) error() { echo \"Error: $*\" >&2 exit 1 } if [ \"$EUID\" -ne 0 ]; then error \"Please run this script with sudo.\" fi if [ \"$(uname -m)\" != \"x86_64\" ]; then error \"This script is only for x86_64 Fedora, it is not i",
+      "date": "2026-12-02",
+      "topics": [
+        "nvidia"
+      ],
+      "description_html": "<p>Save this script, and then run it with SUDO.</p> <pre># Updates Fedora and NVIDIA together using the signed Universal Blue drivers.\n# Run with sudo. Reboot manually once the update has finished.\n\nset -euo pipefail\nshopt -s nullglob\nexport LC_ALL=C\n\nuser_home=$(getent passwd \"$SUDO_USER\" | cut -d: -f6)\n\nerror() {\n    echo \"Error: $*\" &gt;&amp;2\n    exit 1\n}\n\nif [ \"$EUID\" -ne 0 ]; then\n    error \"Please run this script with sudo.\"\nfi\n\nif [ \"$(uname -m)\" != \"x86_64\" ]; then\n    error \"This script is only for x86_64 Fedora, it is not i…</pre>"
+    },
+    {
+      "link": "https://blog.amilie.dev/linux-fedora-keys/",
+      "title": "LINUX Fedora Keys",
+      "description": "mkdir -p ~/ublue-nvidia cd ~/ublue-nvidia IMAGE=\"ghcr.io/ublue-os/akmods-nvidia-open:main-$(rpm -E %fedora)\" podman pull \"$IMAGE\" && CID=$(podman create \"$IMAGE\" /bin/true) && podman cp \"$CID\":/rpms ./ && podman rm \"$CID\" cd ~/ublue-nvidia curl -fL \\ https://raw.githubusercontent.com/ublue-os/akmods/main/certs/public_key.der \\ -o ublue-public-key.der openssl x509 -inform DER -in ublue-public-key.der \\ -noout -subject -fingerprint -sha256 sudo mokutil --import ublue-public-key.der sudo dnf config",
+      "date": "2026-12-02",
+      "topics": [
+        "fedora"
+      ],
+      "description_html": "<pre>mkdir -p ~/ublue-nvidia\ncd ~/ublue-nvidia\n\nIMAGE=\"ghcr.io/ublue-os/akmods-nvidia-open:main-$(rpm -E %fedora)\"\n\npodman pull \"$IMAGE\" &amp;&amp;\nCID=$(podman create \"$IMAGE\" /bin/true) &amp;&amp;\npodman cp \"$CID\":/rpms ./ &amp;&amp;\npodman rm \"$CID\"\ncd ~/ublue-nvidia\n\ncurl -fL \\\nhttps://raw.githubusercontent.com/ublue-os/akmods/main/certs/public_key.der \\\n-o ublue-public-key.der\n\nopenssl x509 -inform DER -in ublue-public-key.der \\\n-noout -subject -fingerprint -sha256\n\nsudo mokutil --import ublue-public-key.der\nsudo dnf config…</pre>"
+    },
+    {
+      "link": "https://blog.amilie.dev/markdown-discord/",
+      "title": "Discord Markdown for Idiots",
+      "description": "What is Markdown? Markdown is a way of formatting your messages to add emphasis , or to make your point come across clearer. Think of intonations in a language, such as ê or ł. The Basics Bold text can be created by using ** on both sides of your word. Italic can be made by using * on both sides of your word. Strikethrough can be made by using ~~ on both sides of your word. Using a singular * and then an item - you can create a generic list. [Amilie Website](http://www.amilie.dev/) can be used t",
+      "date": "2026-07-08",
+      "topics": [
+        "markdown",
+        "discord"
+      ],
+      "description_html": "<h2>What is Markdown?</h2><p>Markdown is a way of formatting your messages to add <strong>emphasis</strong>, or to make your point come across clearer. Think of intonations in a language, such as ê or ł.</p> <h2>The Basics</h2><p><strong>Bold</strong> text can be created by using <code>**</code> on both sides of your word.<br> <em>Italic</em> can be made by using <code>*</code> on both sides of your word.<br> Strikethrough can be made by using <code>~~</code> on both sides of your word.<br> Using a singular <code>*</code> and then an item - you can create a generic list.<br> <code>[Amilie Website](http://www.amilie.dev/)</code> can be used to h…</p>"
+    }
+  ]
+}

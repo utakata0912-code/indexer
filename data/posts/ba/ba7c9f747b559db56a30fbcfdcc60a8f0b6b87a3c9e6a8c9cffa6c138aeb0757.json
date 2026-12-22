@@ -1,0 +1,32 @@
+{
+  "url": "https://satishdotpatel.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://satishdotpatel.github.io/kubernetes-cilium-with-bgp-to-expose-loadbalancer-services/",
+      "title": "Kubernetes Cilium with BGP to expose LoadBalancer Services",
+      "description": "With BGP integration, Kubernetes nodes establish peering relationships with network routers (edge routers). The cluster advertises service IPs (VIPs) via BGP, and routers learn these routes to send traffic directly to Kubernetes nodes. Lab Setup Infrastructure: k8s-m01 - Master node k8s-w01/02 - Worker nodes R1/R2 - Edge routers connected with ISP using eBGP, serving 203.0.113.0/24 public IP subnet SW1/2 - Layer 2 switches Install Kubernetes Install Kubernetes dependencies and kubeadm package on",
+      "date": "2026-03-18",
+      "topics": [
+        "kubernetes"
+      ]
+    },
+    {
+      "link": "https://satishdotpatel.github.io/containerized-jobs-in-hpc-using-slurm-and-pyxis/",
+      "title": "Containerized Jobs in HPC using Slurm and Pyxis",
+      "description": "Slurm (Simple Linux Utility for Resource Management) is a widely used, open-source cluster management and job scheduling system for large and small Linux clusters. Pyxis extends Slurm functionality by providing container integration, allowing users to submit containerized workloads directly through Slurm commands using parameters like --container-image . Enroot serves as the lightweight container runtime underlying Pyxis, converting Docker and OCI images into SquashFS format for rapid HPC deploy",
+      "date": "2026-03-02",
+      "topics": [
+        "containers"
+      ]
+    },
+    {
+      "link": "https://satishdotpatel.github.io/lightweight-containers-with-enroot/",
+      "title": "Lightweight Containers with Enroot",
+      "description": "Enroot is a very lightweight tool that lets you run container images (like Docker images) as if they were little isolated environments, but without needing a big container system or special privileges. It’s particularly useful on shared or High-Performance Computing (HPC) systems where users lack root access. Download For Ubuntu, download the .deb packages: $ VERSION=4.1.1 $ cd /tmp $ curl -LO https://github.com/NVIDIA/enroot/releases/download/v${VERSION}/enroot_${VERSION}-1_amd64.deb $ curl -LO",
+      "date": "2026-03-01",
+      "topics": [
+        "containers"
+      ]
+    }
+  ]
+}

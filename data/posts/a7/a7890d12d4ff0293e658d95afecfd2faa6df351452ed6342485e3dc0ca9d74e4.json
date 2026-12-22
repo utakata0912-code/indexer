@@ -1,0 +1,40 @@
+{
+  "url": "https://zansf-personal-blog.statichost.page/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://zansf-personal-blog.statichost.page/cleaup-leftover-bottles-if-something-goes-wrong.html",
+      "title": "Cleaup leftover Bottles if something goes wrong",
+      "description": "After the headache of dealing with a hard drives filesystem randomly having IO errors, resulting in it being set to read only, i had to do some cleaning several times before finding a fix, due to Bottles NOT properly removing those leftover Bottles, causing problems when creating new ones. This happened due to me changing the default Bottles Directory to another drive, so i can start saving some space on my main drive, but as Murphy's law goes: \"Anything that can go wrong will go wrong.\", and so",
+      "date": "2026-11-29",
+      "topics": [
+        "bottles",
+        "hard-drives"
+      ],
+      "description_html": "<p>After the headache of dealing with a hard drives filesystem randomly having IO errors, resulting in it being set to read only, i had to do some cleaning several times before finding a fix, due to <a href=\"https://usebottles.com/\">Bottles</a> NOT properly removing those leftover Bottles, causing problems when creating new ones.</p> <p>This happened due to me changing the default <code>Bottles Directory</code> to another drive, so i can start saving some space on my main drive, but as Murphy's law goes: \"Anything that can go wrong will go wrong.\", and so…</p>"
+    },
+    {
+      "link": "https://zansf-personal-blog.statichost.page/how-to-execute-commands-per-matched-file.html",
+      "title": "How to execute commands per matched file",
+      "description": "While trying to batch convert alot of video and audio files, i got sick of manually creating custom commands for that (and other related things) and then running them manually per terminal instance, so i decided to create something more modular, which ended up being a Bash script using the good old find . The Blog posts of Dejan Panovski for the find command also helped out in making this script. #!/usr/bin/env bash ROOT_DIRECTORY = \" ${ 1 } \" PATTERN = \" ${ 2 } \" # For getting the matched filep",
+      "date": "2026-11-29",
+      "topics": [
+        "file-search",
+        "file-paths",
+        "bash"
+      ],
+      "description_html": "<p>While trying to batch convert alot of video and audio files, i got sick of manually creating custom commands for that (and other related things) and then running them manually per terminal instance, so i decided to create something more modular, which ended up being a Bash script using the good old <a href=\"https://www.gnu.org/software/findutils/manual/find.html\">find</a>.</p> <p>The <a href=\"https://linuxize.com/post/how-to-find-files-in-linux-using-the-command-line/\">Blog posts of Dejan Panovski for the find command</a> also helped out in making this script.</p> <pre><code>#!/usr/bin/env bash\nROOT_DIRECTORY=\"${1}\"\nPATTERN=\"${2}\"\n\n# For getting the matched filepath, use {} a…</code></pre>"
+    },
+    {
+      "link": "https://zansf-personal-blog.statichost.page/how-to-recursively-batch-delete-specific-files.html",
+      "title": "How to recursively batch delete specific files",
+      "description": "While trying to batch delete a bunch of unneeded junk files that just happed to be grouped with other files i need, i got sick of manually cleaning up using my file manager and decided to script that away with the help of find . The Blog posts of Dejan Panovski for the find command also helped out in making this script. #!/usr/bin/env bash PATTERN = \" ${ 1 } \" ROOT_DIRECTORY = \" ${ 2 :-$( pwd ) } \" find \" ${ ROOT_DIRECTORY } \" -type f -name \" ${ PATTERN } \" -delete FAIR WARNING! find by default",
+      "date": "2026-11-29",
+      "topics": [
+        "file-search",
+        "file-paths",
+        "deletion"
+      ],
+      "description_html": "<p>While trying to batch delete a bunch of unneeded junk files that just happed to be grouped with other files i need, i got sick of manually cleaning up using my file manager and decided to script that away with the help of <a href=\"https://www.gnu.org/software/findutils/manual/find.html\">find</a>.</p> <p>The <a href=\"https://linuxize.com/post/how-to-find-files-in-linux-using-the-command-line/\">Blog posts of Dejan Panovski for the find command</a> also helped out in making this script.</p> <pre><code>#!/usr/bin/env bash\nPATTERN=\"${1}\"\nROOT_DIRECTORY=\"${2:-$(pwd)}\"\n\nfind \"${ROOT_DIRECTORY}\" -type f -name \"${PATTERN}\" -delete\n</code></pre> <p><strong>FAIR WARNING!</strong> <code>find</code> by default works recursively, and i…</p>"
+    }
+  ]
+}

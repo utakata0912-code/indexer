@@ -1,0 +1,37 @@
+{
+  "url": "https://cjd8.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://cjd8.github.io/kernel/2026/10/21/7.3-kernel-stats.html",
+      "title": "My dev statistics in Linux 7.3",
+      "description": "Another couple of weeks, another new kernel release. Not many interesting things from me, just some Kconfig cleanups, IIO patches and a syzbot fix in the NILFS filesystem. What is odd is that the number of Reviewed-by tags from me is higher than the number of patches… The additions Added support for the Microchip MCP47A1 Digital-to-Analog converter The cleanups Cleaned up the TI OPT3001 ambient light sensor driver (devm_*, guard(mutex)(), function refactoring) Replaced a custom macro with str_pl",
+      "date": "2026-10-21",
+      "topics": [
+        "bugs",
+        "linux-kernel"
+      ],
+      "description_html": "<p>Another couple of weeks, another new kernel release. Not many interesting things from me, just some Kconfig cleanups, IIO patches and a syzbot fix in the NILFS filesystem. What is odd is that the number of Reviewed-by tags from me is higher than the number of patches…</p> <h2>The additions</h2> <ul> <li>Added support for the Microchip MCP47A1 Digital-to-Analog converter</li> </ul> <h2>The cleanups</h2> <ul> <li>Cleaned up the TI OPT3001 ambient light sensor driver (devm_*, guard(mutex)(), function refactoring)</li> <li>Replaced a custom macro with <code>str_pl…</code></li></ul>"
+    },
+    {
+      "link": "https://cjd8.github.io/kernel/kbeginner/2026/08/19/7.2-kernel-stats.html",
+      "title": "My dev statistics in Linux 7.2",
+      "description": "Linus Torvalds released Linux 7.2 as expected on August 16th, which means a lot of my changes and reviews will hit a lot of machines around the world (and hopefully won’t cause any serious bugs!). The additions Added support for the Vishay VEML3328 RGBCIR light sensor. The cleanups Switched several drivers to use managed resources (devm_*). Moved several drivers to guard(mutex) usage. Worked on a series modernizing the Asahi Kasei AK8975 magnetometer with Andy Shevchenko of Intel Loads of IWYU c",
+      "date": "2026-08-19",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<p>Linus Torvalds released Linux 7.2 as expected on August 16th, which means a lot of my changes and reviews will hit a lot of machines around the world (and hopefully won’t cause any serious bugs!).</p> <h2>The additions</h2> <ul> <li>Added support for the Vishay VEML3328 RGBCIR light sensor.</li> </ul> <h2>The cleanups</h2> <ul> <li>Switched several drivers to use managed resources (devm_*).</li> <li>Moved several drivers to guard(mutex) usage.</li> <li>Worked on a series modernizing the Asahi Kasei AK8975 magnetometer with Andy Shevchenko of Intel</li> <li>Loads of IWYU c…</li></ul>"
+    },
+    {
+      "link": "https://cjd8.github.io/kernel/iio/2026/08/01/veml3328-work.html",
+      "title": "New driver: Vishay VEML3328 RGBCIR Light Sensor",
+      "description": "In June, my new (and first ever) driver for the Vishay VEML3328 light sensor has been merged into mainline and will be released as part of Linux 7.2, which I’m genuinely grateful for. If you told me in January 2026 that I’ll have a driver merged in the kernel I wouldn’t believe you - I didn’t even know that kernel development happened on mailing lists! Anyhow - what is the VEML3328 and how does it work? A brief description The Vishay VEML3328 is an RGB/Clear/IR light sensor that communicates via",
+      "date": "2026-08-01",
+      "topics": [
+        "device-drivers",
+        "linux-kernel"
+      ],
+      "description_html": "<p>In June, my new (and first ever) driver for the Vishay VEML3328 light sensor has been merged into mainline and will be released as part of Linux 7.2, which I’m genuinely grateful for. If you told me in January 2026 that I’ll have a driver merged in the kernel I wouldn’t believe you - I didn’t even know that kernel development happened on mailing lists! Anyhow - what is the VEML3328 and how does it work?</p> <h2>A brief description</h2> <p>The Vishay VEML3328 is an RGB/Clear/IR light sensor that communicates via…</p>"
+    }
+  ]
+}

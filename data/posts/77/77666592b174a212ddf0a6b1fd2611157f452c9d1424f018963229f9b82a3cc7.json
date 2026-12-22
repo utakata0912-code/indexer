@@ -1,0 +1,38 @@
+{
+  "url": "https://chrastecky.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://chrastecky.dev/programming/creating-apps-in-sailfish-os-using-golang-daemons-and-stuff",
+      "title": "Creating Apps in SailfishOS using Golang: Daemons and stuff",
+      "description": "In this article we'll learn how to create parts of the code for SailfishOS apps in Golang. Namely we'll use an approach where the GUI is written in standard Qt and communicates with the daemon using D-Bus or a socket. Writing a basic daemon that does nothing is fairly simple in Go: func main() { gracefulShutdown := make(chan os.Signal, 1) signal.Notify(gracefulShutdown, syscall.SIGTERM, syscall.SIGINT, syscall.SIGQUIT) logger := slog.Default() logger.Info(\"Starting daemon\") sig := <-gracefulShut",
+      "date": "2026-10-18",
+      "topics": [
+        "golang"
+      ],
+      "description_html": "In this article we'll learn how to create parts of the code for SailfishOS apps in Golang. Namely we'll use an approach where the GUI is written in standard Qt and communicates with the daemon using D-Bus or a socket. <p>Writing a basic daemon that does nothing is fairly simple in Go:</p> <pre><code>func main() {\n\tgracefulShutdown := make(chan os.Signal, 1)\n\tsignal.Notify(gracefulShutdown, syscall.SIGTERM, syscall.SIGINT, syscall.SIGQUIT)\n\n\tlogger := slog.Default()\n\tlogger.Info(\"Starting daemon\")\n\n\tsig := &lt;-gracefulShut…</code></pre>"
+    },
+    {
+      "link": "https://chrastecky.dev/technology/activity-pub-the-good-the-bad-and-the-ugly",
+      "title": "ActivityPub: The Good, the Bad and the Ugly",
+      "description": "ActivityPub is the best protocol available for interoperable federated social media—primarily because no other current federated protocols target social media, offer interoperability, and aren't deprecated. I know that title might seem controversial, so let's dive in. Right now, here’s the landscape of federated protocols: ActivityPub - The shining star of this article. OStatus - Mostly deprecated in favour of ActivityPub. Diaspora - Exclusive to Diaspora, limiting interoperability. Nostr - Infa",
+      "date": "2026-05-13",
+      "topics": [
+        "social-media",
+        "online-communities",
+        "protocols"
+      ],
+      "description_html": "ActivityPub is the best protocol available for interoperable federated social media—primarily because no other current federated protocols target social media, offer interoperability, and aren't deprecated. <p>I know that title might seem controversial, so let's dive in. Right now, here’s the landscape of federated protocols:</p> <ul> <li><strong>ActivityPub</strong> - The shining star of this article.</li> <li><strong>OStatus</strong> - Mostly deprecated in favour of ActivityPub.</li> <li><strong>Diaspora</strong> - Exclusive to Diaspora, limiting interoperability.</li> <li><strong>Nostr</strong> - Infa…</li></ul>"
+    },
+    {
+      "link": "https://chrastecky.dev/programming/making-your-angular-app-seo-friendly-with-ssr",
+      "title": "Making Your Angular App SEO-Friendly with SSR",
+      "description": "Unless you’ve been living under a rock, you’ve probably noticed that Angular has supported server-side rendering (SSR) for quite a while now. Let’s look at what it can actually do for SEO! SSR support in Angular makes it suitable for a whole new category of apps: content websites that need SEO and other metadata rendered directly in the HTML source instead of client-side at runtime. And the best part is that most of the time you don’t need to do anything special! Changing the title You’ve most l",
+      "date": "2026-05-12",
+      "topics": [
+        "angular",
+        "seo"
+      ],
+      "description_html": "Unless you’ve been living under a rock, you’ve probably noticed that Angular has supported server-side rendering (SSR) for quite a while now. Let’s look at what it can actually do for SEO! <p>SSR support in Angular makes it suitable for a whole new category of apps: content websites that need SEO and other metadata rendered directly in the HTML source instead of client-side at runtime.</p> <p>And the best part is that most of the time you don’t need to do anything special!</p> <h2>Changing the title</h2> <p>You’ve most l…</p>"
+    }
+  ]
+}

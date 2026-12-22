@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.ziade.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://tarekziade.github.io/2026/12/13/dont-replace-python-with-rust/",
+      "title": "Rust in Time! Don’t replace Python with Rust.",
+      "description": "It’s interesting how, over the last decade, people have repeatedly predicted the disappearance of Python in ML. At some point, we had the Julia trend. Now we have the Rust trend. Don’t get me wrong, Rust is amazing. I would use it over Python for many use cases. But the truth is, Python is just nicer to write and read. The new version of the prediction is that Python will disappear because developers will use agents and won’t read code anymore. Even I thought at some point that this could happen",
+      "date": "2026-12-13",
+      "topics": [
+        "python",
+        "rust"
+      ],
+      "description_html": "<p><img src=\"https://tarekziade.github.io/assets/img/rust-in-time.svg\" alt=\"Rust in Time: write Python, run Rust. Python source goes through profiling, agent synthesis and validation into a cached Rust implementation, with guarded dispatch and a Python fallback.\"></p> <p>It’s interesting how, over the last decade, people have repeatedly predicted the disappearance of Python in ML. At some point, we had the Julia trend. Now we have the Rust trend.</p> <p>Don’t get me wrong, Rust is amazing. I would use it over Python for many use cases. But the truth is, Python is just nicer to write and read.</p> <p>The new version of the prediction is that Python will disappear because developers will use agents and won’t read code anymore. Even I thought at some point that this could happen…</p>"
+    },
+    {
+      "link": "https://tarekziade.github.io/2026/12/02/hf-year-one/",
+      "title": "HF: Year One",
+      "description": "I joined Hugging Face last January after two years of building AI in Firefox at Mozilla. Moving from a browser vendor to the company that fights for OSS for AI was quite exciting. This is a recap post of (almost) year one at Hugging Face. AI coding as a tool-building accelerator The biggest change in the way I work as a developer is AI-assisted coding. Whether you think it’s great or terrible, I don’t write code the way I did two years ago. It started for me at Mozilla when I launched the RustNN",
+      "date": "2026-12-02",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>I joined Hugging Face last January after two years of building AI in Firefox at Mozilla. Moving from a browser vendor to the company that fights for OSS for AI was quite exciting. This is a recap post of (almost) year one at Hugging Face.</p> <h2>AI coding as a tool-building accelerator</h2> <p>The biggest change in the way I work as a developer is AI-assisted coding. Whether you think it’s great or terrible, I don’t write code the way I did two years ago. It started for me at Mozilla when I launched the RustNN…</p>"
+    },
+    {
+      "link": "https://tarekziade.github.io/2026/02/18/running-smollm-135m-in-rustnn/",
+      "title": "Running SmolLM-135M in rustnn with flexible inputs",
+      "description": "WebNN is emerging as a portable, browser-friendly inference API. But LLMs hit a hard wall: dynamic inputs . Autoregressive transformers fundamentally mutate state at runtime. KV cache tensors evolve at every step, sequence lengths vary with prompts, and shape expressions flow through operators like Shape , Gather , Concat , Reshape , and Expand . Today, this does not map cleanly to WebNN’s static-graph constraints. At step 1, KV cache length is 1. At step 512, KV cache length is 512. That is not",
+      "date": "2026-02-18",
+      "topics": [
+        "kv-cache",
+        "machine-learning"
+      ],
+      "description_html": "<p>WebNN is emerging as a portable, browser-friendly inference API. But LLMs hit a hard wall: <strong>dynamic inputs</strong>.</p> <p>Autoregressive transformers fundamentally mutate state at runtime. KV cache tensors evolve at every step, sequence lengths vary with prompts, and shape expressions flow through operators like <code>Shape</code>, <code>Gather</code>, <code>Concat</code>, <code>Reshape</code>, and <code>Expand</code>.</p> <p>Today, this does not map cleanly to WebNN’s static-graph constraints.</p> <p>At step 1, KV cache length is 1. At step 512, KV cache length is 512. That is not a sta…</p>"
+    }
+  ]
+}

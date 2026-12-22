@@ -1,0 +1,34 @@
+{
+  "url": "https://jactl.io/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://jactl.io/blog/2026/09/02/jactl-virtual-threads-benchmark",
+      "title": "Virtual Threads vs Vert.x Event-Loops",
+      "description": "Edited to add Postscript section after feedback. Introduction In the article about Jactl Continuations and Virtual Threads in Java 8 , I discussed the continuation-based mechanism that Jactl uses to support blocking operations in Java versions that don't support Virtual Threads. The continuation mechanism provides support for suspending a script performing a long-running operation, and then resuming it once the operation completes, exactly where it left off, all without blocking the event-loop t",
+      "date": "2026-09-02",
+      "topics": [
+        "unix-processes",
+        "multi-threading"
+      ]
+    },
+    {
+      "link": "https://jactl.io/blog/2026/08/28/jactl-virtual-threads",
+      "title": "Jactl Continuations and Virtual Threads in Java 8",
+      "description": "Introduction Jactl is a secure, embeddable scripting language for Java applications. When I first started developing Jactl, I wanted a scripting language that compiled to bytecode for optimum performance, was secure so applications could control exactly what scripts could and couldn't do, and most of all, did not block the execution thread when long-running, blocking operations were performed. When I began developing Jactl, Java 21 and Virtual Threads did not exist, and event-driven, reactive ap",
+      "date": "2026-08-28",
+      "topics": [
+        "java",
+        "multi-threading"
+      ]
+    },
+    {
+      "link": "https://jactl.io/blog/2026/07/21/camel-jactl-benchmarks",
+      "title": "Jactl Meets Apache Camel: Benchmarking camel-jactl",
+      "description": "camel-jactl is a new Apache Camel language module that lets you use Jactl as the scripting language inside Camel for things such as filter predicates, content-based routing rules, and message transformations. It is available in Apache Camel version 4.22 and later. It registers itself through Camel's Language SPI under the name jactl . import static io . jactl . camel . JactlLanguage . jactl ; from ( \"direct:orders\" ) . filter ( jactl ( \"body.amount > 100 && body.status == 'NEW'\" ) ) . to ( \"dire",
+      "date": "2026-07-21",
+      "topics": [
+        "java"
+      ]
+    }
+  ]
+}

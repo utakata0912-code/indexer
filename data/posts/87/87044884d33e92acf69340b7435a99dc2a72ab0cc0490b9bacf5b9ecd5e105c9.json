@@ -1,0 +1,37 @@
+{
+  "url": "https://cocomelonc.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://cocomelonc.github.io/malware/2026/12/16/malware-cryptography-50.html",
+      "title": "Malware and cryptography 50 - encrypt/decrypt payload with PRINCE. Simple C example.",
+      "description": "﷽ Hello, cybersecurity enthusiasts and white hackers! In part 49 , I used Paillier encryption and showed its homomorphic addition property. This time I use PRINCE, a lightweight 64-bit block cipher designed for low-latency hardware. I encrypt the usual x64 Meow-meow! MessageBox payload, decrypt it, compare every byte, and run the recovered payload through EnumDesktopsA , as in my earlier examples. PRINCE block cipher PRINCE encrypts a 64-bit block with a 128-bit key. I split the key into two 64-",
+      "date": "2026-12-16",
+      "topics": [
+        "cryptography",
+        "binary-encoding"
+      ],
+      "description_html": "<p>﷽</p> <p>Hello, cybersecurity enthusiasts and white hackers!</p> <p><img src=\"https://cocomelonc.github.io/assets/images/240/2026-12-18_12-50_1.png\" alt=\"malware\"></p> <p>In <a href=\"https://cocomelonc.github.io/malware/2026/12/07/malware-cryptography-49.html\">part 49</a>, I used Paillier encryption and showed its homomorphic addition property. This time I use PRINCE, a lightweight 64-bit block cipher designed for low-latency hardware. I encrypt the usual x64 <code>Meow-meow!</code> MessageBox payload, decrypt it, compare every byte, and run the recovered payload through <code>EnumDesktopsA</code>, as in my earlier examples.</p> <h3>PRINCE block cipher</h3> <p>PRINCE encrypts a 64-bit block with a 128-bit key. I split the key into two 64-bi…</p>"
+    },
+    {
+      "link": "https://cocomelonc.github.io/malware/2026/12/06/malware-cryptography-49.html",
+      "title": "Malware and cryptography 49 - encrypt/decrypt payload with Paillier. Simple C example.",
+      "description": "﷽ Hello, cybersecurity enthusiasts and white hackers! In part 48 , I used the Number Theoretic Transform to transform and restore the payload. This time I use Paillier, a public-key encryption scheme with an interesting property: two ciphertexts can be multiplied to produce an encryption of the sum of their plaintexts. I encrypt the usual x64 Meow-meow! MessageBox payload byte by byte, decrypt it, and run the recovered payload in the Windows “malware”. Paillier cryptosystem Paillier’s public key",
+      "date": "2026-12-06",
+      "topics": [
+        "cryptography"
+      ],
+      "description_html": "<p>﷽</p> <p>Hello, cybersecurity enthusiasts and white hackers!</p> <p><img src=\"https://cocomelonc.github.io/assets/images/239/2026-12-08_00-51.png\" alt=\"malware\"></p> <p>In <a href=\"https://cocomelonc.github.io/malware/2026/12/01/malware-cryptography-48.html\">part 48</a>, I used the Number Theoretic Transform to transform and restore the payload. This time I use Paillier, a public-key encryption scheme with an interesting property: two ciphertexts can be multiplied to produce an encryption of the sum of their plaintexts. I encrypt the usual x64 <code>Meow-meow!</code> MessageBox payload byte by byte, decrypt it, and run the recovered payload in the Windows “malware”.</p> <h3>Paillier cryptosystem</h3> <p>Paillier’s public key…</p>"
+    },
+    {
+      "link": "https://cocomelonc.github.io/malware/2026/11/30/malware-cryptography-48.html",
+      "title": "Malware and cryptography 48 - transform and recover payload via Number Theoretic Transform. Simple C example.",
+      "description": "﷽ Hello, cybersecurity enthusiasts and white hackers! In the previous part 47 , I encrypted and decrypted payload with Trivium. As usual, exploring various crypto algorithms and transformations, I decided to check what would happen if we apply another trick to encrypt/decrypt the payload. I apply the Number Theoretic Transform (NTT) to the same 313 bytes. Number Theoretic Transform The NTT is a discrete Fourier transform over a finite field. It replaces complex arithmetic with integer arithmetic",
+      "date": "2026-11-30",
+      "topics": [
+        "cryptography",
+        "fourier-transforms"
+      ],
+      "description_html": "<p>﷽</p> <p>Hello, cybersecurity enthusiasts and white hackers!</p> <p><img src=\"https://cocomelonc.github.io/assets/images/238/2026-12-03_19-09.png\" alt=\"malware\"></p> <p>In the <a href=\"https://cocomelonc.github.io/malware/2026/11/27/malware-cryptography-47.html\">previous part 47</a>, I encrypted and decrypted payload with Trivium. As usual, exploring various crypto algorithms and transformations, I decided to check what would happen if we apply another trick to encrypt/decrypt the payload. I apply the Number Theoretic Transform (NTT) to the same <code>313</code> bytes.</p> <h3>Number Theoretic Transform</h3> <p>The NTT is a discrete Fourier transform over a finite field. It replaces complex arithmetic with integer arithmetic…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://feeds.feedburner.com/rickstrahl",
+  "posts": [
+    {
+      "link": "https://weblog.west-wind.com/posts/2026/Oct/02/Back-to-Basics-CSS-container-Filtering",
+      "title": "Back to Basics: CSS @container Filtering",
+      "description": "I've been using @media queries in CSS forever, but on a number of occasions these type of Viewport-only limits on width are problematic, especially in UIs that are user resizable or can otherwise dynamically change the sizing of components or panels. My specific scenario is a resizable panel display where a fixed @media width causes problems due to the container, rather than the window, needs t resizing. Most of us have likely used the @media at-rule for responsive design, but it's limited to th",
+      "date": "2026-10-02",
+      "topics": [
+        "css",
+        "screen-resolution"
+      ],
+      "description_html": "<p><img src=\"https://weblog.west-wind.com/imageContent/2026/2026-10/ContainerBanner.jpg\" alt=\"Container Banner\"></p> <p>I've been using <code>@media</code> queries in CSS forever, but on a number of occasions these type of Viewport-only limits on width are problematic, especially in UIs that are user resizable or can otherwise dynamically change the sizing of components or panels.</p> <p>My specific scenario is a <strong>resizable panel display</strong> where a fixed <code>@media</code> width causes problems due to the container, rather than the window, needs t resizing.</p> <p>Most of us have likely used the <code>@media</code> at-rule for responsive design, but it's limited to th…</p>"
+    },
+    {
+      "link": "https://weblog.west-wind.com/posts/2026/Sep/14/Protecting-File-Access-in-the-wwwroot-Folder-in-ASPNET",
+      "title": "Protecting File Access in the wwwroot Folder in ASP.NET",
+      "description": "In many of my Web applications I have a few files that are dynamically created as part of administrative tasks. These files tend to be cumulative and contain data that can be accessed directly from the file system. But... they are in effect static files, but they shouldn't be accessible by just anybody. They should still respect authentication rules. For example, in several small apps I write application error logs into /wwwroot/admin/temp . In another application that does occasional order proc",
+      "date": "2026-09-14",
+      "topics": [
+        "files"
+      ],
+      "description_html": "<p><img src=\"https://weblog.west-wind.com/imageContent/2026/Protecting-File-Access-in-the-wwwroot-Folder-in-ASP-NET/wwwrootFileProtectionBanner.jpg\" alt=\"wwwroot File Protection Banner\"></p> <p>In many of my Web applications I have a few files that are dynamically created as part of administrative tasks. These files tend to be cumulative and contain data that can be accessed directly from the file system. But... they are in effect <em>static</em> files, but they shouldn't be accessible by just anybody. They should still respect authentication rules.</p> <p>For example, in several <strong>small apps</strong> I write application error logs into <code>/wwwroot/admin/temp</code>. In another application that does occasional order proce…</p>"
+    },
+    {
+      "link": "https://weblog.west-wind.com/posts/2026/Sep/01/JavaScript-and-Timezones",
+      "title": "Back to Basics: JavaScript and Timezones",
+      "description": "Classic native Date values in JavaScript are internally represented as UTC dates. However, when you display values they are by default shown as local date/time values. I've run into this recently again with an application that was returning a mix of UTC and non-UTC dates from the server to the browser, causing some confusion. At that point I realized I was being inconsistent with my use of the my date display functions, and here I am reviewing various Date formatting and Date conversion operatio",
+      "date": "2026-09-01",
+      "topics": [
+        "time-zones"
+      ],
+      "description_html": "<p><img src=\"https://weblog.west-wind.com/imageContent/2026/JavaScript-and-Timezones/TimeZoneBanner.jpg\" alt=\"Time Zone Banner\"></p> <p>Classic native <code>Date</code> values in JavaScript are internally represented as UTC dates. However, when you display values they are by default shown as local date/time values. I've run into this recently again with an application that was returning a mix of UTC and non-UTC dates from the server to the browser, causing some confusion. At that point I realized I was being inconsistent with my use of the my date display functions, and here I am reviewing various Date formatting and Date conversion operatio…</p>"
+    }
+  ]
+}

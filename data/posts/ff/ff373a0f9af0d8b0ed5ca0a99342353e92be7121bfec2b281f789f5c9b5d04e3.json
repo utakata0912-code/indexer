@@ -1,0 +1,33 @@
+{
+  "url": "https://benigninteroperability.com/feed/",
+  "posts": [
+    {
+      "link": "https://darrendevitt.com/09-concurrent-updates-sent-without-if-match/",
+      "title": "#09. Concurrent updates sent without If-Match",
+      "description": "Most FHIR clients update a resource by reading it, changing it and sending the whole thing back with a PUT request. The assumption is that nothing else changed the resource in between. When two processes update the same resource at around the same time, that assumption can fail. The second update can overwrite the first without anyone knowing. FHIR has a way of preventing this. A client can send the version it read in an If-Match header, and if the resource has changed since, the server rejects",
+      "date": "2026-12-19",
+      "topics": [
+        "concurrency"
+      ],
+      "description_html": " <p>Most FHIR clients update a resource by reading it, changing it and sending the whole thing back with a PUT request. The assumption is that nothing else changed the resource in between. When two processes update the same resource at around the same time, that assumption can fail. The second update can overwrite the first without anyone knowing.</p> <p>FHIR has a way of preventing this. A client can send the version it read in an <em>If-Match</em> header, and if the resource has changed since, the server rejects…</p>"
+    },
+    {
+      "link": "https://darrendevitt.com/23-timezone-handling-never-agreed/",
+      "title": "#23. Timezone handling never agreed",
+      "description": "FHIR requires a timezone offset on any dateTime that includes a time. What it doesn’t require is that every system uses the same one. Many teams never agree how timezones will be handled, so the server ends up with a mixture. This doesn’t need multiple data providers to become a problem. On a cloud platform, the FHIR server, the integration functions and the client apps can all run in different timezones. A cloud service often defaults to UTC, while the client app on a ward PC uses local time. S",
+      "date": "2026-12-19",
+      "topics": [
+        "time-zones"
+      ],
+      "description_html": " <p>FHIR requires a timezone offset on any <em>dateTime</em> that includes a time. What it doesn’t require is that every system uses the same one. Many teams never agree how timezones will be handled, so the server ends up with a mixture.</p> <p>This doesn’t need multiple data providers to become a problem. On a cloud platform, the FHIR server, the integration functions and the client apps can all run in different timezones. A cloud service often defaults to UTC, while the client app on a ward PC uses local time. S…</p>"
+    },
+    {
+      "link": "https://darrendevitt.com/20-partial-dates-converted-to-full-dates/",
+      "title": "#20. Partial dates converted to full dates",
+      "description": "FHIR dates don’t have to be complete. A date or dateTime can be a year on its own, or a year and a month, with no day. Many applications assume every date has a day, a month and a year, and convert partial values into full dates without anyone noticing. This usually happens in application code, not in FHIR. A C# DateTime , a Java LocalDate or a SQL date column all need a complete date, so a birth date of 1970 is stored as 1970-01-01. The resource was valid on the way into the FHIR server, but th",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": " <p>FHIR dates don’t have to be complete. A <em>date</em> or <em>dateTime</em> can be a year on its own, or a year and a month, with no day. Many applications assume every date has a day, a month and a year, and convert partial values into full dates without anyone noticing.</p> <p>This usually happens in application code, not in FHIR. A C# <em>DateTime</em>, a Java <em>LocalDate</em> or a SQL <em>date</em> column all need a complete date, so a birth date of 1970 is stored as 1970-01-01. The resource was valid on the way into the FHIR server, but the…</p>"
+    }
+  ]
+}

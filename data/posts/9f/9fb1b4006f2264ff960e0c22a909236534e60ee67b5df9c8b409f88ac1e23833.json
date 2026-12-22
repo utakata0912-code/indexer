@@ -1,0 +1,35 @@
+{
+  "url": "https://subalpine-blog.fly.dev/rss/",
+  "posts": [
+    {
+      "link": "https://subalpinecircuits.com/feature-complete-firmware/",
+      "title": "Feature complete firmware!",
+      "description": "Happy holidays and happy almost 2026! It's been a while since my last update, but things are progressing. The firmware is now essentially feature complete - not complete complete, there are still bugs to be fixed and rough edges to sand down - but all of the major pieces are there. I've been adding a lot the past few months and think I've got a pretty solid feature set for launch, with plenty of room for improvement and further feature development via firmware updates. Some recent additions: MID",
+      "date": "2025-12-31",
+      "topics": [
+        "firmware",
+        "software-features",
+        "software-releases"
+      ]
+    },
+    {
+      "link": "https://subalpinecircuits.com/waveform-display-aka-oscilloscope/",
+      "title": "Live waveform display (aka oscilloscope)",
+      "description": "One of the nice things about building a digital synthesizer is that everything is just code. My code is responsible for generating a series of integers that my DAC turns into audio, but I can do a lot of other things along the way as long as I can deliver those integers to the DAC in time (or a buffer underrun will occur, something that used to be a common occurrence making computer music). For example, I wanted to generate a realtime oscilloscope view of the waveform being generated. The final",
+      "date": "2025-06-03",
+      "topics": [
+        "audio",
+        "signal-processing"
+      ]
+    },
+    {
+      "link": "https://subalpinecircuits.com/ssd1306-and-font-rendering/",
+      "title": "SSD1306 display drivers and font rendering",
+      "description": "When I first started implementing the SSD1306 OLED on my prototype, I grabbed the quickest and easiest to implement driver I could find - a driver Espressif shipped as part of ESP-BSP that has since been removed. It worked great, updated the screen at about 40 hz, and was very light on resources. However, it only supports a single font, and isn't set up easily to support adding others without doing a fair amount of work to get each glyph into a specific format of C array. I wanted to add a diffe",
+      "date": "2025-04-14",
+      "topics": [
+        "fonts"
+      ]
+    }
+  ]
+}

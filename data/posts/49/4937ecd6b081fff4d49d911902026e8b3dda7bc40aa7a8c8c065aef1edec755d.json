@@ -1,0 +1,38 @@
+{
+  "url": "https://ighoshsubho.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/",
+      "title": "Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models",
+      "description": "You can't prompt gravity away If you have seen Christopher Nolan's Tenet , you probably remember the turnstile rooms. There is a red side, a blue side, and a glass proving window between them. On one side, time moves forward. On the other, entropy runs backward, so bullets fly back into barrels and shattered glass pulls itself off the floor. I wanted to see if a modern video model could do something like that just by asking. I took Wan 2.2 A14B (both the 40-step base model and the 4-step LightX2",
+      "date": "2026-12-19",
+      "topics": [
+        "diffusion-models",
+        "videos"
+      ],
+      "description_html": "<h2>You can't prompt gravity away</h2><p>If you have seen Christopher Nolan's <em>Tenet</em>, you probably remember the turnstile rooms. There is a red side, a blue side, and a glass proving window between them. On one side, time moves forward. On the other, entropy runs backward, so bullets fly back into barrels and shattered glass pulls itself off the floor.</p> <p> <img src=\"https://huggingface.co/datasets/ighoshsubho/turnstile-guidance-assets/resolve/main/tenet_turnstile.jpg\" alt=\"The red and blue turnstile chambers separated by the proving window in Tenet.\"> </p> <p>I wanted to see if a modern video model could do something like that just by asking. I took Wan 2.2 A14B (both the 40-step base model and the 4-step LightX2V…</p>"
+    },
+    {
+      "link": "https://ighoshsubho.bearblog.dev/building-a-faster-gqa-decode-kernel-for-blackwell-sm100/",
+      "title": "Building a Faster GQA Decode Kernel for Blackwell SM100",
+      "description": "LLM inference begins with prefill, which processes the prompt and builds a key and value cache. Decode then generates new tokens using that cached history. Grouped query attention, used in models such as Llama 3.1 and Qwen3 , reduces the cache by letting several query heads share a KV head. Reading that cache is still a recurring cost at every attention layer and generation step. The Colfax post on S/P ping pong describes a scheduling improvement for FA4 decode on Blackwell. In the original sche",
+      "date": "2026-10-06",
+      "topics": [
+        "encoding-decoding",
+        "llms"
+      ],
+      "description_html": "<p>LLM inference begins with prefill, which processes the prompt and builds a key and value cache. Decode then generates new tokens using that cached history. Grouped query attention, used in models such as <a href=\"https://huggingface.co/meta-llama/Llama-3.1-8B\">Llama 3.1</a> and <a href=\"https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json\">Qwen3</a>, reduces the cache by letting several query heads share a KV head. Reading that cache is still a recurring cost at every attention layer and generation step.</p> <p>The <a href=\"https://research.colfax-intl.com/optimization-diaries-s-p-ping-pong-for-flashattention-4-decode/\">Colfax post on S/P ping pong</a> describes a scheduling improvement for FA4 decode on Blackwell. In the original sched…</p>"
+    },
+    {
+      "link": "https://ighoshsubho.bearblog.dev/reverse-engineering-apples-simdgroup-async-copy-on-m4/",
+      "title": "Reverse engineering Apple's simdgroup async copy on M4",
+      "description": "A while ago I read a great post on percisely.xyz/gemm about writing fast GEMM kernels on Apple GPUs. The author talked about an undocumented Metal instruction called simdgroup_async_copy , used the intrinsic __metal_simdgroup_async_copy_2d to move tiles from device memory into threadgroup memory, and reported a counterintuitive finding. A single processor doing the load was much faster than splitting the work across many. I wanted to replicate that on my M4 mac. Things did not go as planned, and",
+      "date": "2026-05-21",
+      "topics": [
+        "concurrency",
+        "performance"
+      ],
+      "description_html": "<p>A while ago I read a great post on <a href=\"https://percisely.xyz/gemm\">percisely.xyz/gemm</a> about writing fast GEMM kernels on Apple GPUs. The author talked about an undocumented Metal instruction called <code>simdgroup_async_copy</code>, used the intrinsic <code>__metal_simdgroup_async_copy_2d</code> to move tiles from device memory into threadgroup memory, and reported a counterintuitive finding. A single processor doing the load was much faster than splitting the work across many.</p> <p>I wanted to replicate that on my M4 mac. Things did not go as planned, and…</p>"
+    }
+  ]
+}

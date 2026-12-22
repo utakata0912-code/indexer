@@ -1,0 +1,36 @@
+{
+  "url": "https://musing.permutationlock.com/index.xml",
+  "posts": [
+    {
+      "link": "https://musing.permutationlock.com/type_sanitizer/",
+      "title": "Aliasing, Arenas, Sanitizers",
+      "description": "In this article I discuss how memory arenas interact with strict type aliasing in C, and how to use the clang type sanitizer to check compliance. Table of contents Requirements Strict aliasing Memory arenas Arenas and aliasing Type sanitizer Requirements We will need GNU libc based Linux system with the clang C compiler. If you are running a non-GNU system, e.g. one using musl libc, then you can simply install clang within a GNU chroot . Strict aliasing in C According to the C standard, it is ne",
+      "date": "2026-06-01",
+      "topics": [
+        "pointers",
+        "clang-llvm"
+      ]
+    },
+    {
+      "link": "https://musing.permutationlock.com/chroots/",
+      "title": "Running Software in a chroot",
+      "description": "The chroot utility runs a process with the given directory set as the root / directory of its filesystem. There are many use cases for such a tool, e.g. to mess around in a Linux system without booting it, to run glibc software on a musl -based host, or to test examples in a fresh sandbox. This article will not dwell on security concerns: we’ll assume the software we run is not adversiarial. If secure sandboxing is your primary interest, then further measures beyond chroot are necessary to set u",
+      "date": "2026-05-19",
+      "topics": [
+        "linux",
+        "folders"
+      ]
+    },
+    {
+      "link": "https://musing.permutationlock.com/portable_c/",
+      "title": "Writing Portable C",
+      "description": "I like to write C that is portable to build as well as run. To that end, all of my projects should build with any C compiler cc that supports the C99, C11 or C23 standard. They have no other development dependencies: no need for pkgconfig , or the presence of headers or libraries beyond those that come included with a minimal version of the target operating system (e.g. libc on Unix). I test all projects with gcc , clang , tcc , cproc , and cl.exe —and most will even build with chibicc . Table o",
+      "date": "2026-04-09",
+      "topics": [
+        "c-programming",
+        "clang-llvm",
+        "build-systems"
+      ]
+    }
+  ]
+}

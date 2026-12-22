@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.szypowi.cz/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.szypowi.cz/p/claude-code-reads-agents.md-only-when-telemetry-is-on/",
+      "title": "Claude Code reads AGENTS.md only when telemetry is on",
+      "description": "Claude Code 2.1.277 announced support for AGENTS.md . In a project with no CLAUDE.md , it is supposed to read AGENTS.md instead. I keep telemetry off in my shell, and in my repos the file never loaded. Issue #95690 explains why, and I added my own measurements to it. This post collects them in one place. Where the gate is The loader ships as a built-in plugin called agents-md . Its registration in the 2.1.280 bundle looks like this:",
+      "date": "2026-09-23",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Claude Code 2.1.277 announced support for <code>AGENTS.md</code>. In a project with no <code>CLAUDE.md</code>, it is supposed to read <code>AGENTS.md</code> instead. I keep telemetry off in my shell, and in my repos the file never loaded. <a href=\"https://github.com/anthropics/claude-code/issues/95690\">Issue #95690</a> explains why, and I added <a href=\"https://github.com/anthropics/claude-code/issues/95690#issuecomment-5791716755\">my own measurements</a> to it. This post collects them in one place.</p> <h2>Where the gate is</h2> <p>The loader ships as a built-in plugin called <code>agents-md</code>. Its registration in the 2.1.280 bundle looks like this:</p>"
+    },
+    {
+      "link": "https://blog.szypowi.cz/p/an-on-call-pager-for-claude-code-sessions-in-tmux/",
+      "title": "An on-call pager for Claude Code sessions in tmux",
+      "description": "I usually have a few Claude Code sessions running at once, one per tmux window. Without notifications I either keep cycling through the windows to check on them, or I forget about one and it sits at a permission prompt for twenty minutes while I work two windows over. macOS notifications are the obvious answer, but the easy ways of sending them stop working well once more than one session is involved.",
+      "date": "2026-07-24",
+      "topics": [
+        "tmux",
+        "notifications"
+      ],
+      "description_html": "<p>I usually have a few Claude Code sessions running at once, one per tmux window. Without notifications I either keep cycling through the windows to check on them, or I forget about one and it sits at a permission prompt for twenty minutes while I work two windows over.</p> <p>macOS notifications are the obvious answer, but the easy ways of sending them stop working well once more than one session is involved.</p>"
+    },
+    {
+      "link": "https://blog.szypowi.cz/p/which-azure-devops-tasks-forward-sigint-when-you-cancel-a-pipeline/",
+      "title": "Which Azure DevOps tasks forward SIGINT when you cancel a pipeline",
+      "description": "If you cancel an Azure DevOps pipeline mid- terraform apply , or let it hit timeoutInMinutes , you probably expect terraform to catch SIGINT, release its state lock, and exit cleanly. Whether that happens depends on the task your script runs under. Under Bash@3 or a plain script: step terraform gets the signal and shuts down cleanly. Under AzureCLI@2 it is killed without ever seeing a signal, and the lock stays behind. None of this is terraform’s doing. The agent cancels every task the same way,",
+      "date": "2026-04-20",
+      "topics": [
+        "terraform",
+        "pipelines"
+      ],
+      "description_html": "<p>If you cancel an Azure DevOps pipeline mid-<code>terraform apply</code>, or let it hit <code>timeoutInMinutes</code>, you probably expect terraform to catch SIGINT, release its state lock, and exit cleanly. Whether that happens depends on the task your script runs under. Under <code>Bash@3</code> or a plain <code>script:</code> step terraform gets the signal and shuts down cleanly. Under <code>AzureCLI@2</code> it is killed without ever seeing a signal, and the lock stays behind.</p> <p>None of this is terraform’s doing. The agent cancels every task the same way, bu…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.aotoki.me/en/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.aotoki.me/en/posts/2026/12/16/kobako-fine-grained-audit-with-cedar/",
+      "title": "Kobako: Fine-Grained Auditing with the Cedar Policy Language",
+      "description": "Cedar is now a CNCF project. It was originally developed by AWS as a tool for Policy as Code, and the easiest way to understand it is AWS IAM, where you attach different policies to each role to grant access to different resources. This is very useful for auditing and automated management. It happens that the Ruby binding of Cedar I maintain just received a PR from my Japanese friend otegami , and I was already planning to update the project once Kobako reached a stopping point, because the two",
+      "date": "2026-12-15",
+      "topics": [
+        "audits",
+        "aws"
+      ],
+      "description_html": "<p>Cedar is now a CNCF project. It was originally developed by AWS as a tool for Policy as Code, and the easiest way to understand it is AWS IAM, where you attach different policies to each role to grant access to different resources. This is very useful for auditing and automated management.</p> <p>It happens that the <a href=\"https://github.com/elct9620/cedar-policy-rb\">Ruby binding</a> of Cedar I maintain just received a PR from my Japanese friend <a href=\"https://x.com/otegami_damakun\">otegami</a>, and I was already planning to update the project once Kobako reached a stopping point, because the two w…</p>"
+    },
+    {
+      "link": "https://blog.aotoki.me/en/posts/2026/12/09/kobako-sqlite-virtual-filesystem-memory/",
+      "title": "Kobako: Simulating a Filesystem with SQLite to Implement Memory",
+      "description": "In Kobako: Why Native Filesystem Support , I mentioned that Kobako added a native filesystem. I happened to be working on an experimental project recently, and this mechanism let me implement a memory mechanism for the Agent very quickly. In short, I treat a Rails project running at home as the same concept as a Cloudflare Durable Object , relying entirely on a single SQLite database. This has also become the mainstream approach for Rails projects in recent years, and unless the project is very",
+      "date": "2026-12-08",
+      "topics": [
+        "sqlite",
+        "filesystems"
+      ],
+      "description_html": "<p>In <a href=\"https://blog.aotoki.me/en/posts/2026/10/21/kobako-native-filesystem-support/\">Kobako: Why Native Filesystem Support</a>, I mentioned that Kobako added a native filesystem. I happened to be working on an experimental project recently, and this mechanism let me implement a memory mechanism for the Agent very quickly.</p> <p>In short, I treat a Rails project running at home as the same concept as a <a href=\"https://www.cloudflare.com/products/durable-objects/\">Cloudflare Durable Object</a>, relying entirely on a single SQLite database. This has also become the mainstream approach for Rails projects in recent years, and unless the project is very la…</p>"
+    },
+    {
+      "link": "https://blog.aotoki.me/en/posts/2026/12/02/kobako-why-releasing-gvl-not-always-faster/",
+      "title": "Kobako: Why Releasing the GVL Doesn't Always Let You Run More",
+      "description": "In From Default Allow to Deny — Balancing Convenience and Security , the security problems that come up when applying the Sandbox were mostly dealt with, and I think it’s good enough to use. At this point, I started asking myself, “If the sandbox is fully isolated from Ruby, does it still need to be limited by the GVL?” The GVL (Global VM Lock) makes things safer to use, but it often keeps us from taking advantage of multi-core CPUs, and Kobako happens to be able to move work onto other cores. U",
+      "date": "2026-12-01",
+      "topics": [
+        "sandboxing"
+      ],
+      "description_html": "<p>In <a href=\"https://blog.aotoki.me/en/posts/2026/11/18/kobako-from-default-allow-to-deny/\">From Default Allow to Deny — Balancing Convenience and Security</a>, the security problems that come up when applying the Sandbox were mostly dealt with, and I think it’s good enough to use.</p> <p>At this point, I started asking myself, “If the sandbox is fully isolated from Ruby, does it still need to be limited by the GVL?” The GVL (Global VM Lock) makes things safer to use, but it often keeps us from taking advantage of multi-core CPUs, and Kobako happens to be able to move work onto other cores.</p> <h2>Un…</h2>"
+    }
+  ]
+}

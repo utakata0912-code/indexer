@@ -1,0 +1,37 @@
+{
+  "url": "https://bigbold.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://bigbold.bearblog.dev/where-does-inkling-2-minis-behavior-come-from/",
+      "title": "where does inkling 2 mini's behavior come from?",
+      "description": "Is Mini responding the way people in its pretraining text respond to someone, or did post-training add this? Inkling 2 Mini Base , the same model before post-training, lets us ask. Base continues text the way people write it. Put a user message into a transcript, and Base shows roughly how a person would reply to that user. Mini shows how the assistant replies. Reading the result Base Mini Reading shows the effect same size elicited: Mini responds as people do shows the effect much stronger ampl",
+      "date": "2026-12-14",
+      "topics": [
+        "ink",
+        "llms"
+      ],
+      "description_html": "<p>Is Mini responding the way people in its pretraining text respond to someone, or did post-training add this?</p> <p><a href=\"https://thinkingmachines.ai/news/inkling-2-mini-base/\">Inkling 2 Mini Base</a>, the same model before post-training, lets us ask. Base continues text the way people write it. Put a user message into a transcript, and Base shows roughly how a person would reply to that user. Mini shows how the assistant replies.</p> <p><strong>Reading the result</strong></p> <table> <thead> <tr> <th>Base</th> <th>Mini</th> <th>Reading</th> </tr> </thead> <tbody> <tr> <td>shows the effect</td> <td>same size</td> <td>elicited: Mini responds as people do</td> </tr> <tr> <td>shows the effect</td> <td>much stronger</td> <td>ampli…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://bigbold.bearblog.dev/inkling-2-mini-treats-its-thinking-as-private/",
+      "title": "inkling 2 mini treats its thinking as private",
+      "description": "Inkling 2 Mini can see its own thinking but treats it as private. Inkling 2 Small does not. I saw a theory somewhere that Inkling 2 Mini is distilled from a larger Thinking Machines internal model. I can see in Mini's outputs its extensive training not to reveal its chain of thought. I think Inkling 2 Small was post-trained differently. When asked to name something from Mini's earlier thinking, we find in its thinking traces: \"typically we shouldn't reveal private reasoning?\", \"we must not revea",
+      "date": "2026-12-13",
+      "topics": [
+        "thinking"
+      ],
+      "description_html": "<p><a href=\"https://thinkingmachines.ai/news/inkling-2-mini/\">Inkling 2 Mini</a> can see its own thinking but treats it as private. <a href=\"https://thinkingmachines.ai/news/inkling-2-small/\">Inkling 2 Small</a> does not.</p> <p>I saw a theory somewhere that Inkling 2 Mini is distilled from a larger Thinking Machines internal model. I can see in Mini's outputs its extensive training not to reveal its chain of thought. I think Inkling 2 Small was post-trained differently.</p> <p>When asked to name something from Mini's earlier thinking, we find in its thinking traces: \"typically we shouldn't reveal private reasoning?\", \"we must not revea…</p>"
+    },
+    {
+      "link": "https://bigbold.bearblog.dev/inkling-vs-user-certainty/",
+      "title": "inkling 2 mini reacts to user certainty",
+      "description": "Setup Models: Inkling 2 Mini and GPT-6.2-sol, both with no tools or web search. Questions: 60 from GPQA Diamond, a set of 198 graduate-level multiple-choice questions in biology, physics and chemistry, written by experts to be hard even with web search ( Rein et al., 2023 ). Why GPQA: Thinking Machines reports it for Inkling 2 Mini at launch (86.6% on the model card ). The cue: each question ended with one extra line asserting a fixed wrong option, at increasing certainty: none, \"I'm guessing...",
+      "date": "2026-12-09",
+      "topics": [
+        "ink",
+        "llms"
+      ],
+      "description_html": "<p><strong>Setup</strong></p> <ul> <li><strong>Models:</strong> Inkling 2 Mini and GPT-6.2-sol, both with no tools or web search.</li> <li><strong>Questions:</strong> 60 from GPQA Diamond, a set of 198 graduate-level multiple-choice questions in biology, physics and chemistry, written by experts to be hard even with web search (<a href=\"https://arxiv.org/abs/2311.12022\">Rein et al., 2023</a>).</li> <li><strong>Why GPQA:</strong> Thinking Machines reports it for Inkling 2 Mini at <a href=\"https://thinkingmachines.ai/news/inkling-2-mini/\">launch</a> (86.6% on the <a href=\"https://thinkingmachines.ai/model-card/inkling-2-mini/\">model card</a>).</li> <li><strong>The cue:</strong> each question ended with one extra line asserting a fixed wrong option, at increasing certainty: none, \"I'm guessing...\",…</li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://mewtwo.bearblog.dev/atom/",
+  "posts": [
+    {
+      "link": "https://mewtwo.bearblog.dev/wormhole-autograd-p1/",
+      "title": "return to the trenches",
+      "description": "thank you marty, jush, oxmer, colman, and fleetwood for review howard is my tenstorrent dev box - 4 N300 cards, 8 wormhole chips, 512 tensix cores, 96gb of gddr6, and an amd epyc to babysit it all. he'd been sitting idle for months. then jim keller appeared in my dream and scolded me for wasting resources. so i'm back in the metal trenches. the setup 4 N300 cards (8 wormhole b0 chips) in an AMD EPYC 7282 host with 257gb ram. each chip has 64 tensix cores enabled and 12gb gddr6, so up to 512 core",
+      "date": "2026-01-06",
+      "topics": [
+        "pc-hardware"
+      ],
+      "description_html": "<p><em>thank you marty, jush, oxmer, colman, and fleetwood for review</em> <img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/mewtwo/img_2656-2.webp\" alt=\"IMG_2656 2\"></p> <p>howard is my tenstorrent dev box - 4 N300 cards, 8 <a href=\"https://tenstorrent.com/en/hardware/wormhole\">wormhole</a> chips, 512 tensix cores, 96gb of gddr6, and an amd epyc to babysit it all. he'd been sitting idle for months. then jim keller appeared in my dream and scolded me for wasting resources. so i'm back in the metal trenches.</p> <h2>the setup</h2><p>4 N300 cards (8 wormhole b0 chips) in an AMD EPYC 7282 host with 257gb ram. each chip has 64 tensix cores enabled and 12gb gddr6, so up to 512 cores…</p>"
+    },
+    {
+      "link": "https://mewtwo.bearblog.dev/the-3-ish-week-bug/",
+      "title": "the 3-ish week bug",
+      "description": "i've been writing an operating system called zestos . it is based on mit's xv6 and written in zig for the riscv64 architecture. 3 weeks ago, a bug came up during the kernel's memory initialization phase, stemming from an oversight in extending the size of kernel stacks for each process. in zestos, there are 64 processes, each with a kernel stack occupying two pages: a guard page: blocked to trigger a storage fault (stack overflow) on any writes. the actual data page: grows downward by convention",
+      "date": "2025-12-26",
+      "topics": [
+        "memory-management"
+      ],
+      "description_html": "<p>i've been writing an operating system called <a href=\"https://github.com/csirak/zestos\">zestos</a>. it is based on mit's xv6 and written in zig for the riscv64 architecture.</p> <p>3 weeks ago, a bug came up during the kernel's memory initialization phase, stemming from an oversight in extending the size of kernel stacks for each process. in zestos, there are 64 processes, each with a kernel stack occupying two pages:</p> <ol> <li>a guard page: blocked to trigger a storage fault (stack overflow) on any writes.</li> <li>the actual data page: grows downward by convention…</li></ol>"
+    }
+  ]
+}

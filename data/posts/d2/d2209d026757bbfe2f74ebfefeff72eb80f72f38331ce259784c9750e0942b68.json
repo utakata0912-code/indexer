@@ -1,0 +1,37 @@
+{
+  "url": "https://unnamed.website/index.xml",
+  "posts": [
+    {
+      "link": "https://unnamed.website/posts/lean-intrinsics/",
+      "title": "Intrinsic Verification Syntax in Lean",
+      "description": "This looks like Dafny, but it’s actually Lean! No third-party libraries require d! import Std.WP set_option experimental.vcgen true set_option experimental.intrinsic true variable [ LE α ] [ LT α ] [ DecidableLT α ] [ Std.IsLinearOrder α ] [ Std.LawfulOrderLT α ] def Sorted ( A : Vector α n ) i : = ∀ j k ( _ : k < n ) ( _ : j < k ), k < i → A [ j ] ≤ A [ k ] def Below ( A : Vector α n ) i j : = ∀ k ( _ : k < n ) ( _ : i < n ), k < j → A [ k ] ≤ A [ i ] def ICan'tBelieveItCanSort ( A : Array α )",
+      "date": "2026-11-02",
+      "topics": [
+        "lean-prover",
+        "sorting"
+      ],
+      "description_html": "<p>This looks like Dafny, but it’s actually Lean! No third-party libraries <code>require</code>d!</p> <pre><code>import Std.WP\nset_option experimental.vcgen true\nset_option experimental.intrinsic true\n\nvariable [LE α] [LT α] [DecidableLT α] [Std.IsLinearOrder α] [Std.LawfulOrderLT α]\n\ndef Sorted (A : Vector α n) i :=\n ∀ j k (_ : k &lt; n) (_ : j &lt; k), k &lt; i → A[j] ≤ A[k]\n\ndef Below (A : Vector α n) i j :=\n ∀ k (_ : k &lt; n) (_ : i &lt; n), k &lt; j → A[k] ≤ A[i]\n\ndef ICan'tBelieveItCanSort (A : Array α) : Id (Array α)\n -- Dafny-style function…</code></pre>"
+    },
+    {
+      "link": "https://unnamed.website/posts/cosine-llm/",
+      "title": "What's the Cosine of an LLM?",
+      "description": "Kublai : BOO!! SHL : Ugh, not again! Kublai : Happy Halloween! This year I’m dressed up as VibeCoDeer the Deer! SHL : Uh… OK? I mean, I understand the reference, but it’s not very funny. Kublai : At least it’s much cooler than your costume! SHL : Hey, I was just too busy this year, and lost track of time, and– Kublai : Anyways, I have something fun to tell you about! So remember the data type derivatives that you explained last Halloween? I’ve discovered a similar notion for the derivative of an",
+      "date": "2026-10-31",
+      "topics": [
+        "costumes"
+      ],
+      "description_html": " <img src=\"https://unnamed.website/img/char/kublai-deer.png\"> <blockquote><strong>Kublai</strong>: BOO!!</blockquote> <img src=\"https://unnamed.website/img/char/shl.png\"> <blockquote><strong>SHL</strong>: Ugh, not again!</blockquote> <img src=\"https://unnamed.website/img/char/kublai-deer.png\"> <blockquote><strong>Kublai</strong>: Happy Halloween! This year I’m dressed up as VibeCoDeer the Deer!</blockquote> <blockquote><strong>SHL</strong>: Uh… OK? I mean, I understand the reference, but it’s not very funny.</blockquote> <blockquote><strong>Kublai</strong>: At least it’s much cooler than your costume!</blockquote> <blockquote><strong>SHL</strong>: Hey, I was just too busy this year, and lost track of time, and–</blockquote> <blockquote><strong>Kublai</strong>: Anyways, I have something fun to tell you about! So remember the <a href=\"https://unnamed.website/posts/data-type-derivative/\">data type derivatives</a> that you explained last Halloween? I’ve discovered a similar notion for the derivative of an LLM!</blockquote> <blockquote><strong>S…</strong></blockquote>"
+    },
+    {
+      "link": "https://unnamed.website/posts/kde-lean-integration/",
+      "title": "KDE and Lean Integration",
+      "description": "Since Lean isn’t a very popular programming language (yet), it doesn’t have much support in KDE Plasma. For instance, Lean files have no syntax highlighting and use the generic text file icon. This post offers a few remedies. Syntax highlighting Download this file and move it to ~/.local/share/org.kde.syntax-highlighting/syntax/lean.xml . Now KDE apps like KWrite and NeoChat will have syntax highlighting for Lean! It won’t be as good as the Lean VSCode extension if you’re using a lot of custom s",
+      "date": "2026-08-27",
+      "topics": [
+        "kde",
+        "syntax-highlighting"
+      ],
+      "description_html": "<p>Since Lean isn’t a very popular programming language (yet), it doesn’t have much support in KDE Plasma. For instance, Lean files have no syntax highlighting and use the generic text file icon. This post offers a few remedies.</p> <h2>Syntax highlighting</h2> <p>Download <a href=\"https://gist.github.com/Hagb/df9044a81525aff0f6b44f4fae3270c0\">this file</a> and move it to <code>~/.local/share/org.kde.syntax-highlighting/syntax/lean.xml</code>. Now KDE apps like KWrite and NeoChat will have syntax highlighting for Lean! It won’t be as good as the Lean VSCode extension if you’re using a lot of custom sy…</p>"
+    }
+  ]
+}

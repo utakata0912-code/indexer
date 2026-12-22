@@ -1,0 +1,33 @@
+{
+  "url": "https://blog.lorenzano.eu/rss/",
+  "posts": [
+    {
+      "link": "https://blog.lorenzano.eu/f-strings-for-pulsar-and-pharo/",
+      "title": "F-Strings for Pulsar (and Pharo)",
+      "description": "In Pharo, as in Smalltalk in general, building a string with dynamic parts means gluing pieces together: 'Hello, ' , name , '! You have ' , unreadCount , ' unread messages.' The constant text and the code that fills it in are hard to separate. You read the line hunting for commas, not sentences. What is string interpolation? String interpolation — often called f-strings , a naming we inherited (I think) from the Python community — lets you write expressions in the middle of a string literal. The",
+      "date": "2026-09-29",
+      "topics": [
+        "strings"
+      ],
+      "description_html": "<img src=\"https://blog.lorenzano.eu/content/images/2026/09/Screenshot-From-2026-09-29-11-07-52.png\" alt=\"F-Strings for Pulsar (and Pharo)\"><p>In Pharo, as in Smalltalk in general, building a string with dynamic parts means gluing pieces together:</p><pre><code>'Hello, ' , name , '! You have ' , unreadCount , ' unread messages.'\n</code></pre><p>The constant text and the code that fills it in are hard to separate. You read the line hunting for commas, not sentences.</p><h2>What is string interpolation?</h2><p>String interpolation — often called <strong>f-strings</strong>, a naming we inherited (I think) from the Python community — lets you write expressions in the middle of a string literal. The res…</p>"
+    },
+    {
+      "link": "https://blog.lorenzano.eu/git-rivera-graph-in-pulsar/",
+      "title": "Git Rivera graph in Pulsar",
+      "description": "As part of the work on Pulsar, I recently implemented a Pharo version of git-rivera , a very efficient text-based Git log graph viewer written in Go. I wanted to use the same approach in Pulsar, so I implemented a version in Pharo, integrated with Spec and using the libgit2 bindings directly. Git River on Pharo project, and its integration in the Pulsar repositories tool The important part is that the graph is generated lazily: the component provides a generator that traverses the commit history",
+      "date": "2026-09-22",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<img src=\"https://blog.lorenzano.eu/content/images/2026/09/git-rivera.png\" alt=\"Git Rivera graph in Pulsar\"><p>As part of the work on Pulsar, I recently implemented a Pharo version of <a href=\"https://github.com/0xf0xx0/git-rivera?ref=blog.lorenzano.eu\">git-rivera</a>, a very efficient text-based Git log graph viewer written in Go.</p><p>I wanted to use the same approach in Pulsar, so I implemented a version in Pharo, integrated with Spec and using the libgit2 bindings directly.</p><img src=\"https://blog.lorenzano.eu/content/images/2026/09/screenshot.png\" alt=\"Git Rivera graph in Pulsar\"><img src=\"https://blog.lorenzano.eu/content/images/2026/09/Screenshot-From-2026-09-21-11-27-41-1.png\" alt=\"Git Rivera graph in Pulsar\"><p>Git River on Pharo project, and its integration in the Pulsar repositories tool</p><p>The important part is that the graph is generated lazily: the component provides a generator that traverses the commit history on…</p>"
+    },
+    {
+      "link": "https://blog.lorenzano.eu/pulsar-at-esug-2026/",
+      "title": "Pulsar at ESUG 2026",
+      "description": "At ESUG this year —2026, for those reading this from the future— I presented Pulsar , a new IDE for Pharo, with a strong focus on coding. That may sound like an obvious thing for an IDE to focus on. But in these days of RAD reborn in the form of generative agents, perhaps it is not so obvious after all. Pulsar comes from a fairly simple idea: programming tools should help programmers understand the system, navigate it, change it, and stay close to the code while doing so. Generative tools can ce",
+      "date": "2026-09-07",
+      "topics": [],
+      "description_html": "<img src=\"https://blog.lorenzano.eu/content/images/2026/09/Screenshot-From-2026-09-07-21-24-06.png\" alt=\"Pulsar at ESUG 2026\"><p>At ESUG this year —2026, for those reading this from the future— I presented <strong>Pulsar</strong>, a new IDE for Pharo, with a strong focus on coding.</p><p>That may sound like an obvious thing for an IDE to focus on. But in these days of RAD reborn in the form of generative agents, perhaps it is not so obvious after all.</p><p>Pulsar comes from a fairly simple idea: programming tools should help programmers understand the system, navigate it, change it, and stay close to the code while doing so. Generative tools can certa…</p>"
+    }
+  ]
+}

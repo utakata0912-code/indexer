@@ -1,0 +1,35 @@
+{
+  "url": "http://www.garethrepton.com/feed.xml",
+  "posts": [
+    {
+      "link": "http://www.garethrepton.com/AIControls/",
+      "title": "Controlling AI-generated solutions is hard",
+      "description": "I’m starting to write some of my thoughts down as I start to join the dots a bit with AI partly as a means to hold myself accountable and increase my own knowledge, they will likely change frequently because it’s very new and the industry as a whole is still creating new approaches seemingly on a weekly basis. I use AI ALL the time for coding/development at home and at work, I think it’s a fantastically powerful tool, but as with all fantastically powerful things, it’s also dangerous and needs t",
+      "date": "2026-08-16",
+      "topics": [
+        "ai",
+        "using-ai"
+      ]
+    },
+    {
+      "link": "http://www.garethrepton.com/The-end-of-the-using-block-in-CSharp/",
+      "title": "The end of the using ‘block’ in C# 8?",
+      "description": "Intro C# 8 unfortunately seems to be branching away from the standard .Net Framework and its not (fully?) compatible with the full .Net Framework, instead you have to use DotNetCore to get the benefits of it. That being said one of my favourite new features is the automatic using block scoping. Anything that removes some of the verbosity of the nested curly braces is good as far as I’m concerned. Whats changed? Its actually fairly simple, lets take a disposable class called “Test” as an example:",
+      "date": "2019-11-10",
+      "topics": [
+        "dotnet"
+      ]
+    },
+    {
+      "link": "http://www.garethrepton.com/SqlServer-Option-Force-Order/",
+      "title": "Use the Option FORCE ORDER Luke (Sparingly) to tune queries in SqlServer",
+      "description": "Intro I came across Option FORCE ORDER a few months ago whilst looking into performance issues with a particular query, and thought it was worth writing down as I’d never seen it before and its quite useful. Why OPTION FORCE ORDER? I had what appeared to be everything correctly lined up for an efficient query plan to be generated, we selected from the smallest data volume table at the start of the query, and then joined to a couple of larger volume tables further down. However, SqlServers query",
+      "date": "2019-11-09",
+      "topics": [
+        "database-performance",
+        "sorting",
+        "queries"
+      ]
+    }
+  ]
+}

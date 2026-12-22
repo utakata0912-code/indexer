@@ -1,0 +1,36 @@
+{
+  "url": "https://slaptijack.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://slaptijack.com/articles/test-a-runbook-with-a-first-time-responder.html",
+      "title": "Test a Runbook With a First-Time Responder",
+      "description": "A runbook can look finished to everyone who already knows how to recover the service. Give it to the engineer who just joined the on-call rotation and you get a different test. Can they find the right queue? Does their ordinary on-call role let them see it? If a command succeeds, do they know whether the customer-facing operation started working again? The most revealing part of this test is watching what happens between the numbered steps. The reader opens a second dashboard, tries a search, or",
+      "date": "2026-12-18",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>A runbook can look finished to everyone who already knows how to recover the service. Give it to the engineer who just joined the on-call rotation and you get a different test. Can they find the right queue? Does their ordinary on-call role let them see it? If a command succeeds, do they know whether the customer-facing operation started working again?</p> <p>The most revealing part of this test is watching what happens between the numbered steps. The reader opens a second dashboard, tries a search, or…</p>"
+    },
+    {
+      "link": "https://slaptijack.com/articles/reconcile-missed-webhooks-against-the-source-of-truth.html",
+      "title": "Reconcile Missed Webhooks Against the Source of Truth",
+      "description": "The webhook endpoint is healthy again. A customer who paid during the outage still sees an expired subscription. The provider has the right subscription state, and your database has the wrong one. There might be a retry on the way, but a healthy endpoint tells you nothing about when this particular customer will get access back. Suppose a billing provider owns subscription status and your service keeps a local copy for access checks. During a fictional outage, some deliveries timed out, and othe",
+      "date": "2026-12-16",
+      "topics": [
+        "customer-service",
+        "outages"
+      ],
+      "description_html": "<p>The webhook endpoint is healthy again. A customer who paid during the outage still sees an expired subscription. The provider has the right subscription state, and your database has the wrong one. There might be a retry on the way, but a healthy endpoint tells you nothing about when this particular customer will get access back.</p> <p>Suppose a billing provider owns subscription status and your service keeps a local copy for access checks. During a fictional outage, some deliveries timed out, and othe…</p>"
+    },
+    {
+      "link": "https://slaptijack.com/articles/who-owns-the-alert-after-a-service-moves.html",
+      "title": "Who Owns the Alert After a Service Moves?",
+      "description": "The service catalog says the Fulfillment team owns the shipment worker. Fulfillment can deploy it and sees its dashboards. The first time the worker falls behind after the transfer, the page lands on the Commerce rotation. Commerce figures out whom to call, eventually. The service changed hands, but one of the systems that assigns work still has the old answer. That's a fictional handoff, and it has a useful acceptance test. Can the receiving on-call engineer get the page, open the incident, and",
+      "date": "2026-12-14",
+      "topics": [
+        "alerting"
+      ],
+      "description_html": "<p>The service catalog says the Fulfillment team owns the shipment worker. Fulfillment can deploy it and sees its dashboards. The first time the worker falls behind after the transfer, the page lands on the Commerce rotation. Commerce figures out whom to call, eventually. The service changed hands, but one of the systems that assigns work still has the old answer.</p> <p>That's a fictional handoff, and it has a useful acceptance test. Can the receiving on-call engineer get the page, open the incident, and…</p>"
+    }
+  ]
+}

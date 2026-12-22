@@ -1,0 +1,35 @@
+{
+  "url": "https://arcfu.com/index.xml",
+  "posts": [
+    {
+      "link": "https://arcfu.com/post/the-emperor-pelican-has-no-clothes/",
+      "title": "The Emperor Pelican Has No Clothes",
+      "description": "The Emperor Pelican Has No Clothes October 14, 2026 Why do all LLM pelicans look like this? When given the prompt Generate an SVG of a pelican riding a bicycle . Original SVGs from Simon Willison’s runs · highest reasoning setting that returned an SVG When they could look like these? This is the LLM diversity collapse problem no one is talking about.",
+      "date": "2026-10-14",
+      "topics": [],
+      "description_html": " <h1>The Emperor Pelican Has No Clothes</h1><p>October 14, 2026</p> <p>Why do all LLM pelicans look like this?</p><p>When given the prompt <code>Generate an SVG of a pelican riding a bicycle</code>.</p><img src=\"https://arcfu.com/post/the-emperor-pelican-has-no-clothes/model-grid.png\" alt=\"Thirteen pelicans riding bicycles from recent LLMs, with each model labelled\"><p>Original SVGs from <a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle/\">Simon Willison’s runs</a> · highest reasoning setting that returned an SVG</p> <p>When they could look like these?</p><img src=\"https://arcfu.com/post/the-emperor-pelican-has-no-clothes/diverse-grid.png\" alt=\"Twelve diverse pelicans riding bicycles: a royal parade, monsoon, polar night, alpine race, desert, fog, neon alley, wedding, market, Victorian promenade, storm and Moon\"> <p>This is the LLM diversity collapse problem no one is talking about.</p>"
+    },
+    {
+      "link": "https://arcfu.com/post/claude-json-solution/",
+      "title": "How Claude avoids JSON accuracy issue in tool calling",
+      "description": "There’s an article from Aider that demonstrates reduced accuracy of code generation in LLMs when using tool calls. In essence, their exercise demonstrates that asking an LLM to return JSON reduces the accuracy of code generation. Reduced accuracy { \"file_path\": \"package.json\", \"content\": \"{\\\"name\\\": \\\"test\\\"}\" } Better ``` // package.json {\"name\": \"test\"} ``` The primary hypothesis is that since per-token computation is limited, a part of the computation is instead directed toward getting proper",
+      "date": "2025-04-13",
+      "topics": [
+        "json",
+        "ai-coding"
+      ],
+      "description_html": "<p>There’s <a href=\"https://aider.chat/2024/08/14/code-in-json.html\">an article</a> from Aider that demonstrates reduced accuracy of code generation in LLMs when using tool calls.</p> <p>In essence, their exercise demonstrates that asking an LLM to return JSON reduces the accuracy of code generation.</p> <h3>Reduced accuracy</h3> <pre><code>{\n    \"file_path\": \"package.json\",\n    \"content\": \"{\\\"name\\\": \\\"test\\\"}\"\n}\n</code></pre><h3>Better</h3> <pre><code>```\n// package.json\n{\"name\": \"test\"}\n```\n</code></pre><p>The primary hypothesis is that since per-token computation is limited, a part of the computation is instead directed toward getting proper…</p>"
+    },
+    {
+      "link": "https://arcfu.com/post/figma-to-code/",
+      "title": "What's so hard about generating code from Figma? A case of minimising description length.",
+      "description": "Talk to any front-end developer and they’d tell you all about the disappointment with the tools out there for getting CSS or HTML from Figma designs. Design to code is not a solved problem, but has anything changed recently? Something has changed and it’s about programmatically encoding human choices. But first, what’s so hard about getting usable code from Figma. The complexity Take the following simple card design:",
+      "date": "2023-08-23",
+      "topics": [
+        "programming",
+        "drawing-tools"
+      ],
+      "description_html": "<p>Talk to any front-end developer and they’d tell you all about the disappointment with the tools out there for getting CSS or HTML from Figma designs. Design to code is not a solved problem, but has anything changed recently?</p> <p>Something has changed and it’s about programmatically encoding human choices. But first, what’s so hard about getting <em>usable</em> code from Figma.</p> <h2>The complexity</h2> <p>Take the following simple card design:</p> <p><img src=\"https://arcfu.com/images/post-f2d/asana1.png\" alt=\"Simple card 3 elements\"></p>"
+    }
+  ]
+}

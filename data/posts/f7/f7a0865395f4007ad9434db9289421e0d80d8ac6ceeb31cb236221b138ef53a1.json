@@ -1,0 +1,38 @@
+{
+  "url": "https://www.mikecoutermarsh.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.mikecoutermarsh.com/automating-with-cursor-commands/",
+      "title": "Automating with Cursor commands",
+      "description": "I've been very interested lately in how I can use AI to take care of tasks for me. Here is one use case we've found that has been successful so far. New post over on the PlanetScale blog. Read here: Automating our changelog with Cursor commands",
+      "date": "2026-01-07",
+      "topics": [
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "<p>I've been very interested lately in how I can use AI to take care of tasks for me. Here is one use case we've found that has been successful so far.</p><p>New post over on the PlanetScale blog. </p><p><strong>Read here:</strong> <a href=\"https://planetscale.com/blog/automating-with-cursor-commands\">Automating our changelog with Cursor commands</a></p> "
+    },
+    {
+      "link": "https://www.mikecoutermarsh.com/astrovim-slow-on-large-files/",
+      "title": "AstroVim slow on large files",
+      "description": "If you're finding AstroVim is lagging on very large files, it is possible the source of the problem is vim-illuminate . To determine if it is, run :TSDisable illuminate . Does it solve your problem? Large file cutoff If that solved your problem, you can disable illuminate for large files with the following config change. nvim/lua/plugins/vim-illuminate.lua return { \"RRethy/vim-illuminate\" , event = \"User AstroFile\" , opts = function () return { large_file_cutoff = 3000 , } end , } Now any file o",
+      "date": "2024-04-19",
+      "topics": [
+        "file-sizes",
+        "performance"
+      ],
+      "description_html": "<p>If you're finding AstroVim is lagging on very large files, it is possible the source of the problem is<a href=\"https://github.com/RRethy/vim-illuminate\"> vim-illuminate</a>.</p><p>To determine if it is, run <code>:TSDisable illuminate</code>. Does it solve your problem?</p><h2>Large file cutoff</h2><p>If that solved your problem, you can disable illuminate for large files with the following config change.</p><p><code>nvim/lua/plugins/vim-illuminate.lua</code></p><pre><code>return {\n  \"RRethy/vim-illuminate\",\n  event = \"User AstroFile\",\n  opts = function()\n    return {\n      large_file_cutoff = 3000,\n    }\n  end,\n}</code></pre><p>Now any file over 3000 line…</p>"
+    },
+    {
+      "link": "https://www.mikecoutermarsh.com/how-to-use-copilot-with-astrovim-4/",
+      "title": "How to use GitHub Copilot with AstroVim 4",
+      "description": "This took me a while to figure out. In this file: ~/.config/nvim/lua/community.lua You need to add the following line. { import = \"astrocommunity.completion.copilot-lua-cmp\" }, Then, when you start nvim again. Run :Copilot auth . This will trigger the setup and you'll be good to go!",
+      "date": "2024-04-16",
+      "topics": [
+        "neovim",
+        "ai-coding"
+      ],
+      "description_html": "<p>This took me a while to figure out.</p><p>In this file: <code>~/.config/nvim/lua/community.lua</code></p><p>You need to add the following line.</p><pre><code>{ import = \"astrocommunity.completion.copilot-lua-cmp\" },</code></pre><p>Then, when you start nvim again. Run <code>:Copilot auth</code>. This will trigger the setup and you'll be good to go!</p> "
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://aivarsk.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://aivarsk.com/2026/12/19/solaris-10/",
+      "title": "Solaris 10 / sun4u is alive on QEMU",
+      "description": "This year’s Advent of Code was mostly spent in QEMU and OpenBIOS. First getting myself an AIX build machine and finally getting Solaris 10 up and running. My poor laptop was crawling while emulating sparcv9 and sliding register windows, so I moved VMs to a spare server. But here it is, building code with -j 4 and 4 emulated SMP cores. Slow as hell but so much nicer and more familiar environment than the AIX beast. The OpenBIOS device tree didn’t match Solaris expectations of device naming and pr",
+      "date": "2026-12-19",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": "<p>This year’s Advent of Code was mostly spent in QEMU and OpenBIOS. First getting myself an AIX build machine and finally getting Solaris 10 up and running. My poor laptop was crawling while emulating sparcv9 and sliding register windows, so I moved VMs to a spare server.</p> <p><img src=\"https://aivarsk.com/public/solaris10-sun4u.png\" alt=\"prstat on Solaris10/sparcv9\"></p> <p>But here it is, building code with <code>-j 4</code> and 4 emulated SMP cores. Slow as hell but so much nicer and more familiar environment than the AIX beast. The OpenBIOS device tree didn’t match Solaris expectations of device naming and pr…</p>"
+    },
+    {
+      "link": "https://aivarsk.com/2026/12/14/aix-7.2/",
+      "title": "AIX 7.2 / Power8 joins my build farm",
+      "description": "Got myself my own private AIX 7200-04-02-2027 | PowerPC_POWER8 for the C++ build farm. The whole weekend wasted staring at AIX LED numbers. 0554 and 100% CPU usage in loopled because hdisk0 ’s path in the boot image ( hd5 ) was marked missing/disabled. Console misconfiguration. Missing load64bit step to enable 64bit binaries. Everything useful lives inside Object Data Manager not text files under /etc/objrepos . And many more.. But now it’s building some C++17 code like a good boy. What a magnif",
+      "date": "2026-12-14",
+      "topics": [
+        "cpus",
+        "cpu-architectures"
+      ],
+      "description_html": "<p>Got myself my own private <code>AIX 7200-04-02-2027 | PowerPC_POWER8</code> for the C++ build farm.</p> <p><img src=\"https://aivarsk.com/public/aix72.png\" alt=\"Topas on AIX 7.2\"></p> <p>The whole weekend wasted staring at AIX LED numbers. <code>0554</code> and 100% CPU usage in <code>loopled</code> because <code>hdisk0</code>’s path in the boot image (<code>hd5</code>) was marked missing/disabled. Console misconfiguration. Missing <code>load64bit</code> step to enable 64bit binaries. Everything useful lives inside Object Data Manager not text files under <code>/etc/objrepos</code>. And many more..</p> <p>But now it’s building some C++17 code like a good boy. What a magnificen…</p>"
+    },
+    {
+      "link": "https://aivarsk.com/2026/11/26/hisstrace-my-own-strace/",
+      "title": "Hisstrace - my own strace",
+      "description": "strace was my go-to black-box debugging tool for many years. I used it to understand how applications written in C, Python, Java, Go work, where they froze, which files they are using, and many other questions. It had the annoying string cutting and formatting and I often had to write throw-away parsers of its output. Until I made my own strace in Python called hisstrace . The most powerful feature is that it uses Python’s coroutines to control the tracer: you await syscall entry or exit and act",
+      "date": "2026-11-26",
+      "topics": [
+        "syscall-tracing"
+      ],
+      "description_html": "<p><code>strace</code> was my go-to black-box debugging tool for many years. I used it to understand how applications written in C, Python, Java, Go work, where they froze, which files they are using, and many other questions. It had the annoying string cutting and formatting and I often had to write throw-away parsers of its output. Until I made my own <code>strace</code> in Python called <a href=\"https://hisstrace.io\">hisstrace</a>.</p> <p>The most powerful feature is that it uses Python’s coroutines to control the tracer: you <code>await</code> syscall entry or exit and act…</p>"
+    }
+  ]
+}

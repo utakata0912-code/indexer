@@ -1,0 +1,35 @@
+{
+  "url": "https://yogthos.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+      "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+      "description": "One aspect of Clojure that I've always liked is that it is, first and foremost, a pragmatic language. It will steer you towards using functional style by default, but it also offers imperative escape hatches for performance. For example, transients are used for cases when you need to build up a big vector in a tight loop. We can mutate a transient freely, then hand back an immutable value at the end by calling persistent! . What makes transients safe is that the mutation is explicitly scoped sin",
+      "date": "2026-11-28",
+      "topics": [
+        "clojure"
+      ],
+      "description_html": "<p>One aspect of Clojure that I've always liked is that it is, first and foremost, a pragmatic language. It will steer you towards using functional style by default, but it also offers imperative escape hatches for performance. For example, transients are used for cases when you need to build up a big vector in a tight loop. We can mutate a transient freely, then hand back an immutable value at the end by calling <code>persistent!</code>. What makes transients safe is that the mutation is explicitly scoped sinc…</p>"
+    },
+    {
+      "link": "https://yogthos.net/posts/2026-11-23-b+trees.html",
+      "title": "Swapping Jolt's sorted collections to a B+tree",
+      "description": "Until recently, sorted-map and sorted-set in Jolt were a straight port of Clojure's PersistentTreeMap , which is backed by a persistent red-black tree. Using a red-black tree has worked well for Clojure, and it provides a solid foundation for backing these data structures. However, red-black trees have a downside, which is that every entry gets its own small node, meaning that every step of a lookup follows a pointer to a different place in memory. So, naturally I got curious to see if a differe",
+      "date": "2026-11-23",
+      "topics": [
+        "sorting"
+      ],
+      "description_html": "<p>Until recently, <code>sorted-map</code> and <code>sorted-set</code> in Jolt were a straight port of Clojure's <code>PersistentTreeMap</code>, which is backed by a persistent red-black tree. Using a red-black tree has worked well for Clojure, and it provides a solid foundation for backing these data structures. However, red-black trees have a downside, which is that every entry gets its own small node, meaning that every step of a lookup follows a pointer to a different place in memory.</p><p>So, naturally I got curious to see if a different…</p>"
+    },
+    {
+      "link": "https://yogthos.net/posts/2026-11-10-glimmer-datastar.html",
+      "title": "Rendering in batches with glimmer and Datastar",
+      "description": "Anders Murphy recently wrote about faster streaming HTML with batches and aggregates . The idea is simple. When the server streams HTML to a page, it should collect the changes and render once for the whole batch. Similarly, it makes sense to avoid rendering the same thing twice for two different pages to avoid resending the data that the client already has. I've been building glimmer and glimmer-datastar to do reactive server side rendering for jolt , and ran into similar problems. This post co",
+      "date": "2026-11-10",
+      "topics": [
+        "rendering"
+      ],
+      "description_html": "<p>Anders Murphy recently wrote about <a href=\"https://andersmurphy.com/2026/09/29/faster-streaming-html-with-batches-and-aggregates.html\">faster streaming HTML with batches and aggregates</a>. The idea is simple. When the server streams HTML to a page, it should collect the changes and render once for the whole batch. Similarly, it makes sense to avoid rendering the same thing twice for two different pages to avoid resending the data that the client already has.</p><p>I've been building <a href=\"https://github.com/jolt-lang/glimmer\">glimmer</a> and <a href=\"https://github.com/jolt-lang/glimmer-datastar\">glimmer-datastar</a> to do reactive server side rendering for <a href=\"https://github.com/jolt-lang/jolt\">jolt</a>, and ran into similar problems. This post cover…</p>"
+    }
+  ]
+}

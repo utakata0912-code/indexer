@@ -1,0 +1,38 @@
+{
+  "url": "https://alanpearce.eu/atom.xml",
+  "posts": [
+    {
+      "link": "https://alanpearce.eu/post/scriptura/",
+      "title": "scriptura: a cozy corner for your scripts",
+      "description": "I’ve created a new little tool to help run and manage scripts in a folder tree, called scriptura . It is based on the idea behind sd and is made for fish users. Given a script folder like so: $ set -x SCRIPTURA_ROOT ~/scripts $ tree ~/scripts ~/scripts ├── os │ └── update │ ├── linde │ └── r5 -> linde └── scriptura └── tree If I type in scriptura run os update linde , it will run the script at ~/scripts/os/update/linde , whilst providing tab completion for each element. Pressing tab after a scri",
+      "date": "2026-02-06",
+      "topics": [
+        "shell-scripting"
+      ],
+      "description_html": "<p>I’ve created a new little tool to help run and manage scripts in a folder tree, called <a href=\"https://git.alin.ovh/scriptura\">scriptura</a>. It is based on the idea behind <a href=\"https://github.com/ianthehenry/sd\">sd</a> and is made for fish users.</p> <p>Given a script folder like so:</p> <pre><code>$ set -x SCRIPTURA_ROOT ~/scripts\n$ tree ~/scripts\n~/scripts\n├── os\n│&nbsp;&nbsp; └── update\n│&nbsp;&nbsp;     ├── linde\n│&nbsp;&nbsp;     └── r5 -&gt; linde\n└── scriptura\n    └── tree\n</code></pre> <p>If I type in <code>scriptura run os update linde</code>, it will run the script at <code>~/scripts/os/update/linde</code>, whilst providing tab completion for each element. Pressing tab after a script…</p>"
+    },
+    {
+      "link": "https://alanpearce.eu/post/avoiding-linguistic-misunderstandings/",
+      "title": "Avoiding Linguistic Misunderstandings",
+      "description": "Recently, I’ve been noticing more linguistic misunderstandings and it prompted me to make changes to how I communicate in order to reduce the likelihood of such misunderstandings. Spell out initialisms Unless 100% sure that the other party knows the same initialisms I do, I try to avoid them. I recently saw someone mention ‘SA’ in a group as referring to social anxiety, which led to some confusion as other participants thought about other meanings . If I’m talking to a web developer, then of cou",
+      "date": "2025-04-15",
+      "topics": [
+        "vocabulary",
+        "languages",
+        "spelling"
+      ],
+      "description_html": "<p>Recently, I’ve been noticing more linguistic misunderstandings and it prompted me to make changes to how I communicate in order to reduce the likelihood of such misunderstandings.</p> <h2>Spell out initialisms</h2> <p>Unless 100% sure that the other party knows the same initialisms I do, I try to avoid them. I recently saw someone mention ‘SA’ in a group as referring to social anxiety, which led to some confusion as other participants thought about <a href=\"https://en.wiktionary.org/wiki/SA#English\">other meanings</a>. If I’m talking to a web developer, then of cour…</p>"
+    },
+    {
+      "link": "https://alanpearce.eu/post/searchix/",
+      "title": "Announcing Searchix: Nix ecosystem search",
+      "description": "I decided to create a search tool for NixOS, nix-darwin and home-manager options and packages, potentially with more sources to come. I called it Searchix For NixOS options and packages, search.nixos.org already exists (and works better than Searchix), whereas for home-manager and nix-darwin, I couldn’t manage to find a web-based search tool that’s still online 1 . So I wrote one. What I’m happy about with it is that it doesn’t require JavaScript, but, if it’s enabled, makes things a little bit",
+      "date": "2024-07-11",
+      "topics": [
+        "search",
+        "nix"
+      ],
+      "description_html": "<p>I decided to create a search tool for NixOS, nix-darwin and home-manager options and packages, potentially with more sources to come.</p> <p>I called it <a href=\"https://searchix.ovh/\">Searchix</a></p> <p>For NixOS options and packages, <a href=\"https://search.nixos.org\">search.nixos.org</a> already exists (and works better than Searchix), whereas for home-manager and nix-darwin, I couldn’t manage to find a web-based search tool that’s still online<a href=\"https://alanpearce.eu/post/searchix/#fn:1\">1</a>. So I wrote one.</p> <p>What I’m happy about with it is that it doesn’t <em>require</em> JavaScript, but, if it’s enabled, makes things a little bit be…</p>"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://alejandromp.com/development/feed.rss",
+  "posts": [
+    {
+      "link": "https://alejandromp.com/development/blog/prefer-determinism-then-measure-it",
+      "title": "Prefer Determinism, Then Measure It",
+      "description": "We’ve been wanting to move to Swift Testing for a while in our main codebase at work, but with thousands of tests the challenge kept being pushed back. But thanks to AI, things like this are now achievable in way less time, so a few weeks ago I decided to start the work on the side. There were hundreds of test files to migrate, and by the time I was done, I had merged almost a hundred pull requests. More than 300k lines added or removed across those PRs. There were lots of mechanical changes, bu",
+      "date": "2026-12-01",
+      "topics": []
+    },
+    {
+      "link": "https://alejandromp.com/development/blog/using-jev-to-help-a-human-decide",
+      "title": "Using Jev to Help a Human Decide",
+      "description": "Something we don’t speak enough about as we include more AI in our processes is the cost, not of the tokens, but of the classical compute we need. The more AI, the more PRs, the more CI we run. To combat that I have been building a custom system I call the merge gate. The gate watches the team’s pull requests and when one looks ready, the gate syncs it with the main branch, which triggers the real CI jobs. It picks the order so CI time stays under control, and then it merges the PR once everythi",
+      "date": "2026-10-08",
+      "topics": [
+        "ai-business"
+      ]
+    },
+    {
+      "link": "https://alejandromp.com/development/blog/recaps-are-another-hidden-furnace",
+      "title": "Recaps, Another Hidden AI Furnace",
+      "description": "In the previous post we looked at hidden furnaces in agentic products. The example was the most common one, title generation. You type the first message, and the product quietly asks another model to name the conversation. Small and useful. This time I want to add recaps to our tiny harness. Not because they are flashy, but because they are a genuinely useful hidden furnace. The human memory problem The interface for most agentic tools is still a long-ass chat history. That is fine while you are",
+      "date": "2026-07-04",
+      "topics": [
+        "ai-agents",
+        "llms"
+      ]
+    }
+  ]
+}

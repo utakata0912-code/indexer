@@ -1,0 +1,34 @@
+{
+  "url": "https://tannerduve.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://tannerduve.github.io/blog/2026/curry-categories/",
+      "title": "Currying in Categories",
+      "description": "The central dogma of computational trinitarianism holds that Logic, Languages, and Categories are but three manifestations of one divine notion of computation. — Robert Harper Introduction I was recently having a conversation with a mathematician about functional programming and Curry-Howard, and of course I had to bring up the less-talked-about third pillar of the correspondence, i.e. the language of cartesian closed categories. So I wanted to write a post introducing this idea. Functional prog",
+      "date": "2026-04-30",
+      "topics": [
+        "programming-languages"
+      ]
+    },
+    {
+      "link": "https://tannerduve.github.io/blog/2026/part-monad/",
+      "title": "Partiality in a Total Type Theory",
+      "description": "Lately I’ve been doing some work involving modeling and verifying imperative programs, and in particular those that may diverge (ie. not terminate), such as functions that contain loops that can run forever. In proof assistants like Lean we require that all functions are total , meaning any function which is definable in the core calculus will always terminate and return a value. If I’m working in a total proof assistant, how do I talk about programs which may not terminate? Lean’s Mathlib offer",
+      "date": "2026-04-17",
+      "topics": [
+        "formal-verification",
+        "type-systems",
+        "programming-languages"
+      ]
+    },
+    {
+      "link": "https://tannerduve.github.io/blog/2026/algorithmic-randomness/",
+      "title": "Foundations of Algorithmic Randomness and Computability",
+      "description": "Written jointly with Elan Roth Introduction This post explores two fundamental questions: what does it mean to be random, and what does it mean to compute? We develop the theory of computation and algorithmic randomness by introducing historical background, the central constructions in computability theory, and three mathematical approaches to defining randomness. Our discussion is enriched by a formalization written in the Lean theorem prover, and code snippets will be used throughout the text",
+      "date": "2026-02-07",
+      "topics": [
+        "randomness"
+      ]
+    }
+  ]
+}

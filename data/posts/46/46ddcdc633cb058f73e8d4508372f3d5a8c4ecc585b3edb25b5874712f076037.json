@@ -1,0 +1,36 @@
+{
+  "url": "https://tuebui.com/intuitive-information/index.xml",
+  "posts": [
+    {
+      "link": "https://tuebui.com/intuitive-information/error-correction-hypercube-part-5-1/",
+      "title": "Error correction on the hypercube (part 5.1): The fast Walsh–Hadamard transform, one axis at a time",
+      "description": "The problem: opening Part 5’s black box Part 5 folded any hypercube in half until it hit simple pieces. For one kind of piece, its code took a shortcut: // first order: folded further here; the crate scores it at once Subtree::FirstOrder | Subtree::Mixed => {} Folding a first-order piece further is correct, but slower and a little less accurate than scoring it at once. This post opens that box: it scores every codeword of a first-order piece in one sweep and returns the exact closest one.",
+      "date": "2026-12-18",
+      "topics": [
+        "applied-math"
+      ],
+      "description_html": "<h2>The problem: opening Part 5’s black box</h2> <p><a href=\"https://tuebui.com/intuitive-information/error-correction-hypercube-part-5/\">Part 5</a> folded any hypercube in half until it hit simple pieces. For one kind of piece, its code took a shortcut:</p> <pre><code>// first order: folded further here; the crate scores it at once\nSubtree::FirstOrder | Subtree::Mixed =&gt; {}\n</code></pre><p>Folding a first-order piece further is correct, but slower and a little less accurate than scoring it at once. This post opens that box: it scores every codeword of a first-order piece in one sweep and returns the exact closest one.</p>"
+    },
+    {
+      "link": "https://tuebui.com/intuitive-information/error-correction-hypercube-part-5/",
+      "title": "Error correction on the hypercube (part 5): Soft decoding by folding the cube",
+      "description": "The problem: a shaky flip counts as much as a sure one Every decoder so far, up to Part 4 , takes in bits and counts. Those decoders are still everywhere: Memory ECC reads stored bits, not voltages. Flash drives read each cell against one threshold and get a bit. Finer readings take extra reads, so the drive decodes the bits first and reads again only when that fails. Optical links at 100–800 Gb/s run hard codes, alone or around a soft one: at those speeds, a few extra wires per bit cost real po",
+      "date": "2026-12-09",
+      "topics": [
+        "encoding-decoding"
+      ],
+      "description_html": "<h2>The problem: a shaky flip counts as much as a sure one</h2> <p>Every decoder so far, up to <a href=\"https://tuebui.com/intuitive-information/error-correction-hypercube-part-4/\">Part 4</a>, takes in bits and counts. Those decoders are still everywhere:</p> <ul> <li><strong>Memory ECC</strong> reads stored bits, not voltages.</li> <li><strong>Flash drives</strong> read each cell against one threshold and get a bit. Finer readings take extra reads, so the drive decodes the bits first and reads again only when that fails.</li> <li><strong>Optical links</strong> at 100–800 Gb/s run hard codes, alone or around a soft one: at those speeds, a few extra wires per bit cost real pow…</li></ul>"
+    },
+    {
+      "link": "https://tuebui.com/intuitive-information/error-correction-hypercube-part-4/",
+      "title": "Error correction on the hypercube (part 4): Euclidean geometry codes on the unfolded tesseract",
+      "description": "The problem: layers come in big steps Part 2 fixes more flips by adding parity layers. On the tesseract the choice is: Parity layers Code Data bits Flips fixed 1 (Hamming) (15, 11) 11 1 2 (15, 5) 5 3 Layers have two problems: The steps are too big. Each layer roughly doubles the flips the code fixes, and nothing sits in between. The table has no code that fixes 2 flips. The votes are uneven. With 2 parity layers, the corners with three 1s poll 7 copies each, and 7 is exactly what 3 flips need. T",
+      "date": "2026-12-02",
+      "topics": [
+        "geometry",
+        "low-level-programming"
+      ],
+      "description_html": "<h2>The problem: layers come in big steps</h2> <p><a href=\"https://tuebui.com/intuitive-information/error-correction-hypercube-part-2/\">Part 2</a> fixes more flips by adding parity layers. On the tesseract the choice is:</p> <table> <thead> <tr> <th>Parity layers</th> <th>Code</th> <th>Data bits</th> <th>Flips fixed</th> </tr> </thead> <tbody> <tr> <td>1 (Hamming)</td> <td>(15, 11)</td> <td>11</td> <td>1</td> </tr> <tr> <td>2</td> <td>(15, 5)</td> <td>5</td> <td>3</td> </tr> </tbody> </table> <p>Layers have two problems:</p> <ul> <li><strong>The steps are too big.</strong> Each layer roughly doubles the flips the code fixes, and nothing sits in between. The table has no code that fixes 2 flips.</li> <li><strong>The votes are uneven.</strong> With 2 parity layers, the corners with three 1s poll 7 copies each, and 7 is exactly what 3 flips need. T…</li></ul>"
+    }
+  ]
+}

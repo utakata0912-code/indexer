@@ -1,0 +1,36 @@
+{
+  "url": "https://emergent.unpythonic.net/_atom/hasname=1/name=",
+  "posts": [
+    {
+      "link": "https://emergent.unpythonic.net/01797606962",
+      "title": "It's 5PM somewhere",
+      "description": "This Python script prints a list of all world time zones where it's currently 5PM. (Embedded not available - View te8xz5x6/wherefive.py on codeberg.org or download raw ) Typical output: 17:06 -02 - DeNoronha, GMT+2, Godthab, Noronha, Nuuk, Scoresbysund, South Georgia",
+      "date": "2026-12-18",
+      "topics": [
+        "time-zones"
+      ],
+      "description_html": " This Python script prints a list of all world time zones where it's currently 5PM. <p></p><p>(Embedded not available - View <a href=\"https://codeberg.org/jepler/junkdrawer/src/commit/main/te8xz5x6/wherefive.py\">te8xz5x6/wherefive.py</a> on codeberg.org or <a href=\"https://codeberg.org/jepler/junkdrawer/raw/commit/main/te8xz5x6/wherefive.py\">download raw</a>)</p> <p>Typical output: </p><pre><code>17:06 -02 - DeNoronha, GMT+2, Godthab, Noronha, Nuuk, Scoresbysund, South Georgia\n</code></pre> <p></p>"
+    },
+    {
+      "link": "https://emergent.unpythonic.net/01794842303",
+      "title": "PC Shadow Model PCT 5000 Video Terminal",
+      "description": "Through an unlikely series of events, I scored a huge stack of 8\" floppy disks (SS/SD) and a green screen CRT terminal in reasonably good shape except for some dead & dying RIFA caps. It also included a paper manual (now preserved on archive.org) ! Due to the sad state of search engines today, I don't know whether anybody's written down anything about this terminal in the intenet age. Here's what I've pieced together: The terminal is TV925 compatible with a few extensions that are called \"IBM\" m",
+      "date": "2026-11-16",
+      "topics": [
+        "computers"
+      ],
+      "description_html": " <p>Through an unlikely series of events, I scored a huge stack of 8\" floppy disks (SS/SD) and a green screen CRT terminal in reasonably good shape except for some dead &amp; dying RIFA caps. It also included a <a href=\"https://archive.org/details/pc-shadow-model-pct-5000-video-terminal-operators-manual\">paper manual (now preserved on archive.org)</a>!</p> <p>Due to the sad state of search engines today, I don't know whether anybody's written down anything about this terminal in the intenet age.</p> <p>Here's what I've pieced together:</p> <ul> <li>The terminal is TV925 compatible with a few extensions that are called \"IBM\" mo…</li></ul>"
+    },
+    {
+      "link": "https://emergent.unpythonic.net/01793193912",
+      "title": "Reproducible gzip output, Python 3.11-3.15",
+      "description": "I noticed that in a project of mine a gzip output was not reproducible. Initially I saw that it was larger in Python 3.15 than earlier versions, but it turns out that there were other differences as well. Based on the very good list of changes in the python.org documentation for gzip.compress , I could reverse engineer what was necessary to get a reproducible gzip output across all versions of interest to me (and in fact back to 3.8!): def reproducible_compress(b: bytes) -> bytes: compressed = b",
+      "date": "2026-10-28",
+      "topics": [
+        "zip-files",
+        "python"
+      ],
+      "description_html": " <p>I noticed that in a project of mine a gzip output was not reproducible. Initially I saw that it was larger in Python 3.15 than earlier versions, but it turns out that there were other differences as well.</p> <p>Based on the <a href=\"https://docs.python.org/3/library/gzip.html#gzip.compress\">very good list of changes in the python.org documentation for gzip.compress</a>, I could reverse engineer what was necessary to get a reproducible gzip output across all versions of interest to me (and in fact back to 3.8!):</p> <pre><code>def reproducible_compress(b: bytes) -&gt; bytes:\n    compressed = by…</code></pre>"
+    }
+  ]
+}

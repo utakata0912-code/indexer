@@ -1,0 +1,37 @@
+{
+  "url": "https://ahl.dtrace.org/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://ahl.dtrace.org/2026/10/11/pragmatic-magic-in-rust/",
+      "title": "Pragmatic Magic in Rust",
+      "description": "In Rust, there’s this idea of specialization , roughly the ability to specialize , say, a trait implementation based on whether or not a type implements some other trait. Effectively, test whether a type implements a trait and take action based on that. Amazing! Unfortunately, it’s also persistently out of reach! It’s a nightly feature at no risk of stabilization in the foreseeable future. Which is why the change in behavior below is kind of surprising! // #[derive(Default)] struct A ; fn main (",
+      "date": "2026-10-11",
+      "topics": [
+        "rust",
+        "structs"
+      ],
+      "description_html": "<p>In Rust, there’s this idea of <em>specialization</em>, roughly the ability to <em>specialize</em>, say, a trait implementation based on whether or not a type implements some other trait. Effectively, test whether a type implements a trait and take action based on that. Amazing! Unfortunately, it’s also persistently out of reach! It’s a nightly feature at no risk of stabilization in the foreseeable future.</p> <p>Which is why the change in behavior below is kind of surprising!</p> <pre><code>// #[derive(Default)]\nstruct A;\n\nfn main() {…</code></pre>"
+    },
+    {
+      "link": "https://ahl.dtrace.org/2026/06/19/3d-printing-is-fun/",
+      "title": "3D Printing Is Finally Fun",
+      "description": "I’ve used a 3D printer in a hobby capacity off and on for over 10 years. I recently got a new printer and it is a huge leap above and beyond what I’ve used before in terms of simplicity, reliability and fun. This is a great time to consider getting a 3D printer. Early days (2013) I assume 3D printing sounds as magical to everyone as it did (does?) to me: a machine that fabricates objects? Unreal. Of course, the reality is much more pedestrian… especially when I first started messing around in 20",
+      "date": "2026-06-19",
+      "topics": [
+        "3d-printing"
+      ],
+      "description_html": "<p>I’ve used a 3D printer in a hobby capacity off and on for over 10 years. I recently got a new printer and it is a <strong>huge</strong> leap above and beyond what I’ve used before in terms of simplicity, reliability and fun. This is a great time to consider getting a 3D printer.</p> <h2>Early days (2013)</h2> <p>I assume 3D printing sounds as magical to everyone as it did (does?) to me: a machine that fabricates objects? Unreal. Of course, the reality is much more pedestrian… especially when I first started messing around in 20…</p>"
+    },
+    {
+      "link": "https://ahl.dtrace.org/2026/05/10/typify2-wip/",
+      "title": "Typify 2 WIP: A better JSON Schema to Rust compiler",
+      "description": "JSON Schema isn’t a great way to describe data… but it’s both a popular and pervasive way to describe data. For the past several years I’ve been working on a Rust crate typify that compiles JSON Schema into Rust types. In a previous post, I wrote about some of the frustrating complexities of JSON Schema, the evolving specification, and my own increasing familiarity with its nuances. Since then I started a re-architected version of typify; in this post I’ll talk about why and how I redesigned it,",
+      "date": "2026-05-10",
+      "topics": [
+        "rust",
+        "json"
+      ],
+      "description_html": "<p>JSON Schema isn’t a great way to describe data… but it’s both a popular and pervasive way to describe data. For the past several years I’ve been working on a Rust crate <code>typify</code> that compiles JSON Schema into Rust types. In a <a href=\"https://ahl.dtrace.org/2024/01/22/rust-and-json-schema/\">previous</a> post, I wrote about some of the frustrating complexities of JSON Schema, the evolving specification, and my own increasing familiarity with its nuances. Since then I started a re-architected version of typify; in this post I’ll talk about why and how I redesigned it,…</p>"
+    }
+  ]
+}

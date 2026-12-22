@@ -1,0 +1,34 @@
+{
+  "url": "https://alloyed.me/posts/feed.xml",
+  "posts": [
+    {
+      "link": "https://alloyed.me/posts/thumbnails.html",
+      "title": "bash addendum, thumbnails for the terminally lazy",
+      "description": "Short one: here's how i do thumbnails on the site you're looking at right now. My static site generator doesn't have built-in support, and i don't really need it to, because i have the power of shell scripts :0 #!/bin/bash shopt -s globstar for f in www/**/*.{png,jpg}; do f2= ${f/www/dist} f3= ${f2%.*} .thumbnail.webp if [ \" $f \" -nt \" $f3 \" ]; then echo \" $f -> $f3 \" mkdir -p $( dirname \" $f3 \" ) vips thumbnail \" $f \" \" $f3 \" 250 --height 250 --crop attention & fi done Install libvips, which is",
+      "date": "2026-11-18",
+      "topics": [
+        "bash"
+      ],
+      "description_html": " <p>Short one: here's how i do thumbnails on the site you're looking at right now. My static site generator doesn't have built-in support, and i don't really need it to, because i have the power of shell scripts :0</p> <pre><code>#!/bin/bash\nshopt -s globstar\n\nfor f in www/**/*.{png,jpg}; do\n    f2=${f/www/dist}\n    f3=${f2%.*}.thumbnail.webp\n    if [ \"$f\" -nt \"$f3\" ]; then\n        echo \"$f -&gt; $f3\"\n        mkdir -p $(dirname \"$f3\")\n        vips thumbnail \"$f\" \"$f3\" 250 --height 250 --crop attention &amp;\n    fi\ndone\n</code></pre> <p>Install libvips, which is the thing doing…</p>"
+    },
+    {
+      "link": "https://alloyed.me/posts/no-mvave.html",
+      "title": "Please don't buy an M-Vave FM-1",
+      "description": "this thing, right here: it's a small music toy! i love those! it comes in cute colors! i love that! it's 80$ usd on amazon! everybody loves that! well... The software it runs on is vibe-coded. it's slop, all the way down: This is Ghoulbox , a representative custom firmware almost all custom firmwares, including ghoulbox, are based on a reverse engineering project called felucca : The vanilla firmware doesn't mention if AI is used, but if you have an eye for such things, it's kind of obvious that",
+      "date": "2026-11-17",
+      "topics": [],
+      "description_html": " <p>this thing, right here: <img src=\"https://alloyed.me/posts/img/3b0841f8f382e0554343534b699b736c.png\" alt=\"promo shot of the FM-1\"></p> <p>it's a small music toy! i love those! it comes in cute colors! i love that! it's 80$ usd on amazon! everybody loves that!</p> <p>well...</p> <p>The software it runs on is vibe-coded. it's slop, all the way down: This is <a href=\"https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/commits/ghoulbox/\">Ghoulbox</a>, a representative custom firmware <img src=\"https://alloyed.me/posts/img/d191904fbddd93490b4e686b2db90661.png\" alt=\"list of ghoulbox commits. all say assisted with claude\"> almost all custom firmwares, including ghoulbox, are based on a reverse engineering project called <a href=\"https://github.com/hugelton/Felucca/discussions/166\">felucca</a>: <img src=\"https://alloyed.me/posts/img/72b61d1550aef4b3147044d858d2125e.png\" alt=\"A post by author of felucca, explaining they use both anthropic and openAI models in developing felucca\"> The <a href=\"https://github.com/m-vave/fm1_open/blob/4c7496daac04a95ff10d1afdcc8f9ead2dbabc41/app/fm_library.c\">vanilla firmware</a> doesn't mention if AI is used, but if you have an eye for such things, it's kind of obvious that i…</p>"
+    },
+    {
+      "link": "https://alloyed.me/posts/userbar.html",
+      "title": "Userbar Generator",
+      "description": "Hi! this is a js port of the AmitySource Forum User Bar Geneator as a pure js/css toy. View source (if you dare...) Archive thoughtfully provided by @discatte pattern 4x4 4x4 flipped 3x3 3x3 flipped crosses dots gloss wave top wave bottom wave left wave right ellipse top ellipse bottom gradient horizontal vertical outline glow text text xy image image xy image width",
+      "date": "2026-10-31",
+      "topics": [
+        "ui-components",
+        "frontend"
+      ],
+      "description_html": " <p>Hi! this is a js port of the <a href=\"http://archive.org/details/forum-userbar-signature-generators\">AmitySource Forum User Bar Geneator</a> as a pure js/css toy. View source (if you dare...)</p> <p>Archive thoughtfully provided by <a href=\"https://digipres.club/@discatte/117531169969674478\">@discatte</a></p> <img> pattern 4x4 4x4 flipped 3x3 3x3 flipped crosses dots <p> gloss wave top wave bottom wave left wave right ellipse top ellipse bottom </p> <p> gradient horizontal vertical </p> <p> outline </p> <p> glow </p> <p> text </p> <p> text xy </p> <p> image </p> <p> image xy </p> <p> image width </p> "
+    }
+  ]
+}

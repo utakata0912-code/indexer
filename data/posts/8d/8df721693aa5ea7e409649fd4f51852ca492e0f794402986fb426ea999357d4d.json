@@ -1,0 +1,38 @@
+{
+  "url": "https://sot.dev/feed",
+  "posts": [
+    {
+      "link": "https://sot.dev/is-proving-array-indices-worth-it.html",
+      "title": "Is Proving Array Indices Worth It?",
+      "description": "I was looking through Anthropic’s Rattle , a Rust-like language where you write contracts for your functions and the build checks the proofs. One example in its README caught my attention, an accessor from Rattle’s Vec : #[total] pub fn at ( & self , index : usize ) -> & T requires { index < length self .now } ensures { specs .IsAt self .now index result .now } { unsafe { &* self .buffer .as_ptr () .add ( index ) } } There is no bounds check, since requires makes every caller prove index < lengt",
+      "date": "2026-12-20",
+      "topics": [
+        "rust",
+        "pointers"
+      ],
+      "description_html": "<p>I was looking through Anthropic’s <a href=\"https://github.com/anthropics/rattle\">Rattle</a>, a Rust-like language where you write contracts for your functions and the build checks the proofs. One example in its README caught my attention, an accessor from Rattle’s <code>Vec</code>:</p> <pre><code>#[total]\npub fn at(&amp;self, index: usize) -&gt; &amp;T\n    requires { index &lt; length self.now }\n    ensures { specs.IsAt self.now index result.now }\n{\n    unsafe { &amp;*self.buffer.as_ptr().add(index) }\n}\n</code></pre> <p>There is no bounds check, since <code>requires</code> makes every caller prove <code>index &lt; length self.now</code>, where <code>sel…</code></p>"
+    },
+    {
+      "link": "https://sot.dev/learn-the-shape-of-your-data.html",
+      "title": "Learn the Shape of Your Data",
+      "description": "Most programming tutorials start in the same place: variables, loops, functions, modules, package managers, then a tiny CLI or todo app, and that is fine if the goal is to get someone to print something on the screen, but if the goal is to really understand a language, especially Rust, Go, Zig, C, C++, or even Swift, syntax is not enough. If I could go back and teach myself again, I would start with one question: what does this value actually look like in memory? Not in a scary compiler-engineer",
+      "date": "2026-05-19",
+      "topics": [
+        "programming-languages",
+        "programming"
+      ],
+      "description_html": "<p>Most programming tutorials start in the same place: variables, loops, functions, modules, package managers, then a tiny CLI or todo app, and that is fine if the goal is to get someone to print something on the screen, but if the goal is to really understand a language, especially Rust, Go, Zig, C, C++, or even Swift, syntax is not enough.</p> <p>If I could go back and teach myself again, I would start with one question: what does this value actually look like in memory? Not in a scary compiler-engineer…</p>"
+    },
+    {
+      "link": "https://sot.dev/i-forked-helix-to-make-agentic-coding-feel-native.html",
+      "title": "I Forked Helix to Make Agentic Coding Feel Native",
+      "description": "I have been working on DoomHelix , my fork of Helix with an agent panel built in. The idea is simple: keep the things I love about Helix, like modal editing, speed, themes, LSP, multiple selections, and simple config, then put the agent inside the editor instead of bolting it on through a terminal pane. DoomHelix uses ACP, the Agent Client Protocol behind Zed’s agent integrations, so the editor does not have to be tied to one model or backend. I mostly use it with Codex ACP right now, but the ed",
+      "date": "2026-05-02",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>I have been working on <a href=\"https://github.com/borngraced/doom-helix\">DoomHelix</a>, my fork of Helix with an agent panel built in. The idea is simple: keep the things I love about Helix, like modal editing, speed, themes, LSP, multiple selections, and simple config, then put the agent inside the editor instead of bolting it on through a terminal pane.</p> <p>DoomHelix uses ACP, the Agent Client Protocol behind Zed’s agent integrations, so the editor does not have to be tied to one model or backend. I mostly use it with Codex ACP right now, but the edi…</p>"
+    }
+  ]
+}

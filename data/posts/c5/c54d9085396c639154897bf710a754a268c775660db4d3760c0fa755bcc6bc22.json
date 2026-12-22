@@ -1,0 +1,24 @@
+{
+  "url": "https://thales.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://thales.me/posts/giving-ai-agents-read-only-database-access/",
+      "title": "Giving AI Agents Read-Only Database Access",
+      "description": "TL;DR: I built dbridge to give safe, read-only database access either from the terminal or through MCP for AI agents. Credentials stay in a dedicated OS keychain, never in config files or chat. PostgreSQL and MySQL enforce read-only at the connection/session level, while MongoDB blocks write stages and server-side JavaScript operators before a query is sent. When working with an AI agent on a backend feature, I kept running into the same gap: the agent could help write the code, but it couldn't",
+      "date": "2026-04-10",
+      "topics": [
+        "ai-agents",
+        "ai-security"
+      ]
+    },
+    {
+      "link": "https://thales.me/posts/why-i-built-snapstate/",
+      "title": "Why I Built Snapstate",
+      "description": "TL;DR: I built Snapstate to move business logic out of React components and into plain TypeScript classes. The result: stores you can test without React, components that only render, and a cleaner boundary between UI and application logic. React is excellent at rendering UI. It's less convincing as the place where the rest of the app should live. Over time, a lot of React codebases drift into the same shape: data fetching in useEffect , business rules inside custom hooks, derived values spread a",
+      "date": "2026-04-08",
+      "topics": [
+        "react"
+      ]
+    }
+  ]
+}

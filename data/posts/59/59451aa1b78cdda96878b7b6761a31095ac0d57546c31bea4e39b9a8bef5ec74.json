@@ -1,0 +1,38 @@
+{
+  "url": "https://lfhernandez.com/index.xml",
+  "posts": [
+    {
+      "link": "http://lfhernandez.com/posts/eks-pod-identity-bedrock/",
+      "title": "Getting a Service on EKS access to Bedrock",
+      "description": "Recently, I needed to get a service running on an EKS cluster to talk to Amazon Bedrock. The code was in place, I just needed to figure out how the service would reach out to Bedrock. The pod had no AWS credentials, so I knew I had to set up authentication… I just wasn’t sure which mechanism. Normally, you’d solve this using IAM Roles for Service Accounts (IRSA). You’d annotate the service account, stand up an OpenID Connect (OIDC) provider, maintain a per-cluster trust policy. But as I dug a li",
+      "date": "2026-06-28",
+      "topics": [
+        "apis",
+        "aws",
+        "single-sign-on"
+      ],
+      "description_html": "<p>Recently, I needed to get a service running on an EKS cluster to talk to Amazon Bedrock. The code was in place, I just needed to figure out how the service would reach out to Bedrock. The pod had no AWS credentials, so I knew I had to set up authentication… I just wasn’t sure which mechanism.</p> <p>Normally, you’d solve this using IAM Roles for Service Accounts (IRSA). You’d annotate the service account, stand up an OpenID Connect (OIDC) provider, maintain a per-cluster trust policy. But as I dug a li…</p>"
+    },
+    {
+      "link": "http://lfhernandez.com/posts/a-status-line-for-claude-code/",
+      "title": "A Status Line for Claude Code",
+      "description": "I started using Claude Code in earnest around December 2025. I gave in to the hype to see what everyone was talking about. At first I’d ask it to review existing sources and see if it could find bugs or areas for improvement as well as to discuss architectural decisions. It would do a decent job, at least to my eyes. Often times there would be legitimate suggestions, sprinkled in with some that weren’t necessary. All that to say, it was producing valuable output most of the time and I appreciate",
+      "date": "2026-05-03",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "<p>I started using Claude Code in earnest around December 2025. I gave in to the hype to see what everyone was talking about.</p> <p>At first I’d ask it to review existing sources and see if it could find bugs or areas for improvement as well as to discuss architectural decisions. It would do a decent job, at least to my eyes. Often times there would be legitimate suggestions, sprinkled in with some that weren’t necessary. All that to say, it was producing valuable output most of the time and I appreciate…</p>"
+    },
+    {
+      "link": "http://lfhernandez.com/posts/lkmp-summer-2024/",
+      "title": "LKMP Bug Fixing Summer 2024",
+      "description": "My Linux Kernel Mentorship Journey Engaging with the Linux Kernel community has been a transformative experience. It allowed me to take the leap and explore my interests in low-level programming, Linux, and open-source development. During the Linux Kernel Mentorship Program Bug Fixing Summer 2024, I not only had the opportunity to pick up new technical skills but also gained a deeper understanding of the various processes that go into Linux kernel development. I want to use this post to outline",
+      "date": "2024-12-23",
+      "topics": [
+        "bugs",
+        "linux-kernel"
+      ],
+      "description_html": "<h2>My Linux Kernel Mentorship Journey</h2> <p>Engaging with the Linux Kernel community has been a transformative experience. It allowed me to take the leap and explore my interests in low-level programming, Linux, and open-source development. During the Linux Kernel Mentorship Program Bug Fixing Summer 2024, I not only had the opportunity to pick up new technical skills but also gained a deeper understanding of the various processes that go into Linux kernel development. I want to use this post to outline…</p>"
+    }
+  ]
+}

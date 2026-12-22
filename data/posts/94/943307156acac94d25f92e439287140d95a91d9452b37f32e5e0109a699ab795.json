@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.narf.ssji.net/feed/",
+  "posts": [
+    {
+      "link": "https://blog.narf.ssji.net/2026/11/14/blinkenlight/",
+      "title": "Blinkenlight!",
+      "description": "Couple of evenings’ work on getting the CTCSS board for the AWA RT85 . And good progress. Two issues with the PCB: The GND pin of the Reset pin is not connected to the GND PORTB5 is connected to nothing. Bad luck, it’s the default LED. Fiddling with minipro and Xgpro (in wine) to program the ATmega328P with the Xgecu T48 . I programmed a simple blink (on another pin) with the Arduino IDE, and got it to work on the custom PCB by moving the ATmega328. Also did the same by flashing the same hex (wi",
+      "date": "2026-11-14",
+      "topics": [
+        "hardware-repair"
+      ]
+    },
+    {
+      "link": "https://blog.narf.ssji.net/2026/11/08/rt85-ctcss-pcb-assembly/",
+      "title": "RT85 CTCSS PCB Assembly",
+      "description": "Following a successful assembly of the Water Tank Sensor adapter PCB , I continued with the RT85 CTCSS module . First problem: the capacitors series I ordered. I overlooked the fact that they were SMD. Those are tiny! But I got away with it… Poorly. Second problem (minor): the footprint of the resistors doesn’t match “standard” resistors. It’s too small. It all went pretty well, though. Missing a socket for the µC, so that’ll justify the Jaycar run more. I’m regretting not having planned for in-",
+      "date": "2026-11-08",
+      "topics": [
+        "pcb-design",
+        "hardware-repair"
+      ]
+    },
+    {
+      "link": "https://blog.narf.ssji.net/2026/11/07/water-tank-sensor-pcb/",
+      "title": "Water tank sensor PCB",
+      "description": "The water tank sensor died, twice. This is reminiscent of something about Johnny Depp . It looks like water got into the enclosure through the cable glands with heavy rain. Had to take it down, dry it, and add silicon sealant around the glands. TIL: add drip loops in the cables lower than the ingress point, so the water drips down, and it’s best to have the ingress points facing down. I took this opportunity to get PCBs printed for the adapter (and the RT85 CTCSS adapter ). First time going all",
+      "date": "2026-11-07",
+      "topics": [
+        "sensors",
+        "pcb-design",
+        "electronics"
+      ]
+    }
+  ]
+}

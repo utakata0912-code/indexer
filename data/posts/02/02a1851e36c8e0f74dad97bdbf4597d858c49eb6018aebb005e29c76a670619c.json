@@ -1,0 +1,36 @@
+{
+  "url": "https://theilgaard.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://theilgaard.dev/the-nfs-share-that-was-secretly-smb-debugging-an-azure-files-csi-snapshot-restore",
+      "title": "The NFS share that was secretly SMB: debugging an Azure Files CSI snapshot restore",
+      "description": "We run a Sonatype Nexus IQ server on AKS. Its work directory, around 115 GiB of small report files, lives on an NFS 4.1 Azure file share in a Premium storage account that only accepts traffic from the cluster's subnet. As part of a backup and disaster recovery project, I added hourly snapshots of that share with Gemini , using the Azure Files CSI driver's VolumeSnapshot support. Taking snapshots worked on the first try. Restoring one did not, and finding out why took me into the CSI driver, AzCo",
+      "date": "2026-11-05",
+      "topics": [],
+      "description_html": " <p>We run a Sonatype Nexus IQ server on AKS. Its work directory, around 115 GiB of small report files, lives on an NFS 4.1 Azure file share in a Premium storage account that only accepts traffic from the cluster's subnet. As part of a backup and disaster recovery project, I added hourly snapshots of that share with <a href=\"https://github.com/FairwindsOps/gemini\">Gemini</a>, using the Azure Files CSI driver's VolumeSnapshot support.</p> <p>Taking snapshots worked on the first try. Restoring one did not, and finding out why took me into the CSI driver, AzCop…</p>"
+    },
+    {
+      "link": "https://theilgaard.dev/using-manjaro-linux-as-my-daily-driver",
+      "title": "Using Manjaro Linux as My Daily Driver",
+      "description": "For the longest time, I've been exploring various Linux distributions, each with its unique strengths and quirks. After much experimentation, I’ve found my sweet spot with Manjaro Linux . Here’s why it’s become my daily driver and how it seamlessly combines the power of Arch Linux with a user-friendly experience. Arch Linux with Easy Installation Arch Linux is renowned for its simplicity and control, offering a minimalistic approach where you build your system from the ground up. However, once y",
+      "date": "2024-07-11",
+      "topics": [
+        "arch-linux",
+        "linux"
+      ],
+      "description_html": "<p>For the longest time, I've been exploring various Linux distributions, each with its unique strengths and quirks. After much experimentation, I’ve found my sweet spot with <strong>Manjaro Linux</strong>. Here’s why it’s become my daily driver and how it seamlessly combines the power of Arch Linux with a user-friendly experience.</p> <h3>Arch Linux with Easy Installation</h3> <p>Arch Linux is renowned for its simplicity and control, offering a minimalistic approach where you build your system from the ground up. However, once yo…</p>"
+    },
+    {
+      "link": "https://theilgaard.dev/programming-languages-are-just-tools",
+      "title": "Programming Languages Are Just Tools",
+      "description": "In the vast landscape of software development, it's easy to get caught up in the debates about which programming language reigns supreme. However, it's crucial to remember that programming languages are just tools —each with its own strengths and weaknesses. Let's explore this idea and understand why the tool you choose should serve your purpose, not define your identity as a developer. Choose Your Core Language When you're starting out, the sheer number of programming languages can be overwhelm",
+      "date": "2024-06-20",
+      "topics": [
+        "programming-languages",
+        "python",
+        "programming"
+      ],
+      "description_html": "<p>In the vast landscape of software development, it's easy to get caught up in the debates about which programming language reigns supreme. However, it's crucial to remember that <strong>programming languages are just tools</strong>—each with its own strengths and weaknesses. Let's explore this idea and understand why the tool you choose should serve your purpose, not define your identity as a developer.</p> <h3>Choose Your Core Language</h3> <p>When you're starting out, the sheer number of programming languages can be overwhelmi…</p>"
+    }
+  ]
+}

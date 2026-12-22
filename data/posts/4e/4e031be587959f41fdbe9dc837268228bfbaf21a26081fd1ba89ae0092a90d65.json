@@ -1,0 +1,37 @@
+{
+  "url": "https://lukasschwab.me/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Don't Pay Claude API Rates",
+      "description": "Don’t Pay Claude API Rates « blog 2026-12-15 Don’t Pay Claude API Rates If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up. I think they might be fleecing you. Anthropic’s API proved so expensive, and yielded such non-competitive results for the price",
+      "date": "2026-12-15",
+      "topics": [
+        "claude"
+      ],
+      "description_html": "<a href=\"https://lukasschwab.me/blog/index.html\">« blog</a> 2026-12-15<h1>Don’t Pay Claude API Rates</h1><p>If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up.</p><p>I think they might be fleecing you. Anthropic’s API proved <em>so expensive,</em> and yielded such non-competitive results for the price, that I dropped Claude from m…</p>"
+    },
+    {
+      "link": "https://lukasschwab.me/blog/gen/fast-counterfactuals-for-go-cache-hit-rates.html",
+      "title": "Fast Counterfactuals for Go Cache Hit Rates",
+      "description": "Fast Counterfactuals for Go Cache Hit Rates « blog 2026-10-02 Fast Counterfactuals for Go Cache Hit Rates The pièce de résistance in ‘Scaling Golang CI by Replacing actions/setup-go ’ is the conclusion that 86% of actions/setup-go test package runs are pre-empted by our improved caching strategy. To summarize the CloudX article, the puzzle is to optimize use of a fine-grain cache we don’t control (the GOCACHE ) which is saved and loaded through a coarse-grain cache where we can control cache key",
+      "date": "2026-10-02",
+      "topics": [
+        "caching",
+        "golang"
+      ],
+      "description_html": "<a href=\"https://lukasschwab.me/blog/index.html\">« blog</a> 2026-10-02<h1>Fast Counterfactuals for Go Cache Hit Rates</h1><p>The <em>pièce de résistance</em> in <a href=\"https://www.cloudx.ai/posts/setup-go\">‘Scaling Golang CI by Replacing <code>actions/setup-go</code>’</a> is the conclusion that 86% of <code>actions/setup-go</code> test package runs are pre-empted by our improved caching strategy. To summarize the CloudX article, the puzzle is to optimize use of a fine-grain cache we don’t control (the <code>GOCACHE</code>) which is saved and loaded through a coarse-grain cache where we can control <em>cache keys</em> that determine which instances of the <code>GOCACHE</code>…</p>"
+    },
+    {
+      "link": "https://lukasschwab.me/blog/gen/poisoning-go-cache.html",
+      "title": "Poisoning a Go Cache",
+      "description": "Poisoning a Go Cache « blog 2026-09-23 Poisoning a Go Cache Earlier this month I explained Go’s caches in a post I coauthored for CloudX, ‘Scaling Golang CI by Replacing actions/setup-go .’ If you run Go in GitHub Actions, the post deserves a read (and cloudx-io/setup-go deserves your consideration). If you just want to learn more about Go caches without thinking about GitHub, this post is for you. Your Go cache ( $GOCACHE ) is a directory of files mapping “action IDs” — hashes representing an a",
+      "date": "2026-09-23",
+      "topics": [
+        "golang",
+        "caching"
+      ],
+      "description_html": "<a href=\"https://lukasschwab.me/blog/index.html\">« blog</a> 2026-09-23<h1>Poisoning a Go Cache</h1><p>Earlier this month I explained Go’s caches in a post I coauthored for CloudX, <a href=\"https://www.cloudx.ai/posts/setup-go\">‘Scaling Golang CI by Replacing <code>actions/setup-go</code>.’</a> If you run Go in GitHub Actions, the post deserves a read (and <code>cloudx-io/setup-go</code> deserves your consideration). If you just want to learn more about Go caches without thinking about GitHub, this post is for you.</p><p>Your Go cache (<code>$GOCACHE</code>) is a directory of files mapping “action IDs” — hashes representing an atomic part of a request, su…</p>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://tiberriver256.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://tiberriver256.github.io/ai%20and%20technology/hidden-startup-multipliers-in-rust/",
+      "title": "Finding Hidden Startup Multipliers in Rust Codebases",
+      "description": "Last week I was digging into startup latency in OpenAI’s Rust command-line interface, codex-rs . On a real Linux strace capture inside a nested 10-level Git worktree, startup statted <workspace>/.git 46 times and fired 130 ancestor probes above the repository root. On a local Linux solid-state drive, each extra stat costs microseconds, so you barely notice. Under an enterprise Windows endpoint minifilter like Microsoft Defender, those repeated metadata queries add up quickly. My emulator modeled",
+      "date": "2026-12-13",
+      "topics": [
+        "rust",
+        "benchmarks"
+      ],
+      "description_html": " <p>Last week I was digging into startup latency in OpenAI’s Rust command-line interface, <code>codex-rs</code>. On a real Linux <code>strace</code> capture inside a nested 10-level Git worktree, startup statted <code>&lt;workspace&gt;/.git</code> <strong>46 times</strong> and fired <strong>130 ancestor probes</strong> above the repository root. On a local Linux solid-state drive, each extra <code>stat</code> costs microseconds, so you barely notice. Under an enterprise Windows endpoint minifilter like Microsoft Defender, those repeated metadata queries add up quickly. My emulator modeled <strong>…</strong></p>"
+    },
+    {
+      "link": "https://tiberriver256.github.io/ai%20and%20technology/you-are-the-bottleneck/",
+      "title": "Stop Reviewing Lint (AI Agents & Theory of Constraints)",
+      "description": "Part of a series on getting more done with AI coding agents, using the 5 Focusing Steps from Theory of Constraints. Here’s the situation. You have AI coding agents. They write code for you. You want to ship more of it, faster. The obvious move: make the agents faster. Run more of them in parallel. That move is wrong. A 40-year-old idea from manufacturing explains why. A recipe from a factory floor Theory of Constraints says every system has exactly one bottleneck. Improve anything *other* than t",
+      "date": "2026-04-04",
+      "topics": [
+        "ai-coding",
+        "bottlenecks"
+      ],
+      "description_html": " <p><em>Part of a series on getting more done with AI coding agents, using the <a href=\"https://en.wikipedia.org/wiki/Theory_of_constraints#The_five_focusing_steps\">5 Focusing Steps</a> from Theory of Constraints.</em></p> <p>Here’s the situation. You have AI coding agents. They write code for you. You want to ship more of it, faster.</p> <p>The obvious move: make the agents faster. Run more of them in parallel.</p> <p>That move is wrong. A 40-year-old idea from manufacturing explains why.</p> <h2>A recipe from a factory floor</h2> Theory of Constraints says every system has exactly one bottleneck. Improve anything *other* than t…"
+    },
+    {
+      "link": "https://tiberriver256.github.io/career/stable-work-hours-over-commitments/",
+      "title": "Why I Prefer Stable Hours Over 'Get Your Work Done' in Software Dev",
+      "description": "I like stable, predictable work hours. I learned that when you try to hook your self-worth to “commitments” or “getting your work done” in an environment like software development where work is so difficult to estimate your schedule can quickly become chaos. How I got stuck… I started out treating software development like the work I had laid out for me when I worked at Staples (the office supply store). I would tell people how long it would take a thing to get done and then I inevitably ended u",
+      "date": "2026-02-03",
+      "topics": [
+        "time-management",
+        "work-life-balance",
+        "productivity"
+      ],
+      "description_html": " <p>I like stable, predictable work hours.</p> <p><img src=\"https://res.cloudinary.com/dhff6zdnc/image/fetch/c_limit,w_800,q_auto,f_auto/https://tiberriver256.github.io/images/stable-work-hours-over-commitments/stable-hours-graph.png\" alt=\"Graph showing a flat green line representing consistent daily work hours - what I prefer\"></p> <p>I learned that when you try to hook your self-worth to “commitments” or “getting your work done” in an environment like software development where work is so difficult to estimate your schedule can quickly become chaos.</p> <p><img src=\"https://res.cloudinary.com/dhff6zdnc/image/fetch/c_limit,w_800,q_auto,f_auto/https://tiberriver256.github.io/images/stable-work-hours-over-commitments/unpredictable-hours-graph.png\" alt=\"Graph showing a wavy red line with peaks and valleys representing unpredictable daily work hours - what I want to avoid\"></p> <h2>How I got stuck…</h2> <p>I started out treating software development like the work I had laid out for me when I worked at Staples (the office supply store). I would tell people how long it would take a thing to get done and then I inevitably ended u…</p>"
+    }
+  ]
+}

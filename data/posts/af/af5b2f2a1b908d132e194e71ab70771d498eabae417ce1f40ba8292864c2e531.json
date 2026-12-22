@@ -1,0 +1,36 @@
+{
+  "url": "https://www.seanh.cc/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.seanh.cc/2026/09/21/time-machine-multiple-macs-to-one-hdd/",
+      "title": "How to back up multiple Macs to one Time Machine drive",
+      "description": "You can use a single external drive as the Time Machine backup disk for multiple different Macs. I’m not talking about making a shared drive visible over the network: instead I simply plug a USB external drive into one Mac, back up that Mac, then unplug the drive, take it over to another Mac, plug it in, and back up that Mac. This is a little inconvenient because only one Mac can be backing up at a time, and you have to sneakernet the backup drive between them. It’s also less robust: if the driv",
+      "date": "2026-09-20",
+      "topics": [
+        "backups"
+      ],
+      "description_html": "<p>You can use a single external drive as the Time Machine backup disk for multiple different Macs. I’m not talking about making a shared drive visible over the network: instead I simply plug a USB external drive into one Mac, back up that Mac, then unplug the drive, take it over to another Mac, plug it in, and back up that Mac.</p> <p>This is a little inconvenient because only one Mac can be backing up at a time, and you have to sneakernet the backup drive between them. It’s also less robust: if the driv…</p>"
+    },
+    {
+      "link": "https://www.seanh.cc/2026/01/29/transactional-job-queues/",
+      "title": "Transactional Job Queues and the Two Generals’ Problem",
+      "description": "This is the blog post version of a presentation that I gave at the PostgreSQL Edinburgh Meetup in February 2026. Here’s the original PDF slides . Hypothesis Hypothesis is an app that lets users annotate web pages (and PDFs, eBooks, videos, and more). The app is a sidebar that slides in over any web page and enables users to annotate the page and to see each other’s annotations: Hypothesis annotating a web page. Notice the colored highlights drawn over the page text where users have placed annota",
+      "date": "2026-01-29",
+      "topics": [
+        "queues"
+      ],
+      "description_html": "<p>This is the blog post version of a presentation that I gave at the PostgreSQL Edinburgh Meetup in February 2026. Here’s the original <a href=\"https://www.seanh.cc/static/transactional_job_queues_and_the_two_generals_problem.pdf\">PDF slides</a>.</p> <h2>Hypothesis</h2> <p>Hypothesis is an app that lets users annotate web pages (and PDFs, eBooks, videos, and more). The app is a sidebar that slides in over any web page and enables users to annotate the page and to see each other’s annotations:</p> <img alt=\"Screenshot of Hypothesis\" src=\"https://www.seanh.cc/images/pg-es-sync/hypothesis-1920.avif\"> Hypothesis annotating a web page. Notice the colored highlights drawn over the page text where users have placed annotat…"
+    },
+    {
+      "link": "https://www.seanh.cc/2026/01/18/ruff-format-in-vim/",
+      "title": "Ruff Python formatting in Vim without plugins",
+      "description": "There are lots of ways to add Ruff to Vim: Ruff’s own docs recommend using the vim-lsp plugin (which adds Language Server Protocol support to Vim), coc-pyright, or efm-langserver. There’s a standalone plugin just for Ruff called vim-ruff . Ruff can be added to the ALE plugin as a “fixer”. Etc. But if all you want from Ruff is code formatting (not linting) there’s a simpler way to get that without any plugins or language servers - just add this to your vimrc file: \" ~/.vimrc augroup equalprgs aut",
+      "date": "2026-01-18",
+      "topics": [
+        "vim",
+        "python"
+      ],
+      "description_html": "<p>There are lots of ways to add Ruff to Vim: <a href=\"https://docs.astral.sh/ruff/editors/setup/#vim\">Ruff’s own docs</a> recommend using the <a href=\"https://github.com/prabirshrestha/vim-lsp\">vim-lsp</a> plugin (which adds Language Server Protocol support to Vim), coc-pyright, or efm-langserver. There’s a standalone plugin just for Ruff called <a href=\"https://github.com/shaoran/vim-ruff\">vim-ruff</a>. Ruff can be added to the <a href=\"https://github.com/dense-analysis/ale\">ALE</a> plugin as a “fixer”. Etc.</p> <p>But if all you want from Ruff is code formatting (not linting) there’s a simpler way to get that without any plugins or language servers - just add this to your vimrc file:</p> <pre><code>\" ~/.vimrc\naugroup equalprgs\n  auto…</code></pre>"
+    }
+  ]
+}

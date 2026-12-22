@@ -1,0 +1,33 @@
+{
+  "url": "https://www.skullsecurity.org/feed",
+  "posts": [
+    {
+      "link": "https://www.skullsecurity.org/2026/bsidessf-2026-rugdoctor-a-broken-jit-compiler-pwn-challenge",
+      "title": "BSidesSF 2026: rugdoctor - a broken JIT compiler pwn challenge",
+      "description": "This is a write-up for rugdoctor , which is a JIT compiler with a 16-bit integer overflow. The integer overflow allows you to jump to the middle of other instructions, to run small bits of code in between other instructions. As always, you can find copies of the binaries, containers, and full solution in our GitHub repo ! The language I made a simple BASIC-like language that looks sorta like this: let $a 10 loop $a let $b 10 subv $b $a add $b 1 print $b endloop exit 0 or: let $b 3 loop $b let $a",
+      "date": "2026-03-30",
+      "topics": [
+        "bugs",
+        "low-level-programming"
+      ]
+    },
+    {
+      "link": "https://www.skullsecurity.org/2026/bsidessf-2026-read-write-call-me-progressive-pwn-challenges",
+      "title": "BSidesSF 2026: read(write(call))me - progressive pwn challenges",
+      "description": "This is a write-up for three “pwn” challenges - readwritecallme , readwriteme , readme . They’re all pretty straight forward, and designed to teach a specific exploit type: how to exploit an arbitrary memory write. All three challenges let you read arbitrary memory, and the first two additionally let you write to arbitrary memory. The final one ( readme ) only lets you read memory, but it has a buffer overflow that lets you take control. Technically, all three can be solved with the readme solut",
+      "date": "2026-03-30",
+      "topics": [
+        "computer-memory"
+      ]
+    },
+    {
+      "link": "https://www.skullsecurity.org/2026/bsidessf-2026-nameme-a-dns-based-pwn-challenge",
+      "title": "BSidesSF 2026: nameme - a DNS-based pwn challenge",
+      "description": "This is a challenge I’ve been considering making forever. It’s possible I’ve already made it, even, it’s one of those things that appeals to my brain! As always, you can find copies of the binaries, containers, and full solution in our GitHub repo ! DNS Compression The important thing to realize is that DNS has a weird feature called “compression”. What that means is, a part of a DNS name in a DNS packet can contain a reference to another name. So if you query example.org , you send this request",
+      "date": "2026-03-30",
+      "topics": [
+        "dns"
+      ]
+    }
+  ]
+}

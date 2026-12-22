@@ -1,0 +1,39 @@
+{
+  "url": "https://jonahsamost.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://jonahsamost.bearblog.dev/faster-rl-weight-transfers/",
+      "title": "Faster RL Weight Transfers",
+      "description": "Intro In RL, every policy update requires moving newly updated weights from trainer to inference ranks. As models grow and training runs occur over larger numbers of nodes, this weight transfer is becoming a larger bottleneck in the training loop. This blog looks into how prime-rl deals with this issue. Update: I reached out to Matej from Prime Intellect and he quickly put up a pr with some awesome results! NIXL NIXL is fundamentally a library that sits on top of different network or storage bac",
+      "date": "2026-10-31",
+      "topics": [
+        "reinforcement-learning",
+        "machine-learning"
+      ],
+      "description_html": "<h3>Intro</h3><p>In RL, every policy update requires moving newly updated weights from trainer to inference ranks. As models grow and training runs occur over larger numbers of nodes, this weight transfer is becoming a larger bottleneck in the training loop. This blog looks into how <a href=\"https://github.com/PrimeIntellect-ai/prime-rl\">prime-rl</a> deals with this issue.</p> <p>Update: I reached out to <a href=\"https://x.com/m_sirovatka\">Matej</a> from Prime Intellect and he quickly put up a <a href=\"https://github.com/PrimeIntellect-ai/prime-rl/pull/3341\">pr</a> with some awesome results!</p> <h3>NIXL</h3><p><a href=\"https://github.com/ai-dynamo/nixl\">NIXL</a> is fundamentally a library that sits on top of different network or storage backe…</p>"
+    },
+    {
+      "link": "https://jonahsamost.bearblog.dev/on-the-path-from-fast-weight-programmers-to-kda/",
+      "title": "From Fast Weight Programmers to KDA",
+      "description": "Introduction The goal of this blog is to better understand the progression that led to KDA and, by building some intuition for each step along the way, think about where this family of recurrent attention might go next. Linear Transformers are Secretly Fast Weight Programmers The crux of this paper comes down to asking whether we can use \"slow weights\" (i.e. your actual, trainable model weights) to program \"fast weights\" (i.e. per-layer accumulated state derived from those slow weights and your",
+      "date": "2026-09-28",
+      "topics": [
+        "softmax",
+        "open-source-ai",
+        "transformers"
+      ],
+      "description_html": "<h3>Introduction</h3><p>The goal of this blog is to better understand the progression that led to KDA and, by building some intuition for each step along the way, think about where this family of recurrent attention might go next.</p> <h3><a href=\"https://arxiv.org/pdf/2102.11174\">Linear Transformers are Secretly Fast Weight Programmers</a></h3><p>The crux of this paper comes down to asking whether we can use \"slow weights\" (i.e. your actual, trainable model weights) to program \"fast weights\" (i.e. per-layer accumulated state derived from those slow weights and your in…</p>"
+    },
+    {
+      "link": "https://jonahsamost.bearblog.dev/the-life-of-a-deepseek-v41-flash-kv-cache-in-vllm/",
+      "title": "The Life of a DeepSeek V4.1 Flash KV Cache in vLLM",
+      "description": "Introduction The goal of this blogpost is to walk through the whole lifetime of a deepseek-ai/DeepSeek-V4.1-Flash request as it relates to the KV cache. For the sake of blog length, we'll be assuming no KV offloading, but that will be the topic of future posts. The main inner loop in vLLM looks deceptively simple and can stated succinctly as, \"if there are requests, schedule and allocate space for those requests that get to run, run the forward pass, sample, update book-keeping state, return out",
+      "date": "2026-09-20",
+      "topics": [
+        "open-source-ai",
+        "kv-cache"
+      ],
+      "description_html": "<h3>Introduction</h3><p>The goal of this blogpost is to walk through the whole lifetime of a <code>deepseek-ai/DeepSeek-V4.1-Flash</code> request as it relates to the KV cache. For the sake of blog length, we'll be assuming no KV offloading, but that will be the topic of future posts.</p> <p>The <a href=\"https://github.com/vllm-project/vllm/blob/7d99c2c4fd61cdeebd29cc7b60584bad10d1ef99/vllm/v1/engine/core.py#L634\">main inner loop</a> in vLLM looks deceptively simple and can stated succinctly as, \"if there are requests, schedule and allocate space for those requests that get to run, run the forward pass, sample, update book-keeping state, return outp…</p>"
+    }
+  ]
+}

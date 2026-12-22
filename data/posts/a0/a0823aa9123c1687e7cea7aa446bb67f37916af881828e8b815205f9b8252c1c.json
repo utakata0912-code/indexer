@@ -1,0 +1,34 @@
+{
+  "url": "https://amsozzer.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://amsozzer.com/writing/finding-the-php-versions-that-need-the-php2shell-fix",
+      "title": "Finding the PHP versions in your repos that need the php2shell fix",
+      "description": "php.net shipped the fixes for php2shell (CVE-2026-109618 and CVE-2026-109619) on 21 Oct. To patch, you need a list of every PHP you run, and the versions written in your repos mostly can’t give you one. Across 10 public repos, 112 PHP version declarations were labeled before running the tool, and 111 of them can’t prove which PHP build actually runs. So the work splits in two: find every place a repo declares PHP, then work out which ones you can fix by changing a line and which ones you have to",
+      "date": "2026-10-21",
+      "topics": [
+        "php",
+        "software-patches"
+      ],
+      "description_html": "<p>php.net shipped the fixes for php2shell (CVE-2026-109618 and CVE-2026-109619) on 21 Oct. To patch, you need a list of every PHP you run, and the versions written in your repos mostly can’t give you one. Across 10 public repos, 112 PHP version declarations were labeled before running the tool, and 111 of them can’t prove which PHP build actually runs.</p> <p>So the work splits in two: find every place a repo declares PHP, then work out which ones you can fix by changing a line and which ones you have to…</p>"
+    },
+    {
+      "link": "https://amsozzer.com/writing/how-often-public-supabase-repos-leave-a-table-readable",
+      "title": "How often public Supabase repos leave a table readable by the anon key",
+      "description": "While going through some of my older projects, I found a Supabase table with row level security off. It came in with a PR I’d mostly vibe coded, and I’d never turned RLS on for it. Anyone holding the anon key could read it, and the anon key ships in the frontend bundle. I fixed it as soon as I saw it. Then I wanted to know how common that is. So I replayed the migration history of 1,000 public Supabase repos into throwaway local databases and checked every table, commit by commit. Short version:",
+      "date": "2026-10-16",
+      "topics": [],
+      "description_html": "<p>While going through some of my older projects, I found a Supabase table with row level security off. It came in with a PR I’d mostly vibe coded, and I’d never turned RLS on for it. Anyone holding the anon key could read it, and the anon key ships in the frontend bundle. I fixed it as soon as I saw it.</p> <p>Then I wanted to know how common that is. So I replayed the migration history of 1,000 public Supabase repos into throwaway local databases and checked every table, commit by commit.</p> <p>Short version:…</p>"
+    },
+    {
+      "link": "https://amsozzer.com/writing/writing-a-terminal-bench-task-frontier-agents-could-not-pass",
+      "title": "A Terminal-Bench task frontier agents could not pass",
+      "description": "I wrote a task for Terminal-Bench, a public benchmark of hard command-line tasks for AI agents. The agent has to build a redactor for court-filing PDFs: black out every visible name and ID on a list, leave nothing recoverable in the file, and change nothing else on the page. I ran it three times each with Claude Opus 5.5 and GPT-6 Sol on their highest reasoning settings. All six runs failed, and so did two runs where the agent was told to cheat. Each agent wrote a tool of around 4,000 lines and",
+      "date": "2026-10-07",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I wrote a task for Terminal-Bench, a public benchmark of hard command-line tasks for AI agents. The agent has to build a redactor for court-filing PDFs: black out every visible name and ID on a list, leave nothing recoverable in the file, and change nothing else on the page.</p> <p>I ran it three times each with Claude Opus 5.5 and GPT-6 Sol on their highest reasoning settings. All six runs failed, and so did two runs where the agent was told to cheat. Each agent wrote a tool of around 4,000 lines and…</p>"
+    }
+  ]
+}

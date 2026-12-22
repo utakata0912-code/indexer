@@ -1,0 +1,39 @@
+{
+  "url": "https://sethmlarson.dev/feed",
+  "posts": [
+    {
+      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys?utm_campaign=rss",
+      "title": "How to find and upgrade SSH and PGP keys using P-256, ED25519, and Curve25519",
+      "description": "Note that there are two current concerns with cryptography that are relevant right now (Dec 4th, 2026): Post-Quantum Cryptography (PQC) 256-bit Elliptic Curves (EC) such as P-256, ED25519, and Curve25519 This blog post focuses on the second topic. However, while you're already making changes to your SSH configuration you can enable post-quantum key exchange by adding this line to your ssh_config for OpenSSH 9.9+: Host * ... KexAlgorithms mlkem768x25519-sha256 GitHub already supports this algorit",
+      "date": "2026-12-04",
+      "topics": [
+        "ssh",
+        "elliptic-curves",
+        "public-key-crypto"
+      ],
+      "description_html": "<p>Note that there are <strong>two</strong> current concerns with cryptography that are relevant right now (Dec 4th, 2026):</p> <ul> <li>Post-Quantum Cryptography (PQC)</li> <li>256-bit Elliptic Curves (EC) such as P-256, ED25519, and Curve25519</li> </ul> <p>This blog post focuses on the second topic. However, while you're already making changes to your SSH configuration you can enable post-quantum <em>key exchange</em> by adding this line to your <code>ssh_config</code> for OpenSSH 9.9+:</p> <pre><code>Host *\n    ...\n    KexAlgorithms mlkem768x25519-sha256\n</code></pre> <p>GitHub already supports this algorit…</p>"
+    },
+    {
+      "link": "https://sethmlarson.dev/smb-to-qr-code?utm_campaign=rss",
+      "title": "Thoughts on “Super Mario Bros. on a QR code”",
+      "description": "I saw a YouTube video about embedding the NES game Super Mario Bros. into a QR code by Game of Tobi (shared by Max Glenister in LWAL 48 ) and thought this was a fun meshing of a few of my past projects. The whole video is worth a watch, but at the end there is a link to create your own Super Mario Bros. QR code by supplying an NES ROM file for the game. This is done to avoid distributing copyrighted art assets made by Nintendo. How to get a ROM of Super Mario Bros? Maybe you have a copy of Anima",
+      "date": "2026-12-01",
+      "topics": [
+        "qr-codes",
+        "retro-gaming"
+      ],
+      "description_html": "<p>I saw a YouTube video about <a href=\"https://www.youtube.com/watch?v=jYMxhCjjUCo\">embedding the NES game Super Mario Bros. into a QR code</a> by Game of Tobi (shared by <a href=\"https://blog.omgmog.net/lwal/week-48/\">Max Glenister in LWAL 48</a>) and thought this was a fun meshing of a few of my past projects. The whole video is worth a watch, but at the end there is a link to <a href=\"https://qr-smb.gameoftobi.net/\">create your own Super Mario Bros. QR code</a> by supplying an NES ROM file for the game. This is done to avoid distributing copyrighted art assets made by Nintendo.</p> <p>How to get a ROM of Super Mario Bros? Maybe you have a copy of Animal…</p>"
+    },
+    {
+      "link": "https://sethmlarson.dev/github-security-advisory-permissions-sustainability?utm_campaign=rss",
+      "title": "GitHub’s new “Security Advisory Permissions” feature is a massive win for OSS security sustainability",
+      "description": "This week GitHub released a new feature for GitHub Security Advisories called \" Security Advisory Permissions \". The feature allows configuring repository teams and collaborators permissions to allow viewing, editing, and publishing GitHub Security Advisories. This feature has huge implications for the sustainability of security work for open source projects. Thank you to the folks involved at GitHub for adding this feature at a time when open source projects need all the help they can get for v",
+      "date": "2026-11-21",
+      "topics": [
+        "github",
+        "security"
+      ],
+      "description_html": "<p>This week GitHub released a new feature for GitHub Security Advisories called \"<a href=\"https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available/\">Security Advisory Permissions</a>\". The feature allows configuring repository teams and collaborators permissions to allow viewing, editing, and publishing GitHub Security Advisories. This feature has huge implications for the sustainability of security work for open source projects. Thank you to the folks involved at GitHub for adding this feature at a time when open source projects need all the help they can get for vul…</p>"
+    }
+  ]
+}

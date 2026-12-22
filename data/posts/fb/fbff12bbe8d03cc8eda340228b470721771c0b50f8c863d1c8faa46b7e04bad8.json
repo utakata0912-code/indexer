@@ -1,0 +1,36 @@
+{
+  "url": "https://paulosman.me/index.xml",
+  "posts": [
+    {
+      "link": "https://paulosman.me/2026/03/05/building-the-web-a-history-of-web-architecture/",
+      "title": "Building The Web: A History of Web Architecture",
+      "description": "tl;dr I’m writing a book about the history of web architecture. The audience will be engineers and anyone who wants to deep dive on how architectures have evolved over time. It will focus on the practitioners who made significant contributions to foundational ideas and technologies in web architecture, whether they intended to or not. Updates will be published at buildingtheweb.dev . The years spanning from 1993 to 2015 were extraordinary. Linux and FreeBSD became mainstream server operating sys",
+      "date": "2026-03-05",
+      "topics": [
+        "the-web",
+        "web-development"
+      ],
+      "description_html": "<p><strong>tl;dr</strong> I’m writing a book about the history of web architecture. The audience will be engineers and anyone who wants to deep dive on how architectures have evolved over time. It will focus on the practitioners who made significant contributions to foundational ideas and technologies in web architecture, whether they intended to or not. Updates will be published at <a href=\"https://buildingtheweb.dev\">buildingtheweb.dev</a>.</p> <p>The years spanning from 1993 to 2015 were extraordinary. Linux and FreeBSD became mainstream server operating syst…</p>"
+    },
+    {
+      "link": "https://paulosman.me/2026/02/07/sfp-support-on-the-honeycomb-lx2/",
+      "title": "SFP+ Support on the Honeycomb LX2",
+      "description": "A few years ago, I bought a SolidRun Honeycomb LX2 . The LX2 is a 16-core ARM board (NXP LX2160A) with four SFP+ ports and a 1GbE RJ45. Paired with the extremely nice looking Lone Industries L5 mini itx case, it’s a very cool small form factor machine that requires very little power. When I first got it, I followed Liz Fong-Jones’ tips for getting Ubuntu 20.04 running and since then it’s been happily existing as a node in a heterogeneous kubernetes cluster in my homelab. Recently, I wanted to re",
+      "date": "2026-02-07",
+      "topics": [],
+      "description_html": "<p>A few years ago, I bought a <a href=\"https://www.solid-run.com/arm-servers-networking-platforms/honeycomb-lx2/\">SolidRun Honeycomb LX2</a>. The LX2 is a 16-core ARM board (NXP LX2160A) with four SFP+ ports and a 1GbE RJ45. Paired with the extremely nice looking Lone Industries L5 mini itx case, it’s a very cool small form factor machine that requires very little power. When I first got it, I followed <a href=\"https://dev.to/lizthegrey/first-experiences-with-honeycomb-lx2k-26be\">Liz Fong-Jones’ tips for getting Ubuntu 20.04 running</a> and since then it’s been happily existing as a node in a heterogeneous kubernetes cluster in my homelab.</p> <p>Recently, I wanted to rep…</p>"
+    },
+    {
+      "link": "https://paulosman.me/2026/01/26/shipping-when-youre-not-sure/",
+      "title": "Shipping When You're Not Sure",
+      "description": "I recently had to write a query planner for a graph store. The query planner wasn’t terribly complicated - it used some simple heuristics and estimates to decide whether it would be better to execute a query term against the underlying data store or perform in-memory filtering. The hope was that this would improve the vast majority of queries without introducing any regressions. Normally in a situation like this, I would ship the query planner behind a feature flag and instrument the code with s",
+      "date": "2026-01-26",
+      "topics": [
+        "database-performance",
+        "queries",
+        "graphql"
+      ],
+      "description_html": "<p>I recently had to write a query planner for a graph store. The query planner wasn’t terribly complicated - it used some simple heuristics and estimates to decide whether it would be better to execute a query term against the underlying data store or perform in-memory filtering. The hope was that this would improve the vast majority of queries without introducing any regressions.</p> <p>Normally in a situation like this, I would ship the query planner behind a feature flag and instrument the code with s…</p>"
+    }
+  ]
+}

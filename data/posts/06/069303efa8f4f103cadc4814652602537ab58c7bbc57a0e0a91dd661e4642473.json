@@ -1,0 +1,35 @@
+{
+  "url": "https://yanmaani.net/index.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Duress passphrase with untrusted TPM (design)",
+      "description": "Goal : GrapheneOS-style “duress PIN” for LUKS, even if the adversary can restore disk images. Caveat : The TPM might be compromised. In that case, it should have the same properties as regular LUKS (duress trivial to bypass, TPM can’t decrypt alone). Summary TPM has two entries, R and G: R (ratelimit) allows you to check if a key is invalid. G (gambling) is a tripwire that permanently locks if given the duress passphrase. It’s implemented as an entry with 0 retries. In broad strokes: The user ty",
+      "date": "2026-10-15",
+      "topics": [
+        "disk-encryption"
+      ],
+      "description_html": "<p><strong>Goal</strong>: GrapheneOS-style “duress PIN” for LUKS, even if the adversary can restore disk images.</p> <p><strong>Caveat</strong>: The TPM might be compromised. In that case, it should have the same properties as regular LUKS (duress trivial to bypass, TPM can’t decrypt alone).</p> <h2>Summary</h2> <p>TPM has two entries, R and G:</p> <ul> <li>R (ratelimit) allows you to check if a key is invalid.<br> </li> <li>G (gambling) is a tripwire that permanently locks if given the duress passphrase. It’s implemented as an entry with 0 retries.</li> </ul> <p>In broad strokes:</p> <ul> <li>The user type…</li></ul>"
+    },
+    {
+      "link": null,
+      "title": "\"Failed to decrypt message\" is broken by design",
+      "description": "Certain messaging applications 1 have the ability to produce an error message as such: Failed to decrypt message. or, Message was not encrypted for this device. If your messaging application has the ability to produce this error message under normal operation, it is fundamentally broken. 2 Why? For this message to arise, two conditions must hold: You are trying to decrypt a message for which you do not hold the key This message somehow came into your hands For this to happen (non-maliciously), s",
+      "date": "2026-07-22",
+      "topics": [
+        "debugging",
+        "messaging",
+        "cryptography"
+      ],
+      "description_html": "<p>Certain messaging applications<a>1</a> have the ability to produce an error message as such:</p> <blockquote> <p><strong>Failed to decrypt message.</strong></p> </blockquote> <p>or,</p> <blockquote> <p><strong>Message was not encrypted for this device.</strong></p> </blockquote> <p>If your messaging application has the ability to produce this error message under normal operation, it is fundamentally broken.<a>2</a></p> <h2>Why?</h2> <p>For this message to arise, two conditions must hold:</p> <ol> <li>You are trying to decrypt a message for which you do not hold the key</li> <li>This message somehow came into your hands</li> </ol> <p>For this to happen (non-maliciously), suc…</p>"
+    },
+    {
+      "link": null,
+      "title": "On the cult of meetings",
+      "description": "Editor’s note: This is a guest post; views are the author’s. (I’ll publish anything, no matter who wrote it - send me an email!) This was originally written as a company-internal memo; a few details have been redacted for privacy, etc. The author has asked me to stress that their cessation of employment the day after this was shared internally was for different reasons. a rant (this rant represents only the views of the author; no claim of neutrality or even correctness is made) Borges 1 wrote,",
+      "date": "2026-04-19",
+      "topics": [],
+      "description_html": "<p><em>Editor’s note: This is a guest post; views are the author’s. (I’ll publish anything, no matter who wrote it - send me an email!)</em></p> <p><em>This was originally written as a company-internal memo; a few details have been redacted for privacy, etc.</em></p> <p><em>The author has asked me to stress that their cessation of employment the day after this was shared internally was for different reasons.</em></p> <p><em>a rant</em></p> <p><em>(this rant represents only the views of the author; no claim of neutrality or even correctness is made)</em></p> <p>Borges<a>1</a> wrote, i…</p>"
+    }
+  ]
+}

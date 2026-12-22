@@ -1,0 +1,38 @@
+{
+  "url": "https://quuxplusone.github.io/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://quuxplusone.github.io/blog/2026/12/19/blog-roundup/",
+      "title": "What I’m reading lately: Words, words, words",
+      "description": "A few blog posts that impressed me recently: “Git 3.0’s upcoming SHA-256 default will be a costly mistake” (Scott Chacon, November 2026) — His post got some pushback on Hacker News , but my impression is that most critics missed the point. Git’s commit hashes have never been a security feature; they’re just a way to do content-addressing in the absence of a central server. (Perforce has a central server that can hand out non-colliding “revision numbers”; Git doesn’t, so it must avoid collisions",
+      "date": "2026-12-19",
+      "topics": [
+        "git",
+        "credentials"
+      ],
+      "description_html": "<p>A few blog posts that impressed me recently:</p> <ul> <li> <p><a href=\"https://blog.gitbutler.com/git-3-sha-256\">“Git 3.0’s upcoming SHA-256 default will be a costly mistake”</a> (Scott Chacon, November 2026) — His post got <a href=\"https://news.ycombinator.com/item?id=49924179\">some pushback on Hacker News</a>, but my impression is that most critics missed the point. Git’s commit hashes have never been a security feature; they’re just a way to do content-addressing in the absence of a central server. (Perforce has a central server that can hand out non-colliding “revision numbers”; Git doesn’t, so it must avoid collisions s…</p></li></ul>"
+    },
+    {
+      "link": "https://quuxplusone.github.io/blog/2026/12/14/static-const-char-ptr/",
+      "title": "PSA: `static const char *kFoo`",
+      "description": "A codebase I work on defines a lot of per-file constants like this (using the prefix- k convention to emphasize that these values are fixed constants): static const size_t kMaxAllHeaders = 65535; static const char *kTEHeader = \"Transfer-Encoding\"; static const char *kUAHeader = \"User-Agent\"; Do you see the problem? — Well, which problem? It turns out there are several. First of all, when we’re defining “constants” that we intend to be known and optimized at compile time, we should always prefer",
+      "date": "2026-12-14",
+      "topics": [
+        "c++",
+        "programming-languages"
+      ],
+      "description_html": "<p>A codebase I work on defines a lot of per-file constants like this (using the <a href=\"https://stackoverflow.com/questions/1230854/objective-c-why-do-constants-start-with-k\">prefix-<code>k</code> convention</a> to emphasize that these values are fixed constants):</p> <pre><code>static const size_t kMaxAllHeaders = 65535;\nstatic const char *kTEHeader = \"Transfer-Encoding\";\nstatic const char *kUAHeader = \"User-Agent\";\n</code></pre> <p>Do you see the problem? — Well, which problem? It turns out there are several.</p> <p>First of all, when we’re defining “constants” that we intend to be known and optimized at compile time, we should always prefer <code>c…</code></p>"
+    },
+    {
+      "link": "https://quuxplusone.github.io/blog/2026/12/07/color-wheel-2/",
+      "title": "Color Wheel combinatorics, round 2",
+      "description": "Previously on this blog: “Color Wheel combinatorics” (2026-09-08). That puzzle attracted the attention of Dmitri Domnin, who, with AI assistance, proved a whole bunch of interesting things about it. I reproduce here only the ones I’m pretty sure of. A better heuristic solver First, Dmitri produced a vastly better solver than mine. Both solvers work basically by deciding on a specific “goal state” they’re trying to produce on the board, and then greedily making swaps that move us toward that goal",
+      "date": "2026-12-07",
+      "topics": [
+        "solvers",
+        "colors"
+      ],
+      "description_html": "<p>Previously on this blog: <a href=\"https://quuxplusone.github.io/blog/2026/09/08/color-wheel/\">“Color Wheel combinatorics”</a> (2026-09-08). That puzzle attracted the attention of Dmitri Domnin, who, with AI assistance, proved a whole bunch of interesting things about it. I reproduce here only the ones I’m pretty sure of.</p> <h2>A better heuristic solver</h2> <p>First, Dmitri produced <a href=\"https://quuxplusone.github.io/blog/code/2026-12-07-color-wheel-solver.py\">a vastly better solver</a> than mine.</p> <p>Both solvers work basically by deciding on a specific “goal state” they’re trying to produce on the board, and then greedily making swaps that move us toward that goal…</p>"
+    }
+  ]
+}

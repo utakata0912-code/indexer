@@ -1,0 +1,34 @@
+{
+  "url": "https://blog.slackware.nl/feed/",
+  "posts": [
+    {
+      "link": "https://blog.slackware.nl/just-a-post-to-show-an-embedded-asciicinema-player/",
+      "title": "Just a post to show an embedded asciicinema player",
+      "description": "I have added an embedded asciicinema player to my Hugo-powered blog. This tool plays back recordings which you have made using the ‘ script ’ command at your Linux computer. Essentially, the use of ‘ script ’ goes like this: $ script --timing=demo.timing demo.data <run the commands which you want to record inluding the output and the exact timing> $ exit The ‘ demo.data ’ and ‘ demo.timing ’ files together can be used at your own local prompt to perform a playback if you want that: $ scriptrepla",
+      "date": "2026-11-20",
+      "topics": [
+        "recording"
+      ]
+    },
+    {
+      "link": "https://blog.slackware.nl/slackware-cloud-server-series-episode-13-blogging-platform/",
+      "title": "Slackware Cloud Server Series, Episode 13: Blogging Platform",
+      "description": "If you are reading this, then you are looking at the result of a migration that kept me busy for a good part of October. Alien Pastures is no longer a WordPress blog. After eighteen years of WordPress (the first post on this blog dates from 2008), every page you see here is a plain HTML file, generated from text files in a git repository, and served by Apache without a single line of PHP or a database query in sight. Why? I was getting tired of patching WordPress and its plugins, of the never-en",
+      "date": "2026-11-15",
+      "topics": [
+        "blogging"
+      ]
+    },
+    {
+      "link": "https://blog.slackware.nl/my-libreoffice-packages-stop-using-google-oauth-api-keys/",
+      "title": "My LibreOffice packages stop using Google OAuth API keys",
+      "description": "Unfortunately, I had to make the decision to remove my personal Google OAuth API keys from the LibreOffice packages that I build and release for Slackware. During compilation of the libreoffice package, I provide this API key in the build environment, and as a result you can directly read from and write to your Google Drive when editing documents. No local document copies required. This has been my way of building libreoffice for many years. It’s a free service from me to you, and because the vo",
+      "date": "2026-11-15",
+      "topics": [
+        "oauth",
+        "google",
+        "office-suites"
+      ]
+    }
+  ]
+}

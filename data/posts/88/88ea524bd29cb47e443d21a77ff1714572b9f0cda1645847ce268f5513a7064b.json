@@ -1,0 +1,38 @@
+{
+  "url": "http://yuval.hashnode.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://yuval.hashnode.dev/keeping-your-javascript-objects-fast-a-study-of-v8-s-fast-properties-mode-slow-properties-dictionary-mode-switch",
+      "title": "Keeping Your JavaScript Objects FAST: a Study Of V8's \"Fast Properties Mode\" / \"Slow Properties/Dictionary Mode\" Switch",
+      "description": "Introduction This post is a follow-up to When JavaScript's V8 switches your Object to \"slow mode\": Introduction The background story is, while benchmarking a client-side state-management library I've been developing, I encountered an unexpected performance bottleneck: changing the enumerable attribute of certain properties substantially affected subsequent property-access performance. Investigating this has led me to take a step, crossing between the abstraction boundaries - from the JavaScript",
+      "date": "2026-12-02",
+      "topics": [
+        "javascript",
+        "performance"
+      ],
+      "description_html": "<h1>Introduction</h1> <p>This post is a follow-up to <a href=\"https://yuval.hashnode.dev/when-javascript-s-v8-switches-your-object-to-slow-mode-part-1-introduction\"><strong>When JavaScript's V8 switches your Object to \"slow mode\": Introduction</strong></a></p> <p>The background story is, while benchmarking a client-side state-management library I've been developing, I encountered an unexpected performance bottleneck: changing the <code>enumerable</code> attribute of certain properties substantially affected subsequent property-access performance.</p> <p>Investigating this has led me to take a step, crossing between the abstraction boundaries - from the JavaScript…</p>"
+    },
+    {
+      "link": "https://yuval.hashnode.dev/how-null-can-defy-the-rules-of-javascript-and-introduce-you-to-the-void-of-objects",
+      "title": "How 'null' can \"defy\" the rules of JavaScript and introduce you to the \"void of objects\"",
+      "description": "There's something special, intriguing, fascinating even, with JavaScript's null . Object is for sure the most fundamental data type in JavaScript. A little bit of history In 1995, Brendan Eich , then a 30+ years old software engineer, a programming languages freak, of sorts - approached by Netscape - creators of the world's leading browser of the era - Netscape Navigator, at a time where the world was on the verge of the \"Internet\" transforming from this geeky computery networky information thin",
+      "date": "2026-12-01",
+      "topics": [
+        "nullability",
+        "javascript"
+      ],
+      "description_html": "<p>There's something special, intriguing, fascinating even, with JavaScript's <code>null</code>.</p> <p><code>Object</code> is for sure the most fundamental data type in JavaScript.</p> <h1>A little bit of history</h1> <p>In 1995, <strong>Brendan Eich</strong>, then a 30+ years old software engineer, a programming languages freak, of sorts - approached by Netscape - creators of the world's leading browser of the era - Netscape Navigator, at a time where the world was on the verge of the \"Internet\" transforming from this geeky computery networky information thingy…</p>"
+    },
+    {
+      "link": "https://yuval.hashnode.dev/when-javascript-s-v8-switches-your-object-to-slow-mode",
+      "title": "When JavaScript's V8 switches your Object to \"slow mode\"",
+      "description": "This is an introduction to an ongoing study about exploring the different ways, paths, scenarios and rationales - that the JavaScript runtime engine V8 chooses to switch an underlying named-properties \"Object\" representation, from what's known as \"Fast Properties mode\" - the main, default, data storage design model it uses for managing, writing and reading Object properties for JavaScript, to \"Dictionary mode\" - a.k.a \"Slow Mode\" - an alternative data storage design model that is sometimes chose",
+      "date": "2026-11-21",
+      "topics": [
+        "performance",
+        "javascript"
+      ],
+      "description_html": "<p>This is an introduction to an ongoing study about exploring the different ways, paths, scenarios and rationales - that the JavaScript runtime engine V8 chooses to switch an underlying named-properties \"Object\" representation, from what's known as \"Fast Properties mode\" - the main, default, data storage design model it uses for managing, writing and reading Object properties for JavaScript, to \"Dictionary mode\" - a.k.a \"Slow Mode\" - an alternative data storage design model that is sometimes chose…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://juliaactuary.org/blog.xml",
+  "posts": [
+    {
+      "link": "https://JuliaActuary.org/posts/2026-fall-releases/",
+      "title": "FinanceModels 7, ActuaryUtilities 6, MortalityTables 3, FinanceCore 3 and LifeContingencies 3",
+      "description": "Five major JuliaActuary releases improve curve calibration, interest-rate risk, life-contingent valuation and mortality calculations. They add sensitivities through calibration, curve blending and policy-value columns, simplify common calls, and fix errors that could produce plausible but incorrect results. Some fixes change the numbers in existing models: portfolio values, the sign of DV01, zero rates beyond a curve’s last knot, the age assignments of rates in eight SOA tables, and life-conting",
+      "date": "2026-10-11",
+      "topics": [
+        "calibration"
+      ],
+      "description_html": " <p>Five major JuliaActuary releases improve curve calibration, interest-rate risk, life-contingent valuation and mortality calculations. They add sensitivities through calibration, curve blending and policy-value columns, simplify common calls, and fix errors that could produce plausible but incorrect results.</p> <p>Some fixes change the numbers in existing models: portfolio values, the sign of DV01, zero rates beyond a curve’s last knot, the age assignments of rates in eight SOA tables, and life-conting…</p>"
+    },
+    {
+      "link": "https://JuliaActuary.org/posts/nested-stochastic-va/",
+      "title": "Nested Stochastic Projections: Python vs. Julia",
+      "description": "“The computational structure of a NSM has been the elephant in the room over the past few years. While we were all busy talking about the different approximation methods to avoid a true brute force NSM, it’s easy to lose track of the more fundamental question: how to set up an efficient computational algorithm for an NSM?” — Victoria Zhang, Discussion of Efficient Computational Structure of Nested Stochastic Modeling (SOA, 2021) Nested stochastic projection is the honest way to value path-depend",
+      "date": "2026-07-31",
+      "topics": [
+        "python",
+        "computing",
+        "optimization"
+      ],
+      "description_html": " <blockquote> <p><em>“The computational structure of a NSM has been the elephant in the room over the past few years. While we were all busy talking about the different approximation methods to avoid a true brute force NSM, it’s easy to lose track of the more fundamental question: how to set up an efficient computational algorithm for an NSM?”</em> — Victoria Zhang, <a href=\"https://www.soa.org/resources/research-reports/2021/efficient-computation-nested-stochastic/\">Discussion of Efficient Computational Structure of Nested Stochastic Modeling</a> (SOA, 2021)</p> </blockquote> <p>Nested stochastic projection is the honest way to value path-depend…</p>"
+    },
+    {
+      "link": "https://JuliaActuary.org/posts/quantlib-comparison/",
+      "title": "JuliaActuary and QuantLib: cashflows, curves and sensitivities",
+      "description": "Actuarial projections and trading models share cashflows, curves and risk measures, but put different demands on them. A multi-basis forecast of 100,000 annuity contracts and 1,000 supporting assets needs consistent assumptions, robust aggregation and enough speed to explore scenarios. A trading model also needs detailed instrument and settlement conventions. Both require accuracy; their scope and computational trade-offs differ. Actuarial and trading workflows share cashflows, curves and risk m",
+      "date": "2026-05-21",
+      "topics": [
+        "trading"
+      ],
+      "description_html": " <p>Actuarial projections and trading models share cashflows, curves and risk measures, but put different demands on them. A multi-basis forecast of 100,000 annuity contracts and 1,000 supporting assets needs consistent assumptions, robust aggregation and enough speed to explore scenarios. A trading model also needs detailed instrument and settlement conventions. Both require accuracy; their scope and computational trade-offs differ.</p> <p><img src=\"https://JuliaActuary.org/posts/quantlib-comparison/venn-capability-overlap.svg\"></p> Actuarial and trading workflows share cashflows, curves and risk m…"
+    }
+  ]
+}

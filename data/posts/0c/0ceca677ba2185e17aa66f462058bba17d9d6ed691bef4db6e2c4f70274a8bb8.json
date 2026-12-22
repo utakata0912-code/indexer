@@ -1,0 +1,28 @@
+{
+  "url": "https://ppwwyyxx.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://ppwwyyxx.com/blog/2026/A-Decade-of-CVPR/",
+      "title": "A Decade of CVPR",
+      "description": "2016 年是我第一次参加 CVPR. 我以 FAIR 实习生的身份注册, 在会场和旷视的伙伴们 Tim, 舒畅汇合, 一起搭起了旷视的展台. 那一年, 旷视是 CVPR 的最高等级赞助商, 展台上展览了我参与的量化 CNN 工作 DoReFa-Net ,Scott Gray 还来交流了里面的量化 kernel 要怎么写.DoReFa-Net 是旷视第一次在 FPGA 芯片上跑起 CNN, 这些技术积累成了十年后上市的爱芯元智的雏形. 我们隔壁, 是侯晓迪带着同事们在布置图森的展台. 在那一年的拉斯维加斯, 华人圈子里讨论最多的 gossip 是:\"听说孙剑要去旷视了\". 孙剑中途来旷视的展台跟我们打了个招呼, 懵懂的我当时还并不了解这个名字的含金量. 那一年, ResNet 毫不意外的获得了最佳论文奖. 在 CVPR 后的一个月, 恺明加入了 FAIR, 在公司安排的公寓里和我做了一段时间邻居. 再往后的几年中, 以恺明、Ross、Piotr 等人为核心的这个叫做 \"win vision\" 的团队, 是 CV 界的 best team in the world. 2026 年, 许久",
+      "date": "2026-06-08",
+      "topics": []
+    },
+    {
+      "link": "https://ppwwyyxx.com/blog/2025/Ref-Cycle-Patterns/",
+      "title": "Common Python Reference Cycle Patterns",
+      "description": "In Python, when a set of objects constructs a reference cycle, none of them would reach a zero refcount.In this case, even if these objects all go out-of-scope and are no longer accessible, they will not be immediately released. The Python ecosystem typically accepts reference cycles as an inevitable issue, and relies on garbage collection (GC) to avoid leaks.A GC is triggered by the Python interpreter from time to time;it will detect all non-reachable objects, and release them regardless of the",
+      "date": "2025-11-20",
+      "topics": [
+        "python"
+      ]
+    },
+    {
+      "link": "https://ppwwyyxx.com/blog/2025/wechat-dump-10-years/",
+      "title": "写在 wechat-dump 项目的第十年",
+      "description": "在过年的这几天, 为了从焦虑的工作中换一个心情, 我给我的 wechat-dump 项目添加了几个当年没做出来的功能, 解决了一些遗留问题. 意外的发现这个项目始于 2014 年末, 到今天已经超过十年了. 有多少人会有给自己十年前的代码补充新 feature 的经历呢? 突然有了一些感触想要写下来. 简单介绍一下, wechat-dump 项目就是从一个越狱安卓手机上, 把微信聊天记录尽可能完整的结构化导出 - 包括语音 / 图像 / 视频 / 表情包等 (用时髦话说叫多模态?). 主要的技术难点是逆向: 搞清楚如何获取, 解析微信的各种类型的聊天记录. 这个项目本身倒没什么值得骄傲的: 它不是一个多么有用的东西 -- 有这种需求和设备的人本来就不多; 它的代码也没有写的多好 -- 很多地方是 \"能用就行\" 的, 毕竟也用不了几次; 我并不擅长逆向, 为它花费的精力也远远不如其它我用心做的开源项目. 然而它是唯一一个我开发了超过十年的项目 -- 这里的开发不仅仅指维护, 而是确实有添加新功能, 甚至解决自己曾经没有解决的技术问题. 三件小事 ¶ 这个项目的最初两年, 主要内容还是趁着",
+      "date": "2025-01-31",
+      "topics": []
+    }
+  ]
+}

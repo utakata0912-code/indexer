@@ -1,0 +1,40 @@
+{
+  "url": "https://www.prskavec.net/index.xml",
+  "posts": [
+    {
+      "link": "https://www.prskavec.net/post/migrations-that-never-roll-back/",
+      "title": "Migrations that never roll back",
+      "description": "A handful of Go services I work on, each with its own Postgres database, had a rule on paper that every release can be rolled back. In practice none of them could. Two things stood in the way: The services ran golang-migrate at start-up, from SQL embedded in the binary. An old binary started against a database already migrated to n+1 fails, so rolling the service back meant rolling the schema back too. Nothing checked that version n of the code works against schema n+1. Backward compatibility wa",
+      "date": "2026-11-22",
+      "topics": [
+        "migrations",
+        "golang",
+        "databases"
+      ],
+      "description_html": "<p>A handful of Go services I work on, each with its own Postgres database, had a rule on paper that every release can be rolled back. In practice none of them could. Two things stood in the way:</p> <ul> <li>The services ran <a href=\"https://github.com/golang-migrate/migrate\">golang-migrate</a> at start-up, from SQL embedded in the binary. An old binary started against a database already migrated to n+1 fails, so rolling the service back meant rolling the schema back too.</li> <li>Nothing checked that version n of the code works against schema n+1. Backward compatibility wa…</li></ul>"
+    },
+    {
+      "link": "https://www.prskavec.net/talk/2026-11-19-go-meetups/",
+      "title": "Migrations that never roll back",
+      "description": "Why build your own database migration tool when so many exist? Our Go services ran golang-migrate at start-up, which tied the schema to the binary and made rollbacks unsafe. This talk covers the rule we adopted instead (migrations ship first and never roll back), the service we built on jackc/tern to enforce it, and the trade-offs of building against adopting. Written version: Migrations that never roll back golang-migrate jackc/tern",
+      "date": "2026-11-19",
+      "topics": [
+        "migrations",
+        "golang"
+      ],
+      "description_html": "<p>Why build your own database migration tool when so many exist? Our Go services ran golang-migrate at start-up, which tied the schema to the binary and made rollbacks unsafe. This talk covers the rule we adopted instead (migrations ship first and never roll back), the service we built on jackc/tern to enforce it, and the trade-offs of building against adopting.</p> <ul> <li><a href=\"https://www.prskavec.net/post/migrations-that-never-roll-back/\">Written version: Migrations that never roll back</a></li> <li><a href=\"https://github.com/golang-migrate/migrate\">golang-migrate</a></li> <li><a href=\"https://github.com/jackc/tern\">jackc/tern</a></li> </ul>"
+    },
+    {
+      "link": "https://www.prskavec.net/post/merge-queues-and-the-graphql-only-api/",
+      "title": "Merge queues, and the API GitHub only exposes over GraphQL",
+      "description": "Every team that merges more than a handful of pull requests a day eventually hits the same failure: two pull requests are both green, both get merged, and the main branch goes red. Neither author did anything wrong. One renamed a function, the other added a caller for it, and nothing ever tested the two changes together. That is a semantic conflict, and git will not catch it. Git merges text. It has no opinion about whether the result compiles. What a merge queue does A merge queue closes the ga",
+      "date": "2026-08-26",
+      "topics": [
+        "merging",
+        "git",
+        "pull-requests"
+      ],
+      "description_html": "<p>Every team that merges more than a handful of pull requests a day eventually hits the same failure: two pull requests are both green, both get merged, and the main branch goes red. Neither author did anything wrong. One renamed a function, the other added a caller for it, and nothing ever tested the two changes together.</p> <p>That is a semantic conflict, and git will not catch it. Git merges text. It has no opinion about whether the result compiles.</p> <h2>What a merge queue does</h2> <p>A merge queue closes the ga…</p>"
+    }
+  ]
+}

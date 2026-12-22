@@ -1,0 +1,36 @@
+{
+  "url": "https://erdem.work/rss.xml",
+  "posts": [
+    {
+      "link": "https://erdem.work/building-a-deterministic-security-buffer-for-modern-apis",
+      "title": "Building a Deterministic Security Buffer for Modern APIs",
+      "description": "Most security tooling for APIs forces teams into a bad choice. Either you put a decision-heavy control directly in the runtime path and accept the risk that security logic becomes an availability problem, or you log after the fact and accept that the most important forensic details may already be incomplete, noisy, or tampered with. Tracehound was built to reject that trade-off. It is not a WAF. It is not a SIEM. It is not an APM tool. It is not a detection engine. Tracehound is a deterministic",
+      "date": "2026-03-08",
+      "topics": [
+        "security",
+        "syscall-tracing"
+      ],
+      "description_html": "<p>Most security tooling for APIs forces teams into a bad choice.</p> <p>Either you put a decision-heavy control directly in the runtime path and accept the risk that security logic becomes an availability problem, or you log after the fact and accept that the most important forensic details may already be incomplete, noisy, or tampered with.</p> <p>Tracehound was built to reject that trade-off.</p> <p>It is not a WAF. It is not a SIEM. It is not an APM tool. It is not a detection engine.</p> <p>Tracehound is a deterministic…</p>"
+    },
+    {
+      "link": "https://erdem.work/building-tripwired-engineering-a-deterministic-kill-switch-for-autonomous-agents",
+      "title": "Building Tripwired: Engineering a Deterministic Kill-Switch for Autonomous Agents",
+      "description": "Autonomous agents rarely fail because of a single bad decision. They fail because they continue acting after they should have stopped. Whether it's an LLM stuck in an infinite loop, a runaway script burning through your OpenAI token budget, or a rogue command attempting to execute rm -rf inside a critical cluster, the fundamental problem remains the same: agents lack a deterministic, physiological sense of pain. To solve this, we built Tripwired (v0.1.7)—an Apache 2.0 open-core behavioral kill-s",
+      "date": "2026-02-22",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p>Autonomous agents rarely fail because of a single bad decision. They fail because they continue acting after they should have stopped.</p> <p>Whether it's an LLM stuck in an infinite loop, a runaway script burning through your OpenAI token budget, or a rogue command attempting to execute <code>rm -rf</code> inside a critical cluster, the fundamental problem remains the same: <strong>agents lack a deterministic, physiological sense of pain.</strong></p> <p>To solve this, we built <a href=\"https://www.npmjs.com/package/tripwired\">Tripwired</a> (v0.1.7)—an Apache 2.0 open-core behavioral kill-s…</p>"
+    },
+    {
+      "link": "https://erdem.work/csrf-is-dead-long-live-request-intent-the-anatomy-of-a-cryptographic-primitive",
+      "title": "CSRF is Dead, Long Live Request Intent: The Anatomy of a Cryptographic Primitive",
+      "description": "The \"Synchronizer Token Pattern\"—the standard approach to CSRF protection for the last decade—is becoming an architectural liability. In an era of serverless runtimes, edge computing, and distributed systems, relying on a stateful session store (like Redis) just to validate a form submission is an inefficiency we should no longer accept. I am developing Sigil , not as another middleware framework, but as a stateless cryptographic primitive. It redefines CSRF protection from a \"token check\" into",
+      "date": "2026-02-10",
+      "topics": [
+        "auth-tokens"
+      ],
+      "description_html": " <p>The \"Synchronizer Token Pattern\"—the standard approach to CSRF protection for the last decade—is becoming an architectural liability. In an era of serverless runtimes, edge computing, and distributed systems, relying on a stateful session store (like Redis) just to validate a form submission is an inefficiency we should no longer accept.</p> <p>I am developing <strong>Sigil</strong>, not as another middleware framework, but as a stateless cryptographic primitive. It redefines CSRF protection from a \"token check\" into a…</p>"
+    }
+  ]
+}

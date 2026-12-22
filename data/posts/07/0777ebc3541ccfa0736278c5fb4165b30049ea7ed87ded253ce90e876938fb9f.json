@@ -1,0 +1,36 @@
+{
+  "url": "https://actuallytaylor.com/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://actuallytaylor.com/blog/fixingRSSFeed",
+      "title": "Fixing my RSS feed",
+      "description": "I was messing around with Reeder recently and found that my blog did not parse correctly. This was surprising to me, since I already matched the RSS 2.0 Specification . To try and figure out what was wrong, I started downloading other blogs that worked in Reeder. I found that they either embedded the entire html content into the description tag, or used the content:encoded tag. I had never heard of the encoded content field; it isn't in the RSS 2.0 spec... Well, it turns out RSS uses namespaces",
+      "date": "2026-10-05",
+      "topics": [
+        "rss",
+        "html"
+      ],
+      "description_html": "<p>I was messing around with <a href=\"https://reederapp.com/\">Reeder</a> recently and found that my blog did not parse correctly. This was surprising to me, since I already matched the <a href=\"https://www.rssboard.org/rss-specification#ltcategorygtSubelementOfLtitemgt\">RSS 2.0 Specification</a>.</p> <p>To try and figure out what was wrong, I started downloading other blogs that worked in Reeder. I found that they either embedded the entire html content into the <code>description</code> tag, or used the <code>content:encoded</code> tag. I had never heard of the encoded content field; it isn't in the RSS 2.0 spec...</p> <p>Well, it turns out RSS uses <a href=\"https://www.w3.org/TR/REC-xml-names/\">namespaces</a> f…</p>"
+    },
+    {
+      "link": "https://actuallytaylor.com/blog/macOSPostgres",
+      "title": "Properly installing PostgreSQL on macOS",
+      "description": "There are a lot of ways to properly install PostgreSQL, the fastest and by far easiest is to just use the Postgres App . I prefer to install it using brew: brew install --cask postgres-app Just installing the Postgres App is almost enough to get full PostgreSQL functionality on macOS. However, the PostgreSQL command line tools ( psql , pg_dump , etc.) are not automatically exposed to the shell. To expose them, just add the bin folder from the PostgreSQL App into your path. I just added this, int",
+      "date": "2026-04-15",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": "<p>There are a lot of ways to <em>properly</em> install PostgreSQL, the fastest and by far easiest is to just use the <a href=\"https://postgresapp.com/\">Postgres App</a>. I prefer to install it using brew:</p> <pre><code>brew install --cask postgres-app\n</code></pre> <p>Just installing the Postgres App is <em>almost</em> enough to get full PostgreSQL functionality on macOS. However, the PostgreSQL command line tools (<code>psql</code>, <code>pg_dump</code>, etc.) are not automatically exposed to the shell. To expose them, just add the <code>bin</code> folder from the PostgreSQL App into your path. </p> <p>I just added this, into my…</p>"
+    },
+    {
+      "link": "https://actuallytaylor.com/blog/cereal",
+      "title": "Cereal",
+      "description": "Motivation Cereal is an idea that I have had for a couple of years now. The idea started while I was working on my first project at RIT EVT. We use UART to connect to all of our devices for debug and information printing. On macOS, this means that you use screen to view the serial connection. Using screen on macOS requires two commands: the first is to list the open serial ports, the second is running screen itself: ls /dev/tty.* && ls /dev/*modem* screen /dev/tty.usbmodem2103 In reality, two co",
+      "date": "2025-03-27",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<h2>Motivation</h2> <p><a href=\"https://github.com/ActuallyTaylor/cereal\">Cereal</a> is an idea that I have had for a couple of years now. The idea started while I was working on my first project at RIT EVT. We use UART to connect to all of our devices for debug and information printing. On macOS, this means that you use <em><a href=\"https://www.gnu.org/software/screen/manual/screen.html\">screen</a></em> to view the serial connection.</p> <p>Using screen on macOS requires two commands: the first is to list the open serial ports, the second is running screen itself:</p> <pre><code>ls /dev/tty.* &amp;&amp;\nls /dev/*modem*\n\nscreen /dev/tty.usbmodem2103\n</code></pre> <p>In reality, two co…</p>"
+    }
+  ]
+}

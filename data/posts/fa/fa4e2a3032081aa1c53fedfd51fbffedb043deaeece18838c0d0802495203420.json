@@ -1,0 +1,35 @@
+{
+  "url": "https://johnoct.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://johnoct.com/blog/2026/03/07/moca-docsis-frequency-conflict-screenbeam-fix/",
+      "title": "How a $15 MoCA Filter Saved My 1 Gbps Internet from a Hidden Frequency War",
+      "description": "I switched from Cogeco to oxio internet last week, and what should have been a straightforward modem swap turned into one of the most satisfying troubleshooting sessions I’ve had in a while. My shiny new Gemtek GT-DUO31 DOCSIS 3.1 modem was delivering painfully slow speeds despite paying for a 1 Gbps plan. Speed tests were coming back at a fraction of what I was paying for, pages were timing out, and video calls were dropping constantly. The old Cogeco modem had worked flawlessly for years, so I",
+      "date": "2026-03-07",
+      "topics": [
+        "internet-speed",
+        "modems"
+      ]
+    },
+    {
+      "link": "https://johnoct.com/blog/2026/02/14/claude-mem-persistent-memory-for-claude-code/",
+      "title": "Claude-Mem: The Persistent Memory System That Solves Claude Code's Biggest Weakness",
+      "description": "I was halfway through a complex Terraform refactoring last week when I had to step away for a meeting. When I came back and started a new Claude Code session, I was greeted with that familiar, deflating experience: Claude had no idea what I’d been working on. The module dependencies I’d mapped out, the naming conventions I’d established, the three failed approaches I’d already tried – all gone. I spent twenty minutes re-explaining context that had taken an hour to build up in the previous sessio",
+      "date": "2026-02-14",
+      "topics": [
+        "claude-code",
+        "claude"
+      ]
+    },
+    {
+      "link": "https://johnoct.com/blog/2026/02/13/terraform-plan-validation-gap-production-outage/",
+      "title": "The Terraform Plan Validation Gap That Caused a Production Outage",
+      "description": "I’ve been digging into Terraform’s apply lifecycle recently, and I found a failure mode that genuinely scared me. A clean terraform plan – no warnings, no errors, nothing suspicious – can leave you in an irrecoverable state during apply. Not a failed apply you can retry. An apply that destroys a resource, fails to create its replacement, and leaves you with nothing. The plan said everything was fine. It wasn’t. The Scenario Here’s the setup. Imagine a Terraform-managed IAM inline policy attached",
+      "date": "2026-02-13",
+      "topics": [
+        "terraform",
+        "retries"
+      ]
+    }
+  ]
+}

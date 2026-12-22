@@ -1,0 +1,36 @@
+{
+  "url": "https://oskrim.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://oskrim.github.io/engineering/2026/08/14/deepseek-v4-flash-providers.html",
+      "title": "Deepseek V4 Flash 0731 latency numbers from nine providers",
+      "description": "DeepSeek V4 Flash 0731 is available from many inference providers, and I needed to evaluate which ones could handle our production traffic. I sent 30 streaming requests concurrently to each provider across four workloads: 120 per provider and 1,080 total requests. Decode speed was measured as the combined rate of the 30 decode requests. This is a one-time snapshot. DeepInfra felt faster earlier in the day, but got slower as US traffic was starting to ramp up at the time when I was doing this tes",
+      "date": "2026-08-14",
+      "topics": [
+        "open-source-ai",
+        "benchmarks",
+        "latency"
+      ],
+      "description_html": "<p>DeepSeek V4 Flash 0731 is available from many inference providers, and I needed to evaluate which ones could handle our production traffic.</p> <p>I sent 30 streaming requests concurrently to each provider across four workloads: 120 per provider and 1,080 total requests. Decode speed was measured as the combined rate of the 30 decode requests.</p> <p>This is a one-time snapshot. DeepInfra felt faster earlier in the day, but got slower as US traffic was starting to ramp up at the time when I was doing this tes…</p>"
+    },
+    {
+      "link": "https://oskrim.github.io/engineering/2026/08/13/chunked-hamming-maxsim.html",
+      "title": "30× faster binary multivector ColBERT late interaction in Vespa",
+      "description": "A key advantage of Vespa against other search databases is the ease with which you can index multiple chunks of a long document in a multi-vector fashion. This is convenient in RAG applications as it allows your overall document score to be an arbitrary score of the individual chunk scores. This is true, even if the individual chunk tensors themselves are two dimensional token vector embeddings. In such a setting, a document is a 3-dimensional tensor queried by a 2-dimensional query tensor of to",
+      "date": "2026-08-13",
+      "topics": [
+        "embeddings",
+        "performance"
+      ],
+      "description_html": "<p>A key advantage of Vespa against other search databases is the ease with which you can index multiple chunks of a long document in a multi-vector fashion. This is convenient in RAG applications as it allows your overall document score to be an arbitrary score of the individual chunk scores.</p> <p>This is true, even if the individual chunk tensors themselves are two dimensional token vector embeddings. In such a setting, a document is a 3-dimensional tensor queried by a 2-dimensional query tensor of to…</p>"
+    },
+    {
+      "link": "https://oskrim.github.io/hardware/2026/08/09/remarkable-over-ssh.html",
+      "title": "Reviving a four year old reMarkable 2",
+      "description": "I found my old reMarkable 2 paper tablet, bought in 2021, it had sat unused for ~4 years or so. The device was in a sorry state: Cloud sync failing. The only thing showing was a cryptic error 0 . Software update didn’t work. This post details how you might be able to bring your tablet back to working order if you find yourself in a similar situation. The clock Googling the error I found a forum post with what its author called “the fast solution”, SSH in, set the clock: ssh root@10.11.99.1 # USB",
+      "date": "2026-08-09",
+      "topics": [],
+      "description_html": "<p>I found my old reMarkable 2 paper tablet, bought in 2021, it had sat unused for ~4 years or so. The device was in a sorry state:</p> <ul> <li>Cloud sync failing. The only thing showing was a cryptic <code>error 0</code>.</li> <li>Software update didn’t work.</li> </ul> <p>This post details how you might be able to bring your tablet back to working order if you find yourself in a similar situation.</p> <h2>The clock</h2> <p>Googling the error I found a forum post with what its author called “the fast solution”, SSH in, set the clock:</p> <pre><code>ssh root@10.11.99.1          # USB.…</code></pre>"
+    }
+  ]
+}

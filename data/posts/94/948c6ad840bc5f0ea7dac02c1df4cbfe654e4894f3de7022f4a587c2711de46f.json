@@ -1,0 +1,38 @@
+{
+  "url": "https://deask.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://deask.com/notes/what-does-the-bank-know-about-your-agent",
+      "title": "What does the bank know about your agent?",
+      "description": "What travels with one invoice payment Four boxes left to right: you, the billing agent, the payments API at your bank, and the receiving bank that holds IBAN LV…9876. You give the agent payee Supplier Co and a limit of €500 a month. The agent sends the payments API a key, the IBAN LV…9876 and €120. The payments API sends the receiving bank a SEPA Instant transfer to LV…9876 for €120. Your authorization never leaves the agent. payee: Supplier Co limit: €500/month key: sk_live_… to: LV…9876 amount",
+      "date": "2026-11-25",
+      "topics": [
+        "payments",
+        "invoicing",
+        "ai-agents"
+      ],
+      "description_html": "fig 1Your authorization reaches the agent and stops there. After that, every hop carries a key, an IBAN and an amount, and nothing that says who you agreed to pay. <p>Say you let an agent pay your supplier invoices. One supplier, up to €500 a month. It reads the invoice, checks the amount and pays through your business account's API.</p> <p>One morning an email arrives from the supplier. They changed banks, please use the new IBAN from now on. The agent updates the payee and pays the €120 invoice.</p> <p>The ema…</p>"
+    },
+    {
+      "link": "https://deask.com/notes/two-agents-one-budget",
+      "title": "Two agents, one €800 budget",
+      "description": "Imagine asking an assistant to buy a monitor and a chair for your home office. €800 total, including delivery and taxes. It delegates. One subagent finds the monitor, another finds the chair. Each gets permission to spend up to €600, since either purchase might need most of the budget. They both find something for €600. They both buy it. Congratulations on your €1,200 home office. Neither agent exceeded its individual limit. Both bought what you asked for. The mistake was giving each one access",
+      "date": "2026-11-17",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Imagine asking an assistant to buy a monitor and a chair for your home office. €800 total, including delivery and taxes.</p> <p>It delegates. One subagent finds the monitor, another finds the chair. Each gets permission to spend up to €600, since either purchase might need most of the budget.</p> <p>They both find something for €600. They both buy it.</p> <p>Congratulations on your €1,200 home office.</p> <p>Neither agent exceeded its individual limit. Both bought what you asked for. The mistake was giving each one access…</p>"
+    },
+    {
+      "link": "https://deask.com/notes/approve-what-exactly",
+      "title": "Approve what, exactly?",
+      "description": "An AI assistant is shopping for you. Halfway through, a box pops up: text 1 Acme Shop wants to use create_order 2 3 [Allow once] [Always allow] [Deny] You click Allow once. It feels like control. The agent asked, a human was in the loop, the human said yes. But what did you decide? Not much, honestly. You decided the assistant may create an order. You did not see the item, the price or the delivery address. If you asked for a monitor and it is ordering a €749 gaming chair, your yes approved the",
+      "date": "2026-11-08",
+      "topics": [
+        "chatbots",
+        "ai-agents"
+      ],
+      "description_html": "<p>An AI assistant is shopping for you. Halfway through, a box pops up:</p> text<pre>1Acme Shop wants to use create_order2 3    [Allow once]    [Always allow]    [Deny]</pre> <p>You click Allow once. It feels like control. The agent asked, a human was in the loop, the human said yes.</p> <p>But what did you decide?</p> <p>Not much, honestly. You decided the assistant may create <em>an</em> order. You did not see the item, the price or the delivery address. If you asked for a monitor and it is ordering a €749 gaming chair, your yes approved the cha…</p>"
+    }
+  ]
+}

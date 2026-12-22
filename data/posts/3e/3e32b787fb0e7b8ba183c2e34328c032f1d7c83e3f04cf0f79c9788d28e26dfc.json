@@ -1,0 +1,35 @@
+{
+  "url": "https://nefariousplan.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://nefariousplan.com/posts/pandora-fms-cve-2018-11222-update-manager-was-the-install-endpoint",
+      "title": "CVE-2018-11222: Pandora FMS's Update Manager Was Built To Install Code. It Did Not Check Who Was Pushing.",
+      "description": "Pandora FMS shipped an Update Manager. It accepted .oum packages over HTTP, extracted them under the webroot, and returned the extraction path as JSON. The endpoint did not check who was pushing.",
+      "date": "2026-12-19",
+      "topics": [
+        "software-updates"
+      ],
+      "description_html": "Pandora FMS shipped an Update Manager. It accepted .oum packages over HTTP, extracted them under the webroot, and returned the extraction path as JSON. The endpoint did not check who was pushing."
+    },
+    {
+      "link": "https://nefariousplan.com/posts/simple-file-list-cve-2026-11912-is-admin-is-a-url-check",
+      "title": "CVE-2026-11912: Simple File List Used is_admin() As The Guard. is_admin() Is True For Every admin-ajax.php Caller.",
+      "description": "Simple File List's file management handler is registered for unauthenticated callers via addaction('wpajaxnoprivsimplefilelisteditjob', ...). The handler's authorization guard is one line: if(!isadmin() AND $eeSFL->eeListSettings['AllowFrontManage'] != 'YES')…",
+      "date": "2026-12-19",
+      "topics": [
+        "cve"
+      ],
+      "description_html": "Simple File List's file management handler is registered for unauthenticated callers via addaction('wpajaxnoprivsimplefilelisteditjob', ...). The handler's authorization guard is one line: if(!isadmin() AND $eeSFL-&gt;eeListSettings['AllowFrontManage'] != 'YES')…"
+    },
+    {
+      "link": "https://nefariousplan.com/posts/citrix-sdwan-cve-2019-12987-collector-was-the-router",
+      "title": "CVE-2019-12987: callStoragePerl Was Honest. Citrix's Collector Made It Reachable.",
+      "description": "The PoC for CVE-2019-12987 is one GET request to /Collector/storagemgmt/apply with a backtick-wrapped shell command in data[0][host]. No session cookie required. The handler the request reaches is callStoragePerl.",
+      "date": "2026-12-18",
+      "topics": [
+        "cve"
+      ],
+      "description_html": "The PoC for CVE-2019-12987 is one GET request to /Collector/storagemgmt/apply with a backtick-wrapped shell command in data[0][host]. No session cookie required. The handler the request reaches is callStoragePerl."
+    }
+  ]
+}

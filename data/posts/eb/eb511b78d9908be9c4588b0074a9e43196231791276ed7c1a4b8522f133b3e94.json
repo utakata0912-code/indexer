@@ -1,0 +1,36 @@
+{
+  "url": "https://www.gauravsarma.com/api/feed?format=atom",
+  "posts": [
+    {
+      "link": "https://www.gauravsarma.com/posts/2026-12-19_how-vpp-processes-packets-in-vectors",
+      "title": "How VPP Processes Packets in Vectors",
+      "description": "![How VPP Processes Packets in Vectors](how-vpp-processes-packets-in-vectors-cover.png) I spent the last few days learning about Fd.io's VPP (Vector Packet Processing), a data plane framework for network processing. The interesting part is not any single feature. It is how consistently one idea, batching, is applied across the whole forwarding path. --- ## The Problem The classic way to forward packets is one at a time. A packet arrives, and it runs through the whole pipeline: parse the headers,",
+      "date": "2026-12-19",
+      "topics": [
+        "networking",
+        "network-protocols"
+      ],
+      "description_html": " ![How VPP Processes Packets in Vectors](how-vpp-processes-packets-in-vectors-cover.png) I spent the last few days learning about Fd.io's VPP (Vector Packet Processing), a data plane framework for network processing. The interesting part is not any single feature. It is how consistently one idea, batching, is applied across the whole forwarding path. --- ## The Problem The classic way to forward packets is one at a time. A packet arrives, and it runs through the whole pipeline: parse the headers,…"
+    },
+    {
+      "link": "https://www.gauravsarma.com/posts/2026-08-19_what-replaces-git-when-agents-write-the-code",
+      "title": "What Replaces Git When Agents Write the Code",
+      "description": "![What Replaces Git When Agents Write the Code](what-replaces-git-when-agents-write-the-code-cover.png) Put twenty agents on one codebase. Each produces tens of changes a day. Now watch what your tooling does: the merge queue serialises, two agents touch the same file and both stop dead waiting for a human, CI returns forty thousand log lines that burn an agent's entire context window without naming the failure, and at the end of it nobody can tell you which model wrote line 412 or who approved",
+      "date": "2026-08-19",
+      "topics": [
+        "git"
+      ],
+      "description_html": " ![What Replaces Git When Agents Write the Code](what-replaces-git-when-agents-write-the-code-cover.png) Put twenty agents on one codebase. Each produces tens of changes a day. Now watch what your tooling does: the merge queue serialises, two agents touch the same file and both stop dead waiting for a human, CI returns forty thousand log lines that burn an agent's entire context window without naming the failure, and at the end of it nobody can tell you which model wrote line 412 or who approved…"
+    },
+    {
+      "link": "https://www.gauravsarma.com/posts/2026-08-08_upgrading-rails-4-to-rails-8",
+      "title": "Upgrading Rails 4.2 to Rails 8: Count Sites, Not Warnings",
+      "description": "![Upgrading Rails 4.2 to Rails 8](upgrading-rails-4-to-rails-8-cover.png) The application had been running Rails 4.2.7.1 since before Rails 4.2 went end-of-life in August 2017. That is roughly eight years without a security patch, on Ruby 2.2.10. Nobody had touched the upgrade because the first estimate anyone produced was measured in quarters. The estimate was 2.5 to 3.5 months for one engineer. The climb from Rails 5.0 to Rails 7.2, including Ruby 2.6 to 3.1, landed in a single day across 27 c",
+      "date": "2026-08-08",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": " ![Upgrading Rails 4.2 to Rails 8](upgrading-rails-4-to-rails-8-cover.png) The application had been running Rails 4.2.7.1 since before Rails 4.2 went end-of-life in August 2017. That is roughly eight years without a security patch, on Ruby 2.2.10. Nobody had touched the upgrade because the first estimate anyone produced was measured in quarters. The estimate was 2.5 to 3.5 months for one engineer. The climb from Rails 5.0 to Rails 7.2, including Ruby 2.6 to 3.1, landed in a single day across 27 c…"
+    }
+  ]
+}

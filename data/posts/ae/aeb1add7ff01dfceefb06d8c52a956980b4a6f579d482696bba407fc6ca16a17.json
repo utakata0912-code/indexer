@@ -1,0 +1,33 @@
+{
+  "url": "https://nfrechette.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://nfrechette.github.io/2026/12/19/introducing_joblet/",
+      "title": "Introducing Joblet",
+      "description": "I am happy to unveil a new open source C++20 library: Joblet ( MIT license ). Joblet is a portable, header-only, lock-free task scheduler for real-time applications on 64-bit platforms. TL;DR: Most task schedulers use concurrent queues, which struggle to scale to high core counts, especially once you add strict user-space priorities. Inspired by the CppCon talk on Work Contracts, I built a novel lock-free concurrent tree that keeps the hot path small and flat. Joblet is 100% header-only C++20 wi",
+      "date": "2026-12-19",
+      "topics": [
+        "c++"
+      ],
+      "description_html": "<p>I am happy to unveil a new open source C++20 library: <a href=\"https://github.com/nfrechette/joblet\">Joblet</a> (<a href=\"https://github.com/nfrechette/joblet/blob/main/LICENSE\">MIT license</a>). Joblet is a portable, header-only, lock-free task scheduler for real-time applications on 64-bit platforms.</p> <p><em>TL;DR: Most task schedulers use concurrent queues, which struggle to scale to high core counts, especially once you add strict user-space priorities. Inspired by the CppCon talk on Work Contracts, I built a novel lock-free concurrent tree that keeps the hot path small and flat. Joblet is 100% header-only C++20 with…</em></p>"
+    },
+    {
+      "link": "https://nfrechette.github.io/2026/12/12/acl_v2.2.0/",
+      "title": "ACL 2.2 is out!",
+      "description": "After almost 10 years of development, the Animation Compression Library has reached v2.2.0 . This release marks a major milestone: 99.99% of samples now meet the error threshold on a large set of game clips. On a large set of motion capture clips and on the Matinee fight scene , 100.00% of samples meet it. I highlight the main changes below. See the changelog for the full list. Ten years to 99.99% Since I introduced ACL , accuracy has been the top priority. To reach 99.99% of samples below the 0",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": "<p>After almost 10 years of development, the <a href=\"https://github.com/nfrechette/acl\">Animation Compression Library</a> has reached <a href=\"https://github.com/nfrechette/acl/releases/tag/v2.2.0\">v2.2.0</a>. This release marks a major milestone: <strong>99.99%</strong> of samples now meet the error threshold on a large set of game clips. On a large set of motion capture clips and on the <a href=\"https://nfrechette.github.io/2017/10/05/acl_in_ue4/\">Matinee fight scene</a>, <strong>100.00%</strong> of samples meet it. I highlight the main changes below. See the <a href=\"https://github.com/nfrechette/acl/blob/develop/CHANGELOG.md\">changelog</a> for the full list.</p> <h2>Ten years to 99.99%</h2> <p>Since I <a href=\"https://nfrechette.github.io/2017/06/25/introducing_acl/\">introduced ACL</a>, accuracy has been the top priority. To reach <strong>99.99%</strong> of samples below the <strong>0.01…</strong></p>"
+    },
+    {
+      "link": "https://nfrechette.github.io/2026/12/05/transforms_vqqv/",
+      "title": "VQQV and scale orientation in OpenUSD",
+      "description": "The VQM transform keeps the scale/shear part as a full 3x3 matrix. Other formats choose a different encoding. In OpenUSD , a GfTransform holds a scale vector and a second rotation, the scale orientation, that tells along which axes the scale applies. A vector and a quaternion can hold the scale/shear part that a VQV discards. In this series, I call this type VQQV. But this encoding has a cost: its parts do not multiply or interpolate piece by piece, and each product must go through a matrix and",
+      "date": "2026-12-05",
+      "topics": [
+        "rotation"
+      ],
+      "description_html": "<p>The <a href=\"https://nfrechette.github.io/2026/11/28/transforms_vqm/\">VQM transform</a> keeps the scale/shear part as a full 3x3 matrix. Other formats choose a different encoding. In <a href=\"https://openusd.org\">OpenUSD</a>, a <code>GfTransform</code> holds a scale vector and a second rotation, the scale orientation, that tells along which axes the scale applies. A vector and a quaternion can hold the scale/shear part that a VQV discards. In this series, I call this type VQQV. But this encoding has a cost: its parts do not multiply or interpolate piece by piece, and each product must go through a matrix and a…</p>"
+    }
+  ]
+}

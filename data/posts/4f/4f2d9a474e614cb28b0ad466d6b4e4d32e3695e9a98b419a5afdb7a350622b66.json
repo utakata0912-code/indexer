@@ -1,0 +1,34 @@
+{
+  "url": "https://specular.fi/feed",
+  "posts": [
+    {
+      "link": "https://specular.fi/post/what-is-busybox",
+      "title": "What is BusyBox?",
+      "description": "before you even know, this moment will be a memory I've often stumbled upon BusyBox , but only after noticing Alpine, by default, has wget installed did I start to investigate where it comes from. Except the wget version was \"BusyBox Wget\". But what's that? docker run -- rm - it alpine sh / # which wget /usr/bin/wget / # ls -lah /usr/bin/wget lrwxrwxrwx 1 root root 12 Apr 15 04:51 /usr/bin/wget - > /bin/busybox After running ls -la /usr/bin , my mind was blown: nearly 130+ executables are from a",
+      "date": "2026-05-12",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<img alt=\"Two ducks swim through a narrow stream partly hidden by tall reeds and yellow autumn leaves\" src=\"https://specular.fi/static/uploads/2026/05/fall-7cb40a.jpg\">before you even know, this moment will be a memory <p>I've often stumbled upon <a href=\"https://busybox.net/\">BusyBox</a>, but only after noticing Alpine, by default, has wget installed did I start to investigate where it comes from. Except the wget version was \"BusyBox Wget\".</p> <p>But what's that?</p> <pre><code>docker run --rm -it alpine sh\n/ # which wget\n/usr/bin/wget\n/ # ls -lah /usr/bin/wget\nlrwxrwxrwx    1 root     root          12 Apr 15 04:51 /usr/bin/wget -&gt; /bin/busybox\n</code></pre> <p>After running <code>ls -la /usr/bin</code>, my mind was blown: nearly 130+ executables are from a sing…</p>"
+    },
+    {
+      "link": "https://specular.fi/post/expertise-and-its-decay-in-the-age-of-llms",
+      "title": "Expertise and its decline in the age of LLMs",
+      "description": "I've been thinking a lot that this era is the best possible time to learn the more fundamental pillars of software development, to figure out how the basics really work at a deeper level, and to aim for the top ranks of IT professionals while most of the industry is busy drinking Altman's Kool-Aid. Maybe that's just my imagination, or maybe it's a fear that comes from watching people in my bubble let their skills rust by handing off their thinking to language models. Of course that doesn't apply",
+      "date": "2026-03-17",
+      "topics": [
+        "llms",
+        "software-industry",
+        "using-ai"
+      ],
+      "description_html": "<p>I've been thinking a lot that this era is the best possible time to learn the more fundamental pillars of software development, to figure out how the basics really work at a deeper level, and to aim for the top ranks of IT professionals while most of the industry is busy drinking Altman's Kool-Aid.</p> <p>Maybe that's just my imagination, or maybe it's a fear that comes from watching people in my bubble let their skills rust by handing off their thinking to language models.</p> <p>Of course that doesn't apply…</p>"
+    },
+    {
+      "link": "https://specular.fi/post/winter",
+      "title": "Winter",
+      "description": null,
+      "date": "2026-01-13",
+      "topics": []
+    }
+  ]
+}

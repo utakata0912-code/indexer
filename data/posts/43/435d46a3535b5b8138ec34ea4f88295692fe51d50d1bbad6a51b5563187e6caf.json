@@ -1,0 +1,35 @@
+{
+  "url": "https://www.justinrmiller.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.justinrmiller.com/building-an-e2e-encrypted-chat-application-with-lancedb-and-libsodium/",
+      "title": "Building an E2E Encrypted Chat Application with LanceDB and libsodium",
+      "description": "Building a chat application where the server never sees plaintext messages requires careful coordination between cryptographic primitives, real-time delivery, and persistent storage. This post examines Seal, an end-to-end encrypted chat application that pairs LanceDB for zero-infrastructure storage with libsodium for audited, high-performance cryptography. The goal is to make it as easy as possible to deploy and inexpensive to run through object storage. Introduction End-to-end encrypted messagi",
+      "date": "2026-03-28",
+      "topics": [
+        "cryptography"
+      ],
+      "description_html": "<p>Building a chat application where the server never sees plaintext messages requires careful coordination between cryptographic primitives, real-time delivery, and persistent storage. This post examines Seal, an end-to-end encrypted chat application that pairs LanceDB for zero-infrastructure storage with libsodium for audited, high-performance cryptography. The goal is to make it as easy as possible to deploy and inexpensive to run through object storage.</p> <p><img src=\"https://www.justinrmiller.com/assets/seal-screenshot.png\" alt=\"Seal Screenshot\"></p> <h2>Introduction</h2> <p>End-to-end encrypted messagi…</p>"
+    },
+    {
+      "link": "https://www.justinrmiller.com/building-a-ray-data-integration-for-apache-kafka-with-confluent-kafka/",
+      "title": "Building a Ray Data Integration for Apache Kafka with confluent-kafka",
+      "description": "Streaming data to Kafka from distributed data processing pipelines is a common pattern, but the integration details matter. This post examines a Ray Data sink for Kafka built on confluent-kafka, leveraging the high-performance librdkafka library for efficient distributed writes. The Problem Writing Ray Datasets to Kafka presents several challenges that don’t align cleanly with typical batch processing patterns: Converting DataFrames to Kafka message formats (key-value pairs) Choosing appropriate",
+      "date": "2025-12-20",
+      "topics": [
+        "kafka"
+      ],
+      "description_html": "<p>Streaming data to Kafka from distributed data processing pipelines is a common pattern, but the integration details matter. This post examines a Ray Data sink for Kafka built on confluent-kafka, leveraging the high-performance librdkafka library for efficient distributed writes.</p> <h2>The Problem</h2> <p>Writing Ray Datasets to Kafka presents several challenges that don’t align cleanly with typical batch processing patterns:</p> <ul> <li>Converting DataFrames to Kafka message formats (key-value pairs)</li> <li>Choosing appropriate…</li></ul>"
+    },
+    {
+      "link": "https://www.justinrmiller.com/building-ray-data-integrations-for-vector-databases/",
+      "title": "Building Ray Data Integrations for Vector Databases",
+      "description": "Vector databases like Turbopuffer are becoming essential for AI applications, but integrating them can be a challenge if careful considerations around batching and performance aren’t made. This post examines an integration that handles the details of distributed vector operations. The Problem Vector databases need specific data formats and batch strategies that may not align well with DataFrame operations. You end up dealing with: Converting between DataFrames and vector formats Optimizing batch",
+      "date": "2025-07-08",
+      "topics": [
+        "data-processing"
+      ],
+      "description_html": "<p>Vector databases like Turbopuffer are becoming essential for AI applications, but integrating them can be a challenge if careful considerations around batching and performance aren’t made. This post examines an integration that handles the details of distributed vector operations.</p> <h2>The Problem</h2> <p>Vector databases need specific data formats and batch strategies that may not align well with DataFrame operations. You end up dealing with:</p> <ul> <li>Converting between DataFrames and vector formats</li> <li>Optimizing batch…</li></ul>"
+    }
+  ]
+}

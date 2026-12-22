@@ -1,0 +1,15 @@
+{
+  "url": "https://b00tkitism.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://b00tkitism.github.io/2026/12/14/plinth-architecture.html",
+      "title": "plinth: one write through a replicated storage core",
+      "description": "plinth: one write through a replicated storage core Every storage engine ends up containing the same second program. The first program is the interesting one: what a key holds, which operations change it, how it lays its bytes out on disk. The second program is everything around it: an event loop, a replicated log, snapshots, a way to move data between machines when one fills up, a way for one shard to tell another shard something without losing it or saying it twice, and a long tail of “what if",
+      "date": "2026-12-14",
+      "topics": [
+        "storage-writes"
+      ],
+      "description_html": "<h1>plinth: one write through a replicated storage core</h1> <p>Every storage engine ends up containing the same second program. The first program is the interesting one: what a key holds, which operations change it, how it lays its bytes out on disk. The second program is everything around it: an event loop, a replicated log, snapshots, a way to move data between machines when one fills up, a way for one shard to tell another shard something without losing it or saying it twice, and a long tail of “what if…</p>"
+    }
+  ]
+}

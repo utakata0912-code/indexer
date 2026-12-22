@@ -1,0 +1,34 @@
+{
+  "url": "https://www.trk7.com/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.trk7.com/blog/gcp-serverless-networking-masterclass/",
+      "title": "GCP Serverless Networking Masterclass",
+      "description": "I put together a reference covering Cloud Run networking end-to-end — Direct VPC egress subnet sizing, ingress patterns (ILB vs PSC vs run.app), PSA/PGA/PSC routing differences, VPC-SC perimeter configuration, tenant isolation in Shared VPC, and service-to-service auth. Each section is backed by current Google Cloud docs. A few things that are commonly wrong in diagrams I’ve reviewed: Direct VPC egress is outbound-only; it doesn’t give Cloud Run a private inbound IP Cloud NAT is source NAT on th",
+      "date": "2026-07-27",
+      "topics": [],
+      "description_html": " <p>I put together a reference covering Cloud Run networking end-to-end — Direct VPC egress subnet sizing, ingress patterns (ILB vs PSC vs run.app), PSA/PGA/PSC routing differences, VPC-SC perimeter configuration, tenant isolation in Shared VPC, and service-to-service auth. Each section is backed by current Google Cloud docs.<br>A few things that are commonly wrong in diagrams I’ve reviewed:</p> <ul> <li>Direct VPC egress is outbound-only; it doesn’t give Cloud Run a private inbound IP</li> <li>Cloud NAT is source NAT on the…</li></ul>"
+    },
+    {
+      "link": "https://www.trk7.com/blog/thiruvaimozhi/",
+      "title": "Thiruvaimozhi",
+      "description": "I am planning to write about a few pasurams (verses) that have deeply impressed me. The Thiruvaimozhi comprises 1,102 pasurams , which are divided into 10 Pathus (Cantos) of approximately 100 pasurams each. Each Pathu is further divided into 10 Padhigams (Decads). A Padhigam typically consists of about 10 verses, followed by a phalasruti (a concluding verse outlining the blessings for the reciter). The entire work is composed in the Andhadhi style, a poetic device where the last word of a verse",
+      "date": "2026-06-25",
+      "topics": [
+        "spirituality"
+      ],
+      "description_html": " <p>I am planning to write about a few <em>pasurams</em> (verses) that have deeply impressed me. The <em>Thiruvaimozhi</em> comprises 1,102 <em>pasurams</em>, which are divided into 10 <em>Pathus</em> (Cantos) of approximately 100 <em>pasurams</em> each. Each <em>Pathu</em> is further divided into 10 <em>Padhigams</em> (Decads). A <em>Padhigam</em> typically consists of about 10 verses, followed by a <em>phalasruti</em> (a concluding verse outlining the blessings for the reciter). The entire work is composed in the <em>Andhadhi</em> style, a poetic device where the last word of a verse b…</p>"
+    },
+    {
+      "link": "https://www.trk7.com/blog/kubernetes-probes-are-not-your-dependency-strategy/",
+      "title": "Kubernetes Probes Are Not Your Dependency Strategy",
+      "description": "Designing failure semantics across ingress, Java services, clients, and serverless The most dangerous thing about Kubernetes probes is not that teams misunderstand their definitions. It is that teams forget probes are actions, not just signals. A failed readiness probe changes routing. A failed liveness probe kills a process. A failed startup probe can stall a rollout. That means probes do not merely detect failure; they shape it. Kubernetes is explicit here: startup gates the other probes, read",
+      "date": "2026-03-31",
+      "topics": [
+        "kubernetes",
+        "reliability"
+      ],
+      "description_html": " <p><strong>Designing failure semantics across ingress, Java services, clients, and serverless</strong></p> <p>The most dangerous thing about Kubernetes probes is not that teams misunderstand their definitions. It is that teams forget probes are actions, not just signals. A failed readiness probe changes routing. A failed liveness probe kills a process. A failed startup probe can stall a rollout. That means probes do not merely detect failure; they shape it.</p> <p>Kubernetes is explicit here: startup gates the other probes, read…</p>"
+    }
+  ]
+}

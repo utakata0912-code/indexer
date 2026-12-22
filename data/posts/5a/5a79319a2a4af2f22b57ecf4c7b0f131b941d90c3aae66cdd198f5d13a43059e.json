@@ -1,0 +1,37 @@
+{
+  "url": "https://zipcpu.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://zipcpu.com/blog/2026/07/18/ieee-ethics.html",
+      "title": "My Response to NLNet, Regarding the IEEE Code of Ethics",
+      "description": "Last year, I competed against several other projects for a European grant to build an open source UHS-II hardware controller for higher speed access to SD cards. After winning the award, but before the grant, I was asked to sign a statement committing myself to following the IEEE Code of Ethics. I wrote the following in response, dated 14 January, 2026, to their request. Two things happened as a result. 1) NLNet chose not to fund the project, and so this project has not moved forward. Perhaps th",
+      "date": "2026-07-18",
+      "topics": [
+        "paperwork"
+      ],
+      "description_html": "<p>Last year, I competed against several other projects for a European grant to build an open source UHS-II hardware controller for higher speed access to SD cards. After winning the award, but before the grant, I was asked to sign a statement committing myself to following the IEEE Code of Ethics. I wrote the following in response, dated 14 January, 2026, to their request.</p> <p>Two things happened as a result. 1) NLNet chose not to fund the project, and so this project has not moved forward. Perhaps th…</p>"
+    },
+    {
+      "link": "https://zipcpu.com/blog/2026/07/04/emmc-bug.html",
+      "title": "eMMC Failed. Why?",
+      "description": "I often enjoy posting a “bug-of-the week” on X . Following a recent bug post , someone asked me how I found such bugs: So I thought I might share the following story, in illustration of how a bug can be found. It started a couple weeks ago, when a friend recently pointed me to an Open Source eMMC controller posted by Lattice Semiconductor on GitHub . He asked me for my thoughts. My first response was, well, gosh, that’s nothing new. I’ve done that already. My next thought was, may God bless them",
+      "date": "2026-07-04",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<p>I often enjoy posting a “bug-of-the week” on <a href=\"https://x.com/ZipCPU\">X</a>. Following <a href=\"https://x.com/zipcpu/status/2069520057500148082\">a recent bug post</a>, someone asked me how I found such bugs:</p> <table><tbody><tr><td><img src=\"https://zipcpu.com/img/emmc-busy/blue-falcon.png\" alt=\"How do you find these bugs?  Are you running simulations or whatever with tests or did you just notice it[?]\"></td></tr></tbody></table> <p>So I thought I might share the following story, in illustration of how a bug can be found.</p> <p>It started a couple weeks ago, when a friend recently pointed me to an <a href=\"https://github.com/LatticeSemi/emmc_controller\">Open Source eMMC controller</a> posted by <a href=\"https://www.latticesemi.com\">Lattice Semiconductor</a> on <a href=\"https://github.com/LatticeSemi\">GitHub</a>. He asked me for my thoughts.</p> <p>My first response was, well, gosh, that’s nothing new. <a href=\"https://github.com/ZipCPU/sdspi/tree/dev\">I’ve done that</a> already. My next thought was, may God bless them fo…</p>"
+    },
+    {
+      "link": "https://zipcpu.com/blog/2025/12/17/devclk.html",
+      "title": "Device Clock Generation",
+      "description": "After building a CPU , utilities for handling bus interconnects , several DMAs and memory controllers, I often find my time focused on building interfaces between designs and external peripherals. This seems to be where most of the business has landed for me. Often, these peripherals require a clock output, coming from the design, and so I’d like to spend some time describing how to generate such a “device” clock. Fig 1. A Basic SOC with Peripherals There’s actually two topics that need to be di",
+      "date": "2025-12-17",
+      "topics": [
+        "clocks",
+        "hardware",
+        "time-sync"
+      ],
+      "description_html": "<p>After building a <a href=\"https://zipcpu.com/about/zipcpu.html\">CPU</a>, <a href=\"https://github.com/ZipCPU/wb2axip\">utilities for handling bus interconnects</a>, several DMAs and memory controllers, I often find my time focused on building interfaces between designs and external peripherals. This seems to be where most of the business has landed for me. Often, these peripherals require a clock output, coming from the design, and so I’d like to spend some time describing how to generate such a “device” clock.</p> Fig 1. A Basic SOC with Peripherals<table><tbody><tr><td><img src=\"https://zipcpu.com/img/devclk/soc.svg\"></td></tr></tbody></table> <p>There’s actually two topics that need to be disc…</p>"
+    }
+  ]
+}

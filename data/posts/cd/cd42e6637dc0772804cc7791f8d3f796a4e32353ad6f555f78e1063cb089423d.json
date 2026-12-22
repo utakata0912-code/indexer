@@ -1,0 +1,37 @@
+{
+  "url": "https://reinout.vanrees.org/weblog/atom.xml",
+  "posts": [
+    {
+      "link": "https://reinout.vanrees.org/weblog/2026/10/15/9-keynote-sustaining-open-source.html",
+      "title": "Pycon NL keynote: sustaining open source for the future - Georgi Ker",
+      "description": "(One of my summaries of the 2026 one-day Pycon NL conference in Utrecht, NL). This year is the first community-organized Pycon NL: hurray! Most of us use open source as users . It is free! But all those open source projects only exist because someone started it and because someone maintains it. \"Care became contagious\": she told the story about someone in Mumbay, India that started to clean up plastic waste that covered the whole beach. He and a 84 year old neighbor. Slowly other people joined i",
+      "date": "2026-10-15",
+      "topics": [
+        "open-source"
+      ],
+      "description_html": " <p>(One of <a href=\"https://reinout.vanrees.org/weblog/2026/10/15/index.html\">my summaries</a> of the 2026 one-day <a href=\"https://www.pycon-nl.org/\">Pycon NL conference</a> in Utrecht, NL).</p> <p>This year is the first community-organized Pycon NL: hurray!</p> <p>Most of us use open source as <em>users</em>. It is free! But all those open source projects only exist because someone started it and because someone maintains it.</p> <p>\"Care became contagious\": she told the story about someone in Mumbay, India that started to clean up plastic waste that covered the whole beach. He and a 84 year old neighbor. Slowly other people joined in…</p>"
+    },
+    {
+      "link": "https://reinout.vanrees.org/weblog/2026/10/15/8-asyncio-event-loop-internals.html",
+      "title": "Pycon NL: what's inside an asyncio event loop? - Taras Kozlov",
+      "description": "(One of my summaries of the 2026 one-day Pycon NL conference in Utrecht, NL). An asyncio event loop is defined by asyncio.AbstractEventLoop . That's a large API with more than 50 public methods, but only three are fundamental. At the lowest useful leve, the loop manages callbacks, i/o and timers. We need a way to put events on a queue and a way to grab events from a queue and execute them. call_soon() We need timers too, for callbacks that must be run after some time. call_later() Sleep only kno",
+      "date": "2026-10-15",
+      "topics": [
+        "asyncio",
+        "event-driven-architecture"
+      ],
+      "description_html": " <p>(One of <a href=\"https://reinout.vanrees.org/weblog/2026/10/15/index.html\">my summaries</a> of the 2026 one-day <a href=\"https://www.pycon-nl.org/\">Pycon NL conference</a> in Utrecht, NL).</p> <p>An asyncio event loop is defined by asyncio.AbstractEventLoop. That's a large API with more than 50 public methods, but only three are fundamental. At the lowest useful leve, the loop manages callbacks, i/o and timers.</p> <ul> <li>We need a way to put events on a queue and a way to grab events from a queue and execute them. call_soon()</li> <li>We need timers too, for callbacks that must be run after some time. call_later()</li> <li>Sleep only know…</li></ul>"
+    },
+    {
+      "link": "https://reinout.vanrees.org/weblog/2026/10/15/7-pipelines.html",
+      "title": "Pycon NL: building resumable Python pipelines - Yuvraj Singh Pathania",
+      "description": "(One of my summaries of the 2026 one-day Pycon NL conference in Utrecht, NL). Full title: fire, forget, regret: building resumable Python pipelines. If you run a task in an async loop, there's often no reference to the task. So it can be garbage collected! You can solve that by keeping a reference in some list. But even then, the whole process can die. What happens with your task then? Often you have to re-run the task. He himself is into LLMs, so failed tasks that you have to re-run can become",
+      "date": "2026-10-15",
+      "topics": [
+        "python",
+        "data-pipelines"
+      ],
+      "description_html": " <p>(One of <a href=\"https://reinout.vanrees.org/weblog/2026/10/15/index.html\">my summaries</a> of the 2026 one-day <a href=\"https://www.pycon-nl.org/\">Pycon NL conference</a> in Utrecht, NL).</p> <p>Full title: <em>fire, forget, regret: building resumable Python pipelines.</em></p> <p>If you run a task in an async loop, there's often no reference to the task. So it can be garbage collected! You can solve that by <em>keeping</em> a reference in some list. But even then, the whole process can die. What happens with your task then?</p> <p>Often you have to re-run the task. He himself is into LLMs, so failed tasks that you have to re-run can become…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://adventures.nodeland.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://adventures.nodeland.dev/archive/why-i-cannot-fully-migrate-to-post-quantum/",
+      "title": "Why I cannot fully migrate to post-quantum cryptography yet",
+      "description": "I'm scared. Following the recent advances in quantum cryptanalysis, I started investigating how to migrate my daily software development and open-source maintenance workflows to post-quantum cryptography. Unfortunately, despite the availability of standardized post-quantum algorithms, the software development ecosystem is not yet ready for a complete migration. As an open-source maintainer, I rely on cryptography for three fundamental purposes: SSH authentication to access repositories and infra",
+      "date": "2026-12-03",
+      "topics": [
+        "post-quantum",
+        "cryptography"
+      ],
+      "description_html": "<p>I'm scared. </p> <p>Following the recent advances in quantum cryptanalysis, I started investigating how to migrate my daily software development and open-source maintenance workflows to post-quantum cryptography.</p> <p>Unfortunately, despite the availability of standardized post-quantum algorithms, the software development ecosystem is not yet ready for a complete migration.</p> <p>As an open-source maintainer, I rely on cryptography for three fundamental purposes:</p> <ul> <li>SSH authentication to access repositories and infra…</li></ul>"
+    },
+    {
+      "link": "https://adventures.nodeland.dev/archive/how-bookingcom-cut-nodejs-costs-by-38-with-watt/",
+      "title": "How Booking.com cut Node.js costs by 38% with Watt",
+      "description": "Hi Everyone! I usually don't mention anything that my startup has published in my newsletter; however, as I've been looking forward to this one for some time, I'm making an exception, as this is such an important milestone for us ! Booking.com has very recently published a case study about the operation of Node.js on a large scale using Watt : Rebalancing Node.js at scale, along with the claim that it reduced our costs by 38% . The numbers are excellent since, when they reconfigured their main N",
+      "date": "2026-10-05",
+      "topics": [
+        "pricing",
+        "javascript"
+      ],
+      "description_html": "<p>Hi Everyone!</p> <p>I usually don't mention anything that my startup has published in my newsletter; however, as I've been looking forward to this one for some time, I'm making an exception, as this is such an important milestone for <a href=\"https://platformatic.dev?utm_source=nodeland&amp;utm_medium=email&amp;utm_campaign=how-bookingcom-cut-nodejs-costs-by-38-with-watt\">us</a>!</p> <p><a href=\"https://adventures.nodeland.dev/archive/how-bookingcom-cut-nodejs-costs-by-38-with-watt/\">Booking.com</a> has very recently published a case study about the operation of Node.js on a large scale using <a href=\"https://github.com/platformatic/platformatic?utm_source=nodeland&amp;utm_medium=email&amp;utm_campaign=how-bookingcom-cut-nodejs-costs-by-38-with-watt\">Watt</a>: <a href=\"https://medium.com/booking-com-development/node-js-at-scale-rebalanced-how-we-cut-cost-by-38-62ce247a3002?utm_source=nodeland&amp;utm_medium=email&amp;utm_campaign=how-bookingcom-cut-nodejs-costs-by-38-with-watt\"><em>Rebalancing Node.js at scale, along with the claim that it reduced our costs by 38%</em></a>.</p> <p>The numbers are excellent since, when they reconfigured their main Node…</p>"
+    },
+    {
+      "link": "https://adventures.nodeland.dev/archive/optimizing-objects-with-null-prototypes/",
+      "title": "Optimizing objects with null prototypes",
+      "description": "Hey Everyone! This week I got deep into a V8 detail that ended up costing us real, measurable throughput in Node core — and I want to walk you through it, because the fix is not what most people would reach for. It all starts with { __proto__: null } . You've probably used it a thousand times to build a clean \"map\"-like object that doesn't inherit from Object.prototype . It feels safe and idiomatic. Here's the catch: in V8, any object created with a null prototype starts in dictionary mode . Tha",
+      "date": "2026-09-27",
+      "topics": [
+        "nullability",
+        "object-oriented"
+      ],
+      "description_html": "<p>Hey Everyone!</p> <p>This week I got deep into a V8 detail that ended up costing us real, measurable throughput in Node core — and I want to walk you through it, because the fix is not what most people would reach for.</p> <p>It all starts with <code>{ __proto__: null }</code>. You've probably used it a thousand times to build a clean \"map\"-like object that doesn't inherit from <code>Object.prototype</code>. It feels safe and idiomatic. Here's the catch: in V8, any object <em>created</em> with a null prototype starts in <strong>dictionary mode</strong>.</p> <p>That m…</p>"
+    }
+  ]
+}

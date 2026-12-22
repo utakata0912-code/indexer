@@ -1,0 +1,35 @@
+{
+  "url": "https://neverready.app/rss.xml",
+  "posts": [
+    {
+      "link": "https://neverready.app/blog/2026/02-git-blame-ignore/",
+      "title": "TIL that pathnames in git configs can be optional",
+      "description": "git-blame shows what revision and author last modified each line of a file. There are cases where you may want to ignore certain revisions, e.g. when a revision only contains changes that resulted from a code formatter changing the indentation of the entire codebase. To ignore such commits, you can use: git blame --ignore-rev < re v > Or, you can ignore multiple revisions from a file: git blame --ignore-revs-file < fil e > By convention, the ignore-revs-file is called .git-blame-ignore-revs and",
+      "date": "2026-02-23",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>git-blame shows what revision and author last modified each line of a file.</p> <p>There are cases where you may want to ignore certain revisions, e.g. when a revision only contains changes that resulted from a code formatter changing the indentation of the entire codebase.</p> <p>To ignore such commits, you can use:</p> <pre><code>git blame --ignore-rev &lt;rev&gt;</code></pre> <p>Or, you can ignore multiple revisions from a file:</p> <pre><code>git blame --ignore-revs-file &lt;file&gt;</code></pre> <p>By convention, the ignore-revs-file is called <code>.git-blame-ignore-revs</code> and placed…</p>"
+    },
+    {
+      "link": "https://neverready.app/blog/2026/01-first-impressions-of-rust/",
+      "title": "First Impressions of Rust",
+      "description": "Rust has been the \"most admired\" language in StackOverflow's surveys for 10 years straight 1 . This sounds impressive. But the surveys don't tell you why . You can find plenty of opinions online, but as the curious mind I wish I were, I wanted to see for myself what makes people love Rust so much. So I started hacking on a little side project: git-forge , a CLI tool to interact with git forges using a unified interface. I wrote about it in my previous blog post . It was a nice way to dip my toes",
+      "date": "2026-02-01",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Rust has been the \"most admired\" language in StackOverflow's surveys for 10 years straight<a href=\"https://neverready.app/blog/2026/01-first-impressions-of-rust/#user-content-fn-rust-popularity\">1</a>. This sounds impressive. But the surveys don't tell you <em>why</em>. You can find plenty of opinions online, but as the curious mind I wish I were, I wanted to see for myself what makes people love Rust so much. So I started hacking on a little side project: <a href=\"https://github.com/Leleat/git-forge\">git-forge</a>, a CLI tool to interact with git forges using a unified interface. I wrote about it in my <a href=\"https://leleat.github.io/blog/2025/03-git-forge/\">previous blog post</a>. It was a nice way to dip my toes into…</p>"
+    },
+    {
+      "link": "https://neverready.app/blog/2025/03-git-forge/",
+      "title": "git-forge: Faster Issues and PRs From Your Terminal",
+      "description": "I often want to drop issue links into commit messages. Doing that normally means leaving your editor, opening a browser, navigating to the repo, finding the issue, and then copying the URL... a minor inconvenience, but one that happens often enough to be mildly annoying. I'm not the only one to feel this way. There are tools to address it. But they don't quite fit my needs: they either only work with one forge or don't offer the features I want. So I built git-forge. git-forge is a small CLI tha",
+      "date": "2025-12-09",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>I often want to drop issue links into commit messages. Doing that normally means leaving your editor, opening a browser, navigating to the repo, finding the issue, and then copying the URL... a minor inconvenience, but one that happens often enough to be mildly annoying. I'm not the only one to feel this way. There are tools to address it. But they don't quite fit my needs: they either only work with one forge or don't offer the features I want. So I built git-forge.</p> <p>git-forge is a small CLI tha…</p>"
+    }
+  ]
+}

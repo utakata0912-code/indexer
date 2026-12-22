@@ -1,0 +1,37 @@
+{
+  "url": "https://endlessqueue.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://endlessqueue.com/tils/hashing-low-entropy-values/",
+      "title": "Hashing a low entropy value doesn't protect it",
+      "description": "SHA-256 is not suitable for hashing a low entropy value. This is especially relevant for something like a 6 digit OTP which has less than 20 bits of entropy. A simple script can easily compute 1,000,000 SHA-256 hashes in a fraction of a second to find the matching hash: import hashlib import time secret_otp = \"482915\" target = hashlib.sha256(secret_otp.encode()).hexdigest() print(f\"Target hash: {target}\") start = time.perf_counter() found = None for i in range(1_000_000): candidate = f\"{i:06d}\"",
+      "date": "2026-11-04",
+      "topics": [
+        "hashing",
+        "entropy"
+      ]
+    },
+    {
+      "link": "https://endlessqueue.com/tils/domains-dont-need-reachable-tls/",
+      "title": "Domains don't need to be reachable to get a TLS certificate",
+      "description": "My understanding was that having port 80 open was necessary to get a Let's Encrypt TLS certificate. This is only true when using the HTTP-01 challenge. Let's Encrypt by default shares with the ACME client a token. To verify the domain ownership, Let's Encrypt makes a request to: http://<YOUR_DOMAIN>/.well-known/acme-challenge/<TOKEN> This option is unfeasible if the domain is not reachable from the public internet. In fact, recently I learned that your domain can point to a private IP address or",
+      "date": "2026-09-05",
+      "topics": [
+        "tls",
+        "https",
+        "dns"
+      ]
+    },
+    {
+      "link": "https://endlessqueue.com/tils/tailnet-ips-not-private/",
+      "title": "Tailnet IPs are not private addresses",
+      "description": "Turns out that nothing is stopping you from creating an A DNS record that points to a private IP address or, essentially, to any IP address. Adding a custom domain to a Tailscale machine is as simple as creating an A record that points to the IPv4 address of the machine in the tailnet. The dig command can be used to verify this: $ dig mydomain.com ... ;; QUESTION SECTION: ;mydomain.com. IN A ;; ANSWER SECTION: mydomain.com. 300 IN A 100.x.x.x Another learning is that tailnet addresses are actual",
+      "date": "2026-08-31",
+      "topics": [
+        "ip-addresses",
+        "dns",
+        "domain-names"
+      ]
+    }
+  ]
+}

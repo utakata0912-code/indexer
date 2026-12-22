@@ -1,0 +1,36 @@
+{
+  "url": "https://www.dasmirnov.net/index.xml",
+  "posts": [
+    {
+      "link": "https://www.dasmirnov.net/blog/mastodon-culture-censorship/",
+      "title": "Mastodon, culture and censorship",
+      "description": "As you may be aware I’ve been Mastodon for a while - I actually run two small instances, one will be closing shortly, hence this post. The Fediverse has much promise and still does, despite an ever-increasing tendency to larger and larger instances, made all the worse by the Mastodon app strongly encouraging you to sign up on the largest instance mastodon dot social. Back over two years ago I made a post, looking at some non-mainstream political accounts on the largest instance mastodon dot soci",
+      "date": "2025-12-31",
+      "topics": [
+        "mastodon"
+      ],
+      "description_html": "<p>As you may be aware I’ve been Mastodon for a while - I actually run two small instances, one will be closing shortly, hence this post. The Fediverse has much promise and still does, despite an ever-increasing tendency to larger and larger instances, made all the worse by the Mastodon app strongly encouraging you to sign up on the largest instance mastodon dot social.</p> <p>Back over two years ago I made a post, looking at some non-mainstream political accounts on the largest instance mastodon dot soci…</p>"
+    },
+    {
+      "link": "https://www.dasmirnov.net/blog/glances-web-ui-broken-in-debian-ubuntu-mint-etc/",
+      "title": "Glances Web UI broken on Debian, Ubuntu, Mint etc",
+      "description": "When upgrading some of my servers to Ubuntu 22.04 earlier this year I noticed the Web UI for Glances was broken, didn’t do much investigation at the time, assumed it was a dodgy update or known compatibility issue that would be sorted in time. But noticed the same issue on Linux Mint 22.1 today, almost four months later. According to epsilon77 this is because: Hello! I am maintainer of glances in Debian, for Debian policy, the packages should not include prebult files, for this reason, we had to",
+      "date": "2023-05-13",
+      "topics": [
+        "package-managers"
+      ],
+      "description_html": "<p>When upgrading some of my servers to Ubuntu 22.04 earlier this year I noticed the Web UI for Glances was broken, didn’t do much investigation at the time, assumed it was a dodgy update or known compatibility issue that would be sorted in time. But noticed the same issue on Linux Mint 22.1 today, almost four months later.</p> <p>According to <a href=\"https://github.com/nicolargo/glances/issues/2021#issuecomment-1107863566\">epsilon77</a> this is because:</p> <blockquote> <p>Hello! I am maintainer of glances in Debian, for Debian policy, the packages should not include prebult files, for this reason, we had to…</p></blockquote>"
+    },
+    {
+      "link": "https://www.dasmirnov.net/blog/installing-pixelfed-with-docker-compose/",
+      "title": "Installing Pixelfed with Docker Compose",
+      "description": "Just my quick notes on installing Pixelfed using Docker Compose, long term I’d like to write this up into a proper guide. Important things to note - Pixelfed as of the moment doesn’t have an official Docker image, normally you’d pull it from Github and build it yourself. However since version 0.11.5 I’ve started using an existing image maintained by Murazaki . Web proxy Assuming you’re running Nginx on the web host you’ll need to setup a proxy by adding something like this to your .conf file: lo",
+      "date": "2023-04-23",
+      "topics": [
+        "docker",
+        "container-images"
+      ],
+      "description_html": "<p>Just my quick notes on installing Pixelfed using Docker Compose, long term I’d like to write this up into a proper guide. Important things to note - Pixelfed as of the moment doesn’t have an official Docker image, normally you’d pull it from Github and build it yourself. However since version 0.11.5 I’ve started using an existing image maintained by <a href=\"https://hub.docker.com/r/murazaki/pixelfed\">Murazaki</a>.</p> <h3>Web proxy</h3> <ol> <li> <p>Assuming you’re running Nginx on the web host you’ll need to setup a proxy by adding something like this to your <code>.conf</code> file:</p> <pre><code> loc…</code></pre></li></ol>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://david.gardiner.net.au/feed.xml",
+  "posts": [
+    {
+      "link": "https://david.gardiner.net.au/2026/12/aspire-sql-restore-bacpac",
+      "title": "Aspire custom command - import SQL bacpac",
+      "description": "A few times now I found myself wanting to import a SQL Server bacpac file into a database when I'm using Aspire to run a local development environment. Rather than keep reinventing the wheel, I decided to create a reusable implementation as NuGet packages: flcdrg.Aspire.Hosting.SqlServer.Commands.Bacpac for SQL Server flcdrg.Aspire.Hosting.Azure.Sql.Commands.Bacpac for Azure SQL. These packages provide a WithRestoreBacpacCommand() extension method that you can use with either IResourceBuilder<Sq",
+      "date": "2026-12-15",
+      "topics": [
+        "azure"
+      ],
+      "description_html": "<p>A few times now I found myself wanting to import a <a href=\"https://learn.microsoft.com/en-us/sql/tools/sql-database-projects/concepts/data-tier-applications/overview?view=azuresqldb-current#bacpac-operations\">SQL Server bacpac</a> file into a database when I'm using Aspire to run a local development environment.</p> <p>Rather than keep reinventing the wheel, I decided to create a reusable implementation as NuGet packages:</p> <ul> <li><a href=\"https://www.nuget.org/packages/flcdrg.Aspire.Hosting.SqlServer.Commands.Bacpac\">flcdrg.Aspire.Hosting.SqlServer.Commands.Bacpac</a> for SQL Server</li> <li><a href=\"https://www.nuget.org/packages/flcdrg.Aspire.Hosting.Azure.Sql.Commands.Bacpac\">flcdrg.Aspire.Hosting.Azure.Sql.Commands.Bacpac</a> for Azure SQL.</li> </ul> <p>These packages provide a <code>WithRestoreBacpacCommand()</code> extension method that you can use with either <code>IResourceBuilder&lt;Sq…</code></p>"
+    },
+    {
+      "link": "https://david.gardiner.net.au/2026/12/varchar-max",
+      "title": "varchar vs varchar(max)",
+      "description": "Part 3 in a series on SQL Server basics. This time I'm diving deeper into variable-length text columns. When you're using a relational database like SQL Server or Azure SQL, you're almost always going to need to have columns that have text in them, and more often than not, you want columns that can store text of variable lengths. Enter varchar and nvarchar . I was under the impression that varchar was for regular ASCII characters and nvarchar for Unicode. But reviewing the docs it turns out that",
+      "date": "2026-12-08",
+      "topics": [
+        "sql",
+        "database-tables",
+        "unicode"
+      ],
+      "description_html": "<p>Part 3 in a series on SQL Server basics. This time I'm diving deeper into variable-length text columns.</p> <p>When you're using a relational database like SQL Server or Azure SQL, you're almost always going to need to have columns that have text in them, and more often than not, you want columns that can store text of variable lengths.</p> <p>Enter <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/data-types/char-and-varchar-transact-sql?view=sql-server-ver17\"><code>varchar</code></a> and <a href=\"https://learn.microsoft.com/en-us/sql/t-sql/data-types/nchar-and-nvarchar-transact-sql?view=sql-server-ver17\"><code>nvarchar</code></a>.</p> <p>I was under the impression that <code>varchar</code> was for regular ASCII characters and <code>nvarchar</code> for Unicode. But reviewing the docs it turns out that'…</p>"
+    },
+    {
+      "link": "https://david.gardiner.net.au/2026/12/hp-laserjet-err-75",
+      "title": "HP LaserJet MFP M234sdw Err 75",
+      "description": "A few years ago I bought an HP LaserJet MFP M234sdw printer for home use. To be honest I regretted it almost as soon as I unpacked it. HP's toner cartridge lock-in is not cool, as I discovered too late. Anyway, we were stuck with the thing and I figured we'd use it until it died, then I'd choose a different brand next time. Recently it started displaying \"Err 75\" on the display and was non-responsive on the control panel. Power-cycling didn't help. Some searching online revealed a few other folk",
+      "date": "2026-12-07",
+      "topics": [
+        "printers",
+        "cartridges",
+        "hardware-repair"
+      ],
+      "description_html": "<p>A few years ago I bought an <a href=\"https://support.hp.com/us-en/drivers/details/model/30836610\">HP LaserJet MFP M234sdw printer</a> for home use. To be honest I regretted it almost as soon as I unpacked it. HP's toner cartridge lock-in is not cool, as I discovered too late.</p> <p><img src=\"https://david.gardiner.net.au/_astro/LaserJet-MFP-M234sdw.OmUraMZh_BMWGo.webp\" alt=\"LaserJet MFP M234sdw printer\"></p> <p>Anyway, we were stuck with the thing and I figured we'd use it until it died, then I'd choose a different brand next time.</p> <p>Recently it started displaying \"Err 75\" on the display and was non-responsive on the control panel. Power-cycling didn't help.</p> <p>Some searching online revealed a few other folk…</p>"
+    }
+  ]
+}

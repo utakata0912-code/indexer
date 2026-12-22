@@ -1,0 +1,34 @@
+{
+  "url": "https://frostillic.us/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://frostillic.us/blog/posts/2026/11/3/using-target-files-for-maven-dependencies-in-eclipse-and-tycho",
+      "title": "Using Target Files for Maven Dependencies in Eclipse and Tycho",
+      "description": "Over the years, one of my big bugbears when dealing with building Domino-targeting projects has been wrangling the OSGi dependencies in a way that is usable in both Maven+Tycho and Eclipse. I first posted about this over a decade ago and realistically the techniques I've used haven't changed much since then. I eventually settled on the p2-maven-plugin route to make a pool of customized dependencies and talked about it in the context of the XPages JEE project , but it's otherwise not changed much",
+      "date": "2026-11-03",
+      "topics": [
+        "maven",
+        "dependency-management"
+      ],
+      "description_html": "<p>Over the years, one of my big bugbears when dealing with building Domino-targeting projects has been wrangling the OSGi dependencies in a way that is usable in both Maven+Tycho and Eclipse. I first posted about this <a href=\"https://frostillic.us/blog/posts/2015/8/30/239FC388A025984E85257EB1006F5FC8\">over a decade ago</a> and realistically the techniques I've used haven't changed much since then. I eventually settled on the <code>p2-maven-plugin</code> route to make a pool of customized dependencies and <a href=\"https://frostillic.us/blog/posts/2020/12/2/the-intricate-work-of-osgi-dependencies-on-domino\">talked about it in the context of the XPages JEE project</a>, but it's otherwise not changed much.…</p>"
+    },
+    {
+      "link": "https://frostillic.us/blog/posts/2026/7/29/configuring-a-domino-oidc-provider-with-one-touch-setup",
+      "title": "Configuring A Domino OIDC Provider With One-Touch Setup",
+      "description": "HCL released Fixpack 1 for 14.5.1 the other day, and they decided to toss in a few features . While I imagine the RAG thing had a bunch of people clamoring for it and the proxy port one is a natural small feature to add, the addition to One-Touch Setup stands out a bit. It gains a new property in the configuration JSON but has a pretty-limited scope: it lets you stash a created document's UNID and use it in another doc . I'm not sure what other use cases people have had for this, but I actually",
+      "date": "2026-07-29",
+      "topics": [],
+      "description_html": "<p>HCL released Fixpack 1 for 14.5.1 the other day, and they decided to toss in <a href=\"https://help.hcl-software.com/domino/14.5.1/admin/whats_new_in_1451FP1.html\">a few features</a>. While I imagine the RAG thing had a bunch of people clamoring for it and the proxy port one is a natural small feature to add, the addition to One-Touch Setup stands out a bit. It gains a new property in the configuration JSON but has a pretty-limited scope: it lets you <a href=\"https://help.hcl-software.com/domino/14.5.1/admin/inst_reference_previous_doc_unid_in_onetouch.html\">stash a created document's UNID and use it in another doc</a>.</p> <p>I'm not sure what other use cases people have had for this, but I actually ha…</p>"
+    },
+    {
+      "link": "https://frostillic.us/blog/posts/2026/6/21/developing-jakarta-apps-via-nsf-file-server-take-2",
+      "title": "Developing Jakarta Apps Via NSF File Server, Take 2",
+      "description": "Just about a year ago today, I posted about some tinkering I was doing with the then-new support in the NSF File Server for live modifying the files in the virtual \"WebContent\" folder of an NSF. Early Tinkering With that post, I was going the route of developing a project with Maven and then SCP'ing up the build results. That worked for an initial push, but had some big caveats. For one, it took deploying the entire app with every change. The other, bigger problem was that it wouldn't delete fil",
+      "date": "2026-06-21",
+      "topics": [
+        "maven"
+      ],
+      "description_html": "<p>Just about a year ago today, I <a href=\"https://frostillic.us/blog/posts/2025/6/25/deploying-jakarta-apps-via-nsf-file-server\">posted about</a> some tinkering I was doing with the then-new support in the <a href=\"https://openntf.org/main.nsf/project.xsp?r=project/NSF%20File%20Server\">NSF File Server</a> for live modifying the files in the virtual \"WebContent\" folder of an NSF.</p> <h3>Early Tinkering</h3> <p>With that post, I was going the route of developing a project with Maven and then SCP'ing up the build results. That worked for an initial push, but had some big caveats. For one, it took deploying the entire app with every change. The other, bigger problem was that it wouldn't delete fil…</p>"
+    }
+  ]
+}

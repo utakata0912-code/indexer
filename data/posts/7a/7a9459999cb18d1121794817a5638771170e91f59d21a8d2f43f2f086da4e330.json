@@ -1,0 +1,36 @@
+{
+  "url": "https://joshmoody.org/rss",
+  "posts": [
+    {
+      "link": "https://joshmoody.org/blog/immutability-by-default/",
+      "title": "If I Change My Opinion on Immutability, Kill Me",
+      "description": "The default way to manage software state is variables. As in \"vary.\" As in data that changes over time. Mutation should not be convenient. I wish software was based on immutable, append-only values instead. I don't even want computer science students to learn mutation until advanced courses. Why? You can't change the past. Good software models reality. Mutation erases your record of the past. Mutation only saves time and space. Most software has time and space to spare. Schools should teach what",
+      "date": "2026-11-13",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p>The default way to manage software state is variables. As in \"vary.\" As in data that changes over time.</p> <p>Mutation should not be convenient. I wish software was based on immutable, append-only values instead. I don't even want computer science students to learn mutation until advanced courses.</p> <p>Why?</p> <ol> <li>You can't change the past.</li> <li>Good software models reality.</li> <li>Mutation erases your record of the past.</li> <li>Mutation only saves time and space.</li> <li>Most software has time and space to spare.</li> <li>Schools should teach what…</li></ol>"
+    },
+    {
+      "link": "https://joshmoody.org/blog/debug-anything/",
+      "title": "You Can Debug Anything",
+      "description": "The other day I opened Stardew Valley online but got an endless loading screen: My desktop computer runs NixOS , so I get bugs like this often. I was about to play on my laptop instead, but on a whim, I sicced my boy Claude on it. Claude fixed it. Apparently Stardew Valley uses the GOG Galaxy SDK for online services (even on Steam), and glibc 2.41+ refuses to load two of its binaries ( libGalaxy64.so and libGalaxyCSharpGlue.so ) because they request an executable stack. Claude patched their head",
+      "date": "2026-09-16",
+      "topics": [
+        "debugging",
+        "software-libraries"
+      ],
+      "description_html": "<p>The other day I opened Stardew Valley online but got an endless loading screen:</p> <p><img src=\"https://joshmoody.org/stardew-valley-connecting.png\" alt=\"Stardew Valley endlessly connecting to online services\"></p> <p>My desktop computer runs <a href=\"https://nixos.org/\">NixOS</a>, so I get bugs like this often. I was about to play on my laptop instead, but on a whim, I sicced my boy Claude on it.</p> <p><img src=\"https://joshmoody.org/stardew-valley-claude-code.png\" alt=\"Claude Code session where Claude successfully identified the root cause of my Stardew Valley connection issues, patched the buggy binaries, and told me how to fix my ethernet.\"></p> <p>Claude fixed it. Apparently Stardew Valley uses the <a href=\"https://docs.gog.com/sdk/\">GOG Galaxy SDK</a> for online services (even on Steam), and <a href=\"https://lists.gnu.org/archive/html/info-gnu/2025-01/msg00014.html#:~:text=*%20dlopen%20and%20dlmopen,objects%20will%0A%20%20fail.\">glibc 2.41+ refuses to load</a> two of its binaries (<code>libGalaxy64.so</code> and <code>libGalaxyCSharpGlue.so</code>) because they request an executable stack. Claude patched their headers…</p>"
+    },
+    {
+      "link": "https://joshmoody.org/blog/selfish-ai/",
+      "title": "How to Passive-Aggressively Shame People Who Use LLMs Selfishly",
+      "description": "This post was written entirely by a flesh-and-blood human and therefore represents the pinnacle of artistic expression and human achievement. Too many slop grenades these days. LLMs are cool and all, but does every Slack message need to be a bulleted list where the first sentence of each item is bold? I recently read one too many blog posts with the phrase, \"it's not X , it's Y \" as a one-line paragraph and finally snapped. It is now my life's mission to purge selfish LLM usage from the internet",
+      "date": "2026-06-23",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>This post was written entirely by a flesh-and-blood human and therefore represents the pinnacle of artistic expression and human achievement.</p> <p>Too many <a href=\"https://noslopgrenade.com/\">slop grenades</a> these days. LLMs are cool and all, but does every Slack message need to be a bulleted list where the first sentence of each item is bold?</p> <p>I recently read one too many blog posts with the phrase, \"it's not <em>X</em>, it's <em>Y</em>\" as a one-line paragraph and finally snapped. It is now my life's mission to purge selfish LLM usage from the internet.</p> <h2>…</h2>"
+    }
+  ]
+}

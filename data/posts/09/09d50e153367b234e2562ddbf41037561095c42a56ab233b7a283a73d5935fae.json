@@ -1,0 +1,35 @@
+{
+  "url": "https://xroot.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://xroot.dev/blog/solana-shred-recovery-simd-0504",
+      "title": "Solana Shred Recovery: When Valid Shreds Form an Invalid Erasure Batch",
+      "description": "Originally published on xroot.dev . A Solana block reaches validators as shreds, in batches of 32 data shreds and 32 coding shreds tied together by one Merkle root that the leader signs. Every shred in a batch can carry a valid signature and a valid Merkle proof while the batch itself is wrong, because nothing in the signature says the coding shreds are the parity of the data. SIMD-0504 says the rules for a batch apply to rebuilt shreds as much as to received ones, and between 24 October and 5 N",
+      "date": "2026-11-06",
+      "topics": [
+        "fault-tolerance"
+      ],
+      "description_html": "<p><em>Originally published on <a href=\"https://xroot.dev/blog/solana-shred-recovery-simd-0504\">xroot.dev</a>.</em></p> <p>A Solana block reaches validators as shreds, in batches of 32 data shreds and 32 coding shreds tied together by one Merkle root that the leader signs. Every shred in a batch can carry a valid signature and a valid Merkle proof while the batch itself is wrong, because nothing in the signature says the coding shreds are the parity of the data.</p><p><a href=\"https://github.com/solana-foundation/solana-improvement-documents/blob/33c75cffdeb38468989313c6381c179a541808f1/proposals/0504-stricter-shred-validation.md?utm_source=xroot.dev&amp;utm_medium=referral\">SIMD-0504</a> says the rules for a batch apply to rebuilt shreds as much as to received ones, and between 24 October and 5 Nov…</p>"
+    },
+    {
+      "link": "https://xroot.dev/blog/solana-websocket-subscriptions-miss-updates",
+      "title": "Solana WebSockets That Stay Connected but Miss Updates",
+      "description": "Originally published on xroot.dev . Your indexer subscribes to a program’s logs at finalized , because it only wants data that can never roll back. The socket stays open. No error arrives, no disconnect, no lag warning. And some transactions that are finalized on chain never reach it. We measured how often on 5 November 2026, against the public mainnet RPC endpoint, which reported Agave solana-core 4.4.0 . Over half an hour, a finalized logsSubscribe stream never looked at about 3% of slots and",
+      "date": "2026-11-05",
+      "topics": [
+        "webhooks-websockets"
+      ],
+      "description_html": "<p><em>Originally published on <a href=\"https://xroot.dev/blog/solana-websocket-subscriptions-miss-updates\">xroot.dev</a>.</em></p> <p>Your indexer subscribes to a program’s logs at <code>finalized</code>, because it only wants data that can never roll back. The socket stays open. No error arrives, no disconnect, no lag warning. And some transactions that are finalized on chain never reach it.</p><p>We measured how often on 5 November 2026, against the public mainnet RPC endpoint, which reported Agave <code>solana-core 4.4.0</code>. Over half an hour, a finalized <code>logsSubscribe</code> stream never looked at about <strong>3% of slots</strong> and miss…</p>"
+    },
+    {
+      "link": "https://xroot.dev/blog/solana-sol-alloc-free-syscall-simd-0706",
+      "title": "Which Solana Programs Still Depend on the Legacy Allocation Syscall?",
+      "description": "Originally published on xroot.dev . sol_alloc_free_ is how the first Solana programs got heap memory: they asked the runtime for it. New deployments that use it have been rejected on mainnet since August 2023, yet it still runs every day, mostly inside one program, Memo v1. And a newer program format can deploy it again. SIMD-0706 , proposed on 26 October, closes that gap and puts a price on every remaining call; Agave #16661 implements it. Both were open on 4 November. We scanned program binari",
+      "date": "2026-11-04",
+      "topics": [
+        "memory-management"
+      ],
+      "description_html": "<p><em>Originally published on <a href=\"https://xroot.dev/blog/solana-sol-alloc-free-syscall-simd-0706\">xroot.dev</a>.</em></p> <p><code>sol_alloc_free_</code> is how the first Solana programs got heap memory: they asked the runtime for it. New deployments that use it have been rejected on mainnet since August 2023, yet it still runs every day, mostly inside one program, Memo v1. And a newer program format can deploy it again.</p><p><a href=\"https://github.com/solana-foundation/solana-improvement-documents/pull/706?utm_source=xroot.dev&amp;utm_medium=referral\">SIMD-0706</a>, proposed on 26 October, closes that gap and puts a price on every remaining call; <a href=\"https://github.com/anza-xyz/agave/pull/16661?utm_source=xroot.dev&amp;utm_medium=referral\">Agave #16661</a> implements it. Both were open on 4 November. We scanned program binaries…</p>"
+    }
+  ]
+}

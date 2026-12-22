@@ -1,0 +1,38 @@
+{
+  "url": "https://asmat.ca/feed.xml",
+  "posts": [
+    {
+      "link": "https://asmat.ca/blog/til-real-certificates-for-a-lan-server/",
+      "title": "Real Certificates for a LAN Server",
+      "description": "It turns out that a server that only answers on the LAN can still get a certificate for browsers to trust. The trick is the DNS-01 challenge: Let's Encrypt never connects to the server, it only checks a TXT record, so the name can point at 192.168.1.20 and the certificate still issues. This is how the NAS does it with Caddy, and what went wrong on the way. Point the names at the LAN Two A records in the public zone of the domain, both aimed at the private address: yourdomain.ca A 192.168.1.20 *.",
+      "date": "2026-10-11",
+      "topics": [
+        "tls",
+        "https",
+        "dns"
+      ],
+      "description_html": "<p>It turns out that a server that only answers on the LAN can still get a certificate for browsers to trust. The trick is the DNS-01 challenge: Let's Encrypt never connects to the server, it only checks a TXT record, so the name can point at <code>192.168.1.20</code> and the certificate still issues. This is how the <a href=\"https://asmat.ca/blog/i-went-bananas/\">NAS</a> does it with Caddy, and what went wrong on the way.</p> <h2>Point the names at the LAN</h2> <p>Two A records in the public zone of the domain, both aimed at the private address:</p> <pre><code>yourdomain.ca     A  192.168.1.20\n*.…</code></pre>"
+    },
+    {
+      "link": "https://asmat.ca/blog/if/",
+      "title": "if",
+      "description": "Philip II of Macedon, having taken the submission of most of southern Greece, asked Sparta whether he should come as friend or foe; they answered \"Neither.\" He then threatened: \"If I invade Laconia, I will uproot you from your land.\" The Spartans replied with a single word: If. — The Spartans This masterful display of succinctness is perhaps why I have an aversion to if statements in code. Of course, they are necessary, but overusing them smells of poor software design to me. When I say I hate i",
+      "date": "2026-09-27",
+      "topics": [
+        "conditionals"
+      ],
+      "description_html": "<p>Philip II of Macedon, having taken the submission of most of southern Greece, asked Sparta whether he should come as friend or foe; they answered \"Neither.\" He then threatened: \"If I invade Laconia, I will uproot you from your land.\" The Spartans replied with a single word:</p> <blockquote> If. — The Spartans </blockquote> <p>This masterful display of succinctness is perhaps why I have an aversion to <code>if</code> statements in code. Of course, they are necessary, but overusing them smells of poor software design to me. When I say <em>I hate <code>i…</code></em></p>"
+    },
+    {
+      "link": "https://asmat.ca/blog/i-went-bananas/",
+      "title": "I Went BanaNAS",
+      "description": "Google nagged me into this, along with every other enshittified cloud provider dealer. For about a year, my phone warned me that the account was nearly full, so I migrated the picture backups to a Nextcloud instance and freed the space, at which point the nagging switched to reminding me that backups were turned off. Gmail does the same and provides helpful \"Upgrade\" buttons here and there. I do not want to rent space for my own pictures for the rest of my life, and I certainly do not want Googl",
+      "date": "2026-09-20",
+      "topics": [
+        "cloud",
+        "photo-storage"
+      ],
+      "description_html": "<p>Google nagged me into this, along with every other enshittified cloud provider dealer. For about a year, my phone warned me that the account was nearly full, so I migrated the picture backups to a Nextcloud instance and freed the space, at which point the nagging switched to reminding me that backups were turned off. Gmail does the same and provides <em>helpful</em> \"Upgrade\" buttons here and there. I do not want to rent space for my own pictures for the rest of my life, and I certainly do not want Googl…</p>"
+    }
+  ]
+}

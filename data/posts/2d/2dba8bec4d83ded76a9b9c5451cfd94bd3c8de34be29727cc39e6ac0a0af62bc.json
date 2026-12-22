@@ -1,0 +1,36 @@
+{
+  "url": "https://riomc.cloud/resources/feeds/tech-blog.xml",
+  "posts": [
+    {
+      "link": "https://riomc.cloud/blogs/tech/posts/82.html",
+      "title": "How to manually configure a Microslop 365 email account with Exchange on Mozilla Thunderbird",
+      "description": "1. In the new email account wizard, type your name and email address and click Manual Configuration . 2. In the \"Protocol\" drop-down list, select EWS ; in \"Exchange endpoint URL\", type https://outlook.office365.com/ews/exchange.asmx ; then, adjust other settings as you want and click Continue . 3. Proceed until the end of the wizard, configuring it as you want.",
+      "date": "2026-08-05",
+      "topics": [
+        "email",
+        "outlook"
+      ],
+      "description_html": "<p><b>1.</b> In the new email account wizard, type your name and email address and click <b>Manual Configuration</b>.</p> <img alt=\"Thunderbird new email account wizard\" src=\"https://riomc.cloud/multimedia/images/tech-blog/posts/82/1.webp\"> <p><b>2.</b> In the \"Protocol\" drop-down list, select <b>EWS</b>; in \"Exchange endpoint URL\", type <code>https://outlook.office365.com/ews/exchange.asmx</code>; then, adjust other settings as you want and click <b>Continue</b>.</p> <img alt=\"Thunderbird new email account wizard incoming server settings\" src=\"https://riomc.cloud/multimedia/images/tech-blog/posts/82/2.webp\"> <p><b>3.</b> Proceed until the end of the wizard, configuring it as you want.</p>"
+    },
+    {
+      "link": "https://riomc.cloud/blogs/tech/posts/81.html",
+      "title": "How to check what user and user group a Docker container uses on Linux",
+      "description": "Run the following command, replacing the image repository name and tag accordingly: docker run --rm mumblevoip/mumble-server:latest id",
+      "date": "2026-08-05",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<p>Run the following command, replacing the image repository name and tag accordingly:</p> <pre><code>docker run --rm mumblevoip/mumble-server:latest id</code></pre>"
+    },
+    {
+      "link": "https://riomc.cloud/blogs/tech/posts/80.html",
+      "title": "How to remove all Modern Apps from Windows 8.1, freeing up disk space",
+      "description": "Run the following command in PowerShell as Administrator and restart the computer when it's done: Get-AppxProvisionedPackage -Online | Select-Object -ExpandProperty PackageName | ForEach-Object { Remove-AppxProvisionedPackage -Online -PackageName $_ -ErrorAction SilentlyContinue }",
+      "date": "2026-08-05",
+      "topics": [
+        "system-cleanup"
+      ],
+      "description_html": "<p>Run the following command in PowerShell as Administrator and restart the computer when it's done:</p> <pre><code>Get-AppxProvisionedPackage -Online | Select-Object -ExpandProperty PackageName | ForEach-Object { Remove-AppxProvisionedPackage -Online -PackageName $_ -ErrorAction SilentlyContinue }</code></pre>"
+    }
+  ]
+}

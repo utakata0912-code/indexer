@@ -1,0 +1,37 @@
+{
+  "url": "https://kapteko.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://kapteko.com/ai-resolved-all-null-pointer-dereferences/",
+      "title": "AI resolved ALL NULL POINTER DEREFERENCES IN C",
+      "description": "I’m a JavaScript developer. Look how strict and expressive it is: $ node > null = \"safe as Rust!\" Uncaught SyntaxError: Invalid left-hand side in assignment > undefined = \"I ❤️ JS\" 'I ❤️ JS' Assigning to undefined is just common sense. I’ve recently started to learn C, and it’s unusable - all the best practices I’ve learned don’t work, but, thanks to AI, we can fix it: int main ( void ) { int * ptr = NULL ; * ptr = 42 ; printf ( \"works %d \\n \" , * ptr ); } Running that will segfault because of a",
+      "date": "2026-11-22",
+      "topics": [
+        "pointers"
+      ],
+      "description_html": "<p>I’m a JavaScript developer. Look how strict and expressive it is:</p> <pre><code>$ node \n&gt; null = \"safe as Rust!\"\nUncaught SyntaxError: Invalid left-hand side in assignment\n&gt; undefined = \"I ❤️ JS\"\n'I ❤️ JS'</code></pre> <p>Assigning to <code>undefined</code> is just common sense. I’ve recently started to learn C, and it’s unusable - all the best practices I’ve learned don’t work, but, thanks to AI, we can fix it:</p> <pre><code>int main(void)\n{\n    int *ptr = NULL; \n    *ptr = 42;\n    printf(\"works %d\\n\", *ptr);\n}</code></pre> <p>Running that will segfault because of a null pointer…</p>"
+    },
+    {
+      "link": "https://kapteko.com/15-million-webservers/",
+      "title": "15 million web servers on one VM - smoltcp, DPDK, AF_XDP",
+      "description": "Put a web server online and everyone starts trying to hack it. Why? A basic rule of economics. Short supply, big demand - there aren’t enough web servers for everyone. Let’s run a web server for every human on the planet, all 8 billion of them. I couldn’t get funding, so we’re bootstrapping. The goal is to run 15 million web servers on one VM with 10GB of RAM and 1 CPU core. If we succeed, I’ll find some RAM from old microwaves around the house and we’ll scale it up so everyone can have their ow",
+      "date": "2026-11-18",
+      "topics": [
+        "servers",
+        "scalability"
+      ],
+      "description_html": "<p>Put a web server online and everyone starts trying to hack it. Why? A basic rule of economics. Short supply, big demand - there aren’t enough web servers for everyone. Let’s run a web server for every human on the planet, all 8 billion of them. I couldn’t get funding, so we’re bootstrapping. The goal is to run 15 million web servers on one VM with 10GB of RAM and 1 CPU core. If we succeed, I’ll find some RAM from old microwaves around the house and we’ll scale it up so everyone can have their ow…</p>"
+    },
+    {
+      "link": "https://kapteko.com/userland-linux-scheduler-in-rust/",
+      "title": "Userland Linux scheduler in Rust - faster than time",
+      "description": "Imagine you have a program that does pure CPU calculations with no IO: int main () { time_t start = time ( NULL ); do_heavy_cpu_calculations (); printf ( \"Completed in %.0f seconds \\n \" , difftime ( time ( NULL ), start )); } You run thousands of those at the same time; all the cores are 100% busy. Pure CPU crunching, 100% of resources utilised, and yet the question - can we run it faster? Can we create a new userland scheduler in Rust which runs tasks more efficiently? In fact, let’s make a new",
+      "date": "2026-11-03",
+      "topics": [
+        "cpus",
+        "rust"
+      ],
+      "description_html": "<p>Imagine you have a program that does pure CPU calculations with no IO:</p> <pre><code>int main() {\n    time_t start = time(NULL);\n    do_heavy_cpu_calculations();\n    printf(\"Completed in %.0f seconds\\n\", difftime(time(NULL), start));\n}</code></pre> <p>You run thousands of those at the same time; all the cores are 100% busy. Pure CPU crunching, 100% of resources utilised, and yet the question - can we run it faster? Can we create a new userland scheduler in Rust which runs tasks more efficiently? In fact, let’s make a new scheduler so ef…</p>"
+    }
+  ]
+}

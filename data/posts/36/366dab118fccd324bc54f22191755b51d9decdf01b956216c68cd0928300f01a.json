@@ -1,0 +1,37 @@
+{
+  "url": "https://notes.slipperysnail.com/feed/",
+  "posts": [
+    {
+      "link": "https://notes.slipperysnail.com/my-inbox-zero-method/",
+      "title": "My inbox zero method",
+      "description": "I've noticed that it takes my colleagues ages to find a specific email, because they leave absolutely everything in the inbox, treating it as a giant unsorted archive and to-do list. My method is to leave nothing in the inbox (for longer than it takes for me to pop it in another folder). I have 3 main folders: To do: emails that require me to do something. FYI: emails that don't require me to do something but I might wish to refer to later. (Anything from the 'to do' folder gets moved here once",
+      "date": "2026-07-19",
+      "topics": [
+        "email",
+        "folders"
+      ],
+      "description_html": "<p>I've noticed that it takes my colleagues ages to find a specific email, because they leave absolutely everything in the inbox, treating it as a giant unsorted archive <em>and</em> to-do list.</p> <p>My method is to leave <em>nothing</em> in the inbox (for longer than it takes for me to pop it in another folder).</p> <p>I have 3 main folders:</p> <ul> <li><strong>To do:</strong> emails that require me to do something.</li> <li><strong>FYI:</strong> emails that don't require me to do something but I might wish to refer to later. (Anything from the 'to do' folder gets moved here once…</li></ul>"
+    },
+    {
+      "link": "https://notes.slipperysnail.com/editing-filenames-using-bash/",
+      "title": "Editing filenames using bash",
+      "description": "These command will affect all the files in whichever folder you're currently in (inside bash). Remove string from all filenames I decided to add this to my online notepad because I use it a lot. When ripping CDs or buying mp3s, the tracks often come out with the artist name and album title in every single filename, which I don't want. Instead of editing them all one-by-one, I looked into how to use bash to do it for me. for file in *; do mv \"${file}\" \"${file/STRING_TO_REMOVE /}\"; done Change all",
+      "date": "2026-07-05",
+      "topics": [
+        "file-paths"
+      ],
+      "description_html": "<p>These command will affect all the files in whichever folder you're currently in (inside bash).</p> <h1>Remove string from all filenames</h1><p>I decided to add this to my online notepad because I use it a lot. When ripping CDs or buying mp3s, the tracks often come out with the artist name and album title in every single filename, which I don't want. Instead of editing them all one-by-one, I looked into how to use bash to do it for me.</p> <pre>for file in *; do mv \"${file}\" \"${file/STRING_TO_REMOVE /}\"; done\n</pre> <h1>Change all…</h1>"
+    },
+    {
+      "link": "https://notes.slipperysnail.com/create-a-powershell-cheatsheet/",
+      "title": "Create a Powershell cheatsheet",
+      "description": "Aliases In Powershell, you can set an alias (custom command) for a session by typing it directly: function thanksbeef { echo \"You're welcome, beefsack.\" } Set-Alias -Name thankyou -Value thanksbeef This is a simple function: type thankyou and the shell responds with You're welcome, beefsack. This behaviour will stop as soon as you exit or restart Powershell. Create a file with permanent aliases You can create a text file and keep all your Powershell aliases in there, and they'll be available in",
+      "date": "2026-06-20",
+      "topics": [
+        "powershell",
+        "command-line"
+      ],
+      "description_html": "<h1>Aliases</h1><p>In Powershell, you can set an alias (custom command) for a session by typing it directly:</p> <pre>function thanksbeef { echo \"You're welcome, beefsack.\" }\nSet-Alias -Name thankyou -Value thanksbeef\n</pre> <p>This is a simple function: type <code>thankyou</code> and the shell responds with <code>You're welcome, beefsack.</code> This behaviour will stop as soon as you exit or restart Powershell.</p> <h1>Create a file with permanent aliases</h1><p>You can create a text file and keep all your Powershell aliases in there, and they'll be available in ev…</p>"
+    }
+  ]
+}

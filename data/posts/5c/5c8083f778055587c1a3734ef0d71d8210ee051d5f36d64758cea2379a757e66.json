@@ -1,0 +1,28 @@
+{
+  "url": "https://www.piergiuseppedabbraccio.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.piergiuseppedabbraccio.com/en/articles/what-broke-when-i-turned-the-gil-off/",
+      "title": "What broke when I turned the GIL off",
+      "description": "For years, Python code with threads has leaned on a rule nobody wrote down, that only one thread runs at a time. A check and the write that follows it are two steps, but another thread almost never got in between. Free-threaded Python takes that away. tinyjobs is a job queue I maintain. I made its worker run several event loops in threads on Python 3.14t. The whole suite, 1,706 tests, was green before the audit began. This post is about what was broken anyway. An audit found four races, I added",
+      "date": "2026-12-01",
+      "topics": [
+        "python",
+        "multi-threading"
+      ],
+      "description_html": "<p>For years, Python code with threads has leaned on a rule nobody wrote down, that only one thread runs at a time. A check and the write that follows it are two steps, but another thread almost never got in between. Free-threaded Python takes that away.</p> <p><a href=\"https://github.com/Piergiuseppe/tinyjobs\">tinyjobs</a> is a job queue I maintain. I made its worker run several event loops in threads on Python 3.14t. The whole suite, 1,706 tests, was green before the audit began. This post is about what was broken anyway. An audit found four races, I added…</p>"
+    },
+    {
+      "link": "https://www.piergiuseppedabbraccio.com/en/articles/how-a-job-queue-fits-in-one-sqlite-file/",
+      "title": "How a job queue fits in one SQLite file",
+      "description": "Most Python projects I have worked on needed background jobs long before they needed a message broker. A welcome email, a PDF to render, a nightly report. Each time the answer was the same: add Redis, add Celery, add a worker service, then monitor all three. A few months ago I got tired of it and started tinyjobs , a job queue where the queue is a SQLite file. This post is about how that works: what stops two workers from running the same job, what happens when a worker dies in the middle of one",
+      "date": "2026-11-18",
+      "topics": [
+        "sqlite",
+        "queues",
+        "job-queues"
+      ],
+      "description_html": "<p>Most Python projects I have worked on needed background jobs long before they needed a message broker. A welcome email, a PDF to render, a nightly report. Each time the answer was the same: add Redis, add Celery, add a worker service, then monitor all three.</p> <p>A few months ago I got tired of it and started <a href=\"https://github.com/Piergiuseppe/tinyjobs\">tinyjobs</a>, a job queue where the queue is a SQLite file. This post is about how that works: what stops two workers from running the same job, what happens when a worker dies in the middle of one,…</p>"
+    }
+  ]
+}

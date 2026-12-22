@@ -1,0 +1,38 @@
+{
+  "url": "https://publicobject.com/rss/",
+  "posts": [
+    {
+      "link": "https://publicobject.com/2026/10/20/mitigating-bad-roots-in-okhttp/",
+      "title": "Mitigating CVE-2026-111943 in OkHttp",
+      "description": "I just learned that some private keys leaked for a widely-trusted certificate authority . This is bad: it makes it possible for attackers to impersonate HTTPS services. If you’re shipping a mobile app or service that uses OkHttp, you’re exposed to this problem until the host platform’s trusted roots list is patched. For Android and Java environments, that might take a very long time. As an immediate workaround I’ve posted a gist for ForbiddenCertificatesHostnameVerifier , which blocks the proble",
+      "date": "2026-10-20",
+      "topics": [
+        "cve",
+        "https",
+        "tls"
+      ]
+    },
+    {
+      "link": "https://publicobject.com/2026/09/14/applebees-inc/",
+      "title": "Applebee’s",
+      "description": "You are a restaurant owner-operator. You’ve been running your restaurant, Sam’s Pub, for almost ten years now, and you’re so proud of what you’ve built. You’ve hired a great staff, and you pay them fairly. You’ve developed a menu with items that use local fresh ingredients, that can be prepared quickly, and that customers enjoy. But hell, running a restaurant is exhausting. You got into this business ’cause you love food, but you spend all of your time on people problems and money problems. The",
+      "date": "2026-09-14",
+      "topics": [
+        "restaurants",
+        "food-services",
+        "chickens"
+      ]
+    },
+    {
+      "link": "https://publicobject.com/2026/07/13/test-set/",
+      "title": "Test & Set",
+      "description": "Working with threads always feels hazardous to me. Non-determinism limits how much we can exercise with simple tests. Stress tests can shake out some bugs, but they’re slow and potentially flaky. I don’t like flaky tests . So I have a few concurrency patterns that I trust, and I use ’em a lot. AtomicReference is one of them. It’s got a lot of concurrency power and a easy-enough API. I can make sense of programs that use AtomicReference . The drawback of AtomicReference is that I usually need a w",
+      "date": "2026-07-13",
+      "topics": [
+        "concurrency",
+        "testing",
+        "multi-threading"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://grant.pizza/index.xml",
+  "posts": [
+    {
+      "link": "https://grantseltzer.github.io/blog/bpf-next-summarizer/",
+      "title": "bpf-next llm summaries",
+      "description": "I try to follow the bpf-next mailing list closely, but I always miss things. LWN is incredible, I’m a long time subscriber, but there’s still gaps I’d like to fill. So I built a small automated system to summarize the mailing list for me and publish the results here on my site . It works in two stages. First, a GitHub Actions workflow runs every morning at 5am ET. It queries the Patchwork REST API for recent bpf-next patches and commits the raw patch data to a staging directory in this blog’s re",
+      "date": "2026-04-01",
+      "topics": [
+        "github-actions"
+      ],
+      "description_html": "<p>I try to follow the <a href=\"https://lore.kernel.org/bpf/\">bpf-next mailing list</a> closely, but I always miss things. LWN is incredible, I’m a long time subscriber, but there’s still gaps I’d like to fill. So I built a small automated system to summarize the mailing list for me and publish the results <a href=\"https://grantseltzer.github.io/bpf-next/\">here on my site</a>.</p> <p>It works in two stages. First, a GitHub Actions workflow runs every morning at 5am ET. It queries the <a href=\"https://patchwork.kernel.org/api/\">Patchwork REST API</a> for recent bpf-next patches and commits the raw patch data to a staging directory in this blog’s <a href=\"https://github.com/grantseltzer/blog\">rep…</a></p>"
+    },
+    {
+      "link": "https://grantseltzer.github.io/blog/bpf-iter/",
+      "title": "Replacing procfs with bpf",
+      "description": "You can find all the code displayed in this post in my repo here . The proc file system provides to users information about the processes on a running linux system via a file system interface. The directory structure is organized such that every process has its own directory. The files in the directory are useful for finding out permissions, state, open files, and more. I wrote a small post about it in 2019.",
+      "date": "2025-06-21",
+      "topics": [
+        "filesystems",
+        "folders",
+        "files"
+      ],
+      "description_html": "<p><em>You can find all the code displayed in this post in my repo <a href=\"https://github.com/grantseltzer/bpf-iter-test\">here</a>.</em></p> <p>The <a href=\"https://man7.org/linux/man-pages/man5/proc.5.html\">proc file system</a> provides to users information about the processes on a running linux system via a file system interface. The directory structure is organized such that every process has its own directory. The files in the directory are useful for finding out permissions, state, open files, and more. I wrote a <a href=\"https://www.grant.pizza/blog/procfs/\">small post</a> about it in 2019.</p>"
+    },
+    {
+      "link": "https://grantseltzer.github.io/blog/global-noinline/",
+      "title": "Global No-Inline BPF Functions",
+      "description": "The bpf verifier is tasked with ensuring that bpf programs that are loaded will predictably halt and run safely. It follows all branches of bpf instructions, counting each instruction as another permutation of the program’s state. As it counts, there’s a limit of 1 million instructions. If you’ve been writing bpf programs for a long time or have been looking at outdated examples then you’re probably familiar with using the static modifier and __always_inline macro.",
+      "date": "2025-05-11",
+      "topics": [
+        "functions"
+      ],
+      "description_html": "<p>The <a href=\"https://docs.ebpf.io/linux/concepts/verifier/\">bpf verifier</a> is tasked with ensuring that bpf programs that are loaded will predictably halt and run safely. It follows all branches of bpf instructions, counting each instruction as another permutation of the program’s state. As it counts, there’s a limit of 1 million instructions.</p> <p>If you’ve been writing bpf programs for a long time or have been looking at outdated examples then you’re probably familiar with using the <code>static</code> modifier and <code>__always_inline</code> macro.</p>"
+    }
+  ]
+}

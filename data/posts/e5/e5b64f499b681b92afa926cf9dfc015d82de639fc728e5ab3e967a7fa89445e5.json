@@ -1,0 +1,37 @@
+{
+  "url": "https://oxal.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://oxal.org/blog/testing-my-sn7100-4tb-ssd/",
+      "title": "Testing my WD SN7100 4TB SSD",
+      "description": "With the price of SSDs nowadays, I damn well had to check if Amazon delivered a legit SSD or not. I looked into a few ways to check this and I came across this: A fake drive can get away with misreporting it’s capacity because its firmware lies about how much flash is actually inside. Say there’s only 64GB of real flash but the controller reports 4TB to the OS. When you write past 64GB, the controller just maps the next block back onto the start of the flash and overwrites what was already there",
+      "date": "2026-11-24",
+      "topics": [
+        "ssds"
+      ],
+      "description_html": "<p>With the price of SSDs nowadays, I damn well had to check if Amazon delivered a legit SSD or not.</p> <p>I looked into a few ways to check this and I came across this: A fake drive can get away with misreporting it’s capacity because its firmware lies about how much flash is actually inside.</p> <p>Say there’s only 64GB of real flash but the controller reports 4TB to the OS. When you write past 64GB, the controller just maps the next block back onto the start of the flash and overwrites what was already there…</p>"
+    },
+    {
+      "link": "https://oxal.org/til/deepseek-v4-1-flash-1017-is-the-goat/",
+      "title": "TIL: DeepSeek v4.1-flash 1017 is the goat",
+      "description": "DeepSeek v4.1-flash 1017 vs v4-pro on the sakura310 eval: flash scored 30/30 against pro’s 26/30 and was 6x cheaper. It’s also crazy fast, I average around 150tok/s via the Deepseek API.",
+      "date": "2026-11-24",
+      "topics": [
+        "open-source-ai"
+      ],
+      "description_html": "DeepSeek v4.1-flash 1017 vs v4-pro on the sakura310 eval: flash scored 30/30 against pro’s 26/30 and was 6x cheaper. It’s also crazy fast, I average around 150tok/s via the Deepseek API."
+    },
+    {
+      "link": "https://oxal.org/blog/discord-screen-share-broken-kde-wayland/",
+      "title": "Discord Screen Share Broken on KDE Wayland? Here's the fix",
+      "description": "So I’m in a call, someone asks me to share my screen, I click the button and… nothing. No error, no dialog, no nothing. Just Discord pretending I never clicked anything. Cool cool cool. I’m on KDE Plasma + Wayland. And oh, Arch btw (CachyOS specifically). Running the native discord package from pacman. Everything was working perfectly fine like two days ago. What changed? No idea. Something crashed silently. “It just works” said no linux user ever. 🙃 How screen sharing even works on Wayland Okay",
+      "date": "2026-03-18",
+      "topics": [
+        "discord",
+        "kde",
+        "wayland"
+      ],
+      "description_html": "<p>So I’m in a call, someone asks me to share my screen, I click the button and… nothing. No error, no dialog, no nothing. Just Discord pretending I never clicked anything. Cool cool cool.</p> <p>I’m on KDE Plasma + Wayland. And oh, Arch btw (CachyOS specifically). Running the native <code>discord</code> package from pacman. Everything was working perfectly fine like two days ago. What changed? No idea. Something crashed silently. “It just works” said no linux user ever. 🙃</p> <h2>How screen sharing even works on Wayland</h2> <p>Okay…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://within-parens.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://within-parens.blogspot.com/2026/12/cffi-is-not-rusty-at-all.html",
+      "title": "CFFI is not rusty at all!",
+      "description": "That is, it just links in Rust libraries without breaking a sweat. I just followed a couple of tutorials about how to create a Rust library with functions callable from C . The FFI page in the manual is more than sufficient. The Rust Code To get a workable (shared) library, you need the following Rust code, along side the Cargo.toml file. File hello_string.rs it the following: // -*- Mode: Rust -*- // hello_string.rs #[unsafe(no_mangle)] pub extern \"system\" fn get_string() -> *const u8 { b\"Hello",
+      "date": "2026-12-01",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>That is, it just links in <a href=\"https://rust-lang.org/\"><code>Rust</code></a> libraries without breaking a sweat.</p> <p>I just followed a couple of tutorials about how to create a <a href=\"https://rust-lang.org/\"><code>Rust</code></a> library with functions callable from <b>C</b>. The <a href=\"https://doc.rust-lang.org/nomicon/ffi.html\">FFI page</a> in the manual is more than sufficient.</p> <h2>The <b>Rust</b> Code</h2> <p>To get a workable (shared) library, you need the following <code>Rust</code> code, along side the <code>Cargo.toml</code> file.</p> <p>File <code>hello_string.rs</code> it the following:</p> <pre>// -*- Mode: Rust -*-\n\n// hello_string.rs\n\n#[unsafe(no_mangle)]\npub extern \"system\" fn get_string() -&gt; *const u8 {\n    b\"Hello…</pre>"
+    },
+    {
+      "link": "https://within-parens.blogspot.com/2026/10/exercising-on-threadmi-multitasking.html",
+      "title": "Exercising on a Threadmiλ, multitasking",
+      "description": "As I get older, I need to exercise. I decided to use a Threadmiλ . Of course, this is another rabbit's hole I fell into many years ago and I am getting out of it right now. The reason I fell into this specific rabbit's hole is the lack of portable timeout facilities in the testing frameworks out there, including my favorite one, FiveAM . More on this later. My solution, NIH-syndrome-inspired of course, was to write a portability layer for timeout facilities. Which begged the question: why not Bo",
+      "date": "2026-10-25",
+      "topics": [
+        "multi-threading"
+      ],
+      "description_html": "<p>As I get older, I need to exercise. I decided to use a <a href=\"https://threadmil.common-lisp.dev\"><strong>Threadmiλ</strong></a>.</p> <p>Of course, this is another rabbit's hole I fell into many years ago and I am getting out of it right now. The reason I fell into this specific rabbit's hole is the lack of portable <em>timeout</em> facilities in the testing frameworks out there, including my favorite one, <strong>FiveAM</strong>. More on this later.</p> <p>My solution, NIH-syndrome-inspired of course, was to write a <em>portability</em> layer for <em>timeout</em> facilities.</p> <p>Which begged the question: why not <strong>Bord…</strong></p>"
+    },
+    {
+      "link": "https://within-parens.blogspot.com/2026/05/getting-he-finally.html",
+      "title": "Getting HEΛP, Finally!",
+      "description": "As I wrote in my last blog entry , I went back hacking on HEΛP . HEΛP is the Common Lisp code documentation tool I started writing many years ago. Apart from a little necessary Javascript and CSS , HEΛP is a full Common Lisp program, geared towards producing static documentation sites for CL code. I finally got around to modernize it and it is now ready for testing. Evolution from (X)HTML to HTML5 The original HEΛP release was producing only (X)HTML output, moreover based on FRAMESET s. Alas, wh",
+      "date": "2026-05-24",
+      "topics": [
+        "lisp",
+        "html"
+      ],
+      "description_html": "<p>As I wrote in my <a href=\"https://within-parens.blogspot.com/2026/04/an-update-on-mk-defsystem.html\">last blog entry</a>, I went back hacking on <a href=\"https://helambdap.sourceforge.net/\"><b>HEΛP</b></a>. </p> <p><a href=\"https://helambdap.sourceforge.net/\"><b>HEΛP</b></a> is the <b>Common Lisp</b> <i>code documentation tool</i> I started writing many years ago.</p> <p>Apart from a little necessary <b>Javascript</b> and <b>CSS</b>, <b>HEΛP</b> is a full <b>Common Lisp</b> program, geared towards producing static documentation sites for <b>CL</b> code. I finally got around to <i>modernize</i> it and it is now ready for testing.</p> <h3>Evolution from (X)HTML to HTML5</h3> <p>The original <b>HEΛP</b> release was producing only <b>(X)HTML</b> output, moreover based on <code>FRAMESET</code>s.</p> <p>Alas, when t…</p>"
+    }
+  ]
+}

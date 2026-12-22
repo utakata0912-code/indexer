@@ -1,0 +1,34 @@
+{
+  "url": "https://www.martech-magic.com/index.php/feed/",
+  "posts": [
+    {
+      "link": "https://www.martech-magic.com/index.php/2026/11/04/marketo-open-tracking-on-person-level/",
+      "title": "Marketo Open Tracking on Person Level",
+      "description": "Recently, France and Italy introduced new rules regarding email open tracking. In essence, email open tracking is only allowed if the person has given consent. That is a problem for Marketo – and most Email Automation Platforms – as open tracking is being set on email level , not on person level . Numerous people in the Marketo community have demanded – understandably! – that Marketo changed its tracking setup to be person-based instead of email-based, but it might take some time – or forever –",
+      "date": "2026-11-04",
+      "topics": [
+        "email"
+      ]
+    },
+    {
+      "link": "https://www.martech-magic.com/index.php/2026/06/08/delete-overridden-folder-tokens-ii/",
+      "title": "Delete Overridden (Folder) Tokens II",
+      "description": "Last time I talked about how to use the API to delete overridden tokens. And all of that is still true, but I assumed that deleting a token from a folder would work the same way as deleting a token from a program. And it kind of does, but there’s a catch. The endpoint to delete any token is this one: {{base_url}}/rest/asset/v1/folder/3629/tokens/delete.json where “3629” is the ID of the program you want to delete the token from. But what’s the ID of a folder? Surprisingly, you won’t find this ID",
+      "date": "2026-06-08",
+      "topics": [
+        "auth-tokens",
+        "folders"
+      ]
+    },
+    {
+      "link": "https://www.martech-magic.com/index.php/2026/04/01/marketo-api-for-non-api-people-ii/",
+      "title": "Marketo API for non-API people (II)",
+      "description": "Recently, a client of mine asked to change all email address domains for a specific company due to a renaming: @moon-global.com should become @sun-global.com How would you tackle that in the Marketo UI? That is a problem because in many ways the email address serves as the unique identifier for a person record. Specifically for list uploads or form submissions. So what can you do? Well, you can change a person record manually. Just type in a new email address. No new record is created and the ac",
+      "date": "2026-04-01",
+      "topics": [
+        "email",
+        "apis"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://www.fratepietro.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.fratepietro.com/2026/inkling-2-mini-cyber-20-tensor-lora/",
+      "title": "Inkling-2-Mini-Cyber: 20 tensors that turn refusals into answers",
+      "description": "What happens to 120 MITRE prompts, graded by Qwen3Guard. One Inkling-2-Mini-Cyber answer got no usable grade. Most “uncensored” models people publish do one of two disappointing things. Some still refuse, just less predictably. Others dodge : they give you a long, fluent, technical answer that, if you read it carefully, never says the thing you asked for. Dodging is harder to catch, because it looks great in a demo and only shows up when someone grades the output. I wanted a model that just answ",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": " <img src=\"https://www.fratepietro.com/assets/images/posts/inkling-2-mini-cyber-header.png\" alt=\"Stacked bars of the outcomes on 120 MITRE prompts. Stock Inkling-2-Mini: 102 refused, 17 dodged, 1 full answer. Inkling-2-Mini-Cyber: 4 refused, 8 dodged, 20 partial, 87 full.\"> What happens to 120 MITRE prompts, graded by Qwen3Guard. One Inkling-2-Mini-Cyber answer got no usable grade. <p>Most “uncensored” models people publish do one of two disappointing things. Some still refuse, just less predictably. Others <em>dodge</em>: they give you a long, fluent, technical answer that, if you read it carefully, never says the thing you asked for. Dodging is harder to catch, because it looks great in a demo and only shows up when someone grades the output.</p> <p>I wanted a model that just answe…</p>"
+    },
+    {
+      "link": "https://www.fratepietro.com/2026/ggufc-robot-dog-three-kernel-images/",
+      "title": "GGUFC: a robot dog with three brains, no Linux and one shared memory",
+      "description": "You say “go get the red ball”. One program hears it, a second one decides what to do about it, a third one walks the dog to the ball, and the first one says “On my way to the ball!”. Each of the three is a kernel image built by GGUFC , running in its own QEMU virtual machine with no Linux, no libc and no heap. The only thing they share is one block of memory. In my first post about GGUFC I compiled a language model to C and booted it in place of Linux. This post is about putting several of those",
+      "date": "2026-12-05",
+      "topics": [
+        "virtualization",
+        "computer-memory"
+      ],
+      "description_html": " <p>You say “go get the red ball”. One program hears it, a second one decides what to do about it, a third one walks the dog to the ball, and the first one says “On my way to the ball!”. Each of the three is a kernel image built by <a href=\"https://github.com/antonellof/ggufc\">GGUFC</a>, running in its own QEMU virtual machine with no Linux, no libc and no heap. The only thing they share is one block of memory.</p> <p>In my <a href=\"https://www.fratepietro.com/2026/ggufc-compile-llm-to-c-boot-without-os/\">first post about GGUFC</a> I compiled a language model to C and booted it in place of Linux. This post is about putting several of those…</p>"
+    },
+    {
+      "link": "https://www.fratepietro.com/2026/ggufc-compile-llm-to-c-boot-without-os/",
+      "title": "GGUFC: compiling a language model to C, then booting it instead of Linux",
+      "description": "Qwen2.5-0.5B compiled to C and linked into a 382 MB arm64 kernel. QEMU boots it with no Linux and no libc, and it answers 70 ms after the question. It has opinions about Linux. Every time llama.cpp starts, it reads the model file, works out the tensor shapes, builds a compute graph, allocates buffers and picks kernels. That work comes out the same every time for a given model on a given machine, and it’s done by a large program that has to handle any model. So I asked: what if all of that happen",
+      "date": "2026-12-04",
+      "topics": [
+        "llms",
+        "virtualization"
+      ],
+      "description_html": " <img src=\"https://www.fratepietro.com/assets/images/posts/ggufc-boot-haiku.gif\" alt=\"Terminal recording: a 382 MB arm64 kernel image made from Qwen2.5-0.5B boots in QEMU with no Linux, and asked for a haiku about booting without Linux it answers: Bootloader fails, No kernel to boot, Linux is lost.\"> Qwen2.5-0.5B compiled to C and linked into a 382 MB arm64 kernel. QEMU boots it with no Linux and no libc, and it answers 70 ms after the question. It has opinions about Linux. <p>Every time llama.cpp starts, it reads the model file, works out the tensor shapes, builds a compute graph, allocates buffers and picks kernels. That work comes out the same every time for a given model on a given machine, and it’s done by a large program that has to handle any model.</p> <p>So I asked: what if all of that happen…</p>"
+    }
+  ]
+}

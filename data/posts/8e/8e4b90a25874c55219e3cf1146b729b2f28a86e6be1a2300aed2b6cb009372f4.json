@@ -1,0 +1,38 @@
+{
+  "url": "https://stuartsprojects.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://stuartsprojects.github.io/2026/11/04/Displays-for-LR2021-Testing-with-XIAO.html",
+      "title": "Displays for LR2021 Testing with XIAO",
+      "description": "In a previous post on using Seeed XIAO boards for testing the Semtech LR2021 device, I mentioned that it would be useful to have a display that is visible for the outdoor radio tests; https://stuartsprojects.github.io/2026/10/23/LoRa-versus-FLRC.html The XIAO boards support I2C and driving one of the small 128x64 OLED displays is easy enough. These simple displays are popular and often used as the attached display on boards from Heltec or Lilygo. Unfortunately these simple OLEDs are next to invi",
+      "date": "2026-11-04",
+      "topics": [
+        "displays"
+      ],
+      "description_html": "<p>In a previous post on using Seeed XIAO boards for testing the Semtech LR2021 device, I mentioned that it would be useful to have a display that is visible for the outdoor radio tests;</p> <p><a href=\"https://stuartsprojects.github.io/2026/10/23/LoRa-versus-FLRC.html\">https://stuartsprojects.github.io/2026/10/23/LoRa-versus-FLRC.html</a></p> <p>The XIAO boards support I2C and driving one of the small 128x64 OLED displays is easy enough. These simple displays are popular and often used as the attached display on boards from Heltec or Lilygo.</p> <p>Unfortunately these simple OLEDs are next to invi…</p>"
+    },
+    {
+      "link": "https://stuartsprojects.github.io/2026/10/28/FLRC-2600-Distance-Test-and-Data-Logging.html",
+      "title": "LR2021 FLRC 2600 Distance Test and Data Logging",
+      "description": "The fastest FLRC that the LR2021 can produce is with a BandwidthBitrate setting of 2600, which has an on-air data rate equivalent to 1,950Kbps. It would be helpful for comparison purposes to have an indication of how far the line of sight range would be for that mode. So I carried out a distance ping test with the transmitter set to -9dBm transmit power and with a 10dB attenuator in line with the antenna, this means the actual radiated power was -19dBm. I used the same small stubby antennas used",
+      "date": "2026-10-28",
+      "topics": [
+        "radio",
+        "software-defined-radio",
+        "antennas"
+      ],
+      "description_html": "<p>The fastest FLRC that the LR2021 can produce is with a BandwidthBitrate setting of 2600, which has an on-air data rate equivalent to 1,950Kbps. It would be helpful for comparison purposes to have an indication of how far the line of sight range would be for that mode.</p> <p>So I carried out a distance ping test with the transmitter set to -9dBm transmit power and with a 10dB attenuator in line with the antenna, this means the actual radiated power was -19dBm.</p> <p>I used the same small stubby antennas used…</p>"
+    },
+    {
+      "link": "https://stuartsprojects.github.io/2026/10/23/LoRa-versus-FLRC.html",
+      "title": "LoRa versus FLRC",
+      "description": "LoRa is generally considered as long range communication and the long distances achieved require that the on air data rates are slow with large packets having a long air time. LoRa comms in the 868Mhz UHF band at spreading factor 12 (SF12) and bandwidth 125Khz have achieved over 800km when there is good clear line of sight between transmitter and receiver. But the on-air data rate is only about 300bps or 37 bytes per second. That is fine for low amounts of data such as sensor readings but not ev",
+      "date": "2026-10-23",
+      "topics": [
+        "radio",
+        "internet-speed"
+      ],
+      "description_html": "<p>LoRa is generally considered as long range communication and the long distances achieved require that the on air data rates are slow with large packets having a long air time.</p> <p>LoRa comms in the 868Mhz UHF band at spreading factor 12 (SF12) and bandwidth 125Khz have achieved over 800km when there is good clear line of sight between transmitter and receiver. But the on-air data rate is only about 300bps or 37 bytes per second. That is fine for low amounts of data such as sensor readings but not ev…</p>"
+    }
+  ]
+}

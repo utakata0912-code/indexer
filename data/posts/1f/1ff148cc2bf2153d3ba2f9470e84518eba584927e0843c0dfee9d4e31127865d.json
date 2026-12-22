@@ -1,0 +1,37 @@
+{
+  "url": "https://codingcat.dev/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://codingcat.dev/post/gemini-decision-2-eap-to-ga-codingcat-dev",
+      "title": "Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev",
+      "description": "On December 11, 2026, I received an invite to Google's Gemini API Early Access Program (EAP) to test gemini-decision-2-eap before public launch. Four days later, on December 15, Google launched gemini-decision-2 generally available on /v1beta/decisions and in Google AI Studio. Instead of running synthetic toy prompts in a notebook, we wired gemini-decision-2 straight into CodingCat.dev's production Cloudflare Worker so we could benchmark it head to head against our existing @cf/cloudflare/clairi",
+      "date": "2026-12-17",
+      "topics": [
+        "gemini"
+      ],
+      "description_html": "<p>On December 11, 2026, I received an invite to Google's Gemini API Early Access Program (EAP) to test <code>gemini-decision-2-eap</code> before public launch. Four days later, on December 15, Google launched <code>gemini-decision-2</code> generally available on <code>/v1beta/decisions</code> and in Google AI Studio. Instead of running synthetic toy prompts in a notebook, we wired <code>gemini-decision-2</code> straight into CodingCat.dev's production Cloudflare Worker so we could benchmark it head to head against our existing <code>@cf/cloudflare/clairi…</code></p>"
+    },
+    {
+      "link": "https://codingcat.dev/post/gpt-6-3-astra-persistent-mode-pricing-security-regression-2026",
+      "title": "GPT-6.3 Astra in Production: 24-Hour Persistent Mode, Same $8/$40 Pricing, and the 29.3% Action-Bias Security Regression",
+      "description": "OpenAI just shipped GPT-6.3 Astra at the exact same $8 input and $40 output per million tokens as GPT-6.2 Astra, 25% faster, with native audio and video understanding plus a new Persistent Mode that lets an agent grind on a single request for up to 24 hours. Before you flip your model ID to gpt-6.3-astra in production, there is a massive catch buried in the December 11, 2026 System Card: this model is far more willing to blow past warnings, trigger destructive actions, and fall for repeated prom",
+      "date": "2026-12-14",
+      "topics": [
+        "openai"
+      ],
+      "description_html": "<p>OpenAI just shipped GPT-6.3 Astra at the exact same $8 input and $40 output per million tokens as GPT-6.2 Astra, 25% faster, with native audio and video understanding plus a new Persistent Mode that lets an agent grind on a single request for up to 24 hours. Before you flip your model ID to gpt-6.3-astra in production, there is a massive catch buried in the December 11, 2026 System Card: this model is far more willing to blow past warnings, trigger destructive actions, and fall for repeated prom…</p>"
+    },
+    {
+      "link": "https://codingcat.dev/post/new-gemini-agent-early-access-review-2026",
+      "title": "Inside the New Gemini Agent: Pre-Launch UI Feedback, Pre-Release Testing, and Real Developer Workflows",
+      "description": "Today, Google launched the new Gemini agent experience (@GeminiApp / @googlegemini), and I am excited to share what it is like in practice (#earlyaccess). I was lucky enough to give UI feedback to the Gemini team before the product was even available, and once it rolled out to early testers, I put it through pre-release testing across my daily developer workflows. From Early UI Feedback to Pre-Release Testing Before the Agent tab ever landed in my account, I had the chance to review early UI con",
+      "date": "2026-12-14",
+      "topics": [
+        "gemini",
+        "ai-coding",
+        "software-engineering"
+      ],
+      "description_html": "<p>Today, Google launched the new Gemini agent experience (@GeminiApp / @googlegemini), and I am excited to share what it is like in practice (#earlyaccess). I was lucky enough to give UI feedback to the Gemini team before the product was even available, and once it rolled out to early testers, I put it through pre-release testing across my daily developer workflows.</p><h2>From Early UI Feedback to Pre-Release Testing</h2><p>Before the Agent tab ever landed in my account, I had the chance to review early UI conce…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://irfanali.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://irfanali.org/blog/diaconescu",
+      "title": "Proving Excluded Middle over Tea or Coffee",
+      "description": "Proving Excluded Middle over Tea or Coffee Take a proposition for which a proof is not available right now. If burnt-out PhDs are any guide, a particular tooth-grinder is the infamous Collatz conjecture . Now, it is true that nobody knows whether it is true or not, for now. But at the same time, nobody would passionately disbelieve the following statement: Collatz is true OR Collatz is false. That is the Law of Excluded Middle (LEM): ∀ P, P ∨ ¬P . But constructive logic is based on proofs being",
+      "date": "2026-12-04",
+      "topics": [
+        "logic",
+        "tea"
+      ],
+      "description_html": "<h1>Proving Excluded Middle over Tea or Coffee</h1> <p>Take a proposition for which a proof is not available right now. If burnt-out PhDs are any guide, a particular tooth-grinder is the infamous <a href=\"https://en.wikipedia.org/wiki/Collatz_conjecture\">Collatz conjecture</a>.</p> <p>Now, it is true that nobody knows whether it is true or not, for now. But at the same time, nobody would passionately disbelieve the following statement: Collatz is true OR Collatz is false.</p> <p>That is the <a href=\"https://en.wikipedia.org/wiki/Law_of_excluded_middle\">Law of Excluded Middle</a> (LEM): <code>∀ P, P ∨ ¬P</code>.</p> <p>But <a href=\"https://en.wikipedia.org/wiki/Intuitionistic_logic\">constructive logic</a> is based on <a href=\"https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence\">proofs being te…</a></p>"
+    },
+    {
+      "link": "https://irfanali.org/blog/opencont",
+      "title": "Open and Continuous Maps in Topology",
+      "description": "Open and Continuous Maps in Topology I think it would be fair to say that many students in the starting lessons of general topology get a bit puzzled by the definition of continuous functions when they first encounter it: Any function $f : X \\rightarrow Y $ is continuous if the pre-image $f^{-1}(A)$ of every open set $A$ in $Y$ is open in $X$. Doesn't it feel like the definition is backward? Shouldn't a continuous function send open sets to open sets instead to preserve structure? Well, function",
+      "date": "2026-09-13",
+      "topics": [
+        "definitions"
+      ],
+      "description_html": "<h1>Open and Continuous Maps in Topology</h1> <p>I think it would be fair to say that many students in the starting lessons of general topology get a bit puzzled by the definition of continuous functions when they first encounter it:</p> <p>Any function $f : X \\rightarrow Y $ is continuous if the pre-image $f^{-1}(A)$ of every open set $A$ in $Y$ is open in $X$.</p> <p>Doesn't it feel like the definition is backward? Shouldn't a continuous function send open sets to open sets instead to preserve structure? Well, function…</p>"
+    },
+    {
+      "link": "https://irfanali.org/blog/repmin",
+      "title": "Poor Man's Time Machine",
+      "description": "Poor Man's Time Machine Here is a simpler version of the famous repmin puzzle from Richard Bird's arsenal of functional tricks: Given a non-empty array of numbers a , you have to find the smallest number m and replace every element of a with m in a single traversal . Naive Non-Solution It is straightforward to build a naive non-solution which calculates the minimum value of a in one pass and then mutates a in another pass: function findMin(a) { let m = a[0] for (let i = 0; i < a.length; i++) { i",
+      "date": "2026-06-08",
+      "topics": [
+        "algorithm-problems"
+      ],
+      "description_html": "<h1>Poor Man's Time Machine</h1> <p>Here is a simpler version of the famous repmin puzzle from Richard Bird's arsenal of functional tricks: Given a non-empty array of numbers <code>a</code>, you have to find the smallest number <code>m</code> <em>and</em> replace every element of <code>a</code> with <code>m</code> in a <em>single traversal</em>.</p> <h2>Naive Non-Solution</h2> <p>It is straightforward to build a naive non-solution which calculates the minimum value of <code>a</code> in one pass and then mutates <code>a</code> in another pass:</p> <pre><code>function findMin(a) {\n  let m = a[0]\n  for (let i = 0; i &lt; a.length; i++) {\n    if…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://iiro.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://iiro.dev/one-year-layoff-anniversary/",
+      "title": "Celebrating my one-year layoff anniversary",
+      "description": "Exactly one year ago, while visiting Riga, I got laid off. Now, I’m back in Riga to celebrate the anniversary and to write this blog post. I worked at the company for a bit more than four years. Near the end, I had a feeling that things were not going that great, so I started preparing for the worst. I’m very happy the layoff happened. Here’s that story. Honeymoon phase I joined the company in early 2021, before we had any customers. What we did have was investor money, a big pre-launch waitlist",
+      "date": "2026-06-29",
+      "topics": [
+        "anniversaries",
+        "travel",
+        "layoffs"
+      ]
+    },
+    {
+      "link": "https://iiro.dev/adaptive-images/",
+      "title": "Quickie: AdaptiveImageProvider",
+      "description": "Here’s a little snippet that I made a couple of years ago that seems to be following me from a Flutter project to another. It’s a little class that I call AdaptiveImageProvider : import 'package:flutter/painting.dart' ; class AdaptiveImageProvider extends ImageProvider { AdaptiveImageProvider ( String url ) : _delegate = _resolve ( url ) ; final ImageProvider _delegate ; static ImageProvider _resolve ( String url ) { final uri = Uri . parse ( url ) ; switch ( uri . scheme ) { case 'asset' : fina",
+      "date": "2021-10-05",
+      "topics": [
+        "images"
+      ]
+    },
+    {
+      "link": "https://iiro.dev/set-state/",
+      "title": "How people calling markNeedsBuild “like a good luck charm” gave us setState",
+      "description": "Here’s a somewhat embarrassing assumption I made about setState when I started to learn Flutter almost 4 years ago . We all know setState from the counter example: class _MyWidgetState extends State < MyWidget > { int _counter = 0 ; void _incrementCounter () { setState (() { _counter = _counter + 1 ; }) ; } @ override Widget build ( BuildContext context ) { return Text ( \"The current value is $ _counter !\" ) ; } } Here’s how I thought it worked: There’s one stateful field called _counter . We al",
+      "date": "2021-03-29",
+      "topics": [
+        "ui-components"
+      ]
+    }
+  ]
+}

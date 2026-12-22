@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.centminmod.com/feed/",
+  "posts": [
+    {
+      "link": "https://blog.centminmod.com/2026/12/04/2963/how-to-enable-cloudflare-post-quantum-x25519mlkem768-key-exchange-centmin-mod-nginx/",
+      "title": "How To Enable Cloudflare Post-Quantum (X25519MLKEM768) Key Exchange in Centmin Mod Nginx",
+      "description": "Back in October 2023, I wrote a guide on enabling Cloudflare Post-Quantum X25519Kyber768Draft00 key exchange in Centmin Mod Nginx . At the time, getting post-quantum key exchange (PQ KEX) working between Cloudflare and a Centmin Mod Nginx origin meant switching Nginx from the default OpenSSL 1.1.1 to BoringSSL (or, from the 2024 update, Amazon AWS-LC) and adding ssl_ecdh_curve directives by hand. You could also call Cloudflare’s origin_post_quantum_encryption API to skip the gradual roll-out. Mo",
+      "date": "2026-12-04",
+      "topics": [
+        "cloudflare",
+        "nginx"
+      ],
+      "description_html": "<p>Back in October 2023, I wrote <a href=\"https://blog.centminmod.com/2023/10/03/2860/how-to-enable-cloudflare-post-quantum-x25519kyber768-key-exchange-support-in-centmin-mod-nginx/\">a guide on enabling Cloudflare Post-Quantum <code>X25519Kyber768Draft00</code> key exchange in Centmin Mod Nginx</a>. At the time, getting post-quantum key exchange (PQ KEX) working between Cloudflare and a Centmin Mod Nginx origin meant switching Nginx from the default OpenSSL 1.1.1 to BoringSSL (or, from the 2024 update, Amazon AWS-LC) and adding <code>ssl_ecdh_curve</code> directives by hand. You could also call Cloudflare’s <code>origin_post_quantum_encryption</code> API to skip the gradual roll-out.</p> <p>Mos…</p>"
+    },
+    {
+      "link": "https://blog.centminmod.com/2025/09/04/2921/configserver-csf-firewall-shutdown-on-august-31-2025/",
+      "title": "Configserver CSF Firewall Shutdown on August 31, 2025",
+      "description": "On August 31, 2025, the Linux server administration community witnessed the end of an era as ConfigServer Security & Firewall (CSF) officially shut down after 20+ years of service. For hundreds of thousands of servers worldwide, CSF wasn’t just another utility – it was the cornerstone of their security infrastructure. The shutdown left many scrambling for alternatives, but with Centmin Mod, decisive action was made to ensure our users experience zero disruption. Table of Contents The CSF Firewal",
+      "date": "2025-09-04",
+      "topics": [],
+      "description_html": "<p>On August 31, 2025, the Linux server administration community witnessed the end of an era as <a href=\"https://configserver.com/\">ConfigServer Security &amp; Firewall (CSF) officially shut down</a> after 20+ years of service. For hundreds of thousands of servers worldwide, CSF wasn’t just another utility – it was the cornerstone of their security infrastructure. The shutdown left many scrambling for alternatives, but with Centmin Mod, decisive action was made to ensure our users experience zero disruption.</p> <h2>Table of Contents</h2> <ol> <li><a href=\"https://blog.centminmod.com/2025/09/04/2921/configserver-csf-firewall-shutdown-on-august-31-2025/#shutdown-announcement\">The CSF Firewal…</a></li></ol>"
+    },
+    {
+      "link": "https://blog.centminmod.com/2023/10/03/2860/how-to-enable-cloudflare-post-quantum-x25519kyber768-key-exchange-support-in-centmin-mod-nginx/",
+      "title": "How To Enable Cloudflare Post-Quantum X25519Kyber768 Key Exchange Support in Centmin Mod Nginx",
+      "description": "Cloudflare turned 13 this year. For Cloudflare Birthday week, they announced support for Post-Quantum key exchange connections (KEX) to Cloudflare origin servers using X25519Kyber768Draft00. For this to work, origin servers need to support Post-Quantum key exchanges. This post outlines how Centmin Mod LEMP stack’s Nginx server can be configured to support Post-Quantum KEX. Centmin Mod LEMP stack supports various Nginx crypto libraries – OpenSSL 1.1.1 (default), OpenSSL 3.0/3.1/3.2/3.3, and Borin",
+      "date": "2023-10-02",
+      "topics": [
+        "cloudflare",
+        "nginx"
+      ],
+      "description_html": "<p>Cloudflare turned 13 this year. For Cloudflare Birthday week, they announced support for <a href=\"https://blog.cloudflare.com/post-quantum-to-origins/\">Post-Quantum key exchange connections (KEX) to Cloudflare origin servers</a> using X25519Kyber768Draft00. For this to work, origin servers need to support Post-Quantum key exchanges. This post outlines how Centmin Mod LEMP stack’s Nginx server can be configured to support Post-Quantum KEX.</p> <p>Centmin Mod LEMP stack supports various Nginx crypto libraries – OpenSSL 1.1.1 (default), OpenSSL 3.0/3.1/3.2/3.3, and Borin…</p>"
+    }
+  ]
+}

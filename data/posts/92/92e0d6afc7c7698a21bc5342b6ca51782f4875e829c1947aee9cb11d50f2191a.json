@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.anarcher.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.anarcher.dev/post/2026/07-12-prometheus-with-thanosruler/",
+      "title": "Prometheus with Thanos ruler",
+      "description": "TL;DR As a Kubernetes cluster grows, a single Prometheus cannot handle all scrape targets, so Prometheus is sharded into multiple instances. Once Prometheus is sharded, each shard only has a partial view of the metrics, so recording/alerting rules that need a global view no longer evaluate correctly on individual shards. Thanos Ruler evaluates PrometheusRules against Thanos Query, which provides a global view across all shards, and the results can be remote-written to long-term storage. Sharding",
+      "date": "2026-07-12",
+      "topics": [
+        "prometheus",
+        "compute-clusters"
+      ],
+      "description_html": "<blockquote> <p><strong>TL;DR</strong></p> <ol> <li>As a Kubernetes cluster grows, a single Prometheus cannot handle all scrape targets, so Prometheus is sharded into multiple instances.</li> <li>Once Prometheus is sharded, each shard only has a partial view of the metrics, so recording/alerting rules that need a global view no longer evaluate correctly on individual shards.</li> <li>Thanos Ruler evaluates PrometheusRules against Thanos Query, which provides a global view across all shards, and the results can be remote-written to long-term storage.</li> </ol></blockquote> <h2>Sharding…</h2>"
+    },
+    {
+      "link": "https://blog.anarcher.dev/post/2025/08-15-prom-endpoints/",
+      "title": "When Kubernetes Nodes Exceed 1000",
+      "description": "TL;DR When Kubernetes nodes exceed 1000, node exporters deployed as DaemonSets on each node also increase. When Prometheus Operator performs Service discovery with Service monitor, it references the service’s endpoints by default. Kubernetes Endpoints objects have a default limit of 1000 IPs. Only 1000 Prometheus scrape targets are maintained. Prometheus should use endpointslices instead of Kubernetes endpoints for Service discovery. As Kubernetes clusters grow and the number of nodes exceeds 10",
+      "date": "2025-08-15",
+      "topics": [
+        "kubernetes",
+        "prometheus"
+      ],
+      "description_html": "<blockquote> <p><strong>TL;DR</strong></p> <ol> <li>When Kubernetes nodes exceed 1000, node exporters deployed as DaemonSets on each node also increase.</li> <li>When Prometheus Operator performs Service discovery with Service monitor, it references the service’s endpoints by default.</li> <li>Kubernetes Endpoints objects have a default limit of 1000 IPs.</li> <li>Only 1000 Prometheus scrape targets are maintained.</li> <li>Prometheus should use endpointslices instead of Kubernetes endpoints for Service discovery.</li> </ol></blockquote> <p>As Kubernetes clusters grow and the number of nodes exceeds 10…</p>"
+    },
+    {
+      "link": "https://blog.anarcher.dev/post/2025/05-25-kamut/",
+      "title": "A toy tool for generating Kubernetes manifests in Rust",
+      "description": "My personal criticism of Helm is the part where it generates Kubernetes resources by composing YAML with text templates. Actually, the template/values pattern of Helm charts is also used in kube-prometheus’s jsonnet, and there’s a need to abstract and manage complex configurations. I particularly think that Kubernetes resources are not suitable for text templating like HTML. These manifest files represent various APIs supported by Kubernetes and are essentially structured data. And I thought tha",
+      "date": "2025-05-25",
+      "topics": [
+        "kubernetes",
+        "rust"
+      ],
+      "description_html": "<p>My personal criticism of Helm is the part where it generates Kubernetes resources by composing YAML with text templates. Actually, the template/values pattern of Helm charts is also used in kube-prometheus’s jsonnet, and there’s a need to abstract and manage complex configurations.</p> <p>I particularly think that Kubernetes resources are not suitable for text templating like HTML. These manifest files represent various APIs supported by Kubernetes and are essentially structured data. And I thought tha…</p>"
+    }
+  ]
+}

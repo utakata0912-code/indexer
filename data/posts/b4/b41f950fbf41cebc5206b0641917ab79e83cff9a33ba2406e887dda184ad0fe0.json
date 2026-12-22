@@ -1,0 +1,35 @@
+{
+  "url": "https://mastel.org/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://mastel.org/blog/welcome-to-the-new-site/",
+      "title": "Welcome to the new site",
+      "description": "Welcome to the rebuilt mastel.org. If you're reading this, the new static setup is working. Why the change The old site ran on a full CMS. That was useful when I was rolling my own comments, forms, and galleries — but over time I moved each of those into a dedicated, self-hosted app. What was left was essentially a blog and a photo gallery being served by a lot of machinery I no longer needed. So I collapsed it down to what it actually is: Markdown files and a template , built into static HTML.",
+      "date": "2026-07-28",
+      "topics": [
+        "website-redesign"
+      ]
+    },
+    {
+      "link": "https://mastel.org/blog/aggregating-using-unpivot/",
+      "title": "Aggregating Using Unpivot",
+      "description": "The most common solution I see to this particular problem is a series of case statements. This can be a huge pain to write and even worse to maintain. Recently, I've learned that Oracle's unpivot functionality can be a better solution. The Problem Recently, I was asked to report on course performance based on student demographics. I have a table that includes many indicators (values are mostly Y or N ) and looks something like this. demographics person_uid oregon_resident_ind us_minority_ind fir",
+      "date": "2017-08-18",
+      "topics": [
+        "sql",
+        "database-tables",
+        "census-data"
+      ]
+    },
+    {
+      "link": "https://mastel.org/blog/when-join-order-matters/",
+      "title": "When Join Order Matters",
+      "description": "It's a popular belief that the order of a SQL query's join order doesn't matter so long as the joins are done as an inner join 1 . In a simple world, this is true. Unfortunately, life is rarely so simple. A common question among new SQL query users is \"Does the order of my inner joins matter?\". The answer to that question, like many things in life, tends to be more complicated than one might originally think. Logical Equivalence First we should look at the mathematical point of view. The symmetr",
+      "date": "2017-07-28",
+      "topics": [
+        "sql-joins",
+        "equality"
+      ]
+    }
+  ]
+}

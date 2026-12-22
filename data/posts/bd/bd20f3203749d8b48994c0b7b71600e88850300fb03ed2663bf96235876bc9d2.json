@@ -1,0 +1,36 @@
+{
+  "url": "https://webofmike.com/index.xml",
+  "posts": [
+    {
+      "link": "https://webofmike.com/gemini-mid-conversation-mcp-cache-gap/",
+      "title": "Why MCP Can't Use Gemini's New Mid-Conversation Tool Updates",
+      "description": "Google shipped mid-conversation system_input steps in the Gemini API on Dec 3, 2026: you can append a new system instruction or swap function tools mid-session without invalidating the earlier prompt’s cache. The launch post has one line worth sitting with: this path supports function tools only, not MCP server tools. The HN thread (99 points, 36 comments) argued about whether the mechanism itself was novel. Nobody asked why MCP specifically got excluded. I built mcp-tool-swap-cache-boundary to",
+      "date": "2026-12-18",
+      "topics": [
+        "gemini",
+        "mcp"
+      ],
+      "description_html": "<p>Google shipped mid-conversation <code>system_input</code> steps in the Gemini API on Dec 3, 2026: you can append a new system instruction or swap function tools mid-session without invalidating the earlier prompt’s cache. The <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\">launch post</a> has one line worth sitting with: this path supports function tools only, not MCP server tools. The <a href=\"https://news.ycombinator.com/item?id=50785466\">HN thread</a> (99 points, 36 comments) argued about whether the mechanism itself was novel. Nobody asked why MCP specifically got excluded. I built <a href=\"https://github.com/themsquared/mcp-tool-swap-cache-boundary\">mcp-tool-swap-cache-boundary</a> to…</p>"
+    },
+    {
+      "link": "https://webofmike.com/openai-mcpfs-fuse-filesystem/",
+      "title": "OpenAI's mcpfs Turns an MCP Server Into a Read-Only Filesystem",
+      "description": "OpenAI shipped mcpfs on December 1, an Apache-2.0 tool that mounts an MCP server as a read-only filesystem. It picked up 2,410 GitHub stars and a 132-point, 59-comment Hacker News thread in under a week. The idea is simple enough to say in one sentence: every MCP tool becomes an executable script under tools/ , every resource becomes a file you can cat , and every skill gets its own directory with a SKILL.md . The part worth sitting with is what that does to the authorization boundary that norma",
+      "date": "2026-12-17",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<p>OpenAI shipped <a href=\"https://github.com/openai/mcpfs\">mcpfs</a> on December 1, an Apache-2.0 tool that mounts an MCP server as a read-only filesystem. It picked up 2,410 GitHub stars and a 132-point, 59-comment <a href=\"https://news.ycombinator.com/item?id=50773105\">Hacker News thread</a> in under a week. The idea is simple enough to say in one sentence: every MCP tool becomes an executable script under <code>tools/</code>, every resource becomes a file you can <code>cat</code>, and every skill gets its own directory with a <code>SKILL.md</code>. The part worth sitting with is what that does to the authorization boundary that normally…</p>"
+    },
+    {
+      "link": "https://webofmike.com/vocci-ring-review/",
+      "title": "Vocci Ring Review: Is It Legit, and Is a Ring a Dumb Place for a Microphone?",
+      "description": "The Vocci Ring is a real product from a real company, and it’s a legitimate Pocket and Plaud competitor. It’s a $249 ring with one microphone that you double-click to record (checked November 19, 2026), and TechCrunch and TechRadar both reviewed it. I haven’t used one, so this is the sourced version: what Vocci says, what reviewers found, and what the privacy policy promises. My problem is the ring. I don’t see why a recorder lives on a finger, and the reviews give me reasons. Most of this page",
+      "date": "2026-12-15",
+      "topics": [
+        "microphones"
+      ],
+      "description_html": "<p>The <a href=\"https://vocci.ai/products/vocci-ring\">Vocci Ring</a> is a real product from a real company, and it’s a legitimate Pocket and Plaud competitor. It’s a $249 ring with one microphone that you double-click to record (checked November 19, 2026), and TechCrunch and TechRadar both reviewed it. I haven’t used one, so this is the sourced version: what Vocci says, what reviewers found, and what the privacy policy promises.</p> <p>My problem is the ring. I don’t see why a recorder lives on a finger, and the reviews give me reasons. Most of this page…</p>"
+    }
+  ]
+}

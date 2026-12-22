@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.nathangolez.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.nathangolez.com/2026/12/the-fallback-is-the-proxy-reality-on-cloudflare",
+      "title": "The fallback is the proxy: REALITY on Cloudflare",
+      "description": "The same API token kept showing up from different networks. Some of the source IPs belonged to customer VMs. The guests had no matching proxy logs. It is easy to build a timeline where every customer is an attacker. One request made the pattern concrete: the API recorded an authenticated request from a customer VM's IP. The proxy access log on that VM, which records authenticated proxy sessions, had no entry for that minute. The packet capture showed the client's ClientHello arriving at the VM's",
+      "date": "2026-12-17",
+      "topics": [
+        "cloudflare"
+      ],
+      "description_html": " <p>The same API token kept showing up from different networks. Some of the source IPs belonged to customer VMs. The guests had no matching proxy logs.</p> <p>It is easy to build a timeline where every customer is an attacker. One request made the pattern concrete: the API recorded an authenticated request from a customer VM's IP. The proxy access log on that VM, which records authenticated proxy sessions, had no entry for that minute. The packet capture showed the client's ClientHello arriving at the VM's…</p>"
+    },
+    {
+      "link": "https://blog.nathangolez.com/2026/11/php-8-4-27-and-8-5-12-an-exploitable-simplexml-gc-double-free-in-the-security-release",
+      "title": "PHP 8.4.27 and 8.5.12: an exploitable SimpleXML GC double free in the security release",
+      "description": "PHP 8.5.12 and 8.4.27 shipped a double free in SimpleXML's garbage-collector handling that can be turned into local code execution on the default Zend memory manager. The regression is GH-24488 . It came from the GH-24050 GC fix , which exposed an older SimpleXML ownership bug. It is separate from the two 9.2 Critical CVEs the release also fixed, CVE-2026-109618 and CVE-2026-109619 . The one-line fix is committed on PHP-8.4 and merged up to PHP-8.5, PHP-8.6, and master, but no PHP release contai",
+      "date": "2026-11-19",
+      "topics": [
+        "php"
+      ],
+      "description_html": " <p><a href=\"https://www.php.net/archive/2026.php#2026-10-21-5\">PHP 8.5.12 and 8.4.27</a> shipped a double free in SimpleXML's garbage-collector handling that can be turned into local code execution on the default Zend memory manager. The regression is <a href=\"https://github.com/php/php-src/issues/24488\">GH-24488</a>. It came from the <a href=\"https://github.com/php/php-src/issues/24050\">GH-24050 GC fix</a>, which exposed an older SimpleXML ownership bug. It is separate from the two 9.2 Critical CVEs the release also fixed, <a href=\"https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w\">CVE-2026-109618</a> and <a href=\"https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp\">CVE-2026-109619</a>.</p> <p>The one-line fix is committed on PHP-8.4 and merged up to PHP-8.5, PHP-8.6, and master, but no PHP release contains…</p>"
+    },
+    {
+      "link": "https://blog.nathangolez.com/2026/11/the-revenue-is-rent-why-i-dont-invest-in-tech-and-why-i-dont-host-on-vercel",
+      "title": "The revenue is rent: Why I don't invest in tech, and why I don't host on Vercel",
+      "description": "I don't invest in tech. I know how that sounds from someone who works in it, writes about it, and runs his own servers. But I read the revenue line, and the revenue line is rent. A growing share of what tech companies book is payment for staying: egress fees, PaaS markups, overage meters, seat minimums, app store commissions. The customer is paying to keep what they already built. The spreadsheet loves this. Rent is recurring and high margin, and it grows with the customer. That is exactly the p",
+      "date": "2026-11-11",
+      "topics": [
+        "renting",
+        "hosting-costs",
+        "revenue"
+      ],
+      "description_html": " <p>I don't invest in tech. I know how that sounds from someone who works in it, writes about it, and runs his own servers. But I read the revenue line, and the revenue line is rent. A growing share of what tech companies book is payment for staying: egress fees, PaaS markups, overage meters, seat minimums, app store commissions. The customer is paying to keep what they already built.</p> <p>The spreadsheet loves this. Rent is recurring and high margin, and it grows with the customer. That is exactly the p…</p>"
+    }
+  ]
+}

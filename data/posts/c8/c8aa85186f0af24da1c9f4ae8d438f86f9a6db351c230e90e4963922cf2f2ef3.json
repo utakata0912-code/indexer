@@ -1,0 +1,37 @@
+{
+  "url": "https://www.darabi.me/feeds/posts/default",
+  "posts": [
+    {
+      "link": "http://www.darabi.me/2026/09/how-i-de-anonymized-instagram-users.html",
+      "title": "How I De-Anonymized Instagram Users Through Facebook Services",
+      "description": "I discovered a vulnerability chain in Instagram and Facebook services that allowed me to de-anonymize Instagram users and retrieve personally identifiable information , including their name, email address, and phone number. What started as a validation flaw in Instagram's Action Button configuration turned into a series of three related security issues. Facebook attempted to mitigate the original vulnerability twice, and each time I found a different way to restore the same impact. The three rep",
+      "date": "2026-09-06",
+      "topics": [
+        "instagram",
+        "facebook"
+      ],
+      "description_html": "<p> I discovered a vulnerability chain in Instagram and Facebook services that allowed me to <strong>de-anonymize Instagram users and retrieve personally identifiable information</strong>, including their name, email address, and phone number. </p> <p> What started as a validation flaw in Instagram's Action Button configuration turned into a series of three related security issues. Facebook attempted to mitigate the original vulnerability twice, and each time I found a different way to restore the same impact. </p> <p> The three repo…</p>"
+    },
+    {
+      "link": "http://www.darabi.me/2015/03/facebook-bypass-ads-account-roles.html",
+      "title": "Bypass ad account roles vulnerability 2015",
+      "description": "I discovered an authorization vulnerability in Facebook Ads Manager that allowed a user with limited access to an ad account to escalate privileges and gain administrator access . The issue affected ad accounts shared through Facebook Business Manager. An agency or business account with a lower-privileged role, such as Analyst or Advertiser, could directly call the user-permission endpoint and assign the Admin role. Issue Privilege escalation / broken authorization Impact Escalate from limited a",
+      "date": "2026-09-06",
+      "topics": [
+        "privileges"
+      ],
+      "description_html": "<p> I discovered an authorization vulnerability in Facebook Ads Manager that allowed a user with limited access to an ad account to escalate privileges and gain <strong>administrator access</strong>. </p> <p> The issue affected ad accounts shared through Facebook Business Manager. An agency or business account with a lower-privileged role, such as Analyst or Advertiser, could directly call the user-permission endpoint and assign the Admin role. </p> <table> <tbody> <tr> <th>Issue</th> <td>Privilege escalation / broken authorization</td> </tr> <tr> <th>Impact</th> <td>Escalate from limited ad…</td></tr></tbody></table>"
+    },
+    {
+      "link": "http://www.darabi.me/2015/04/bypass-facebook-csrf.html",
+      "title": "How I bypassed Facebook CSRF Protection",
+      "description": "I discovered a vulnerability in Facebook's Ads Manager flow that could be abused to bypass Facebook's CSRF protection and trigger authenticated actions on behalf of a logged-in user. The issue came from the way Facebook's AsyncDialog functionality processed the show_dialog_uri parameter. By controlling that value, I could influence the destination of an internal POST request that automatically included Facebook's anti-CSRF token, fb_dtsg . Issue CSRF protection bypass / unsafe internal request c",
+      "date": "2026-09-06",
+      "topics": [
+        "facebook",
+        "auth-tokens"
+      ],
+      "description_html": "<p> I discovered a vulnerability in Facebook's Ads Manager flow that could be abused to bypass Facebook's CSRF protection and trigger authenticated actions on behalf of a logged-in user. </p> <p> The issue came from the way Facebook's <code>AsyncDialog</code> functionality processed the <code>show_dialog_uri</code> parameter. By controlling that value, I could influence the destination of an internal POST request that automatically included Facebook's anti-CSRF token, <code>fb_dtsg</code>. </p> <table> <tbody> <tr> <th>Issue</th> <td>CSRF protection bypass / unsafe internal request co…</td></tr></tbody></table>"
+    }
+  ]
+}

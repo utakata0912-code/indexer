@@ -1,0 +1,38 @@
+{
+  "url": "https://nowarp.io/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://nowarp.io/blog/compiler-testing-part-2",
+      "title": "Compiler Testing — Part 2: Metamorphic Testing with Verified Identities",
+      "description": "Miscompilations and semantic drifts are bugs where the compiler accepts a valid program and silently emits code that behaves differently. On smart-contract platforms this is the bug class that can drain user funds. The post covers differential testing, metamorphic mutations and their sound synthesis — each mutation is proven equivalence-preserving in the developed framework written in Lean4. We will also discuss some of the miscompilations found , some of which resulted in bug bounties. This pos",
+      "date": "2026-06-27",
+      "topics": [
+        "testing",
+        "compilers",
+        "static-analysis"
+      ],
+      "description_html": "<p><strong>Miscompilations and semantic drifts</strong> are bugs where the compiler accepts a valid program and silently emits code that behaves differently. On smart-contract platforms this is the bug class that can drain user funds. The post covers differential testing, metamorphic mutations and their sound synthesis — each mutation is proven equivalence-preserving in the developed framework written in Lean4. We will also discuss some of the <strong>miscompilations found</strong>, some of which resulted in bug bounties.</p> <p>This post…</p>"
+    },
+    {
+      "link": "https://nowarp.io/blog/compiler-testing-part-1",
+      "title": "Compiler Testing — Part 1: Coverage-Guided Fuzzing with Grammars and LLMs",
+      "description": "Compiler fuzzing for small languages is a specific problem — few optimization passes, tiny corpora, thin docs. This post covers how coverage-guided fuzzing and LLM-assisted tooling adapt to smart-contract compilers, including a literature overview, related projects, and evaluation results. Found 100+ compiler bugs across Sui Move , Cairo , Solang , Solidity , and Leo . These are not lexer or parser crashes on malformed input — every bug was triggered by structurally valid programs against mature",
+      "date": "2026-04-24",
+      "topics": [
+        "fuzzing",
+        "compilers"
+      ],
+      "description_html": "<p>Compiler fuzzing for small languages is a specific problem — few optimization passes, tiny corpora, thin docs. This post covers how coverage-guided fuzzing and LLM-assisted tooling adapt to smart-contract compilers, including a literature overview, related projects, and evaluation results. Found <strong>100+ compiler bugs</strong> across <a href=\"https://github.com/MystenLabs/sui/issues?q=is%3Aissue%20author%3Ajubnzv\">Sui Move</a>, <a href=\"https://github.com/starkware-libs/cairo/issues?q=is%3Aissue%20author%3Ajubnzv\">Cairo</a>, <a href=\"https://github.com/hyperledger-solang/solang/issues?q=is%3Aissue%20author%3Ajubnzv\">Solang</a>, <a href=\"https://github.com/argotorg/solidity/issues?q=is%3Aissue%20author%3Ajubnzv\">Solidity</a>, and <a href=\"https://github.com/ProvableHQ/leo/issues?q=is%3Aissue%20author%3Ajubnzv\">Leo</a>. These are not lexer or parser crashes on malformed input — every bug was triggered by structurally valid programs against mature, aud…</p>"
+    },
+    {
+      "link": "https://nowarp.io/blog/skry",
+      "title": "Skry: Hybrid LLM Static Analysis for Sui Move",
+      "description": "This is an overview of a new hybrid static analysis + LLM security tool for Sui Move, focused on access control, governance, and centralization issues. Skry uses static analysis to narrow candidates, then applies targeted LLM classification, then calls interprocedural and cross-module taint propagation and uses static analysis to detect the issues. This avoids most LLM hallucinations and reaches bugs pure static analysis can't. Proof-of-concept source code is available . The blog post contains t",
+      "date": "2026-01-17",
+      "topics": [
+        "static-analysis"
+      ],
+      "description_html": "<p>This is an overview of a new hybrid static analysis + LLM security tool for Sui Move, focused on access control, governance, and centralization issues. Skry uses static analysis to narrow candidates, then applies targeted LLM classification, then calls interprocedural and cross-module taint propagation and uses static analysis to detect the issues. This avoids most LLM hallucinations and reaches bugs pure static analysis can't. Proof-of-concept source code <a href=\"https://github.com/nowarp/skry\">is available</a>.</p> <p>The blog post contains th…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.edwardloveall.com/rss",
+  "posts": [
+    {
+      "link": "https://blog.edwardloveall.com/reject-llms",
+      "title": "You Are Allowed to Reject LLMs",
+      "description": "A lot of people are uncomfortable using LLMs, maybe including you. Or maybe a colleague, relative, or friend has expressed some reservations. That discomfort is amplified when LLMs are increasingly normalized; so much of existing in the world today is “AI this” and “chatbot that” and “agentic everything”. But something being commonplace, or even popular, does not mean adoption is a requirement. Even if there are clear, demonstrable benefits to these tools. One analogy is fascism. It’s not new an",
+      "date": "2026-08-20",
+      "topics": [
+        "llms",
+        "ai-writing"
+      ],
+      "description_html": "<p>A lot of people are uncomfortable using LLMs, maybe including you. Or maybe a colleague, relative, or friend has expressed some reservations. That discomfort is amplified when LLMs are increasingly normalized; so much of existing in the world today is “AI this” and “chatbot that” and “agentic everything”.</p> <p>But something being commonplace, or even popular, does not mean adoption is a requirement. Even if there are clear, demonstrable benefits to these tools.</p> <p>One analogy is fascism. It’s not new an…</p>"
+    },
+    {
+      "link": "https://blog.edwardloveall.com/printing-zig-structs",
+      "title": "Printing Zig Structs",
+      "description": "I recently found a new way to print formatted strings in Zig. If you’ve spent much time with the language, you’ve probably tried to print something to a console or other output. Here’s an example of what that can look like in Zig 0.16.0: const std = @import ( \"std\" ); pub fn main ( init : std . process . Init ) ! void { const io = init . io ; const stdout_handle = std . Io . File . stdout (); var buf : [ 128 ] u8 = undefined ; var stdout = stdout_handle . writer ( io , & buf ); const time = \"aft",
+      "date": "2026-04-30",
+      "topics": [
+        "zig",
+        "print-statements"
+      ],
+      "description_html": "<p>I recently found a new way to print formatted strings in Zig. If you’ve spent much time with the language, you’ve probably tried to print something to a console or other output. Here’s an example of what that can look like in Zig 0.16.0:</p> <pre><code>const std = @import(\"std\");\n\npub fn main(init: std.process.Init) !void {\n    const io = init.io;\n    const stdout_handle = std.Io.File.stdout();\n    var buf: [128]u8 = undefined;\n    var stdout = stdout_handle.writer(io, &amp;buf);\n\n    const time = \"afternoon\";\n    const name = \"Edward\";\n    tr…</code></pre>"
+    },
+    {
+      "link": "https://blog.edwardloveall.com/ten-years-of-hotline-webring",
+      "title": "Ten Years of Hotline Webring",
+      "description": "About ten years ago, in early December 2015, I co-created a webring . I’ve been wanting to write a post about Hotline Webring for years now, and the reminder that it’s been a decade gave me the motivation. Origins I don’t remember why Gabe and I had this idea, but we do have a penchant for silly projects and puns . Gabe probably came up with some wordplay about Drake’s Hotline Bling song lyrics sounding similar to “webring” and that “lol” turned into “I think we could automatically add sites bas",
+      "date": "2025-12-08",
+      "topics": [],
+      "description_html": "<p>About ten years ago, in early December 2015, I co-created <a href=\"https://hotlinewebring.club\">a webring</a>. I’ve been wanting to write a post about Hotline Webring for years now, and the reminder that it’s been a decade gave me the motivation.</p> <h3>Origins</h3> <p>I don’t remember why <a href=\"https://gabebw.com/\">Gabe</a> and I had this idea, but we do have a penchant for <a href=\"https://blog.edwardloveall.com/an-incredibly-dumb-way-to-make-sentences\">silly projects</a> and <a href=\"https://gabebw.com/blog/2015/10/24/how-to-learn-a-new-programming-language\">puns</a>. Gabe probably came up with some wordplay about Drake’s <a href=\"https://en.wikipedia.org/wiki/Hotline_Bling\">Hotline Bling</a> song lyrics sounding similar to “webring” and that “lol” turned into “I think we could automatically add sites based…</p>"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://benoitboure.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://benoitboure.com/how-i-built-an-ai-powered-tool-to-help-people-in-spain-save-on-electricity-bills-with-amazon-bedrock-part-1",
+      "title": "How I built an AI-powered tool to help people in Spain save on electricity bills with Amazon Bedrock - Part 1",
+      "description": "If you're on Spain's regulated electricity tariff ( PVPC ), timing is everything. Prices change every hour based on supply, demand, and energy source — meaning your dishwasher costs three times more to run at 8pm than at 2pm. The alternative is going with a fixed-price plan from a private provider — more predictable, but often more expensive in the long run. For those of us on PVPC, knowing when to run appliances (Washing machine, dishwasher, or charge an EV can make a real difference on the bil",
+      "date": "2026-05-10",
+      "topics": [
+        "electricity",
+        "dishwashing"
+      ],
+      "description_html": "<p>If you're on Spain's regulated electricity tariff (<a href=\"https://es.wikipedia.org/wiki/Precio_voluntario_para_el_peque%C3%B1o_consumidor\">PVPC</a>), timing is everything. Prices change every hour based on supply, demand, and energy source — meaning your dishwasher costs three times more to run at 8pm than at 2pm.</p> <p>The alternative is going with a fixed-price plan from a private provider — more predictable, but often more expensive in the long run.</p> <p>For those of us on PVPC, knowing when to run appliances (Washing machine, dishwasher, or charge an EV can make a real difference on the bill.…</p>"
+    },
+    {
+      "link": "https://benoitboure.com/private-api-gateway-as-eventbridge-api-destination",
+      "title": "Private API Gateway as EventBridge API Destination",
+      "description": "In a previous post, I explained how to connect AWS Step Functions to a private API Gateway endpoint thanks to the new integration with AWS PrivateLink and Amazon VPC Lattice. In this issue, I’ll show you how to use the same integration to use a private API Gateway API as an EventBridge target using the CDK, removing the need for an intermediary Lambda function. Overview Source The setup is similar to the one for Step Functions. A Resource Gateway is used as the entry point into the VPC. It is as",
+      "date": "2025-01-21",
+      "topics": [
+        "networking",
+        "aws",
+        "apis"
+      ],
+      "description_html": "<p>In a previous post, I explained <a href=\"https://benoitboure.com/invoking-private-api-gateway-endpoints-from-step-functions\">how to connect AWS Step Functions to a private API Gateway endpoint</a> thanks to the new integration with AWS PrivateLink and Amazon VPC Lattice. In this issue, I’ll show you how to use the same integration to use a private API Gateway API as an EventBridge target using the CDK, removing the need for an intermediary Lambda function.</p> <h2>Overview</h2> <p><img src=\"https://cdn-0.plantuml.com/plantuml/png/dL71RXCn4BtxAzmSq5R2CTnG3r5BY4gb2aLKWhDZJpOZTctB7cTL8VwTIUA4LM4FzB3hDyzlPj-ylSra4fM-4rSEjkX1tdr_MdCjTqGntsYTp31laNPbKp8a6po1fxaDlJP3ximc7qw5V97LDYGLE-CF0_N-_OVvE-qman1Nw6rNt6MwvdCP-ZxuUUJod_TFsCSEjmXkGdEVGebPVril9mJyXLW8zAFfDyvCYBu03I7zGDykJxjzWWxta9uFWrVUnO2UyfJDo1Qj8Gp-WPlRT8JwRlrmRmW6y_n_VQizUFgOqBNm6hUFXWXjRHLYDAs18oxvhPojAfmndbqBmOt791iF0sDc-JsxbZ-5bEC8cdsqv-8aakUoZcBznKIJ88UIBDGWMF6rCh9Ibwu_SJKc8hDC_2Kw_SHcPxph837x-OIgu9SGvnrLmdP7Ql72mOqS1I8vFW_saBfy8o_EcDrYArvqgiLeTJ72Qi5-1JzgKNs9M_2Eu_yD\" alt=\"EventBridge Private API Gateway Integration\"></p> <p><a href=\"https://www.plantuml.com/plantuml/uml/dL71RXCn4BtxAzmSq5R2CTnG3r5BY4gb2aLKWhDZJpOZTctB7cTL8VwTIUA4LM4FzB3hDyzlPj-ylSra4fM-4rSEjkX1tdr_MdCjTqGntsYTp31laNPbKp8a6po1fxaDlJP3ximc7qw5V97LDYGLE-CF0_N-_OVvE-qman1Nw6rNt6MwvdCP-ZxuUUJod_TFsCSEjmXkGdEVGebPVril9mJyXLW8zAFfDyvCYBu03I7zGDykJxjzWWxta9uFWrVUnO2UyfJDo1Qj8Gp-WPlRT8JwRlrmRmW6y_n_VQizUFgOqBNm6hUFXWXjRHLYDAs18oxvhPojAfmndbqBmOt791iF0sDc-JsxbZ-5bEC8cdsqv-8aakUoZcBznKIJ88UIBDGWMF6rCh9Ibwu_SJKc8hDC_2Kw_SHcPxph837x-OIgu9SGvnrLmdP7Ql72mOqS1I8vFW_saBfy8o_EcDrYArvqgiLeTJ72Qi5-1JzgKNq9SGlUSVw_0G00\">Source</a></p> <p>The setup is similar to the one for Step Functions. A Resource Gateway is used as the entry point into the VPC. It is as…</p>"
+    },
+    {
+      "link": "https://benoitboure.com/invoking-private-api-gateway-endpoints-from-step-functions",
+      "title": "Invoking Private API Gateway Endpoints From Step Functions",
+      "description": "At Re:Invent 2024, AWS announced EventBridge and Step Functions integration with private APIs . Thanks to this new feature, customers can now directly invoke APIs that are inside a private VPC from EventBridge (with API destinations ), or Step Functions ( HTTP Tasks ). Before, users had to use Lambda functions inside the VPC as a proxy to their private APIs. In a previous post, I explained how to invoke HTTP endpoints from Step Functions with the CDK . In this issue, I will cover calling a priva",
+      "date": "2025-01-14",
+      "topics": [
+        "apis",
+        "aws",
+        "aws-lambda"
+      ],
+      "description_html": "<p>At Re:Invent 2024, AWS announced <a href=\"https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-eventbridge-step-functions-integration-private-apis/\">EventBridge and Step Functions integration with private APIs</a>. Thanks to this new feature, customers can now directly invoke APIs that are inside a private VPC from EventBridge (with <a href=\"https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-api-destinations.html\">API destinations</a>), or Step Functions (<a href=\"https://docs.aws.amazon.com/step-functions/latest/dg/call-https-apis.html\">HTTP Tasks</a>). Before, users had to use Lambda functions inside the VPC as a proxy to their private APIs.</p> <p>In a previous post, I explained how to <a href=\"https://benoitboure.com/calling-external-endpoints-with-step-functions-and-the-cdk\">invoke HTTP endpoints from Step Functions with the CDK</a>. In this issue, I will cover calling a private AP…</p>"
+    }
+  ]
+}

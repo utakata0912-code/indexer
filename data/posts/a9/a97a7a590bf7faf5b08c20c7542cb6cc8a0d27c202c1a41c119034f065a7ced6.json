@@ -1,0 +1,36 @@
+{
+  "url": "https://michaeljswart.com/feed/",
+  "posts": [
+    {
+      "link": "https://michaeljswart.com/2026/08/partitioning-a-huge-table-quickly/",
+      "title": "Partitioning a Huge Table Quickly",
+      "description": "This is an update to my post last week Partitioning a Huge Table where I talk about taking an existing table and making it partitioned. My largest complaint in that post was that it was difficult to do online because rebuilding a clustered index on a huge table required reading or writing a lot of data. Also if I wanted to take advantage of partition switching, it was still tricky because it required adding a check constraint which also took a long amount of time. Was there any way to adopt part",
+      "date": "2026-08-04",
+      "topics": [
+        "disk-partitions",
+        "data-processing",
+        "database-performance"
+      ],
+      "description_html": "<p>This is an update to my post last week <a href=\"https://michaeljswart.com/2026/07/partitioning-a-huge-table/\">Partitioning a Huge Table</a> where I talk about taking an existing table and making it partitioned.</p> <p>My largest complaint in that post was that it was difficult to do online because rebuilding a clustered index on a huge table required reading or writing a lot of data.<br> Also if I wanted to take advantage of partition switching, it was still tricky because it required adding a check constraint which also took a long amount of time.</p> <p>Was there any way to adopt part…</p>"
+    },
+    {
+      "link": "https://michaeljswart.com/2026/07/partitioning-a-huge-table/",
+      "title": "Partitioning a Huge Table",
+      "description": "Aaron Bertrand wants you to consider using partitioned tables and the sliding window pattern to help archive old data. That’s a great idea. In fact, I’d like to do that at my own job. I have a truly humungous log table (Terabytes) and its clustered index is already on CreatedDate so it’s a good candidate for this pattern. The table This is the definition of a table. Imagine it already has oodles of rows in it: CREATE TABLE dbo.HumungousTable_NP /* Non-partitioned */ ( Id INT NOT NULL, Name NVARC",
+      "date": "2026-07-28",
+      "topics": [
+        "data-processing",
+        "disk-partitions"
+      ],
+      "description_html": "<p>Aaron Bertrand wants you to <a href=\"https://sqlperformance.com/2026/07/partitioning/its-time-to-break-up-with-archive-tables\">consider using partitioned tables</a> and the sliding window pattern to help archive old data.</p> <p>That’s a great idea. In fact, I’d like to do that at my own job. I have a truly humungous log table (Terabytes) and its clustered index is already on <code>CreatedDate</code> so it’s a good candidate for this pattern.</p> <h3>The table</h3> <p>This is the definition of a table. Imagine it already has oodles of rows in it:</p> <pre>CREATE TABLE dbo.HumungousTable_NP /* Non-partitioned */\n(\n\tId INT NOT NULL,\n\tName NVARC…</pre>"
+    },
+    {
+      "link": "https://michaeljswart.com/2026/05/deadlock-trouble/",
+      "title": "Adding Foreign Keys Can Cause Deadlock Trouble",
+      "description": "Takeaway: Adding foreign keys require schema modification locks on every table involved. This can cause deadlocks on busy systems. Schema modification locks (SCH-M) are taken by DDL (Data Definition Language) statements like CREATE/ALTER/DROP. Schema stability locks (SCH-S) are taken by DML (Data Manipulation Language) statements like INSERT/UPDATE/DELETE. Those two types of locks are incompatible. Meaning, I can’t get a SCH-S lock on some table if you’ve already got a SCH-M lock on it (and vice",
+      "date": "2026-05-20",
+      "topics": [],
+      "description_html": "<p><strong>Takeaway:</strong> Adding foreign keys require schema modification locks on every table involved. This can cause deadlocks on busy systems.</p> <p><img src=\"https://michaeljswart.com/wp-content/uploads/2026/05/ForeignKeys.png\" alt=\"New foreign keys on old tables cause deadlocks\"></p> <p>Schema modification locks (SCH-M) are taken by DDL (Data Definition Language) statements like CREATE/ALTER/DROP.<br> Schema stability locks (SCH-S) are taken by DML (Data Manipulation Language) statements like INSERT/UPDATE/DELETE.</p> <p>Those two types of locks are incompatible. Meaning, I can’t get a SCH-S lock on some table if you’ve already got a SCH-M lock on it (and vice…</p>"
+    }
+  ]
+}

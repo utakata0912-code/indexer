@@ -1,0 +1,34 @@
+{
+  "url": "https://stof.dev/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://stof.dev/blog/many-sources-one-doc",
+      "title": "Many Sources In, One Doc That Runs",
+      "description": "Most apps keep data in one place and the logic that uses it somewhere else. Settings in a JSON file, plans in a database, an API response in memory, and the rules that tie them together in code. Every change touches three of them. I drew the alternative, because it's simpler as a picture: many sources in, one document in the middle, whatever you need out. In A Stof document reads anything it has a format for: JSON, YAML, TOML, Stof, text, Markdown, XML, and form data everywhere, plus PDFs, image",
+      "date": "2026-12-10",
+      "topics": [
+        "json",
+        "files"
+      ]
+    },
+    {
+      "link": "https://stof.dev/blog/just-in-time-software",
+      "title": "Just-in-Time Software",
+      "description": "Almost all software is decided ahead of time. Someone writes it, it's built and tested, and one release goes out to everyone. Whatever a customer needs that the release didn't plan for becomes a setting, a feature flag, or a ticket. Just-in-time software is decided at the moment it's needed instead: logic written, changed, and run for one account, one request, or one agent, while the product is running. That's what Stof is for. Why now Ahead-of-time made sense when code was expensive to write. I",
+      "date": "2026-12-08",
+      "topics": [
+        "software"
+      ]
+    },
+    {
+      "link": "https://stof.dev/blog/your-first-intent",
+      "title": "Your First Intent",
+      "description": "What if AI wrote your code at runtime? intent fn pirate ( text : str ) -> str { 'rewrite the text like a pirate' } That's the whole function. No body, just what it should do. The first time it's called, a model writes it, Stof checks it and locks it in a sandbox, and from then on it's normal code. No model, no tokens. I wanted the first one you try to be something you can paste and run in a minute, so that's what this is. Bring an Anthropic API key. Python pip install stof , save this as pirate.",
+      "date": "2026-12-04",
+      "topics": [
+        "code",
+        "copy-paste"
+      ]
+    }
+  ]
+}

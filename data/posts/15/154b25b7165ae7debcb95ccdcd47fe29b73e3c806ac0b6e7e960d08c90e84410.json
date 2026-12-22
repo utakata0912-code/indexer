@@ -1,0 +1,32 @@
+{
+  "url": "https://wraplet.dev/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://wraplet.dev/blog/v1.0.0-rc-2-released",
+      "title": "Wraplet 1.0.0-rc.2: Introducing the Wiring API",
+      "description": "Inheritance is one of OOP’s most powerful tools, but also one of its easiest to misuse. When applied in the wrong places, it can create internal dependency hell. Yet Wraplet does provide base classes with basic implementations of the Wraplet API that users can extend. They are thin, sure, but I never wanted to force them on people using Wraplet. That's why Wraplet API is encapsulated in a single property, and can be created manually on any class, so anyone who wants to avoid inheritance can do s",
+      "date": "2026-06-14",
+      "topics": [
+        "object-oriented"
+      ]
+    },
+    {
+      "link": "https://wraplet.dev/blog/v1.0.0-rc-1-released",
+      "title": "1.0.0-rc.1 released; stable API is here",
+      "description": "I'm thrilled to announce the release of the 1.0.0-rc.1 version. So what does this mean for you? It's a pledge that there will be no further BC breaking API changes . The API you build on today is the API you can rely on. Why am I confident enough to commit to that? Because Wraplet is (and has been for quite some time already) 100% covered with tests, including branch coverage . It was tempting to push out a 1.0.0 release right away. For long-lived projects a certain caution is required, though,",
+      "date": "2026-06-05",
+      "topics": [
+        "software-releases"
+      ]
+    },
+    {
+      "link": "https://wraplet.dev/blog/wraplet-vs-web-components",
+      "title": "Wraplet vs Web Components",
+      "description": "Introduction Wraplet takes what you like about Web Components – class per element, no virtual DOM, server-rendered HTML, and adds typed dependency management, lifecycle decoupled from the DOM, and more. Still, both share a lot of DNA, and the best way to see it is to look at the same widget written in both. Here is a simple \"color toggle\" as a Web Component: The Web Components clicker The Wraplet clicker Look at them side by side and you'll notice they aren't that different: A class per element.",
+      "date": "2026-06-04",
+      "topics": [
+        "frontend"
+      ]
+    }
+  ]
+}

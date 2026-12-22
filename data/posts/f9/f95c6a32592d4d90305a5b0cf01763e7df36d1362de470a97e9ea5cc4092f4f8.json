@@ -1,0 +1,37 @@
+{
+  "url": "https://samthor.au/rss.xml",
+  "posts": [
+    {
+      "link": "https://samthor.au/2026/base64-is-fast/",
+      "title": "Base64 Is Fast Now, Actually",
+      "description": "Base64 Is Fast Now, Actually This is a short post. I was wondering recently, if I had to send a binary file across a text stream to a browser - i.e., embedded in JSON - what would be the fastest way to do that. Clearly, base64'ing the content is a valid approach and always has a 4/3 overhead. However, one thought I had is that JS strings are fundamentally just arrays of unsigned 16-bit integers (or []uint16 , if you're writing lots of Go, like me). So we can actually just convert any kind of dat",
+      "date": "2026-04-07",
+      "topics": [
+        "binary-encoding"
+      ],
+      "description_html": "<img src=\"https://samthor.au/hello.gif?env=rss&amp;p=%2F2026%2Fbase64-is-fast%2F\" alt=\"\"> <h1>Base64 Is Fast Now, Actually</h1> <p>This is a short post.</p> <p>I was wondering recently, if I had to send a binary file across a text stream to a browser - i.e., embedded in JSON - what would be the fastest way to do that.</p> <p>Clearly, base64'ing the content is a valid approach and always has a 4/3 overhead.</p> <p>However, one thought I had is that JS strings are fundamentally just arrays of unsigned 16-bit integers (or <code>[]uint16</code>, if you're writing lots of Go, like me). So we can actually just convert any kind of data…</p>"
+    },
+    {
+      "link": "https://samthor.au/node-releases/",
+      "title": "Major Node Changes",
+      "description": "Major Node Changes This document is a short list of changes in Node.js' major releases. It does not cover point releases, just e.g., v13, v14 and so on. v25 (2025) v8 14.1 Supports Uint8Array base64/hex helpers Type stripping for TS support enabld by default This does not transform types, you may still need --experimental-transform-types v24 (2025) v8 13.6 Adds Float16Array , RegExp.escape Adds explicit resource management, aka, the using keyword Improves AsyncLocalStorage (async context trackin",
+      "date": "2025-11-26",
+      "topics": [
+        "npm",
+        "software-releases"
+      ],
+      "description_html": "<img src=\"https://samthor.au/hello.gif?env=rss&amp;p=%2Fnode-releases%2F\" alt=\"\"> <h1>Major Node Changes</h1> <p>This document is a short list of changes in Node.js' major releases. It does not cover point releases, just e.g., v13, v14 and so on.</p> <h2>v25 (2025)</h2> <ul> <li>v8 14.1</li> <li>Supports <code>Uint8Array</code> base64/hex helpers</li> <li>Type stripping for TS support enabld by default <ul> <li>This does not <em>transform</em> types, you may still need <code>--experimental-transform-types</code></li> </ul> </li> </ul> <h2>v24 (2025)</h2> <ul> <li>v8 13.6 <ul> <li>Adds <code>Float16Array</code>, <code>RegExp.escape</code></li> <li>Adds explicit resource management, aka, the <code>using</code> keyword</li> </ul> </li> <li>Improves <code>AsyncLocalStorage</code> (async context tracking…</li></ul>"
+    },
+    {
+      "link": "https://samthor.au/2025/why-will-wikipedia-wither/",
+      "title": "Why Will Wikipedia Wither?",
+      "description": "Why Will Wikipedia Wither? aka: in the age of AI, what is the role of summarizers Wikipedia is the world's free encyclopedia. Some definitions: an encyclopedia summarizes knowledge—let's call this primary sources—in a useful, digestable format. And primary sources are, well, primary! Research papers, quotes, police reports, press releases, survey data, photos, stats on Pokémon, medical records, …the list goes on. So maybe you can see where this is going. 👀 Wikipedia intends to be an unbiased, re",
+      "date": "2025-05-25",
+      "topics": [
+        "wikis",
+        "ai-writing"
+      ],
+      "description_html": "<img src=\"https://samthor.au/hello.gif?env=rss&amp;p=%2F2025%2Fwhy-will-wikipedia-wither%2F\" alt=\"\"> <h1>Why Will Wikipedia Wither?</h1> <p><em>aka: in the age of AI, what is the role of summarizers</em></p> <p>Wikipedia is the world's free encyclopedia.</p> <p>Some definitions: an encyclopedia summarizes knowledge—let's call this primary sources—in a useful, digestable format. And primary sources are, well, primary! Research papers, quotes, police reports, press releases, survey data, photos, stats on Pokémon, medical records, …the list goes on.</p> <p>So maybe you can see where this is going. 👀</p> <p>Wikipedia intends to be an unbiased, re…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://slackblogs.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://slackblogs.blogspot.com/2026/11/cinnamon-68-released.html",
+      "title": "Cinnamon 6.8 Released",
+      "description": "Cinnamon 6.8 has been officially released! It has tons of new features and bug fixes after quite a long development cycle since now they decided to make release cycle a little bit longer than previous one to give more time for developers to polish new features instead of rushing incomplete features to public. Here are some of the highlights of this major version: hibernation support modern one-to-one trackpad gestures for both Wayland and Xorg support for the oo7 Secret Service provider, support",
+      "date": "2026-11-06",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "<p>Cinnamon 6.8 has been officially released! It has tons of new features and bug fixes after quite a long development cycle since now they decided to make release cycle a little bit longer than previous one to give more time for developers to polish new features instead of rushing incomplete features to public.</p><p>Here are some of the highlights of this major version:</p><ul><li>hibernation support</li><li>modern one-to-one trackpad gestures for both Wayland and Xorg</li><li>support for the oo7 Secret Service provider,</li><li>support for…</li></ul>"
+    },
+    {
+      "link": "https://slackblogs.blogspot.com/2026/11/cinnamon-on-wayland-preview.html",
+      "title": "Cinnamon on Wayland Preview",
+      "description": "Last few days i tried to work on Cinnamon 6.8 since most of the major components have been tagged for 6.8.x release except for cinnamon. I was struggling to get cinnamon desktop to load up in Wayland session and i filed a bug report on this, and turns out, it needs to set XDG_SESSION_TYPE=wayland variable before it can load up the desktop. Unfortunately, although i have patched this in cinnamon package, the current wayland experience only works if you are running runlevel 3 instead of 4 and you",
+      "date": "2026-11-03",
+      "topics": [
+        "wayland"
+      ],
+      "description_html": "<p>Last few days i tried to work on Cinnamon 6.8 since most of the major components have been tagged for 6.8.x release except for cinnamon. I was struggling to get cinnamon desktop to load up in Wayland session and i filed a bug report on this, and turns out, it needs to set <b>XDG_SESSION_TYPE=wayland</b> variable before it can load up the desktop.</p><p>Unfortunately, although i have patched this in cinnamon package, the current wayland experience only works if you are running runlevel 3 instead of 4 and you s…</p>"
+    },
+    {
+      "link": "https://slackblogs.blogspot.com/2026/09/moving-wayland-packages.html",
+      "title": "Moving Wayland Packages",
+      "description": "I'm feeling more confident on MATE Wayland status as of this moment where it has reached \"usable\" condition for public testing, so i moved all the scripts under /testing to main directories (deps and base) so it will be included when you run the mate-build-* scripts. This is also making it easier for me and other users who wanted to try out the new MATE Wayland experience without having to look for testing playground. One note is that this changes are still included in wayland branch instead of",
+      "date": "2026-09-25",
+      "topics": [
+        "wayland",
+        "testing"
+      ],
+      "description_html": "<p>I'm feeling more confident on MATE Wayland status as of this moment where it has reached \"usable\" condition for public testing, so i moved all the scripts under /testing to main directories (deps and base) so it will be included when you run the mate-build-* scripts. This is also making it easier for me and other users who wanted to try out the new MATE Wayland experience without having to look for testing playground.</p><p>One note is that this changes are still included in wayland branch instead of m…</p>"
+    }
+  ]
+}

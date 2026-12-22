@@ -1,0 +1,34 @@
+{
+  "url": "https://mergy.org/feed/",
+  "posts": [
+    {
+      "link": "https://mergy.org/huang-blocker/",
+      "title": "Huang Blocker",
+      "description": "Asked Claude to build a simple extension to block all news around the former Nvidia exec. Tested quickly on Chrome on mobile. YMMV. To install: Download the zip. huang-blocker Download Unzip it. Go to chrome://extensions and turn on Developer mode. Click Load unpacked and pick the huang-blocker folder. What it does: Hides stories: any headline, card, list item or article that mentions “Jensen Huang”, “Nvidia CEO” or similar words disappears, including stories added as you scroll. Blocks whole ar",
+      "date": "2026-11-18",
+      "topics": [
+        "nvidia"
+      ]
+    },
+    {
+      "link": "https://mergy.org/blocking-spam-from-bc-googleusercontent-com/",
+      "title": "Blocking Spam from *.bc.googleusercontent.com",
+      "description": "Over the last year, the volume of garbage from Google cloud bad actors has become very noisy. Here is a fail2ban filter that has been working well for me with postfix. [INCLUDES] before = common.conf [Definition] _daemon = postfix/(submission/)?(cleanup|smtp(d|s)) failregex = ^%(__prefix_line)s\\S+: reject: .* from \\S+\\.bc\\.googleusercontent\\.com\\[<HOST>\\][;:] ^%(__prefix_line)simproper command pipelining after \\S+ from \\S+\\.bc\\.googleusercontent\\.com\\[<HOST>\\]:?$ ^%(__prefix_line)swarning: \\S+\\.",
+      "date": "2026-08-01",
+      "topics": [
+        "spam"
+      ]
+    },
+    {
+      "link": "https://mergy.org/compiling-virtualbox-with-vbox-kvm-errors-and-fixes/",
+      "title": "Compiling Virtualbox with VBOX-KVM Errors and Fixes",
+      "description": "I wanted to post my notes on this for anyone else trying to compile Virtualbox with virtualbox-kvm from source on a modern Linux OS. The Error: I was getting a unit32_t error and never could figure out what it was when I started the compile. 7.2.6/src/VBox/Runtime/common/misc/buildconfig.cpp kBuild: Compiling RuntimeBldProg - /opt/virtualbox/VirtualBox-7.2.6/src/VBox/Runtime/common/misc/buildconfig.cpp /opt/virtualbox/VirtualBox-7.2.6/src/VBox/Runtime/common/misc/buildconfig.cpp: In function ‘ui",
+      "date": "2026-03-03",
+      "topics": [
+        "virtualization",
+        "bugs",
+        "software-libraries"
+      ]
+    }
+  ]
+}

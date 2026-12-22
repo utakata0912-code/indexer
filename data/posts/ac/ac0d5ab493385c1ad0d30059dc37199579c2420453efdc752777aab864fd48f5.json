@@ -1,0 +1,35 @@
+{
+  "url": "https://thinkdfir.com/feed/",
+  "posts": [
+    {
+      "link": "https://thinkdfir.com/2026/11/30/netscaler-imaging-and-mounting/",
+      "title": "Netscaler imaging and mounting",
+      "description": "I was playing with a Netscaler on my home lab and came across a few things that I wanted to quickly document. TLDR I have a script for imaging and mounting, and if you want to use Autopsy you need to modify the persistent disk slightly. Imaging Imaging a netscaler is fairly simple, and a few months ago I put together this imaging python script . It’s fairly simple – make sure you can hit the host via SSH and then you can auth via password or cert and it’ll take care of the rest. You end up with",
+      "date": "2026-11-30",
+      "topics": [
+        "scanning"
+      ],
+      "description_html": " <p>I was playing with a Netscaler on my home lab and came across a few things that I wanted to quickly document. TLDR I have a script for imaging and mounting, and if you want to use Autopsy you need to modify the persistent disk slightly.</p> <h2>Imaging</h2> <p>Imaging a netscaler is fairly simple, and a few months ago I put together this <a href=\"https://github.com/randomaccess3/netscaler-imager\">imaging python script</a>.</p> <p>It’s fairly simple – make sure you can hit the host via SSH and then you can auth via password or cert and it’ll take care of the rest. You end up with t…</p>"
+    },
+    {
+      "link": "https://thinkdfir.com/2026/09/04/are-we-going-to-stop-calling-it-amcache/",
+      "title": "Are we going to stop calling it Amcache??",
+      "description": "I was poking around my system recently and noticed something that’s slightly different with the Amcache folder It looks like C:\\windows\\appcompat\\programs now has a few more files than before! I’ve only done a few quick checks, but it looks like there are SQLite databases for each of the previous registry sections found within Amcache.Hve. I don’t know which version this came in, because I havent done a major update recently, and I don’t see anything obvious in the update history or changelog. I",
+      "date": "2026-09-04",
+      "topics": [
+        "folders"
+      ],
+      "description_html": " <p>I was poking around my system recently and noticed something that’s slightly different with the Amcache folder</p> <img src=\"https://thinkdfir.com/wp-content/uploads/2026/09/image.png?w=940\" alt=\"\"> <p>It looks like <em>C:\\windows\\appcompat\\programs</em> now has a few more files than before!</p> <p>I’ve only done a few quick checks, but it looks like there are SQLite databases for each of the previous registry sections found within Amcache.Hve. I don’t know which version this came in, because I havent done a major update recently, and I don’t see anything obvious in the update history or changelog.</p> <p>I…</p>"
+    },
+    {
+      "link": "https://thinkdfir.com/2026/08/20/a-question-about-arbitrary-values-in-usb-registry-keys/",
+      "title": "A question about arbitrary values in USB registry keys",
+      "description": "I was recently teaching the SANS FOR500 Windows Forensic Analysis class in Canberra and I was asked a question about how we track the connection times for USB devices in the registry: My answer at the time was, “they are arbitrary” but I thought I should look into it a little bit more, and I’m glad I did! This is also something that was kind of discussed a very long time ago , but I’d not really looked into it myself. Digging in! If you go into the Registry, under the USB registry key you can fi",
+      "date": "2026-08-19",
+      "topics": [
+        "usb"
+      ],
+      "description_html": " <p>I was recently teaching the SANS FOR500 Windows Forensic Analysis class in Canberra and I was asked a question about how we track the connection times for USB devices in the registry:</p> <img src=\"https://thinkdfir.com/wp-content/uploads/2025/11/image-1.png?w=524\" alt=\"\"> <p>My answer at the time was, “they are arbitrary” but I thought I should look into it a little bit more, and I’m glad I did! This is also something that was kind of discussed <a href=\"https://windowsir.blogspot.com/2013/01/there-are-four-lights-usb-accessible.html\">a very long time ago</a>, but I’d not really looked into it myself.</p> <h2>Digging in!</h2> <p>If you go into the Registry, under the USB registry key you can fin…</p>"
+    }
+  ]
+}

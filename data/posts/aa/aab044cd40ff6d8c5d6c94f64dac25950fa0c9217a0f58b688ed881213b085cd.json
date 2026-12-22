@@ -1,0 +1,34 @@
+{
+  "url": "https://blog.flanker017.me/feed/",
+  "posts": [
+    {
+      "link": "https://blog.flanker017.me/opencyvis-an-open-source-ai-phone/",
+      "title": "OpenCyvis: An Open-Source AI Phone",
+      "description": "OpenCyvis: An Open-Source AI Phone OpenCyvis is an open-source AI phone created by me. Users choose their own LLM backend (cloud or local). The AI operates on a background virtual display without taking over the main screen. Apache 2.0 licensed, fully open source. Background Over the past year, several companies have launched \"AI phone\" products — Doubao, Samsung Galaxy AI, Google’s Gemini integration, and others. The core idea is the same: AI understands the screen and performs tasks on behalf",
+      "date": "2026-05-06",
+      "topics": [
+        "using-ai",
+        "ai",
+        "open-source"
+      ]
+    },
+    {
+      "link": "https://blog.flanker017.me/cve-2024-31317/",
+      "title": "The Return of Mystique? Possibly the most valuable userspace Android vulnerability in recent years: CVE-2024-31317",
+      "description": "Abstract This article analyzes the cause of CVE-2024-31317, an Android user-mode universal vulnerability, and shares our exploitation research and methods. Through this vulnerability, we can obtain code-execution for any uid, similar to breaking through the Android sandbox to gain permissions for any app. This vulnerability has effects similar to the Mystique vulnerability discovered by the author years ago (which is the little horse in the title image – the Pwnie Award for Best Privilege Escala",
+      "date": "2024-10-21",
+      "topics": [
+        "security-vulnerabilities",
+        "android",
+        "cve"
+      ]
+    },
+    {
+      "link": "https://blog.flanker017.me/the-new-mystique-bug-cve-2024-31317/",
+      "title": "魔形女再袭？最新Android通杀漏洞CVE-2024-31317分析与利用研究",
+      "description": "摘要 本文分析了CVE-2024-31317这个Android用户态通杀漏洞的起因，并分享了笔者的利用研究和方法。通过这个漏洞，我们可以获取任意uid的权限，近似于突破Android沙箱获取任意app的权限。这个漏洞具有类似于笔者当年发现的 魔形女漏洞 （黑客奥斯卡 Pwnie Award最佳提权漏洞 ）的效果，但又各有千秋。 漏洞缘起 数月之前， Meta X Red Team 发表了两篇非常有意思的，可以用来提权到任意UID的Android Framework漏洞，其中CVE-2024-0044因简单直接，在技术社区已经有了广泛的分析和公开的exp，但CVE-2024-31317仍然没有公开的详细分析和exp，虽然后者比前者有着更大的威力（能获取system-uid权限）。这个漏洞也颇为令人惊讶，因为这已经是2024年了，我们居然还能在Android的心脏组件（Zygote）中发现命令注入。 这让我们想起了当年我们所发现的 mystique漏洞 ，这个漏洞同样能让攻击者获得任意uid的权限。需要注意的是，两个漏洞都有一定的前提条件，例如CVE-2024-31317需要 WRITE_",
+      "date": "2024-08-21",
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.smidt.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.smidt.dev/posts/0010/",
+      "title": "The Mythical 10x Engineer",
+      "description": "Intro Pfft, What a weird new environment we ended up in. The codebase sits at the bottom of a valley, ten years old, like an olive tree, aged and grown. But the ground around its roots is black and sticky. A tarpit. The tree is slowly being swallowed by it, and I suspect it has been for years. Bobby : Oh no, are we going to maintain this till the end of its life? No Bobby, it can barely stand upright. Bobby : Let me try to pull out a module to make it a separate dependency. Darn, it took half th",
+      "date": "2026-10-12",
+      "topics": [
+        "trees",
+        "engineering"
+      ],
+      "description_html": "<h2>Intro </h2><p>Pfft,</p> <p>What a weird new environment we ended up in. The codebase sits at the bottom of a valley, ten years old, like an olive tree, aged and grown. But the ground around its roots is black and sticky. A tarpit. The tree is slowly being swallowed by it, and I suspect it has been for years.</p> <blockquote> <p><strong>Bobby</strong>: Oh no, are we going to maintain this till the end of its life?</p> </blockquote> <p>No Bobby, it can barely stand upright.</p> <blockquote> <p><strong>Bobby</strong>: Let me try to pull out a module to make it a separate dependency. Darn, it took half the…</p></blockquote>"
+    },
+    {
+      "link": "https://blog.smidt.dev/posts/0008/",
+      "title": "Tiny bytes 001: docker asserts",
+      "description": "Intro I’m trying something new on this blog: Tiny Bytes. Instead of waiting until I have enough material for a long post, these are short write-ups about small ideas that I found useful. Today’s bite is inspired by TigerBeetle: asserting your Docker builds. Normally, we build an image, push it somewhere, deploy it, and only then find out something is wrong. Maybe a symlink points to the wrong Python, a dependency is missing, or the application doesn’t even start. Those aren’t really runtime bugs",
+      "date": "2026-06-29",
+      "topics": [
+        "docker",
+        "container-images"
+      ],
+      "description_html": "<h1>Intro </h1><p>I’m trying something new on this blog: Tiny Bytes. Instead of waiting until I have enough material for a long post, these are short write-ups about small ideas that I found useful.</p> <p>Today’s bite is inspired by TigerBeetle: asserting your Docker builds.</p> <p>Normally, we build an image, push it somewhere, deploy it, and only then find out something is wrong. Maybe a symlink points to the wrong Python, a dependency is missing, or the application doesn’t even start. Those aren’t really runtime bugs…</p>"
+    },
+    {
+      "link": "https://blog.smidt.dev/posts/0009/",
+      "title": "Tiny Bit: Keep Github caches hot by building main",
+      "description": "Intro A small bite about making your GitHub Actions workflows a little faster. Whenever I created a new Pull Request, I noticed that the first build was surprisingly slow. Looking at the logs, I found a cache miss. This was slightly confusing because I had just merged a PR with exactly the same dependencies. So what does GitHub actually do with caches? When GitHub tries to restore a cache, it first looks for a cache belonging to the current branch. If it cannot find one, it falls back to the def",
+      "date": "2025-09-22",
+      "topics": [
+        "github",
+        "github-actions",
+        "caching"
+      ],
+      "description_html": "<h2>Intro </h2><p>A small bite about making your GitHub Actions workflows a little faster.</p> <p>Whenever I created a new Pull Request, I noticed that the first build was surprisingly slow. Looking at the logs, I found a cache miss. This was slightly confusing because I had just merged a PR with exactly the same dependencies.</p> <p>So what does GitHub actually do with caches?</p> <p>When GitHub tries to restore a cache, it first looks for a cache belonging to the current branch. If it cannot find one, it falls back to the def…</p>"
+    }
+  ]
+}

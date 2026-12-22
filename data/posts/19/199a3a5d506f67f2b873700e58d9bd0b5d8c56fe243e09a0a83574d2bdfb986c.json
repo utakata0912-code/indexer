@@ -1,0 +1,35 @@
+{
+  "url": "https://liam.rs/index.xml",
+  "posts": [
+    {
+      "link": "https://liam.rs/posts/inside-the-just-language-server/",
+      "title": "Inside the `just` language server",
+      "description": "just-lsp is a language server for just , the command runner I’ve used in nearly every project for years. It gives any editor with an LSP client completions, hover docs, go to definition, find references, rename, formatting, semantic highlighting, and diagnostics from 61 rules. The just language has variables, functions, imports, modules, and over a hundred builtins. Editor support for it was mostly syntax highlighting, so you found out about a misspelled dependency when the recipe failed to run.",
+      "date": "2026-12-09",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": " <p><a href=\"https://github.com/terror/just-lsp\"><code>just-lsp</code></a> is a <a href=\"https://microsoft.github.io/language-server-protocol/\">language server</a> for <a href=\"https://github.com/casey/just\"><code>just</code></a>, the command runner I’ve used in nearly every project for years. It gives any editor with an LSP client completions, hover docs, go to definition, find references, rename, formatting, semantic highlighting, and diagnostics from 61 rules.</p> <p><img alt=\"just-lsp in Neovim\" src=\"https://raw.githubusercontent.com/terror/just-lsp/master/screenshot.png\"></p> <p>The <code>just</code> language has variables, functions, imports, modules, and over a hundred builtins. Editor support for it was mostly syntax highlighting, so you found out about a misspelled dependency when the recipe failed to run.</p> <p>…</p>"
+    },
+    {
+      "link": "https://liam.rs/posts/python-in-the-browser/",
+      "title": "Python in the browser",
+      "description": "I recently wrote and distributed a Python package for a project, and I wanted a web interface to go with it. Naturally, I chose React to build it, but I had never called Python from a React app before, so I had to figure things out. After a quick search, I stumbled across Pyodide , which is a port of CPython to WebAssembly / Emscripten . It allows users to install and use any pure Python package with a wheel on PyPI via micropip . This sounded like something that could be useful, so I decided to",
+      "date": "2024-12-13",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>I recently wrote and distributed a <a href=\"https://pypi.org/project/pqg/\">Python package</a> for a project, and I wanted a <a href=\"https://dislmcgill.github.io/pandas-query-generator/\">web interface</a> to go with it. Naturally, I chose <a href=\"https://react.dev/\">React</a> to build it, but I had never called Python from a React app before, so I had to figure things out.</p> <p>After a quick search, I stumbled across <a href=\"https://pyodide.org/en/stable/\">Pyodide</a>, which is a port of <a href=\"https://en.wikipedia.org/wiki/CPython?useskin=vector\">CPython</a> to <a href=\"https://webassembly.org/\">WebAssembly</a>/<a href=\"https://emscripten.org/\">Emscripten</a>. It allows users to install and use any pure Python package with a wheel on <a href=\"https://pypi.org/\">PyPI</a> via <a href=\"https://micropip.pyodide.org/en/stable/project/api.html\">micropip</a>. This sounded like something that could be useful, so I decided to try…</p>"
+    },
+    {
+      "link": "https://liam.rs/posts/incremental-select-with-treesitter/",
+      "title": "Incremental select with treesitter",
+      "description": "treesitter is a tool that can build a concrete syntax tree for a source file and incrementally update the tree as the file is modified. Recently, I’ve been experimenting more and more with treesitter’s query DSL and an abstraction layer in the form of a neovim plugin , and found a configuration option to be particularly useful when editing code: incremental selection . When you write a treesitter parser, you must write a grammar that treesitter can read, which it then uses to generate the parser",
+      "date": "2022-07-09",
+      "topics": [
+        "queries"
+      ],
+      "description_html": "<p><a href=\"https://github.com/tree-sitter/tree-sitter\">treesitter</a> is a tool that can build a concrete syntax tree for a source file and incrementally update the tree as the file is modified.</p> <p>Recently, I’ve been experimenting more and more with treesitter’s <a href=\"https://tree-sitter.github.io/tree-sitter/using-parsers#pattern-matching-with-queries\">query DSL</a> and an abstraction layer in the form of a <a href=\"https://github.com/nvim-treesitter/nvim-treesitter\">neovim plugin</a>, and found a configuration option to be particularly useful when editing code: <em>incremental selection</em>.</p> <p>When you write a treesitter parser, you must write a grammar that treesitter can read, which it then uses to generate the parser.…</p>"
+    }
+  ]
+}

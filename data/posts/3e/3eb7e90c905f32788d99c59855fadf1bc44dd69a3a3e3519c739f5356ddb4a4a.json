@@ -1,0 +1,40 @@
+{
+  "url": "https://tperm.xyz/atom.xml",
+  "posts": [
+    {
+      "link": "https://tperm.xyz/hotpath/",
+      "title": "Profiling Inference (hotpath)",
+      "description": "Two teams are running the same model on the same hardware. Team A's p99 time to first token (TTFT) is 340ms. Team B's is 1.2 seconds. Both are using vLLM (an inference server for LLMs) with default settings. Team B has been tuning batch size for a week. The difference isn't the hardware or the model, but rather that Team A knows their workload is prefill-heavy and their KV cache is hitting 90% utilization at peak. Team B doesn't know either of those things. The standard tools don't surface this.",
+      "date": "2026-04-08",
+      "topics": [
+        "profiling",
+        "benchmarks"
+      ],
+      "description_html": "<p>Two teams are running the same model on the same hardware. Team A's p99 time to first token (TTFT) is 340ms. Team B's is 1.2 seconds. Both are using vLLM (an inference server for LLMs) with default settings. Team B has been tuning batch size for a week. The difference isn't the hardware or the model, but rather that Team A knows their workload is prefill-heavy and their KV cache is hitting 90% utilization at peak. Team B doesn't know either of those things.</p> <p>The standard tools don't surface this.…</p>"
+    },
+    {
+      "link": "https://tperm.xyz/unbound/",
+      "title": "Unbound (KernDiff)",
+      "description": "I've been getting into CUDA for the past month, and profiling GPU kernels (functions that run in parallel on the GPU) always felt painful. You run NSight Compute (NCU, a kernel profiling tool for debugging), on v1, stare at the metrics, run NCU on v2, then try to hold both profiles in your head simultaneously. AMD actually ships a tool for this, ROCm Compute Profiler has a baseline comparison mode, but it's a GUI backed by Grafana and MongoDB, targets MI-series accelerators, and assumes you're r",
+      "date": "2026-03-22",
+      "topics": [
+        "cuda",
+        "profiling",
+        "benchmarks"
+      ],
+      "description_html": "<p>I've been getting into CUDA for the past month, and profiling GPU kernels (functions that run in parallel on the GPU) always felt painful. You run NSight Compute (NCU, a kernel profiling tool for debugging), on v1, stare at the metrics, run NCU on v2, then try to hold both profiles in your head simultaneously. AMD actually ships a tool for this, <a href=\"https://rocm.docs.amd.com/projects/rocprofiler-compute/en/latest/what-is-rocprof-compute.html\">ROCm Compute Profiler</a> has a baseline comparison mode, but it's a GUI backed by Grafana and MongoDB, targets MI-series accelerators, and assumes you're r…</p>"
+    },
+    {
+      "link": "https://tperm.xyz/mamba-2-triton/",
+      "title": "Rewriting the Mamba-2 SSD Layer in Triton",
+      "description": "Mamba has been a key figure in the topic of efficiency; the SSD layer is a linear recurrence that scales better than attention at long contexts. The recurrence itself is sequential, each hidden state depends on the previous one. Unrolling the computation shows a parallel prefix scan, and the implementation recognizes this at the algorithm level and parallelizes across chunks, but inside each chunk it still processes timesteps sequentially. As such, I rewrote the SSD level in Triton to exploit th",
+      "date": "2026-03-16",
+      "topics": [
+        "ssds",
+        "performance",
+        "parallel-computing"
+      ],
+      "description_html": "<p><a href=\"https://github.com/state-spaces/mamba\">Mamba</a> has been a key figure in the topic of efficiency; the SSD layer is a linear recurrence that scales better than attention at long contexts.</p> <p>The recurrence itself is sequential, each hidden state depends on the previous one. Unrolling the computation shows a parallel prefix scan, and the implementation recognizes this at the algorithm level and parallelizes across chunks, but inside each chunk it still processes timesteps sequentially.</p> <p>As such, I rewrote the SSD level in Triton to exploit th…</p>"
+    }
+  ]
+}

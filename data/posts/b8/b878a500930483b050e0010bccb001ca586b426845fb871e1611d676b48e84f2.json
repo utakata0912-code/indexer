@@ -1,0 +1,40 @@
+{
+  "url": "https://blog.vezpi.com/en/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.vezpi.com/en/post/checkmk-community-homelab-monitoring/",
+      "title": "Checkmk PoC to monitor my homelab",
+      "description": "Intro 📖 I’ve had services in my homelab stop working without a single notification. The Docker VM can be up while an application inside it is down. And if a disk is slowly filling up, I’d rather see it coming than find out when a service can no longer write to it. I already use Ntfy to get notifications on my phone . Now I want something that tells Ntfy when there’s a problem and keeps enough history for me to work out what happened. I want one self-hosted tool for health checks, metrics and ale",
+      "date": "2026-11-21",
+      "topics": [
+        "monitoring",
+        "health-tracking"
+      ],
+      "description_html": "<img src=\"https://blog.vezpi.com/en/post/checkmk-community-homelab-monitoring/cover-30.webp\" alt=\"Featured image of post Checkmk PoC to monitor my homelab\"><h2>Intro </h2><p>📖 I’ve had services in my homelab stop working without a single notification. The Docker VM can be up while an application inside it is down. And if a disk is slowly filling up, I’d rather see it coming than find out when a service can no longer write to it. I already use <a href=\"https://blog.vezpi.com/en/post/notification-system-gotify-vs-ntfy/\">Ntfy to get notifications on my phone</a>. Now I want something that tells Ntfy when there’s a problem and keeps enough history for me to work out what happened.</p> <p>I want one self-hosted tool for health checks, metrics and aler…</p>"
+    },
+    {
+      "link": "https://blog.vezpi.com/en/post/provision-proxmox-vm-ansible/",
+      "title": "Provisioning Proxmox VMs with Ansible and Semaphore",
+      "description": "Intro When I need a new VM in Proxmox, I already have two options. I can clone my cloud-init template from the web interface, or use my Terraform simple-vm project. Both work, but neither quite fits a disposable VM for a proof of concept. The web interface leaves me with manual configuration. Terraform manages the machine’s state afterwards, which is useful for infrastructure I want to maintain, but unnecessary for this use case. 💡 I want a third option: open Semaphore, enter a hostname and a fe",
+      "date": "2026-11-09",
+      "topics": [
+        "proxmox",
+        "terraform",
+        "ansible"
+      ],
+      "description_html": "<img src=\"https://blog.vezpi.com/en/post/provision-proxmox-vm-ansible/cover-28.webp\" alt=\"Featured image of post Provisioning Proxmox VMs with Ansible and Semaphore\"><h2>Intro </h2><p>When I need a new VM in Proxmox, I already have two options. I can clone my cloud-init template from the web interface, or use my Terraform <code>simple-vm</code> project.</p> <p>Both work, but neither quite fits a disposable VM for a proof of concept. The web interface leaves me with manual configuration. Terraform manages the machine’s state afterwards, which is useful for infrastructure I want to maintain, but unnecessary for this use case.</p> <p>💡 I want a third option: open Semaphore, enter a hostname and a fe…</p>"
+    },
+    {
+      "link": "https://blog.vezpi.com/en/post/documenting-homelab-obsidian-ai/",
+      "title": "Creating my Homelab Inventory in Obsidian",
+      "description": "Intro My homelab brings together physical hosts, virtual machines, storage, and applications that depend on each other. When I ask an AI agent to help with a project, knowing how Proxmox or Docker works is only part of what it needs. It also needs to understand how those pieces fit together in my lab. I have been using Obsidian for about three years, after moving from Notion. My project notes and blog articles already live there, so it is also where I keep the inventory: a description of the cur",
+      "date": "2026-11-01",
+      "topics": [
+        "obsidian",
+        "ai-agents",
+        "software"
+      ],
+      "description_html": "<img src=\"https://blog.vezpi.com/en/post/documenting-homelab-obsidian-ai/cover-27.webp\" alt=\"Featured image of post Creating my Homelab Inventory in Obsidian\"><h2>Intro </h2><p>My homelab brings together physical hosts, virtual machines, storage, and applications that depend on each other. When I ask an AI agent to help with a project, knowing how Proxmox or Docker works is only part of what it needs. It also needs to understand how those pieces fit together in my lab.</p> <p>I have been using Obsidian for about three years, after moving from Notion. My project notes and blog articles already live there, so it is also where I keep the inventory: a description of the cur…</p>"
+    }
+  ]
+}

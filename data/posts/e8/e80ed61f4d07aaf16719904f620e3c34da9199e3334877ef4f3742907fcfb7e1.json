@@ -1,0 +1,37 @@
+{
+  "url": "https://jesseleite.com/feed",
+  "posts": [
+    {
+      "link": "https://jesseleite.com/2026/clause-and-effect",
+      "title": "Clause and Effect",
+      "description": "At the end of the last post , I used a multi-clause function to demonstrate the power of pattern matching in Elixir . What are multi-clause functions though, and how is this even possible? In many languages, a function is defined by name only, and you can only have one function with a given name per class or namespace. For example, if you redeclare the same greet() function twice in PHP, it will blow up with a FATAL ERROR : class Message { public function greet(User $user): string { return \"Welc",
+      "date": "2026-10-27",
+      "topics": [
+        "functions"
+      ],
+      "description_html": "<p>At the end of the <a href=\"https://jesseleite.com/2026/pattern-match-made-in-heaven\">last post</a>, I used a <em>multi-clause function</em> to demonstrate the power of pattern matching in <a href=\"https://elixir-lang.org/\">Elixir</a>. What are multi-clause functions though, and how is this even possible?</p> <p>In many languages, a function is defined by name only, and you can only have <em>one function</em> with a given name per class or namespace.</p> <p>For example, if you redeclare the same <code>greet()</code> function twice in PHP, it will blow up with a <code>FATAL ERROR</code>:</p> <pre><code>class Message\n{\n    public function greet(User $user): string\n    {\n        return \"Welcome…</code></pre>"
+    },
+    {
+      "link": "https://jesseleite.com/2026/pattern-match-made-in-heaven",
+      "title": "Pattern Match Made in Heaven",
+      "description": "In most languages, = is merely an assignment operator. In Elixir , = is actually called the match operator , and it's one of the first things you'll learn in Elixir that might just completely rewire your brain! Of course, we can still use = for basic assignment: name = \"Jesse\" But what's actually happening here is that Elixir is matching the left side against the right side, binding matched variables along the way. This becomes powerful when you start matching against more complex data structure",
+      "date": "2026-02-28",
+      "topics": [
+        "equality",
+        "elixir",
+        "syntax"
+      ],
+      "description_html": "<p>In most languages, <code>=</code> is merely an <em>assignment</em> operator. In <a href=\"https://elixir-lang.org/\">Elixir</a>, <code>=</code> is actually called the <em>match operator</em>, and it's one of the first things you'll learn in Elixir that might just completely rewire your brain!</p> <p>Of course, we can still use <code>=</code> for basic assignment:</p> <pre><code>name = \"Jesse\"\n</code></pre> <p>But what's actually happening here is that Elixir is <em>matching</em> the left side against the right side, binding matched variables along the way.</p> <p>This becomes powerful when you start matching against more complex data structures:</p>…"
+    },
+    {
+      "link": "https://jesseleite.com/2025/the-glorious-pipe-operator",
+      "title": "The Glorious Pipe Operator",
+      "description": "One of the first game-changing features people learn about in functional programming is the pipe operator, which allows us to pass and transform data fluently through a pipeline. In Elixir , the |> operator simply takes the result of an expression on the left side, and passes it as the first argument to the next function on the right side: names |> Enum.sort() |> Enum.uniq() This is essentially equivalent to passing the output of sort() directly into uniq() : Enum.uniq(Enum.sort(names)) The most",
+      "date": "2025-09-22",
+      "topics": [
+        "elixir"
+      ],
+      "description_html": "<p>One of the first game-changing features people learn about in functional programming is the pipe operator, which allows us to pass and transform data fluently through a pipeline.</p> <p>In <a href=\"https://elixir-lang.org/\">Elixir</a>, the <code>|&gt;</code> operator simply takes the <em>result</em> of an expression on the left side, and passes it as the <em>first argument</em> to the next function on the right side:</p> <pre><code>names |&gt; Enum.sort() |&gt; Enum.uniq()\n</code></pre> <p>This is essentially equivalent to passing the output of <code>sort()</code> directly into <code>uniq()</code>:</p> <pre><code>Enum.uniq(Enum.sort(names))\n</code></pre> <p>The most o…</p>"
+    }
+  ]
+}

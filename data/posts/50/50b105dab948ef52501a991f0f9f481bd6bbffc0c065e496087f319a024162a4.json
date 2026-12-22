@@ -1,0 +1,36 @@
+{
+  "url": "https://www.cloudnull.io/rss/",
+  "posts": [
+    {
+      "link": "https://www.cloudnull.io/2026/11/intel-arc-pro-battlemage-in-openstack-gpu-passthrough-with-genestack/",
+      "title": "Intel Arc Pro Battlemage in OpenStack: GPU Passthrough with Genestack",
+      "description": "A couple of years ago, I wrote about using Intel integrated graphics as virtual GPUs in OpenStack . That experiment started out of curiosity, mostly because there wasn't much documentation covering Intel SR-IOV GPUs in OpenStack, and I wanted to see how well the technology worked. The result was a functional vGPU deployment using a couple of Lenovo M70Q systems, Intel integrated graphics, and OpenStack. Nothing particularly exotic, but it demonstrated how easily accelerators could be exposed thr",
+      "date": "2026-11-12",
+      "topics": [
+        "gpu",
+        "pc-hardware"
+      ],
+      "description_html": "<img src=\"https://images.unsplash.com/photo-1781100875320-16fa03216e2e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTc3M3wwfDF8c2VhcmNofDN8fGJhdHRsZSUyMG1hZ2UlMjBsZWdvfGVufDB8fHx8MTc5NDQ1NzUwMXww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=2000\" alt=\"Intel Arc Pro Battlemage in OpenStack: GPU Passthrough with Genestack\"><p>A couple of years ago, I wrote about <a href=\"https://www.cloudnull.io/2024/08/igpu-as-vgpu/\">using Intel integrated graphics as virtual GPUs in OpenStack</a>. That experiment started out of curiosity, mostly because there wasn't much documentation covering Intel SR-IOV GPUs in OpenStack, and I wanted to see how well the technology worked.</p><p>The result was a functional vGPU deployment using a couple of Lenovo M70Q systems, Intel integrated graphics, and OpenStack. Nothing particularly exotic, but it demonstrated how easily accelerators could be exposed throu…</p>"
+    },
+    {
+      "link": "https://www.cloudnull.io/2026/09/lmcache-swifts-s3api-and-the-shim-i-did-not-want-to-write/",
+      "title": "LMCache, Swift's s3api, and the Shim I Did Not Want to Write",
+      "description": "I run inference nodes for Erebine . Each node is vLLM with LMCache bolted to the side of it in multiprocess mode: L1 is a slab of CPU memory the engine spills KV cache into, and L2 is whatever durable thing you point an adapter at. For months L2 was a directory on the same disk as the model store, which is the storage equivalent of keeping your spare tire in the trunk of the car you are currently driving into a lake. I wanted two things. A disk tier on its own block device that could not fill th",
+      "date": "2026-09-09",
+      "topics": [
+        "data-storage"
+      ],
+      "description_html": "<img src=\"https://images.unsplash.com/photo-1649775547463-1b4f16c8feed?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTc3M3wwfDF8c2VhcmNofDE2fHxzdXBlcmNoYXJnZXIlMjBlbmdpbmUlMjBjcmFzaHxlbnwwfHx8fDE3ODg5Mzc1ODd8MA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=2000\" alt=\"LMCache, Swift's s3api, and the Shim I Did Not Want to Write\"><p>I run inference nodes for <a href=\"https://erebine.ai/?ref=cloudnull.io\">Erebine</a>. Each node is vLLM with LMCache bolted to the side of it in multiprocess mode: L1 is a slab of CPU memory the engine spills KV cache into, and L2 is whatever durable thing you point an adapter at. For months L2 was a directory on the same disk as the model store, which is the storage equivalent of keeping your spare tire in the trunk of the car you are currently driving into a lake.</p><p>I wanted two things. A disk tier on its own block device that could not fill<br>that…</p>"
+    },
+    {
+      "link": "https://www.cloudnull.io/2026/05/the-substrate/",
+      "title": "The Substrate",
+      "description": "I've been quite these past couple months, heads down, busy, but tinkering. I don't have a destination for this post, but I'm happily trotting on a path to some destination. So come with me as I meander. I think when I started actually knowing what I was doing in this industry, I wanted cloud infrastructure to feel honest. Not magical, not abstract, not \"elastic\" in the brochure sense. Honest . If a request hit a server and the server was sick, I wanted to know. If a workload was waiting in line,",
+      "date": "2026-05-25",
+      "topics": [
+        "cloud"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/9b/96/9b961ebe-72b7-4011-99f1-20d7594dd789/content/images/2026/05/8F194F7E-1D6F-4FE3-9F1C-54B109820F84_1_105_c-1.jpeg\" alt=\"The Substrate\"><p>I've been quite these past couple months, heads down, busy, but tinkering. I don't have a destination for this post, but I'm happily trotting on a path to some destination. So come with me as I meander.</p><p>I think when I started actually knowing what I was doing in this industry, I wanted cloud infrastructure to feel honest. Not magical, not abstract, not \"elastic\" in the brochure sense. <em>Honest</em>. If a request hit a server and the server was sick, I wanted to know. If a workload was waiting in line, I…</p>"
+    }
+  ]
+}

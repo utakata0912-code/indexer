@@ -1,0 +1,33 @@
+{
+  "url": "https://tauraamui.site/feed.xml",
+  "posts": [
+    {
+      "link": "https://tauraamui.site/blog/tsv-a-tour-with-real-footage",
+      "title": "TSV: a tour, with real footage",
+      "description": "Every NVR I've come across, the open source ones anyway (Frigate, ZoneMinder, Shinobi, Moonfire), is built the same way. The video goes in one place, and everything it knows about the video, what happened and when, goes in a database somewhere else. TSV doesn't have a database at all. The events live inside the video file itself, in the same file as the footage they point at. I've looked pretty hard and I couldn't find another NVR that works like this. The closest thing is the big closed boxes,",
+      "date": "2026-12-11",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<p>Every NVR I've come across, the open source ones anyway (Frigate, ZoneMinder, Shinobi, Moonfire), is built the same way. The video goes in one place, and everything it knows about the video, what happened and when, goes in a database somewhere else. TSV doesn't have a database at all. The events live inside the video file itself, in the same file as the footage they point at.</p> <p>I've looked pretty hard and I couldn't find another NVR that works like this. The closest thing is the big closed boxes,…</p>"
+    },
+    {
+      "link": "https://tauraamui.site/blog/why-i-wrote-my-own-cctv-format",
+      "title": "Why I wrote my own CCTV format",
+      "description": "I have a camera on my drive. What I want from it is simple: \"show me every car today\", quickly, from a box that does other things too. Every NVR I tried answers that question in two steps. Events sit in a database, footage sits in a pile of segment files, and every search is a database query followed by a hunt for the right segment and a seek to the right moment. So I wrote TSV, a container where the events and the video share the same file. One file per camera per hour Each file starts with a f",
+      "date": "2026-12-05",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<p>I have a camera on my drive. What I want from it is simple: \"show me every car today\", quickly, from a box that does other things too. Every NVR I tried answers that question in two steps. Events sit in a database, footage sits in a pile of segment files, and every search is a database query followed by a hunt for the right segment and a seek to the right moment.</p> <p>So I wrote TSV, a container where the events and the video share the same file.</p> <h3>One file per camera per hour</h3> <p>Each file starts with a f…</p>"
+    },
+    {
+      "link": "https://tauraamui.site/blog/minecraft-prism-rollback-bug",
+      "title": "When rollback brings the blocks back",
+      "description": "I run a small Minecraft server for my family. Like a lot of server owners, I use Prism to log every block change and roll back griefing and accidents. The command I use most is something like this: /pr rollback since:10m p:tauraamui r:100 That means \"undo everything this player did in the last ten minutes, within 100 blocks of me.\" I'd always assumed this put the area back how it was. Yesterday I found out it doesn't, at least not always. The symptom I'd been building a few test blocks of red ne",
+      "date": "2026-11-06",
+      "topics": [],
+      "description_html": "<p>I run a small Minecraft server for my family. Like a lot of server owners, I use <strong>Prism</strong> to log every block change and roll back griefing and accidents. The command I use most is something like this:</p><pre><code>/pr rollback since:10m p:tauraamui r:100</code></pre><p>That means \"undo everything this player did in the last ten minutes, within 100 blocks of me.\" I'd always assumed this put the area back how it was. Yesterday I found out it doesn't, at least not always.</p><h2>The symptom</h2><p>I'd been building a few test blocks of red nether…</p>"
+    }
+  ]
+}

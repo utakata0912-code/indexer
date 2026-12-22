@@ -1,0 +1,33 @@
+{
+  "url": "https://www.cs.cornell.edu/~asampson/blog.xml",
+  "posts": [
+    {
+      "link": "https://www.cs.cornell.edu/~asampson/blog/flash.html",
+      "title": "A Fake Shell for Pangenomics",
+      "description": "I have been working on an efficient toolkit for pangenomics, called FlatGFA . Relative to other pangenomics tools like odgi , FlatGFA has only one trick: a zero-copy data format. The in-memory data format is identical to the on-disk format, so FlatGFA can skip all serialization and deserialization costs; opening a file consists of an mmap(2) . For unfairly cherry-picked workloads , FlatGFA can be thousands of times faster than odgi. Now comes the hard part: I want my genomicist colleagues to act",
+      "date": "2026-06-25",
+      "topics": []
+    },
+    {
+      "link": "https://www.cs.cornell.edu/~asampson/blog/buildingblocks.html",
+      "title": "Back to the Building Blocks’ Building Blocks",
+      "description": "This post is based on a keynote I gave at Dagstuhl Seminar #26042, Trustworthy System Architectures for the Age of Custom Silicon . Many thanks to the seminar's organizers and to the Dagstuhl staff for a fun and enlightening workshop. If there are hardware engineers who love Verilog, I haven’t met them. Almost universally, the attitude toward Verilog seems to be that it’s frustrating, ridiculous, error-prone, and the only pragmatic choice. Verilog is inescapable because it is the input format to",
+      "date": "2026-05-26",
+      "topics": [
+        "cpus",
+        "fpgas"
+      ]
+    },
+    {
+      "link": "https://www.cs.cornell.edu/~asampson/blog/gator.html",
+      "title": "Geometry Bugs and Geometry Types",
+      "description": "The diffuse component of the classic Phong lighting model , implemented (probably) correctly. The Phong lighting model is the “hello world” of 3D rasterization effects. Implementing it seems like an appropriate level of challenge for me, a total graphics neophyte. Even a textbook rendering effect, however, entails some geometric thinking that in turn creates the possibility for its own special category of bug. Let’s follow our nose and run into some geometry bugs. Phong lighting has three parts:",
+      "date": "2024-08-08",
+      "topics": [
+        "light",
+        "optics",
+        "generative-art"
+      ]
+    }
+  ]
+}

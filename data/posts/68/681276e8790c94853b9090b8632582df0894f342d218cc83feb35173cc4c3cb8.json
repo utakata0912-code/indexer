@@ -1,0 +1,40 @@
+{
+  "url": "https://www.petekeen.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.petekeen.net/homelab-ingress-with-deterministic-ipv6/",
+      "title": "Homelab Ingress With Deterministic IPv6",
+      "description": "In my last post I talked in general about how my homelab is set up. In this piece I'm going to explore one of the more interesting aspects of the stack in more depth: my web ingress. The canonical homelab Docker-based ingress is Caddy, Traefik, or Nginx Proxy Manager sitting on a shared Docker bridge with every other web-facing container. This is easy and understandable and also a security trap. I wanted a harder network boundary between my stacks so I run Caddy with host networking and reach se",
+      "date": "2026-08-11",
+      "topics": [
+        "ipv6",
+        "docker"
+      ],
+      "description_html": "<p>In my <a href=\"https://www.petekeen.net/homelab-resolved\">last post</a> I talked in general about how my homelab is set up. In this piece I'm going to explore one of the more interesting aspects of the stack in more depth: my web ingress.</p> <p>The canonical homelab Docker-based ingress is Caddy, Traefik, or Nginx Proxy Manager sitting on a shared Docker bridge with every other web-facing container. This is easy and understandable and also a security trap.</p> <p>I wanted a harder network boundary between my stacks so I run Caddy with host networking and reach se…</p>"
+    },
+    {
+      "link": "https://www.petekeen.net/homelab-resolved/",
+      "title": "Rebuilding My Homelab with Compose, Ruby, IPv6, and No Kubernetes",
+      "description": "A little less than a year ago I wrote : Everything is in shambles. One machine is dead and probably not coming back. Services are randomly scattered amongst the survivors. My Kubernetes project is kinda-sorta paused. This post is an addendum to that one, where I'm going to give an overview of what I've settled on, as much as one can settle in a homelab. To recap a bit, in the previous post I had a bunch of machines that were mashed together into something resembling a coherent cluster: hypnotoad",
+      "date": "2026-07-10",
+      "topics": [
+        "homelab",
+        "kubernetes",
+        "compute-clusters"
+      ],
+      "description_html": "<p>A little less than a year ago <a href=\"https://www.petekeen.net/homelab-failure-domains\">I wrote</a>:</p> <blockquote> <p>Everything is in shambles.</p> </blockquote> <blockquote> <p>One machine is dead and probably not coming back. Services are randomly scattered amongst the survivors. My Kubernetes project is kinda-sorta paused.</p> </blockquote> <p>This post is an addendum to that one, where I'm going to give an overview of what I've settled on, as much as one can settle in a homelab.</p> <p>To recap a bit, in the previous post I had a bunch of machines that were mashed together into something resembling a coherent cluster:</p> <ul> <li><code>hypnotoad</code>,…</li></ul>"
+    },
+    {
+      "link": "https://www.petekeen.net/homelab-failure-domains/",
+      "title": "Homelab Failure Domains",
+      "description": "Everything is in shambles. One machine is dead and probably not coming back. Services are randomly scattered amongst the survivors. My Kubernetes project is kinda-sorta paused. I'm unnerved and want to get it all sorted out, but I need to do some thinking out loud first. My infrastructure currently consists of: Omicron, a Kubernetes cluster that is just barely functioning. It is currently running this site, VMSave, and basically nothing else. Consists of hypnotoad , crushinator , and a control p",
+      "date": "2025-09-25",
+      "topics": [
+        "kubernetes",
+        "homelab",
+        "compute-clusters"
+      ],
+      "description_html": "<p>Everything is in shambles.</p> <p>One machine is dead and probably not coming back. Services are randomly scattered amongst the survivors. My Kubernetes project is kinda-sorta paused.</p> <p>I'm unnerved and want to get it all sorted out, but I need to do some thinking out loud first.</p> <p>My infrastructure currently consists of:</p> <ul> <li> <p>Omicron, a Kubernetes cluster that is just barely functioning. It is currently running this site, VMSave, and basically nothing else. Consists of <code>hypnotoad</code>, <code>crushinator</code>, and a control pla…</p></li></ul>"
+    }
+  ]
+}

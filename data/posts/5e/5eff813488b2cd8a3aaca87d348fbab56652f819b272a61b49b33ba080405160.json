@@ -1,0 +1,38 @@
+{
+  "url": "https://336699.org/feed",
+  "posts": [
+    {
+      "link": "https://336699.org/learn-regex-the-easy-way-part-7-capturing-groups-and-backreferences",
+      "title": "Learn Regex the Easy Way, Part 7: Capturing Groups and Backreferences",
+      "description": "Quick Recap # In Part 6 , we learned about alternation with | , grouping with parentheses, and non-capturing groups (?:...) . We saw that parentheses serve double duty: grouping for quantifiers and capturing matched text. Now let’s dig into the capturing side. Parentheses Capture What They Match # When you use regular parentheses (...) , the engine saves whatever text matched inside them. The first set of parentheses is group 1, the second is group 2, and so on. The numbering goes left to right",
+      "date": "2026-08-30",
+      "topics": [
+        "syntax",
+        "regex"
+      ],
+      "description_html": "<h2>Quick Recap <a href=\"https://336699.org/learn-regex-the-easy-way-part-7-capturing-groups-and-backreferences#quick-recap_2\">#</a></h2> <p>In <a href=\"https://336699.org/learn-regex-the-easy-way-part-6-alternation-and-grouping\">Part 6</a>, we learned about alternation with <code>|</code>, grouping with parentheses, and non-capturing groups <code>(?:...)</code>. We saw that parentheses serve double duty: grouping for quantifiers and capturing matched text. Now let’s dig into the capturing side.</p> <h2>Parentheses Capture What They Match <a href=\"https://336699.org/learn-regex-the-easy-way-part-7-capturing-groups-and-backreferences#parentheses-capture-what-they-match_2\">#</a></h2> <p>When you use regular parentheses <code>(...)</code>, the engine saves whatever text matched inside them. The first set of parentheses is group 1, the second is group 2, and so on. The numbering goes left to right base…</p>"
+    },
+    {
+      "link": "https://336699.org/learn-regex-the-easy-way-part-6-alternation-and-grouping",
+      "title": "Learn Regex the Easy Way, Part 6: Alternation and Grouping",
+      "description": "Quick Recap # In Part 5 , we covered metacharacters, escaping with backslash, and the dot wildcard. We learned the 14 special characters and how to match them literally. Now let’s combine patterns with “or” logic and control what our quantifiers apply to. The Pipe Means OR # The pipe character | means “or” in regex. cat|dog matches either “cat” or “dog.” Grouping with Parentheses # Here’s where it gets critical. Without parentheses, the pipe applies to everything on each side: cat|dog food # Mat",
+      "date": "2026-04-15",
+      "topics": [
+        "regex",
+        "syntax"
+      ],
+      "description_html": "<h2>Quick Recap <a href=\"https://336699.org/learn-regex-the-easy-way-part-6-alternation-and-grouping#quick-recap_2\">#</a></h2> <p>In <a href=\"https://336699.org/learn-regex-the-easy-way-part-5-the-dot-escaping-and-special-characters\">Part 5</a>, we covered metacharacters, escaping with backslash, and the dot wildcard. We learned the 14 special characters and how to match them literally. Now let’s combine patterns with “or” logic and control what our quantifiers apply to.</p> <h2>The Pipe Means OR <a href=\"https://336699.org/learn-regex-the-easy-way-part-6-alternation-and-grouping#the-pipe-means-or_2\">#</a></h2> <p>The pipe character <code>|</code> means “or” in regex. <code>cat|dog</code> matches either “cat” or “dog.”</p> <h2>Grouping with Parentheses <a href=\"https://336699.org/learn-regex-the-easy-way-part-6-alternation-and-grouping#grouping-with-parentheses_2\">#</a></h2> <p>Here’s where it gets critical. Without parentheses, the pipe applies to everything on each side:</p> <pre><code>cat|dog food    # Matc…</code></pre>"
+    },
+    {
+      "link": "https://336699.org/learn-regex-the-easy-way-part-5-the-dot-escaping-and-special-characters",
+      "title": "Learn Regex the Easy Way, Part 5: The Dot, Escaping, and Special Characters",
+      "description": "Quick Recap # In Part 4 , we covered quantifiers: * (zero or more), + (one or more), ? (optional), and {n,m} (specific counts). We also learned that quantifiers apply to the element directly before them. Now let’s talk about the characters regex treats as special and how to handle them. The 14 Metacharacters # Regex has 14 characters that have special meaning. These are called metacharacters : . * + ? ^ $ { } [ ] ( ) | \\ When the engine sees any of these, it doesn’t treat them as literal charact",
+      "date": "2026-04-15",
+      "topics": [
+        "syntax",
+        "regex"
+      ],
+      "description_html": "<h2>Quick Recap <a href=\"https://336699.org/learn-regex-the-easy-way-part-5-the-dot-escaping-and-special-characters#quick-recap_2\">#</a></h2> <p>In <a href=\"https://336699.org/learn-regex-the-easy-way-part-4-quantifiers\">Part 4</a>, we covered quantifiers: <code>*</code> (zero or more), <code>+</code> (one or more), <code>?</code> (optional), and <code>{n,m}</code> (specific counts). We also learned that quantifiers apply to the element directly before them. Now let’s talk about the characters regex treats as special and how to handle them.</p> <h2>The 14 Metacharacters <a href=\"https://336699.org/learn-regex-the-easy-way-part-5-the-dot-escaping-and-special-characters#the-14-metacharacters_2\">#</a></h2> <p>Regex has 14 characters that have special meaning. These are called <strong>metacharacters</strong>:</p> <pre><code>.  *  +  ?  ^  $  {  }  [  ]  (  )  |  \\\n</code></pre> <p>When the engine sees any of these, it doesn’t treat them as literal character…</p>"
+    }
+  ]
+}

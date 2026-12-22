@@ -1,0 +1,35 @@
+{
+  "url": "https://blokhin.us/rss.xml",
+  "posts": [
+    {
+      "link": "https://blokhin.us/notes/gridcore-gpu-scheduler/",
+      "title": "A GPU Scheduler for Local LLMs: What Broke on Real Hardware",
+      "description": "Several things want my GPU at the same time: the chat I'm typing into, a coding agent, an indexer working through incoming documents, and a model that reads my screenshots. There is one card — an RTX 4060 Ti with 16 GB. Give each app its own llama-server and they know nothing about each other: while memory lasts, they split the GPU evenly, and when it runs out, something crashes. Ollama loads models while they fit and unloads idle ones to make room, but it serves waiting requests in the order th",
+      "date": "2026-10-01",
+      "topics": [
+        "llms",
+        "gpu",
+        "pc-hardware"
+      ]
+    },
+    {
+      "link": "https://blokhin.us/notes/background-agents-without-frameworks/",
+      "title": "Agents in the Background: No LangGraph, No LangChain Required",
+      "description": "Someone recently asked me how I set up agents to run in the background — watching a folder, polling a website — and whether I use a framework like LangGraph or LangChain for it. Short answer: no, neither. My setup is considerably more boring than that, and I think that is exactly why it keeps running for years instead of until the next major version of a framework. Three moving parts Everything I have running in the background comes down to three independent pieces. The agent is a long-lived pro",
+      "date": "2026-08-15",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ]
+    },
+    {
+      "link": "https://blokhin.us/notes/claude-code-auto-mode/",
+      "title": "Claude Code Auto Mode: The \"Allow\" Button Was Never Protecting You",
+      "description": "Anthropic is switching Claude Code to Auto Mode by default, and to me this is one of the biggest developer stories of the past few days. The change itself: the agent acts without constant permission prompts, and before each tool call a separate classifier decides whether the action is destructive, outside the scope of the task, or the result of a prompt injection. The change has sparked a heated debate, and a lot of the reaction is negative. As I see it, the whole argument boils down to one ques",
+      "date": "2026-08-10",
+      "topics": [
+        "claude-code"
+      ]
+    }
+  ]
+}

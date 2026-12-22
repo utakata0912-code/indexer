@@ -1,0 +1,35 @@
+{
+  "url": "https://dipkumar.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://dipkumar.dev/posts/llm/llm-knows-whats-on-your-wrist/",
+      "title": "LLM knows what's on your wrist",
+      "description": "If you’re into watches, you’re probably always looking at what’s on everyone else’s wrist. I like watches, though I’m usually happier looking at Veblen goods than buying them. Give a watch enthusiast a minute and they’ll explain the movement, the brand’s history, and three tiny details on the dial that you and I would never have noticed. By the end of it, I’m looking up a watch I had no intention of buying. So, I wondered how much of that an LLM could do from a photo. Could it tell me the brand?",
+      "date": "2026-11-29",
+      "topics": [
+        "watches",
+        "llms"
+      ]
+    },
+    {
+      "link": "https://dipkumar.dev/posts/llm/wordmaze/",
+      "title": "Wordmaze: a one-shot, verifier-graded puzzle for RL",
+      "description": "I wanted an RL task I could grade with a plain Python function [1] Lambert et al. (2024) · Tülu 3 (RLVR) · arXiv:2411.15124 : no judge model, no human labels. Something a frontier model finds easy and a small one finds hard, so the gap between them is what RL has to close. Wordle is the usual pick, but it drags along multi-turn state and a reward surface that's easy to hack [2] Amodei et al. (2016) · Concrete Problems in AI Safety · arXiv:1606.06565 . So I built a different one. Numbers first. O",
+      "date": "2026-06-03",
+      "topics": [
+        "reinforcement-learning",
+        "python"
+      ]
+    },
+    {
+      "link": "https://dipkumar.dev/posts/agents/claude-managed-agents-gotchas/",
+      "title": "Claude Managed Agents: sharp edges and gotchas",
+      "description": "What Are Managed Agents? Anthropic released Managed Agents in April 2026. The idea is simple: instead of building your own agent loop, tool execution sandbox, and session persistence, Anthropic hosts all of it for you. You define an Agent (model + system prompt + tools), create an Environment (a sandboxed Ubuntu container), and spin up Sessions that run your agent against real tasks. The interaction is event-driven over SSE. You send user messages in, you get agent actions out. Anthropic runs th",
+      "date": "2026-04-26",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ]
+    }
+  ]
+}

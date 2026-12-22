@@ -1,0 +1,34 @@
+{
+  "url": "https://planetozh.com/feed/",
+  "posts": [
+    {
+      "link": "https://planetozh.com/blog/2026/10/a-per-repo-untracked-gitignore-local/",
+      "title": "A per-repo, untracked `.gitignore-local`",
+      "description": "You have files that you want to ignore, but that have no business being in the project's .gitignore : a a local test script, some draft assets. Adding them to .gitignore would mean committing your personal clutter for everyone. Leaving them alone means git status keeps nagging about untracked files. Git has a built-in answer for this, .git/info/exclude , but it's tucked away inside .git/ where I never look, and I tend to forget what's in it. I wanted something visible, right at the root of the r",
+      "date": "2026-10-11",
+      "topics": [
+        "git"
+      ]
+    },
+    {
+      "link": "https://planetozh.com/blog/2026/06/allowing-weird-characters-in-yourls-short-urls/",
+      "title": "Allowing weird characters in YOURLS short URLs",
+      "description": "One of the most recurring support requests we get for YOURLS goes like this: \"How do I get a - (or a / , or a : ) into my keywords?\" People want pretty customshort URLs like sho.rt/my-talk or sho.rt/v2:final , and by default YOURLS won't let them. The short answer is \"use the get_shorturl_charset filter.\" The long answer is that, depending on the character, that filter is either the whole solution or just the start of one. Here's why, with the colon as the interesting case. The easy case: the hy",
+      "date": "2026-06-23",
+      "topics": [
+        "urls",
+        "unicode",
+        "syntax"
+      ]
+    },
+    {
+      "link": "https://planetozh.com/blog/2026/06/my-favorite-git-alias/",
+      "title": "My favorite Git alias",
+      "description": "My favorite git alias: gcm to git checkout main|master, fetch, and pull # checkout to default branch gcm() { git fetch && git checkout $(git remote show origin | sed -n '/HEAD branch/s/.*: //p') } (Put this in your .bashrc or something)",
+      "date": "2026-06-16",
+      "topics": [
+        "git"
+      ]
+    }
+  ]
+}

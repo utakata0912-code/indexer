@@ -1,0 +1,38 @@
+{
+  "url": "https://toonk.io/rss/index.html",
+  "posts": [
+    {
+      "link": "http://toonk.io/introducing-teraplane-a-programmable-data-plane-in-go/",
+      "title": "Introducing Teraplane: a programmable data plane in Go",
+      "description": "A 100G software router, a programmable packet processing engine, and a whole lot of fun with Go. Source code: https://github.com/atoonk/teraplane If you've followed my blog over the last few years, you probably know by now that I really enjoy making packets go fast in software. I'm a network engineer at heart, but I also really enjoy writing software, particularly in Go. Combining those two has kept me quite entertained over the last few months :) This summer, I started working on a project that",
+      "date": "2026-12-12",
+      "topics": [
+        "golang",
+        "networking"
+      ],
+      "description_html": "<img src=\"http://toonk.io/content/images/2026/12/teraplane-hero-2000x1125--2--1.png\" alt=\"Introducing Teraplane: a programmable data plane in Go\"><p><em>A 100G software router, a programmable packet processing engine, and a whole lot of fun with Go. Source code: <a href=\"https://github.com/atoonk/teraplane\">https://github.com/atoonk/teraplane</a></em></p> <p>If you've followed my blog over the last few years, you probably know by now that I really enjoy making packets go fast in software. I'm a network engineer at heart, but I also really enjoy writing software, particularly in Go. Combining those two has kept me quite entertained over the last few months :)</p> <p>This summer, I started working on a project that…</p>"
+    },
+    {
+      "link": "http://toonk.io/five-ways-to-authenticate-a-tailscale-device-from-laptops-to-on-demand-sandboxes/",
+      "title": "Five ways to authenticate a Tailscale device",
+      "description": "From a simple browser login to creating short-lived, user-owned machines with one click. I've been using Tailscale for years, and quite a bit more since joining Tailscale earlier this year. For most of that time, getting a device onto my tailnet was simple: install Tailscale, sign in through a browser, done. But what if the device isn't your laptop? Maybe it's a CI runner, a hundred servers, or a disposable sandbox someone just created through a web portal. That last one is what got me experimen",
+      "date": "2026-11-24",
+      "topics": [
+        "tailscale"
+      ],
+      "description_html": "<img src=\"https://images.unsplash.com/photo-1486325212027-8081e485255e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTc3M3wwfDF8c2VhcmNofDV8fHRvcm9udG98ZW58MHx8fHwxNzk1NTM0MzEwfDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=2000\" alt=\"Five ways to authenticate a Tailscale device\"><p><em>From a simple browser login to creating short-lived, user-owned machines with one click.</em></p><p>I've been using Tailscale for years, and quite a bit more since joining Tailscale earlier this year. For most of that time, getting a device onto my tailnet was simple: install Tailscale, sign in through a browser, done.</p><p>But what if the device isn't your laptop? Maybe it's a CI runner, a hundred servers, or a disposable sandbox someone just created through a web portal.</p><p>That last one is what got me experimentin…</p>"
+    },
+    {
+      "link": "http://toonk.io/wireguard-dpdk/",
+      "title": "WireGuard at 40 Mpps with DPDK, in Go",
+      "description": "Over the last few months, I’ve been spending a lot of time experimenting with high-performance packet processing in Go. A lot of that work turned into packetio , one Go API for sending and receiving packets using DPDK, AF_XDP and Mellanox Direct Verbs. I’ve built a few things on top of it already. wireblast is a packet generator, and last weekend I wrote about Watch the Net , a fast Internet scanner. This weekend I finally got around to writing up something I’ve been working on for a little whil",
+      "date": "2026-09-27",
+      "topics": [
+        "vpn",
+        "networking",
+        "golang"
+      ],
+      "description_html": "<img src=\"https://images.unsplash.com/photo-1486411959861-41a3eb8da389?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTc3M3wwfDF8c2VhcmNofDIxfHx2YW5jb3V2ZXIlMjBib2F0fGVufDB8fHx8MTc5MDU2NDY1M3ww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=2000\" alt=\"WireGuard at 40 Mpps with DPDK, in Go\"><p>Over the last few months, I’ve been spending a lot of time experimenting with high-performance packet processing in Go. A lot of that work turned into <a href=\"https://toonk.io/packetio/index.html\">packetio</a>, one Go API for sending and receiving packets using DPDK, AF_XDP and Mellanox Direct Verbs.</p> <p>I’ve built a few things on top of it already. <a href=\"https://toonk.io/wireblast-building-a-line-rate-packet-generator-in-go-with-af_xdp/index.html\">wireblast</a> is a packet generator, and last weekend I wrote about <a href=\"https://toonk.io/blog-watch-the-net/index.html\">Watch the Net</a>, a fast Internet scanner.</p> <p>This weekend I finally got around to writing up something I’ve been working on for a little while:…</p>"
+    }
+  ]
+}

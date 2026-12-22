@@ -1,0 +1,37 @@
+{
+  "url": "https://ptupitsyn.github.io/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Simplest Chat App Ever with GridGain Continuous Query",
+      "description": "Scalable distributed chat app in 13 lines of code? Yes, please! The Code Put the code below into a chat.cs file and run it with dotnet run chat.cs <your-name> : # : package GridGain . Ignite @ 9.1 . 16 using Apache.Ignite ; using Apache.Ignite.Table ; using var client = await IgniteClient . StartAsync ( new ( \"localhost\" )); await client . Sql . ExecuteScriptAsync ( \"CREATE TABLE IF NOT EXISTS CHAT(id uuid PRIMARY KEY, msg varchar)\" ); var table = ( await client . Tables . GetTableAsync ( \"CHAT\"",
+      "date": "2026-01-29",
+      "topics": [
+        "chat",
+        "messaging-apps"
+      ],
+      "description_html": "<p>Scalable distributed chat app in 13 lines of code? Yes, please!</p> <h1>The Code</h1> <p>Put the code below into a <code>chat.cs</code> file and run it with <code>dotnet run chat.cs &lt;your-name&gt;</code>:</p> <pre><code>#:package GridGain.Ignite@9.1.16\nusing Apache.Ignite;\nusing Apache.Ignite.Table;\n\nusing var client = await IgniteClient.StartAsync(new(\"localhost\"));\nawait client.Sql.ExecuteScriptAsync(\"CREATE TABLE IF NOT EXISTS CHAT(id uuid PRIMARY KEY, msg varchar)\");\nvar table = (await client.Tables.GetTableAsync(\"CHAT\"))!.RecordBinaryView;\n\n_ = Task.R…</code></pre>"
+    },
+    {
+      "link": null,
+      "title": ".NET Compute in Apache Ignite 3.1",
+      "description": "Apache Ignite 3.1 was released last week, and one of the major new features is .NET Compute support. We can now implement compute jobs in .NET, deploy them to the cluster, and call them from any client. Let’s try it out! Run the Demo Code first - talk later. Clone: git clone https://github.com/ptupitsyn/ignite3-dotnet-compute cd ignite3-dotnet-compute Start the Ignite cluster: docker compose up -d Run the demo: cd IgniteCompute dotnet run How It Works In the demo, we have: Started a 3-node Ignit",
+      "date": "2025-11-03",
+      "topics": [
+        "compute-clusters"
+      ],
+      "description_html": "<p><a href=\"https://ignite.apache.org/\">Apache Ignite 3.1</a> was <a href=\"https://ignite.apache.org/blog/whats-new-in-apache-ignite-3-1.html\">released</a> last week, and one of the major new features is .NET Compute support. We can now implement compute jobs in .NET, deploy them to the cluster, and call them from any client. Let’s try it out!</p> <h1>Run the Demo</h1> <p><a href=\"https://github.com/ptupitsyn/ignite3-dotnet-compute\">Code</a> first - talk later.</p> <p>Clone:</p> <pre><code>git clone https://github.com/ptupitsyn/ignite3-dotnet-compute\ncd ignite3-dotnet-compute\n</code></pre> <p>Start the Ignite cluster:</p> <pre><code>docker compose up -d\n</code></pre> <p>Run the demo:</p> <pre><code>cd IgniteCompute\ndotnet run\n</code></pre> <h1>How It Works</h1> <p>In the demo, we have:</p> <ul> <li>Started a 3-node Ignit…</li></ul>"
+    },
+    {
+      "link": null,
+      "title": "How We Test Client Protocol in Apache Ignite.NET",
+      "description": "Client drivers for distributed systems are much more complicated than traditional database drivers. They need to handle data partitioning, cluster topology changes, failover scenarios, and inevitable network issues. In this post, we’ll explore two approaches we use to write integration tests for the Apache Ignite.NET client. Proxy Server Client <--> Proxy <--> Ignite Cluster Apache Ignite partitions data across multiple nodes in a cluster by computing a hash of the primary key. Client drivers un",
+      "date": "2025-10-29",
+      "topics": [
+        "http",
+        "testing"
+      ],
+      "description_html": "<p>Client drivers for distributed systems are much more complicated than traditional database drivers. They need to handle data partitioning, cluster topology changes, failover scenarios, and inevitable network issues. In this post, we’ll explore two approaches we use to write integration tests for the Apache Ignite.NET client.</p> <h1>Proxy Server</h1> <pre><code>Client &lt;--&gt; Proxy &lt;--&gt; Ignite Cluster\n</code></pre> <p>Apache Ignite partitions data across multiple nodes in a cluster by computing a hash of the primary key. Client drivers un…</p>"
+    }
+  ]
+}

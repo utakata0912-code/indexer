@@ -1,0 +1,26 @@
+{
+  "url": "https://www.wiktorzychla.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://www.wiktorzychla.com/2026/10/aspnet-core-userouting-useendpoints.html",
+      "title": "ASP.NET Core UseRouting / UseEndpoints explained",
+      "description": "ASP.NET Core engine is capable of using so called endpoints . The idea is to use the list of your endpoint paths to build a DFA matcher that matches endpoints as fast as possible, no matter if you have 5 or 5000 endpoints. The official documentation explains how routes are defined . The problem of understanding of how internals work is that there are two canonical calls, UseRouting and UseEndpoints and this has been simplified to MapXXX in Minimal API (where each call to Map actually registers a",
+      "date": "2026-10-08",
+      "topics": []
+    },
+    {
+      "link": "https://www.wiktorzychla.com/2026/10/aspnet-core-custom-endpointfilters-vs.html",
+      "title": "ASP.NET Core custom EndpointFilters vs custom Route Constraints",
+      "description": "Before we dig into the topic, let's just peek into the EndpointDataSource collection which groups routes and can be examined at runtime: app.MapGet( \"/debug/endpoints\", async ( IEnumerable<EndpointDataSource> dataSources ) => { var list = new List<object>(); foreach ( var dataSource in dataSources ) { foreach ( var endpoint in dataSource.Endpoints ) { if ( endpoint is RouteEndpoint routeEndpoint ) { // Wyciągamy metadane (np. nasz WymaganyPoziomDostepu, HttpMethodMetadata itp.) var httpMethodMet",
+      "date": "2026-10-08",
+      "topics": []
+    },
+    {
+      "link": "https://www.wiktorzychla.com/2026/10/aspnet-core-custom-middleware-for.html",
+      "title": "ASP.NET Core custom middleware for catching CMS-like paths",
+      "description": "This tiny ASP.NET Core example shows a nice simplification in the new routing model. In old ASP.NET Framework, a custom route could be added to the pipeline. Such custom route could parse incoming paths and leave some extra info in the RouteData dictionary. This extra info could then be used by a custom handler or the MVC handler. In the new model, this extra info could come from just another middleware added to the pipeline. An example. Suppose you build a CMS-like app and you want your routing",
+      "date": "2026-10-07",
+      "topics": []
+    }
+  ]
+}

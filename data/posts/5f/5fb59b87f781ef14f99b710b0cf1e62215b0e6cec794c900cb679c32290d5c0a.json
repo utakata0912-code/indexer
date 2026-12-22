@@ -1,0 +1,35 @@
+{
+  "url": "https://contextgeneric.dev/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://contextgeneric.dev/blog/incoherent-rust-today/",
+      "title": "Try incoherent traits on stable Rust today with CGP",
+      "description": "In March, three blog posts started a discussion about traits and coherence in Rust. Nadrieril's Elaborating Rust Traits to Explicit Trait Proofs and What If Traits Carried Values read trait impls as values passed through a program, and Boxy's An Incoherent Rust used that reading to ask what Rust would look like with incoherent traits , which can opt out of coherence. The discussion has since become a Rust project goal , and Nadrieril and Niko Matsakis have turned to the question of when trait im",
+      "date": "2026-11-29",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>In March, three blog posts started a discussion about traits and coherence in Rust. Nadrieril's <a href=\"https://nadrieril.github.io/blog/2026/03/20/dictionary-passing-style.html\"><strong>Elaborating Rust Traits to Explicit Trait Proofs</strong></a> and <a href=\"https://nadrieril.github.io/blog/2026/03/22/what-if-traits-carried-values.html\"><strong>What If Traits Carried Values</strong></a> read trait impls as values passed through a program, and Boxy's <a href=\"https://www.boxyuwu.blog/posts/an-incoherent-rust/\"><strong>An Incoherent Rust</strong></a> used that reading to ask what Rust would look like with <em>incoherent traits</em>, which can opt out of coherence. The discussion has since become a <a href=\"https://github.com/rust-lang/goals/issues/630\">Rust project goal</a>, and Nadrieril and Niko Matsakis have turned to the question of <a href=\"https://nadrieril.github.io/blog/2026/05/14/when-can-traits-depend-on-themselves.html\">when trait impl…</a></p>"
+    },
+    {
+      "link": "https://contextgeneric.dev/blog/v0.8.0-release/",
+      "title": "CGP v0.8.0 - cargo-cgp, new documentation, and namespaces",
+      "description": "Context-Generic Programming (CGP) v0.8.0 is out! This release is about making CGP easier to learn and maintain. It introduces cargo-cgp, a new tool for one of CGP's longest-standing problems: compile errors that describe the code the macros generated rather than the code you wrote. cargo-cgp explains those errors in your terms. When a provider needs a field your type lacks, for example, it can tell you which field to add, and the expanded documentation explains why the provider needs it. Later,",
+      "date": "2026-11-18",
+      "topics": [
+        "rust-cargo"
+      ],
+      "description_html": "<p><strong><a href=\"https://contextgeneric.dev/docs/\">Context-Generic Programming</a> (CGP) v0.8.0 is out!</strong> This release is about making CGP easier to learn and maintain. It introduces cargo-cgp, a new tool for one of CGP's longest-standing problems: compile errors that describe the code the macros generated rather than the code you wrote. cargo-cgp explains those errors in your terms. When a provider needs a field your type lacks, for example, it can tell you which field to add, and the expanded documentation explains why the provider needs it. Later,…</p>"
+    },
+    {
+      "link": "https://contextgeneric.dev/blog/rustlab-2025-coherence/",
+      "title": "How to stop fighting with coherence and start writing context-generic trait impls - RustLab 2025 transcript",
+      "description": "note The cgp-serde library this talk uses as its demonstration is documented as it is now in the Projects section, including the two-application demo , and Coherence explains the idea the talk presents. This blog post contains the slides and transcript for my presentation of Context-Generic Programming at RustLab 2025 . You can also read the PDF slides or watch the video recording of my presentation on YouTube . Discussion Discuss on GitHub , Reddit , Lobsters , and Hacker News . Abstract Rust o",
+      "date": "2026-03-07",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "note<p>The <a href=\"https://contextgeneric.dev/docs/projects/cgp-serde/\">cgp-serde</a> library this talk uses as its demonstration is documented as it is now in the Projects section, including the <a href=\"https://contextgeneric.dev/docs/projects/cgp-serde/examples/messages/\">two-application demo</a>, and <a href=\"https://contextgeneric.dev/docs/concepts/coherence/\">Coherence</a> explains the idea the talk presents.</p> <p> </p> <p></p> <p>This blog post contains the slides and transcript for my presentation of Context-Generic Programming at <a href=\"https://rustlab.it/talks/how-to-stop-fighting-with-coherence-and-start-writing-context-generic-trait-impls\"><strong>RustLab 2025</strong></a>.</p> <p>You can also read the <a href=\"https://contextgeneric.dev/assets/files/cgp-rustlab-2025-slides-5cfdfdbf9f788446bd34ee857fd9d713.pdf/\"><strong>PDF slides</strong></a> or watch the video recording of my presentation on <a href=\"https://www.youtube.com/watch?v=gXIfP-W9074\">YouTube</a>.</p> <h2>Discussion<a href=\"https://contextgeneric.dev/blog/rustlab-2025-coherence/#discussion\">​</a></h2> <p>Discuss on <a href=\"https://github.com/orgs/contextgeneric/discussions/22\">GitHub</a>, <a href=\"https://www.reddit.com/r/rust/comments/1rn9vii/how_to_stop_fighting_with_coherence_and_start/\">Reddit</a>, <a href=\"https://lobste.rs/s/jreugl/how_stop_fighting_with_coherence_start\">Lobsters</a>, and <a href=\"https://news.ycombinator.com/item?id=47287502\">Hacker News</a>.</p> <h2>Abstract<a href=\"https://contextgeneric.dev/blog/rustlab-2025-coherence/#abstract\">​</a></h2> <p>Rust offers…</p>"
+    }
+  ]
+}

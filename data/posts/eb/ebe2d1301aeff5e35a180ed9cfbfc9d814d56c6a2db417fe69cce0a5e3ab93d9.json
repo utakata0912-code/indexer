@@ -1,0 +1,34 @@
+{
+  "url": "https://me.bertof.net/index.xml",
+  "posts": [
+    {
+      "link": "https://me.bertof.net/publication/anisetti-beyond-2026/",
+      "title": "Beyond Layers: Multi-Layer, Dependency-Aware Collaborative Certification for Distributed Service-Based Applications",
+      "description": null,
+      "date": "2026-09-01",
+      "topics": [
+        "certifications"
+      ]
+    },
+    {
+      "link": "https://me.bertof.net/collaborations/cern-unicos-ai/",
+      "title": "Agentic AI automation of UNICOS application specification processes",
+      "description": "This project is part of the CERN OpenLab summer student programme , hosted by the BE-ICS (Beams Department, Industrial Control Systems) group. It falls under the broader Industrial Edge-Cloud and AI-based Agents initiative, a collaboration between CERN and Siemens exploring how AI can integrate with industrial control systems. We built an AI-powered copilot agent to automate time-consuming and error-prone tasks in the UNICOS (UNified Industrial Control System) application development process. UN",
+      "date": "2026-07-22",
+      "topics": [
+        "using-ai",
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://me.bertof.net/post/garage-s3-lmdb-corruption-postmortem/",
+      "title": "Garage S3: LMDB Corruption Post-Mortem",
+      "description": "Yesterday I was migrating my data from an rclone-mounted bucket to a proper OpenCloud setup backed by my home Garage S3 cluster. Things were going smoothly: files copying over, users importing, the new stack finally taking shape. Then the power went out. When the server came back, Garage refused to start. The LMDB metadata database was completely corrupted, rendering the cluster inoperable. The block data (781k objects, ~57 GB) remained intact on a Btrfs RAID1, but without the LMDB index the map",
+      "date": "2026-07-22",
+      "topics": [
+        "s3-storage",
+        "fault-tolerance"
+      ]
+    }
+  ]
+}

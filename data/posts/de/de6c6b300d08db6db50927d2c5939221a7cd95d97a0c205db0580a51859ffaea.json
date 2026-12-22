@@ -1,0 +1,36 @@
+{
+  "url": "https://nathanmcnulty.com/index.xml",
+  "posts": [
+    {
+      "link": "https://nathanmcnulty.com/media/2026/10/hip-podcast-microsoft-passkey-shift/",
+      "title": "Phishing-Resistant by Default: Microsoft’s Passkey Shift",
+      "description": "I joined Eric Woodruff and Sean Deuby on the HIP Podcast to discuss Microsoft’s Passkey Shift",
+      "date": "2026-10-13",
+      "topics": [
+        "phishing"
+      ],
+      "description_html": "I joined Eric Woodruff and Sean Deuby on the HIP Podcast to discuss Microsoft’s Passkey Shift"
+    },
+    {
+      "link": "https://nathanmcnulty.com/media/2026/07/altered-security-synced-passkeys/",
+      "title": "From Initial Access to Persistence: Abusing Synced Passkeys in Azure",
+      "description": "I joined Altered Security to discuss synced passkey persistence in Azure, registration flows, detection, and remediation.",
+      "date": "2026-07-17",
+      "topics": [
+        "azure",
+        "security-keys"
+      ],
+      "description_html": "I joined Altered Security to discuss synced passkey persistence in Azure, registration flows, detection, and remediation."
+    },
+    {
+      "link": "https://nathanmcnulty.com/notes/entra/audit-device-code-flow/",
+      "title": "Audit device code flow before blocking it",
+      "description": "Have you blocked Device Code flow by default yet? If not, here’s my original Graph PowerShell Beta query with paging and a seven-day window added. It can be very slow, so start with a sensible date range: 1 $since = ( Get-Date ). ToUniversalTime (). AddDays ( -7 ). ToString ( 'yyyy-MM-ddTHH:mm:ssZ' ) 2 Get-MgBetaAuditLogSignIn -All ` 3 -Filter \"createdDateTime ge $since and authenticationProtocol eq 'deviceCode'\" You need the Microsoft Graph Beta Reports module, AuditLog.Read.All , an Entra ID P",
+      "date": "2026-06-18",
+      "topics": [
+        "logging"
+      ],
+      "description_html": "<p>Have you blocked Device Code flow by default yet?</p> <p>If not, here’s my original Graph PowerShell Beta query with paging and a seven-day window added. It can be very slow, so start with a sensible date range:</p> <pre><code>1$since = (Get-Date).ToUniversalTime().AddDays(-7).ToString('yyyy-MM-ddTHH:mm:ssZ')\n2Get-MgBetaAuditLogSignIn -All `\n3 -Filter \"createdDateTime ge $since and authenticationProtocol eq 'deviceCode'\"\n</code></pre><p>You need the Microsoft Graph Beta Reports module, <code>AuditLog.Read.All</code>, an Entra ID P1 or P2 license…</p>"
+    }
+  ]
+}

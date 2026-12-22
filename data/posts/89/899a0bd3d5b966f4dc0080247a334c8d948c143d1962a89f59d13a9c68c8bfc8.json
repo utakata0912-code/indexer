@@ -1,0 +1,37 @@
+{
+  "url": "https://alnovis.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://alnovis.io/blog/phoenix-vs-clickhouse",
+      "title": "Phoenix vs ClickHouse: Why the Argument Keeps Coming Back",
+      "description": "The Argument The system I work on keeps its sales documents in two databases, and every few weeks the same argument comes back to our standup. One side: \"The data is already in Phoenix. Let's build the monthly report there. Why copy anything?\" The report is a GROUP BY over a few months of documents. It runs for minutes, loads the region servers, and the dashboard times out first. The other side: \"It's one document with the wrong status. Just fix it in ClickHouse.\" The fix is an ALTER TABLE ... U",
+      "date": "2026-11-09",
+      "topics": [
+        "databases"
+      ],
+      "description_html": "<h2>The Argument</h2> <p>The system I work on keeps its sales documents in two databases, and every few weeks the same argument comes back to our standup.</p> <p>One side: \"The data is already in Phoenix. Let's build the monthly report there. Why copy anything?\" The report is a <code>GROUP BY</code> over a few months of documents. It runs for minutes, loads the region servers, and the dashboard times out first.</p> <p>The other side: \"It's one document with the wrong status. Just fix it in ClickHouse.\" The fix is an <code>ALTER TABLE ... U…</code></p>"
+    },
+    {
+      "link": "https://alnovis.io/blog/aggregate-is-a-function",
+      "title": "An Aggregate Is a Function, Not a Sum",
+      "description": "Reports Over a Stream of Receipts The system I work on stores sales receipts. Receipts from every cash register arrive through Kafka, and ClickHouse stores them as documents. On top of the raw documents sit the reports people actually look at: totals per cashier shift, totals per hour and per day for a store, revenue grouped by a custom field the merchant puts on the receipt. It looks like a standard ClickHouse use case: insert rows, then aggregate them. It took us four attempts. What makes it h",
+      "date": "2026-11-04",
+      "topics": [
+        "sql"
+      ],
+      "description_html": "<h2>Reports Over a Stream of Receipts</h2> <p>The system I work on stores sales receipts. Receipts from every cash register arrive through Kafka, and ClickHouse stores them as documents.</p> <p>On top of the raw documents sit the reports people actually look at: totals per cashier shift, totals per hour and per day for a store, revenue grouped by a custom field the merchant puts on the receipt.</p> <p>It looks like a standard ClickHouse use case: insert rows, then aggregate them. It took us four attempts.</p> <p>What makes it h…</p>"
+    },
+    {
+      "link": "https://alnovis.io/blog/do-you-need-cs-in-ai-era",
+      "title": "Do You Still Need Computer Science in the Age of AI",
+      "description": "\"Maybe I Should Become a Welder\" A colleague recently told me about a conversation with someone at Amazon. The person described how the company is aggressively pushing AI tools for code generation — management pressure to move faster, ship more, spend less. My colleague, twenty years in the industry, went quiet afterward. \"Maybe I should learn welding,\" he joked. It was only half a joke. I get it. When you've spent twenty years in this profession and keep hearing that any intern with Copilot wil",
+      "date": "2026-03-20",
+      "topics": [
+        "ai-business",
+        "ai-coding",
+        "ai"
+      ],
+      "description_html": "<h2>\"Maybe I Should Become a Welder\"</h2> <p>A colleague recently told me about a conversation with someone at Amazon. The person described how the company is aggressively pushing AI tools for code generation — management pressure to move faster, ship more, spend less. My colleague, twenty years in the industry, went quiet afterward. \"Maybe I should learn welding,\" he joked. It was only half a joke.</p> <p>I get it. When you've spent twenty years in this profession and keep hearing that any intern with Copilot wil…</p>"
+    }
+  ]
+}

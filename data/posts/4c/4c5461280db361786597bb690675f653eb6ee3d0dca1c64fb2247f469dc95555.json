@@ -1,0 +1,35 @@
+{
+  "url": "https://haseebmajid.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://haseebmajid.dev/posts/2026-12-18-how-i-setup-renovate-to-update-my-nix-flake-inputs-on-releases/",
+      "title": "How I Setup Renovate to Update My Nix Flake Inputs on Releases",
+      "description": "My nixicle config is a flake, so every dependency is pinned somewhere. Most inputs just float on a branch, like nixpkgs on nixos-unstable , and flake.lock decides exactly which commit I build. But a handful are pinned in the flake source itself, to a specific GitHub release: snippet.nix tuios . url = \"github:Gaurav-Gosain/tuios/v0.13.3\" ; nix 1 line \"snippet.nix\" 1L TUIOS is my terminal multiplexer, and there are a few more like it: noctalia for my desktop session, pi-vim for my editor. One inpu",
+      "date": "2026-12-18",
+      "topics": [
+        "nix",
+        "git"
+      ],
+      "description_html": "<p>My <a href=\"https://gitlab.com/hmajid2301/nixicle\">nixicle</a> config is a flake, so every dependency is pinned somewhere. Most inputs just float on a branch, like nixpkgs on <code>nixos-unstable</code>, and <code>flake.lock</code> decides exactly which commit I build. But a handful are pinned in the flake source itself, to a specific GitHub release:</p> snippet.nix <pre><code>tuios.url = \"github:Gaurav-Gosain/tuios/v0.13.3\";</code></pre> <b>nix</b> 1 line \"snippet.nix\" 1L <p><a href=\"https://github.com/Gaurav-Gosain/tuios\">TUIOS</a> is my terminal multiplexer, and there are a few more like it: <a href=\"https://github.com/noctalia-dev/noctalia\">noctalia</a> for my desktop session, pi-vim for my editor. One input is…</p>"
+    },
+    {
+      "link": "https://haseebmajid.dev/posts/2026-12-15-how-i-setup-my-gitlab-runners-with-nix/",
+      "title": "How I Setup My GitLab Runners With Nix",
+      "description": "notes.md WARNING warning: Only Run Your Own Code This setup is not safe for running other people’s code. Jobs run in privileged containers and can talk to the host’s Nix daemon, so anyone who can run a job on these runners pretty much has root on the host. I only register these runners to my own projects, more on that at the end. WARNING notes.md read only Background All of my projects use a Nix dev shell to define the tools they need. I use the same dev shell in CI, so the tools are the same ve",
+      "date": "2026-12-15",
+      "topics": [
+        "nix",
+        "gitlab"
+      ],
+      "description_html": " notes.mdWARNING warning: Only Run Your Own Code This setup is not safe for running other people’s code. Jobs run in privileged containers and can talk to the host’s Nix daemon, so anyone who can run a job on these runners pretty much has root on the host. I only register these runners to my own projects, more on that at the end. <b>WARNING</b>notes.mdread only <h2>Background</h2> <p>All of my projects use a Nix dev shell to define the tools they need. I use the same dev shell in CI, so the tools are the same versi…</p>"
+    },
+    {
+      "link": "https://haseebmajid.dev/posts/2026-12-09-learning-notes-why-eight-floats-at-a-time/",
+      "title": "Learning Notes: Why Eight Floats at a Time?",
+      "description": "Learning Notes are short posts about the bit I got stuck on, the example I tried, and what made it click. While working on my Go SIMD talk , I kept coming back to one question: why does the loop load eight floats at a time? I could repeat “one instruction, multiple data”, but I still had to work through what the loop actually did. What I tried I traced the loop with 19 float32 values in each input slice. We’re adding corresponding values, not adding everything up to one number. Here’s what happe",
+      "date": "2026-12-09",
+      "topics": [],
+      "description_html": "<p><em>Learning Notes are short posts about the bit I got stuck on, the example I tried, and what made it click.</em></p> <p>While working on <a href=\"https://haseebmajid.dev/talks/go-simd/\">my Go SIMD talk</a>, I kept coming back to one question: why does the loop load eight floats at a time? I could repeat “one instruction, multiple data”, but I still had to work through what the loop actually did.</p> <h2>What I tried</h2> <p>I traced the loop with 19 <code>float32</code> values in each input slice. We’re adding corresponding values, not adding everything up to one number. Here’s what happen…</p>"
+    }
+  ]
+}

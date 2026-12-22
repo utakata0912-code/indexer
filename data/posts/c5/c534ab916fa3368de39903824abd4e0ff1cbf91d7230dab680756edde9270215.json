@@ -1,0 +1,39 @@
+{
+  "url": "https://www.dsdev.in/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.dsdev.in/current-agentic-development-workflow-june",
+      "title": "Current Agentic Development Workflow(June)",
+      "description": "Using AI for developement is changing pretty fast(maybe a lil too fast) and I keep evolving my workflow as it progresses. So I thought I'll start documenting it at certain times, just to reflect and see how it changes with time. My current development setup: 3 Cursor workspaces 1 for large tasks, 1 for debugging/bugs/etc, 1(in Agent mode) which has all the OSS repos I like to explore and learn from(Pi, Opencode, etc). Cloud agents fully set up with their envs and prod OTEL, so I can kick off clo",
+      "date": "2026-06-03",
+      "topics": [
+        "ai-coding",
+        "ai-agents",
+        "using-ai"
+      ],
+      "description_html": "<p>Using AI for developement is changing pretty fast(maybe a lil too fast) and I keep evolving my workflow as it progresses. So I thought I'll start documenting it at certain times, just to reflect and see how it changes with time.</p> <p>My current development setup:</p> <p>3 Cursor workspaces 1 for large tasks, 1 for debugging/bugs/etc, 1(in Agent mode) which has all the OSS repos I like to explore and learn from(Pi, Opencode, etc).</p> <p>Cloud agents fully set up with their envs and prod OTEL, so I can kick off clo…</p>"
+    },
+    {
+      "link": "https://www.dsdev.in/the-cost-of-doing-evals-has-gone-down-substantially",
+      "title": "The cost of doing evals has gone down substantially...",
+      "description": "Evals have been extremely important for building agentic products. This is a known fact, but the main problem has always been doing better or decent evals. The hard part of evals is not just building the harness. It is more of: Creating the dataset Running it with different configurations Figuring out which one compares, how one run compares to the other And if the scores are low, why is the score low, digging deep In two different data points, different questions, seeing if there are failure po",
+      "date": "2026-05-19",
+      "topics": [
+        "ai-evals",
+        "ai-coding"
+      ],
+      "description_html": "<p>Evals have been extremely important for building agentic products. This is a known fact, but the main problem has always been doing better or decent evals.</p> <p>The hard part of evals is not just building the harness. It is more of:</p> <ul> <li><p>Creating the dataset</p> </li> <li><p>Running it with different configurations</p> </li> <li><p>Figuring out which one compares, how one run compares to the other</p> </li> <li><p>And if the scores are low, why is the score low, digging deep</p> </li> <li><p>In two different data points, different questions, seeing if there are failure po…</p></li></ul>"
+    },
+    {
+      "link": "https://www.dsdev.in/k-i-s-s-keep-it-static-stupid-system-prompt-ft-caching",
+      "title": "K.I.S.S(Keep It Static, Stupid): System prompt ft. caching",
+      "description": "The 3 most important things that control what happens to the cache are: Tool Defs Systemp Prompts Messages Explicitly in this order! Atleast confirmed for claude and gpt models. The gemini docs are not very clear on this, but I expect(and have seen it in practice) to reasonably follow the same order. There are other factors as well, like changing the thinking params, budget, etc which can break the cache(& also varies across providers a bit). But I want to focus on system prompt for this post! H",
+      "date": "2026-04-22",
+      "topics": [
+        "caching",
+        "gemini"
+      ],
+      "description_html": "<p>The 3 most important things that control what happens to the cache are:</p> <ol> <li><p>Tool Defs</p> </li> <li><p>Systemp Prompts</p> </li> <li><p>Messages</p> </li> </ol> <p>Explicitly in this order! Atleast confirmed for <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-caching#how-prompt-caching-works\">claude</a> and <a href=\"https://developers.openai.com/cookbook/examples/prompt_caching_201#43-keep-tools-and-schemas-identical\">gpt</a> models.</p> <p><em>The gemini docs are not very clear on this, but I expect(and have seen it in practice) to reasonably follow the same order.</em></p> <p>There are other factors as well, like changing the thinking params, budget, etc which can break the cache(&amp; also varies across providers a bit). But I want to focus on system prompt for this post!</p> <h2><strong>H…</strong></h2>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://brunocalza.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://bcalza.b-cdn.net/blog/2026/07/30/heres-where-i-am-at.html",
+      "title": "Here's Where I Am At",
+      "description": "Not sure about you, but I’ve been struggling a lot to figure out how things are shifting in the software industry. I think I’ve made some progress, and here’s where I am currently at: Software companies are shifting to selling work, not software . Customers never really wanted the software; they just wanted the results that could be produced by that software. Those results are produced by the work done by a person using the software. That work could never be offered at scale. Agentic systems mak",
+      "date": "2026-07-30",
+      "topics": [
+        "software",
+        "software-industry"
+      ],
+      "description_html": " <p>Not sure about you, but I’ve been struggling a lot to figure out how things are shifting in the software industry. I think I’ve made some progress, and here’s where I am currently at:</p> <ul> <li>Software companies are shifting to <a href=\"https://www.sarahtavel.com/p/ai-startups-sell-work-not-software\">selling work, not software</a>. Customers never really wanted the software; they just wanted the results that could be produced by that software. Those results are produced by the work done by a person using the software. That work could never be offered at scale. Agentic systems make…</li></ul>"
+    },
+    {
+      "link": "https://bcalza.b-cdn.net/blog/2026/07/13/thoughts-on-control-the-ideas-not-the-code.html",
+      "title": "Thoughts on \"Control the Ideas, Not the Code\"",
+      "description": "I’ve been trying to gain more clarity on the debate on whether we should be reading code or not. Antirez’s blog post is interesting. After reading it, I actually feel more puzzled than ever. The first point I’d like to explore is this quotation: Then I compared the implementation, for correctness, to other systems, finding that other implementations sometimes contained more errors. I researched more, and found that the local inference world is full of subtle errors that accumulate and damage the",
+      "date": "2026-07-13",
+      "topics": [
+        "programming"
+      ],
+      "description_html": " <p>I’ve been trying to gain more clarity on the debate on whether we should be reading code or not. Antirez’s <a href=\"https://antirez.com/news/169\">blog post</a> is interesting. After reading it, I actually feel more puzzled than ever. The first point I’d like to explore is this quotation:</p> <blockquote> <p>Then I compared the implementation, for correctness, to other systems, finding that other implementations sometimes contained more errors. I researched more, and found that the local inference world is full of subtle errors that accumulate and damage the…</p></blockquote>"
+    },
+    {
+      "link": "https://bcalza.b-cdn.net/blog/2026/06/24/a-tiny-questdb-how-writes-partitions-and-transactions-work.html",
+      "title": "A Tiny QuestDB: How Writes, Partitions, and Transactions Work",
+      "description": "This is a follow-up on The Anatomy of a QuestDB Table on Disk . There we looked at how data is natively stored on disk for some data types. In this post, we look at what is approximately happening at the storage layer when writes occur. For that, we implement a simplified version of QuestDB’s storage engine. We’re particularly focused on implementing just what is necessary for the storage engine to be able to store the data we’ve been working with so far: CREATE TABLE trades ( ts TIMESTAMP , pri",
+      "date": "2026-06-24",
+      "topics": [
+        "databases",
+        "data",
+        "storage-writes"
+      ],
+      "description_html": " <p>This is a follow-up on <a href=\"https://brunocalza.me/blog/2026/06/11/the-anatomy-of-a-questdb-table-on-disk.html\">The Anatomy of a QuestDB Table on Disk</a>. There we looked at how data is natively stored on disk for some data types. In this post, we look at what is approximately happening at the storage layer when writes occur. For that, we implement a simplified version of QuestDB’s storage engine. We’re particularly focused on implementing just what is necessary for the storage engine to be able to store the data we’ve been working with so far:</p> <pre><code>CREATE TABLE trades (ts TIMESTAMP, price…</code></pre>"
+    }
+  ]
+}

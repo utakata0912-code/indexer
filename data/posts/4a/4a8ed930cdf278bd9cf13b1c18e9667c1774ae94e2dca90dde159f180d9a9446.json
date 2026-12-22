@@ -1,0 +1,36 @@
+{
+  "url": "https://u1f383.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://u1f383.github.io/container/2026/06/23/Apple-Container-Internal.html",
+      "title": "Apple Container Internal",
+      "description": "One day I found Apple has its own container implementation, which is an open source project called apple/container . I was so curious about how it works and then spent a weekend tracing its internals. This post is a simple analysis of it. 1. Overview Basically, the architecture of Apple’s container is quite different from Docker Engine. Because Apple doesn’t provide isolation mechanisms like namespace or cgroup, it leverages Linux VM to run containers, which means every container is running insi",
+      "date": "2026-06-23",
+      "topics": [
+        "containers",
+        "docker"
+      ],
+      "description_html": "<p>One day I found Apple has its own container implementation, which is an open source project called <a href=\"https://github.com/apple/container\">apple/container</a>. I was so curious about how it works and then spent a weekend tracing its internals. This post is a simple analysis of it.</p> <h2>1. Overview</h2> <p>Basically, the architecture of Apple’s container is quite different from Docker Engine. Because Apple doesn’t provide isolation mechanisms like namespace or cgroup, it leverages <strong>Linux VM</strong> to run containers, which means every container is running insid…</p>"
+    },
+    {
+      "link": "https://u1f383.github.io/container/2026/06/20/Docker-Internal-4.html",
+      "title": "Docker Internal (4)",
+      "description": "Part1: Docker Internal (1) Part2: Docker Internal (2) Part3: Docker Internal (3) Part4: Docker Internal (4) In the final post, we’ll cover how vendors like NVIDIA or AMD integrate their code into the Docker system, including hardcoding in the moby code and designing a runtime. We will also show a vulnerability I found in the NVIDIA runtime to let you know what kind of code patterns may lead to problems. 1. Docker Interface 1.1. Runtime Docker provides a custom runtime implementation. For example",
+      "date": "2026-06-20",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<ul> <li>Part1: <a href=\"https://u1f383.github.io/container/2026/05/27/Docker-Internal-1.html\">Docker Internal (1)</a></li> <li>Part2: <a href=\"https://u1f383.github.io/container/2026/06/02/Docker-Internal-2.html\">Docker Internal (2)</a></li> <li>Part3: <a href=\"https://u1f383.github.io/container/2026/06/04/Docker-Internal-3.html\">Docker Internal (3)</a></li> <li>Part4: <a href=\"https://u1f383.github.io/container/2026/06/20/Docker-Internal-4.html\">Docker Internal (4)</a></li> </ul> <p>In the final post, we’ll cover how vendors like NVIDIA or AMD integrate their code into the Docker system, including hardcoding in the moby code and designing a runtime. We will also show a vulnerability I found in the NVIDIA runtime to let you know what kind of code patterns may lead to problems.</p> <h2>1. Docker Interface</h2> <h3>1.1. Runtime</h3> <p>Docker provides a custom runtime implementation. For example…</p>"
+    },
+    {
+      "link": "https://u1f383.github.io/container/2026/06/04/Docker-Internal-3.html",
+      "title": "Docker Internal (3)",
+      "description": "Part1: Docker Internal (1) Part2: Docker Internal (2) Part3: Docker Internal (3) Part4: Docker Internal (4) In the third post, we’ll discuss how the container is loaded. Since the vulnerability I found has not yet been patched 😢, I won’t discuss how the NVIDIA toolkit can work as a replacement runtime in this post. I’ll cover it in a future post once the bug has been fixed. 1. Load a Container If you run docker run --rm -it ubuntu:24.04 , dockerd will receive two HTTP requests. The first is to c",
+      "date": "2026-06-04",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<ul> <li>Part1: <a href=\"https://u1f383.github.io/container/2026/05/27/Docker-Internal-1.html\">Docker Internal (1)</a></li> <li>Part2: <a href=\"https://u1f383.github.io/container/2026/06/02/Docker-Internal-2.html\">Docker Internal (2)</a></li> <li>Part3: <a href=\"https://u1f383.github.io/container/2026/06/04/Docker-Internal-3.html\">Docker Internal (3)</a></li> <li>Part4: <a href=\"https://u1f383.github.io/container/2026/06/20/Docker-Internal-4.html\">Docker Internal (4)</a></li> </ul> <p>In the third post, we’ll discuss how the container is loaded.</p> <p>Since the vulnerability I found has not yet been patched 😢, I won’t discuss how the NVIDIA toolkit can work as a replacement runtime in this post. I’ll cover it in a future post once the bug has been fixed.</p> <p><img src=\"https://u1f383.github.io/assets/image-20260604000000000.png\" alt=\"image-20260604000000000\"></p> <h2>1. Load a Container</h2> <p>If you run <code>docker run --rm -it ubuntu:24.04</code>, <code>dockerd</code> will receive two HTTP requests. The first is to cr…</p>"
+    }
+  ]
+}

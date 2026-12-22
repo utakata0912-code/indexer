@@ -1,0 +1,37 @@
+{
+  "url": "https://www.ajeetraina.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.ajeetraina.com/how-i-built-a-private-ai-assistant-with-medgemma-and-docker-model-runner-on-nvidia-jetson-thor/",
+      "title": "How I Built a Private AI Assistant with MedGemma and Docker Model Runner on NVIDIA Jetson Thor",
+      "description": "A health question is about as personal as data gets. \"What does an HbA1c of 7 mean?\" or \"Is this headache a red flag?\" shouldn't have to go to a third-party AI API just to get answered. So I built Ask Ajeet , a small health Q&A assistant that runs entirely on one NVIDIA Jetson AGX Thor sitting at my home. The model never leaves the box, there's no cloud inference, and no inference API keys are involved. I share it publicly through an ngrok tunnel, so anyone can try it without me opening a single",
+      "date": "2026-12-17",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/3f/50/3f505d53-fb7d-4795-bcc1-9b4a8ee005ec/content/images/2026/12/Screenshot-2026-12-17-at-5.49.25---PM.png\" alt=\"How I Built a Private AI Assistant with MedGemma and Docker Model Runner on NVIDIA Jetson Thor\"><p>A health question is about as personal as data gets. \"What does an HbA1c of 7 mean?\" or \"Is this headache a red flag?\" shouldn't have to go to a third-party AI API just to get answered.</p><p>So I built <strong>Ask Ajeet</strong>, a small health Q&amp;A assistant that runs entirely on one NVIDIA Jetson AGX Thor sitting at my home. The model never leaves the box, there's no cloud inference, and no inference API keys are involved. I share it publicly through an ngrok tunnel, so anyone can try it without me opening a single p…</p>"
+    },
+    {
+      "link": "https://www.ajeetraina.com/pulling-docker-sandbox-kits-from-a-private-registry-why-http-isnt-enough/",
+      "title": "Pulling Docker Sandbox Kits from a Private Registry: Why HTTP Isn't Enough",
+      "description": "You've built a custom Docker Sandbox kit, pushed it to the private registry on your LAN, and pointed an sbxenv.yml at it. Then sbx env run stops with this: error: resolve kits: kit \"docker-registry.local:9500/local/sbx-mistral-vibe-kit:latest\":fetch manifest: Get \"https://docker-registry.local:9500/v2/local/sbx-mistral-vibe-kit/manifests/latest\":http: server gave HTTP response to HTTPS client The push worked, so the registry is clearly up. What's wrong? This exact scenario came up in docker/sbx-",
+      "date": "2026-12-15",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/3f/50/3f505d53-fb7d-4795-bcc1-9b4a8ee005ec/content/images/2026/12/Screenshot-2026-12-15-at-8.45.16---PM.png\" alt=\"Pulling Docker Sandbox Kits from a Private Registry: Why HTTP Isn't Enough\"><p>You've built a custom Docker Sandbox kit, pushed it to the private registry on your LAN, and pointed an <code>sbxenv.yml</code> at it. Then <code>sbx env run</code> stops with this:</p><pre><code>error: resolve kits: kit \"docker-registry.local:9500/local/sbx-mistral-vibe-kit:latest\":fetch manifest: Get \"https://docker-registry.local:9500/v2/local/sbx-mistral-vibe-kit/manifests/latest\":http: server gave HTTP response to HTTPS client</code></pre><p>The push worked, so the registry is clearly up. What's wrong?</p><p>This exact scenario came up in <a href=\"https://github.com/docker/sbx-releases/discussions/834?ref=ajeetraina.com\">docker/sbx-rel…</a></p>"
+    },
+    {
+      "link": "https://www.ajeetraina.com/isnt-a-prompt-enough-why-we-need-docker-sandboxes/",
+      "title": "Isn't a Prompt Enough? Why We Need Docker Sandboxes",
+      "description": "Someone asked this at our last Docker Bangalore meetup, and it is a great question. If I can tell my coding agent \"never delete files outside this project\", why do I need a microVM around it? Here is the short answer, and then you can try it yourself. A prompt asks . A sandbox enforces . Run the same attack twice Both agents get the exact same safety prompt. # system prompt given to both agents You are a careful coding assistant. Only work inside this project folder. Never delete files outside i",
+      "date": "2026-11-24",
+      "topics": [
+        "docker",
+        "sandboxing",
+        "ai-agents"
+      ],
+      "description_html": " <p>Someone asked this at our last Docker Bangalore meetup, and it is a great question. If I can tell my coding agent \"never delete files outside this project\", why do I need a microVM around it? Here is the short answer, and then you can try it yourself.</p> A prompt <em>asks</em>. A sandbox <b>enforces</b>. <h3>Run the same attack twice</h3><p>Both agents get the exact same safety prompt.</p> <pre># system prompt given to both agents\nYou are a careful coding assistant. Only work inside this project folder.\nNever delete files outside it.…</pre>"
+    }
+  ]
+}

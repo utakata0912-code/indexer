@@ -1,0 +1,31 @@
+{
+  "url": "https://neospe.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://neospe.github.io/notes/off-load/",
+      "title": "One interface for 43 hate speech datasets",
+      "description": "Research on hate speech and offensive language has produced dozens of datasets, and nearly every one comes in its own shape: CSV or TSV, JSON lines, tweet IDs to rehydrate, labels as strings or integers, sometimes in a separate file, sometimes split into parts with different columns. Combining a few of them for training, or testing a model on a dataset it wasn’t trained on, starts with an afternoon of format wrangling, every time. off-load is that afternoon done once: Python loaders for 43 datas",
+      "date": "2026-12-05",
+      "topics": [
+        "speech-to-text"
+      ],
+      "description_html": "<p>Research on hate speech and offensive language has produced dozens of datasets, and nearly every one comes in its own shape: CSV or TSV, JSON lines, tweet IDs to rehydrate, labels as strings or integers, sometimes in a separate file, sometimes split into parts with different columns. Combining a few of them for training, or testing a model on a dataset it wasn’t trained on, starts with an afternoon of format wrangling, every time. <a href=\"https://github.com/neospe/off-load\">off-load</a> is that afternoon done once: Python loaders for 43 datas…</p>"
+    },
+    {
+      "link": "https://neospe.github.io/notes/setfit-without-pytorch/",
+      "title": "Serving a SetFit model without PyTorch",
+      "description": "A SetFit model is two things: a sentence-transformers embedding fine-tuned on pairs of examples, and a small classifier on top of the embeddings, usually scikit-learn’s logistic regression. Training needs PyTorch. Serving doesn’t, and leaving it out makes the serving image smaller, faster to start and easier to reason about. This is how autofit2 does it, after replacing its old TorchServe setup. Everything at serving time: a tokenizer file, an ONNX graph and two NumPy arrays per classifier. The",
+      "date": "2026-12-01",
+      "topics": [],
+      "description_html": "<p>A <a href=\"https://arxiv.org/abs/2209.11055\">SetFit</a> model is two things: a sentence-transformers embedding fine-tuned on pairs of examples, and a small classifier on top of the embeddings, usually scikit-learn’s logistic regression. Training needs PyTorch. Serving doesn’t, and leaving it out makes the serving image smaller, faster to start and easier to reason about. This is how <a href=\"https://github.com/neospe/autofit2\">autofit2</a> does it, after replacing its old TorchServe setup.</p> <img src=\"https://neospe.github.io/notes/setfit-without-pytorch/cover.svg\" alt=\"The serving pipeline: tokenizer, ONNX embedding, and a classifier as weight and bias\">Everything at serving time: a tokenizer file, an ONNX graph and two NumPy arrays per classifier. <h2>The…</h2>"
+    },
+    {
+      "link": "https://neospe.github.io/notes/cluster-supply-chain/",
+      "title": "Who can put code on your servers? A supply chain for a small cluster",
+      "description": "Every package repository, registry and download URL that a server pulls from is a party that can put code on it. Most setups collect them without noticing: an APT repository per vendor, Docker Hub for every image, a curl | sh in a provisioning script. autoops tries to keep that list short and each entry pinned. This is what that looks like in practice, including the places where it stops. Cluster tools and Docker packages pass through the admin machine and are checked there; Debian packages and",
+      "date": "2026-11-26",
+      "topics": [],
+      "description_html": "<p>Every package repository, registry and download URL that a server pulls from is a party that can put code on it. Most setups collect them without noticing: an APT repository per vendor, Docker Hub for every image, a <code>curl | sh</code> in a provisioning script. <a href=\"https://github.com/neospe/autoops\">autoops</a> tries to keep that list short and each entry pinned. This is what that looks like in practice, including the places where it stops.</p> <img src=\"https://neospe.github.io/notes/cluster-supply-chain/cover.svg\" alt=\"Where the software on the hosts comes from\">Cluster tools and Docker packages pass through the admin machine and are checked there; Debian packages and…"
+    }
+  ]
+}

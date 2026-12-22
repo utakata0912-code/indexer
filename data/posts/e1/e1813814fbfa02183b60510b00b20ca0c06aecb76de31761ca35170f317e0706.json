@@ -1,0 +1,35 @@
+{
+  "url": "https://www.aazuspan.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://www.aazuspan.dev/blog/hexadecimal-drum-loops/",
+      "title": "Hexadecimal Drum Loops",
+      "description": "When you program a drum machine, you’re encoding a binary state (play or don’t play) for each drum (kick, snare, hi-hat, etc) at each time step. The obvious, intuitive interface – the one used by pretty much every sequencer and DAW – is a 2D grid of cells, with sounds on the Y-axis and time on the X-axis. A drum loop displayed on a classic ‘piano roll’ MIDI interface.",
+      "date": "2026-06-05",
+      "topics": [
+        "drums"
+      ],
+      "description_html": "<p>When you program a drum machine, you’re encoding a binary state (play or don’t play) for each drum (kick, snare, hi-hat, etc) at each time step. The obvious, intuitive interface – the one used by pretty much every sequencer and DAW – is a 2D grid of cells, with sounds on the Y-axis and time on the X-axis.</p> <img src=\"https://www.aazuspan.dev/blog/hexadecimal-drum-loops/daw_hu_646354f5a6eea8ae.webp\" alt=\"A drum loop displayed on a classic ‘piano roll’ MIDI interface.\"> <p>A drum loop displayed on a classic ‘piano roll’ MIDI interface.</p>"
+    },
+    {
+      "link": "https://www.aazuspan.dev/blog/a-deep-ish-dive-into-python-overloads/",
+      "title": "A Deep-ish Dive Into Python Overloads",
+      "description": "Overloads are a powerful tool for defining precise types in a Python package with polymorphic functions. Unfortunately, every time I write overloads outside the trivial examples in the official docs , it eventually devolves into trial-and-error, tweaking signatures and manually checking calls until things finally look right. The challenge is that there are a lot of ways to define overloads that mostly work, but fail or produce unexpected results with the right parameter combination.",
+      "date": "2026-04-10",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p><a href=\"https://docs.python.org/3/library/typing.html#typing.overload\">Overloads</a> are a powerful tool for defining precise types in a Python package with <a href=\"https://en.wikipedia.org/wiki/Polymorphism_(computer_science)\">polymorphic</a> functions. Unfortunately, every time I write overloads outside the trivial examples in the <a href=\"https://typing.python.org/en/latest/spec/overload.html\">official docs</a>, it eventually devolves into trial-and-error, tweaking signatures and manually checking calls until things finally look right. The challenge is that there are a lot of ways to define overloads that <em>mostly</em> work, but fail or produce unexpected results with the right parameter combination.</p>"
+    },
+    {
+      "link": "https://www.aazuspan.dev/blog/til-migrating-keras-2-models-to-keras-3/",
+      "title": "TIL: Migrating Keras 2 Models to Keras 3",
+      "description": "I’ve been working on upgrading the tech stack for a deep-learning research project that I’m involved in, moving the Docker devcontainer from Python 3.8 (which reached end-of-life over a year ago) and Tensorflow 2.13.0 (similarly dated) to Python 3.11 and Tensorflow 2.16.2 1 . Internally, that also means upgrading from Keras 2 to 3 and navigating a number of related breaking changes to the .keras model format. We’ve got about 80 model runs logged in the old 2.13.0 format that we’d like the option",
+      "date": "2026-01-02",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>I’ve been working on upgrading the tech stack for a deep-learning research project that I’m involved in, moving the Docker devcontainer from Python 3.8 (which reached end-of-life over a year ago) and Tensorflow 2.13.0 (similarly dated) to Python 3.11 and Tensorflow 2.16.2<a href=\"https://www.aazuspan.dev/blog/til-migrating-keras-2-models-to-keras-3/#fn:1\">1</a>. Internally, that also means upgrading from Keras 2 to 3 and navigating a number of related breaking changes to the <code>.keras</code> model format. We’ve got about 80 model runs logged in the old <code>2.13.0</code> format that we’d like the option t…</p>"
+    }
+  ]
+}

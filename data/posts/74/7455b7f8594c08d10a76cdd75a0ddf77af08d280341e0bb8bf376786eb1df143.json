@@ -1,0 +1,34 @@
+{
+  "url": "http://tlindner.macmess.org/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://tlindner.macmess.org/how-i-use-claude-code-to-develop-mame-and-coco-software/",
+      "title": "How I Use Claude Code to Develop MAME and CoCo Software",
+      "description": "How I Use Claude Code to Develop MAME and CoCo Software Nov 20, 2026 · tim lindner I use Claude Code as a pair programmer for two jobs: improving MAME’s Tandy Color Computer (CoCo) and Dragon drivers, and writing and debugging CoCo software that I then run in MAME. The short version is that it works best when I treat it like a capable new hire. I write down how my tree works, I let it keep notes, and I give it ways to check its own work without me watching the screen. In the last few weeks that",
+      "date": "2026-11-21",
+      "topics": [
+        "ai-coding",
+        "claude-code"
+      ],
+      "description_html": " <h1>How I Use Claude Code to Develop MAME and CoCo Software</h1> <p>Nov 20, 2026 · tim lindner</p><p>I use Claude Code as a pair programmer for two jobs: improving MAME’s Tandy Color Computer (CoCo) and Dragon drivers, and writing and debugging CoCo software that I then run in MAME. The short version is that it works best when I treat it like a capable new hire. I write down how my tree works, I let it keep notes, and I give it ways to check its own work without me watching the screen.</p><p>In the last few weeks that se…</p>"
+    },
+    {
+      "link": "https://tlindner.macmess.org/ensoniq-mirage-measurements-wanted/",
+      "title": "Ensoniq Mirage: Measurements Wanted",
+      "description": "Ensoniq Mirage: Measurements Wanted Why these measurements MAME’s Ensoniq Mirage emulation ( ensoniq/enmirage.cpp , sound/cem3328.cpp ) works, but several of its numbers are estimates from the schematic and datasheets. Each measurement below replaces one of those estimates with a real value. The most valuable are marked priority . Part numbers and pins refer to the DSK-8 main board schematic, drawing 4010003401, sheets 1 (analog, rev G, 1985) and 2 (digital). Please note your board’s revision if",
+      "date": "2026-11-10",
+      "topics": [
+        "calibration"
+      ],
+      "description_html": " <h1>Ensoniq Mirage: Measurements Wanted</h1> <h2>Why these measurements</h2> <p>MAME’s Ensoniq Mirage emulation (<code>ensoniq/enmirage.cpp</code>, <code>sound/cem3328.cpp</code>) works, but several of its numbers are estimates from the schematic and datasheets. Each measurement below replaces one of those estimates with a real value. The most valuable are marked <strong>priority</strong>.</p> <p>Part numbers and pins refer to the DSK-8 main board schematic, drawing 4010003401, sheets 1 (analog, rev G, 1985) and 2 (digital). Please note your board’s revision if it…</p>"
+    },
+    {
+      "link": "https://tlindner.macmess.org/one-true-sprite-proposal/",
+      "title": "One True Sprite Proposal",
+      "description": "Here is my second proposal for the authors of GIME FPGA/CPLD devices: here As a reminder the first one was: here This proposes adding a single hardware graphic cursor avaiable in both text and graphics modes. An emulated example is avaiable in this Mame feature branch in my fork: https://github.com/tlindner/mame/tree/ots Here is an example program in BASIC to demo the feature: 10 WIDTH 40 15 ATTR 4,3 17 CLS 20 POKE &HFF97,2 ' SYNC=1: begin shape upload 30 FOR X=0 TO 15 40 READ A 50 POKE &HFF96,A",
+      "date": "2026-08-08",
+      "topics": [],
+      "description_html": " <p>Here is my second proposal for the authors of GIME FPGA/CPLD devices: <a href=\"https://tlindner.macmess.org/?p=1103\">here</a></p> <p>As a reminder the first one was: <a href=\"https://tlindner.macmess.org/?p=977\">here</a></p> <p>This proposes adding a single hardware graphic cursor avaiable in both text and graphics modes. An emulated example is avaiable in this Mame feature branch in my fork: https://github.com/tlindner/mame/tree/ots</p> <p>Here is an example program in BASIC to demo the feature:</p> <pre><code>10 WIDTH 40\n15 ATTR 4,3\n17 CLS\n20 POKE &amp;HFF97,2                 ' SYNC=1: begin shape upload\n30 FOR X=0 TO 15\n40 READ A\n50 POKE &amp;HFF96,A…</code></pre>"
+    }
+  ]
+}

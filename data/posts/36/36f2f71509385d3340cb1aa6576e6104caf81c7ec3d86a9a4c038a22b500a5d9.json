@@ -1,0 +1,31 @@
+{
+  "url": "https://bbcexile.com/index.xml",
+  "posts": [
+    {
+      "link": "https://bbcexile.com/how-exile-works/04-physics/",
+      "title": "How Exile moves",
+      "description": "The previous articles covered how Exile (BBC Micro, 1988) generates its world and draws it . This part is about the thing the game was actually famous for: the physics. Exile’s marketing called it the first game with realistic physics, and for once the marketing undersold the engineering — gravity, momentum, drag, buoyancy, wind, bouncing, all computed for every active object, in 8-bit arithmetic on the same 2MHz 6502 that was also generating the world and drawing the screen.",
+      "date": "2026-07-27",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": "<p>The previous articles covered how Exile (BBC Micro, 1988) <a href=\"https://bbcexile.com/how-exile-works/02-landscape-generation/\">generates its world</a> and <a href=\"https://bbcexile.com/how-exile-works/03-graphics/\">draws it</a>. This part is about the thing the game was actually famous for: the physics. Exile’s marketing called it the first game with realistic physics, and for once the marketing undersold the engineering — gravity, momentum, drag, buoyancy, wind, bouncing, all computed for every active object, in 8-bit arithmetic on the same 2MHz 6502 that was also generating the world and drawing the screen.</p>"
+    },
+    {
+      "link": "https://bbcexile.com/how-exile-works/03-graphics/",
+      "title": "How Exile draws the world",
+      "description": "The previous article looked at how Exile (BBC Micro, 1988) generates its 256×256-tile world from about 500 bytes of code. This one is about what you actually see: how the graphics are stored, how another handful of bytes becomes a red rock face here and a green bush there, and how the sprite plotter gets it all onto the screen fast enough to scroll on a 2MHz 6502. very piece of art in the game — the player’s spacesuit, thirty-odd creatures, bullets, the spaceship hull, and all 64 landscape tiles",
+      "date": "2026-07-15",
+      "topics": [],
+      "description_html": "<p>The <a href=\"https://bbcexile.com/how-exile-works/02-landscape-generation/\">previous article</a> looked at how Exile (BBC Micro, 1988) generates its 256×256-tile world from about 500 bytes of code. This one is about what you actually see: how the graphics are stored, how another handful of bytes becomes a red rock face here and a green bush there, and how the sprite plotter gets it all onto the screen fast enough to scroll on a 2MHz 6502.</p> <p>very piece of art in the game — the player’s spacesuit, thirty-odd creatures, bullets, the spaceship hull, and all 64 landscape tiles…</p>"
+    },
+    {
+      "link": "https://bbcexile.com/how-exile-works/02-landscape-generation/",
+      "title": "How Exile builds a world",
+      "description": "Exile (Superior Software, 1988) gave the BBC Micro something seemingly impossible: a single coherent world of 256×256 tiles with caverns, shafts, diagonal tunnels, a crashed spaceship, an underground base and all on a machine with 32KB of RAM, most of which was screen memory and game code. Stored naively, the map alone would be 64KB. Twice the machine. The trick is that the map is never stored. Instead there is a function, get_tile(x, y) , living at &17b1 in memory, and every time the game needs",
+      "date": "2026-07-14",
+      "topics": [],
+      "description_html": "<p>Exile (Superior Software, 1988) gave the BBC Micro something seemingly impossible: a single coherent world of 256×256 tiles with caverns, shafts, diagonal tunnels, a crashed spaceship, an underground base and all on a machine with 32KB of RAM, most of which was screen memory and game code. Stored naively, the map alone would be 64KB. Twice the machine.</p> <p>The trick is that the map is never stored. Instead there is a function, <code>get_tile(x, y)</code>, living at <code>&amp;17b1</code> in memory, and every time the game needs…</p>"
+    }
+  ]
+}

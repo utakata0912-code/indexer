@@ -1,0 +1,36 @@
+{
+  "url": "https://nothing.pcarrier.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://nothing.pcarrier.com/posts/waves/",
+      "title": "Privacy Waves",
+      "description": "How much accuracy do you give up for differential privacy? Depends what you want to measure. Privacy Waves lets you explore that trade-off in your browser. Paint a distribution on a grid, with brighter cells for more frequent combinations of X and Y. The tool draws a sample from it, adds noise to some statistics, then uses those noisy statistics to generate synthetic data. The privacy budget ε limits how much changing a single observation can affect the odds of getting any particular result. A s",
+      "date": "2026-12-19",
+      "topics": [
+        "privacy"
+      ],
+      "description_html": "<p>How much accuracy do you give up for differential privacy? Depends what you want to measure.</p><p><a href=\"https://waves.xmit.dev/\">Privacy Waves</a> lets you explore that trade-off in your browser. Paint a distribution on a grid, with brighter cells for more frequent combinations of X and Y. The tool draws a sample from it, adds noise to some statistics, then uses those noisy statistics to generate synthetic data.</p><p>The privacy budget ε limits how much changing a single observation can affect the odds of getting any particular result. A sma…</p>"
+    },
+    {
+      "link": "https://nothing.pcarrier.com/posts/caesar/",
+      "title": "Caesar",
+      "description": "Agents wrote all of Caesar, a Julia program that runs Qwen3.5-2B on a CPU. It's slow, but I like it as something to read. You can open the source guide anywhere a question takes you. Here's one I'd start with. When you give a language model a photo and ask what's in it, where do the pixels meet the words? Open prepare_prompt and see if you can find where the picture goes in your message. From there you can work backwards to the image file, or forwards to the first token of the reply. Try it with",
+      "date": "2026-12-01",
+      "topics": [
+        "images",
+        "llms"
+      ],
+      "description_html": "<p>Agents wrote all of Caesar, a Julia program that runs Qwen3.5-2B on a CPU. It's slow, but I like it as something to read. You can open the <a href=\"https://caesar.xmit.dev\">source guide</a> anywhere a question takes you.</p><p>Here's one I'd start with. When you give a language model a photo and ask what's in it, where do the pixels meet the words? Open <a href=\"https://caesar.xmit.dev/#src-prompt-jl-mixing-tokens-and-coordinates\"><code>prepare_prompt</code></a> and see if you can find where the picture goes in your message. From there you can work backwards to the image file, or forwards to the first token of the reply.</p><p>Try it with a…</p>"
+    },
+    {
+      "link": "https://nothing.pcarrier.com/posts/blitception/",
+      "title": "Blitception",
+      "description": "I've been working on blit, now refactored as yas , which streams terminals and graphical apps to your browser with very low latency. Naturally, I had to see how deep it goes. This is blit in my browser in France, connected to a server on the US East Coast. The two bottom panes show the same video, arriving through two very different routes. On the left, blit streams a remote Chromium. That Chromium loaded another blit instance, which shows yet another browser playing the video in fullscreen. Eve",
+      "date": "2026-08-02",
+      "topics": [
+        "web-video"
+      ],
+      "description_html": "<p>I've been working on blit, now refactored as <a href=\"https://yas.run\">yas</a>, which streams terminals and graphical apps to your browser with very low latency. Naturally, I had to see how deep it goes.</p><p><a href=\"https://nothing.pcarrier.com/assets/blit/rick.avif\"><img src=\"https://nothing.pcarrier.com/img/0vfKrJgcKM-512.jpeg\" alt=\"blit connected to a remote server, with two nested views of the same music video in the bottom panes\"></a></p><p>This is blit in my browser in France, connected to a server on the US East Coast. The two bottom panes show the same video, arriving through two very different routes.</p><p>On the left, blit streams a remote Chromium. That Chromium loaded another blit instance, which shows yet another browser playing the video in fullscreen. Every…</p>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://pytorch.org/feed",
+  "posts": [
+    {
+      "link": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+      "description": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads. Using PyTorch 2.9 and NVIDIA CUDA 12.8 on one NVIDIA RTX PRO 6000 Blackwell GPU, a captured diffusion trajectory cut our median request time for a minute of input from 16.445 s to 12.916 s, about 21 percent, and the decoded audio samples matched the baseline on all 232 evaluation clips. This post covers what broke, what we",
+      "date": "2026-12-18",
+      "topics": [
+        "diffusion-models",
+        "gpu",
+        "cuda"
+      ],
+      "description_html": "<h3>TL;DR</h3> <p><code>torch.cuda.graph</code> is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads. Using PyTorch 2.9 and NVIDIA CUDA 12.8 on one NVIDIA RTX PRO 6000 Blackwell GPU, a captured diffusion trajectory cut our median request time for a minute of input from 16.445 s to 12.916 s, about 21 percent, and the decoded audio samples matched the baseline on all 232 evaluation clips. This post covers what broke, what we…</p>"
+    },
+    {
+      "link": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
+      "description": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co , which is now available to all. PyTorch’s nightly, CI and CD images and vLLM’s release and nightly images are already available there, in addition to Docker Hub and GitHub Container Registry. Container images are big, and they change every day A PyTorch nightly image with CUDA is around 15 GB compressed. We publish a new one every day, and for several CUDA versio",
+      "date": "2026-12-18",
+      "topics": [
+        "hugging-face",
+        "docker"
+      ],
+      "description_html": "<h2>TL;DR</h2> <p>PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, <code>cr.hf.co</code>, which is now available to all. PyTorch’s nightly, CI and CD images and vLLM’s release and nightly images are already available there, in addition to Docker Hub and GitHub Container Registry.</p> <h2>Container images are big, and they change every day</h2> <p>A PyTorch nightly image with CUDA is around 15 GB compressed. We publish a new one every day, and for several CUDA version…</p>"
+    },
+    {
+      "link": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+      "title": "PyTorch 2.16 Release Blog",
+      "description": "We are excited to announce the release of PyTorch® 2.16 ( release notes )! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect one endpoint to many peers. Opt-in TLS in TCP Store and NCCL TCP, you can now configured NCCL TCP and TPC store with TLS to encrypt network traffic during rendezvous and distributed training. Public functional collectives and Python-defined c10d backends, with per-collective NCCL",
+      "date": "2026-12-17",
+      "topics": [
+        "python",
+        "tls"
+      ],
+      "description_html": "<p>We are excited to announce the release of PyTorch® 2.16 (<a href=\"https://github.com/pytorch/pytorch/releases/tag/v2.16.0\">release notes</a>)!</p> <p>The PyTorch 2.16 release features the following changes:</p> <ul> <li><b>Mooncake support in torch.distributed._transport, </b>the new Mooncake backend can connect one endpoint to many peers.</li> <li><b>Opt-in TLS in TCP Store and NCCL TCP, </b> you can now configured NCCL TCP and TPC store with TLS to encrypt network traffic during rendezvous and distributed training.</li> <li><b>Public functional collectives and Python-defined c10d backends,</b> with per-collective NCCL co…</li></ul>"
+    }
+  ]
+}

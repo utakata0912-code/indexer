@@ -1,0 +1,38 @@
+{
+  "url": "https://roberthopman.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://roberthopman.com/mcp-login-from-dcr-to-cimd/",
+      "title": "MCP login: from Dynamic Client Registration to Client ID Metadata Documents",
+      "description": "If it takes 10 minutes to fix it, you should blog about it. The problem One morning my Claude Code session could not connect any more: Couldn't reconnect to moneybird: CONNECTION_CLOSED . My bookkeeping through MCP stopped. It seemed that the registration_endpoint was removed from the OAuth metadata of Moneybird ( /.well-known/oauth-authorization-server ). The metadata now listed client_id_metadata_document_supported: true . That implied that Dynamic Client Registration (DCR) was no longer avail",
+      "date": "2026-12-08",
+      "topics": [
+        "mcp",
+        "authentication",
+        "login"
+      ],
+      "description_html": "<p><em>If it takes 10 minutes to fix it, you should blog about it.</em></p> <h2>The problem</h2> <p>One morning my Claude Code session could not connect any more: <code>Couldn't reconnect to moneybird: CONNECTION_CLOSED</code>. My bookkeeping through MCP stopped.</p> <p>It seemed that the <code>registration_endpoint</code> was removed from the OAuth metadata of <a href=\"https://www.moneybird.com/\">Moneybird</a> (<code>/.well-known/oauth-authorization-server</code>). The metadata now listed <code>client_id_metadata_document_supported: true</code>. That implied that Dynamic Client Registration (DCR) was no longer available…</p>"
+    },
+    {
+      "link": "https://roberthopman.com/uml-viewer-see-your-rails-architecture/",
+      "title": "uml-viewer: see the architecture of a Rails app in the browser",
+      "description": "Based on the ideas of uml-viewer by Robert C. Martin (Uncle Bob), a tool for Clojure. My version brings them to Ruby and Rails. What you can do with it See the structure as it is. Double-click to go from a folder to its classes, to a class card, to the source lines. Find the wrong dependencies. A model that calls a service or starts a job breaks the Dependency Rule, so its arrow is red. See where the tests are weak. After a SimpleCov run, complex code with few tests shows as a red box. Play what",
+      "date": "2026-10-23",
+      "topics": [
+        "ruby-on-rails"
+      ],
+      "description_html": "<p>Based on the ideas of <a href=\"https://github.com/unclebob/uml-viewer\">uml-viewer</a> by Robert C. Martin (Uncle Bob), a tool for Clojure. My version brings them to Ruby and Rails.</p> <h2>What you can do with it</h2> <ul> <li><strong>See the structure as it is.</strong> Double-click to go from a folder to its classes, to a class card, to the source lines.</li> <li><strong>Find the wrong dependencies.</strong> A model that calls a service or starts a job breaks the Dependency Rule, so its arrow is red.</li> <li><strong>See where the tests are weak.</strong> After a SimpleCov run, complex code with few tests shows as a red box.</li> <li><strong>Play what…</strong></li></ul>"
+    },
+    {
+      "link": "https://roberthopman.com/scrap4rb-find-the-messy-tests/",
+      "title": "scrap4rb: find the messy tests in a Ruby project",
+      "description": "Tests are code too, and they can get messy. I wanted a quick way to find the messy tests in a Ruby project, so I wrote a small gem called scrap4rb. It copies the rules of SCRAP , a tool by Robert C. Martin (Uncle Bob) for Clojure tests. scrap4rb brings those rules to Ruby and Minitest. What scrap4rb does with your tests: Why bother There are good Ruby tools that score code: flog , flay , reek and rubycritic . But they look at a test as if it were normal code, and that gives strange results: reek",
+      "date": "2026-10-09",
+      "topics": [
+        "testing",
+        "ruby"
+      ],
+      "description_html": "<p>Tests are code too, and they can get messy. I wanted a quick way to find the messy tests in a Ruby project, so I wrote a small gem called scrap4rb.</p> <p>It copies the rules of <a href=\"https://github.com/unclebob/scrap\">SCRAP</a>, a tool by Robert C. Martin (Uncle Bob) for Clojure tests. scrap4rb brings those rules to Ruby and Minitest.</p> <p>What scrap4rb does with your tests:</p> <p><img src=\"https://roberthopman.com/assets/images/scrap4rb-find-the-messy-tests-recap.svg\" alt=\"A diagram with four boxes in one chain. A Test files box on the left feeds a zone named scrap4rb. Inside it, Each test gives every test its smells, branches and a score, and feeds Whole file, which adds up the totals and finds tests that look alike. Whole file feeds one highlighted box on the right, Advice per file: leave it, fix some tests, make a table, or split the file.\"></p> <h2>Why bother</h2> <p>There are good Ruby tools that score code: <a href=\"https://github.com/seattlerb/flog\">flog</a>, <a href=\"https://github.com/seattlerb/flay\">flay</a>, <a href=\"https://github.com/troessner/reek\">reek</a> and <a href=\"https://github.com/whitesmith/rubycritic\">rubycritic</a>. But they look at a test as if it were normal code, and that gives strange results:</p> <ul> <li>reek doe…</li></ul>"
+    }
+  ]
+}

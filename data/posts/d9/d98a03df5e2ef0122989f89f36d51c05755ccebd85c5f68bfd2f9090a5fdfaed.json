@@ -1,0 +1,39 @@
+{
+  "url": "https://www.afp548.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.afp548.com/2026/12/18/welcome-to-the-ram-crisis-when-memory-pressure-cancels-tonights-macos-update/",
+      "title": "Welcome to the RAM Crisis: when memory pressure cancels tonight’s macOS update",
+      "description": "TL;DR The install-tonight arm lives only in softwareupdated’s memory. If that process ends before the night, the arm goes with it. macOS ends it on purpose. Its launchd job opts into pressured exit, an armed softwareupdated counts as idle, and under memory pressure the kernel kills idle daemons. It’s been that way since macOS 11. Memory pressure is normal. A few dozen browser tabs will do it on 16 GB, and it lasts all night. One root syscall fixes it. memorystatus_control command 14 keeps the pr",
+      "date": "2026-12-18",
+      "topics": [
+        "mac",
+        "unix-processes",
+        "memory-management"
+      ],
+      "description_html": "<p><strong>TL;DR</strong></p> <ul> <li><strong>The install-tonight arm lives only in softwareupdated’s memory.</strong> If that process ends before the night, the arm goes with it.</li> <li><strong>macOS ends it on purpose.</strong> Its launchd job opts into pressured exit, an armed softwareupdated counts as idle, and under memory pressure the kernel kills idle daemons. It’s been that way since macOS 11.</li> <li><strong>Memory pressure is normal.</strong> A few dozen browser tabs will do it on 16 GB, and it lasts all night.</li> <li><strong>One root syscall fixes it.</strong> <code>memorystatus_control</code> command 14 keeps the pr…</li></ul>"
+    },
+    {
+      "link": "https://www.afp548.com/2026/11/15/glitch-disarms-mac-fleet-when-last-nights-macos-auto-update-didnt-happen/",
+      "title": "Glitch Disarms Mac Fleet: when last night’s macOS auto-update didn’t happen",
+      "description": "Update, November 16: Apple fixed 17.171.47.23 . Since about 21:05 UTC on November 16, every Mac and iOS model gets the update brain from it again. The macOS bug this post is about hasn’t changed. TL;DR macOS treats a failed update check as \"you’re up to date.\" When a scan fails for any reason (a server error, a timeout, a refused connection), softwareupdated publishes an empty list, drops the update from tonight’s queue and disarms install-tonight (the scheduled overnight install). It doesn’t di",
+      "date": "2026-11-15",
+      "topics": [
+        "software-updates",
+        "bugs"
+      ],
+      "description_html": "<p><strong>Update, November 16:</strong> Apple fixed <code>17.171.47.23</code>. Since about 21:05 UTC on November 16, every Mac and iOS model gets the update brain from it again. The macOS bug this post is about hasn’t changed.</p> <p><strong>TL;DR</strong></p> <ul> <li><strong>macOS treats a failed update check as \"you’re up to date.\"</strong> When a scan fails for any reason (a server error, a timeout, a refused connection), softwareupdated publishes an empty list, drops the update from tonight’s queue and disarms install-tonight (the scheduled overnight install). It doesn’t dis…</li></ul>"
+    },
+    {
+      "link": "https://www.afp548.com/2026/11/13/the-morning-after-autoinstallproductkeys-waking-up-to-the-same-macos-a-field-guide/",
+      "title": "The Morning After AutoInstallProductKeys: Waking Up to the Same macOS, a Field Guide",
+      "description": "TL;DR macOS’s cleanup for a removed software update declaration has never worked. It leaves ManagedProductMarketingVersion behind, and from then on every scan asks Apple for the old version and nothing newer, for about three months. Delete it as root (and please don’t write it yourself). Retargeting a declaration in place is fine; taking it away from a Mac that hasn’t installed it yet isn’t. Remove a declaration while someone’s logged in and the Mac is still downloading, and the download usually",
+      "date": "2026-11-13",
+      "topics": [
+        "software-updates",
+        "mac"
+      ],
+      "description_html": "<p><strong>TL;DR</strong></p> <ul> <li><strong>macOS’s cleanup for a removed software update declaration has never worked.</strong> It leaves <code>ManagedProductMarketingVersion</code> behind, and from then on every scan asks Apple for the old version and nothing newer, for about three months. Delete it as root (and please don’t write it yourself). Retargeting a declaration in place is fine; taking it away from a Mac that hasn’t installed it yet isn’t.</li> <li><strong>Remove a declaration while someone’s logged in and the Mac is still downloading, and the download usually…</strong></li></ul>"
+    }
+  ]
+}

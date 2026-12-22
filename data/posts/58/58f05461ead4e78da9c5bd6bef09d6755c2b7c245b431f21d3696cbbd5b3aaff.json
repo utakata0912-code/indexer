@@ -1,0 +1,38 @@
+{
+  "url": "https://tduyng.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://tduyng.com/blog/run-pi-with-bun/",
+      "title": "Run pi agent with Bun",
+      "description": "I run pi every day, and I run it on Bun instead of Node. Bun keeps shipping speed work, and its ahead-of-time compiler is on the way. pi is the coding agent I use instead of Claude Code or OpenCode, or any other AI agent. Two projects that aim at a faster pi Pi-Bolt is a fork of pi. It compiles pi, and the extensions you pick, ahead of time with Bun. The cost is that we run its build and follow its updates. PiG ( pig ) is a Go rewrite of pi 1.4.0. It is still pre-stable, and it can lag behind pi",
+      "date": "2026-10-29",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>I run <a href=\"https://github.com/earendil-works/pi\">pi</a> every day, and I run it on <a href=\"https://github.com/oven-sh/bun\">Bun</a> instead of Node. Bun keeps shipping speed work, and its ahead-of-time compiler is on the way. pi is the coding agent I use instead of Claude Code or OpenCode, or any other AI agent.</p> <h2>Two projects that aim at a faster pi</h2> <p><a href=\"https://github.com/opensec-git/Pi-Bolt\">Pi-Bolt</a> is a fork of pi. It compiles pi, and the extensions you pick, ahead of time with Bun. The cost is that we run its build and follow its updates.</p> <p><a href=\"https://github.com/MichaelKinsy/PiG\">PiG</a> (<code>pig</code>) is a Go rewrite of pi 1.4.0. It is still pre-stable, and it can lag behind pi.</p> <p>…</p>"
+    },
+    {
+      "link": "https://tduyng.com/blog/do-we-still-need-neovim-in-ai-age/",
+      "title": "Do we still need Neovim in the AI age?",
+      "description": "Today, a lot of people start with a bot on the phone: Grok, Muse, Claude Duet, Hermes, OpenBot and more. They use it for questions, writing and small tasks, by text or by voice, more than an editor or a terminal. Most developers now write less code themselves. They judge and orchestrate. Some teams go further and build a software factory that runs the SDLC with agents. There, the editor is out of the loop. So for that work, the editor matters less. But that is only half of the story. The agent w",
+      "date": "2026-10-27",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Today, a lot of people start with a bot on the phone: Grok, Muse, Claude Duet, Hermes, OpenBot and more. They use it for questions, writing and small tasks, by text or by voice, more than an editor or a terminal.</p> <p>Most developers now write less code themselves. They judge and orchestrate. Some teams go further and build a software factory that runs the SDLC with agents. There, the editor is out of the loop.</p> <p>So for that work, the editor matters less. But that is only half of the story. The agent w…</p>"
+    },
+    {
+      "link": "https://tduyng.com/blog/neovim-custom-pairs/",
+      "title": "Simple Neovim autopairs",
+      "description": "Auto pairs means when you type ( , Neovim automatically adds ) for you. Most people use plugins to do this. I don't want to use plugins. It's fine to write double pairs manually. I had this simple keymap that auto-closes pairs. I used it for about 2 years. Today I had a little time to come back to that code and try to make it better. The simple keymap was super dead simple, but it worked: map( \"i\" , \"`\" , \"``<left>\" ) map( \"i\" , '\"' , '\"\"<left>' ) map( \"i\" , \"(\" , \"()<left>\" ) map( \"i\" , \"[\" , \"",
+      "date": "2026-06-11",
+      "topics": [
+        "keybindings",
+        "neovim",
+        "autocomplete"
+      ],
+      "description_html": "<p>Auto pairs means when you type <code>(</code>, Neovim automatically adds <code>)</code> for you. Most people use plugins to do this. I don't want to use plugins. It's fine to write double pairs manually.</p> <p>I had this simple keymap that auto-closes pairs. I used it for about 2 years. Today I had a little time to come back to that code and try to make it better.</p> <p>The simple keymap was super dead simple, but it worked:</p> <pre><code>map(\"i\", \"`\", \"``&lt;left&gt;\")\nmap(\"i\", '\"', '\"\"&lt;left&gt;')\nmap(\"i\", \"(\", \"()&lt;left&gt;\")\nmap(\"i\", \"[\", \"[]&lt;left&gt;\")\nmap(\"…</code></pre>"
+    }
+  ]
+}

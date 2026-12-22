@@ -1,0 +1,13 @@
+{
+  "url": "https://daniel-lange.com/feeds/index.rss2",
+  "posts": [
+    {
+      "link": "https://daniel-lange.com/archives/197-Getting-AVIF-thumbnails-in-XFCE4-thunar-Debian-Trixie.html",
+      "title": "Getting AVIF thumbnails in XFCE4 thunar (Debian Trixie)",
+      "description": "The AVIF image format gets more and more popular in the web dev community, so I needed to teach XFCE4's thunar (file manager) and Ristretto (image viewer) to thumbnail these. Luckily that is not too hard: Debian Trixie separates its gdk-pixbuf libraries slightly differently than previous versions. That's why it is not \"automatically there\". Ensure you have the libavif-gdk-pixbuf plugin and the tumbler service (which XFCE uses to process thumbnails): sudo apt --update install libavif-gdk-pixbuf t",
+      "date": "2026-09-07",
+      "topics": [],
+      "description_html": " <p>The <a href=\"https://en.wikipedia.org/wiki/AVIF\">AVIF image</a> format gets more and more popular in the web dev community, so I needed to teach XFCE4's thunar (file manager) and Ristretto (image viewer) to thumbnail these.</p> <p>Luckily that is not too hard:</p> <p>Debian Trixie separates its <code>gdk-pixbuf</code> libraries slightly differently than previous versions. That's why it is not \"automatically there\". Ensure you have the <code>libavif-gdk-pixbuf</code> plugin and the tumbler service (which XFCE uses to process thumbnails):</p> sudo apt --update install libavif-gdk-pixbuf t…"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "url": "https://mochiro.moe/rss.xml",
+  "posts": [
+    {
+      "link": "https://mochiro.moe/posts/12-muon-update/",
+      "title": "Updating muon's meson compatibility version to 1.11",
+      "description": "Random rambling notes from implementing meson 1.8-1.11 features in muon. Methodology First, I go over the release notes for all the versions I am including from here: https://mesonbuild.com/Release-notes.html Then, I copy paste these notes into a doc organized by version section. After I have all the features listed in this way, I go through them and cherry pick the ones that are relevant to muon. I can exclude things related to rust for example since muon has no rust support. I feel like it wil",
+      "date": "2026-10-03",
+      "topics": [
+        "rust"
+      ]
+    },
+    {
+      "link": "https://mochiro.moe/posts/11-muon-output/",
+      "title": "Improving Muon's Output",
+      "description": "Cleaning up the output from muon setup muon setup usually does what most C build system configurations do: spam a bunch of compiler and environment information to your terminal. I did a lot of clean up to try and make the output prettier and more consistent, but it is still just spam at the end of the day. This is okay, but we could do better. Most people probably only care about setup output when something went wrong. It is especially useless and spammy when using muon to work on your own proje",
+      "date": "2025-04-26",
+      "topics": []
+    },
+    {
+      "link": "https://mochiro.moe/posts/10-muon-internals/",
+      "title": "Muon's shiny new interpreter",
+      "description": "For the past year I had been seriously thinking of doing a major refactor of muon's internals. In particular, the entire parser/interpreter was the first I had ever written and I felt like there were a lot of things I would have done differently if given the opportunity to start over. Bytecode interpreter The biggest change was porting muon over to using a bytecode interpreter rather than a treewalk interpreter. In a treewalk interpreter, you evaluate expressions by just walking the AST. This ap",
+      "date": "2024-08-19",
+      "topics": []
+    }
+  ]
+}

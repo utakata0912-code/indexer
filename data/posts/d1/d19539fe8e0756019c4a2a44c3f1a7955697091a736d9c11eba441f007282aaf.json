@@ -1,0 +1,40 @@
+{
+  "url": "https://techwithdave.davevw.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://techwithdave.davevw.com/2026/11/the-return-of-typescript-64-emulator.html",
+      "title": "The Return of TypeScript 64 Emulator",
+      "description": "I programmed this back in 2020. It's a port of my Commodore 64 emulator from C++ to TypeScript/Web. It supports both BASIC and 6502/6510 programs with D64 drive image (drag and drop, read-only). Live link: https://c64.davevw.com (recommend scaling window to see it bigger) But I didn't get the keyboard just right, it was registering keys on release only. And I didn't know what the fix was. Well, given six years have now passed, there are some assistants out there that are willing to give it a go",
+      "date": "2026-12-13",
+      "topics": [
+        "typescript",
+        "cpu-architectures",
+        "emulators"
+      ],
+      "description_html": "<p></p><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1uWirjrWw-P4DmZLSy4n-jHKHb0Ryh3T2UuJVS8M5Ykt_q1UbtCW7eh56DsxTrLDvKTI5pVdHdmf3G91m6YJSXbcuDp6PD_5bUxIBdyHnt46jCpngM0R9hBFZw9B1qF9KOO4dJvBvQLx-qN-ugvz7bF3oI5JHS2SVB1la_GJdg2Ft0Ql3nlIuNKlSJHyE/s1600/image.png\"><img alt=\"\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1uWirjrWw-P4DmZLSy4n-jHKHb0Ryh3T2UuJVS8M5Ykt_q1UbtCW7eh56DsxTrLDvKTI5pVdHdmf3G91m6YJSXbcuDp6PD_5bUxIBdyHnt46jCpngM0R9hBFZw9B1qF9KOO4dJvBvQLx-qN-ugvz7bF3oI5JHS2SVB1la_GJdg2Ft0Ql3nlIuNKlSJHyE/w400-h356/image.png\"></a><br>I programmed this back in 2020. It's a port of my Commodore 64 emulator from C++ to TypeScript/Web. It supports both BASIC and 6502/6510 programs with D64 drive image (drag and drop, read-only). Live link: <a href=\"https://c64.davevw.com\">https://c64.davevw.com</a> (recommend scaling window to see it bigger)<p></p><p>But I didn't get the keyboard just right, it was registering keys on release only. And I didn't know what the fix was. Well, given six years have now passed, there are some assistants out there that are willing to give it a go f…</p>"
+    },
+    {
+      "link": "https://techwithdave.davevw.com/2026/11/commodore-128-keyboard-support-in-64.html",
+      "title": "Commodore 128 Keyboard support in 64 Mode via ROM patch",
+      "description": "Credit: Evan-Amos CC BY-SA 3.0 (unmodified) The Commodore 128 has an extra 26 keys, with 24 additional keys in the key matrix, and 2 additional keys hardwired inputs to 8502 (Caps Lock) and MMU (40/80 Display or ASCII/DIN). Unfortunately, these keys are not normally accessible when in Commodore 64 mode -- until now, via KERNAL patches. To try out, run the program \" 64MODE PATCH \" which copies the BASIC & KERNAL ROMs into RAM, applies patches in RAM, and switches operation to run the ROMs from RA",
+      "date": "2026-12-13",
+      "topics": [
+        "keybindings",
+        "cpu-architectures",
+        "retro-computing"
+      ],
+      "description_html": "<p> </p><table><tbody><tr><td><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnxFyDC3OOykprdVXcj6BWseQR9jwDWI3nsJpUgIpa-ddJfu7yL2h9f5qP23qWaSJswvxq1qMv20OdhgUETWqFXhaKiqEpNqS12yHBRNxMaihX8scqksMcDOxqbcf4DkeY2YF4Re1g4IPT0ocLq0YSUUua7A85iRzB3vnR1bVveH2e9FKTbsQ29uYshe6L/s4350/Commodore-128.jpg\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnxFyDC3OOykprdVXcj6BWseQR9jwDWI3nsJpUgIpa-ddJfu7yL2h9f5qP23qWaSJswvxq1qMv20OdhgUETWqFXhaKiqEpNqS12yHBRNxMaihX8scqksMcDOxqbcf4DkeY2YF4Re1g4IPT0ocLq0YSUUua7A85iRzB3vnR1bVveH2e9FKTbsQ29uYshe6L/w400-h213/Commodore-128.jpg\"></a></td></tr><tr><td>Credit: <a href=\"https://en.wikipedia.org/wiki/Commodore_128#/media/File:Commodore-128.jpg\">Evan-Amos CC BY-SA 3.0</a> (unmodified)</td></tr></tbody></table><br><p></p><p>The Commodore 128 has an extra 26 keys, with 24 additional keys in the key matrix, and 2 additional keys hardwired inputs to 8502 (Caps Lock) and MMU (40/80 Display or ASCII/DIN).</p><p>Unfortunately, these keys are not normally accessible when in Commodore 64 mode -- until now, via KERNAL patches.</p><p>To try out, run the program \"<a href=\"https://github.com/davervw/c-keymaps/raw/refs/heads/main/files/64mode%20patch\">64MODE PATCH</a>\" which copies the BASIC &amp; KERNAL ROMs into RAM, applies patches in RAM, and switches operation to run the ROMs from RAM. It…</p>"
+    },
+    {
+      "link": "https://techwithdave.davevw.com/2026/10/patch-commodore-64-kernal-roms-to-remap.html",
+      "title": "Patch Commodore 64 KERNAL ROMs to remap keyboard",
+      "description": "Punctuation remapped Commodore 64 keyboard layout I have presented software and drivers to remap the Commodore 64 keyboard before . But those solutions install into lower BASIC RAM at a fixed location, and disappear when you restart your computer. Because the KERNAL ROM stores the keyboard mappings (4 maps: Normal, Shift, Commodore, and Control), if you can replace the ROM, you can remap the keyboard. Here I present a new program of mine: 64KEY ROM PATCH (PRG) added to c-keymaps project. This pr",
+      "date": "2026-12-13",
+      "topics": [
+        "keybindings",
+        "keyboards"
+      ],
+      "description_html": "<p></p><table><tbody><tr><td><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhq8BREEkgNNIYyhAhS3eDdhULhAfU4iYcW1Y_yT_E50oWWzdIJFuNXua_Kw67f4tF7geCnNUWpy8uWZLHx3DV0rz_WDlIwugym4f15_ZRXh_OGTFCC5vqQIAq-yAoqLlqROONdVqR4AIrVf-bxM3mrN1RepPsrxCu-VFDZunXTtl5RRgJ7Jt61DCD5A_yI/s1600/image.png\"><img alt=\"\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhq8BREEkgNNIYyhAhS3eDdhULhAfU4iYcW1Y_yT_E50oWWzdIJFuNXua_Kw67f4tF7geCnNUWpy8uWZLHx3DV0rz_WDlIwugym4f15_ZRXh_OGTFCC5vqQIAq-yAoqLlqROONdVqR4AIrVf-bxM3mrN1RepPsrxCu-VFDZunXTtl5RRgJ7Jt61DCD5A_yI/w536-h640/image.png\"></a></td></tr><tr><td>Punctuation remapped Commodore 64 keyboard layout</td></tr></tbody></table><br><p></p><p>I have presented software and drivers to remap the Commodore 64 keyboard <a href=\"https://techwithdave.davevw.com/2025/06/keyboard-editordriver-for-commodore-64.html\">before</a>. But those solutions install into lower BASIC RAM at a fixed location, and disappear when you restart your computer.</p><p>Because the KERNAL ROM stores the keyboard mappings (4 maps: Normal, Shift, Commodore, and Control), if you can replace the ROM, you can remap the keyboard.</p><p>Here I present a new program of mine: <a href=\"https://github.com/davervw/c-keymaps/raw/refs/heads/main/files/64keys%20rom%20patch\">64KEY ROM PATCH (PRG)</a> added to <a href=\"https://github.com/davervw/c-keymaps\">c-keymaps</a> project.</p><p>This program…</p>"
+    }
+  ]
+}

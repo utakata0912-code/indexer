@@ -1,0 +1,33 @@
+{
+  "url": "https://june.cat/index.xml",
+  "posts": [
+    {
+      "link": "https://june.cat/post/14",
+      "title": "POV: ur my friend at a party and im explaining why i hate \"AI\" so much",
+      "description": "So. It really comes down to a few things, right? Number one for me is the “economy”. Quotes intentional. The thing is, right now, the stock market and thus the “economy” is being held hostage by these bitches. Nvidia’s valuation is absolutely sky-high right now, and all the companies that are jumping on this bandwagon are getting their valuations pumped as well. Why is this happening? Well, because a bunch of investors think they can make a bunch of money off an incestuous, illegal pumping schem",
+      "date": "2026-01-03",
+      "topics": [],
+      "description_html": "<p>So. It really comes down to a few things, right? Number one for me is the “economy”. Quotes intentional.</p> <p>The thing is, right now, the stock market and thus the “economy” is being held hostage by these bitches. Nvidia’s valuation is absolutely sky-high right now, and all the companies that are jumping on this bandwagon are getting their valuations pumped as well.</p> <p>Why is this happening? Well, because a bunch of investors think they can make a bunch of money off an incestuous, illegal pumping schem…</p>"
+    },
+    {
+      "link": "https://june.cat/post/12",
+      "title": "Packaging a set of shell scripts for nixos",
+      "description": "If you need a single shell script, you just use writeShellApplication , but if you need to download and chmod +x a set of shell scripts, what do you do? TLDR Use the posix shell function makeWrapper in your installPhase to patch every .sh file with --set PATH \"${pkgs.lib.makeBinPath [ pkgs.curl pkgs.coreutils ]}\" (or using whatever other packages your shell script needs) Take makeWrapper as an argument for your function that returns your derivation If you’re just using this derivation by yoursel",
+      "date": "2025-10-27",
+      "topics": [
+        "nix"
+      ],
+      "description_html": "<p>If you need a single shell script, you just use <a href=\"https://noogle.dev/f/pkgs/writeShellApplication\"><code>writeShellApplication</code></a>, but if you need to download and <code>chmod +x</code> a set of shell scripts, what do you do?</p> <h2>TLDR</h2> <ol> <li>Use the posix shell function <a href=\"https://github.com/NixOS/nixpkgs/blob/2d541a487f3eea07bb676b0e8d02b7a7fa6caaed/pkgs/build-support/setup-hooks/make-wrapper.sh#L40\"><code>makeWrapper</code></a> in your <code>installPhase</code> to patch every <code>.sh</code> file with <code>--set PATH \"${pkgs.lib.makeBinPath [ pkgs.curl pkgs.coreutils ]}\"</code> (or using whatever other packages your shell script needs)</li> <li>Take <code>makeWrapper</code> as an argument for your function that returns your derivation</li> <li>If you’re just using this derivation by yourself…</li></ol>"
+    },
+    {
+      "link": "https://june.cat/post/11",
+      "title": "Waiting for DNS before starting systemd service",
+      "description": "So you want to wait for DNS to be functioning before running a systemd service. TLDR Add Requires = NetworkManager-wait-online.service and After = NetworkManager-wait-online.service to the [Unit] section of your configuration file. For some reason, every time somebody else asks ‘how do I start up a systemd service only after dns is available’ on the internet, nobody will actually give a real answer. Exhibit 1 , 2 , and 3 (in that last one, I’m the one giving the real answer). Everyone just says",
+      "date": "2025-10-27",
+      "topics": [
+        "systemd"
+      ],
+      "description_html": "<p>So you want to wait for DNS to be functioning before running a systemd service.</p> <h2>TLDR</h2> <p>Add <code>Requires = NetworkManager-wait-online.service</code> and <code>After = NetworkManager-wait-online.service</code> to the <code>[Unit]</code> section of your configuration file.</p> <p>For some reason, every time somebody else asks ‘how do I start up a systemd service only after dns is available’ on the internet, nobody will actually give a real answer. <a href=\"https://unix.stackexchange.com/questions/560529/how-to-start-a-systemd-service-when-local-dns-resolution-is-ready\">Exhibit 1</a>, <a href=\"https://serverfault.com/questions/867830/systemd-start-service-only-after-dns-is-available\">2</a>, and <a href=\"https://www.reddit.com/r/NixOS/comments/pe1tfs/comment/nldv0wn/?context=3\">3</a> (in that last one, I’m the one giving the real answer). Everyone just says ‘s…</p>"
+    }
+  ]
+}

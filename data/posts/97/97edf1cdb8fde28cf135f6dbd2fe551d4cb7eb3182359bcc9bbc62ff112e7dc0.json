@@ -1,0 +1,39 @@
+{
+  "url": "https://momentsingraphics.de/RSS.xml",
+  "posts": [
+    {
+      "link": "http://momentsingraphics.de/Siggraph2026.html",
+      "title": "Gaussian Point Splatting",
+      "description": "We propose Gaussian point splatting, a stochastic method to render Gaussian splats that scales extremely well to scenes with many Gaussians. Our core idea is to sample pixel-sized, opaque points from the Gaussians and to splat them to a framebuffer using 64-bit atomics. Through parallel programming primitives, we achieve an even distribution of the workload across millions of threads. Since these threads splat points independently, multiple points may splat to the same pixel. That makes it non-t",
+      "date": "2026-07-01",
+      "topics": [
+        "gaussians",
+        "pixels",
+        "geometry"
+      ],
+      "description_html": "We propose Gaussian point splatting, a stochastic method to render Gaussian splats that scales extremely well to scenes with many Gaussians. Our core idea is to sample pixel-sized, opaque points from the Gaussians and to splat them to a framebuffer using 64-bit atomics. Through parallel programming primitives, we achieve an even distribution of the workload across millions of threads. Since these threads splat points independently, multiple points may splat to the same pixel. That makes it non-t…"
+    },
+    {
+      "link": "http://momentsingraphics.de/CameraRays.html",
+      "title": "Computing Camera Rays",
+      "description": "We are in a transition period, where ray tracing and rasterization coexist. Typical real-time rendering pipelines still use rasterization (often with deferred shading) for primary visibility and then trace rays for shadows, reflections or global illumination. Though, we are getting to the point where one can seriously consider to ditch rasterization and to use ray tracing for primary visibility as well, at least on some platforms. Then you need to compute camera rays, characterized by ray origin",
+      "date": "2026-06-20",
+      "topics": [
+        "ray-tracing",
+        "3d-vision",
+        "rendering"
+      ],
+      "description_html": "We are in a transition period, where ray tracing and rasterization coexist. Typical real-time rendering pipelines still use rasterization (often with deferred shading) for primary visibility and then trace rays for shadows, reflections or global illumination. Though, we are getting to the point where one can seriously consider to ditch rasterization and to use ray tracing for primary visibility as well, at least on some platforms. Then you need to compute camera rays, characterized by ray origin…"
+    },
+    {
+      "link": "http://momentsingraphics.de/EGSR2026.html",
+      "title": "Illumination-Aware Spatial Subdivision for Path Guiding",
+      "description": "Path tracing is ubiquitous in production rendering and path guiding has established itself as a powerful approach to mitigate its failure cases. Several widely used methods partition the scene using a k-d tree and store a directional guiding distribution per cell for importance sampling. While a lot of research has improved the guiding distributions, the decision when to split the k-d tree still relies on a simple sample count threshold. We propose a method to adapt the k-d tree depending on the",
+      "date": "2026-06-01",
+      "topics": [
+        "rendering"
+      ],
+      "description_html": "Path tracing is ubiquitous in production rendering and path guiding has established itself as a powerful approach to mitigate its failure cases. Several widely used methods partition the scene using a k-d tree and store a directional guiding distribution per cell for importance sampling. While a lot of research has improved the guiding distributions, the decision when to split the k-d tree still relies on a simple sample count threshold. We propose a method to adapt the k-d tree depending on the…"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://virtuallyjason.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://virtuallyjason.blogspot.com/2026/01/session-authentication-in-nsx-and-bad.html",
+      "title": "Session Authentication in NSX and the Bad XSRF Token",
+      "description": "Well, it's been a while since I posted here, but this one was a real head scratcher with ultimately a simple solution, so I figure that I should put it out there! I've been working with the NSX API lately and wanted to do session based authentication rather than throwing credentials at the system for every operation. I followed the official guide (as best I could, given that I'm working in PowerShell), so then I followed some really helpful blog posts , and it looked like I had everything right.",
+      "date": "2026-01-09",
+      "topics": [
+        "auth-tokens",
+        "authentication"
+      ]
+    },
+    {
+      "link": "https://virtuallyjason.blogspot.com/2023/02/script-to-report-esxi-path-status-to-san.html",
+      "title": "Script to Report ESXi Path Status to a SAN",
+      "description": "Hey everyone - one of my customers was doing some maintenance on the FC switches recently and wanted an easy way to ensure that all of their ESXi hosts had 4 Active links to their datastores before bringing a switch down for maintenance. Sure, we can click through the GUI and manually examine each host... or we can automat it! So, I wrote a script to report the status of all paths to a given datastore (or datastores via wildcard matching) for all hosts that are connected to it! The usage on this",
+      "date": "2023-02-18",
+      "topics": []
+    },
+    {
+      "link": "https://virtuallyjason.blogspot.com/2023/02/esxi-syslog-to-multiple-servers.html",
+      "title": "ESXi Syslog to Multiple Servers",
+      "description": "Hey guys - just a quick note today. I was configuring a second Syslog server for a customer's ESXi via the Syslog.global.logHost advanced setting, but was getting a generic \"Internal Error\" error whenever I tried to save my configuration. Some quick googling made it look like this might be related to the scratch directory configuration having a problem or possibly the Syslog.global.logDir setting pointing at a folder that didn't exist, but in this case it was much simpler. When setting up multip",
+      "date": "2023-02-10",
+      "topics": [
+        "logging"
+      ]
+    }
+  ]
+}

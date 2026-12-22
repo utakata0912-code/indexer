@@ -1,0 +1,37 @@
+{
+  "url": "https://audrey.feldroy.com/feeds/python.atom.xml",
+  "posts": [
+    {
+      "link": "https://audrey.feldroy.com/articles/2026-03-13-Staticware-0.2.0",
+      "title": "Staticware 0.2.0: The first cut",
+      "description": "This is an early release. Staticware does something very satisfyingly today: it serves static files with content-hashed URLs for cache busting. That means when you edit your CSS then redeploy and restart your server, visitors get the latest CSS without forcing a refresh. More will come. I originally created the code behind Staticware as part of Air , building static file handling was built directly into the framework. Extracting it into standalone ASGI middleware meant that anyone building with",
+      "date": "2026-03-13",
+      "topics": [],
+      "description_html": "<p>This is an early release. Staticware does something very satisfyingly today: it serves static files with content-hashed URLs for cache busting. That means when you edit your CSS then redeploy and restart your server, visitors get the latest CSS without forcing a refresh. More will come.</p> <p>I originally created the code behind Staticware as part of <a href=\"https://github.com/feldroy/air\">Air</a>, building static file handling was built directly into the framework. Extracting it into standalone ASGI middleware meant that anyone building with S…</p>"
+    },
+    {
+      "link": "https://audrey.feldroy.com/articles/2026-03-09-BinaryOrNot-0.6.0",
+      "title": "BinaryOrNot 0.6.0: Three Layers of Detection",
+      "description": "BinaryOrNot identifies binary files three ways: by extension, by file signature, and by content analysis. Pass it any file path and it tells you binary or text, accurately, across PNGs, PDFs, executables, archives, fonts, CJK-encoded text, and hundreds of other formats. uv pip install --upgrade binaryornot What's new 131 file types recognized by name. is_binary() checks the filename extension against a curated list of binary types (images, audio, video, archives, executables, fonts, documents, d",
+      "date": "2026-03-09",
+      "topics": [
+        "binaries",
+        "files",
+        "binary-encoding"
+      ],
+      "description_html": "<p>BinaryOrNot identifies binary files three ways: by extension, by file signature, and by content analysis. Pass it any file path and it tells you binary or text, accurately, across PNGs, PDFs, executables, archives, fonts, CJK-encoded text, and hundreds of other formats.</p> <pre><code>uv pip install --upgrade binaryornot\n</code></pre> <h3>What's new</h3> <p><strong>131 file types recognized by name.</strong> <code>is_binary()</code> checks the filename extension against a curated list of binary types (images, audio, video, archives, executables, fonts, documents, d…</p>"
+    },
+    {
+      "link": "https://audrey.feldroy.com/articles/2026-03-07-BinaryOrNot-0.5.0",
+      "title": "BinaryOrNot 0.5.0: Zero Dependencies, 128 Bytes, One Trained Classifier",
+      "description": "If you've ever had BinaryOrNot misidentify a UTF-16 file, choke on a CJK-encoded document, or crash because chardet changed its API, this release is for you. This is the biggest release in BinaryOrNot's history. I rebuilt the detection engine from the ground up. The original used byte ratio heuristics with chardet as a second opinion for ambiguous files. I replaced all of that with a trained decision tree operating on 23 features, covering 49 binary formats and 37 text encodings, with zero exter",
+      "date": "2026-03-07",
+      "topics": [
+        "bytes",
+        "binaries",
+        "unicode"
+      ],
+      "description_html": "<p>If you've ever had BinaryOrNot misidentify a UTF-16 file, choke on a CJK-encoded document, or crash because chardet changed its API, this release is for you.</p> <p>This is the biggest release in BinaryOrNot's history. I rebuilt the detection engine from the ground up. The original used byte ratio heuristics with chardet as a second opinion for ambiguous files. I replaced all of that with a trained decision tree operating on 23 features, covering 49 binary formats and 37 text encodings, with zero exter…</p>"
+    }
+  ]
+}

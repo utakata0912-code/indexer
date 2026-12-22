@@ -1,0 +1,33 @@
+{
+  "url": "https://www.peterbe.com/rss.xml",
+  "posts": [
+    {
+      "link": "http://www.peterbe.com/plog/ai-for-software-engineers-in-two-comics",
+      "title": "AI for software engineers in two comics",
+      "description": "It's dark, but it's funny. Someone shared this in our work Slack, and it's so on point that it hurts: Then, later, my colleague Chris made an edit to that which really hits hard:",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>It's dark, but it's funny.</p> <p>Someone shared this in our work Slack, and it's so on point that it hurts:</p> <p><a href=\"http://www.peterbe.com/cache/f5/9a/f59ad1ea2b749d48aa88fc55881fb6ae.jpg\"><img src=\"https://www.peterbe.com/cache/f5/9a/f59ad1ea2b749d48aa88fc55881fb6ae.jpg\"></a></p> <p>Then, later, my colleague Chris made an edit to that which really hits hard:</p> <p><a href=\"http://www.peterbe.com/cache/d8/45/d8454e2fda82bd807c3c42644c31a2ba.png\"><img src=\"https://www.peterbe.com/cache/d8/45/d8454e2fda82bd807c3c42644c31a2ba.png\"></a></p>"
+    },
+    {
+      "link": "http://www.peterbe.com/photos/my-side-project-clorb-now-has-ascii-art",
+      "title": "My side-project clorb now has ASCII art",
+      "description": null,
+      "date": "2026-12-11",
+      "topics": []
+    },
+    {
+      "link": "http://www.peterbe.com/plog/how-to-include-a-text-file-into-a-compiled-bun-program",
+      "title": "How to include a text file into a compiled Bun program",
+      "description": "Suppose you have a Bun project that you compile to a binary. Something like this: // this is index.ts async function main ( ) { const prompt = await Bun . file ( \"src/input.txt\" ). text (); console . log ( \"PROMPT:\" , prompt); } main (); And when you run it: ➜ bun run index.ts Your eyes are getting heavy. You're starting to drift into sleep. Now, let's compile it into binary: ➜ bun build index.ts --compile --bytecode --outfile myapp [7ms] bundle 1 modules [159ms] compile myapp ➜ ./myapp PROMPT:",
+      "date": "2026-12-11",
+      "topics": [
+        "file-handling",
+        "file-paths"
+      ],
+      "description_html": "<p>Suppose you have a Bun project that you compile to a binary. Something like this:</p> <pre><code>\n// this is index.ts\n\nasync function main() {\n    const prompt = await Bun.file(\"src/input.txt\").text();\n    console.log(\"PROMPT:\", prompt);\n}\nmain();\n</code></pre> <p>And when you run it:</p> <pre><code>\n➜  bun run index.ts\nYour eyes are getting heavy.\nYou're starting to drift into sleep.\n</code></pre> <p>Now, let's compile it into binary:</p> <pre><code>\n➜  bun build index.ts --compile --bytecode --outfile myapp\n   [7ms]  bundle  1 modules\n [159ms] compile  myapp\n</code></pre> <pre><code>\n➜  ./myapp\nPROMPT: Your eyes are g…</code></pre>"
+    }
+  ]
+}

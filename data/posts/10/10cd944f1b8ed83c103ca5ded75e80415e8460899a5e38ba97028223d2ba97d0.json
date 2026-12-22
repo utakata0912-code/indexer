@@ -1,0 +1,35 @@
+{
+  "url": "https://davidwinter.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://davidwinter.dev/2026/08/09/updating-raspberry-pi-hostname/",
+      "title": "Updating a Raspberry Pi hostname",
+      "description": "I set up a Raspberry Pi running Ubuntu Server using the Raspberry Pi Imager app, which lets you preconfigure the hostname, user account, and SSH keys before you even boot the thing. Later on I wanted to rename it, so I did it the normal way with hostnamectl , rebooted to make sure it had taken, and found the old hostname was back. A bit of digging turned up why: Raspberry Pi Imager does its configuration through cloud-init , and cloud-init reapplies its own settings, including the hostname, on e",
+      "date": "2026-08-08",
+      "topics": [
+        "ssh"
+      ]
+    },
+    {
+      "link": "https://davidwinter.dev/2026/07/08/1password-claude-code-mcp-credentials/",
+      "title": "Keeping Claude Code MCP credentials out of git with 1Password",
+      "description": "I commit parts of my Claude Code setup to git so it follows me between machines and stays version controlled. The trouble is that MCP servers often need credentials, an API token here, a bearer token there, and those absolutely cannot go into a file that’s tracked in a repo. I already keep everything in 1Password and use its CLI daily, so the answer was to have Claude Code pull the tokens from there at the moment it needs them, rather than store them anywhere on disk. The result is a .mcp.json I",
+      "date": "2026-07-07",
+      "topics": [
+        "mcp",
+        "credentials",
+        "git"
+      ]
+    },
+    {
+      "link": "https://davidwinter.dev/2026/06/22/firefox-new-tab-position/",
+      "title": "Making Firefox open new tabs where I expect",
+      "description": "I keep a lot of tabs open. Probably too many. I also lean on pinned tabs for the handful of things I always have running, like email and my calendar. The trouble is what happens when I open a new tab: instead of landing at the far right where I go looking for it, it would often appear at the far left, wedged in right after my pinned tabs. With a busy tab strip that’s just enough friction to be annoying every single time. After some digging in about:config , I’ve settled on three settings that ge",
+      "date": "2026-06-21",
+      "topics": [
+        "browser-tabs",
+        "firefox"
+      ]
+    }
+  ]
+}

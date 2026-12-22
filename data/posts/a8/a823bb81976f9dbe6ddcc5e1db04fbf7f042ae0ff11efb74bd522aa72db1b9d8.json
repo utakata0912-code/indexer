@@ -1,0 +1,38 @@
+{
+  "url": "https://joshuao.com/index.xml",
+  "posts": [
+    {
+      "link": "https://joshuao.com/posts/page-faults-in-macos/",
+      "title": "Counting Page Faults in MacOS",
+      "description": "tl;dr use task_info() , scroll down for the snippet. Early on in Casey Muratori’s Computer Enhance course, he covers using Windows’ Performance Monitor to track the number of page faults for a process, and sets you to do the same for homework. I know how to do this on Linux, but I got to keep my M1 Mac laptop after a previous job exploded and it’s become by go-to ever since. Neither the Activity Monitor, nor the built-in Instruments tool seem to have this information, and I was a little stumped.",
+      "date": "2026-05-12",
+      "topics": [
+        "logging",
+        "profiling",
+        "syscall-tracing"
+      ]
+    },
+    {
+      "link": "https://joshuao.com/posts/msi-hashtable/",
+      "title": "MSI Hashtable Lookup in Zig",
+      "description": "Introduction Chris Wellons has a neat blog post about a tiny hash table he likes to use. It’s dripping with implicit C behaviours, and I wanted to see how simple it could look in Zig , which tends to be more verbose explicit. The core of the table is the index lookup function, which generates the next index you should check for your value. int32_t ht_lookup ( uint64_t hash , int exp , int32_t idx ) { uint32_t mask = (( uint32_t ) 1 << exp ) - 1 ; uint32_t step = ( hash >> ( 64 - exp )) | 1 ; ret",
+      "date": "2026-04-30",
+      "topics": [
+        "hashing",
+        "zig",
+        "binary-bits"
+      ]
+    },
+    {
+      "link": "https://joshuao.com/posts/zig-assert-strategies/",
+      "title": "Zig Assert Strategies",
+      "description": "This post is about how to express various kinds of assert in Zig. Here’s the short version: std.debug.assert is a normal function, and it may evaluate its parameter even in ReleaseFast mode. All safety-checked illegal behaviour can be dealt with using a custom panic handler Use if (@import(\"builtin\").mode == .Debug) when you’re feeling paranoid about slow asserts, or you want to mimic C assert macros A note on humans Different people mean different things when they say assert . In online discuss",
+      "date": "2025-10-20",
+      "topics": [
+        "zig",
+        "testing",
+        "debugging"
+      ]
+    }
+  ]
+}

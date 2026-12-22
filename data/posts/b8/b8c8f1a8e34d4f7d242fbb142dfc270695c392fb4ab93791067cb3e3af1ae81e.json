@@ -1,0 +1,35 @@
+{
+  "url": "https://eternodevir.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://eternodevir.com/palimpsests/logs/working-around-traefik-labels-broken-by-podman-6.2/",
+      "title": "Logs: Working around Traefik labels broken by Podman 6.2",
+      "description": "Podman 6.2 now enforces validation (Kubernetes/RFC 1123) on metadata.labels in kube YAML, unfortunately breaking Traefik's label configuration syntax. Before this change, I could keep router configuration directly in the manifest: # traefik-kube.yaml apiVersion: v1 kind: Pod metadata: name: traefik-pod labels: traefik.enable: \"true\" # DEFAULT WILDCARD CERT/ROUTER (PRIVATE) traefik.http.routers.cert.tls: \"true\" traefik.http.routers.cert.entrypoints: \"websecure\" traefik.http.routers.cert.rule: \"Ho",
+      "date": "2026-12-20",
+      "topics": [],
+      "description_html": " Podman 6.2 now enforces validation (Kubernetes/RFC 1123) on metadata.labels in kube YAML, unfortunately breaking Traefik's label configuration syntax. Before this change, I could keep router configuration directly in the manifest: # traefik-kube.yaml apiVersion: v1 kind: Pod metadata: name: traefik-pod labels: traefik.enable: \"true\" # DEFAULT WILDCARD CERT/ROUTER (PRIVATE) traefik.http.routers.cert.tls: \"true\" traefik.http.routers.cert.entrypoints: \"websecure\" traefik.http.routers.cert.rule: \"Ho…"
+    },
+    {
+      "link": "https://eternodevir.com/palimpsests/misc/web-gems/storm/",
+      "title": "Web Gems: Storm",
+      "description": "I woke up with a headache today and had to take an aspirin, which of course reminded me of one of my favorite Tim Minchin poems. INFO: Your browser has JavaScript disabled. Here is the raw URL: https://www.youtube.com/watch?v=HhGuXCuDb1U",
+      "date": "2026-12-16",
+      "topics": [
+        "browsers"
+      ],
+      "description_html": " I woke up with a headache today and had to take an aspirin, which of course reminded me of one of my favorite Tim Minchin poems. INFO: Your browser has JavaScript disabled. Here is the raw URL: https://www.youtube.com/watch?v=HhGuXCuDb1U "
+    },
+    {
+      "link": "https://eternodevir.com/palimpsests/logs/lazy-loading-youtube-embeds/",
+      "title": "Logs: Lazy loading YouTube embeds",
+      "description": "Since I'm adding many YouTube videos to the new Web Gems section, I decided to lazy load all YouTube embeds on the website. The concept is straightforward: instead of loading the full YouTube player for every video on a page, only the video's thumbnail and a small bit of CSS to mimic the player interface are loaded. The actual player is only requested and loaded if the reader clicks \"Play\". This makes pages load significantly faster and saves bandwidth. You never know if the person reading lives",
+      "date": "2026-08-15",
+      "topics": [
+        "youtube",
+        "web-video",
+        "web-performance"
+      ],
+      "description_html": "<p> Since I'm adding many YouTube videos to the new <a href=\"https://eternodevir.com/palimpsests/misc/web-gems/\">Web Gems</a> section, I decided to lazy load all YouTube embeds on the website. The concept is straightforward: instead of loading the full YouTube player for every video on a page, only the video's thumbnail and a small bit of <code>CSS</code> to mimic the player interface are loaded. The actual player is only requested and loaded if the reader clicks \"Play\". This makes pages load significantly faster and saves bandwidth. <em>You never know if the person reading lives…</em></p>"
+    }
+  ]
+}

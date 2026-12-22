@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.hellmar-becker.de/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "ClickHouse: Visualizing data flows and tables",
+      "description": "Did you know that ClickHouse has a built in schema visualizer? It was introduced in version 26.6 and it shows not only databases and tables, but also - and this is what I get asked about time and again - the internal data flows through materialized views and dictionary update cycles! In an unsecured local environment, you point your browser to http://localhost:8123/schema to access it. But with version 26.6 being rolled out in the Fast channel, this feature is also coming to ClickHouse Cloud! Si",
+      "date": "2026-09-12",
+      "topics": [
+        "visualization",
+        "databases",
+        "tables"
+      ],
+      "description_html": "<p><img alt=\"Data Cookbook Kitchen\"></p> <p>Did you know that ClickHouse has a built in schema visualizer? It was introduced in <a href=\"https://clickhouse.com/blog/clickhouse-release-26-06\">version 26.6</a> and it shows not only databases and tables, but also - and this is what I get asked about time and again - the internal data flows through materialized views and dictionary update cycles!</p> <p>In an unsecured local environment, you point your browser to http://localhost:8123/schema to access it.</p> <p>But with version 26.6 <a href=\"https://clickhouse.com/docs/resources/changelogs/cloud/release-status#release-schedule\">being rolled out</a> in the Fast channel, this feature is also coming to ClickHouse Cloud! Si…</p>"
+    },
+    {
+      "link": null,
+      "title": "Dynamic SQL in ClickHouse",
+      "description": "Many database systems offer the ability to evaluate an arbitrary string as SQL and run the resulting query - EXECUTE IMMEDIATE in Oracle, EXECUTE in Postgres. ClickHouse didn’t have this ability to run dynamic SQL - until recently. But this changed with version 26.7 . Let’s take a look. Parameters in queries What ClickHouse has had for a long time is query parameters . In the client or in the SQL console, you could write SET param_name = 'John Doe' ; SET param_age = 25 ; SET param_salary = 75000",
+      "date": "2026-07-29",
+      "topics": [
+        "sql",
+        "postgresql",
+        "queries"
+      ],
+      "description_html": "<p><img alt=\"Data Cookbook Kitchen\"></p> <p>Many database systems offer the ability to evaluate an arbitrary string as SQL and run the resulting query - <code>EXECUTE IMMEDIATE</code> in Oracle, <code>EXECUTE</code> in Postgres. ClickHouse didn’t have this ability to run dynamic SQL - until recently. But this changed with version <a href=\"https://www.youtube.com/watch?v=mKBNLaFOVDA\">26.7</a>. Let’s take a look.</p> <h2>Parameters in queries</h2> <p>What ClickHouse has had for a long time is <a href=\"https://clickhouse.com/docs/reference/syntax#defining-and-using-query-parameters\">query parameters</a>. In the client or in the SQL console, you could write</p> <pre><code>SET param_name = 'John Doe';\nSET param_age = 25;\nSET param_salary = 75000.50;…</code></pre>"
+    },
+    {
+      "link": null,
+      "title": "ClickHouse: Aggregating Latest Values, Take Two",
+      "description": "Taking the latest value of a timeseries is, from ClickHouse’s point of view, just a form of aggregation. In an earlier blog I showed how to set up an ingestion pipeline that continually updates the latest values to an AggregatingMergeTree table. This is a common requirement in analyzing IoT data. But recently I encountered an interesting variant of this use case: That customer wanted to show, for each timeseries, the latest and the previous (latest-but-one) values! Let’s find out how to do this",
+      "date": "2026-07-20",
+      "topics": [
+        "sql"
+      ],
+      "description_html": "<p><img alt=\"Data Cookbook Kitchen\"></p> <p>Taking the latest value of a timeseries is, from ClickHouse’s point of view, just a form of aggregation. In an earlier blog I showed how to set up an ingestion pipeline that <a>continually updates the latest values</a> to an <code>AggregatingMergeTree</code> table. This is a common requirement in analyzing IoT data.</p> <p>But recently I encountered an interesting variant of this use case: That customer wanted to show, for each timeseries, the latest <em>and the previous (latest-but-one)</em> values! Let’s find out how to do this…</p>"
+    }
+  ]
+}

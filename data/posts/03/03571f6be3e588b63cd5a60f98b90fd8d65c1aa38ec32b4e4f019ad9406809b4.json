@@ -1,0 +1,37 @@
+{
+  "url": "https://joshfrye.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://joshfrye.com/blog/2026/12/patching-the-cachyos-installer-iso/",
+      "title": "Patching the CachyOS ISO to Fix a Broken Installer",
+      "description": "The last time I installed CachyOS, the installer died partway through and I had to patch its Python code by hand on the live USB. I went to install it again, and the bug is still there in the 261123 ISO: Command '['umount', '-v', '/tmp/calamares-root-s12ljf8x']' died with <Signals.SIGPIPE: 13>. This time I put the fix in the ISO. Here’s how to build one yourself. The Bug CachyOS uses the Calamares installer. The failing line is in /usr/lib/calamares/modules/mount/main.py : subprocess . check_cal",
+      "date": "2026-12-18",
+      "topics": [
+        "iso-images",
+        "bugs"
+      ],
+      "description_html": "<p>The last time I installed CachyOS, the installer died partway through and I had to patch its Python code by hand on the live USB. I went to install it again, and the bug is still there in the 261123 ISO:</p> <pre><code>Command '['umount', '-v', '/tmp/calamares-root-s12ljf8x']' died with &lt;Signals.SIGPIPE: 13&gt;.\n</code></pre> <p>This time I put the fix in the ISO. Here’s how to build one yourself.</p> <h2>The Bug</h2> <p>CachyOS uses the Calamares installer. The failing line is in <code>/usr/lib/calamares/modules/mount/main.py</code>:</p> <pre><code>subprocess.check_call([…</code></pre>"
+    },
+    {
+      "link": "https://joshfrye.com/blog/2026/08/lightsaber-repair-replacing-a-fried-tc4056a-ic/",
+      "title": "Lightsaber Repair: Replacing a fried TC4056A IC",
+      "description": "I recently fixed a lightsaber that went completely dead and refused to take a charge. When your weapon goes dark like that, there’s only one thing to do: break out the multimeter, draw up some schematics, and get the soldering iron hot. Here’s a step-by-step breakdown of how I diagnosed and fixed the issue: Step 1: Diagnosis & Schematics I started by pulling out the internal circuit board. Before diving into the weeds, I checked the battery’s voltage just to make sure it actually had power. Prob",
+      "date": "2026-08-03",
+      "topics": [
+        "hardware-repair"
+      ],
+      "description_html": "<p>I recently fixed a lightsaber that went completely dead and refused to take a charge. When your weapon goes dark like that, there’s only one thing to do: break out the multimeter, draw up some schematics, and get the soldering iron hot.</p> <p>Here’s a step-by-step breakdown of how I diagnosed and fixed the issue:</p> <h2>Step 1: Diagnosis &amp; Schematics</h2> <p>I started by pulling out the internal circuit board. Before diving into the weeds, I checked the battery’s voltage just to make sure it actually had power.</p> <img src=\"https://joshfrye.com/assets/images/posts/lightsaber-repair/frame_003.jpg\" alt=\"Probing the battery to check voltage\">Prob…"
+    },
+    {
+      "link": "https://joshfrye.com/blog/2026/07/diagnosing-wheel-imbalance-with-ffmpeg/",
+      "title": "Diagnosing Wheel Imbalance with a GoPro and FFmpeg",
+      "description": "There’s nothing quite as annoying as a highway speed vibration you can’t track down. You get the wheels balanced and the alignment checked, but at 70 MPH the steering wheel still shakes. I decided to stop guessing and start measuring. I mounted a GoPro under the car and used ffmpeg to visually isolate which wheel was causing the problem. Here’s how to use frame differencing to diagnose mechanical vibrations. The Setup I bolted a GoPro to the frame of the car and pointed it at the suspension asse",
+      "date": "2026-07-18",
+      "topics": [
+        "car-handling",
+        "vibrations"
+      ],
+      "description_html": "<p>There’s nothing quite as annoying as a highway speed vibration you can’t track down. You get the wheels balanced and the alignment checked, but at 70 MPH the steering wheel still shakes.</p> <p>I decided to stop guessing and start measuring. I mounted a GoPro under the car and used <code>ffmpeg</code> to visually isolate which wheel was causing the problem.</p> <p>Here’s how to use frame differencing to diagnose mechanical vibrations.</p> <h2>The Setup</h2> <p>I bolted a GoPro to the frame of the car and pointed it at the suspension asse…</p>"
+    }
+  ]
+}

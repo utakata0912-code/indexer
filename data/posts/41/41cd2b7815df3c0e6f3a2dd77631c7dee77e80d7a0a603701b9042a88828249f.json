@@ -1,0 +1,35 @@
+{
+  "url": "https://reubenbond.github.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://reubenbond.github.io/posts/fast-caspaxos",
+      "title": "Fast CASPaxos",
+      "description": ":::note TL;DR: Fast CASPaxos adds leaderless commits to CASPaxos so that any proposer can commit an update to a shared register with a single round-trip to a quorum. I've written about CASPaxos before. ::: Introduction Classic Paxos (aka \"single-decree Paxos\") lets a group of servers agree on a single, immutable value. It divides its responsibilities into two main roles: proposers , which initiate rounds and choose candidate values, and acceptors , which persist promises and accepted values. In",
+      "date": "2026-04-09",
+      "topics": [
+        "distributed-systems"
+      ]
+    },
+    {
+      "link": "https://reubenbond.github.io/posts/caspaxos",
+      "title": "CASPaxos",
+      "description": "Recently I've been playing around with a new algorithm known as CASPaxos . In this post I'm going to talk about the algorithm and its potential benefits for distributed databases, particularly key-value stores. Distributed databases must be reliable and scalable . To achieve reliability, DBs replicate data to other servers. To achieve scalability in terms of total storage capacity, DBs must allow the data to be replicated to only a subset of servers - enough to make the data reasonably reliable",
+      "date": "2020-01-21",
+      "topics": [
+        "database-replication",
+        "databases",
+        "distributed-systems"
+      ]
+    },
+    {
+      "link": "https://reubenbond.github.io/posts/dotnet-perf-tuning",
+      "title": "Performance Tuning for .NET Core",
+      "description": "Some of you may know I've been spending whatever time I can scrounge together grinding away at a new serialization library for .NET. Serializers can be complicated beasts. They have to be reliable, flexible, and fast beyond reproach. I won't convince you that serialization libraries have to be quick — in this post, that's a given. These are some tips from my experience in optimizing Hagar 's performance. Most of this advice is applicable to other types of libraries or applications. A post on per",
+      "date": "2019-01-15",
+      "topics": [
+        "benchmarks",
+        "performance"
+      ]
+    }
+  ]
+}

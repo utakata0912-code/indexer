@@ -1,0 +1,35 @@
+{
+  "url": "https://varunbarad.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://varunbarad.com/blog/movie-way-of-the-warrior-kid.html",
+      "title": "🎬 Way of the Warrior Kid",
+      "description": "Score: 4/5 👌 A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer. — TheTVDB.com Me and my wife had enjoyed the books a lot and were pleasantly surprised to learn last month that they were releasing a movie. It was fun to see how they integrated both first and second books' elements into a single movie while also giving uncle Jake his own arc rather than him being just the me",
+      "date": "2026-11-29",
+      "topics": [
+        "book-releases"
+      ],
+      "description_html": " <p><img alt=\"Poster of the movie Way of the Warrior Kid\" src=\"https://varunbarad.com/assets/images/movies/way-of-the-warrior-kid-poster.webp\"> <br></p> <p>Score: 4/5 👌</p> <blockquote> <p>A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.</p> <p>— <a href=\"https://www.thetvdb.com/movies/way-of-the-warrior-kid\">TheTVDB.com</a></p> </blockquote> <p>Me and my wife had enjoyed the books a lot and were pleasantly surprised to learn last month that they were releasing a movie.</p> <p>It was fun to see how they integrated both first and second books' elements into a single movie while also giving uncle Jake his own arc rather than him being just the me…</p>"
+    },
+    {
+      "link": "https://varunbarad.com/blog/til-github-unstar-archived.html",
+      "title": "📝 How to unstar an archived GitHub repository",
+      "description": "Problem An archived repository is read-only. On some pages, the star button does not work. You cannot remove your star in the web interface. Fix Use the GitHub API. The API does not block changes to your own stars. You can either use the gh cli or the curl cli. With the gh CLI gh api --method DELETE /user/starred/OWNER/REPO # Example: gh api --method DELETE /user/starred/google/instant-hangouts The command gives no output when it succeeds. With curl curl --request DELETE \\ --header \"Authorizatio",
+      "date": "2026-11-29",
+      "topics": [
+        "github"
+      ],
+      "description_html": " <h2>Problem</h2> <p>An archived repository is read-only. On some pages, the star button does not work. You cannot remove your star in the web interface.</p> <h2>Fix</h2> <p>Use the GitHub API. The API does not block changes to your own stars. You can either use the <code>gh</code> cli or the <code>curl</code> cli.</p> <h3>With the <code>gh</code> CLI</h3> <pre><code>gh api --method DELETE /user/starred/OWNER/REPO\n# Example: gh api --method DELETE /user/starred/google/instant-hangouts</code></pre> <p>The command gives no output when it succeeds.</p> <h3>With <code>curl</code></h3> <pre><code>curl --request DELETE \\\n  --header \"Authorizatio…</code></pre>"
+    },
+    {
+      "link": "https://varunbarad.com/blog/til-faster-git-reclones.html",
+      "title": "📝 Faster git (re)clone",
+      "description": "At work, one of our repositories is very large, and sometimes I want to have a second copy of it on my machine. Because I want to work on two separate tasks and worktrees are not an option for me on this repo for multiple reasons. Cloning this complete repository including all the LFS files is over a 22GB download and on my shitty connection that means multiple overnight sessions (as I need to keep the bandwidth clear for my work during the day). I had downloaded it once on my machine and git pr",
+      "date": "2026-11-29",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p>At work, one of our repositories is very large, and sometimes I want to have a second copy of it on my machine. Because I want to work on two separate tasks and worktrees are not an option for me on this repo for multiple reasons.</p> <p>Cloning this complete repository including all the LFS files is over a 22GB download and on my shitty connection that means multiple overnight sessions (as I need to keep the bandwidth clear for my work during the day).</p> <p>I had downloaded it once on my machine and git pr…</p>"
+    }
+  ]
+}

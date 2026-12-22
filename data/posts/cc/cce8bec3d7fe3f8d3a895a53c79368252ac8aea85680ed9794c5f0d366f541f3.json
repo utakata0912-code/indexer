@@ -1,0 +1,37 @@
+{
+  "url": "https://belkadan.com/blog/atom",
+  "posts": [
+    {
+      "link": "https://belkadan.com/blog/2026/12/realloc/",
+      "title": "We can do better than realloc",
+      "description": "Every time I think realloc might be the answer, I look up its behavior and shake my head. Baking the memcpy into the semantics is just so, so bad. - Doug Gregor The C and POSIX standards define a few functions for managing heap-allocated memory. malloc , which allocates memory on the heap calloc , which does an overflow-checking multiplication before allocating the memory and zeroes it out after aligned_alloc (and posix_memalign ), which guarantees the memory you get has a certain alignment inst",
+      "date": "2026-12-12",
+      "topics": [
+        "memory-management"
+      ],
+      "description_html": "<blockquote> <p>Every time I think realloc might be the answer, I look up its behavior and shake my head. Baking the memcpy into the semantics is just so, so bad. - <a href=\"https://sfba.social/@dgregor79/116292107053109109\">Doug Gregor</a></p> </blockquote> <p>The C and POSIX standards define a few functions for managing heap-allocated memory.</p> <ul> <li><code>malloc</code>, which allocates memory on the heap</li> <li><code>calloc</code>, which does an overflow-checking multiplication before allocating the memory and zeroes it out after</li> <li><code>aligned_alloc</code> (and <code>posix_memalign</code>), which guarantees the memory you get has a certain alignment instead…</li></ul>"
+    },
+    {
+      "link": "https://belkadan.com/blog/2026/08/ROSE-9/",
+      "title": "ROSE-9?",
+      "description": "A few months ago I was thinking again about Pavel Panchenka’s (LLM-assisted) “ We’d be Better Off with 9-bit Bytes ”, which posits that standardizing on nine-bit bytes would have saved us from a number of encodings running out of space while not having much of a downside. They’re even historically plausible given the PDP machines from DEC with 18-bit and 36-bit words. But what would the impact have been on small systems, those that got the most out of every byte, if not necessarily every bit? We",
+      "date": "2026-08-21",
+      "topics": [
+        "low-level-programming",
+        "llm-inference"
+      ],
+      "description_html": "<p>A few months ago I was thinking again about Pavel Panchenka’s (LLM-assisted) “<a href=\"https://pavpanchekha.com/blog/9bit.html\">We’d be Better Off with 9-bit Bytes</a>”, which posits that standardizing on nine-bit bytes would have saved us from a number of encodings running out of space while not having much of a downside. They’re even historically plausible given the PDP machines from DEC with 18-bit and 36-bit words. But what would the impact have been on <em>small</em> systems, those that got the most out of every byte, if not necessarily every bit?</p> <p>Well…</p>"
+    },
+    {
+      "link": "https://belkadan.com/blog/2026/07/What-I-Didnt-Know-About-Jury-Duty/",
+      "title": "What I Didn't Know About Jury Duty",
+      "description": "As of this year I’ve had my first experience serving on a jury, in a criminal case in a California court. Years of TV and a few school electives told me what to expect, while still knowing an actual trial probably wouldn’t be like that at all. And…it was and it wasn’t! Hence this post. I’m not going to talk very much about the specific case, partly because (spoiler) we ended up with a deadlocked jury and thus a mistrial, and therefore they’ll most likely be doing this all over again in the futur",
+      "date": "2026-07-04",
+      "topics": [
+        "jury-trials",
+        "criminal-justice"
+      ],
+      "description_html": "<p>As of this year I’ve had my first experience serving on a jury, in a criminal case in a California court. Years of TV and a few school electives told me what to expect, while still knowing an <em>actual</em> trial probably wouldn’t be like that at all. And…it was and it wasn’t! Hence this post.</p> <p>I’m not going to talk very much about the <em>specific</em> case, partly because (spoiler) we ended up with a deadlocked jury and thus a mistrial, and therefore they’ll most likely be doing this all over again in the futur…</p>"
+    }
+  ]
+}

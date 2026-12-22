@@ -1,0 +1,33 @@
+{
+  "url": "https://kimmo.suominen.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://kimmo.suominen.com/blog/2026/12/a-local-git-package-for-debian-13/",
+      "title": "A local Git package for Debian 13",
+      "description": "The Git project published seven releases on 2026-11-10, one for each maintained series from 2.50 to 2.56, fixing six vulnerabilities. The worst of them, CVE-2026-111760 , lets a recursive clone of a malicious repository run the attacker’s code. I keep a tracker for the set, and its Debian rows have not moved since: every suite from bookworm to sid is still listed as vulnerable. The Debian bug was filed the same day with severity grave . Five weeks later it has no reply from the maintainer, and t",
+      "date": "2026-12-20",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>The <a href=\"https://git-scm.com/\">Git</a> project published seven releases on 2026-11-10, one for each maintained series from 2.50 to 2.56, fixing six vulnerabilities. The worst of them, <a href=\"https://kimmo.cloud/CVE-2026-111760/\">CVE-2026-111760</a>, lets a recursive clone of a malicious repository run the attacker’s code. I keep a <a href=\"https://kimmo.cloud/CVE-2026-111760/\">tracker</a> for the set, and its <a href=\"https://www.debian.org/\">Debian</a> rows have not moved since: every suite from bookworm to sid is still listed as vulnerable.</p> <p>The Debian <a href=\"https://bugs.debian.org/1153670\">bug</a> was filed the same day with severity <em>grave</em>. Five weeks later it has no reply from the maintainer, and the…</p>"
+    },
+    {
+      "link": "https://kimmo.suominen.com/blog/2026/12/line-drawing-and-tmux-previews/",
+      "title": "Line drawing and tmux previews",
+      "description": "I switch between tmux(1) windows with a small script that lists them in fzf and shows a preview of the selected one. The thread tree of Mutt did not look right in the preview: 1 Re: vendored libraries 2 mq> 3 tq> 4 mq> In the window itself it was fine: 1 Re: vendored libraries 2 └─> 3 ├─> 4 └─> I have worked with VT52, VT100 and VT220 terminals since before xterm existed, and maintained termcap and terminfo entries for various DEC and DEC-compatible terminals (and for HP terminals, which are a d",
+      "date": "2026-12-17",
+      "topics": [
+        "tmux"
+      ],
+      "description_html": "<p>I switch between <a href=\"https://man.netbsd.org/tmux.1\"><code>tmux(1)</code></a> windows with a small script that lists them in <a href=\"https://github.com/junegunn/fzf\">fzf</a> and shows a preview of the selected one. The thread tree of <a href=\"http://www.mutt.org/\">Mutt</a> did not look right in the preview:</p> <blockquote> <pre><code>   1     Re: vendored libraries\n   2     mq&gt;\n   3       tq&gt;\n   4       mq&gt;\n</code></pre> </blockquote> <p>In the window itself it was fine:</p> <blockquote> <pre><code>   1     Re: vendored libraries\n   2     └─&gt;\n   3       ├─&gt;\n   4       └─&gt;\n</code></pre> </blockquote> <p>I have worked with VT52, VT100 and VT220 terminals since before <code>xterm</code> existed, and maintained termcap and <a href=\"https://man.netbsd.org/terminfo.5\">terminfo</a> entries for various DEC and DEC-compatible terminals (and for HP terminals, which are a d…</p>"
+    },
+    {
+      "link": "https://kimmo.suominen.com/blog/2026/12/hostnames-from-a-rainbow-barn/",
+      "title": "Hostnames from a rainbow barn",
+      "description": "I want to spend no time coming up with memorable hostnames, and I do not want myhost , myhost2 , myhost3 either: eventually I would have no idea what is where. So I wrote rainbow-barn . It generates hostnames like red-rabbit : a colour and an animal, drawn at random from curated word lists. A name that already exists in DNS is never offered. $ rainbow-barn ✘ teal-yak.lab.example.net ✘ red-rabbit.example.net ✔ amber-llama amber-llama Each name considered is reported on standard error, and only th",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<p>I want to spend no time coming up with memorable hostnames, and I do not want <code>myhost</code>, <code>myhost2</code>, <code>myhost3</code> either: eventually I would have no idea what is where. So I wrote <a href=\"https://github.com/suominen/rainbow-barn\">rainbow-barn</a>. It generates hostnames like <code>red-rabbit</code>: a colour and an animal, drawn at random from curated word lists. A name that already exists in DNS is never offered.</p> <blockquote> <pre><code>$ rainbow-barn\n✘ teal-yak.lab.example.net\n✘ red-rabbit.example.net\n✔ amber-llama\namber-llama\n</code></pre> </blockquote> <p>Each name considered is reported on standard error, and only the se…</p>"
+    }
+  ]
+}

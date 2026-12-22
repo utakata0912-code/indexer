@@ -1,0 +1,37 @@
+{
+  "url": "https://underreacted.leaflet.pub/atom",
+  "posts": [
+    {
+      "link": "https://underreacted.leaflet.pub/3mncmabgnmc2x",
+      "title": "physics as a game loop. part 1: objects and waves",
+      "description": "suppose you're developing a theory of how the world works. if you're a software developer, you might be familiar with a concept of a game loop . you have some state and update function. you call the update function in a loop, and so the state changes over time. in a sense, a game loop describes the world of your game. most games are pretty complex but here's a very simple one — a counter: let initialState = 0 function update(state) { return state + 1; } function loop() { let state = initialState",
+      "date": "2026-06-02",
+      "topics": [
+        "physics"
+      ],
+      "description_html": "<p>suppose you're developing a theory of how the world works.</p> <p>if you're a software developer, you might be familiar with a concept of a <i>game loop</i>. you have some state and update function. you call the update function in a loop, and so the state changes over time.</p> <p>in a sense, a game loop describes the <i>world</i> of your game. most games are pretty complex but here's a very simple one — a counter:</p> <pre><code>let initialState = 0\n\nfunction update(state) {\n  return state + 1;\n}\n\nfunction loop() {\n  let state = initialState;…</code></pre>"
+    },
+    {
+      "link": "https://underreacted.leaflet.pub/3mmevu6woys27",
+      "title": "japanese verb conjugation the simple hard way",
+      "description": "japanese verbs are awesome. you can take the dictionary form of a verb (for example, \"taberu\", to eat) and turn it into many forms: taberu (\"eat\"): tabemasu (polite \"eat\"), tabemashita (polite \"did eat\"), tabemasen (polite \"not eat\"), tabemasendeshita (polite \"did not eat\"), tabenai (casual \"not eat\"), tabenakatta (casual \"did not eat\"), tabetai (\"want to eat\"), tabeta (casual \"did eat\"), tabete (\"eat and...\"). nomu (\"drink\"): nomimasu (polite \"drink\"), nomimashita (polite \"did drink\"), nomimase",
+      "date": "2026-05-21",
+      "topics": [
+        "japanese"
+      ],
+      "description_html": "<p>japanese verbs are awesome. you can take the dictionary form of a verb (for example, \"taberu\", to eat) and turn it into many forms:</p> <ul><li><b>taberu</b> (\"eat\"): tabemasu (polite \"eat\"), tabemashita (polite \"did eat\"), tabemasen (polite \"not eat\"), tabemasendeshita (polite \"did not eat\"), tabenai (casual \"not eat\"), tabenakatta (casual \"did not eat\"), tabetai (\"want to eat\"), tabeta (casual \"did eat\"), tabete (\"eat and...\").</li><li><b>nomu</b> (\"drink\"): nomimasu (polite \"drink\"), nomimashita (polite \"did drink\"), nomimasen…</li></ul>"
+    },
+    {
+      "link": "https://underreacted.leaflet.pub/3mjfozhlhys2z",
+      "title": "atproto made simple: granular permissions",
+      "description": "you're working on an atproto app that needs to write some records to your own collection like app.example.post or app.example.like . you're already using OAuth instead of app passwords. however you're still requesting transition:generic scope, which means your app is asking for way too much power. that's not good! you've tried reading the official Permission Sets documentation and felt that this is too difficult. i know -- i couldn't understand them either. turns out, actually using permission s",
+      "date": "2026-04-13",
+      "topics": [
+        "permissions",
+        "atproto",
+        "oauth"
+      ],
+      "description_html": "<p>you're working on an atproto app that needs to write some records to your own collection like <code>app.example.post</code> or <code>app.example.like</code>.</p> <p>you're already using OAuth instead of app passwords. however you're still requesting <code>transition:generic</code> scope, which means your app is asking for way too much power. that's not good!</p> <p>you've tried reading the official <a href=\"https://atproto.com/guides/permission-sets\">Permission Sets</a> documentation and felt that this is too difficult. i know -- i couldn't understand them either. turns out, actually <i>using</i> permission se…</p>"
+    }
+  ]
+}

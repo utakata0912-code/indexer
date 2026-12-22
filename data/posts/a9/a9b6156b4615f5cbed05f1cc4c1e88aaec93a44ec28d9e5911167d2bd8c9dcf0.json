@@ -1,0 +1,37 @@
+{
+  "url": "https://leo3418.github.io/posts/index.xml",
+  "posts": [
+    {
+      "link": "https://leo3418.github.io/2026/09/06/resolve-git-am-conflicts.html",
+      "title": "Resolve `git am` Merge Conflicts",
+      "description": "TL;DR: After git am encounters a merge conflict, the output of git status and the working tree’s state do not show any sign of conflict like a git pull , git merge , or git rebase conflict does, which can be very confusing. To get an experience that is at least somewhat similar to those other Git commands, use git am --reject . Problem When git am is used to apply patches and encounters a merge conflict, it will print a message like this:",
+      "date": "2026-09-06",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p><strong>TL;DR:</strong> After <code>git am</code> encounters a merge conflict, the output of <code>git status</code> and the working tree’s state do not show any sign of conflict like a <code>git pull</code>, <code>git merge</code>, or <code>git rebase</code> conflict does, which can be very confusing. To get an experience that is at least somewhat similar to those other Git commands, use <code>git am --reject</code>.</p> <h2> Problem<a href=\"https://leo3418.github.io/2026/09/06/resolve-git-am-conflicts.html#problem\"><i></i></a> </h2> <p>When <code>git am</code> is used to apply patches and encounters a merge conflict, it will print a message like this:</p>"
+    },
+    {
+      "link": "https://leo3418.github.io/2026/08/01/openwrt-enable-wifi-by-default.html",
+      "title": "Enable Wi-Fi by Default on OpenWrt",
+      "description": "On routers with an Ethernet port, OpenWrt has Wi-Fi disabled on the first boot “for security reasons.” 1 To enable Wi-Fi, users need to first connect a device to the router via Ethernet, so they can access the router in a wired manner and change its configuration to set up Wi-Fi. This is more inconvenient than most routers’ stock firmware. These routers come with a unique default SSID and password printed on a sticker affixed to the router, and for the initial setup, users can connect to the rou",
+      "date": "2026-08-01",
+      "topics": [
+        "openwrt",
+        "routers"
+      ],
+      "description_html": "<p>On routers with an Ethernet port, OpenWrt has Wi-Fi disabled on the first boot “for security reasons.”<a href=\"https://leo3418.github.io/2026/08/01/openwrt-enable-wifi-by-default.html#fn:1\">1</a> To enable Wi-Fi, users need to first connect a device to the router via Ethernet, so they can access the router in a wired manner and change its configuration to set up Wi-Fi.</p> <p>This is more inconvenient than most routers’ stock firmware. These routers come with a unique default SSID and password printed on a sticker affixed to the router, and for the initial setup, users can connect to the rout…</p>"
+    },
+    {
+      "link": "https://leo3418.github.io/2026/07/21/openwrt-ipv6-dmz.html",
+      "title": "Create an External-Facing IPv6 Subnet on OpenWrt",
+      "description": "Some home Internet users have a need to expose some devices on their home network to the Internet and meanwhile block external access to other devices. For example, some users may wish to allow external access to their home server and prevent their smartphones and workstations from being accessible from the Internet. To achieve this goal, these users can create a subnet exposed to the Internet on their router and put the external-facing devices into this subnet; the other devices can thus be kep",
+      "date": "2026-07-21",
+      "topics": [
+        "home-networking",
+        "openwrt"
+      ],
+      "description_html": "<p>Some home Internet users have a need to expose some devices on their home network to the Internet and meanwhile block external access to other devices. For example, some users may wish to allow external access to their home server and prevent their smartphones and workstations from being accessible from the Internet. To achieve this goal, these users can create a subnet exposed to the Internet on their router and put the external-facing devices into this subnet; the other devices can thus be kep…</p>"
+    }
+  ]
+}

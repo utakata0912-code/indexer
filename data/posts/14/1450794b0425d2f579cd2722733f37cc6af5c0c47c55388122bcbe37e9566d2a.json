@@ -1,0 +1,36 @@
+{
+  "url": "https://devtoolstips.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://devtoolstips.org/tips/en/create-server-for-local-files/",
+      "title": "Create a web server to test local files",
+      "description": "Use Firefox's Local Mode to test local files without having to set up a web server. Certain web APIs require to use a web server to work properly. For example, navigator.clipboard requires a secure context (HTTPS or localhost). Many web projects have a local dev server built-in which, once started, lets you access your site locally via http://localhost:8080 or similar. However, sometimes you just want to test a simple HTML file without having to set up a full project or starting a local web serv",
+      "date": "2026-07-07",
+      "topics": [
+        "self-hosting",
+        "web-development"
+      ],
+      "description_html": "<p>Use Firefox's <strong>Local Mode</strong> to test local files without having to set up a web server.</p> <p>Certain web APIs require to use a web server to work properly. For example, <code>navigator.clipboard</code> requires a secure context (HTTPS or localhost). Many web projects have a local dev server built-in which, once started, lets you access your site locally via <code>http://localhost:8080</code> or similar. However, sometimes you just want to test a simple HTML file without having to set up a full project or starting a local web serv…</p>"
+    },
+    {
+      "link": "https://devtoolstips.org/tips/en/override-responses-with-files/",
+      "title": "Override network responses with local files",
+      "description": "To test a quick fix locally, in DevTools, without editing the source file and deploying it to a server, override network responses with local files. Firefox # Open the Network tool. Find the request which you want to override. Right-click the request and select Set Network Override . Choose a location on your computer to save the response. The current response to the request is saved to that location. Open the local file in a text editor, make the necessary changes, and save the file. Reload the",
+      "date": "2025-02-27",
+      "topics": [
+        "http"
+      ],
+      "description_html": "<p>To test a quick fix locally, in DevTools, without editing the source file and deploying it to a server, override network responses with local files.</p> <h2>Firefox <a href=\"https://devtoolstips.org/tips/en/override-responses-with-files/#firefox\">#</a></h2> <ol> <li> <p>Open the <strong>Network</strong> tool.</p> </li> <li> <p>Find the request which you want to override.</p> </li> <li> <p>Right-click the request and select <strong>Set Network Override</strong>.</p> </li> <li> <p>Choose a location on your computer to save the response.</p> <p>The current response to the request is saved to that location.</p> </li> <li> <p>Open the local file in a text editor, make the necessary changes, and save the file.</p> </li> <li> <p>Reload the…</p></li></ol>"
+    },
+    {
+      "link": "https://devtoolstips.org/tips/en/create-contextual-console-loggers/",
+      "title": "Create contextual console loggers",
+      "description": "Applications are often made up of multiple subsystems or components, each with its own set of log messages. When you're debugging such an application, it might be hard to find the logs you're looking for in the Console tool, as the logs from all of the different parts of the app are mixed together. console.context() can help you with this. This console API is an experiment in Chromium-based browsers only, but is a good step in the right direction. Create a specific logger instance for a part of",
+      "date": "2025-02-14",
+      "topics": [
+        "logging"
+      ],
+      "description_html": "<p>Applications are often made up of multiple subsystems or components, each with its own set of log messages. When you're debugging such an application, it might be hard to find the logs you're looking for in the <strong>Console</strong> tool, as the logs from all of the different parts of the app are mixed together.</p> <p><code>console.context()</code> can help you with this. This console API is an experiment in Chromium-based browsers only, but is a good step in the right direction.</p> <ol> <li> <p>Create a specific logger instance for a part of…</p></li></ol>"
+    }
+  ]
+}

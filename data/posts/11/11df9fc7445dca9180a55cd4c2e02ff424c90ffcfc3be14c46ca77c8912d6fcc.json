@@ -1,0 +1,39 @@
+{
+  "url": "https://tomsitcafe.com/feed/",
+  "posts": [
+    {
+      "link": "https://tomsitcafe.com/2026/11/27/nmcli-command-line-convenience/",
+      "title": "Nmcli – Command-line Convenience",
+      "description": "To configure the network on a Linux machine is an important skill. You have already seen how to do it with systemd-networkd . NetworkManager gives you another way to do it: nmcli. In the previous example you created a network bridge interface. Then you added a physical card to the bridge. The chore is the same. The tool is different. Create The Bridge Interface In newer versions of NetworkManager, the terminology has changed. In Debian 13 these are the commands to create the bridge, then to atta",
+      "date": "2026-11-27",
+      "topics": [
+        "home-networking",
+        "systemd",
+        "network-configuration"
+      ],
+      "description_html": " <p>To configure the network on a Linux machine is an important skill.<br>You have already seen <a href=\"https://tomsitcafe.com/2026/11/06/systemd-configure-your-network-with-networkd/\">how to do it with systemd-networkd</a>.<br></p> <p>NetworkManager gives you another way to do it: nmcli.</p> <p>In the previous example you created a network bridge interface.<br>Then you added a physical card to the bridge.<br></p> <p>The chore is the same. The tool is different.<br></p> <h3>Create The Bridge Interface</h3> <p>In newer versions of NetworkManager, the terminology has changed.<br>In Debian 13 these are the commands to create the bridge,<br>then to attach a…</p>"
+    },
+    {
+      "link": "https://tomsitcafe.com/2026/11/13/when-sudo-is-too-heavy-doas/",
+      "title": "When Sudo Is Too Heavy – Doas",
+      "description": "You already know that su requires a password for the target user. sudo is a great tool for elevated privileges, but it’s heavy sometimes. What would you use in a small, flexible environment? doas is a smaller, lightweight tool for the same task. Originally developed for OpenBSD, then opendoas is available on other BSD and Linux systems. doas is small and easier to configure than sudo . In exchange it doesn’t allow such a granular configuration and audit setup. Yet in small environments doas is a",
+      "date": "2026-11-13",
+      "topics": [
+        "sudo",
+        "security"
+      ],
+      "description_html": " <p>You already know that <code>su</code> requires a password for the target user.<br><code>sudo</code> is a great tool for elevated privileges, but it’s heavy sometimes.<br></p> <p>What would you use in a small, flexible environment?</p> <p><code>doas</code> is a smaller, lightweight tool for the same task.<br>Originally developed for OpenBSD, then <code>opendoas</code> is available on other BSD and Linux systems.<br></p> <p><code>doas</code> is small and easier to configure than <code>sudo</code>.<br>In exchange it doesn’t allow such a granular configuration and audit setup.<br></p> <p>Yet in small environments <code>doas</code> is a via…</p>"
+    },
+    {
+      "link": "https://tomsitcafe.com/2026/11/06/systemd-configure-your-network-with-networkd/",
+      "title": "Systemd – Configure Your Network With Networkd",
+      "description": "Systemd-networkd is a network configuration manager in systemd. It can manage the networks of a Linux system, and configure network devices. Its configuration is based on INI-style configuration files. Systemd-networkd can be managed at runtime using the networkctl tool. In this example you create a network bridge device. Physical device: enp1s0 Bridge device: bridge0 Interface IP: 10.10.0.10/24 You have to change this information for your own system. Create the following files in /etc/systemd/n",
+      "date": "2026-11-06",
+      "topics": [
+        "network-configuration",
+        "home-networking"
+      ],
+      "description_html": " <p><strong>Systemd-networkd</strong> is a network configuration manager in systemd.<br>It can manage the networks of a Linux system, and configure network devices.<br>Its configuration is based on INI-style configuration files.<br></p> <p>Systemd-networkd can be managed at runtime using the <code>networkctl</code> tool.<br></p> <p>In this example you create a network bridge device.<br></p> <pre><code>Physical device: enp1s0Bridge device:   bridge0Interface IP:    10.10.0.10/24</code></pre> <p><strong>You have to change this information for your own system.</strong><br></p> <p>Create the following files in <code>/etc/systemd/netwo…</code></p>"
+    }
+  ]
+}

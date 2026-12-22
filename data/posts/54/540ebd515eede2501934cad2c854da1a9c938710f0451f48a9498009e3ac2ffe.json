@@ -1,0 +1,39 @@
+{
+  "url": "https://briandouglas.ie/rss.xml",
+  "posts": [
+    {
+      "link": "https://briandouglas.ie/it-s-unclear-if-there-was-a-benefit",
+      "title": "It's unclear if there was a benefit",
+      "description": "When I had left my previous job in November 2025, no one at my company was using agents to write software. When I started at the new job in August 2026, it seemed everyone was using agents. It's now December 2026 and I use agents everyday. They excel at doing certain things such as resolving conflicts in version history as well as fixing dependency issues and broken tests. For this they are super useful. But as I feel my skills begin to atrophy I ponder a question. Have they had a true benefit?",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": " <p>When I had left my previous job in November 2025, no one at my company was using agents to write software. When I started at the new job in August 2026, it seemed everyone was using agents. It's now December 2026 and I use agents everyday. They excel at doing certain things such as resolving conflicts in version history as well as fixing dependency issues and broken tests. For this they are super useful. But as I feel my skills begin to atrophy I ponder a question. <em>Have they had a true benefit?</em></p> <p>…</p>"
+    },
+    {
+      "link": "https://briandouglas.ie/the-bots-are-quite-persistent",
+      "title": "The bots are quite persistent",
+      "description": "I presume that sending a follow up email after a random interval is perceived as more humanlike behaviour. But I can spot the bots straight away. Nearly exlusively they assume the persona of some form of ai researcher, or ai adjacent worker. The email will reference one of my blog posts, usually one that references ai or LLMs. It will also end with a request for feedback. The request for feedback is particularly prominent in the follow up emails, where they practically beg for a one line respons",
+      "date": "2026-12-17",
+      "topics": [
+        "bots",
+        "email"
+      ],
+      "description_html": " <p>I presume that sending a follow up email after a random interval is perceived as more <em>humanlike</em> behaviour. But I can spot the bots straight away. Nearly exlusively they assume the persona of some form of ai researcher, or ai adjacent worker. The email will reference one of my blog posts, usually one that references ai or LLMs. It will also end with a request for feedback. The request for feedback is particularly prominent in the follow up emails, where they practically beg for a one line respons…</p>"
+    },
+    {
+      "link": "https://briandouglas.ie/advent-of-code-2026-day-1",
+      "title": "Advent of Code 2026: Day 1",
+      "description": "You can view the problem at adventofcode.com/2026/day/1 , my solution is listed below. function day1 ( inputArr ) { const seen = inputArr. reduce ( ( acc, curr ) => { if (acc[curr] !== undefined ) acc[curr]++ else acc[curr] = 1 return acc }, {}) const seenSortedByMostCommon = Object . keys (seen). toSorted ( ( a, b ) => seen[a] < seen[b] ? 1 : - 1 ) const mostCommonMultiplied = seenSortedByMostCommon. slice ( 0 , 3 ). reduce ( ( acc, curr ) => curr * acc) const seenSortedByLeastCommon = Object .",
+      "date": "2026-12-01",
+      "topics": [
+        "sorting",
+        "advent-of-code",
+        "arrays"
+      ],
+      "description_html": " <p>You can view the problem at <a href=\"https://adventofcode.com/2026/day/1\">adventofcode.com/2026/day/1</a>, my solution is listed below.</p> <pre><code>function day1(inputArr) {\n    const seen = inputArr.reduce((acc, curr) =&gt; {\n        if(acc[curr] !== undefined) acc[curr]++ \n        else acc[curr] = 1\n        return acc\n    }, {})\n\n    const seenSortedByMostCommon = Object.keys(seen).toSorted((a, b) =&gt; seen[a] &lt; seen[b] ? 1 : -1)\n    const mostCommonMultiplied = seenSortedByMostCommon.slice(0, 3).reduce((acc, curr) =&gt; curr * acc)\n    \n    const seenSortedByLeastCommon = Object.keys(seen).toSorted((a, b) =&gt; se…</code></pre>"
+    }
+  ]
+}

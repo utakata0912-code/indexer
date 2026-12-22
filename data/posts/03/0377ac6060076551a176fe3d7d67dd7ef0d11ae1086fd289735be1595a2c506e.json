@@ -1,0 +1,38 @@
+{
+  "url": "http://nichesoftware.co.nz/atom.xml",
+  "posts": [
+    {
+      "link": "http://www.nichesoftware.co.nz/2026/12/19/learning-diary.html",
+      "title": "Learning Diary #1",
+      "description": "I’m working on gocus , a smart test execution tool for Go development. The idea is to safely identify which tests need to be executed to verify the correctness of recent code changes, and which tests can be skipped becuase they add nothing to our current knowledge. Instead of writing it by hand, I’m using it as a test subject for experimenting with specification driven development , a technique that I believe is becoming more and more important as we lean into agentic development. For this set o",
+      "date": "2026-12-18",
+      "topics": [
+        "testing",
+        "ai-coding"
+      ],
+      "description_html": "<p>I’m working on <strong>gocus</strong>, a smart test execution tool for Go development. The idea is to safely identify which tests need to be executed to verify the correctness of recent code changes, and which tests can be skipped becuase they add nothing to our current knowledge.</p> <p>Instead of writing it by hand, I’m using it as a test subject for experimenting with <strong>specification driven development</strong>, a technique that I believe is becoming more and more important as we lean into agentic development.</p> <p>For this set of…</p>"
+    },
+    {
+      "link": "http://www.nichesoftware.co.nz/2026/11/07/greening-the-desert.html",
+      "title": "Greening the desert",
+      "description": "Perhaps one of the most unappreciated blog posts of 2024 was Forest & Desert , by Beth Andres-Beck and Kent Beck. Martin Fowler also had some interesting commentary. The Forest and The Desert are two scenarios for software engineering, where members of each group have difficulty talking with each other because of their vastly different experiences. In The Desert , resources are tight and deadlines are tough, and it’s a drive for survival against existential threats. In The Forest , resources are",
+      "date": "2026-11-06",
+      "topics": [
+        "deserts",
+        "software-engineering"
+      ],
+      "description_html": "<p>Perhaps one of the most unappreciated blog posts of 2024 was <a href=\"https://newsletter.kentbeck.com/p/forest-and-desert\">Forest &amp; Desert</a>, by Beth Andres-Beck and Kent Beck. <a href=\"https://martinfowler.com/bliki/ForestAndDesert.html\">Martin Fowler</a> also had some interesting commentary.</p> <p>The Forest and The Desert are two scenarios for software engineering, where members of each group have difficulty talking with each other because of their vastly different experiences.</p> <p>In <em>The Desert</em>, resources are tight and deadlines are tough, and it’s a drive for survival against existential threats.</p> <p>In <em>The Forest</em>, resources are pl…</p>"
+    },
+    {
+      "link": "http://www.nichesoftware.co.nz/2026/10/29/makefile-breadcrumbs.html",
+      "title": "Makefile Breadcrumbs",
+      "description": "When things go wrong, the breadcrumbs that systems leave behind become super important. They are the first clues we have to identify the nature of the problem. Modern build tools - like task , psake , and mage - do this automatically, but it’s not built in to the … ahem … classic tools. I recently wanted to add breadcrumbs into the Makefile for karpenter-provider-azure and set about doing it manually, adding an echo to each individual target: test : ## Run tests @echo \"----- test -----\" ginkgo -",
+      "date": "2026-10-28",
+      "topics": [
+        "bread",
+        "build-systems"
+      ],
+      "description_html": "<p>When things go wrong, the breadcrumbs that systems leave behind become super important. They are the first clues we have to identify the nature of the problem.</p> <p>Modern build tools - like <a href=\"https://taskfile.dev/\">task</a>, <a href=\"https://psake.dev/\">psake</a>, and <a href=\"https://magefile.org/\">mage</a> - do this automatically, but it’s not built in to the … ahem … classic tools.</p> <p>I recently wanted to add breadcrumbs into the Makefile for <a href=\"https://github.com/Azure/karpenter-provider-azure\">karpenter-provider-azure</a> and set about doing it manually, adding an echo to each individual target:</p> <pre><code>test: ## Run tests\n@echo \"----- test -----\"\nginkgo -vv…</code></pre>"
+    }
+  ]
+}

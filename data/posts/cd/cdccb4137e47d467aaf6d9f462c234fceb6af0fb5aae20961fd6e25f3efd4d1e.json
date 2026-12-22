@@ -1,0 +1,38 @@
+{
+  "url": "https://time2hack.com/rss/",
+  "posts": [
+    {
+      "link": "https://time2hack.com/run-multiple-aws-cli-commands-in-docker-compose/",
+      "title": "Run multiple AWS CLI commands in Docker Compose",
+      "description": "Recently I started working on modernizing one of the microservice dev setup. I wanted to use of Docker compose to run automatic tasks needed before starting project. As the title suggests, I'm using AWS stack in my project and AWS CLI is the important part of the whole setup. And for local AWS development, there is nothing better than localstack . This it is what a docker compose file looks like using use localstack and AWS CLI for service initialization: localstack: container_name: '${LOCALSTAC",
+      "date": "2026-01-30",
+      "topics": [
+        "aws",
+        "docker"
+      ],
+      "description_html": "<img src=\"https://res-4.cloudinary.com/time2hack/image/upload/q_auto/v1/blog-images/run-multiple-aws-cli-commands-in-docker-compose.jpg?_a=BAMAK+ce0\" alt=\"Run multiple AWS CLI commands in Docker Compose\"><p>Recently I started working on modernizing one of the microservice dev setup. I wanted to use of Docker compose to run automatic tasks needed before starting project.</p><p>As the title suggests, I'm using AWS stack in my project and AWS CLI is the important part of the whole setup.</p><p>And for local AWS development, there is nothing better than <a href=\"https://localstack.cloud/?ref=time2hack.com\">localstack</a>.</p><p>This it is what a docker compose file looks like using use localstack and AWS CLI for service initialization:</p><pre><code>  localstack:\n    container_name: '${LOCALSTACK_DO…</code></pre>"
+    },
+    {
+      "link": "https://time2hack.com/stop-using-react-fragment/",
+      "title": "Stop using React.Fragment",
+      "description": "React apps are so common these days that if you have not heard of it as a front end developer; it is safe to assume that you are living under a rock. React is a well known UI library these days and it is safe to assume its presence as next jQuery (even though it will never reach the same popularity) One of the commonly used term in the react world is Fragment which is similar to DOM fragment. My argument is that you should stop using the Fragment component provided by React. Ok, that was mislead",
+      "date": "2024-09-16",
+      "topics": [
+        "react",
+        "ui-components"
+      ],
+      "description_html": "<img src=\"https://res-4.cloudinary.com/time2hack/image/upload/q_auto/v1/blog-images/stop-using-react-fragment-.jpg\" alt=\"Stop using React.Fragment\"><p>React apps are so common these days that if you have not heard of it as a front end developer; it is safe to assume that you are living under a rock.</p><p>React is a well known UI library these days and it is safe to assume its presence as next jQuery (even though it will never reach the same popularity) One of the commonly used term in the react world is Fragment which is similar to DOM fragment.</p><p>My argument is that you should stop using the Fragment component provided by React.</p><p>Ok, that was misleading…</p>"
+    },
+    {
+      "link": "https://time2hack.com/styles-cache-for-webpack-with-style-loader/",
+      "title": "Styles' cache for Webpack with Style Loader",
+      "description": "This is not your everyday scenario. Not even your general scenario of web app development and Webpack usage. But when you face it, I want this article to help you. Scenario When your app works on top of 3ʳᵈ party apps, e.g., customization tools, editors, etc, your app will attach styles on top. In the best case scenario, your app runs fine the 3ʳᵈ party app is not gonna clean up the things on page. But if it does, you would need a way to keep the cache of the styles you have added to the page. S",
+      "date": "2024-08-19",
+      "topics": [
+        "css",
+        "caching"
+      ],
+      "description_html": "<img src=\"https://res-3.cloudinary.com/time2hack/image/upload/q_auto/v1/blog-images/styles-cache-for-webpack-with-style-loader.jpg\" alt=\"Styles' cache for Webpack with Style Loader\"><p>This is not your everyday scenario. Not even your general scenario of web app development and <a href=\"https://time2hack.com/tag/webpack/\">Webpack</a> usage.</p><p>But when you face it, I want this article to help you.</p><h1><strong>Scenario</strong></h1><p>When your app works on top of 3ʳᵈ party apps, e.g., customization tools, editors, etc, your app will attach styles on top. In the best case scenario, your app runs fine the 3ʳᵈ party app is not gonna clean up the things on page.</p><p>But if it does, you would need a way to keep the cache of the styles you have added to the page. So th…</p>"
+    }
+  ]
+}

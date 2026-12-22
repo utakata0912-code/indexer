@@ -1,0 +1,37 @@
+{
+  "url": "https://siliconislandblog.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://siliconislandblog.wordpress.com/2026/03/18/booting-with-rust-chapter-3/",
+      "title": "Booting with Rust: Chapter 3",
+      "description": "In Chapter 1 I gave the context for this project and in Chapter 2 I showed the bare minimum: an ELF that Open Firmware loads, a firmware service call, and an infinite loop. That was July 2024. Since then, the project has gone from that infinite loop to a bootloader that actually boots Linux kernels. This post covers the journey. The filesystem problem The Boot Loader Specification expects BLS snippets in a FAT filesystem under loaders/entries/ . So the bootloader needs to parse partition tables,",
+      "date": "2026-03-18",
+      "topics": [
+        "bootloaders",
+        "rust"
+      ],
+      "description_html": " <p>In <a href=\"https://siliconislandblog.wordpress.com/2024/07/25/booting-with-rust-chapter-1/\">Chapter 1</a> I gave the context for this project and in <a href=\"https://siliconislandblog.wordpress.com/2024/07/26/booting-with-rust-chapter-2/\">Chapter 2</a> I showed the bare minimum: an ELF that Open Firmware loads, a firmware service call, and an infinite loop.</p> <p>That was July 2024. Since then, the project has gone from that infinite loop to a bootloader that actually boots Linux kernels. This post covers the journey.</p> <h2>The filesystem problem</h2> <p>The <a href=\"https://uapi-group.org/specifications/specs/boot_loader_specification/\">Boot Loader Specification</a> expects BLS snippets in a FAT filesystem under <code>loaders/entries/</code>. So the bootloader needs to parse partition tables,…</p>"
+    },
+    {
+      "link": "https://siliconislandblog.wordpress.com/2024/07/26/booting-with-rust-chapter-2/",
+      "title": "Booting with Rust: Chapter 2",
+      "description": "In a previous post I gave the context for my pet project ieee1275-rs , it is a framework to build bootable ELF payloads on Open Firmware ( IEEE 1275 ). OF is a standard developed by Sun for SPARC and aimed to provide a standardized firmware interface that was rich and nice to work with, it was later adopted by IBM, Apple for POWER and even the OLPC XO. The crate is intended to provide a similar set of facilities as uefi-rs , that is, an abstraction over the entry point and the interfaces. I star",
+      "date": "2024-07-26",
+      "topics": [
+        "rust",
+        "uefi"
+      ],
+      "description_html": " <p>In a <a href=\"https://siliconislandblog.wordpress.com/2024/07/25/booting-with-rust-chapter-1/\">previous post</a> I gave the context for my pet project <a href=\"https://github.com/rust-osdev/ieee1275-rs\">ieee1275-rs</a>, it is a framework to build bootable ELF payloads on Open Firmware (<a href=\"https://standards.ieee.org/ieee/1275/1932/\">IEEE 1275</a>). OF is a standard developed by Sun for SPARC and aimed to provide a standardized firmware interface that was rich and nice to work with, it was later adopted by IBM, Apple for POWER and even the OLPC XO.<br><br>The crate is intended to provide a similar set of facilities as <a href=\"https://github.com/rust-osdev/uefi-rs\">uefi-rs</a>, that is, an abstraction over the entry point and the interfaces. I started t…</p>"
+    },
+    {
+      "link": "https://siliconislandblog.wordpress.com/2024/07/25/booting-with-rust-chapter-1/",
+      "title": "Booting with Rust: Chapter 1",
+      "description": "I have been doing random coding experiments with my spare time that I never got to publicize much outside of my inner circles. I thought I would undust my blog a bit to talk about what I did in case it is useful for others. For some background, I used to manage the bootloader team at Red Hat a few years ago alongside Peter Jones and Javier Martinez . I learned a great deal from them and I fell in love with this particular problem space and I have come to enjoy tinkering with experiments in this",
+      "date": "2024-07-25",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <p>I have been doing random coding experiments with my spare time that I never got to publicize much outside of my inner circles. I thought I would undust my blog a bit to talk about what I did in case it is useful for others.<br><br>For some background, I used to manage the bootloader team at Red Hat a few years ago alongside <a href=\"https://mastodon.social/@vathpela@better.boston\">Peter Jones</a> and <a href=\"https://blog.dowhile0.org/\">Javier Martinez</a>. I learned a great deal from them and I fell in love with this particular problem space and I have come to enjoy tinkering with experiments in this sp…</p>"
+    }
+  ]
+}

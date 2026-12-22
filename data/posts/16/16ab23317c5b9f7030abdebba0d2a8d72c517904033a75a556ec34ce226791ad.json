@@ -1,0 +1,35 @@
+{
+  "url": "https://jdrch.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://jdrch.wordpress.com/2026/05/17/how-to-set-up-automatic-on-disk-snapshots-snapshot-rotation-pruning-on-the-latest-windows-11-builds/",
+      "title": "How to set up automatic on-disk snapshots & snapshot rotation + pruning on the latest Windows 11 builds",
+      "description": "There a few guides that mention using wmic . Unfortunately, wmic has been completely removed from Windows in 2026 , and some of the other workflow details have changed. Step 1: Enable Shadow Copy for the disk you want to protect Start -> Settings -> System left tab -> About in the main pane -> System protection under the Device info dropdown and to the right of Related Links . Under the System Protection tab in the window that pops up, select the drive you want to protect. Click Configure... . I",
+      "date": "2026-05-17",
+      "topics": [],
+      "description_html": "<p>There a few guides that mention using <code>wmic</code>. Unfortunately, <code>wmic</code> has been <a href=\"https://support.microsoft.com/en-us/topic/windows-management-instrumentation-command-line-wmic-removal-from-windows-e9e83c7f-4992-477f-ba1d-96f694b8665d\">completely removed from Windows in 2026</a>, and some of the other workflow details have changed.</p> <h1> <p> Step 1: Enable Shadow Copy for the disk you want to protect<br> </p></h1> <p><code>Start</code> -&gt; <code>Settings</code> -&gt; <code>System</code> left tab -&gt; <code>About</code> in the main pane -&gt; <code>System protection</code> under the <code>Device info</code> dropdown and to the right of <code>Related Links</code>.</p> <p>Under the <code>System Protection</code> tab in the window that pops up, select the drive you want to protect. Click <code>Configure...</code>. </p> <p>In th…</p>"
+    },
+    {
+      "link": "https://jdrch.wordpress.com/2026/01/01/how-to-set-up-stash-as-a-windows-service/",
+      "title": "How to set up Stash as a Windows service",
+      "description": "Note There are quite a few packages out there called Stash. This guide is for this Stash . Stash is provided as a standalone executable. Here’s how to turn it into a Windows service that launches automatically when you login to Windows (and possibly before?) Step 1: Download Stash Download the latest stash-win.exe to C:\\Program Files\\stash . You can use other locations, but that one gives the executable max protection from non-admin actions. As Windows generally doesn’t give browsers access to P",
+      "date": "2026-01-02",
+      "topics": [
+        "windows-apps",
+        "privileges"
+      ],
+      "description_html": "<h1> <p> Note<br> </p></h1> <p>There are quite a few packages out there called Stash. This guide is for this <a href=\"https://stashapp.cc/\">Stash</a>.</p> <p>Stash is provided as a standalone executable. Here’s how to turn it into a Windows service that launches automatically when you login to Windows (and possibly before?)</p> <h1> <p> Step 1: <a href=\"https://github.com/stashapp/stash/releases\">Download</a> Stash<br> </p></h1> <p>Download the latest <code>stash-win.exe</code> to <code>C:\\Program Files\\stash</code>. You can use other locations, but that one gives the executable max protection from non-admin actions.</p> <p>As Windows generally doesn’t give browsers access to <code>Pro…</code></p>"
+    },
+    {
+      "link": "https://jdrch.wordpress.com/2025/12/27/how-to-configure-unattended-upgrades-on-opensuse-leap/",
+      "title": "How to configure unattended-upgrades on openSUSE Leap",
+      "description": "Hi friends, welcome to another episode of Shitty Linux Documentation, in which I blog about something whose developers never bothered to fully describe the setup of and no one else in the world could be arsed to write about after they managed to figure out. I use the term unattended-upgrades in the title not because that package exists or works on openSUSE, but because it’s the most functional and reliable automatic update system in the non-Windows world. And no, macOS doesn’t count as it doesn’",
+      "date": "2025-12-28",
+      "topics": [
+        "software-updates",
+        "mac"
+      ],
+      "description_html": "<p>Hi friends, welcome to another episode of Shitty Linux Documentation, in which I blog about something whose developers never bothered to fully describe the setup of and no one else in the world could be arsed to write about after they managed to figure out.</p> <p>I use the term <code>unattended-upgrades</code> in the title not because that package exists or works on openSUSE, but because it’s the most functional and reliable automatic update system in the non-Windows world. And no, macOS doesn’t count as it doesn’…</p>"
+    }
+  ]
+}

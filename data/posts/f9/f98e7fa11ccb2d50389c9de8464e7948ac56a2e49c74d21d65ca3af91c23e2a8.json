@@ -1,0 +1,39 @@
+{
+  "url": "https://heinen.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://heinen.dev/posts/disable-firefox-146-tab-ux/",
+      "title": "Disabling new Firefox mobile tab UX",
+      "description": "The new Firefox mobile version 146 has a redesigned tab page. I think it's quite pretty. It's also, unfortunately, terrible. Having had the update for a week or two, I have two major complaints. Every time I open the tab selector my phone hangs for several seconds. I have a Pixel 9 Pro, so it's not like this is an old phone that just can't handle new apps. I use synced tabs less frequently, but the new UX is actually unusable for people with multiple devices. Previously it would show recent tabs",
+      "date": "2026-01-24",
+      "topics": [
+        "browser-tabs",
+        "bugs",
+        "firefox"
+      ],
+      "description_html": "<p>The new Firefox mobile version 146 has a redesigned tab page. I think it's quite pretty. It's also, unfortunately, terrible. Having had the update for a week or two, I have two major complaints.</p> <p>Every time I open the tab selector my phone hangs for several seconds. I have a Pixel 9 Pro, so it's not like this is an old phone that just can't handle new apps.</p> <p>I use synced tabs less frequently, but the new UX is actually unusable for people with multiple devices. Previously it would show recent tabs…</p>"
+    },
+    {
+      "link": "https://heinen.dev/posts/go-append-slice-reuse/",
+      "title": "Go's append should consume the input slice",
+      "description": "I ran into a weird bug recently. A slice contained data that I couldn't account for -- and yet it was definitely there. It turned out that this slice was created by an append, aliased with a global input slice, and then modified by another goroutine before it could be used. package main import \"fmt\" // a simplified, single-threaded example func main() { input := make([]int, 0, 10) output := append(input, 1) fmt.Printf(\"output = %v\\n\", output) _ = append(input, 2) fmt.Printf(\"output = %v\\n\", outp",
+      "date": "2025-12-07",
+      "topics": [
+        "golang",
+        "print-statements"
+      ],
+      "description_html": "<p>I ran into a weird bug recently. A slice contained data that I couldn't account for -- and yet it was definitely there. It turned out that this slice was created by an append, aliased with a global input slice, and then modified by another goroutine before it could be used.</p> <pre><code>package main\n\nimport \"fmt\"\n// a simplified, single-threaded example\nfunc main() {\n\tinput := make([]int, 0, 10)\n\toutput := append(input, 1)\n\tfmt.Printf(\"output = %v\\n\", output)\n\t_ = append(input, 2)\n\tfmt.Printf(\"output = %v\\n\", outp…</code></pre>"
+    },
+    {
+      "link": "https://heinen.dev/posts/jane-street-october-2025/",
+      "title": "Jane Street Puzzle - October 2025",
+      "description": "I really enjoyed the Jane Street puzzle this month. I've seen it shared around a few times in the past but never had the time to finish one. And then, well, I saw one right when I was planning on going to bed and y'know... Robot Baseball The Artificial Automaton Athletics Association (Quad-A) is at it again, to compete with postseason baseball they are developing a Robot Baseball competition. Games are composed of a series of independent at-bats in which the batter is trying to maximize expected",
+      "date": "2025-11-05",
+      "topics": [
+        "baseball",
+        "robotics"
+      ],
+      "description_html": "<p>I really enjoyed the Jane Street puzzle this month. I've seen it shared around a few times in the past but never had the time to finish one. And then, well, I saw one right when I was planning on going to bed and y'know...</p> <h3>Robot Baseball</h3> <p>The Artificial Automaton Athletics Association (Quad-A) is at it again, to compete with postseason baseball they are developing a Robot Baseball competition. Games are composed of a series of independent <em>at-bats</em> in which the batter is trying to maximize expected…</p>"
+    }
+  ]
+}

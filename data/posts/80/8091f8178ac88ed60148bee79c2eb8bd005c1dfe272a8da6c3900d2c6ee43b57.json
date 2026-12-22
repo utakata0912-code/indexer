@@ -1,0 +1,39 @@
+{
+  "url": "https://emmajuettner.com/feed/atom.xml",
+  "posts": [
+    {
+      "link": "https://emmajuettner.com/posts/chromium-prevents-file-upload-small-windows/",
+      "title": "Chromium Prevents File Upload in Small Windows",
+      "description": "I stumbled across a relatively-new Chromium-specific browser quirk today that I want to document here, in case anyone else gets confused by the same thing. Let's say you have a website that opens a pop-up screen in a new, smaller window, and in that window there's a button that lets you upload a file. Here's a minimal index.html showing that: <!DOCTYPE html> <head> </head> <body> <h1>Some Website</h1> <a href=\"./upload-popup.html\" onclick=\"window.open(this.href, null,`width=300,height=200`);retu",
+      "date": "2026-12-08",
+      "topics": [
+        "file-uploads",
+        "chrome"
+      ],
+      "description_html": " <p>I stumbled across a relatively-new Chromium-specific browser quirk today that I want to document here, in case anyone else gets confused by the same thing.</p> <p>Let's say you have a website that opens a pop-up screen in a new, smaller window, and in that window there's a button that lets you upload a file. Here's a minimal <code>index.html</code> showing that:</p> <pre><code>&lt;!DOCTYPE html&gt;\n    &lt;head&gt;\n    &lt;/head&gt;\n    &lt;body&gt;\n        &lt;h1&gt;Some Website&lt;/h1&gt;\n        &lt;a href=\"./upload-popup.html\" onclick=\"window.open(this.href, null,`width=300,height=200`);retu…</code></pre>"
+    },
+    {
+      "link": "https://emmajuettner.com/posts/when-the-shell-breaks-your-arrow-keys/",
+      "title": "When The Shell Breaks Your Arrow Keys",
+      "description": "A problem I ran into recently: I logged onto a new VM, started navigating around, and quickly realized that my arrow keys were not working. They were outputting things like ^[[A^[[C^[[D^[[B instead of actually navigating the way I would expect when using bash. If you have seen this issue before, you may recognize this as a sign that my shell was not, in fact, set to bash. So I ran echo $SHELL to identify my current shell. It was /bin/sh , which upon further examination ( ls -la /bin/sh ) linked",
+      "date": "2026-09-01",
+      "topics": [
+        "unix-shell",
+        "bash"
+      ],
+      "description_html": " <p>A problem I ran into recently: I logged onto a new VM, started navigating around, and quickly realized that my arrow keys were not working. They were outputting things like <code>^[[A^[[C^[[D^[[B</code> instead of actually navigating the way I would expect when using bash.</p> <p>If you have seen this issue before, you may recognize this as a sign that my shell was not, in fact, set to bash. So I ran <code>echo $SHELL</code> to identify my current shell. It was <code>/bin/sh</code>, which upon further examination (<code>ls -la /bin/sh</code>) linked to <code>…</code></p>"
+    },
+    {
+      "link": "https://emmajuettner.com/posts/low-energy-loaded-rice/",
+      "title": "Low Energy Loaded Rice",
+      "description": "I recently stumbled across the Small Web Potluck and thought it looked like a cool concept, so here is my recipe submission. This is a recipe for when I'm too tired to think, very much in the spirit of the Sad Bastard Cookbook . My criteria for a decent meal are as follows: It tastes good It's filling It has a source of protein It has a vegetable Loaded rice meets all those criteria without making me think too hard about it. I find it tremendously helpful to have in my back pocket for low energy",
+      "date": "2026-08-14",
+      "topics": [
+        "food",
+        "recipes",
+        "diet"
+      ],
+      "description_html": " <p>I recently stumbled across the <a href=\"https://skep.place/events/potluck/2026/event.html\">Small Web Potluck</a> and thought it looked like a cool concept, so here is my recipe submission.</p> <img src=\"https://emmajuettner.com/img/recipes/early-bird-2026.png\" alt=\"The Early Bird 2026 Badge, a small illustration of a bird with a worm in its mouth\"> <p>This is a recipe for when I'm too tired to think, very much in the spirit of the <a href=\"https://traumbooks.itch.io/the-sad-bastard-cookbook\">Sad Bastard Cookbook</a>. My criteria for a decent meal are as follows: </p> <ul> <li>It tastes good</li> <li>It's filling</li> <li>It has a source of protein</li> <li>It has a vegetable</li> </ul> <p>Loaded rice meets all those criteria without making me think too hard about it. I find it tremendously helpful to have in my back pocket for low energy…</p>"
+    }
+  ]
+}

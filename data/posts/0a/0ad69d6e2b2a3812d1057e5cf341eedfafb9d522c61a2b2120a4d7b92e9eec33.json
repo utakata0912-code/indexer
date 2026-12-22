@@ -1,0 +1,38 @@
+{
+  "url": "https://notthebe.ee/rss.xml",
+  "posts": [
+    {
+      "link": "https://notthebe.ee/blog/moving-away-from-github/",
+      "title": "Saying goodbye to GitHub",
+      "description": "TL;DR: As of December 2025, I've moved all my GitHub projects to a self-hosted Forgejo instance at https://git.notthebe.ee/ Why? There are many reasons for that, and unless you've been living under a rock (if that's the case, I envy you), you've also been following a slow but sure enshittification and ensloppification of the platform. This includes (but isn't limited to): Leaking code from private repositories Forcing Copilot code reviews on its users Microsoft moving GitHub into CoreAI Group fo",
+      "date": "2025-12-29",
+      "topics": [
+        "github",
+        "forgejo"
+      ],
+      "description_html": "<p><strong>TL;DR: As of December 2025, I've moved all my GitHub projects to a self-hosted Forgejo instance at <a href=\"https://git.notthebe.ee/\">https://git.notthebe.ee/</a></strong></p> <h2>Why?</h2> <p>There are many reasons for that, and unless you've been living under a rock (if that's the case, I envy you), you've also been following a slow but sure enshittification and ensloppification of the platform.</p> <p><img src=\"https://notthebe.ee/blog/moving-away-from-github/images/copilot.webp\" alt=\"GitHub Copilot presentation\"></p> <p>This includes (but isn't limited to):</p> <ul> <li><a href=\"https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code\">Leaking code from private repositories</a></li> <li><a href=\"https://www.theregister.com/2025/09/05/github_copilot_complaints/\">Forcing Copilot code reviews on its users</a></li> <li><a href=\"https://www.crn.com/news/ai/2025/microsoft-moves-github-into-coreai-group-ceo-confirms-upcoming-departure\">Microsoft moving GitHub into CoreAI Group fo…</a></li></ul>"
+    },
+    {
+      "link": "https://notthebe.ee/blog/nixos-ephemeral-zfs-root/",
+      "title": "Ephemeral root partition on NixOS using ZFS",
+      "description": "What is 'ephemeral root'? Ephemeral root (also \"opt-in state\", immutable root or Erase your darlings ) is a root parition setup in which the filesystem root is erased on every system boot. We can then manually \"opt in\" directories which we want to preserve accross reboots. Why would I want that? Even if you use IaC for your machines, over time, most systems accumulate garbage state – be that through the user themselves (e.g. files like very_important_script123.sh in random places on the drive) o",
+      "date": "2025-01-22",
+      "topics": [
+        "zfs"
+      ],
+      "description_html": "<p><img src=\"https://notthebe.ee/blog/nixos-ephemeral-zfs-root/images/sparkjoy.jpg\" alt=\"Marie Kondo, &quot;This one does not spark joy&quot;\"></p> <h2>What is 'ephemeral root'?</h2> <p>Ephemeral root (also \"opt-in state\", immutable root or <a href=\"https://grahamc.com/blog/erase-your-darlings/\">Erase your darlings</a>) is a root parition setup in which the filesystem root is erased on every system boot. We can then manually \"opt in\" directories which we want to preserve accross reboots.</p> <h2>Why would I want that?</h2> <p>Even if you use IaC for your machines, over time, most systems accumulate garbage state – be that through the user themselves (e.g. files like <code>very_important_script123.sh</code> in random places on the drive) or…</p>"
+    },
+    {
+      "link": "https://notthebe.ee/blog/updating-bios-and-bmc-firmware-gigabyte-mc12-le0/",
+      "title": "Updating the BIOS and the BMC firmware on Gigabyte MC12-LE0",
+      "description": "Gigabyte MC12-LE0 is an microATX AMD AM4 motherboard based on the B550 chipset. It has two PCIe 4.0 slots, 6 SATA slots, 6 (!) PWM fan connectors, and features an ASPEED KVM, which lets you control the motherboard remotely. It's also fairly inexpensive on the used market. The catch? Its BIOS update process. Prerequisites You can find the latest BMC firmware here , and the latest BIOS version here . You'll need both regardless of the update method. In order to update the BIOS, you will also need",
+      "date": "2024-12-09",
+      "topics": [
+        "booting",
+        "firmware",
+        "hardware"
+      ],
+      "description_html": "<p><img src=\"https://notthebe.ee/blog/updating-bios-and-bmc-firmware-gigabyte-mc12-le0/images/motherboard.jpg\" alt=\"Gigabyte MC12-LE0\"></p> <p>Gigabyte MC12-LE0 is an microATX AMD AM4 motherboard based on the B550 chipset.</p> <p>It has two PCIe 4.0 slots, 6 SATA slots, 6 (!) PWM fan connectors, and features an ASPEED KVM, which lets you control the motherboard remotely. It's also fairly inexpensive on the used market.</p> <p>The catch? Its BIOS update process.</p> <h2>Prerequisites</h2> <p>You can find the latest BMC firmware <a href=\"https://www.gigabyte.com/us/Enterprise/Server-Motherboard/MC12-LE0-rev-1x#Support-Firmware\">here</a>, and the latest BIOS version <a href=\"https://www.gigabyte.com/us/Enterprise/Server-Motherboard/MC12-LE0-rev-1x#Support-Bios\">here</a>.</p> <p>You'll need both regardless of the update method.</p> <p>In order to update the BIOS, you will also need a…</p>"
+    }
+  ]
+}

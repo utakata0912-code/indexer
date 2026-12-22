@@ -1,0 +1,34 @@
+{
+  "url": "https://eikowagenknecht.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://eikowagenknecht.com/posts/getting-claude-code-to-properly-use-worktrees/",
+      "title": "Getting Claude Code to Properly Use Worktrees",
+      "description": "I often use several Claude Code sessions for the same repository, running at the same time. Now, when you do that, you very quickly will run into the problem that multiple agents try to edit the same files. Sometimes they will notice this, sometimes they won’t. But even if they do notice it, there will be an endless cascade of “fixing” the other agents edits, accidentally undoing things, and in general burning lots of unneccessary tokens. So we clearly need a better way to handle this. A solutio",
+      "date": "2026-09-11",
+      "topics": [
+        "claude-code",
+        "files"
+      ]
+    },
+    {
+      "link": "https://eikowagenknecht.com/posts/docker-network-conflicts-on-synology-nas/",
+      "title": "Docker Network Conflicts on Synology NAS",
+      "description": "This is one of those blog posts where I write about a technical problem that probably only affects a few people. But I’ll write it down anyway, so I can refer to it later if I ever encounter the problem again. Table of Contents The Environment The Problem Troubleshooting The Solution The Environment I’m running a Synology NAS (DS920+) with DSM 7.3-81180 and Docker, or rather, “Container Manager,” as Synology calls it, installed via the Synology Package Center. I also use Hyper Backup to back up",
+      "date": "2025-11-26",
+      "topics": [
+        "nas"
+      ]
+    },
+    {
+      "link": "https://eikowagenknecht.com/posts/wsl-for-tauri-development-on-windows/",
+      "title": "WSL for Tauri Development on Windows",
+      "description": "I recently had some trouble with my Windows development environment (a Claude Code bug that only affects Windows ), so I went down the rabbit hole of setting up Windows Subsystem for Linux (WSL) instead. This post is a short how-to guide on how I set up WSL. I’m developing a Tauri application in a GitHub repository with VS Code, so my stack looks something like this: Tauri nvm / Node.js Rust pnpm And related tools: VS Code + Remote - WSL extension Git + GPG Claude Code I’ll try to describe the d",
+      "date": "2025-08-03",
+      "topics": [
+        "wsl",
+        "visual-studio-code"
+      ]
+    }
+  ]
+}

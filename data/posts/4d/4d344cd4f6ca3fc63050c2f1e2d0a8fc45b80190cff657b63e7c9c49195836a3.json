@@ -1,0 +1,36 @@
+{
+  "url": "https://scottlburson2.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://scottlburson2.blogspot.com/2026/08/git-support-for-lisp-improved-in-2550.html",
+      "title": "Git support for Lisp improved in 2.55.0",
+      "description": "[I posted this on Reddit, then realized I should copy it here so it shows up on Planet Lisp.] In a Git diff, each consecutive subsequence of lines near a difference is called a \"hunk\". Each hunk has a one-line header that might look something like this: @@ -316,8 +322,9 @@ int main(int argc, char **argv) The numbers indicate which lines of each version of the file appear in the hunk. The rest of the line is intended to be the first line of the function, class, or other top-level definition that",
+      "date": "2026-08-18",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>[I posted this on Reddit, then realized I should copy it here so it shows up on Planet Lisp.]</p><p>In a Git diff, each consecutive subsequence of lines near a difference is called a \"hunk\". Each hunk has a one-line header that might look something like this:</p><p><br>@@ -316,8 +322,9 @@ int main(int argc, char **argv)<br><br>The numbers indicate which lines of each version of the file appear in the hunk. The rest of the line is intended to be the first line of the function, class, or other top-level definition that the…</p>"
+    },
+    {
+      "link": "https://scottlburson2.blogspot.com/2026/08/teaser-cl-torch.html",
+      "title": "Teaser: CL-Torch!",
+      "description": "I have been working for the past few months on CL-Torch , a Common Lisp equivalent of PyTorch. Like PyTorch, CL-Torch calls LibTorch — the C++ library that does most of the numerics — via FFI. It's nowhere near done, but I need to set it aside for a few months to work on something else, so I thought I would publish what I have and let people play with it. Claw Claw (Common Lisp Auto-Wrap; no relation to OpenClaw, which it preceded by years) is Pavel Korolev's FFI wrapper generator; it includes I",
+      "date": "2026-08-16",
+      "topics": [
+        "lisp",
+        "c++"
+      ],
+      "description_html": "<p>I have been working for the past few months on <a href=\"https://gitlab.common-lisp.net/sburson/cl-torch\">CL-Torch</a>, a Common Lisp equivalent of PyTorch. Like PyTorch, CL-Torch calls LibTorch — the C++ library that does most of the numerics — via FFI.</p><p>It's nowhere near done, but I need to set it aside for a few months to work on something else, so I thought I would publish what I have and let people play with it.</p><h4>Claw</h4><p><a href=\"https://github.com/borodust/claw\">Claw</a> (Common Lisp Auto-Wrap; no relation to OpenClaw, which it preceded by years) is Pavel Korolev's FFI wrapper generator; it includes IFFI,…</p>"
+    },
+    {
+      "link": "https://scottlburson2.blogspot.com/2026/04/fset-v242-champ-bags-and-v10-of-my-fset.html",
+      "title": "FSet v2.4.2: CHAMP Bags, and v1.0 of my FSet book!",
+      "description": "A couple of weeks ago I released FSet 2.4.0 , which brought a CHAMP implementation of bags, filling out the suite of CHAMP types. 🚀 FSet users should have a look at the release page, as it also contained a number of bug fixes and minor changes. I've since released v2.4.1 and v2.4.2, with some more bug fixes. But the big news is the book ! It brings together all the introductory material I have written, plus a lot more, along with a complete API Reference chapter. FSet is now in the state I decid",
+      "date": "2026-04-13",
+      "topics": [
+        "bags"
+      ],
+      "description_html": "<p>A couple of weeks ago I released <a href=\"https://github.com/slburson/fset/releases/tag/v2.4.0\">FSet 2.4.0</a>, which brought a CHAMP implementation of bags, filling out the suite of CHAMP types. 🚀 FSet users should have a look at the release page, as it also contained a number of bug fixes and minor changes.</p><p>I've since released v2.4.1 and v2.4.2, with some more bug fixes.</p><p>But the big news is the <a href=\"https://fset.common-lisp.dev/Modern-CL/Top_html/index.html\">book</a>! It brings together all the introductory material I have written, plus a lot more, along with a complete API Reference chapter.</p><p>FSet is now in the state I decided la…</p>"
+    }
+  ]
+}

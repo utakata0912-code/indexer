@@ -1,0 +1,36 @@
+{
+  "url": "https://manualmeida.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/",
+      "title": "Faster Monte Carlo with Rust's Algebraic Floats",
+      "description": "When I was working on game engines, we compiled different modules with the fast math flag for C, and kind of also prayed that it would not break anything else. This is the infamous -ffast-math . It applies as an all or nothing switch at the compiler level , so we had a lot less control over which parts were okay to use it in and which parts were not, and you had to break the code into different static libraries that you then link together. Rust 1.98 shipped the algebraic operators : algebraic_ad",
+      "date": "2026-12-16",
+      "topics": [
+        "rust",
+        "compilers"
+      ],
+      "description_html": "<p>When I was working on game engines, we compiled different modules with the fast math flag for C, and kind of also prayed that it would not break anything else. This is the infamous <code>-ffast-math</code>. It applies as <strong>an all or nothing switch at the compiler level</strong>, so we had a lot less control over which parts were okay to use it in and which parts were not, and you had to break the code into different static libraries that you then link together.</p> <p>Rust 1.98 shipped the <a href=\"https://doc.rust-lang.org/std/primitive.f32.html#algebraic-operators\">algebraic operators</a>: <code>algebraic_add</code>, <code>…</code></p>"
+    },
+    {
+      "link": "https://manualmeida.dev/articles/marisco/",
+      "title": "Marisco: The von Neumann Portfolio Tracker",
+      "description": "Marisco is the new application that just got released. It’s a portfolio tracker, a personal finance tool that is AI native and works fully offline, and it has a focus on education, to make you build better judgment around your finances. Figure 1. The overview page in Marisco. The story starts around March 2026 at Builder.io. We were working on a new framework called Agent Native , an idea by the CEO, Steve Sewell. The idea that really struck me was how everything is aligned with “Bash is all you",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p><a href=\"https://trymarisco.com\">Marisco</a> is the new application that just got released. It’s a portfolio tracker, a personal finance tool that is AI native and works fully offline, and it has a focus on education, to make you build better judgment around your finances.</p> <img src=\"https://manualmeida.dev/articles/marisco/overview.webp\" alt=\"The Marisco overview page, with the total across accounts, a one-year wealth chart, returns, and a treemap of the holdings\"> Figure 1. The overview page in Marisco. <p>The story starts around March 2026 at Builder.io. We were working on a new framework called <a href=\"https://www.builder.io/blog/introducing-agent-native\">Agent Native</a>, an idea by the CEO, Steve Sewell.</p> <p>The idea that really struck me was how everything is aligned with <a href=\"https://vercel.com/blog/how-to-build-agents-with-filesystems-and-bash\">“Bash is all you…</a></p>"
+    },
+    {
+      "link": "https://manualmeida.dev/articles/figma-to-code-before-llms/",
+      "title": "Figma to Code Before LLMs",
+      "description": "Jev launched last week, and people are already sorting inboxes and even playing Doom with it. It uses a model to make structured decisions inside a larger algorithm , and I had seen that pattern before. When I built the first version of Figma-to-code at Builder.io, I used a much narrower classifier. Our visual editor let marketers and designers place things where they looked right without learning the HTML mental model, but the result still needed a responsive layout . Figma and the web both rep",
+      "date": "2026-09-25",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p><a href=\"https://typesafe.ai/blog/introducing-system-one-models-and-jev\">Jev</a> launched last week, and people are already <a href=\"https://x.com/ryanvogel/status/2100042788851101842\">sorting inboxes</a> and even <a href=\"https://typesafe.ai/blog/introducing-system-one-models-and-jev\">playing Doom</a> with it. It uses <strong>a model to make structured decisions inside a larger algorithm</strong>, and I had seen that pattern before. When I built the first version of Figma-to-code at Builder.io, I used a much narrower classifier. Our visual editor let marketers and designers place things where they looked right without learning the HTML mental model, <strong>but the result still needed a responsive layout</strong>.</p> <p>Figma and the web both repre…</p>"
+    }
+  ]
+}

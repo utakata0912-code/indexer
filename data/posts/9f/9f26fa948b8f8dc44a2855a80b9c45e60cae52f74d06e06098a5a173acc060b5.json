@@ -1,0 +1,34 @@
+{
+  "url": "https://helgesver.re/rss/feed.xml",
+  "posts": [
+    {
+      "link": "https://helgesver.re/articles/apple-adult-website-filter",
+      "title": "Apple's Porn Filter Flagged the Starbucks Menu",
+      "description": "TL;DR Apple's \"Limit Adult Websites\" filter starts with a bloom filter of 5.9 million domains and URLs that ships with the OS and updates over the air. A match triggers an encrypted lookup on Apple's servers, which make the final decision. 22,600 of the top 1 million sites are in it. Besides the porn sites, that includes archive.org , Tinder, Hinge, Bumble, OkCupid, 4chan, and a batch of proxy services added in the last year . starbucks.com/menu is in the filter. Apple's hand-maintained allow li",
+      "date": "2026-11-04",
+      "topics": [],
+      "description_html": "<h2><a href=\"https://helgesver.re/articles/apple-adult-website-filter#tldr\"></a>TL;DR</h2> <ul> <li>Apple's \"Limit Adult Websites\" filter starts with a <strong>bloom filter of 5.9 million domains and URLs</strong> that ships with the OS and updates over the air. A match triggers an encrypted lookup on Apple's servers, which make the final decision.</li> <li><strong>22,600 of the top 1 million sites</strong> are in it. Besides the porn sites, that includes <strong>archive.org</strong>, Tinder, Hinge, Bumble, OkCupid, 4chan, and a batch of <strong>proxy services added in the last year</strong>.</li> <li><strong><code>starbucks.com/menu</code></strong> is in the filter. Apple's hand-maintained allow list…</li></ul>"
+    },
+    {
+      "link": "https://helgesver.re/articles/unregister-service-workers-localhost",
+      "title": "Removing a Stale Service Worker from localhost",
+      "description": "The problem You open http://localhost:3000 and get a different project, one you built weeks ago, even though your current dev server is running and the old one isn't. A service worker is registered per origin, and localhost:3000 is the same origin for every project that has ever run on that port. If one of them was a PWA, its worker is still installed in your browser. Workbox's navigateFallback answers every page load with the cached index.html without touching the network, so requests never rea",
+      "date": "2026-11-04",
+      "topics": [
+        "browsers",
+        "network-ports"
+      ],
+      "description_html": "<h2><a href=\"https://helgesver.re/articles/unregister-service-workers-localhost#the-problem\"></a>The problem</h2> <p>You open <code>http://localhost:3000</code> and get a different project, one you built weeks ago, even though your current dev server is running and the old one isn't.</p> <p>A service worker is registered per origin, and <code>localhost:3000</code> is the same origin for every project that has ever run on that port. If one of them was a PWA, its worker is still installed in your browser. Workbox's <code>navigateFallback</code> answers every page load with the cached <code>index.html</code> without touching the network, so requests never rea…</p>"
+    },
+    {
+      "link": "https://helgesver.re/articles/macos-vulgar-word-flags",
+      "title": "I Dumped Apple's Fucking Word List",
+      "description": "TL;DR ~/Library/Keyboard/VulgarWordUsage.db is real. It records which swear words you use, per app and per recipient , so autocorrect learns to stop \"ducking\" you. On my Mac it is empty, and typing swear words into a native app did not fill it. On many Macs it doesn't exist at all, because of a missing folder ( update below ). The words it tracks come from Apple's system dictionary, which flags every word with one of three tiers ( vulgar , offensive , sensitive ) and up to eleven topic flags (se",
+      "date": "2026-11-03",
+      "topics": [
+        "dictionaries"
+      ],
+      "description_html": "<h2><a href=\"https://helgesver.re/articles/macos-vulgar-word-flags#tldr\"></a>TL;DR</h2> <ul> <li><code>~/Library/Keyboard/VulgarWordUsage.db</code> is real. It records which swear words you use, <strong>per app and per recipient</strong>, so autocorrect learns to stop \"ducking\" you. On my Mac it is empty, and typing swear words into a native app did not fill it. On many Macs it doesn't exist at all, because of a missing folder (<a href=\"https://helgesver.re/articles/macos-vulgar-word-flags#update-why-the-file-is-missing-on-many-macs\">update below</a>).</li> <li>The words it tracks come from Apple's system dictionary, which flags every word with one of three tiers (<strong>vulgar</strong>, <strong>offensive</strong>, <strong>sensitive</strong>) and up to eleven topic flags (sex, drug…</li></ul>"
+    }
+  ]
+}

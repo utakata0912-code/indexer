@@ -1,0 +1,29 @@
+{
+  "url": "https://baoilleach.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://baoilleach.blogspot.com/2026/10/assessing-open-source-iupac-name.html",
+      "title": "Assessing open source IUPAC Name generators",
+      "description": "(Updated on 26/10/2026 to ensure that the Orthonym experiment uses similar settings as for NISPO and OpenClatura (rather then just PIN). The coverage results are now comparable.) Open source IUPAC Name generators have something in common with buses ; you wait forever for one, and then three come at once. I am talking about NISPO , OpenClatura and Orthonym , which were released in quick succession over the summer/autumn, together with preprints that are likely destined for a journal near you. The",
+      "date": "2026-11-15",
+      "topics": [],
+      "description_html": "<p><i>(Updated on 26/10/2026 to ensure that the Orthonym experiment uses similar settings as for NISPO and OpenClatura (rather then just PIN). The coverage results are now comparable.)</i></p> <p>Open source IUPAC Name generators have something in common with <a href=\"https://en.wikipedia.org/wiki/Bus_bunching\">buses</a>; you wait forever for one, and then three come at once.</p> <p>I am talking about <a href=\"https://github.com/oxpig/nispo\">NISPO</a>, <a href=\"https://github.com/lamalab-org/openclatura\">OpenClatura</a> and <a href=\"https://github.com/Steinbeck-Lab/Orthonym\">Orthonym</a>, which were released in quick succession over the summer/autumn, together with preprints that are likely destined for a journal near you. These…</p>"
+    },
+    {
+      "link": "https://baoilleach.blogspot.com/2026/08/annalog-at-acs-fall-2026-chicago.html",
+      "title": "ANNalog at ACS Fall 2026 Chicago",
+      "description": "Earlier this week, I presented on Wei Dai's work on ANNalog at ACS Fall 2026 in Chicago. ANNalog is a generative model that takes an input SMILES string and generates MedChem-similar molecules. Among other things, I covered how we tweak the training set to encourage stereo to be retained, why training on aligned SMILES is important, and why we don't canonicalise the input. I ended with some practical tips: Changes tend to occur on the RHS of the generated SMILES It follows that by presenting the",
+      "date": "2026-08-28",
+      "topics": [],
+      "description_html": "<p>Earlier this week, I presented on Wei Dai's work on <a href=\"https://link.springer.com/article/10.1186/s13321-026-01186-6\">ANNalog</a> at ACS Fall 2026 in Chicago. ANNalog is a generative model that takes an input SMILES string and generates MedChem-similar molecules.</p><p></p><a href=\"https://github.com/chembl/presentations/blob/main/talks/2026-08%20Noel%20O'Boyle_ACS%20Fall%202026%2C%20Chicago_ANNalog_%20an%20Artificial%20Neural%20Network%20(ANN)%20for%20generation%20of%20medchem%20analogs.pdf\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWaa-uTjRBDoGV_SH7bZUMYxcbTbpWHVTi2-TweeHwRbNbtqAC1HaqpEucyoR5WmBNa4EnZANqz-zW1bbmdSgN26OGsoyQLAUeDf5bRZm7fkYtxcyy4UzXvfrZspEM4K3fy9hR8gfsQr9xqYb9m5P8RRvoyDNiCCk1iCMggYAHrBPwj2f57YK1tw5-Q2I/w400-h227/Screenshot%20from%202026-08-26%2020-17-46.png\"></a><br>Among other things, I covered how we tweak the training set to encourage stereo to be retained, why training on aligned SMILES is important, and why we don't canonicalise the input.<p></p><p>I ended with some practical tips: </p><ul><li>Changes tend to occur on the RHS of the generated SMILES</li><ul><li>It follows that by presenting the in…</li></ul></ul>"
+    },
+    {
+      "link": "https://baoilleach.blogspot.com/2026/06/the-wrong-type-of-smiles.html",
+      "title": "The wrong type of SMILES",
+      "description": "When I wrote the blog post on ANNalog , there was an instant flurry of interest. ANNalog is a generative model that suggests medchem analogs given an input SMILES string. I was confident in the work that Wei Dai had done, but you can't help feeling nervous that there might be something you've missed. And sure enough, an issue was filed on GitHub the next day and instantly my heart sank: I had a shot at ANNalog by submitting losartan as query: annalog-generate -i losartan.smi -n 50 -m beam -o los",
+      "date": "2026-06-29",
+      "topics": [],
+      "description_html": "<p>When I wrote the <a href=\"https://baoilleach.blogspot.com/2026/04/annalog-generative-model-for-medchem.html\">blog post on ANNalog</a>, there was an instant flurry of interest. ANNalog is a generative model that suggests medchem analogs given an input SMILES string. I was confident in the work that Wei Dai had done, but you can't help feeling nervous that there might be something you've missed. And sure enough, an issue was filed on GitHub the next day and instantly my heart sank:</p><p></p><blockquote><p>I had a shot at ANNalog by submitting losartan as query:</p> <p><code>annalog-generate -i losartan.smi -n 50 -m beam -o losar…</code></p></blockquote>"
+    }
+  ]
+}

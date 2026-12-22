@@ -1,0 +1,38 @@
+{
+  "url": "https://georgeguimaraes.com/rss/",
+  "posts": [
+    {
+      "link": "https://georgeguimaraes.com/from-bostons-subway-to-crop-sensors-unexpected-companies-that-use-elixir/",
+      "title": "From Boston's Subway to Crop Sensors: Unexpected Companies That Use Elixir",
+      "description": "I run elixir.land , a list of companies that use Elixir. Everything there comes from LinkedIn: if people list Elixir on a job at a company, that company goes on the list. I don't ask companies for numbers, since those get stale fast. When people think of Elixir, they usually picture chat apps, fintechs and telecoms. And sure, a lot of the list looks like that. But every now and then a company shows up that I never expected. Here are some of my favorites. The most unexpected (for me) MBTA , the p",
+      "date": "2026-12-08",
+      "topics": [
+        "elixir",
+        "companies"
+      ],
+      "description_html": "<img src=\"https://georgeguimaraes.com/content/images/2026/12/kalotyp-image.jpg\" alt=\"From Boston's Subway to Crop Sensors: Unexpected Companies That Use Elixir\"><p>I run <a href=\"https://elixir.land/?ref=georgeguimaraes.com\">elixir.land</a>, a list of companies that use Elixir. Everything there comes from LinkedIn: if people list Elixir on a job at a company, that company goes on the list. I don't ask companies for numbers, since those get stale fast. </p><p>When people think of Elixir, they usually picture chat apps, fintechs and telecoms. And sure, a lot of the list looks like that. But every now and then a company shows up that I never expected. Here are some of my favorites.</p><h2>The most unexpected (for me)</h2><ul><li><a href=\"https://elixir.land/?q=MBTA&amp;ref=georgeguimaraes.com\"><strong>MBTA</strong></a>, the publi…</li></ul>"
+    },
+    {
+      "link": "https://georgeguimaraes.com/stop-putting-mimic-copy-in-test_helper-exs/",
+      "title": "Stop Putting Mimic.copy in test_helper.exs",
+      "description": "I put them in setup_all blocks, right next to the tests that need them. I think it's better to have them colocated to the tests. The standard advice Mimic's README is clear about it: # test/test_helper.exs Mimic.copy(Calculator) Mimic.copy(HTTPClient) Mimic.copy(PaymentGateway) ExUnit.start() One central place, all your mockable modules listed upfront. Here's what that looks like six months into a real project: a growing list of modules, potentially all of the modules of your app will be there,",
+      "date": "2026-09-23",
+      "topics": [
+        "testing",
+        "mocks"
+      ],
+      "description_html": "<img src=\"https://images.unsplash.com/photo-1594926620929-ae8e589f5c61?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fG1pbWV8ZW58MHx8fHwxNzcyNDk2MTc0fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=2000\" alt=\"Stop Putting Mimic.copy in test_helper.exs\"><p>I put them in <code>setup_all</code> blocks, right next to the tests that need them. I think it's better to have them colocated to the tests.</p><h2>The standard advice</h2><p>Mimic's README is clear about it:</p><pre><code># test/test_helper.exs\nMimic.copy(Calculator)\nMimic.copy(HTTPClient)\nMimic.copy(PaymentGateway)\nExUnit.start()\n</code></pre><p>One central place, all your mockable modules listed upfront.</p><p>Here's what that looks like six months into a real project: a growing list of modules, potentially all of the modules of your app will be there, half…</p>"
+    },
+    {
+      "link": "https://georgeguimaraes.com/review-nvim-code-review-annotations-ai/",
+      "title": "review.nvim: Code Review Annotations for AI Feedback Loops",
+      "description": "I've been using AI coding assistants a lot this past year, and one thing keeps bugging me: reviewing the diffs. The AI spits out a bunch of changes, I read through them, I have thoughts, but there's no clean way to write those thoughts down and send them back. So I built review.nvim . It's a Neovim plugin that lets you annotate code diffs with typed review comments, then export everything as markdown you can paste into Claude Code, Codex, whatever. Built on codediff.nvim , inspired by tuicr . Th",
+      "date": "2026-09-17",
+      "topics": [
+        "ai-coding",
+        "reviewing"
+      ],
+      "description_html": "<img src=\"https://georgeguimaraes.com/content/images/2026/02/review-nvim-feature.jpg\" alt=\"review.nvim: Code Review Annotations for AI Feedback Loops\"><p>I've been using AI coding assistants a lot this past year, and one thing keeps bugging me: reviewing the diffs. The AI spits out a bunch of changes, I read through them, I have thoughts, but there's no clean way to write those thoughts down and send them back.</p><p>So I built <a href=\"https://github.com/georgeguimaraes/review.nvim?ref=georgeguimaraes.com\">review.nvim</a>. It's a Neovim plugin that lets you annotate code diffs with typed review comments, then export everything as markdown you can paste into Claude Code, Codex, whatever. Built on <a href=\"https://github.com/esmuellert/codediff.nvim?ref=georgeguimaraes.com\">codediff.nvim</a>, inspired by <a href=\"https://github.com/agavra/tuicr?ref=georgeguimaraes.com\">tuicr</a>.</p><img src=\"https://raw.githubusercontent.com/georgeguimaraes/review.nvim/main/assets/demo.gif\" alt=\"review.nvim: Code Review Annotations for AI Feedback Loops\"><h2>The pro…</h2>"
+    }
+  ]
+}

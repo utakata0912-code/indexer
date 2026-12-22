@@ -1,0 +1,38 @@
+{
+  "url": "https://www.reidatcheson.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.reidatcheson.com/sparse%20linear%20algebra/linear%20algebra/benchmark/2026/11/24/spsolve-benchmark-challenge.html",
+      "title": "Trustless Sparse Solver Challenge with Succinct Validation",
+      "description": "As I have increased my usage of AI agents in developing new sparse linear solver algorithms, I have run into the problem of AI agents “faking” benchmark results by using different clocks, changing the “rules” of a benchmark (making them easier), and producing results that are not apples-to-apples comparable. After burning a huge amount of tokens, it is frustrating to finally control for all of these small variations and find that all apparent speedups were illusory. A simple approach to keep a l",
+      "date": "2026-11-24",
+      "topics": [
+        "solvers"
+      ],
+      "description_html": "<p>As I have increased my usage of AI agents in developing new sparse linear solver algorithms, I have run into the problem of AI agents “faking” benchmark results by using different clocks, changing the “rules” of a benchmark (making them easier), and producing results that are not apples-to-apples comparable. After burning a huge amount of tokens, it is frustrating to finally control for all of these small variations and find that all apparent speedups were illusory. A simple approach to keep a l…</p>"
+    },
+    {
+      "link": "https://www.reidatcheson.com/sparse/linear%20algebra/cholesky/pivot/2026/09/12/symmetric-indefinite-nopivot.html",
+      "title": "Deferring Numerical Pivoting with the Woodbury Matrix Identity",
+      "description": "I propose here a way to factorize a sparse symmetric and indefinite matrix \\(A\\) with what I’ll call “Woodbury deferred pivots”, which allow us to retain a static execution plan even in the presence of numerical pivoting. A lot of the sparse linear solver research I do focuses on methods where we can obtain the execution graph statically purely from the results of the symbolic phase. The Cholesky factorization for symmetric positive definite systems has this property because it requires no numer",
+      "date": "2026-09-12",
+      "topics": [
+        "matrices",
+        "solvers",
+        "linear-algebra"
+      ],
+      "description_html": "<p>I propose here a way to factorize a sparse symmetric and indefinite matrix \\(A\\) with what I’ll call “Woodbury deferred pivots”, which allow us to retain a static execution plan even in the presence of numerical pivoting. A lot of the sparse linear solver research I do focuses on methods where we can obtain the execution graph statically purely from the results of the symbolic phase. The Cholesky factorization for symmetric positive definite systems has this property because it requires no numer…</p>"
+    },
+    {
+      "link": "https://www.reidatcheson.com/dense%20linear%20algebra/linear%20algebra/openmp/tbb/2026/08/24/tbb-omp-mkl.html",
+      "title": "Achieving Performance Parity Between the oneTBB and OpenMP oneMKL Backends",
+      "description": "Choosing between OpenMP and oneTBB when linking oneMKL is an architectural choice between coordinated work-sharing and dynamic work-stealing. OpenMP routinely wins on large, regular dense kernels like DGEMM due to coordinated cache and memory reuse, but it breaks application composability when nested in larger parallel frameworks. oneTBB provides composable worker pools across complex software stacks, but tends to lose out on high performance cooperative threading that requires barriers. oneTBB",
+      "date": "2026-08-24",
+      "topics": [
+        "multi-threading",
+        "operating-systems"
+      ],
+      "description_html": "<p>Choosing between OpenMP and oneTBB when linking oneMKL is an architectural choice between coordinated work-sharing and dynamic work-stealing. OpenMP routinely wins on large, regular dense kernels like <code>DGEMM</code> due to coordinated cache and memory reuse, but it breaks application composability when nested in larger parallel frameworks. oneTBB provides composable worker pools across complex software stacks, but tends to lose out on high performance cooperative threading that requires barriers. oneTBB…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://litherum.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://litherum.blogspot.com/2026/05/c-concepts-as-gadts.html",
+      "title": "C++ Concepts as GADTs",
+      "description": "I'm learning about GADTs in OCaml, and thinking about how one might be able to achieve the same kind of thing in C++. With C++ concepts, I think you can actually get pretty much all the way there. GADTs The canonical example of GADTs seems to be implementing a little embedded DSL, such that the embedded language's typechecking rules are checked by the embedding language's typechecker. Real World OCaml says this: type _ value = | Int : int -> int value | Bool : bool -> bool value type _ expr = |",
+      "date": "2026-05-30",
+      "topics": [
+        "c++",
+        "type-systems"
+      ],
+      "description_html": "<p>I'm learning about GADTs in OCaml, and thinking about how one might be able to achieve the same kind of thing in C++. With C++ concepts, I think you can actually get pretty much all the way there.</p><h3>GADTs</h3><p>The canonical example of GADTs seems to be implementing a little embedded DSL, such that the embedded language's typechecking rules are checked by the embedding language's typechecker. Real World OCaml <a href=\"https://dev.realworldocaml.org/gadts.html\">says</a> this:</p>type _ value =<br> | Int : int -&gt; int value<br> | Bool : bool -&gt; bool value<br>type _ expr =<br> | Valu…"
+    },
+    {
+      "link": "https://litherum.blogspot.com/2024/07/vulkan-synchronization-why-it-sucks.html",
+      "title": "Vulkan Synchronization: Why it sucks (Part 2)",
+      "description": "There are a variety of reasons why I don't think the Vulkan committee designed synchronization very well. Let's get one thing out of the way first: State/Hazard Tracking is a Thing that People Need to Do At GDC 2016 (the year that Vulkan came out), Matthaeus Chajdas presented making the point that you shouldn't need to do state tracking in Vulkan. He says that, instead of tracking state at runtime, you should just *know* which barriers are needed in which places, and just hardcode them in the ri",
+      "date": "2024-07-08",
+      "topics": [
+        "vulkan",
+        "state-management"
+      ],
+      "description_html": "<p>There are a variety of reasons why I don't think the Vulkan committee designed synchronization very well.</p><p>Let's get one thing out of the way first:</p><h3>State/Hazard Tracking is a Thing that People Need to Do</h3><p>At GDC 2016 (the year that Vulkan came out), Matthaeus Chajdas <a href=\"https://gdcvault.com/play/1023300/D3D12-Vulkan-Lessons\">presented</a> making the point that you shouldn't need to do state tracking in Vulkan. He says that, instead of tracking state at runtime, you should just *know* which barriers are needed in which places, and just hardcode them in the right…</p>"
+    },
+    {
+      "link": "https://litherum.blogspot.com/2024/07/vulkan-synchronization-what-it-is-part-1.html",
+      "title": "Vulkan Synchronization: What it is (Part 1)",
+      "description": "Synchronization in Vulkan is actually somewhat tricky to grok. And you have to grok it, because it isn't done automatically for you - you have to explicitly synchronize between every data hazards that might arise. (This is in contrast to APIs like Metal which do most, or even all, of the synchronization for you.) Hazards So let's start out with: What's a data hazard? A data hazard is when two operations can't happen simultaneously, either because one operation depends on the result of the other",
+      "date": "2024-07-04",
+      "topics": [
+        "vulkan"
+      ],
+      "description_html": "<p>Synchronization in Vulkan is actually somewhat tricky to grok. And you have to grok it, because it isn't done automatically for you - you have to explicitly synchronize between every data hazards that might arise. (This is in contrast to APIs like Metal which do most, or even all, of the synchronization for you.)</p><h3>Hazards</h3><p>So let's start out with: What's a data hazard? A data hazard is when two operations can't happen simultaneously, either because one operation depends on the result of the other on…</p>"
+    }
+  ]
+}

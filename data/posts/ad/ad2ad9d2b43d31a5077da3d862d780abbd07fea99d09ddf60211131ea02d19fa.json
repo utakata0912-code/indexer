@@ -1,0 +1,26 @@
+{
+  "url": "https://yui.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://yui.dev/blog/minesweeper-in-regex",
+      "title": "Making Minesweeper in a Single Regex",
+      "description": "Here's a video of me playing Minesweeper in a text editor, only having to click 'Replace' to open a cell. In this blog post, I'll go into detail how this was made, and how the magic powering this works. Pushing Regex Substitution Recently, while experimenting with regex for a side project, I discovered a very interesting property. As you might know, when replacing something with regex, you can use a special pattern in the replacement string to insert a group's value into the output (using $1 , $",
+      "date": "2026-09-19",
+      "topics": [
+        "regex"
+      ],
+      "description_html": "<p>Here's a video of me playing <strong>Minesweeper</strong> in a text editor, only having to click 'Replace' to open a cell.</p> <p>In this blog post, I'll go into detail how this was made, and how the magic powering this works.</p> <h1>Pushing Regex Substitution</h1> <p>Recently, while experimenting with regex for a side project, I discovered a very interesting property.</p> <p>As you might know, when replacing something with regex, you can use a special pattern in the replacement string to insert a group's value into the output (using <code>$1</code>, <code>$2</code>…</p>"
+    },
+    {
+      "link": "https://yui.dev/blog/minesweeper-in-247-bytes",
+      "title": "The Depths of JavaScript: Minesweeper in 247 Bytes",
+      "description": "247 characters. b= e => document . body . innerHTML = m ( 73 ,e||[~ 9 ,... \"1172711\" ,~ 9 ]. map ( j => m[i-=j]?++ e :i). map ( j => b (b[i=j]^ 1 |e),b[i]=!m[O--,i]*~e)); b (m= t => t--? `<a onmouseup=b(b[i= ${t} ]^=event.which)> ${t% 9 ? \"*#F\" [x=b[t]??=(O-=m[t]= Math .random()< .1 , 1 )]??~x: \"<p>\" } ` + m (t):O,O= 64 ) These 247 characters of JavaScript code is all it takes to run a minimal version of Minesweeper in your browser. It features a randomly generated 8x8 board, lets you open cells",
+      "date": "2026-08-26",
+      "topics": [
+        "arrays",
+        "board-games"
+      ],
+      "description_html": "<h2>247 characters.</h2> <pre><code>b=e=&gt;document.body.innerHTML=m(73,e||[~9,...\"1172711\",~9].map(j=&gt;m[i-=j]?++e:i).map(j=&gt;b(b[i=j]^1|e),b[i]=!m[O--,i]*~e));b(m=t=&gt;t--?`&lt;a onmouseup=b(b[i=${t}]^=event.which)&gt;${t%9?\"*#F\"[x=b[t]??=(O-=m[t]=Math.random()&lt;.1,1)]??~x:\"&lt;p&gt;\"}`+m(t):O,O=64)</code></pre><p>These <strong>247 characters of JavaScript code</strong> is all it takes to run a minimal version of <a href=\"https://en.wikipedia.org/wiki/Minesweeper_(video_game)\">Minesweeper</a> in your browser.</p> <p>It features a randomly generated 8x8 board, lets you open cells with left click, toggle flags with right click, opens cells…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://toao.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://www.toao.com/blog/gc-debug-terminal-bench",
+      "title": "Adding an OCaml GC debugging task to terminal-bench",
+      "description": "I stumbled onto terminal-bench a few weeks ago while researching datasets to evaluate agents. It contains around 120 tasks that need to be completed using a terminal, they range from easy things like fixing permissions to more tricky things like finding lost changes in git and installing windows xp (!) . To that collection, we can now add a freshly-merged task focused on finding and fixing a bug in the OCaml GC . This task is designed to be difficult; it involves a subtle change that isn't obvio",
+      "date": "2026-06-07",
+      "topics": [
+        "ocaml",
+        "debugging"
+      ],
+      "description_html": "<p>I stumbled onto <a href=\"https://www.tbench.ai/\">terminal-bench</a> a few weeks ago while researching datasets to evaluate agents. It contains around 120 tasks that need to be completed using a terminal, they range from easy things like <a href=\"https://github.com/harbor-framework/terminal-bench/tree/1a6ffa9674b571da0ed040c470cb40c4d85f9b9b/original-tasks/fix-permissions\">fixing permissions</a> to more tricky things like <a href=\"https://github.com/harbor-framework/terminal-bench/tree/1a6ffa9674b571da0ed040c470cb40c4d85f9b9b/original-tasks/fix-git\">finding lost changes in git</a> and <a href=\"https://github.com/harbor-framework/terminal-bench/tree/1a6ffa9674b571da0ed040c470cb40c4d85f9b9b/original-tasks/install-windows-xp\">installing windows xp (!)</a>.</p> <p>To that collection, we can now add a freshly-merged task focused on finding and fixing <a href=\"https://github.com/harbor-framework/terminal-bench/tree/1a6ffa9674b571da0ed040c470cb40c4d85f9b9b/original-tasks/fix-ocaml-gc\">a bug in the OCaml GC</a>. This task is designed to be difficult; it involves a subtle change that isn't obvious…</p>"
+    },
+    {
+      "link": "https://www.toao.com/blog/getting-ocaml-running-on-the-esp32",
+      "title": "Getting OCaml running on the ESP32",
+      "description": "I was looking for some small Christmas stocking-fillers to give to techie friends and decided to try to find some interesting electronics boards from China. In the end, I went with the WEMOS Lolin32 Lite which features Espressif's ESP32. If you're not familiar with the ESP32, it's an awesome little chip that features the following: Dual core 240Mhz 32-bit Xtensa LX6s Wi-Fi (802.11 b/g/n) and Bluetooth (v4.2 + BLE) 520kb of SRAM A separate ultra-low power processor The Lolin32 Lite couples that w",
+      "date": "2026-06-07",
+      "topics": [
+        "ocaml",
+        "esp32"
+      ],
+      "description_html": "<p><img alt=\"End result\" src=\"https://www.toao.com/static/wemos_board.gif\"></p> <p>I was looking for some small Christmas stocking-fillers to give to techie friends and decided to try to find some interesting electronics boards from China.</p> <p>In the end, I went with the WEMOS Lolin32 Lite which features Espressif's ESP32. If you're not familiar with the ESP32, it's an awesome little chip that features the following:</p> <ul> <li>Dual core 240Mhz 32-bit Xtensa LX6s</li> <li>Wi-Fi (802.11 b/g/n) and Bluetooth (v4.2 + BLE)</li> <li>520kb of SRAM</li> <li>A separate ultra-low power processor</li> </ul> <p>The Lolin32 Lite couples that w…</p>"
+    },
+    {
+      "link": "https://www.toao.com/blog/free-performance-counters-runtime-events",
+      "title": "Free Hardware Performance Counters in OxCaml Runtime Events",
+      "description": "At ICFP in Singapore last year I had lunch with Stephen Dolan and we got talking about hardware performance counters. Specifically, about how useful it would be to have them integrated into OxCaml's Runtime Events so you could ask questions like \"which phases of my program have the lowest instructions-per-clock?\" or \"what is causing my TLB misses?\". This post covers a prototype I've been working on since then. OCaml's Runtime Events already gives you lightweight tracing of GC phases and user-def",
+      "date": "2026-05-27",
+      "topics": [
+        "profiling",
+        "ocaml"
+      ],
+      "description_html": "<p>At ICFP in Singapore last year I had lunch with Stephen Dolan and we got talking about hardware performance counters. Specifically, about how useful it would be to have them integrated into OxCaml's Runtime Events so you could ask questions like \"which phases of my program have the lowest instructions-per-clock?\" or \"what is causing my TLB misses?\". This post covers a prototype I've been working on since then.</p> <p>OCaml's <a href=\"https://ocaml.org/manual/5.3/runtime-tracing.html\">Runtime Events</a> already gives you lightweight tracing of GC phases and user-def…</p>"
+    }
+  ]
+}

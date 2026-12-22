@@ -1,0 +1,33 @@
+{
+  "url": "https://landley.net/rss.xml",
+  "posts": [
+    {
+      "link": "http://www.landley.net/notes-2026.html#30-06-2026",
+      "title": "June 30, 2026",
+      "description": "Aw, Tim Bird is retiring. Only one more meeting of the Linux Boot-Time SIG. Adds a bit of deadline pressure to his toysh issue, I suppose. He tried to use mkroot to run his boot time data harvesting script, but complained it was accumulating zombies. I had his script ages ago (which is what sent me down the path of implementing alias support), but couldn't find it again (the last time he mentioned it on the mailing list was a year ago, which linked to a wiki page that linked to his personal webs",
+      "date": "2026-06-30",
+      "topics": [
+        "bootloaders"
+      ],
+      "description_html": " <p>Aw, Tim Bird is retiring. Only one more meeting of the Linux Boot-Time SIG. Adds a bit of deadline pressure to his toysh issue, I suppose.</p> <p>He tried to use mkroot to run his boot time data harvesting script, but complained it was accumulating zombies. I had his script ages ago (which is what sent me down the path of implementing alias support), but couldn't find it again (the last time he mentioned it on the mailing list was a year ago, which linked to a wiki page that linked to his personal webs…</p>"
+    },
+    {
+      "link": "http://www.landley.net/notes-2026.html#29-06-2026",
+      "title": "June 29, 2026",
+      "description": "Betty Fucking McCollum just voted to censor the internet . AAAAAHHHHH!!!!! You don't ban books because children might read them! You don't ban pencils because children and adults might correspond! STOP IT YOU ABSOLUTE DICKWADS! If you refused to do anything about priests molesting altarboys for many decades , and first CONVICTED Epstein back in 2008 but we're still not following through on that, adding MORE SURVEILANCE is NOT THE FUCKING PROBLEM. Assholes. I just saw a great observation that fas",
+      "date": "2026-06-29",
+      "topics": [],
+      "description_html": " <p>Betty Fucking McCollum just <a href=\"https://www.govtrack.us/congress/votes/119-2026/h228\">voted</a> to <a href=\"https://theintercept.com/2026/06/28/age-verification-privacy-surveillance-journalists-whistleblowers/\">censor the internet</a>. AAAAAHHHHH!!!!! You don't ban books because children might read them! You don't ban pencils because children and adults might correspond! STOP IT YOU ABSOLUTE DICKWADS!</p> <p>If you refused to do anything about priests molesting altarboys for <a href=\"https://en.wikipedia.org/wiki/Sin%C3%A9ad_O%27Connor_on_Saturday_Night_Live\">many decades</a>, and first CONVICTED Epstein back in 2008 but we're still not following through on that, adding MORE SURVEILANCE is NOT THE FUCKING PROBLEM. Assholes.</p> <p>I just saw a great <a href=\"https://mstdn.jp/@landley/116830486510443291\">observation</a> that fasci…</p>"
+    },
+    {
+      "link": "http://www.landley.net/notes-2026.html#28-06-2026",
+      "title": "June 28, 2026",
+      "description": "Trying to figure out why sh2eb-fdpic broke between 9.4 and 15.1, and the bisect is one of those \"changes behaviors along the way\" messes. (For example, commit 5c69acb32329 (rename *.c -> *.cc) broke this patch applying, but it was still needed.) One of the failure modes is unwind-pe.h:270:25: error: '_Unwind_gnu_Find_got' was not declared in this scope but that doesn't say why it's unhappy. Hmmm, bisect from bad b618441a25a5 to good 938ea06c5e9e and commit 551935d11817 switched to the error comp",
+      "date": "2026-06-28",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": " <p>Trying to figure out why sh2eb-fdpic broke between 9.4 and 15.1, and the bisect is one of those \"changes behaviors along the way\" messes. (For example, commit 5c69acb32329 (rename *.c -&gt; *.cc) broke <a href=\"https://github.com/richfelker/musl-cross-make/blob/master/patches/gcc-9.4.0/0020-sh-fdpic-pr114641.diff\">this patch</a> applying, but it was still needed.)</p> <p>One of the failure modes is <b>unwind-pe.h:270:25: error: '_Unwind_gnu_Find_got' was not declared in this scope</b> but that doesn't say why it's unhappy. Hmmm, bisect from <b>bad b618441a25a5</b> to <b>good 938ea06c5e9e</b> and commit 551935d11817 switched to the error comp…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://askdba.net/feed/atom/",
+  "posts": [
+    {
+      "link": "https://askdba.net/mcp-inside-mysql-mysql-mcp-components-1-0-0-and-mysql-mcp-server-1-9-0/",
+      "title": "MCP inside MySQL: mysql-mcp-components 1.0.0 and mysql-mcp-server 1.9.0",
+      "description": "MySQL can now enforce what an AI agent is allowed to do over MCP, from inside the server. On December 11, 2026, I released mysql-mcp-components 1.0.0 and mysql-mcp-server 1.9.0 . Together they complete RFC 0001 , which moves MCP policy, tools and, on MySQL 26.10, the MCP endpoint itself into mysqld . Until now, every safety rule for an MCP client lived in the MCP server process: a SQL validator, a read-only flag, a schema allow-list. That works, but a client that reaches MySQL another way, or a",
+      "date": "2026-12-14",
+      "topics": [
+        "mcp",
+        "mysql"
+      ],
+      "description_html": "<p><img src=\"https://askdba.net/wp-content/uploads/2026/12/mcp-inside-mysql-cover.png\" alt=\"MCP inside MySQL: mysql-mcp-components 1.0.0 and mysql-mcp-server 1.9.0\"></p> <p>MySQL can now enforce what an AI agent is allowed to do over MCP, from inside the server. On December 11, 2026, I released <a href=\"https://github.com/askdba/mysql-mcp-components/releases/tag/v1.0.0\">mysql-mcp-components 1.0.0</a> and <a href=\"https://github.com/askdba/mysql-mcp-server/releases/tag/v1.9.0\">mysql-mcp-server 1.9.0</a>. Together they complete <a href=\"https://github.com/askdba/mysql-mcp-server/blob/main/docs/rfc/0001-mysql-component-architecture.md\">RFC 0001</a>, which moves MCP policy, tools and, on MySQL 26.10, the MCP endpoint itself into <code>mysqld</code>.</p> <p>Until now, every safety rule for an MCP client lived in the MCP server process: a SQL validator, a read-only flag, a schema allow-list. That works, but a client that reaches MySQL another way, or a val…</p>"
+    },
+    {
+      "link": "https://askdba.net/vector-search-in-mysql-from-a-plugin-to-the-top-of-the-contributor-summit-agenda/",
+      "title": "Vector search in MySQL: from a plugin to the top of the Contributor Summit agenda",
+      "description": "A plugin started the fire, the M-ecosystem picked it up, the hyperscalers went native, and now the benchmark wars have begun. Not long ago, if you asked about vector search in MySQL, you got a polite smile and a link to pgvector. Even after MySQL 9 added a VECTOR column type, the obvious next questions had no answer. Where is the index? Where is the distance function? For a while the honest answer was “use something else.” This week the MySQL Contributor Summit (Nov 4–5, online) opened its techn",
+      "date": "2026-11-06",
+      "topics": [
+        "search"
+      ],
+      "description_html": "<p><img src=\"https://askdba.net/wp-content/uploads/2026/11/vector-search-mysql-contributor-summit-2026.png\" alt=\"MySQL Contributor Summit, Nov 4–5, 2026: vector search in MySQL in four phases, from the MyVector spark to the benchmark wars\"></p> <p><em>A plugin started the fire, the M-ecosystem picked it up, the hyperscalers went native, and now the benchmark wars have begun.</em></p> <p>Not long ago, if you asked about vector search in MySQL, you got a polite smile and a link to pgvector. Even after MySQL 9 added a <code>VECTOR</code> column type, the obvious next questions had no answer. Where is the index? Where is the distance function? For a while the honest answer was “use something else.”</p> <p>This week the <a href=\"https://github.com/mysql/mysql-community/wiki/MySQL-Contributor-Summit-Fall,-Nov-4%E2%80%905,-2026-%E2%80%90-Proposed-Agenda\">MySQL Contributor Summit</a> (Nov 4–5, online) opened its techn…</p>"
+    },
+    {
+      "link": "https://askdba.net/mysql-mcp-server-v1-8-0-is-out/",
+      "title": "MySQL MCP Server v1.8.0 is out",
+      "description": "On paper it’s a boring release. No new tools, no new flags, nothing to reconfigure. In practice it’s one I’m glad I didn’t skip: it closes 37 known vulnerabilities that the server could actually reach, and I found them more or less by accident. It started as a compatibility check I had MySQL 8.4, 9.7 and 26.7 running on my test box, plus MariaDB 12.3. So I pointed the MCP server’s test suite at all of them. Mostly to tick a box before moving on to something more fun. The code was fine. Every ver",
+      "date": "2026-10-24",
+      "topics": [
+        "mysql",
+        "mcp",
+        "software-releases"
+      ],
+      "description_html": "<p><img src=\"https://askdba.net/wp-content/uploads/2026/10/mysql-mcp-server-v1-8-0-featured.jpg\" alt=\"MySQL MCP Server v1.8.0: 37 vulnerabilities fixed, integration tests passing on MySQL 8.0, 8.4, 9.7, 26.7 and MariaDB 11.4, 12.3\"></p> <p>On paper it’s a boring release. No new tools, no new flags, nothing to reconfigure. In practice it’s one I’m glad I didn’t skip: it closes 37 known vulnerabilities that the server could actually reach, and I found them more or less by accident.</p> <h2>It started as a compatibility check</h2> <p>I had MySQL 8.4, 9.7 and 26.7 running on my test box, plus MariaDB 12.3. So I pointed the MCP server’s test suite at all of them. Mostly to tick a box before moving on to something more fun.</p> <p>The code was fine. Every ver…</p>"
+    }
+  ]
+}

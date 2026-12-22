@@ -1,0 +1,35 @@
+{
+  "url": "https://srirupa19.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "http://srirupa19.github.io/gsoc/2026/08/17/gsoc3.html",
+      "title": "Bigger Wasn’t Better: Benchmarking Small Models for digiKam’s Natural Language Search",
+      "description": "GSoC 2026 • digiKam • Post 3: The Benchmark, and the Fine-Tuning Decision At the end of my last post I promised a comparison: Qwen2.5 against TinyLlama on real digiKam queries. This is that post. It grew a third model along the way, and the result surprised me enough that I want to walk through it honestly, because the tidy expectation I started with turned out to be wrong. If you’re just joining: in the first post I introduced the goal - bringing natural-language search to digiKam, so you can f",
+      "date": "2026-08-17",
+      "topics": [
+        "llms",
+        "natural-language-processing",
+        "search"
+      ]
+    },
+    {
+      "link": "http://srirupa19.github.io/gsoc/2026/07/14/gsoc2.html",
+      "title": "The Model Was Never the Hard Part: Integrating Qwen2.5 into digiKam for Natural Language Search",
+      "description": "GSoC 2026 • digiKam • Post 2: Inference, Bugs, and the Build In my first post, I introduced the goal: type a plain-English search into digiKam and have a local LLM translate it into structured search criteria. That post built the whole pipeline - prompt builder, JSON parser, intent resolver, against a mock backend that returned canned responses, so everything could be tested before a real model was wired in. This post is about swapping that mock for real llama.cpp inference, and everything that",
+      "date": "2026-07-14",
+      "topics": [
+        "llms",
+        "search"
+      ]
+    },
+    {
+      "link": "http://srirupa19.github.io/gsoc/2026/06/28/gsoc1.html",
+      "title": "Teaching digiKam to Understand You: Natural Language Search with Local LLMs",
+      "description": "GSoC 2026 • digiKam • Post 1: Design and Progress I’ve been hanging around KDE apps since I was a teenager :), so getting to spend another summer inside one feels a bit like coming home. This time it’s digiKam! Here’s what I want digiKam to do: Let me type “photos of mountains from last summer that I rated highly” into a search box, and have it just… find them. No complex filters, no guessing where to click, just plain English, the way you’d ask a friend who’d been on the trip with you. That, in",
+      "date": "2026-06-28",
+      "topics": [
+        "search"
+      ]
+    }
+  ]
+}

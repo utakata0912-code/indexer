@@ -1,0 +1,35 @@
+{
+  "url": "https://mikey.bike/j/rss.xml",
+  "posts": [
+    {
+      "link": "https://mikey.bike/j/2026/01/favorite-things-of-2025.html",
+      "title": "Favorite Things of 2025",
+      "description": "1Zpresso ZP6 . My coworkers who are deep coffee nerds convinced me to get rid of my cheap spice grinder and buy a $300 heavy piece of aluminum to hand-grind my own beans every morning. Arizona . It was my first time climbing here, east of Phoenix, at a crag called Homestead. I love the saguaro and the limestone tufas. Feels significantly different than Utah or Nevada. Speaking of climbs, Bullet the New Sky at the New River Gorge: awesome climb in a beautiful place. Claude Code . I’m on the more",
+      "date": "2026-01-02",
+      "topics": [],
+      "description_html": " <p><strong><strong>1Zpresso ZP6</strong></strong>. My coworkers who are deep coffee nerds convinced me to get rid of my cheap spice grinder and buy a $300 heavy piece of aluminum to hand-grind my own beans every morning.</p> <p><strong><strong>Arizona</strong></strong>. It was my first time climbing here, east of Phoenix, at a crag called Homestead. I love the saguaro and the limestone tufas. Feels significantly different than Utah or Nevada.</p> <p>Speaking of climbs, <strong><strong><em>Bullet the New Sky</em></strong></strong> at the New River Gorge: awesome climb in a beautiful place.</p> <p><strong><strong>Claude Code</strong></strong>. I’m on the more ske…</p>"
+    },
+    {
+      "link": "https://mikey.bike/j/2025/04/ten-years-of-emacs.html",
+      "title": "Ten Years of Emacs",
+      "description": "OK, technically it’s been eleven years and change since I first checked in my init file, but who’s counting. When I first tried Emacs I hated it. Hated it! Compared to Vim, just trying to navigate around felt agonizingly cumbersome: mashing modifier keys, relying so much on my left pinky, firing off random commands by accident. Vim, with its modes, values movement : a lot of programming is jumping around like crazy and shuttling text from one place to another. Writing is not the bottleneck. And",
+      "date": "2025-04-06",
+      "topics": [
+        "emacs",
+        "vim"
+      ],
+      "description_html": " <p>OK, technically it’s been <a href=\"https://github.com/mjhoy/dotfiles/commit/6d373b03f5cdb59079f743cae5b8c8d7dd420f26\">eleven years and change</a> since I first checked in my init file, but who’s counting.</p> <p>When I first tried Emacs I hated it. <em>Hated</em> it! Compared to Vim, just trying to navigate around felt agonizingly cumbersome: mashing modifier keys, relying so much on my left pinky, firing off random commands by accident. Vim, with its modes, values <em>movement</em>: a lot of programming is jumping around like crazy and shuttling text from one place to another. Writing is not the bottleneck.</p> <p>And y…</p>"
+    },
+    {
+      "link": "https://mikey.bike/j/2023/06/pg-enum-migrations.html",
+      "title": "Postgres enum migrations",
+      "description": "Make illegal states unrepresentable! they said. And so at work we went and used postgres enums everywhere where we could. I count 72 uses of CREATE TYPE ... AS ENUM in our schema – everything from months of the year to status values returned from external APIs. It’s possible that we overused them. For instance, we had a marital_status enum with the variants single and married , which could just as well be a boolean is_married . Maybe. (Although: go and peruse Somerville’s “domestic partnerships”",
+      "date": "2023-06-13",
+      "topics": [
+        "enums",
+        "postgresql"
+      ],
+      "description_html": " <p><em>Make illegal states unrepresentable!</em> they said. And so at work we went and used <a href=\"https://www.postgresql.org/docs/current/datatype-enum.html\">postgres enums</a> everywhere where we could. I count 72 uses of <code>CREATE TYPE ... AS ENUM</code> in our schema – everything from months of the year to status values returned from external APIs. It’s possible that we overused them. For instance, we had a <code>marital_status</code> enum with the variants <code>single</code> and <code>married</code>, which could just as well be a boolean <code>is_married</code>. Maybe. (Although: go and peruse Somerville’s <a href=\"https://library.municode.com/ma/somerville/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIXDOPA\">“domestic partnerships” o…</a></p>"
+    }
+  ]
+}

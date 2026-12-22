@@ -1,0 +1,39 @@
+{
+  "url": "https://lucypero.com/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Website facelift!",
+      "description": "It’s been time. I know. I have finally took some time to improve the website a little bit. I mainly worked on the showcase page, and each showcase item. With the help of Claude, it wasn’t that much work. The website looks better than ever, now! I’m happy with it. I hope this looks good enough for people, including recruiters… :stuck_out_tongue_winking_eye: So, What am I working on, besides this website? I’ve been working on an unannounced videogame, using my own Odin tech. It’s going to be a big",
+      "date": "2026-11-02",
+      "topics": [
+        "website-redesign",
+        "personal-websites"
+      ],
+      "description_html": "It’s been time. I know. I have finally took some time to improve the website a little bit. I mainly worked on the showcase page, and each showcase item. With the help of Claude, it wasn’t that much work. The website looks better than ever, now! I’m happy with it. I hope this looks good enough for people, including recruiters… :stuck_out_tongue_winking_eye: So, What am I working on, besides this website? I’ve been working on an unannounced videogame, using my own Odin tech. It’s going to be a big…"
+    },
+    {
+      "link": null,
+      "title": "Ray Tracing in Odin + Life Update",
+      "description": "Hellope! Short article this time! Two months ago, I followed a software ray tracing book series, and I ported all the code to Odin! I added some features too. There’s more info in the readme. Check it out! Life update About two months ago, I’ve been laid off from my game developer job. I’ve been working there for about two years and I loved the job, so it’s been tough. On the upside, I now have more time to code in Odin! I’ve been working hard on a videogame with my associate. Can’t wait to have",
+      "date": "2026-10-26",
+      "topics": [
+        "ray-tracing",
+        "gaming"
+      ],
+      "description_html": "<p><img alt=\"render collage\"></p> <p>Hellope! Short article this time!</p> <p>Two months ago, I followed a software ray tracing book series, and I ported all the code to Odin! I added some features too. There’s more info in the readme. <a href=\"https://github.com/lucypero/lucyray\">Check it out!</a></p> <h1>Life update</h1> <p>About two months ago, I’ve been laid off from my game developer job. I’ve been working there for about two years and I loved the job, so it’s been tough. On the upside, I now have more time to code in Odin! I’ve been working hard on a videogame with my associate. Can’t wait to have…</p>"
+    },
+    {
+      "link": null,
+      "title": "Using Odin’s RTTI for Shader Interop",
+      "description": "Odin’s RTTI (Runtime Type Information) features can be very useful if you’re working with graphics API’s. I made a quick little proc that checks if a given struct would match in layout with a Constant Buffer in HLSL: // Checks if a given struct would align the same way in an HLSL's constant buffer is_struct_aligned_to_cbuffer :: proc(cb_type: typeid) -> bool { if reflect.align_of_typeid(cb_type) != 256 { lprintfln(\"Constant buffer struct needs an alignment of 256\") return false } current_hlsl_of",
+      "date": "2026-09-25",
+      "topics": [
+        "shaders",
+        "graphics-programming",
+        "structs"
+      ],
+      "description_html": "Odin’s RTTI (Runtime Type Information) features can be very useful if you’re working with graphics API’s. I made a quick little proc that checks if a given struct would match in layout with a Constant Buffer in HLSL: // Checks if a given struct would align the same way in an HLSL's constant buffer is_struct_aligned_to_cbuffer :: proc(cb_type: typeid) -&gt; bool { if reflect.align_of_typeid(cb_type) != 256 { lprintfln(\"Constant buffer struct needs an alignment of 256\") return false } current_hlsl_of…"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://ryanharrison.co.uk/feed.xml",
+  "posts": [
+    {
+      "link": "https://ryanharrison.co.uk/2026/09/02/mocking-time-in-java.html",
+      "title": "Mocking Time in Java",
+      "description": "If your code calls LocalDateTime.now() or Instant.now() directly, you’re stuck with whatever the system clock says. This makes it nearly impossible to write deterministic tests for time-sensitive logic like expiration checks, scheduling, or time-based calculations. The solution is to inject time as a dependency rather than calling static now() methods directly. Java’s Clock abstraction provides a clean way to do this, and there are several approaches depending on your needs. The Problem with Sta",
+      "date": "2026-09-02",
+      "topics": [
+        "timers",
+        "mocks"
+      ],
+      "description_html": "<p>If your code calls <code>LocalDateTime.now()</code> or <code>Instant.now()</code> directly, you’re stuck with whatever the system clock says. This makes it nearly impossible to write deterministic tests for time-sensitive logic like expiration checks, scheduling, or time-based calculations.</p> <p>The solution is to inject time as a dependency rather than calling static <code>now()</code> methods directly. Java’s <code>Clock</code> abstraction provides a clean way to do this, and there are several approaches depending on your needs.</p> <h2>The Problem with Sta…</h2>"
+    },
+    {
+      "link": "https://ryanharrison.co.uk/2026/04/21/git-disable-autocrlf.html",
+      "title": "Git - Disable autocrlf",
+      "description": "If you’re on Windows, Git has almost certainly been silently messing with your line endings since the day you installed it. TLDR: The fix is this one command: git config --global core.autocrlf false It’s on by default. It’s a terrible default. Mainly due to historical reasons that no longer exist. What core.autocrlf Does In short, Windows has historically used CRLF ( \\r\\n ) as its line ending character, while Linux and macOS use plain LF ( \\n ). At some point, someone decided that Git on Windows",
+      "date": "2026-04-21",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>If you’re on Windows, Git has almost certainly been silently messing with your line endings since the day you installed it.</p> <p><strong>TLDR:</strong> The fix is this one command:</p> <pre><code>git config --global core.autocrlf false\n</code></pre> <p>It’s on by default. It’s a terrible default. Mainly due to historical reasons that no longer exist.</p> <h2>What <code>core.autocrlf</code> Does</h2> <p>In short, Windows has historically used <code>CRLF</code> (<code>\\r\\n</code>) as its line ending character, while Linux and macOS use plain <code>LF</code> (<code>\\n</code>). At some point, someone decided that Git on Windows sho…</p>"
+    },
+    {
+      "link": "https://ryanharrison.co.uk/2026/03/08/engineering-guidelines-site.html",
+      "title": "Engineering Guidelines Site",
+      "description": "I’ve put together a reference site for engineering best practices, available at guidelines.ryanharrison.co.uk . The goal is a single place to find guidelines and conventions covering the full stack - from core principles through to deployment. Rather than being prescriptive about specific tools, most sections aim to explain the reasoning behind a recommendation so you can apply it to your own context. What’s Covered Principles and practices - Core engineering principles covers the fundamentals:",
+      "date": "2026-03-08",
+      "topics": [
+        "best-practices"
+      ],
+      "description_html": "<p>I’ve put together a reference site for engineering best practices, available at <a href=\"https://guidelines.ryanharrison.co.uk\">guidelines.ryanharrison.co.uk</a>. The goal is a single place to find guidelines and conventions covering the full stack - from core principles through to deployment.</p> <p>Rather than being prescriptive about specific tools, most sections aim to explain the reasoning behind a recommendation so you can apply it to your own context.</p> <h2>What’s Covered</h2> <p><strong>Principles and practices</strong> - <a href=\"https://guidelines.ryanharrison.co.uk/principles\">Core engineering principles</a> covers the fundamentals: S…</p>"
+    }
+  ]
+}

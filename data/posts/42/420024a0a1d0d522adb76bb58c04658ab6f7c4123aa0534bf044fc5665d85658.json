@@ -1,0 +1,34 @@
+{
+  "url": "https://samasaur1.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://samasaur1.github.io/blog/notifying-on-failed-systemd-services",
+      "title": "Notifying on failed systemd services",
+      "description": "I manage a fair number of machines, which can make it hard to notice when services fail, especially if they aren’t user-facing (e.g. periodic backups). Fortunately, I run a notification service (cliff, post to come) that makes it trivial to be informed when things go wrong. I’m using NixOS to configure these machines, so I’ll start by giving the config I ended up with and then explain it in detail: # Set up service that will notify on failed services systemd . services . \"notify-failure-of-syste",
+      "date": "2026-02-08",
+      "topics": [
+        "systemd",
+        "notifications"
+      ]
+    },
+    {
+      "link": "https://samasaur1.github.io/blog/multiple-vpns-on-nixos",
+      "title": "Multiple VPNs on NixOS",
+      "description": "Back in July, I wrote a post on how to set up split tunneling between Tailscale and a WireGuard VPN — in my case, Mullvad — on macOS. In general, it worked as desired, with all traffic going through Mullvad, except for Tailscale traffic. However, there were some limitations: I had to disable Tailscale DNS in order to prevent DNS leaks, so I had to access Tailscale hosts via their Tailscale IP addresses; I had to manually clear the DNS settings on all my interfaces after disconnecting from the VP",
+      "date": "2024-02-09",
+      "topics": [
+        "vpn",
+        "tailscale"
+      ]
+    },
+    {
+      "link": "https://samasaur1.github.io/blog/previewing-pending-comments",
+      "title": "Previewing Pending Comments",
+      "description": "When I originally added comments to the blog , commenters didn’t see any indicator that comments went through. This was understandably confusing, so I decided to show a message saying that the new comment was pending. I’ve gone through a couple versions, and I’m reasonably happy with what I ended up with. version one: “comment pending” In the initial version , I simply added a hidden div that said “Your comment is now pending!” in the list of comments, and set the redirect URL to show that messa",
+      "date": "2023-12-19",
+      "topics": [
+        "blog-comments"
+      ]
+    }
+  ]
+}

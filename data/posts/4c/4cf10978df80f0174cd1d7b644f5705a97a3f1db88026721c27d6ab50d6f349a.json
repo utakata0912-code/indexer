@@ -1,0 +1,40 @@
+{
+  "url": "https://phpfashion.com/en/feed/rss",
+  "posts": [
+    {
+      "link": "https://blog.nette.org/en/nette-tester-2-7-github-actions",
+      "title": "Nette Tester 2.7: See a Failed Test Right in the Pull Request",
+      "description": "When tests fail in a pull request on GitHub, you used to click through to the GitHub Actions log, scroll to its end and look for what actually failed. Nette Tester 2.7 shows you the error right next to the line in the diff. And a test that hangs no longer blocks the whole run. Failed tests right in the pull request When Tester now runs on GitHub Actions, it recognizes that by itself and adds annotations of the failed tests to its usual output. GitHub shows them in the run summary and in the pull",
+      "date": "2026-12-12",
+      "topics": [
+        "testing",
+        "github-actions"
+      ],
+      "description_html": "When tests fail in a pull request on GitHub, you used to click through to the GitHub Actions log, scroll to its end and look for what actually failed. Nette Tester 2.7 shows you the error right next to the line in the diff. And a test that hangs no longer blocks the whole run. Failed tests right in the pull request When Tester now runs on GitHub Actions, it recognizes that by itself and adds annotations of the failed tests to its usual output. GitHub shows them in the run summary and in the pull…"
+    },
+    {
+      "link": "https://blog.nette.org/en/nette-http-3-4-1-reverse-proxy",
+      "title": "Nette Http 3.4.1: An IP Address the Client Cannot Write Itself",
+      "description": "Does your application run behind a reverse proxy? Then it learns the visitor's IP address from a header the proxy sends it. And as long as Nette Http did not know which header to trust, a client could quite easily dictate its own address. Version 3.4.1 fixes that. An application behind a reverse proxy Behind a proxy, load balancer or CDN, PHP sees the proxy's address in REMOTE_ADDR, not the visitor's. The proxy passes the client's real address, protocol and host in headers. Most proxies use the",
+      "date": "2026-12-11",
+      "topics": [
+        "proxies",
+        "network-ports",
+        "ip-addresses"
+      ],
+      "description_html": "Does your application run behind a reverse proxy? Then it learns the visitor's IP address from a header the proxy sends it. And as long as Nette Http did not know which header to trust, a client could quite easily dictate its own address. Version 3.4.1 fixes that. An application behind a reverse proxy Behind a proxy, load balancer or CDN, PHP sees the proxy's address in REMOTE_ADDR, not the visitor's. The proxy passes the client's real address, protocol and host in headers. Most proxies use the…"
+    },
+    {
+      "link": "https://blog.nette.org/en/nette-caching-4-0-redis",
+      "title": "Nette Caching 4.0: Redis and a Cache That Stopped Keeping Quiet",
+      "description": "Nette Caching 4.0 brings the Redis storage you have been asking for. And with it a change you will not see at first glance, but one that will save you hours of searching: the cache stopped keeping quiet. What it used to let slip silently, such as a typo in the dependencies or an option the storage cannot handle, it now tells you right away. Redis storage right in Nette Until now, Nette had no Redis storage of its own and people reached for third-party add-ons. RedisStorage changes that, and one",
+      "date": "2026-12-10",
+      "topics": [
+        "caching",
+        "redis",
+        "data-storage"
+      ],
+      "description_html": "Nette Caching 4.0 brings the Redis storage you have been asking for. And with it a change you will not see at first glance, but one that will save you hours of searching: the cache stopped keeping quiet. What it used to let slip silently, such as a typo in the dependencies or an option the storage cannot handle, it now tells you right away. Redis storage right in Nette Until now, Nette had no Redis storage of its own and people reached for third-party add-ons. RedisStorage changes that, and one…"
+    }
+  ]
+}

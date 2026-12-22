@@ -1,0 +1,35 @@
+{
+  "url": "https://geospatialml.com/index.xml",
+  "posts": [
+    {
+      "link": "https://geospatialml.com/posts/dinosats/",
+      "title": "Searching aerial imagery with DinoSats – Compressing Earth Embeddings, pt. 4",
+      "description": "We made DinoSats , a web app for searching 380 km² of aerial imagery over San Diego by typing what you’re looking for. Type aircraft carrier and the USS Midway lights up, or try freeway to see the highways. You can also go the other way. Shift +click a spot and DinoSats lists the phrases that best describe it. All of this happens in your browser. The app, the embeddings and the model are static files, and no server is involved in the search. DinoSats connects your words to image patches using th",
+      "date": "2026-10-14",
+      "topics": [
+        "satellites",
+        "dinosaurs",
+        "search"
+      ]
+    },
+    {
+      "link": "https://geospatialml.com/posts/eurosat-min-params/",
+      "title": "Solving EuroSAT with as Few Parameters as Possible",
+      "description": "We trained a logistic regression model that reaches 96.04% test accuracy on EuroSAT with 306 learned parameters by using 33 fixed spectral and spatial measurements of each patch. That is fewer parameters than even a single 3×3 convolution layer from 13 bands (the number of input bands in EuroSAT) to 3 channels (which would have 354 parameters). Modern geospatial foundation models use hundreds of millions of parameters, pretrained on large remotely sensed imagery datasets, to encode inputs into e",
+      "date": "2026-09-29",
+      "topics": [
+        "satellites"
+      ]
+    },
+    {
+      "link": "https://geospatialml.com/posts/reviewing-ai-slop/",
+      "title": "Q&A from the slop trenches",
+      "description": "Between the two of us, we reviewed 22 paper submissions this summer, spread across NeurIPS , WACV , and TerraBytes (a geospatial workshop at ECCV). Fifteen of the 22 (68%) contained entirely fabricated citations, fabricated author lists for existing papers, and/or were clearly LLM-generated (e.g. hallucinated technical jargon, nonsensical writing, irrelevant citations). This is called being in the “slop trenches” (i.e. dealing with the output of AI slop cannons). Here we complain about this bein",
+      "date": "2026-07-30",
+      "topics": [
+        "citations",
+        "ai-slop"
+      ]
+    }
+  ]
+}

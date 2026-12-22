@@ -1,0 +1,34 @@
+{
+  "url": "https://blog.j2sw.com/feed/",
+  "posts": [
+    {
+      "link": "https://blog.j2sw.com/inetarch/bgp-route-flapping-troubleshooting/",
+      "title": "BGP Route Flapping",
+      "description": "In this postI’ll cover what a BGP route flap looks like and possible causes. A route flaps when a path to a prefix keeps going away and coming back into your routing table. The BGP session can stay up tbut the routes disappear. Let’s say you learn 203.0.113.0/24 from both a direct peer and a transit provider. The peer route has a local preference of 200. The transit route has a local preference of 100. Because of how local preference works, the peer route is preferred. At 14:02 UTC, the peer pul",
+      "date": "2026-12-10",
+      "topics": [
+        "network-connections"
+      ],
+      "description_html": " <p>In this postI’ll cover what a BGP route flap looks like and possible causes. A route flaps when a path to a prefix keeps going away and coming back into your routing table. The BGP session can stay up tbut the routes disappear.</p> <p>Let’s say you learn 203.0.113.0/24 from both a direct peer and a transit provider. The peer route has a local preference of 200. The transit route has a local preference of 100. Because of how local preference works, the peer route is preferred. At 14:02 UTC, the peer pul…</p>"
+    },
+    {
+      "link": "https://blog.j2sw.com/technology/alta-labs-mount-prototype-v5/",
+      "title": "Alta Labs Mount Prototype V5: What Changed From V4?",
+      "description": "Alta Labs shared two prototype mounts in a Facebook post and asked for feedback. I 3D printed V4 and V5 to show what changed when you have both mounts in your hands. The first thing I noticed was how much harder the side tabs are to squeeze on V5. Watch on YouTube V4 is green and V5 is red. I show how the tabs flex on each print and where the support extends higher on V5. You’ll also get a close look at what changed around the locking pin. If you’ve printed either prototype, what would you keep",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": " <p>Alta Labs shared two prototype mounts in a Facebook post and asked for feedback. I 3D printed V4 and V5 to show what changed when you have both mounts in your hands. The first thing I noticed was how much harder the side tabs are to squeeze on V5.</p> <a href=\"https://www.youtube.com/watch?v=ctTrHIIOBvw\">Watch on YouTube</a> <p>V4 is green and V5 is red. I show how the tabs flex on each print and where the support extends higher on V5. You’ll also get a close look at what changed around the locking pin.</p> <p>If you’ve printed either prototype, what would you keep…</p>"
+    },
+    {
+      "link": "https://blog.j2sw.com/resources/bgp-communities-for-traffic-engineering/",
+      "title": "BGP Communities for Traffic Engineering: An ISP Guide",
+      "description": "ISPs use BGP communities to identify where routes were learned and to influence how transit providers and Internet exchange route servers handle their announcements. This guide explains how to tag routes, request AS path prepending, limit which networks receive an announcement, and verify what changed. In this article we will use FD-IX for some examples of how an Internet Exchange can help fine-tune your traffic. What Is a BGP Community? A BGP community is simply a text attribute attached to a p",
+      "date": "2026-12-09",
+      "topics": [
+        "networking",
+        "community"
+      ],
+      "description_html": " <p>ISPs use BGP communities to identify where routes were learned and to influence how transit providers and Internet exchange route servers handle their announcements. This guide explains how to tag routes, request AS path prepending, limit which networks receive an announcement, and verify what changed. In this article we will use <a href=\"https://fd-ix.com\">FD-IX</a> for some examples of how an Internet Exchange can help fine-tune your traffic.</p> <h2>What Is a BGP Community?</h2> <p>A BGP community is simply a text attribute attached to a p…</p>"
+    }
+  ]
+}

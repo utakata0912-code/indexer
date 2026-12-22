@@ -1,0 +1,37 @@
+{
+  "url": "https://matthewbusche.com/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://mrbusche.com/2026/02/27/github-actions-dynamic-status-checks/",
+      "title": "GitHub Actions - Dynamic Status Checks",
+      "description": "If you maintain a library of Docker images, you know the power of the strategy matrix in GitHub Actions. It's the easiest way to support multiple language versions (Node 22, 24, 25) across different OS variants (Debian 12, 13) without writing a thousand lines of YAML. But there's a catch: Required Status Checks. jobs : build : strategy : matrix : node-versions : [ 25 , 24 , 22 , 20 ] debian-versions : [ 13 , 12 ] runs-on : ubuntu - latest steps : - run : echo \"Building Docker image ... \" When yo",
+      "date": "2026-02-27",
+      "topics": [
+        "github-actions",
+        "docker"
+      ],
+      "description_html": "<p>If you maintain a library of Docker images, you know the power of the strategy matrix in GitHub Actions. It's the easiest way to support multiple language versions (Node 22, 24, 25) across different OS variants (Debian 12, 13) without writing a thousand lines of YAML.</p><p>But there's a catch: Required Status Checks.</p><pre><code>jobs:\n  build:\n    strategy:\n      matrix:\n        node-versions: [25, 24, 22, 20]\n        debian-versions: [13, 12]\n    runs-on: ubuntu-latest\n    steps:\n      - run: echo \"Building Docker image...\"</code></pre><p>When you point a GitHub branch…</p>"
+    },
+    {
+      "link": "https://mrbusche.com/uses/",
+      "title": "Uses",
+      "description": "Editor + Terminal Visual Studio Code for JavaScript and HTML development IntelliJ IDEA for any Java based back end work PyCharm or VS Code for Python Prefer Cursor when it's available Desktop Apps Personal I use Google Keep for any note taking and Google Tasks for any recurring reminders Backup through Google Drive I use scoop to install apps when possible Work I use One Note for notes and Microsoft ToDo for any recurring reminders Backup through OneDrive Applications are managed through SNAP in",
+      "date": "2025-07-06",
+      "topics": [
+        "tools"
+      ],
+      "description_html": "<h2>Editor + Terminal</h2><ul><li>Visual Studio Code for JavaScript and HTML development</li><li>IntelliJ IDEA for any Java based back end work</li><li>PyCharm or VS Code for Python</li><li>Prefer Cursor when it's available</li></ul><h2>Desktop Apps</h2><ul><li>Personal<ul><li>I use Google Keep for any note taking and Google Tasks for any recurring reminders</li><li>Backup through Google Drive</li><li>I use <a href=\"https://github.com/ScoopInstaller/Scoop\">scoop</a> to install apps when possible</li></ul></li><li>Work<ul><li>I use One Note for notes and Microsoft ToDo for any recurring reminders</li><li>Backup through OneDrive</li><li>Applications are managed through SNAP in an Ubuntu Am…</li></ul></li></ul>"
+    },
+    {
+      "link": "https://mrbusche.com/2025/03/06/using-poetry-with-platform-argument/",
+      "title": "Using Poetry with platform argument",
+      "description": "Poetry has recently become our enterprise standard, but it still lacking some features that pip provides. Thankfully, a pull request has been opened to add the platform flag . Unfortunately, it has not yet been merged. To get things working, you can install poetry 2.0.1 and the latest commit from the pull request repo. If you're feeling risky, you could point to the branch, but we were more comfortable pointing to a specific commit python3 - m pip install poetry == 2.0 .1 python3 - m pip install",
+      "date": "2025-03-06",
+      "topics": [
+        "poetry",
+        "python"
+      ],
+      "description_html": "<p>Poetry has recently become our enterprise standard, but it still lacking some features that <code>pip</code> provides. Thankfully, a pull request has been opened to <a href=\"https://github.com/python-poetry/poetry-plugin-bundle/pull/123\">add the platform flag</a>. Unfortunately, it has not yet been merged.</p><p>To get things working, you can install poetry 2.0.1 and the latest commit from the pull request repo. If you're feeling risky, you could point to the branch, but we were more comfortable pointing to a specific commit</p><pre><code>python3 -m pip install poetry==2.0.1\npython3 -m pip install git+Bra…</code></pre>"
+    }
+  ]
+}

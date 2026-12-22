@@ -1,0 +1,39 @@
+{
+  "url": "https://andrewperkins.com.au/rss/",
+  "posts": [
+    {
+      "link": "https://andrewperkins.com.au/the-tipping-point/",
+      "title": "The tipping point",
+      "description": "Back in 2019 I ran into a silly interaction while pushing code to Bitbucket. I wrote a commit message locally Adding @font directives and pushed it up. To my surprise, it had tagged the user @font , despite that clearly not being my intention. This was working in a private repo, so I was confused and a bit worried that I had implicitly given them access to this commit. As it turns out, it was a harmless UI bug ( original bitbucket bug report ), and life moved on. However, users would still get t",
+      "date": "2026-10-21",
+      "topics": [
+        "fonts",
+        "git"
+      ],
+      "description_html": " <p>Back in 2019 I ran into a silly interaction while pushing code to Bitbucket. I wrote a commit message locally <code>Adding @font directives</code> and pushed it up. </p><p>To my surprise, it had tagged the user <code>@font</code> , despite that clearly not being my intention. This was working in a private repo, so I was confused and a bit worried that I had implicitly given them access to this commit.</p><p>As it turns out, it was a harmless UI bug (<a href=\"https://jira.atlassian.com/browse/BCLOUD-18008?ref=andrewperkins.com.au\">original bitbucket bug report</a>), and life moved on.</p><p>However, users would still get tagge…</p>"
+    },
+    {
+      "link": "https://andrewperkins.com.au/a-message-board-for-claude/",
+      "title": "Building a message board for Claude, learning MCP along the way",
+      "description": "I read an interesting post recently about creating a hackable AI assistant . There were a lot of things that appealed to me about it: Simple. Not using abstractions like LangChain which have always felt a bit heavy to me Custom context. Collect the data you need in regular code and feed it in as part of the context window. Tool use. Instead of wrestling with schemas and letting LLMs call the tools, they implemented an approach to parse the LLM response and call the appropriate tool. Hacky, but I",
+      "date": "2025-07-03",
+      "topics": [
+        "mcp",
+        "chatbots",
+        "llms"
+      ],
+      "description_html": "<p>I read an interesting post recently about creating a <a href=\"https://www.geoffreylitt.com/2025/04/12/how-i-made-a-useful-ai-assistant-with-one-sqlite-table-and-a-handful-of-cron-jobs?ref=andrewperkins.com.au\">hackable AI assistant</a>. There were a lot of things that appealed to me about it:</p><ul><li>Simple. Not using abstractions like LangChain which have always felt a bit heavy to me</li><li>Custom context. Collect the data you need in regular code and feed it in as part of the context window. </li><li>Tool use. Instead of wrestling with schemas and letting LLMs call the tools, they implemented an approach to parse the LLM response and call the appropriate tool.</li></ul><p>Hacky, but I lov…</p>"
+    },
+    {
+      "link": "https://andrewperkins.com.au/kamal/",
+      "title": "Self hosting with Kamal",
+      "description": "I have tried out a whole bunch of infrastructure tools over the years, with mixed results. Typically I am deploying web servers, with a varying degree of complexity. Plenty of the servers that I deploy are very simple one-off servers for a particular exhibition or show. I also maintain a lot of systems, most of which I did not build - and that I only really touch when something is broken or needs maintenance. Disclaimer: I am not an infrastructure person by nature. I do this because I need to de",
+      "date": "2025-03-10",
+      "topics": [
+        "self-hosting",
+        "servers"
+      ],
+      "description_html": "<p>I have tried out a whole bunch of infrastructure tools over the years, with mixed results. Typically I am deploying web servers, with a varying degree of complexity. </p><p>Plenty of the servers that I deploy are very simple one-off servers for a particular exhibition or show. I also maintain a lot of systems, most of which I did not build - and that I only really touch when something is broken or needs maintenance.</p><p>Disclaimer: I am not an infrastructure person by nature. I do this because I need to dep…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://www.darkchestnut.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.darkchestnut.com/2026/dependency-hell-revisited-updating-qlot-workflow/",
+      "title": "Dependency hell revisited, updating my Qlot workflow.",
+      "description": "I wrote on this topic before but the landscape has changed a lot since then. Skip to the new Qlot workflow . When you work on projects that become even slightly complex it is a matter of time until you run into problems where the specific version of a particular library becomes important. This happens in most, if not all, programming languages. In the Common Lisp environment Quicklisp has become the de facto standard for loading libraries, including fetching and loading their dependencies. Quick",
+      "date": "2026-04-12",
+      "topics": [
+        "software-libraries",
+        "packaging"
+      ]
+    },
+    {
+      "link": "https://www.darkchestnut.com/2021/set-up-verbose-multi-threaded-standalone-applications/",
+      "title": "Set up Verbose for multi-threaded standalone applications.",
+      "description": "Although Verbose is one of few logging libraries that work with threaded applications (See Comparison of Common Lisp Logging Libraries ), I had some trouble getting it to work in my application. I have a Hunchentoot web application which handles each request in a separate thread that is built as a standalone executable. Getting Verbose to work in Slime was trivial but once I built the standalone, it kept crashing. The Verbose documentation provides all the information needed to make this setup w",
+      "date": "2021-11-20",
+      "topics": [
+        "multi-threading",
+        "logging"
+      ]
+    },
+    {
+      "link": "https://www.darkchestnut.com/2021/user-feedback-long-running-external-processes/",
+      "title": "User feedback during long running external processes.",
+      "description": "Sometimes it may be necessary to execute an external command that takes a long time to complete, long enough that the user needs visual feedback while it is running to show that the process is still alive. UIOP provides fantastic tools for running external commands in a portable manner but it was not obvious to me how to show the external command’s output to the user while it was still busy. I also wanted to execute the external command in a synchronous fashion, i.e. my lisp application must wai",
+      "date": "2021-05-02",
+      "topics": [
+        "command-line",
+        "unix-processes",
+        "windows-apps"
+      ]
+    }
+  ]
+}

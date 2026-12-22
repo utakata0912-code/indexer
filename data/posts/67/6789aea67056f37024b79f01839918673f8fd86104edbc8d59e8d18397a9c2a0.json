@@ -1,0 +1,37 @@
+{
+  "url": "http://www.erikdrysdale.com/feed.xml",
+  "posts": [
+    {
+      "link": "http://erikdrysdale.com/loss_moments/",
+      "title": "Calculating the moments of a loss function",
+      "description": "In this post I describe how to calculate the first and second moments of a loss function for a machine learning (ML) model. The expected value of a loss function is known as its risk , and I refer to the second central moment as the loss variance. While these quantities are not perfectly knowable in the real world, in the simulation setting the researcher has full knowledge of how data is generated and can therefore calculate them in principle. But how does one do this for an arbitrary distribut",
+      "date": "2026-04-05",
+      "topics": [
+        "probability-distributions"
+      ],
+      "description_html": "<p>In this post I describe how to calculate the first and second moments of a <a href=\"https://en.wikipedia.org/wiki/Loss_function\">loss function</a> for a machine learning (ML) model. The expected value of a loss function is known as its <a href=\"https://en.wikipedia.org/wiki/Empirical_risk_minimization#Background\">risk</a>, and I refer to the second central moment as the loss variance. While these quantities are not perfectly knowable in the real world, in the simulation setting the researcher has full knowledge of how data is generated and can therefore calculate them in principle. But how does one do this for an arbitrary distributi…</p>"
+    },
+    {
+      "link": "http://erikdrysdale.com/conformal/",
+      "title": "Conformal prediction: distribution-free uncertainty quantification",
+      "description": "Most machine learning models are point predictors: they output a single number (a regression estimate or a most-likely class label). But deploying a model in practice almost always requires understanding how uncertain that prediction is. Heuristic measures of uncertainty that come out of a ML model like the posterior variance from a GPR, the variance of a prediction from dropout, or a classifier’s softmax scores both attempt to communicate uncertainty, but neither carries a finite-sample statist",
+      "date": "2025-12-05",
+      "topics": [
+        "optimization",
+        "machine-learning",
+        "confidence"
+      ],
+      "description_html": "<p>Most machine learning models are point predictors: they output a single number (a regression estimate or a most-likely class label). But deploying a model in practice almost always requires understanding <em>how uncertain</em> that prediction is. Heuristic measures of uncertainty that come out of a ML model like the posterior variance from a GPR, the variance of a prediction from dropout, or a classifier’s softmax scores both attempt to communicate uncertainty, but neither carries a finite-sample statist…</p>"
+    },
+    {
+      "link": "http://erikdrysdale.com/sd_debias/",
+      "title": "De-biasing standard deviation estimators",
+      "description": "This post describes how to adjust the traditional sample standard deviation (SD) estimator to reduce its bias. The SD or a random variable, like the variance, is a population parameters , and is usually denoted \\(\\sigma\\) and \\(\\sigma^2\\), respectively. While the well-known sample variance estimator provides an unbiased estimate of its population parameter, the equivalent sample SD estimator does not. The reason for this difference is due to Jensen’s inequality , which reveals why unbiased stati",
+      "date": "2024-06-30",
+      "topics": [
+        "statistics"
+      ],
+      "description_html": "<p>This post describes how to adjust the traditional sample standard deviation (SD) estimator to reduce its bias. The SD or a random variable, like the variance, is a <a href=\"https://en.wikipedia.org/wiki/Statistical_parameter\">population parameters</a>, and is usually denoted \\(\\sigma\\) and \\(\\sigma^2\\), respectively. While the well-known sample variance estimator provides an unbiased estimate of its population parameter, the equivalent sample SD estimator does not. The reason for this difference is due to <a href=\"https://en.wikipedia.org/wiki/Jensen%27s_inequality\">Jensen’s inequality</a>, which reveals why unbiased statist…</p>"
+    }
+  ]
+}

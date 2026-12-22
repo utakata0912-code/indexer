@@ -1,0 +1,40 @@
+{
+  "url": "https://dan.langille.org/feed/",
+  "posts": [
+    {
+      "link": "https://dan.langille.org/2026/12/18/post-quantum-ssh-on-every-freebsd-host-i-run/",
+      "title": "Post-quantum SSH on every FreeBSD host I run",
+      "description": "Every FreeBSD sshd I run now accepts only post-quantum key exchange. That’s 81 daemons on port 22, on hosts and in jails, plus the 4 extra daemons I run on not-port 22. I started with one host, mydev , by hand on 15 December, wrote an Ansible playbook the next day, and did the rest on 17 December. This post covers why, what the change is, how I tested it, how I decided which hosts could go when, and the two things that surprised me along the way. How click-baity is that sentence? Why bother now?",
+      "date": "2026-12-18",
+      "topics": [
+        "ssh",
+        "bsd",
+        "ansible"
+      ],
+      "description_html": "<p>Every FreeBSD sshd I run now accepts only post-quantum key exchange. That’s 81 daemons on port 22, on hosts and in jails, plus the 4 extra daemons I run on not-port 22. I started with one host, mydev, by hand on 15 December, wrote an Ansible playbook the next day, and did the rest on 17 December. This post covers why, what the change is, how I tested it, how I decided which hosts could go when, and the two things that surprised me along the way. How click-baity is that sentence?</p> <h2>Why bother now?</h2> <p>…</p>"
+    },
+    {
+      "link": "https://dan.langille.org/2026/12/16/limiting-tcp-reset-response-it-wasnt-a-port-scan/",
+      "title": "Limiting tcp reset response: it wasn’t a port scan",
+      "description": "For a while now, this line has been showing up in the logs of r720-02 , a FreeBSD host which runs a number of jails: Nov 22 12:02:50 r720-02 kernel: Limiting tcp reset response from 427 to 201 packets/sec Not once. About once a minute, all day. It was never urgent, but it was constant, and I wanted to know why. I’ve been here before. In 2024 I wrote about kernel: Limiting closed port RST response from x to y packets/sec . A search online said port scanning, so I blocked a few hundred addresses.",
+      "date": "2026-12-16",
+      "topics": [
+        "ddos",
+        "networking"
+      ],
+      "description_html": "<p>For a while now, this line has been showing up in the logs of r720-02, a FreeBSD host which runs a number of jails:</p> <pre>Nov 22 12:02:50 r720-02 kernel: Limiting tcp reset response from 427 to 201 packets/sec</pre> <p>Not once. About once a minute, all day. It was never urgent, but it was constant, and I wanted to know why.</p> <p>I’ve been here before. In 2024 I wrote about <a href=\"https://dan.langille.org/2024/08/07/kernel-limiting-closed-port-rst-response-from-x-to-y-packets-sec/\">kernel: Limiting closed port RST response from x to y packets/sec</a>. A search online said port scanning, so I blocked a few hundred addresses. It…</p>"
+    },
+    {
+      "link": "https://dan.langille.org/2026/12/05/two-ssh-agents-one-for-ansible-one-for-git/",
+      "title": "Two ssh-agents: one for Ansible, one for git",
+      "description": "My usual ssh-agent holds a lot of keys. That is fine when I ssh to one host at a time. It is not fine when Ansible connects to about 90 hosts at once. Every connection offered key after key. Some of those keys need confirmation before use, so I was clicking prompts. Some hosts gave up with Too many authentication failures . Some runs timed out. It was slow. Yes, I should be running fewer keys here: [15:24 dvl@pro05:~] % ssh-add -L | wc -l 7 That is a topic for another post. The old workaround An",
+      "date": "2026-12-05",
+      "topics": [
+        "ssh",
+        "ansible",
+        "credentials"
+      ],
+      "description_html": "<p>My usual ssh-agent holds a lot of keys. That is fine when I ssh to one host at a time. It is not fine when Ansible connects to about 90 hosts at once.</p> <p>Every connection offered key after key. Some of those keys need confirmation before use, so I was clicking prompts. Some hosts gave up with Too many authentication failures. Some runs timed out. It was slow.</p> <p>Yes, I should be running fewer keys here:</p> <pre>[15:24 dvl@pro05:~] % ssh-add -L | wc -l\n       7\n</pre> <p>That is a topic for another post.</p> <h2>The old workaround</h2> <p>Ans…</p>"
+    }
+  ]
+}

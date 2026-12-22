@@ -1,0 +1,35 @@
+{
+  "url": "https://mattrogish.com/index.xml",
+  "posts": [
+    {
+      "link": "https://mattrogish.com/blog/2026/04/03/disposable-software-how-to-stop-worrying-and-love-the-ai-code/",
+      "title": "Disposable Software - How to Stop Worrying and Love the AI Code",
+      "description": "It’s pretty clear we’re in the “disposable software era”. Plenty of blog posts chatting about it: The Disposable Software Era Disposable Software: How AI is Redefining What Software Means etc. Just google “ Disposable software ” For the most part, though, the examples referenced are about small, bespoke solutions to particular problems, often short-lived and/or non-production coded stuff, or things like “LLM needs to do a thing so it spits out some python, executes it, and deletes it.”",
+      "date": "2026-04-03",
+      "topics": [
+        "ai-coding",
+        "software"
+      ],
+      "description_html": "<p>It’s pretty clear we’re in the “disposable software era”. Plenty of blog posts chatting about it:</p> <ul> <li><a href=\"https://aicoding.substack.com/p/the-disposable-software-era?triedRedirect=true\">The Disposable Software Era</a></li> <li><a href=\"https://www.ct839.com/en/blog/disposable-software-ai-redefines-what-software-means/\">Disposable Software: How AI is Redefining What Software Means</a></li> </ul> <p>etc. Just google “<a href=\"https://letmegooglethat.com/?q=Disposable+Software\">Disposable software</a>”</p> <p>For the most part, though, the examples referenced are about small, bespoke solutions to particular problems, often short-lived and/or non-production coded stuff, or things like “LLM needs to do a thing so it spits out some python, executes it, and deletes it.”</p>"
+    },
+    {
+      "link": "https://mattrogish.com/writing/",
+      "title": "Thinking out Loud",
+      "description": null,
+      "date": "2026-03-30",
+      "topics": []
+    },
+    {
+      "link": "https://mattrogish.com/blog/2026/03/20/llms-agents-how-do-they-work/",
+      "title": "LLMs & Agents: How do they Work?",
+      "description": "# CONCEPTUAL PRE-TRAINING LOOP internet_documents = crawl_internet() internet_documents . each do | doc | # 1. Tokenize the entire document into an array of integers # In reality, this is done in chunks since the docs are probably too big. # ATFLLM (Ask The F.. LLM) to learn about different chunk sizes. tokens = tokenizer . encode(doc) # Inputs are tokens 0 to N-1 # [\"The\", \"capital\", \"of\", \"France\", \"is\", \"Paris\", \"and\", \"its\", \"population\", \"is\", \"about\", \"2\", ...] inputs = tokens [ 0 ...- 1 ]",
+      "date": "2026-03-20",
+      "topics": [
+        "ai-agents",
+        "llm-tokens",
+        "llms"
+      ],
+      "description_html": " <pre><code>\n# CONCEPTUAL PRE-TRAINING LOOP\ninternet_documents = crawl_internet()\n\ninternet_documents.each do |doc|\n # 1. Tokenize the entire document into an array of integers\n # In reality, this is done in chunks since the docs are probably too big. \n # ATFLLM (Ask The F.. LLM) to learn about different chunk sizes.\n tokens = tokenizer.encode(doc) \n\n # Inputs are tokens 0 to N-1\n # [\"The\", \"capital\", \"of\", \"France\", \"is\", \"Paris\", \"and\", \"its\", \"population\", \"is\", \"about\", \"2\", ...] \n inputs = tokens[0...-1] \n\n # Labels a…</code></pre>"
+    }
+  ]
+}

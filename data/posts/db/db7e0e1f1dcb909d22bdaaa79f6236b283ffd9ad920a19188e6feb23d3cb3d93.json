@@ -1,0 +1,39 @@
+{
+  "url": "https://orlp.net/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://orlp.net/blog/utf8-dfa/",
+      "title": "A Better UTF-8 Automaton",
+      "description": "Without wasting your time, here it is: Any edge not shown goes to an error state. If you can start in ACC , follow the edges for each byte in your input and end up back in ACC , your string is valid UTF-8. Some C code implementing the above DFA is as follows. It highlights some of the neat features that our new automaton supports, namely quick branchless transitions as a shift-DFA , trivial parallel evaluation, and instant error recovery. #include <stddef.h> #include <stdint.h> enum { DFA_ACCEPT",
+      "date": "2026-11-29",
+      "topics": [
+        "unicode",
+        "automata"
+      ],
+      "description_html": "<p>Without wasting your time, here it is:</p> <p><img src=\"https://orlp.net/blog/utf8-dfa/utf8-dfa.svg\" alt=\"UTF-8 DFA\"></p> <p>Any edge not shown goes to an error state. If you can start in <code>ACC</code>, follow the edges for each byte in your input and end up back in <code>ACC</code>, your string is valid UTF-8.</p> <p>Some C code implementing the above DFA is as follows. It highlights some of the neat features that our new automaton supports, namely quick branchless transitions as a <a href=\"https://gist.github.com/pervognsen/218ea17743e1442e59bb60d29b1aa725\">shift-DFA</a>, trivial parallel evaluation, and instant error recovery.</p> <pre><code>#include &lt;stddef.h&gt;\n#include &lt;stdint.h&gt;\n\nenum { DFA_ACCEPT =…</code></pre>"
+    },
+    {
+      "link": "https://orlp.net/blog/black-box-hashdos/",
+      "title": "Black-Box HashDoS: Attacking Hash Tables Without Knowing the Hash Function",
+      "description": "In this article I will describe a novel technique that allows an attacker to pass attacker-chosen string keys to a hash table implementation such that each lookup query takes $O(n)$ instead of the expected $O(1)$ work. The attack takes $O(n \\log n)$ interactive steps with the hash table to prepare, and does not require knowledge of the hash function used by the hash table. Instead, the technique directly targets the underlying structure of the hash table. Luckily these attacks as described are q",
+      "date": "2026-10-14",
+      "topics": [
+        "hashing",
+        "cyberattacks"
+      ],
+      "description_html": "<p>In this article I will describe a novel technique that allows an attacker to pass attacker-chosen string keys to a hash table implementation such that each lookup query takes $O(n)$ instead of the expected $O(1)$ work. The attack takes $O(n \\log n)$ interactive steps with the hash table to prepare, and does not require knowledge of the hash function used by the hash table. Instead, the technique directly targets the underlying structure of the hash table.</p> <p>Luckily these attacks as described are q…</p>"
+    },
+    {
+      "link": "https://orlp.net/blog/two-stack-sliding-window-aggregation/",
+      "title": "Two-Stack Sliding-Window Aggregation",
+      "description": "An aggregation is some kind of summary of a set of data. This can be the sum, length, minimum, etc. It is quite common to want to calculate such a summary repeatedly, e.g. “the maximum noise level in dB for the past 30 seconds” for a nuisance detector. In such a case we say there is a sliding window over our data, and we want to aggregate over our window. If our aggregation is a binary operator with an inverse, like integer sums, there is a very easy solution using a double-ended queue: from col",
+      "date": "2026-10-02",
+      "topics": [
+        "sql",
+        "algorithm-problems",
+        "data-processing"
+      ],
+      "description_html": "<p>An <a href=\"https://en.wikipedia.org/wiki/Aggregate_function\">aggregation</a> is some kind of summary of a set of data. This can be the sum, length, minimum, etc. It is quite common to want to calculate such a summary repeatedly, e.g. “the maximum noise level in dB for the past 30 seconds” for a nuisance detector. In such a case we say there is a <em>sliding window</em> over our data, and we want to aggregate over our window.</p> <p>If our aggregation is a binary operator with an inverse, like integer sums, there is a very easy solution using a double-ended queue:</p> <pre><code>from col…</code></pre>"
+    }
+  ]
+}

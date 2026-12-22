@@ -1,0 +1,36 @@
+{
+  "url": "https://tim-schipper.nl/en/rss.xml",
+  "posts": [
+    {
+      "link": "https://tim-schipper.nl/en/blog/vite-cve-2026-140097-claude-code-credentials",
+      "title": "Vite CVE-2026-140097: your dev server can leak your Claude Code login",
+      "description": "On 12 December a new toolkit turned up that attacks Vite dev servers. The first thing it is after is the login of your coding agent. That comes from the analysis by Lupovis , a security company that puts decoy dev servers online and watches who turns up. The code they caught reads ~/.claude/.credentials.json , ~/.claude.json and, on macOS, Claude Code’s Keychain item. It also takes ~/.codex/auth.json , the tokens of Gemini CLI and Antigravity, your .env files and your SSH keys. The bug itself is",
+      "date": "2026-12-18",
+      "topics": [
+        "claude-code",
+        "ai-coding",
+        "cve"
+      ],
+      "description_html": "<p>On 12 December a new toolkit turned up that attacks Vite dev servers. The first thing it is after is the login of your coding agent.</p> <p>That comes from <a href=\"https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity\">the analysis by Lupovis</a>, a security company that puts decoy dev servers online and watches who turns up. The code they caught reads <code>~/.claude/.credentials.json</code>, <code>~/.claude.json</code> and, on macOS, Claude Code’s Keychain item. It also takes <code>~/.codex/auth.json</code>, the tokens of Gemini CLI and Antigravity, your <code>.env</code> files and your SSH keys.</p> <p>The bug itself is ol…</p>"
+    },
+    {
+      "link": "https://tim-schipper.nl/en/blog/claude-code-memory",
+      "title": "Claude Code memory: where it lives, what it loads, and what it ignores",
+      "description": "Claude Code 2.1.348 shipped one line that says more than most release notes put together. According to the changelog , MEMORY.md is “no longer presented to Claude as instructions it must follow exactly; put strict rules in CLAUDE.md ” . Three releases earlier, 2.1.345 went the other way: Claude could again act on “a go-ahead that you asked it to remember, such as “always push after you commit”, without asking each time” . First a remembered permission was allowed to count again, then the whole n",
+      "date": "2026-12-17",
+      "topics": [
+        "claude",
+        "claude-code"
+      ],
+      "description_html": "<p>Claude Code 2.1.348 shipped one line that says more than most release notes put together. According to <a href=\"https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md\">the changelog</a>, <code>MEMORY.md</code> is <em>“no longer presented to Claude as instructions it must follow exactly; put strict rules in <code>CLAUDE.md</code>”</em>.</p> <p>Three releases earlier, 2.1.345 went the other way: Claude could again act on <em>“a go-ahead that you asked it to remember, such as “always push after you commit”, without asking each time”</em>. First a remembered permission was allowed to count again, then the whole noteb…</p>"
+    },
+    {
+      "link": "https://tim-schipper.nl/en/blog/caveman-claude-code-tokens-remeasured",
+      "title": "Caveman in Claude Code, re-measured: right verdict, wrong arithmetic",
+      "description": "In May I told you to run Caveman and context-mode together . Six days later I walked the Caveman half back , with a table that added up to eleven thousand tokens of entry fee. In September the retraction grew a footnote of its own, because Claude Code had started loading MCP tools only when they are needed. A retraction with a footnote is a post asking for a resit. So I installed the latest version of both plugins and measured instead of adding up. The verdict from May holds. The arithmetic unde",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>In May I told you to <a href=\"https://tim-schipper.nl/en/blog/caveman-vs-context-mode\">run Caveman and context-mode together</a>. Six days later I <a href=\"https://tim-schipper.nl/en/blog/the-token-saver-tax\">walked the Caveman half back</a>, with a table that added up to eleven thousand tokens of entry fee. In September the retraction grew a footnote of its own, because Claude Code had started loading MCP tools only when they are needed.</p> <p>A retraction with a footnote is a post asking for a resit. So I installed the latest version of both plugins and measured instead of adding up.</p> <p>The verdict from May holds. The arithmetic under…</p>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://eighty-twenty.org/index.atom",
+  "posts": [
+    {
+      "link": "https://eighty-twenty.org/2026/09/04/smolts",
+      "title": "smolts: a pedagogical IDE for a teaching language",
+      "description": "Screenshot of smolts showing object1.smol . Click to embiggen. https://smol.leastfixedpoint.com/ Two years ago, I built an IDE for a teaching language based on Shriram Krishnamurthi et al. ’s work on teaching SMoL, the “Standard Model of Languages”, as part of PLAI . The project was directly inspired by the marvellous work of Kuang-Chen Lu and Shriram in developing Stacker . try it out at https://smol.leastfixedpoint.com/ read the source code in git look at a full-resolution version of the scree",
+      "date": "2026-09-04",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": " <p><a href=\"https://eighty-twenty.org/images/smolts-screenshot-20260904.png\"><img src=\"https://eighty-twenty.org/images/smolts-screenshot-20260904.png\" alt=\"Screenshot of smolts showing object1.smol\"></a><br> Screenshot of smolts showing <code>object1.smol</code>. Click to embiggen.</p> <p><strong><a href=\"https://smol.leastfixedpoint.com/\"><code>https://smol.leastfixedpoint.com/</code></a></strong></p> <p>Two years ago, I built an IDE for a teaching language based on <a href=\"https://cs.brown.edu/people/sk/\">Shriram Krishnamurthi</a> <em>et al.</em>’s work on teaching SMoL, the “Standard Model of Languages”, as part of <a href=\"https://www.plai.org/\">PLAI</a>. The project was directly inspired by the marvellous work of <a href=\"https://lukuangchen.github.io/\">Kuang-Chen Lu</a> and Shriram in developing <a href=\"https://github.com/LuKuangChen/stacker-2023\">Stacker</a>.</p> <ul> <li>try it out at <a href=\"https://smol.leastfixedpoint.com/\"><code>https://smol.leastfixedpoint.com/</code></a></li> <li>read <a href=\"https://git.leastfixedpoint.com/dacs/smolts\">the source code in git</a></li> <li>look at a <a href=\"https://eighty-twenty.org/images/smolts-screenshot-20260904.png\">full-resolution version of the screensho…</a></li></ul>"
+    },
+    {
+      "link": "https://eighty-twenty.org/2026/08/03/redex-iswim-actors-efficient",
+      "title": "Modelling Actors with Redex: Part III",
+      "description": "This is the third part of a series of three articles on modelling actor-like systems 1 2 using PLT Redex . (The first sketch of this part of the series was written in August 2016, a day after the other two. Ten years later, I’m finally getting around to finishing it off!) Part I: The Functional Fragment: ISWIM in Redex Part II: The Communicating Fragment: Actors in Redex Part III: Efficiency vs. Nondeterminism Like the previous posts, this post is written as a literate Racket source file , and i",
+      "date": "2026-08-03",
+      "topics": [],
+      "description_html": "<p>This is the third part of a series of three articles on modelling <em>actor-like systems</em><a href=\"https://eighty-twenty.org/2026/08/03/redex-iswim-actors-efficient#fn:Hewitt73\">1</a> <a href=\"https://eighty-twenty.org/2026/08/03/redex-iswim-actors-efficient#fn:DeKoster16\">2</a> using <a href=\"https://redex.racket-lang.org/\">PLT Redex</a>.</p> <p>(The first sketch of this part of the series was written in August 2016, a day after the other two. Ten years later, I’m finally getting around to finishing it off!)</p> <ul> <li><a href=\"https://eighty-twenty.org/2016/08/18/redex-iswim\">Part I: The Functional Fragment: ISWIM in Redex</a></li> <li><a href=\"https://eighty-twenty.org/2016/08/18/redex-iswim-with-actors\">Part II: The Communicating Fragment: Actors in Redex</a></li> <li><a href=\"https://eighty-twenty.org/2026/08/03/redex-iswim-actors-efficient\">Part III: Efficiency vs. Nondeterminism</a></li> </ul> <p><a href=\"http://creativecommons.org/licenses/by/4.0/\"><img alt=\"Creative Commons License\" src=\"https://i.creativecommons.org/l/by/4.0/88x31.png\"></a> Like the previous posts, this post is written as a <a href=\"https://eighty-twenty.org/files/redex/redex-iswim-actors-efficient.rkt\">literate Racket source file</a>, and is l…</p>"
+    },
+    {
+      "link": "https://eighty-twenty.org/2025/09/04/ian-piumarta-smalltalk-terminal-emulator",
+      "title": "Loading Ian Piumarta's Smalltalk terminal emulator code",
+      "description": "Back in 2002/2003, Ian Piumarta wrote an “essentially complete” VT102 terminal emulator for Squeak Smalltalk . 1 Here are his unmodified original changesets, encoded using the MacRoman character set; these do not load directly into current Squeak images as-is: PseudoTTY-3.2-4.st (MacRoman, not loadable) telnet.301.cs (MacRoman, not loadable) The problem is not just that they’re encoded using MacRoman—Squeak still has support for that—but that there are punning uses of strings to represent byte w",
+      "date": "2025-09-04",
+      "topics": [
+        "unicode",
+        "terminals"
+      ],
+      "description_html": "<p>Back in 2002/2003, <a href=\"https://web.archive.org/web/20070703200933/http://www-sor.inria.fr/%7Epiumarta/squeak/goodies.html\">Ian Piumarta wrote an “essentially complete” VT102 terminal emulator for Squeak Smalltalk</a>.<a href=\"https://eighty-twenty.org/2025/09/04/ian-piumarta-smalltalk-terminal-emulator#fn:vs-telnetmachine\">1</a></p> <p>Here are his unmodified original changesets, encoded using the MacRoman character set; these do not load directly into current Squeak images as-is:</p> <ul> <li><a href=\"https://eighty-twenty.org/files/piumarta-terminal-emulator/original/PseudoTTY-3.2-4.st\">PseudoTTY-3.2-4.st (MacRoman, not loadable)</a></li> <li><a href=\"https://eighty-twenty.org/files/piumarta-terminal-emulator/original/telnet.301.cs\">telnet.301.cs (MacRoman, not loadable)</a></li> </ul> <p>The problem is not just that they’re encoded using MacRoman—Squeak still has support for that—but that there are punning uses of strings to represent <em>byte</em>wise…</p>"
+    }
+  ]
+}

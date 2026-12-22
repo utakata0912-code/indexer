@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.pradeepbhattarai.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.pradeepbhattarai.me/abusing-resource-based-constrained-delegation-rbcd-in-active-directory",
+      "title": "Abusing Resource-Based Constrained Delegation (RBCD) in Active Directory",
+      "description": "Active Directory delegation is one of those features that makes complete sense on paper and causes constant headaches in practice. It solves a real problem. It's also misconfigured in almost every environment I've looked at. Resource-Based Constrained Delegation (RBCD) sits at a weird spot in that landscape: it was introduced to make delegation safer than the older model, and it did, technically. But the tradeoff is that it pushed the configuration responsibility down to whoever has write access",
+      "date": "2026-07-03",
+      "topics": [
+        "delegation",
+        "privileges",
+        "security"
+      ],
+      "description_html": "<p>Active Directory delegation is one of those features that makes complete sense on paper and causes constant headaches in practice. It solves a real problem. It's also misconfigured in almost every environment I've looked at. Resource-Based Constrained Delegation (RBCD) sits at a weird spot in that landscape: it was introduced to make delegation <em>safer</em> than the older model, and it did, technically. But the tradeoff is that it pushed the configuration responsibility down to whoever has write access…</p>"
+    },
+    {
+      "link": "https://blog.pradeepbhattarai.me/walking-through-intigriti-s-may-2026-xss-challenge",
+      "title": "Walking through Intigriti's May 2026 XSS challenge",
+      "description": "I spent an afternoon on this challenge. The vulnerability was clear, the chain is satisfying, and I went down at least two wrong roads before the right one. Here is the whole story, including the wrong roads, because the dead ends are where the learning lives. The challenge https://challenge-0526.intigriti.io/challenge . A retro arcade-themed SPA called Pixel Pioneers, and the goal was to pop alert() . The page is small. A login form, a register form, a profile editor, and a \"community feed\" of",
+      "date": "2026-06-29",
+      "topics": [
+        "challenges"
+      ],
+      "description_html": "<p>I spent an afternoon on this challenge. The vulnerability was clear, the chain is satisfying, and I went down at least two wrong roads before the right one. Here is the whole story, including the wrong roads, because the dead ends are where the learning lives.</p> <h2>The challenge</h2> <p><code>https://challenge-0526.intigriti.io/challenge</code>. A retro arcade-themed SPA called Pixel Pioneers, and the goal was to pop <code>alert()</code>.</p> <p>The page is small. A login form, a register form, a profile editor, and a \"community feed\" of te…</p>"
+    },
+    {
+      "link": "https://blog.pradeepbhattarai.me/intigriti-march-2026-xss-challenge-full-writeup",
+      "title": "Intigriti March 2026 XSS Challenge: Full Writeup",
+      "description": "Initial Reconnaissance The challenge presents itself as the \"Intigriti Secure Search Portal\", an interface with a search box and a \"Report it to Admin\" link. That report link is the classic signal: there's an admin bot that visits URLs we submit, meaning we need to craft a URL that steals the admin's cookies. Viewing the source reveals three JavaScript files loaded by the page: /js/purify.min.js : DOMPurify /js/components.js : A custom ComponentManager class and an Auth module /js/main.js : The",
+      "date": "2026-04-13",
+      "topics": [
+        "website-security",
+        "javascript"
+      ],
+      "description_html": "<h2>Initial Reconnaissance</h2> <p>The challenge presents itself as the <strong>\"Intigriti Secure Search Portal\",</strong> an interface with a search box and a \"Report it to Admin\" link. That report link is the classic signal: there's an admin bot that visits URLs we submit, meaning we need to craft a URL that steals the admin's cookies.</p> <p>Viewing the source reveals three JavaScript files loaded by the page:</p> <ul> <li><p><code>/js/purify.min.js</code> : DOMPurify</p> </li> <li><p><code>/js/components.js</code>: A custom <code>ComponentManager</code> class and an <code>Auth</code> module</p> </li> <li><p><code>/js/main.js</code>: The ap…</p></li></ul>"
+    }
+  ]
+}

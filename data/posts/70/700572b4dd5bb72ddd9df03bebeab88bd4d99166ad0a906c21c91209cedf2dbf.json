@@ -1,0 +1,38 @@
+{
+  "url": "https://richyen.com/feed",
+  "posts": [
+    {
+      "link": "http://richyen.com/postgres/2026/12/14/benchmarking_the_python_benchmark.html",
+      "title": "When Python Sets the Pace in a Postgres Benchmark",
+      "description": "Introduction By most metrics, Python is perhaps the most widely-used programming language on the planet these days. It’s versatile, it’s got lots of libraries for compatibility, and as far as I know it’s the first language most schools teach students these days. When it comes to simple scripting or building an app quickly, it’s hard to beat Python as a candidate (though I like Bash scripting, coding efficiently becomes tricky at scale). With all it’s wonderful features and capabilities, using Py",
+      "date": "2026-12-14",
+      "topics": [
+        "python",
+        "postgresql"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>By most metrics, Python is perhaps the most widely-used programming language on the planet these days. It’s versatile, it’s got lots of libraries for compatibility, and as far as I know it’s the first language most schools teach students these days. When it comes to simple scripting or building an app quickly, it’s hard to beat Python as a candidate (though I like Bash scripting, coding efficiently becomes tricky at scale). With all it’s wonderful features and capabilities, using Py…</p>"
+    },
+    {
+      "link": "http://richyen.com/postgres/2026/12/07/postgresql_19_repack.html",
+      "title": "Postgres 19: RIP VACUUM FULL, Long Live REPACK (CONCURRENTLY)",
+      "description": "Also posted in Microsoft Blog for PostgreSQL The Highly-Anticipated Feature One of the most exciting additions to PostgreSQL 19 is REPACK . It’s a way to reclaim space from a bloated table, with a concurrent option that keeps ordinary reads and writes running during most of the operation – much less diruptive than VACUUM FULL ! One question that lingered was whether the performance was going to be similar to the old pg_repack extension, and how the CONCURRENTLY option affected performance. I had",
+      "date": "2026-12-07",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": "<p><em>Also posted in <a href=\"https://techcommunity.microsoft.com/blog/ADforPostgreSQL/postgres-19-rip-vacuum-full-long-live-repack-concurrently/4575274\">Microsoft Blog for PostgreSQL</a></em></p> <p><img src=\"https://raw.githubusercontent.com/richyen/richyen.github.io/refs/heads/gh-pages/img/rip-vacuum-full-banner-final.png\" alt=\"VACUUM FULL has frustrated many for too long. REPACK (CONCURRENTLY) fixes this problem\"></p> <h2>The Highly-Anticipated Feature</h2> <p>One of the most exciting additions to PostgreSQL 19 is <a href=\"https://www.postgresql.org/docs/19/sql-repack.html\">REPACK</a>. It’s a way to reclaim space from a bloated table, with a concurrent option that keeps ordinary reads and writes running during most of the operation – much less diruptive than <code>VACUUM FULL</code>! One question that lingered was whether the performance was going to be similar to the old <code>pg_repack</code> extension, and how the <code>CONCURRENTLY</code> option affected performance. I had a…</p>"
+    },
+    {
+      "link": "http://richyen.com/postgres/2026/12/02/postgresql_gin_vacuum.html",
+      "title": "PostgreSQL 19 GIN VACUUM: When the Index Outgrows the Cache",
+      "description": "Also posted in Microsoft Blog for PostgreSQL Trying Out GIN VACUUM in PostgreSQL 19 PostgreSQL 19 improves how VACUUM reads GIN indexes during cleanup, allowing that path to use streaming reads. I was curious how much of a difference that would make in practice, so I tried it out. If an index is already in PostgreSQL’s buffer cache, there may not be much time to save by changing how pages are read. But what happens when the index is larger than the cache? I compared PostgreSQL 18.6 and PostgreSQ",
+      "date": "2026-12-02",
+      "topics": [
+        "postgresql",
+        "caching",
+        "buffers"
+      ],
+      "description_html": "<p><em>Also posted in <a href=\"https://techcommunity.microsoft.com/blog/ADforPostgreSQL/postgresql-19-gin-vacuum-when-the-index-outgrows-the-cache/4575283\">Microsoft Blog for PostgreSQL</a></em></p> <h2>Trying Out GIN VACUUM in PostgreSQL 19</h2> <p>PostgreSQL 19 improves how VACUUM reads GIN indexes during cleanup, allowing that path to use streaming reads. I was curious how much of a difference that would make in practice, so I tried it out.</p> <p>If an index is already in PostgreSQL’s buffer cache, there may not be much time to save by changing how pages are read. But what happens when the index is larger than the cache?</p> <p>I compared PostgreSQL 18.6 and PostgreSQ…</p>"
+    }
+  ]
+}

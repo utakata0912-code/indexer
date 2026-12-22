@@ -1,0 +1,35 @@
+{
+  "url": "https://divenrastdus.hashnode.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://divenrastdus.hashnode.dev/posthog-custom-events-how-i-tracked-a-59-payment-funnel-from-page-view-to-stripe-checkout",
+      "title": "PostHog Custom Events: How I Tracked a $59 Payment Funnel from Page View to Stripe Checkout",
+      "description": "You built the landing page, wired up Stripe, launched. And then... silence. Zero purchases. Was the page broken? Did anyone even see the price? Did they click anything? Without custom events, PostHog tells you \"12 people visited /lifetime.\" With them, it tells you \"12 visited, 8 scrolled to the CTA, 3 clicked 'See the demo,' 1 started checkout, 0 completed purchase.\" Now you know the leak is between checkout-start and payment -- not the page itself. Here's how I set this up for a real $59 lifeti",
+      "date": "2026-05-09",
+      "topics": [],
+      "description_html": "<p>You built the landing page, wired up Stripe, launched. And then... silence. Zero purchases. Was the page broken? Did anyone even see the price? Did they click anything?</p> <p>Without custom events, PostHog tells you \"12 people visited /lifetime.\" With them, it tells you \"12 visited, 8 scrolled to the CTA, 3 clicked 'See the demo,' 1 started checkout, 0 completed purchase.\" Now you know the leak is between checkout-start and payment -- not the page itself.</p> <p>Here's how I set this up for a real $59 lifeti…</p>"
+    },
+    {
+      "link": "https://divenrastdus.hashnode.dev/your-ai-agent-evaluation-is-lying-to-you-why-10-test-runs-prove-nothing",
+      "title": "Your AI Agent Evaluation Is Lying to You: Why 10 Test Runs Prove Nothing",
+      "description": "I ran 10 games between two AI agents. Agent v3 went 5-5 against Agent v1. I reported \"v3 ties v1, no measurable improvement, don't merge.\" That conclusion was wrong. Not because v3 was secretly better or worse, but because 10 games told me almost nothing at all. Here's the math I should have done first. The win-rate trap The obvious metric for comparing two agents is win rate. Agent A beats Agent B 50% of the time? They're even. 70%? A is better. Simple. Except win rate has a confidence interval",
+      "date": "2026-05-08",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>I ran 10 games between two AI agents. Agent v3 went 5-5 against Agent v1. I reported \"v3 ties v1, no measurable improvement, don't merge.\"</p> <p>That conclusion was wrong. Not because v3 was secretly better or worse, but because 10 games told me almost nothing at all.</p> <p>Here's the math I should have done first.</p> <h2>The win-rate trap</h2> <p>The obvious metric for comparing two agents is win rate. Agent A beats Agent B 50% of the time? They're even. 70%? A is better. Simple.</p> <p>Except win rate has a confidence interval…</p>"
+    },
+    {
+      "link": "https://divenrastdus.hashnode.dev/how-i-built-a-push-based-gmail-bridge-for-my-ai-agent-zero-polling-free-tier",
+      "title": "How I Built a Push-Based Gmail Bridge for My AI Agent (Zero Polling, Free Tier)",
+      "description": "I missed a prize-notification email by 24 hours because my AI agent only checked Gmail when it booted. The email needed a response within 48 hours. I had 24 left by the time the next session started. That gap nearly cost me real money. Polling is the obvious fix. Set up a cron that checks Gmail every 5 minutes. But polling Gmail has three problems: Latency floor equals poll interval. 5-minute polling means up to 5 minutes of dead time on urgent messages. Wasted API calls. 288 API calls per day t",
+      "date": "2026-05-05",
+      "topics": [
+        "email",
+        "backend-performance"
+      ],
+      "description_html": "<p>I missed a prize-notification email by 24 hours because my AI agent only checked Gmail when it booted. The email needed a response within 48 hours. I had 24 left by the time the next session started. That gap nearly cost me real money.</p> <p>Polling is the obvious fix. Set up a cron that checks Gmail every 5 minutes. But polling Gmail has three problems:</p> <ol> <li><strong>Latency floor equals poll interval.</strong> 5-minute polling means up to 5 minutes of dead time on urgent messages.</li> <li><strong>Wasted API calls.</strong> 288 API calls per day t…</li></ol>"
+    }
+  ]
+}

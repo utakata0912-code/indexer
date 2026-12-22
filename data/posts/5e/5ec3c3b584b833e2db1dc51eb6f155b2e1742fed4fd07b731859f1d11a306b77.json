@@ -1,0 +1,29 @@
+{
+  "url": "https://tomerfiliba.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://tomerfiliba.com/blog/stable-candystore",
+      "title": "A Stable CandyStore",
+      "description": "TL;DR Note: here is Part 1 and Part 2 CandyStore has reached v1.0 – the O(1) key-value store now has true crash consistency, a stable file format, and an overall simpler design. If you haven’t read the previous posts, CandyStore is a pure-Rust, embedded key-value store that relies on hash-based indexing to achieve O(1) lookups, inserts and removals with negligible memory overhead. It was built at Sweet Security where we needed to offload in-memory state to disk without paying the price of LSMs,",
+      "date": "2026-04-11",
+      "topics": [],
+      "description_html": "<h2>TL;DR</h2> <p>Note: here is <a href=\"https://tomerfiliba.com/blog/candystore\">Part 1</a> and <a href=\"https://tomerfiliba.com/blog/consistent-candystore\">Part 2</a></p> <p><a href=\"https://github.com/sweet-security/candystore\">CandyStore</a> has reached <strong>v1.0</strong> – the O(1) key-value store now has true crash consistency, a stable file format, and an overall simpler design. If you haven’t read the previous posts, CandyStore is a pure-Rust, embedded key-value store that relies on hash-based indexing to achieve O(1) lookups, inserts and removals with negligible memory overhead. It was built at <a href=\"https://sweet.security/\">Sweet Security</a> where we needed to offload in-memory state to disk without paying the price of LSMs,…</p>"
+    },
+    {
+      "link": "https://tomerfiliba.com/blog/consistent-candystore",
+      "title": "CandyStore: the Road to Consistency",
+      "description": "We (Sweet Security) published a post on Reddit to tell the Rust community about CandyStore , our fast key-value store, and I feel there were some recurring themes that I did not address on the first post. I tried answering specific comments, but it’s clear there’s been some misunderstanding around the purpose and the mechanics of Candy, and that’s the purpose of this post. But First First of all, an important update: CandyStore now supports non-blocking compaction . This is an important mileston",
+      "date": "2024-09-06",
+      "topics": [],
+      "description_html": "<p>We (Sweet Security) published a <a href=\"https://www.reddit.com/r/rust/comments/1f4ahc2/a_novel_o1_keyvalue_store_candystore/\">post on Reddit</a> to tell the Rust community about <a href=\"https://tomerfiliba.com/blog/candystore\">CandyStore</a>, our fast key-value store, and I feel there were some recurring themes that I did not address on the first post. I tried answering specific comments, but it’s clear there’s been some misunderstanding around the purpose and the mechanics of Candy, and that’s the purpose of this post.</p> <h2>But First</h2> <p>First of all, an important update: CandyStore now <strong>supports non-blocking compaction</strong>. This is an important milestone,…</p>"
+    },
+    {
+      "link": "https://tomerfiliba.com/blog/candystore",
+      "title": "A Sweet Key-Value Store",
+      "description": "TL;DR Note: here is Part 2 Sweet Security has just released CandyStore - a very fast Key-Value Store in Rust with negligible memory overhead and unique features like lists and queues. The library is meant to be used an embedded database , but in the future we may release a server and C bindings. It’s based on a novel algorithm, not one based on LSMs or B-Trees, and does not require any journal/WAL while still being atomic and crash-safe. Life, the Universe and Everything Well, it’s been ten year",
+      "date": "2024-08-22",
+      "topics": [],
+      "description_html": "<h2>TL;DR</h2> <p>Note: here is <a href=\"https://tomerfiliba.com/blog/consistent-candystore\">Part 2</a></p> <p><em>Sweet Security</em> has just released <a href=\"https://github.com/sweet-security/candystore\">CandyStore</a> - a <strong>very fast Key-Value Store</strong> in Rust with negligible memory overhead and unique features like lists and queues. The library is meant to be used an <em>embedded database</em>, but in the future we may release a server and C bindings. It’s based on a novel algorithm, not one based on LSMs or B-Trees, and does not require any journal/WAL while still being atomic and crash-safe.</p> <h2>Life, the Universe and Everything</h2> <p>Well, it’s been ten years…</p>"
+    }
+  ]
+}

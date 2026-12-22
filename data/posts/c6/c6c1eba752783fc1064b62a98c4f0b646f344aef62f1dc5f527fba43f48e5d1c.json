@@ -1,0 +1,35 @@
+{
+  "url": "https://hamzaelshafie.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://hamzaelshafie.bearblog.dev/worklog-optimising-gemm-on-nvidia-h100-for-cublas-like-performance-wip/",
+      "title": "Worklog: Optimising GEMM on NVIDIA H100 for cuBLAS-like Performance",
+      "description": "Introduction Matrix multiplication sits at the core of modern deep learning. Whether it is transformers, CNNs, or even simple MLPs, everything eventually reduces to GEMM. GPUs are built to run this operation at scale, and libraries like cuBLAS set the performance bar with kernels tuned down to the last instruction. In this blog I am rebuilding that path from the ground up on the NVIDIA H100. I start with the most basic kernels and gradually layer on optimisations: tiling into shared memory, regi",
+      "date": "2026-11-29",
+      "topics": [
+        "nvidia",
+        "gpu"
+      ]
+    },
+    {
+      "link": "https://hamzaelshafie.bearblog.dev/dissecting-thunderkittens-anatomy-of-a-compact-dsl-for-high-performance-ai-kernels/",
+      "title": "Dissecting ThunderKittens: Anatomy of a Compact DSL for High-Performance AI Kernels",
+      "description": "Introduction Modern ML workloads depend heavily on custom GPU kernels. Even when a model is expressed as clean tensor operations, the performance almost always comes from specialised implementations underneath. Good examples of this are the many different attention mechanisms, GEMMs across different precisions, and MoE-style grouped GEMMs, which have become a fairly common architectural choice in state-of-the-art models nowadays. This matters a lot if we look at it from the perspective of scalin",
+      "date": "2026-05-25",
+      "topics": [
+        "ai",
+        "machine-learning"
+      ]
+    },
+    {
+      "link": "https://hamzaelshafie.bearblog.dev/awq-activation-aware-weight-quantisation/",
+      "title": "AWQ: Activation-Aware Weight Quantisation",
+      "description": "Large Language Models (LLMs) have been a critical point in the advancement of the field of AI, arguably the greatest technological innovation in the last decade (In NLP). These models, however, come with a sheer amount of model size, weights casually in the billions. As such, it’s become the default to run inference in the cloud, where serving providers have datacentres and GPU clusters that can handle such massive models. While cloud-based deployment has traditionally supported the heavy comput",
+      "date": "2026-04-15",
+      "topics": [
+        "llms",
+        "open-source-ai"
+      ]
+    }
+  ]
+}

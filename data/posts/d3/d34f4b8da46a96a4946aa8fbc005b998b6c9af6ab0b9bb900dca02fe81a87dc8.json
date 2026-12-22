@@ -1,0 +1,35 @@
+{
+  "url": "https://jakearchibald.com/posts.rss",
+  "posts": [
+    {
+      "link": "https://jakearchibald.com/2026/jpeg-xl-vs-avif/",
+      "title": "JPEG XL vs AVIF for web use-cases",
+      "description": "JPEG XL has now landed in all major browsers, so I figured I'd take a closer look at what it's good/bad at compared to other formats. Conclusions I'll go into full detail, with examples and benchmarks, but for those of you who don't have the time, here are the headlines: For lossy photos on the web, AVIF almost always produces smaller files than JPEG XL. At default effort settings, the best JPEG XL version is typically 15–25% larger than the equivalent AVIF. At maximum effort settings, the gap n",
+      "date": "2026-10-15",
+      "topics": [
+        "image-formats"
+      ],
+      "description_html": "<p>JPEG XL has now landed in all major browsers, so I figured I'd take a closer look at what it's good/bad at compared to other formats.</p> <h2><a href=\"https://jakearchibald.com/2026/jpeg-xl-vs-avif/#conclusions\">Conclusions</a></h2> <p>I'll go into full detail, with examples and benchmarks, but for those of you who don't have the time, here are the headlines:</p> <p><strong>For lossy photos on the web, AVIF almost always produces smaller files than JPEG XL.</strong> At default effort settings, the best JPEG XL version is typically 15–25% larger than the equivalent AVIF. At maximum effort settings, the gap n…</p>"
+    },
+    {
+      "link": "https://jakearchibald.com/2026/css-custom-property-compute-time/",
+      "title": "Controlling when CSS custom property values are computed",
+      "description": "When and how CSS custom property values are calculated might not be what you expect, and it has a big impact on your styles. The default Take this HTML: < div ></ div > < div class = \"second-item\" > < p > … </ p > </ div > And this CSS: .second-item { --index : sibling-index(); & > :first-child { scale: var ( --index ); } } If you're unfamiliar with sibling-index() , here's a quick video intro I posted recently: Instagram TikTok YouTube The question is, how much is the paragraph going to scale?",
+      "date": "2026-08-26",
+      "topics": [
+        "css"
+      ],
+      "description_html": "<p>When and how CSS custom property values are calculated might not be what you expect, and it has a big impact on your styles.</p> <h2><a href=\"https://jakearchibald.com/2026/css-custom-property-compute-time/#the-default\">The default</a></h2> <p>Take this HTML:</p> <pre><code>&lt;div&gt;&lt;/div&gt;&lt;div class=\"second-item\"&gt;    &lt;p&gt;…&lt;/p&gt;&lt;/div&gt;</code></pre><p>And this CSS:</p> <pre><code>.second-item {    --index: sibling-index();    &amp; &gt; :first-child {        scale: var(--index);    }}</code></pre><p>If you're unfamiliar with <code>sibling-index()</code>, here's a quick video intro I posted recently:</p> <ul> <li> <a href=\"https://www.instagram.com/reel/Dcds4AjD4qo/\"> <img src=\"https://jakearchibald.com/c/instagram-DvVIhRIn.svg\" alt=\"\">Instagram </a> </li> <li> <a href=\"https://www.tiktok.com/@firefoxwebdevs/video/7677956182056733984\"> <img src=\"https://jakearchibald.com/c/tiktok-g3Cv2CY2.svg\" alt=\"\">TikTok </a> </li> <li> <a href=\"https://youtube.com/shorts/SSD_rbPhn_s?feature=share\"> <img src=\"https://jakearchibald.com/c/youtube-Cy40t_XB.svg\" alt=\"\">YouTube </a> </li> </ul><p>The question is, how much is the paragraph going to scale?</p> <p><code>sibling-index()</code> is 1-index…</p>"
+    },
+    {
+      "link": "https://jakearchibald.com/2026/my-tooltip-a11y-mistake/",
+      "title": "Fixing my tooltip accessibility mistake",
+      "description": "I made an accessibility error, and I want you to learn from my mistakes. I've been making short videos recently about web platform features as they land in Firefox, and also about other web standards & development stuff. If you'd prefer to watch a 3-minute video version of this article, pick your platform, and give the account a follow if this kind of thing interests you: Instagram TikTok YouTube Mastodon LinkedIn The account is also on Bluesky , but video uploading has been broken there for a w",
+      "date": "2026-07-28",
+      "topics": [
+        "accessibility"
+      ],
+      "description_html": "<p>I made an accessibility error, and I want you to learn from my mistakes.</p> <p>I've been making short videos recently about web platform features as they land in Firefox, and also about other web standards &amp; development stuff. If you'd prefer to watch a 3-minute video version of this article, pick your platform, and give the account a follow if this kind of thing interests you:</p> <ul> <li> <a href=\"https://www.instagram.com/reel/DbTA45PjDWT/\"> <img src=\"https://jakearchibald.com/c/instagram-DvVIhRIn.svg\" alt=\"\">Instagram </a> </li> <li> <a href=\"https://www.tiktok.com/@firefoxwebdevs/video/7667190734281248032\"> <img src=\"https://jakearchibald.com/c/tiktok-g3Cv2CY2.svg\" alt=\"\">TikTok </a> </li> <li> <a href=\"https://www.youtube.com/shorts/hPrZiRSRCE4\"> <img src=\"https://jakearchibald.com/c/youtube-Cy40t_XB.svg\" alt=\"\">YouTube </a> </li> <li> <a href=\"https://mastodon.social/@firefoxwebdevs/116992048337520434\"> Mastodon </a> </li> <li> <a href=\"https://www.linkedin.com/posts/firefox-web-developers_i-made-an-accessibility-error-in-one-of-my-activity-7487491350968434690-fc6k\"> LinkedIn </a> </li> </ul><p>The account is <a href=\"https://bsky.app/profile/webdevs.firefox.com\">also on Bluesky</a>, but video uploading has been broken there for a wh…</p>"
+    }
+  ]
+}

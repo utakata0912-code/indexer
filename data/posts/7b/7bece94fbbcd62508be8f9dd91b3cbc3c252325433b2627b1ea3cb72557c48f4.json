@@ -1,0 +1,34 @@
+{
+  "url": "https://alexsyniakov.com/feed/",
+  "posts": [
+    {
+      "link": "https://alexsyniakov.com/2026/07/11/programs-not-objects-how-i-stopped-designing-architecture-and-started-writing-a-3d-editor/",
+      "title": "How I Stopped Designing Architecture and Started Writing a 3D Editor. Part 1",
+      "description": "Today’s post is a bit different from my usual deep dives into mesh geometry. It’s a story about architecture – and about going back to the beginning. Think back to how you learned to program. Almost certainly, you started with procedural code: a program was a sequence of steps, maybe split into functions. Input, transformation, output. Simple. Then someone opened the door to a whole new world: object-oriented programming. Everything is an object! Objects have state and behavior! Model the real w",
+      "date": "2026-07-10",
+      "topics": [],
+      "description_html": " <p>Today’s post is a bit different from my usual deep dives into mesh geometry. It’s a story about architecture – and about going back to the beginning.</p> <p>Think back to how you learned to program. Almost certainly, you started with procedural code: a program was a sequence of steps, maybe split into functions. Input, transformation, output. Simple.</p> <p>Then someone opened the door to a whole new world: object-oriented programming. Everything is an object! Objects have state and behavior! Model the real w…</p>"
+    },
+    {
+      "link": "https://alexsyniakov.com/2026/07/07/half-edge-data-structure-part-2/",
+      "title": "Half-Edge Data Structure. Part 2",
+      "description": "In the previous post we covered the basics of the half-edge data structure and how to traverse its elements using OpenMesh. This time, we’ll look under the hood of add_face – the function that builds the entire structure on the fly. When you call: mesh . add_face ( vh0 , vh1 , vh2 ) ; OpenMesh performs a sequence of operations to wire up the entire topological graph. Let’s trace through what happens step by step. Imagine two triangles forming a quad, and a third triangle attached to its right si",
+      "date": "2026-07-07",
+      "topics": [
+        "graphs",
+        "geometry"
+      ],
+      "description_html": " <p>In the <a href=\"https://alexsyniakov.com/2024/04/09/half-edge-data-structure-part-1/\">previous post</a> we covered the basics of the half-edge data structure and how to traverse its elements using OpenMesh. This time, we’ll look under the hood of <code>add_face</code> – the function that builds the entire structure on the fly. When you call:</p> <pre><code>mesh.add_face(vh0, vh1, vh2);</code></pre> <p><em>OpenMesh </em>performs a sequence of operations to wire up the entire topological graph. Let’s trace through what happens step by step.</p> <p>Imagine two triangles forming a quad, and a third triangle attached to its right side. Let’…</p>"
+    },
+    {
+      "link": "https://alexsyniakov.com/2025/11/25/converting-my-codebase-to-c20-modules-part-1/",
+      "title": "Converting My Codebase to C++20 Modules. Part 1",
+      "description": "Today’s post is about C++20 modules and my own journey of converting an existing codebase into modules. After years of waiting, I can finally say the attempt was successful. Back in 2022, trying to use modules in Visual Studio always ended in ICEs. But after three years, the MSVC team has fixed most of the serious issues. During my latest conversion effort, I hit only one ICE , and it was a harmless one (although, please fix it). So, what are modules? I won’t explain the basics here – there are",
+      "date": "2025-11-25",
+      "topics": [
+        "c++"
+      ],
+      "description_html": " <p>Today’s post is about C++20 modules and my own journey of converting an existing codebase into modules.</p> <p>After years of waiting, I can finally say the attempt was successful. Back in 2022, trying to use modules in Visual Studio <em>always </em>ended in ICEs. But after three years, the MSVC team has fixed most of the serious issues. During my latest conversion effort, I hit only one <a href=\"https://developercommunity.visualstudio.com/t/ICE-occurs-when-taking-typeid-of-a-symbo/10949416\">ICE</a>, and it was a harmless one (although, please fix it).</p> <p>So, what are modules? I won’t explain the basics here – there are a…</p>"
+    }
+  ]
+}

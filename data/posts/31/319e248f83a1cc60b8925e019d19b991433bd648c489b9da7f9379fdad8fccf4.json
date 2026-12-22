@@ -1,0 +1,33 @@
+{
+  "url": "https://www.ashu.co/rss/",
+  "posts": [
+    {
+      "link": "https://www.ashu.co/tips-for-developers-to-use-agents-to-improve-security/",
+      "title": "Tips for developers to use agents to improve security",
+      "description": "I don't know about you, but I spent the last week tightening up my security. Given the acceleration of exploits and reconnaissance in October, we should spend a bit more on safety. First things first, CVE-2026-98432 is a critical vulnerability in the Linux kernel. It's unpatched in Ubuntu and RHEL, but patched in Debian, SUSE, Oracle Linux, Amazon Linux. If you can't patch yet, look up how to disable MPTCP. AI has certainly accelerated things. So, you know all that productivity AI has yielded? W",
+      "date": "2026-11-03",
+      "topics": [
+        "cve"
+      ]
+    },
+    {
+      "link": "https://www.ashu.co/scaling-agents-locally-with-incus-ansible-tailscale/",
+      "title": "Scaling agents locally with Incus, Ansible, Tailscale",
+      "description": "I regularly worry about agents performing risky tool calls on my machine. In particular, one of the concerns I've been thinking about is filesystem access: Secrets on disk getting leaked Destructive deletions and unexpected updates Surprise package installations and system configuration changes I have other concerns too (network, database, identity), but for this article I'll describe how I view the problem of filesystem isolation, and the experiment I'm running to solve it. I describe my ongoin",
+      "date": "2026-09-23",
+      "topics": [
+        "ai-agents",
+        "filesystems"
+      ]
+    },
+    {
+      "link": "https://www.ashu.co/automate-chats-into-agent-skills-and-scripts/",
+      "title": "Save tokens by turning chats into Skills and scripts",
+      "description": "Here's a tip to make your agents faster, burn fewer tokens, and behave more consistently: If you find your agent repeating certain tasks, ask it to reflect on the conversation and turn it into an Agent Skill And if you want to go further, turn repeated Agent Skills into scripts (Bash, Python, etc.) I find this technique helpful because we're constantly trying to find ways to reduce our token costs or do more with our subscription rate limits. But it's important not just for costs; I find this is",
+      "date": "2026-09-18",
+      "topics": [
+        "ai-agents"
+      ]
+    }
+  ]
+}

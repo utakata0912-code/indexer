@@ -1,0 +1,36 @@
+{
+  "url": "https://unsungmoments.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://unsungmoments.bearblog.dev/when-will-a-movie-trailer-feature-a-justin-bieber-song/",
+      "title": "When Will a Movie Trailer Feature a Justin Bieber Song?",
+      "description": "I’ve noticed that movie trailers have started featuring '70s and '80s rock music over the past decade. Here are some examples: Suicide Squad — Official Trailer 1 (2016) — “Bohemian Rhapsody,” Queen, 1975 Justice League — Official Heroes Trailer (2017) — “Heroes,” David Bowie, 1977 Thor: Ragnarok (2017) — “Immigrant Song,” Led Zeppelin, 1970 Ready Player One (2017) — “Jump,” Van Halen, 1984 Dune (2020) — “Eclipse,” Pink Floyd, 1973 The latest one that really surprised me is The Hunger Games: Sunr",
+      "date": "2026-09-17",
+      "topics": [
+        "movie-releases",
+        "albums"
+      ],
+      "description_html": "<p>I’ve noticed that movie trailers have started featuring '70s and '80s rock music over the past decade. Here are some examples:</p> <ul> <li><a href=\"https://www.youtube.com/watch?v=CmRih_VtVAs\">Suicide Squad — Official Trailer 1 (2016)</a> — <a href=\"https://en.wikipedia.org/wiki/Bohemian_Rhapsody\">“Bohemian Rhapsody,” Queen, 1975</a></li> <li><a href=\"https://www.youtube.com/watch?v=r9-DM9uBtVI\">Justice League — Official Heroes Trailer (2017)</a> — <a href=\"https://en.wikipedia.org/wiki/%22Heroes%22_%5C(David_Bowie_song%5C)\">“Heroes,” David Bowie, 1977</a></li> <li><a href=\"https://youtu.be/v7MGUNV8MxU?si=GQ4GQEZUePVWIFOv\">Thor: Ragnarok (2017) </a>— <a href=\"https://en.wikipedia.org/wiki/Immigrant_Song\">“Immigrant Song,” Led Zeppelin, 1970</a></li> <li><a href=\"https://www.youtube.com/watch?v=cSp1dM2Vj48\">Ready Player One (2017)</a> — <a href=\"https://en.wikipedia.org/wiki/Jump_%5C(Van_Halen_song%5C)\">“Jump,” Van Halen, 1984</a></li> <li><a href=\"https://www.youtube.com/watch?v=n9xhJrPXop4\">Dune (2020)</a> — <a href=\"https://en.wikipedia.org/wiki/Eclipse_%5C(Pink_Floyd_song%5C)\">“Eclipse,” Pink Floyd, 1973</a></li> </ul> <p>The latest one that really surprised me is <em><a href=\"https://youtu.be/fS35YSjopjE?si=Qlhis8Ry7ZeuKuIP\">The Hunger Games: Sunr…</a></em></p>"
+    },
+    {
+      "link": "https://unsungmoments.bearblog.dev/struct-tm-and-we-humans-just-cant-agree-on-a-standard/",
+      "title": "`struct tm` and we humans just can’t agree on a \"standard\"",
+      "description": "Here’s struct tm as defined by ANSI/ISO C . struct tm { int tm_sec; /* Seconds. [0-60] (1 leap second) */ int tm_min; /* Minutes. [0-59] */ int tm_hour; /* Hours. [0-23] */ int tm_mday; /* Day. [1-31] */ int tm_mon; /* Month. [0-11] */ int tm_year; /* Year - 1900. */ int tm_wday; /* Day of week. [0-6] */ int tm_yday; /* Days in year.[0-365] */ int tm_isdst; /* DST. [-1/0/1]*/ }; All the fields are 0-based except tm_mday . Why? As it turns out, the fields are expected to be used as both literal v",
+      "date": "2026-09-17",
+      "topics": [
+        "structs"
+      ],
+      "description_html": "<p>Here’s <code>struct tm</code> as defined by <a href=\"https://en.wikipedia.org/wiki/ANSI_C\">ANSI/ISO C</a>.</p> <pre>struct tm\n{\n  int tm_sec;\t\t\t/* Seconds.\t[0-60] (1 leap second) */\n  int tm_min;\t\t\t/* Minutes.\t[0-59] */\n  int tm_hour;\t\t\t/* Hours.\t[0-23] */\n  int tm_mday;\t\t\t/* Day.\t\t[1-31] */\n  int tm_mon;\t\t\t/* Month.\t[0-11] */\n  int tm_year;\t\t\t/* Year\t- 1900.  */\n  int tm_wday;\t\t\t/* Day of week.\t[0-6] */\n  int tm_yday;\t\t\t/* Days in year.[0-365]\t*/\n  int tm_isdst;\t\t\t/* DST.\t\t[-1/0/1]*/\n};\n</pre> <p>All the fields are 0-based except <code>tm_mday</code>. Why? As it turns out, the fields are expected to be used as both literal val…</p>"
+    },
+    {
+      "link": "https://unsungmoments.bearblog.dev/notes-on-a-better-aerospace-config/",
+      "title": "Notes on a Better Aerospace Config",
+      "description": "I’m a long-time tiling window manager user on Linux and especially like the control scheme of COSMIC , which I find really intuitive. To get the same ergonomics on macOS, I turned to Aerospace . It took some tuning to get right, but Aerospace’s flexible scripting makes almost any behavior possible. Below are the tricks I picked up along the way. Factor Out Common Routines into f13 – f20 Bindings We can factor out common routines into service mode and call them via trigger-binding --mode service",
+      "date": "2026-09-17",
+      "topics": [
+        "gui"
+      ],
+      "description_html": "<p>I’m a long-time tiling window manager user on Linux and especially like the <a href=\"https://system76.com/support/articles/pop-cosmic-keyboard-shortcuts\">control scheme of COSMIC</a>, which I find really intuitive. To get the same ergonomics on macOS, I turned to <a href=\"https://github.com/nikitabobko/AeroSpace\">Aerospace</a>. It took some tuning to get right, but Aerospace’s flexible scripting makes almost any behavior possible. Below are the tricks I picked up along the way.</p> <h2>Factor Out Common Routines into <code>f13</code>–<code>f20</code> Bindings</h2><p>We can factor out common routines into service mode and call them via <code>trigger-binding --mode service</code>. The…</p>"
+    }
+  ]
+}

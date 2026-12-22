@@ -1,0 +1,37 @@
+{
+  "url": "https://mkennedy.codes/index.xml",
+  "posts": [
+    {
+      "link": "https://mkennedy.codes/posts/language-popularity-as-seen-through-gravity/",
+      "title": "Programming Language Popularity, Visualized as Gravity",
+      "description": "tl;dr; Programming language popularity works like gravity: the more mass a language has (developers, libraries, code), the harder it pulls in more, and AI coding tools are accelerating that pull. Agentic coding is changing the programming landscape rapidly. One of the biggest ways is that your choice of language, and your expertise in it, matters less . What does that mean for the future of programming languages? I have a lot of thoughts on this. Recent experience has given me a peek at both sid",
+      "date": "2026-12-21",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p><strong>tl;dr;</strong> Programming language popularity works like gravity: the more mass a language has (developers, libraries, code), the harder it pulls in more, and AI coding tools are accelerating that pull.</p> <p>Agentic coding is changing the programming landscape rapidly. One of the biggest ways is that <strong>your choice of language, and your expertise in it, matters less</strong>. What does that mean for the future of programming languages? I have a lot of thoughts on this. Recent experience has given me a peek at both side…</p>"
+    },
+    {
+      "link": "https://mkennedy.codes/posts/catch-the-import-name-the-culprit-keep-threads-free-introducing-gilguard/",
+      "title": "Catch the import. Name the culprit. Keep threads free: Introducing gilguard",
+      "description": "TL;DR: gilguard is a tiny, zero-dependency package for free-threaded Python (3.13t, 3.14t, 3.15t). Import it first. If any later import quietly turns the GIL back on, you get an error naming the extension module, the package that shipped it, and the line of your code that pulled it in. python -m gilguard audits an entire environment in one go. It’s on PyPI now, and it’s the second piece of a larger free-threaded Python effort I’ve been working on. The quiet failure mode of free-threaded Python F",
+      "date": "2026-11-06",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p><a href=\"https://mkennedy.codes/posts/catch-the-import-name-the-culprit-keep-threads-free-introducing-gilguard/gilguard-banner.webp\"><img src=\"https://mkennedy.codes/posts/catch-the-import-name-the-culprit-keep-threads-free-introducing-gilguard/gilguard-banner.webp\" alt=\"Catch the import. Name the culprit. Keep threads free: gilguard\"></a></p> <p><strong>TL;DR:</strong> <a href=\"https://mkennedy.codes/docs/gilguard/\">gilguard</a> is a tiny, zero-dependency package for free-threaded Python (3.13t, 3.14t, 3.15t). Import it first. If any later import quietly turns the GIL back on, you get an error naming the extension module, the package that shipped it, and the line of your code that pulled it in. <code>python -m gilguard</code> audits an entire environment in one go. It’s on PyPI now, and it’s the second piece of a larger free-threaded Python effort I’ve been working on.</p> <h2>The quiet failure mode of free-threaded Python</h2> <p>F…</p>"
+    },
+    {
+      "link": "https://mkennedy.codes/posts/your-github-language-bar-is-lying-and-how-to-fix-it/",
+      "title": "Your GitHub language bar is lying (how to fix it)",
+      "description": "tl;dr; GitHub’s language bar counts every byte in your repo, including generated docs and test suites. A few lines in .gitattributes tell it what to skip. For my project, that took it from “75% HTML” to roughly 62% Rust and 38% Python, which is what the project really is. You know that colorful bar on every GitHub repo’s page, the one that says what the project is written in ? I just learned you can tell it what to count. On one of my projects, it made a big difference. Why does GitHub think my",
+      "date": "2026-10-30",
+      "topics": [
+        "github",
+        "commit-stats",
+        "git"
+      ],
+      "description_html": "<p><strong>tl;dr;</strong> GitHub’s language bar counts every byte in your repo, including generated docs and test suites. A few lines in <code>.gitattributes</code> tell it what to skip. For my project, that took it from “75% HTML” to roughly 62% Rust and 38% Python, which is what the project really is.</p> <p>You know that colorful bar on every GitHub repo’s page, the one <strong>that says what the project is written in</strong>? I just learned you can tell it what to count. On one of my projects, it made a big difference.</p> <h2>Why does GitHub think my R…</h2>"
+    }
+  ]
+}

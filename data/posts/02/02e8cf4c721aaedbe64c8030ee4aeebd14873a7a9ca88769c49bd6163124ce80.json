@@ -1,0 +1,41 @@
+{
+  "url": "https://www.proactiveops.io/rss",
+  "posts": [
+    {
+      "link": "https://www.proactiveops.io/archive/cloudevents-on-amazon-eventbridge-custom-bus/",
+      "title": "CloudEvents on Amazon EventBridge Custom Bus",
+      "description": "In September Amazon released the new EventBridge v2 Custom Bus . As I use this new bus more, I've been wondering why we continue to use the original envelope format. One of the advantages of the new bus is the ability to use CloudEvents . What are CloudEvents? CloudEvents is three related things, a CNCF graduated project , a specification for an event structure and a community built around both. Today we're going to focus on the spec. The project itself describes it like so: CloudEvents is a spe",
+      "date": "2026-12-16",
+      "topics": [
+        "event-driven-architecture",
+        "aws",
+        "cloud"
+      ],
+      "description_html": "<p><img alt=\"The bus drives off right to left with the CloudEvents mark in every window; a few small envelopes are left behind in its wake.\" src=\"https://assets.buttondown.email/images/d16f1e65-b825-4d9c-9115-2b7d59ea2049.jpg\"></p> <p><a href=\"https://aws.amazon.com/about-aws/whats-new/2026/09/eventbridge-relaunches-custom-event-buses/?utm_source=proactiveops&amp;utm_medium=email&amp;utm_campaign=cloudevents-on-amazon-eventbridge-custom-bus\">In September Amazon released the new EventBridge v2 Custom Bus</a>. As I use this new bus more, I've been wondering why we continue to use the original envelope format. One of the advantages of the new bus is the ability to use <a href=\"https://cloudevents.io?utm_source=proactiveops&amp;utm_medium=email&amp;utm_campaign=cloudevents-on-amazon-eventbridge-custom-bus\">CloudEvents</a>.</p> <h2>What are CloudEvents?</h2> <p>CloudEvents is three related things, a <a href=\"https://www.cncf.io/projects/cloudevents/?utm_source=proactiveops&amp;utm_medium=email&amp;utm_campaign=cloudevents-on-amazon-eventbridge-custom-bus\">CNCF graduated project</a>, <a href=\"https://github.com/cloudevents/spec?utm_source=proactiveops&amp;utm_medium=email&amp;utm_campaign=cloudevents-on-amazon-eventbridge-custom-bus\">a specification for an event structure</a> and a community built around both. Today we're going to focus on the spec.</p> <p>The project itself describes it like so:</p> <blockquote> <p>CloudEvents is a specif…</p></blockquote>"
+    },
+    {
+      "link": "https://www.proactiveops.io/archive/docker-images-for-aws-emulator/",
+      "title": "Docker Images for AWS Emulator",
+      "description": "AWS pre:Invent 2026 is in full swing. Last week Amazon gave us their new open source AWS Emulator. This gives you (almost) all AWS services on your laptop. Since LocalStack turned their back on the community , we've been crying out for a good local experience. AWS Emulator answered our prayers. Rather than repeat existing content, go read the AWS announcement and the blog post on how they built the emulator . I'd also suggest checking out Ran's post on his experience playing . When I saw the emu",
+      "date": "2026-11-19",
+      "topics": [
+        "emulators",
+        "docker",
+        "aws"
+      ],
+      "description_html": "<p><img alt=\"A crane lowers a container onto a laptop running AWS (its logo on screen); a stack of images waits beside it with a verified seal.\" src=\"https://assets.buttondown.email/images/76db98b2-7c38-448a-ab01-7b2fe8dcd197.jpg\"></p> <p>AWS pre:Invent 2026 is in full swing. Last week Amazon gave us their new open source AWS Emulator. This gives you (almost) all AWS services on your laptop.</p> <p><a href=\"https://blog.localstack.cloud/the-road-ahead-for-localstack/?utm_source=proactiveops&amp;utm_medium=email&amp;utm_campaign=docker-images-for-aws-emulator\">Since LocalStack turned their back on the community</a>, we've been crying out for a good local experience. AWS Emulator answered our prayers.</p> <p>Rather than repeat existing content, <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/aws-emulator-now-available/?utm_source=proactiveops&amp;utm_medium=email&amp;utm_campaign=docker-images-for-aws-emulator\">go read the AWS announcement</a> and the <a href=\"https://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator?utm_source=proactiveops&amp;utm_medium=email&amp;utm_campaign=docker-images-for-aws-emulator\">blog post on how they built the emulator</a>. I'd also suggest <a href=\"https://ranthebuilder.cloud/blog/aws-emulator-first-impressions-from-a-real-serverless-app/?utm_source=proactiveops&amp;utm_medium=email&amp;utm_campaign=docker-images-for-aws-emulator\">checking out Ran's post on his experience playing</a>.</p> <p>When I saw the emulat…</p>"
+    },
+    {
+      "link": "https://www.proactiveops.io/archive/did-i-just-cost-aws-millions/",
+      "title": "Did I Just Cost AWS Millions?",
+      "description": "On 22 October 2026, AWS released version 3.37.0 of the Powertools for AWS Lambda (Python). Someone suggested a change in the release could cost Amazon millions of dollars a year. If it does, then it's all my fault. That sounds dramatic. Let's see if it's true. Let's rewind and look at how we got here. A few weeks ago I was trying to optimise some Python based Lambda functions. Claude Code identified that most of the execution time was spent on the cold start. More specifically the Powertools Lam",
+      "date": "2026-11-04",
+      "topics": [
+        "aws-lambda",
+        "aws",
+        "amazon"
+      ],
+      "description_html": "<p><img alt=\"A stopwatch and banknotes flying away: milliseconds saved, dollars not billed.\" src=\"https://assets.buttondown.email/images/7ee27490-afcf-44a9-8427-6039fc3f7a4e.jpg\"></p> <p>On 22 October 2026, AWS released version 3.37.0 of the Powertools for AWS Lambda (Python). <a href=\"https://www.linkedin.com/in/paulsantus/?utm_source=proactiveops&amp;utm_medium=email&amp;utm_campaign=did-i-just-cost-aws-millions\">Someone</a> suggested a change in the release could cost Amazon millions of dollars a year. If it does, then it's all my fault. That sounds dramatic. Let's see if it's true.</p> <p>Let's rewind and look at how we got here. A few weeks ago I was trying to optimise some Python based Lambda functions. Claude Code identified that most of the execution time was spent on the cold start. More specifically the Powertools Lam…</p>"
+    }
+  ]
+}

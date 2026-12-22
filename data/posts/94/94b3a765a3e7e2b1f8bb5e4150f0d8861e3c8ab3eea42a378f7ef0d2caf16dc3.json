@@ -1,0 +1,29 @@
+{
+  "url": "https://www.wkrp.xyz/rss/",
+  "posts": [
+    {
+      "link": "https://www.wkrp.xyz/a-small-time-review-of-clickhouse/",
+      "title": "A Small Time Review of Clickhouse",
+      "description": "How Small Time? Clickhouse powers the back-end for Old School Snitch , a plugin for the game Old School Runescape which tracks individual XP gains, item drops, and in-game character locations for roughly 100 users. Old School Snitch is a hobby project of mine, so I live with minor downtime during updates, there is no HA strategy, and even over one year after my previous blog post discussing Old School Snitch and Timescale , the database size is still under a single gigabyte. This post is a colle",
+      "date": "2026-01-04",
+      "topics": []
+    },
+    {
+      "link": "https://www.wkrp.xyz/a-small-time-review-of-timescaledb/",
+      "title": "A Small Time Review of TimescaleDB",
+      "description": "Introduction Small Time? Ive been using TimescaleDB as part of the back-end for Old School Snitch, a plugin for the game Old School Runescape that tracks individual XP gains and item drops, as well as your in-game location, for roughly 100 users. Old School Snitch is a hobby project of mine, I live with downtime during updates, I have no HA strategy, and the database size is still under one gigabyte total. This post is a collection of my thoughts and experience developing with Timescale under th",
+      "date": "2024-11-23",
+      "topics": []
+    },
+    {
+      "link": "https://www.wkrp.xyz/multi-node-deployments-on-linux/",
+      "title": "Multi-node Elixir Deployments on Linux",
+      "description": "While I was creating DiscoBoard , a Discord soundboard bot, I spent a lot of time determining how I wanted to handle deployment. DiscoBoard consists of two services: the LiveView website and the Discord bot itself. In order to guarantee a responsive interface for most users, I needed to deploy the website across several regions. This post goes over the technology I used to do so without resorting to services like Fly.io or Kubernetes and the cost those incur. tl;dr Ansible + libcluster + Phoenix",
+      "date": "2023-03-24",
+      "topics": [
+        "elixir",
+        "deployment"
+      ]
+    }
+  ]
+}

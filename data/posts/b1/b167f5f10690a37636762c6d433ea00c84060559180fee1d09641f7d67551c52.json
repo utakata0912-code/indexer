@@ -1,0 +1,38 @@
+{
+  "url": "https://matteolandi.net/plan.xml",
+  "posts": [
+    {
+      "link": "https://matteolandi.net/plan.html#day-2026-05-13",
+      "title": "2026-05-13",
+      "description": "TIL: you can use `tail` to `cat` multiple files together with a filename header for each. The enchantation: tail -n +1 file1.txt file2.txt file3.txt The output: ==> file1.txt <== <contents of file1.txt> ==> file2.txt <== <contents of file2.txt> ==> file3.txt <== <contents of file3.txt> Source: [SO - Concatenate multiple files but include filename as section headers](https://stackoverflow.com/a/7816490)",
+      "date": "2026-05-14",
+      "topics": [
+        "file-paths",
+        "file-handling"
+      ],
+      "description_html": " <pre>TIL: you can use `tail` to `cat` multiple files together with a filename header for each.\n\nThe enchantation:\n\n    tail -n +1 file1.txt file2.txt file3.txt\n\nThe output:\n\n    ==&gt; file1.txt &lt;==\n    &lt;contents of file1.txt&gt;\n    \n    ==&gt; file2.txt &lt;==\n    &lt;contents of file2.txt&gt;\n    \n    ==&gt; file3.txt &lt;==\n    &lt;contents of file3.txt&gt;\n\nSource: [SO - Concatenate multiple files but include filename as section headers](https://stackoverflow.com/a/7816490)</pre> "
+    },
+    {
+      "link": "https://matteolandi.net/plan.html#day-2025-06-12",
+      "title": "2025-06-12",
+      "description": "TIL: you can implement Vim-like `v:count` mappings in Tmux using `switch-client` From [GitHub](https://github.com/tmux-plugins/tmux-sessionist/pull/21#issuecomment-344241576): > Here's the example to create a t* key binding (I tested and confirmed it's working): > > tmux bind-key t switch-client -Ttable1 > tmux bind-key -Ttable1 '*' join-pane From my .tmux.conf: # Numeric prefixes a la vim bind 1 switch-client -Ttable1 ... # Use ta to switch sessions bind C-p popup -E -E \"ta --height 100%\" bind",
+      "date": "2025-06-13",
+      "topics": [
+        "tmux"
+      ],
+      "description_html": " <pre>TIL: you can implement Vim-like `v:count` mappings in Tmux using `switch-client`\n\nFrom [GitHub](https://github.com/tmux-plugins/tmux-sessionist/pull/21#issuecomment-344241576):\n\n&gt; Here's the example to create a t* key binding (I tested and confirmed it's working):\n&gt;\n&gt;     tmux bind-key t switch-client -Ttable1\n&gt;     tmux bind-key -Ttable1 '*' join-pane\n\nFrom my .tmux.conf:\n\n    # Numeric prefixes a la vim\n    bind 1 switch-client -Ttable1\n    ...\n    # Use ta to switch sessions\n    bind C-p popup -E -E \"ta --height 100%\"\n    bind…</pre>"
+    },
+    {
+      "link": "https://matteolandi.net/plan.html#day-2025-03-12",
+      "title": "2025-03-12",
+      "description": "[Groups Never Admit Failure](https://nav.al/failure) > Groups never admit failure. A group would rather keep living in the mythology of “we were repressed” than ever admit failure. Individuals are the only ones who admit failure. Even individuals don’t like to admit failure, but eventually, they can be forced to. > > A group will never admit they were wrong. A group will never admit, “We made a mistake,” because a group that tries to change its mind falls apart. I’m hard pressed to find examples",
+      "date": "2025-03-13",
+      "topics": [
+        "failure",
+        "society",
+        "mistakes"
+      ],
+      "description_html": " <pre>[Groups Never Admit Failure](https://nav.al/failure)\n\n&gt; Groups never admit failure. A group would rather keep living in the mythology of “we were repressed” than ever admit failure. Individuals are the only ones who admit failure. Even individuals don’t like to admit failure, but eventually, they can be forced to.\n&gt;\n&gt; A group will never admit they were wrong. A group will never admit, “We made a mistake,” because a group that tries to change its mind falls apart. I’m hard pressed to find examples…</pre>"
+    }
+  ]
+}

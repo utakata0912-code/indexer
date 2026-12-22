@@ -1,0 +1,37 @@
+{
+  "url": "https://ibnuhx.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://ibnuhx.com/blog/restart-your-machines/",
+      "title": "Restart your machines",
+      "description": "I had a small VM in Singapore with 214 days of uptime. I liked seeing that number, the way you like any long streak. Last month DNS on that box started acting strange. Lookups took seconds, sometimes they timed out, and I spent close to two hours reading resolver configs and container logs at an hour when I should have been asleep. I rebooted at midnight because I had run out of ideas. Everything came back clean in about ninety seconds. The kernel on that machine was three versions behind. The o",
+      "date": "2026-10-04",
+      "topics": [
+        "dns"
+      ],
+      "description_html": "<p>I had a small VM in Singapore with 214 days of uptime. I liked seeing that number, the way you like any long streak. Last month DNS on that box started acting strange. Lookups took seconds, sometimes they timed out, and I spent close to two hours reading resolver configs and container logs at an hour when I should have been asleep. I rebooted at midnight because I had run out of ideas. Everything came back clean in about ninety seconds.</p> <p>The kernel on that machine was three versions behind. The o…</p>"
+    },
+    {
+      "link": "https://ibnuhx.com/blog/tailscale-dns-failover-one-address/",
+      "title": "Setting up failover for Tailscale DNS",
+      "description": "I run AdGuard Home on my tailnet so every device gets filtering no matter whose network it sits on. The tailnet DNS setting points at it, override local DNS is on, and ads die at the resolver. That worked until I asked what happens when the resolver itself dies. The obvious answer is listing two resolvers. A thread about two Pi-holes shows why that breaks: both set as global nameservers, one goes down, and the phone loses DNS instead of using the other. The replies point at an open Tailscale bug",
+      "date": "2026-09-23",
+      "topics": [
+        "dns",
+        "tailscale"
+      ],
+      "description_html": "<p>I run AdGuard Home on my tailnet so every device gets filtering no matter whose network it sits on. The tailnet DNS setting points at it, override local DNS is on, and ads die at the resolver. That worked until I asked what happens when the resolver itself dies.</p> <p>The obvious answer is listing two resolvers. A <a href=\"https://www.reddit.com/r/Tailscale/comments/1j6uoi0/tailscale_multiple_dns_servers_for_redundancy/\">thread about two Pi-holes</a> shows why that breaks: both set as global nameservers, one goes down, and the phone loses DNS instead of using the other. The replies point at <a href=\"https://github.com/tailscale/tailscale/issues/12677\">an open Tailscale bug</a>…</p>"
+    },
+    {
+      "link": "https://ibnuhx.com/blog/notes-on-good-api-design/",
+      "title": "Notes on good API design",
+      "description": "A create request times out, the client retries, and one checkout turns into two orders. Or a field moves during a cleanup release, and integrations that ran quietly for months start failing. I keep hitting that when I ship APIs and when I write scripts against other people’s. Sean Goedecke wrote a good post on API design that matches most of my experience. I took the ideas I use and ran them through a small bookstore API, the same “purchase a book” setup from comment-driven development and failu",
+      "date": "2026-08-16",
+      "topics": [
+        "apis",
+        "shipping-software"
+      ],
+      "description_html": "<p>A create request times out, the client retries, and one checkout turns into two orders. Or a field moves during a cleanup release, and integrations that ran quietly for months start failing. I keep hitting that when I ship APIs and when I write scripts against other people’s.</p> <p><a href=\"https://www.seangoedecke.com/good-api-design/\">Sean Goedecke wrote a good post on API design</a> that matches most of my experience. I took the ideas I use and ran them through a small bookstore API, the same “purchase a book” setup from <a href=\"https://ibnuhx.com/blog/comment-driven-development\">comment-driven development</a> and <a href=\"https://ibnuhx.com/blog/failure-mode-driven-development\">failu…</a></p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://kothar.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://kothar.net/projects/whalefish",
+      "title": "Whalefish",
+      "description": "Whalefish was an experiment to build a flexible cloud-native CMS based on a user-defined document taxonomy. Each document type has a number of fields, which may be content, metadata or references to other documents in the taxonomy. There’s no hard-coded concept of a Post , the document structure could represent anything from a blog, to a product catalog, to a photo gallery. An initial version was started in 2016, built around similar technology to my blog and several other projects at the time:",
+      "date": "2026-08-22",
+      "topics": [
+        "content-tools"
+      ],
+      "description_html": " <p>Whalefish was an experiment to build a flexible cloud-native CMS based on a user-defined document taxonomy. Each document type has a number of fields, which may be content, metadata or references to other documents in the taxonomy.</p> <p>There’s no hard-coded concept of a <code>Post</code>, the document structure could represent anything from a blog, to a product catalog, to a photo gallery.</p> <p>An initial version was started in 2016, built around similar technology to my blog and several other projects at the time: a…</p>"
+    },
+    {
+      "link": "https://kothar.net/projects/communiscript",
+      "title": "Communiscript",
+      "description": "Communiscript, later renamed Retype, was a collaborative structured document editing system. The idea was to treat a technical document like version-controlled source code: break it into sections and paragraphs, version each of those individually, and let several authors work on the same document at once with comments and revisions attached to the specific paragraph they refer to rather than to the document as a whole. The original inspiration came from helping to write several academic papers,",
+      "date": "2026-08-22",
+      "topics": [
+        "javascript",
+        "writing"
+      ],
+      "description_html": " <p>Communiscript, later renamed Retype, was a collaborative structured document editing system. The idea was to treat a technical document like version-controlled source code: break it into sections and paragraphs, version each of those individually, and let several authors work on the same document at once with comments and revisions attached to the specific paragraph they refer to rather than to the document as a whole.</p> <p>The original inspiration came from helping to write several academic papers,…</p>"
+    },
+    {
+      "link": "https://kothar.net/projects/tqm",
+      "title": "TQM",
+      "description": "Task Queue Manager (TQM) is an AWS-native task queue service built on DynamoDB and Lambda, deployable via Terraform. Influenced by SQS, Celery, BullMQ, and other task queuing systems, it’s designed for workloads where SQS falls short: specifically where you need fine-grained control over dispatch rate to downstream services, approximate priority ordering, or DAG-style task dependencies. SQS’s Lambda integration handles polling for you, but this makes it hard to implement backpressure and circuit",
+      "date": "2026-07-18",
+      "topics": [
+        "queues",
+        "message-queues"
+      ],
+      "description_html": " <p>Task Queue Manager (TQM) is an AWS-native task queue service built on DynamoDB and Lambda, deployable via Terraform. Influenced by SQS, Celery, BullMQ, and other task queuing systems, it’s designed for workloads where SQS falls short: specifically where you need fine-grained control over dispatch rate to downstream services, approximate priority ordering, or DAG-style task dependencies.</p> <p>SQS’s Lambda integration handles polling for you, but this makes it hard to implement backpressure and circuit…</p>"
+    }
+  ]
+}

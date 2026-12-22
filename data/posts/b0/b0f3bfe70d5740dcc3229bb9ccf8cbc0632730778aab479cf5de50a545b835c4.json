@@ -1,0 +1,35 @@
+{
+  "url": "https://tudorr.ro/feed.rss",
+  "posts": [
+    {
+      "link": "https://tudorr.ro/blog/2025-12-23-package-managers/",
+      "title": "Package Managers: What Do They Do, Really?",
+      "description": "This article considers OS package managers, but much of it can also apply to programming language package managers, like npm and Cargo. In the pursuit of getting out of my tech comfort zone, I have been working on my “zen garden”: a small, cheap virtual private server running FreeBSD that runs some services I self-host. I am mainly a Linux person, so being confronted with all the things that I take for granted on Linux which work differently — or not at all! — on FreeBSD lets me learn more about",
+      "date": "2025-12-25",
+      "topics": [
+        "package-managers",
+        "packaging"
+      ]
+    },
+    {
+      "link": "https://tudorr.ro/blog/2025-03-29-faster-zypper/",
+      "title": "How to Speed Up Package Installations on OpenSUSE",
+      "description": "Currently, this article applies only to openSUSE Tumbleweed. Zypper (side note: The default package manager on OpenSUSE and SUSE Linux Enterprise. ) just added support for parallel downloads , which can make large upgrades become twice as fast . Here I will write about some more tweaks I discovered that make Zypper even quicker. In short Make sure you are using the newest Zypper and libzypp: $ sudo zypper update libzypp zypper Install the openSUSE-repos package to use CDN-based repositories: $ s",
+      "date": "2025-03-30",
+      "topics": [
+        "package-managers",
+        "packaging"
+      ]
+    },
+    {
+      "link": "https://tudorr.ro/blog/2024-12-07-ansible-service-in-jail/",
+      "title": "How to manage services in FreeBSD jails with Ansible",
+      "description": "If you just want to see how to do it without the backstory, click here if you’re running Ansible ≥ 2.18.1 , or click here if your Ansible version is older. I didn’t write much about it yet, but a couple of months ago I scrapped my NixOS homelab setup in favour of a FreeBSD VM. I’m enjoying it so far — it’s the exact opposite of NixOS in my opinion. Instead of playing with abstractions stacked into each other like a matryoshka doll, I have to make my own little abstractions to suit my own, simple",
+      "date": "2024-12-07",
+      "topics": [
+        "ansible",
+        "nix"
+      ]
+    }
+  ]
+}

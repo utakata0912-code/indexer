@@ -1,0 +1,38 @@
+{
+  "url": "https://fewworddotrick.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://fewworddotrick.com/posts/sft-vs-self-distillation-moving-a-learned-writing-style-into-weights/",
+      "title": "SFT vs self-distillation: moving a learned writing style into weights",
+      "description": "What happened In the last post , a model learned a writing style from feedback and kept what it learned as text: a style guide and a memory of approved pieces. The fine-tuning at the end of that post was one small LoRA adapter (a small set of extra weights trained on top of a frozen model) on my own GPU. This post is about doing that step properly: taking what was learned and putting it into a model's weights, repeatedly, without breaking the model. What I compared I compared two ways of doing i",
+      "date": "2026-09-21",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": "<h2>What happened</h2> <p>In the <a href=\"https://fewworddotrick.com/posts/learning-a-writing-style-from-feedback-without-telling-the-model-whose-it-is/\">last post</a>, a model learned a writing style from feedback and kept what it learned as text: a style guide and a memory of approved pieces. The fine-tuning at the end of that post was one small LoRA adapter (a small set of extra weights trained on top of a frozen model) on my own GPU. This post is about doing that step properly: taking what was learned and putting it into a model's weights, repeatedly, without breaking the model.</p> <h3>What I compared</h3> <p>I compared two ways of doing it…</p>"
+    },
+    {
+      "link": "https://fewworddotrick.com/posts/learning-a-writing-style-from-feedback-without-telling-the-model-whose-it-is/",
+      "title": "Learning a writing style from feedback, without telling the model whose writing style it is",
+      "description": "What happened Could a large language model (LLM) learn someone's preferences continuously, using only feedback they would provide anyway? Writing style seemed like a good first test. I did not have hundreds of my own edited drafts, so I simulated a user who writes like Matt Levine, the Bloomberg News finance writer behind Money Stuff . The model had to learn the style without ever being told his name. The process starts with a neutral brief. The LLM drafts a piece, and the simulated user either",
+      "date": "2026-09-19",
+      "topics": [
+        "writing",
+        "llms",
+        "ai-writing"
+      ],
+      "description_html": "<h2>What happened</h2> <p>Could a large language model (LLM) learn someone's preferences continuously, using only feedback they would provide anyway? Writing style seemed like a good first test. I did not have hundreds of my own edited drafts, so I simulated a user who writes like Matt Levine, the <em>Bloomberg News</em> finance writer behind <em>Money Stuff</em>. The model had to learn the style without ever being told his name.</p> <p>The process starts with a neutral brief. The LLM drafts a piece, and the simulated user either r…</p>"
+    },
+    {
+      "link": "https://fewworddotrick.com/posts/euchre-bench-take-two-more-time-more-tools-mixed-results/",
+      "title": "euchre-bench, take two: more time, more tools, mixed results",
+      "description": "What happened In the previous post , seven LLM coding agents each got a fresh sandbox, no web access, and a few hours to build a euchre bot. Nearly all of them converged on the same hand-scoring heuristic, none of them beat the hard bot more than 6 times in 100, and the agent that finished first got there partly by re-running the benchmark until it drew a good score. So I took another crack at things. This time, I ran eight LLM coding agents through the euchre benchmark with a Tavily web-search",
+      "date": "2026-05-25",
+      "topics": [
+        "ai-agents",
+        "benchmarks"
+      ],
+      "description_html": "<h2>What happened</h2> <p>In the <a href=\"https://fewworddotrick.com/posts/llm-agents-play-euchre/\">previous post</a>, seven LLM coding agents each got a fresh sandbox, no web access, and a few hours to build a euchre bot. Nearly all of them converged on the same hand-scoring heuristic, none of them beat the <code>hard</code> bot more than 6 times in 100, and the agent that finished first got there partly by re-running the benchmark until it drew a good score.</p> <p>So I took another crack at things. This time, I ran eight LLM coding agents through the euchre benchmark with a Tavily web-search t…</p>"
+    }
+  ]
+}

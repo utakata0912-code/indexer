@@ -1,0 +1,36 @@
+{
+  "url": "https://sitegui.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://sitegui.dev/post/2026/12/programming-massively-parallel-advent-of-codes",
+      "title": "Programming Massively Parallel Advent of Codes",
+      "description": "Since I was a kid, I always loved nice puzzles! I remember learning PHP doing Euler Project (the answer was more often than not Catalan numbers!). For a couple of years now, I play along the Advent of Code , with 2 computing puzzles every day. Not always, not the whole season (life gets harder). This year I'm using it to practice GPU programming, after reading a couple of chapters from \"Programming Massively Parallel Processors\". GPUs are quite distinct from CPUs, forcing interesting constraints",
+      "date": "2026-12-04",
+      "topics": [
+        "puzzles"
+      ],
+      "description_html": "<p>Since I was a kid, I always loved nice puzzles! I remember learning PHP doing <a href=\"https://projecteuler.net/about\">Euler Project</a> (the answer was more often than not Catalan numbers!). For a couple of years now, I play along the <a href=\"https://adventofcode.com/\">Advent of Code</a>, with 2 computing puzzles every day. Not always, not the whole season (life gets harder).</p> <p>This year I'm using it to practice GPU programming, after reading a couple of chapters from \"Programming Massively Parallel Processors\". GPUs are quite distinct from CPUs, forcing interesting constraints…</p>"
+    },
+    {
+      "link": "https://sitegui.dev/post/2026/11/a-rust-trick-use-method-call-resolution-order-to-implement-trait-fallback",
+      "title": "A Rust trick: use method-call resolution order to implement trait fallback",
+      "description": "Before explaining what the trick is and how it works, I'll take a general example: let's say in a Rust codebase or library you find a better way of doing something, but you still want to keep compatibility with the rest of the codebase or ecosystem. Say you have a new trait Awesome that does what Debug does, but better (for some definition of better). You may want to express code that can consume a value that it either Awesome or Debug like this: fn do_it ( value : impl Awesome or Debug) { if im",
+      "date": "2026-11-04",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Before explaining what the trick is and how it works, I'll take a general example: let's say in a Rust codebase or library you find a better way of doing something, but you still want to keep compatibility with the rest of the codebase or ecosystem. Say you have a new trait <code>Awesome</code> that does what <code>Debug</code> does, but better (for some definition of better).</p> <p>You may want to express code that can consume a value that it either <code>Awesome</code> or <code>Debug</code> like this:</p> <pre><code>fn do_it(value: impl Awesome or Debug) {\n    if impls…</code></pre>"
+    },
+    {
+      "link": "https://sitegui.dev/post/2026/11/type-safe-html-templates-in-rust-with-maud",
+      "title": "Type-safe HTML templates in Rust with maud",
+      "description": "I've refactored this blog and some other web apps in Rust that I maintain from Jinja templates to a type-safe Rust macro. To illustrate the difference, let's start with a concrete Jinja template example: < style > . comment { border-left: thin var (--secondary-bg) solid; padding-left: 10px ; } </ style > < div class =\" comment \"> < p > < strong >{{ name }}</ strong > {% if site %} (< a href =\" https://{{ site }} \" target =\" _blank \">{{ site }}</ a >) {% endif %} </ p > {{ html_content | safe }}",
+      "date": "2026-11-03",
+      "topics": [
+        "html",
+        "rust"
+      ],
+      "description_html": "<p>I've refactored this blog and some other web apps in Rust that I maintain from Jinja templates to a type-safe Rust macro.</p> <p>To illustrate the difference, let's start with a concrete Jinja template example:</p> <pre><code>\n&lt;style&gt;\n    .comment {\n        border-left: thin var(--secondary-bg) solid;\n        padding-left: 10px;\n    }\n&lt;/style&gt;\n\n&lt;div class=\"comment\"&gt;\n    &lt;p&gt;\n        &lt;strong&gt;{{ name }}&lt;/strong&gt;\n        {% if site %}\n        (&lt;a href=\"https://{{ site }}\" target=\"_blank\"&gt;{{ site }}&lt;/a&gt;)\n        {% endif %}\n    &lt;/p&gt;\n    {{ html_content | safe }}\n&lt;/div&gt;\n</code></pre> <p>This Jinja template u…</p>"
+    }
+  ]
+}

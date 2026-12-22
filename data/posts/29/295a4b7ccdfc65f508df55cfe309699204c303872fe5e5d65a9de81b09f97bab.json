@@ -1,0 +1,34 @@
+{
+  "url": "https://themaister.net/blog/feed/",
+  "posts": [
+    {
+      "link": "https://themaister.net/blog/2026/10/29/killing-what-cant-be-handled-putting-a-spaghetti-demon-to-eternal-rest/",
+      "title": "Killing what can’t be handled – putting a spaghetti demon to eternal rest",
+      "description": "The control flow graph structurizer in dxil-spirv has been a massive ballache and nasal demon for years now. I wrote about it at excruciating length many moons ago. The architecture of this implementation stood on shaky ground, ready to tumble over by the smallest game update or random horse magnifying game coming out (yes, really). I’ve been diligently fixing issues as they came up, but this was just fixing a leaky pipe by adding some scotch tape once a fortnight while anxiously awaiting the ne",
+      "date": "2026-10-29",
+      "topics": [
+        "bugs"
+      ]
+    },
+    {
+      "link": "https://themaister.net/blog/2026/07/02/my-side-quest-measuring-input-latency-with-vk_ext_present_timing/",
+      "title": "My side quest measuring input latency with VK_EXT_present_timing",
+      "description": "There’s been two use cases I’ve been looking at recently where having an objective and accurate metric for input latency is important. One is the push for AMD_anti_lag support in Mesa (which I need to get around to reviewing) where we need solid objective data that it’s actually helping, and also for my streaming solution PyroFling, I want some hard objective data demonstrating where the milliseconds are going. I’ve been working on lots of plumbing in this area recently to hopefully help the eco",
+      "date": "2026-07-02",
+      "topics": [
+        "latency",
+        "profiling",
+        "benchmarks"
+      ]
+    },
+    {
+      "link": "https://themaister.net/blog/2026/06/08/a-cute-little-trick-to-running-classic-iir-filters-on-the-gpu/",
+      "title": "A cute little trick to running classic IIR filters on the GPU",
+      "description": "In my previous behemoth post I mentioned the struggle of implementing a comb + notch filter that looked passable for analog composite video. The blurring effect of adding the notch with FIR filtering was far too great, and there’s no way TVs at the time did it that way. Nagging issues like these haunt me until I solve it, and I started experimenting with IIR filtering since it’s one of those topics I never really explored on GPUs, due to it being very GPU unfriendly. A notch IIR biquad filter is",
+      "date": "2026-06-08",
+      "topics": [
+        "gpu"
+      ]
+    }
+  ]
+}

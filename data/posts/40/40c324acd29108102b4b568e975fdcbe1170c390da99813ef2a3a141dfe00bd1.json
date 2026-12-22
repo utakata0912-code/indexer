@@ -1,0 +1,37 @@
+{
+  "url": "https://intrigus.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://intrigus.org/research/2026/12/17/lake-ctf-quals-2026-polygl0tvm/",
+      "title": "Lake CTF Quals 2026 – polygl0tVM – Writeup",
+      "description": "Lake CTF Quals 2026 – polygl0tVM – Writeup TLDR: Using the big hammer (Binary Ninja) to understand four rounds of XORs, scrambles, and transformations implemented in a small VM. Flag: EPFL{polygl0ts_vm_h4h4_g37_i7??} . For this challenge, we are just given a single chall.jar file 1 . A Java application. So we can decompile it, find the flag check, and reverse it. Well, almost. The Java application implements a VM, some of its instructions are implemented in a native library, and some of those ar",
+      "date": "2026-12-17",
+      "topics": [
+        "java",
+        "software"
+      ],
+      "description_html": "<h1>Lake CTF Quals 2026 – polygl0tVM – Writeup</h1> <p><em>TLDR: Using the big hammer (Binary Ninja) to understand four rounds of XORs, scrambles, and transformations implemented in a small VM.</em> <br> Flag: <code>EPFL{polygl0ts_vm_h4h4_g37_i7??}</code>.</p> <p>For this challenge, we are just given a single <code>chall.jar</code> file <a href=\"https://intrigus.org/research/2026/12/17/lake-ctf-quals-2026-polygl0tvm/#fn:java\">1</a>.</p> <p>A Java application. So we can decompile it, find the flag check, and reverse it.</p> <p>Well, almost. The Java application implements a VM, some of its instructions are implemented in a native library, and some of <em>those</em> are…</p>"
+    },
+    {
+      "link": "https://intrigus.org/research/2025/11/28/what-to-do-when-codeql-database-creation-fails/",
+      "title": "What to Do When Creating Your CodeQL Database Fails – and How to Report the Perfect Reproducer Using cvise",
+      "description": "What to Do When Creating Your CodeQL Database Fails – and How to Report the Perfect Reproducer Using cvise Recently, a colleague was trying to create a CodeQL database for a specific version of the monad project to perform some security analysis. Everything seemed to work fine during the database creation process. The build succeeded, CodeQL didn’t report any errors, and the database was created successfully. However, when trying to query the database, something was clearly wrong. The Problem My",
+      "date": "2025-11-28",
+      "topics": [
+        "databases"
+      ],
+      "description_html": "<h1>What to Do When Creating Your CodeQL Database Fails – and How to Report the Perfect Reproducer Using cvise</h1> <p>Recently, a colleague was trying to create a CodeQL database for a specific version of the <a href=\"https://github.com/category-labs/monad/\">monad project</a> to perform some security analysis.</p> <p>Everything seemed to work fine during the database creation process. The build succeeded, CodeQL didn’t report any errors, and the database was created successfully.</p> <p>However, when trying to query the database, something was clearly wrong.</p> <h2>The Problem</h2> <p>My…</p>"
+    },
+    {
+      "link": "https://intrigus.org/research/2025/05/07/realworld-ctf-2024-using-codeql-to-find-bugs-in-codeql/",
+      "title": "RealworldCTF 2024 – Protected-by-Java-SE – Writeup",
+      "description": "RealworldCTF 2024 – Protected-by-Java-SE – Writeup TLDR: Nearly up-to-date (at the time) version of CodeQL and we have to extract the contents of a world-readable /flag file using XXE. 400 points and 8 solves. Flag: rwctf{6ebfdb11-8e7f-493a-8bb2-d8623fd993bf} . Note: The unintended solution and vulnerability have been found without CodeQL, but it was just too intriguing to not say \"using CodeQL to find bugs in CodeQL\" in the title, and so I also show how to find the vulnerability using CodeQL. F",
+      "date": "2025-05-07",
+      "topics": [
+        "feature-flags",
+        "java"
+      ],
+      "description_html": "<h1>RealworldCTF 2024 – Protected-by-Java-SE – Writeup</h1> <p><em>TLDR: Nearly up-to-date (at the time) version of CodeQL and we have to extract the contents of a world-readable /flag file using XXE.</em> <br> 400 points and 8 solves. <br> Flag: <code>rwctf{6ebfdb11-8e7f-493a-8bb2-d8623fd993bf}</code>.</p> <b>Note:</b> The unintended solution and vulnerability have been found without CodeQL, but it was just too intriguing to not say \"using CodeQL to find bugs in CodeQL\" in the title, and so I also show how to find the vulnerability using CodeQL. <p>Fo…</p>"
+    }
+  ]
+}

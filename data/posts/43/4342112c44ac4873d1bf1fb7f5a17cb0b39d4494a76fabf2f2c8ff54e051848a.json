@@ -1,0 +1,37 @@
+{
+  "url": "https://artemis.sh/feed.xml",
+  "posts": [
+    {
+      "link": "https://artemis.sh/2026/11/22/disable-wifi-powersaving-linux.html",
+      "title": "Disabling WiFi Powersaving on Linux",
+      "description": "I typically disable wifi powersaving on devices that are acting as servers instead of clients. Here’s how. NetworkManager Raspberry Pi defaults to using NetworkManager for their networking now, so use this if you’re using their OS. Or any other NetworkManager machine. Do this as root: mkdir -p /etc/NetworkManager/conf.d printf '[connection]\\nwifi.powersave = 2\\n' | tee /etc/NetworkManager/conf.d/powersave.conf chmod 600 /etc/NetworkManager/conf.d/powersave.conf “2” apparently means disable power",
+      "date": "2026-11-22",
+      "topics": [
+        "wifi",
+        "network-configuration"
+      ],
+      "description_html": "<p>I typically disable wifi powersaving on devices that are acting as servers instead of clients. Here’s how.</p> <h2>NetworkManager</h2> <p>Raspberry Pi defaults to using NetworkManager for their networking now, so use this if you’re using their OS. Or any other NetworkManager machine.</p> <p>Do this as root:</p> <pre><code>mkdir -p /etc/NetworkManager/conf.d\nprintf '[connection]\\nwifi.powersave = 2\\n' | tee /etc/NetworkManager/conf.d/powersave.conf\nchmod 600 /etc/NetworkManager/conf.d/powersave.conf\n</code></pre> <p>“2” apparently means disable power…</p>"
+    },
+    {
+      "link": "https://artemis.sh/2026/10/23/netbsd-encrypted-zfs.html",
+      "title": "Setting up Encrypted ZFS on NetBSD",
+      "description": "I just set up an encrypted ZFS volume on my NetBSD install. This is my journal on how I did it. I’m using a zpool on top of NetBSD’s cgd Cryptographic Disk layer (similar to LUKS on linux), because NetBSD’s ZFS does not have ZFS’s native encryption available. Most of this post is about setting up cgd. So before I get into things: I haven’t yet done an install with a ZFS rootfs. I also haven’t done an install with an encrypted rootfs. I certainly haven’t done both together. It is possible, but we",
+      "date": "2026-10-23",
+      "topics": [
+        "zfs",
+        "disk-encryption"
+      ],
+      "description_html": "<p>I just set up an encrypted ZFS volume on my NetBSD install. This is my journal on how I did it. I’m using a zpool on top of NetBSD’s <code>cgd</code> Cryptographic Disk layer (similar to LUKS on linux), because NetBSD’s ZFS does not have ZFS’s native encryption available. Most of this post is about setting up cgd.</p> <p>So before I get into things: I haven’t yet done an install with a ZFS rootfs. I also haven’t done an install with an encrypted rootfs. I certainly haven’t done both together. It <em>is</em> possible, but we…</p>"
+    },
+    {
+      "link": "https://artemis.sh/2026/08/17/set-default-browser-linux.html",
+      "title": "A Non-Exhaustive Guide to Setting The Damn Default Browser",
+      "description": "why are there so many things to set anyways. xdg-mime default mybrowser.desktop x-scheme-handler/https x-scheme-handler/http text/html xdg-settings set default-url-scheme-handler http mybrowser.desktop xdg-settings set default-url-scheme-handler https mybrowser.desktop # in your shell profile. note this is a bin on PATH export BROWSER=mybrowser gio mime text/html mybrowser.desktop This should make it so the right browser loads when opening a link and when opening html files on disk. If I’m missi",
+      "date": "2026-08-17",
+      "topics": [
+        "browsers"
+      ],
+      "description_html": "<p>why are there so many things to set</p> <p>anyways.</p> <pre><code>xdg-mime default mybrowser.desktop x-scheme-handler/https x-scheme-handler/http text/html\nxdg-settings set default-url-scheme-handler http mybrowser.desktop\nxdg-settings set default-url-scheme-handler https mybrowser.desktop\n\n# in your shell profile. note this is a bin on PATH\nexport BROWSER=mybrowser\n\ngio mime text/html mybrowser.desktop\n</code></pre> <p>This should make it so the right browser loads when opening a link and when opening html files on disk.</p> <p>If I’m missi…</p>"
+    }
+  ]
+}

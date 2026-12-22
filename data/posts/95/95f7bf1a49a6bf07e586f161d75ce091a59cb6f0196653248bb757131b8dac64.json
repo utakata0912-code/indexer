@@ -1,0 +1,34 @@
+{
+  "url": "https://mwolson.org/blog/emacs/rss.xml",
+  "posts": [
+    {
+      "link": "https://mwolson.org/blog/2026-04-20-fixing-typescript-ts-mode-in-emacs-30-2/",
+      "title": "Fixing typescript-ts-mode in Emacs 30.2",
+      "description": "What broke After a recent Arch update, Emacs 30.2 + typescript-ts-mode died the first time I opened a .ts or .tsx file: Error: treesit-query-error (\"Invalid predicate\" \"match\") The file still displayed, but without syntax highlighting. python-ts-mode failed the same way. js-ts-mode and c-ts-mode mostly worked in the main buffer but broke around JSDoc ranges and C’s emacs-specific range queries. Cause This is Emacs bug#79687 ↗ : Emacs 30.2 serializes tree-sitter query predicates as #match , but l",
+      "date": "2026-04-20",
+      "topics": [
+        "typescript",
+        "javascript",
+        "bugs"
+      ]
+    },
+    {
+      "link": "https://mwolson.org/blog/2026-04-02-eglot-python-preset-and-eglot-typescript-preset-now-on-melpa/",
+      "title": "eglot-python-preset and eglot-typescript-preset: Now on MELPA",
+      "description": "Introduction A quick follow-up to my earlier posts on eglot-python-preset and the beta multi-LSP release : both packages are now available on MELPA with full rassumfrassum ↗ (rass) support included. When I wrote the beta post in March, eglot-typescript-preset wasn’t on MELPA at all, and eglot-python-preset ’s MELPA version didn’t include rass support. That’s no longer the case. You can install both with a standard use-package :ensure t and get multi-LSP out of the box. What Changed The main thin",
+      "date": "2026-04-02",
+      "topics": [
+        "python"
+      ]
+    },
+    {
+      "link": "https://mwolson.org/blog/2026-03-16-beta-emacs-multi-lsp-support-for-python-and-typescript-frameworks/",
+      "title": "Beta: Emacs Multi-LSP support for Python and Typescript frameworks",
+      "description": "Introduction Back in January I announced eglot-python-preset , an Emacs package that simplifies Python LSP configuration with Eglot. At the time, I mentioned rass support as a future direction. That future has arrived, and it brought a companion package along with it. Both eglot-python-preset ↗ and the new eglot-typescript-preset ↗ now support rassumfrassum ↗ (rass), an LSP multiplexer written by Eglot’s author. This means you can run multiple language servers simultaneously through a single Egl",
+      "date": "2026-03-16",
+      "topics": [
+        "lisp"
+      ]
+    }
+  ]
+}

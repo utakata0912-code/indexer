@@ -1,0 +1,35 @@
+{
+  "url": "https://ivoanjo.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://ivoanjo.me/blog/2026/09/23/updating-a-c-extension-for-a-modern-vm/",
+      "title": "Updating a C extension for a modern VM",
+      "description": "I’ve often blogged about doing weird things to the Ruby VM using C extensions and Ruby’s C extension API, such as what we can learn about our apps or how we can make them go faster. Yet this year I’ve been trying to go deeper on \"How are actually some of these Ruby C APIs implemented, and what constraints do they put on the VM?\". In particular, while Ruby the language has evolved quite a bit from 2.0 (2013) to 4.0 (2025), including several breaking API changes, the C extension API has been extre",
+      "date": "2026-09-22",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": " <p>I’ve often blogged about doing weird things to the Ruby VM using C extensions and Ruby’s C extension API, such as what we can learn about our apps or how we can make them go faster.</p> <p>Yet this year I’ve been trying to go deeper on \"How are actually some of these Ruby C APIs implemented, and what constraints do they put on the VM?\". In particular, while Ruby the language has evolved quite a bit from 2.0 (2013) to 4.0 (2025), including several breaking API changes, the C extension API has been extre…</p>"
+    },
+    {
+      "link": "https://ivoanjo.me/blog/2026/09/22/how-a-ruby-profiler-works/",
+      "title": "How a Ruby profiler works",
+      "description": "The stackprof Ruby gem was a trailblazer in low-overhead high-accuracy profiling for Ruby. It influenced the development of a bunch of modern Ruby VM observability APIs, and if you squint at the Datadog Ruby profiler , the vernier profiler , or the pf2 profiler you will see how they heavily borrowed from the ideas in stackprof . And the reason why profiler developers keep looking at stackprof is because stackprof has an extremely elegant and straightforward design. Sitting at around a thousand l",
+      "date": "2026-09-21",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": " <p>The <a href=\"https://github.com/tmm1/stackprof/\"><code>stackprof</code></a> Ruby gem was a trailblazer in low-overhead high-accuracy profiling for Ruby. It influenced the development of a bunch of modern Ruby VM observability APIs, and if you squint at <a href=\"https://github.com/DataDog/dd-trace-rb/tree/master/ext/datadog_profiling_native_extension\">the Datadog Ruby profiler</a>, the <a href=\"https://github.com/jhawthorn/vernier\">vernier profiler</a>, or the <a href=\"https://github.com/osyoyu/pf2\">pf2 profiler</a> you will see how they heavily borrowed from the ideas in <a href=\"https://github.com/tmm1/stackprof/\"><code>stackprof</code></a>.</p> <p>And the reason why profiler developers keep looking at <code>stackprof</code> is because <code>stackprof</code> has an extremely elegant and straightforward design. Sitting at around a thousand line…</p>"
+    },
+    {
+      "link": "https://ivoanjo.me/blog/2025/07/12/lowlevel-toolkit-ruby-gem/",
+      "title": "Low-level Ruby observability APIs",
+      "description": "When we need to understand what’s going on with our application, it’s common to ( beyond using puts 😉 ) turn to observability tools: tools such as debuggers, profilers, and monitoring tools. But have you ever wondered how they work? These tools often require access to Ruby internals that regular Ruby libraries or applications don’t have (or need). Language runtimes such as the CRuby VM (or the Java VM!) often put in limits on what applications can do, so as to ensure the memory safety, security",
+      "date": "2025-07-11",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": " <p>When we need to understand what’s going on with our application, it’s common to (<a href=\"https://tenderlovemaking.com/2016/02/05/i-am-a-puts-debuggerer/\">beyond using <code>puts</code> 😉</a>) turn to observability tools: tools such as debuggers, profilers, and monitoring tools.</p> <p>But have you ever wondered how they work? These tools often require access to Ruby internals that regular Ruby libraries or applications don’t have (or need). Language runtimes such as the CRuby VM (or the Java VM!) often put in limits on what applications can do, so as to ensure the memory safety, security an…</p>"
+    }
+  ]
+}

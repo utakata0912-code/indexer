@@ -1,0 +1,37 @@
+{
+  "url": "https://lemire.me/blog/feed/",
+  "posts": [
+    {
+      "link": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/",
+      "title": "With Zen 6, AMD remains the memory-level parallelism champion",
+      "description": "Our processor loads memory from RAM in units of cache lines. On Intel and AMD systems, the cache lines are 64 bytes. To go faster, a processor core can send many memory requests at once. Maybe dozens. In July I measured how many cache lines one core can keep in flight. AMD was the king. One Zen 5 core, an EPYC 9R45 on an AWS m8a.large , kept 58 lines in flight and reached 24.5 GiB/s. The best Intel core, a Granite Rapids Xeon 6975P-C, kept 30 and reached 13.3 GiB/s. Graviton 5 kept 19 and reache",
+      "date": "2026-12-18",
+      "topics": [
+        "computer-memory",
+        "cpus",
+        "pc-hardware"
+      ],
+      "description_html": "<img src=\"https://lemire.me/blog/wp-content/uploads/2026/12/mlp-cover-150x150.jpg\" alt=\"\"><p>Our processor loads memory from RAM in units of cache lines. On Intel and AMD systems, the cache lines are 64 bytes. To go faster, a processor core can send many memory requests at once. Maybe dozens.</p> <p>In July I measured how many cache lines one core can keep in flight. AMD was the king. One Zen 5 core, an EPYC 9R45 on an AWS <code>m8a.large</code>, kept 58 lines in flight and reached 24.5 GiB/s. The best Intel core, a Granite Rapids Xeon 6975P-C, kept 30 and reached 13.3 GiB/s. Graviton 5 kept 19 and reached…</p>"
+    },
+    {
+      "link": "https://lemire.me/blog/2026/12/17/at-least-two-in-three-quebec-theses-deposited-in-2026-carry-generative-ai-vocabulary/",
+      "title": "At least two in three Quebec theses published in 2026 carry generative-AI vocabulary",
+      "description": "We examined the vocabulary of 50,122 master’s and doctoral theses published from 2015 to 2026 at six Quebec universities. For each word we take the share of theses that use it at least once. We fit a straight line from 2015–2022 and extend it. The gap between the trend line and 2024–2026 is the surplus vocabulary, following a model developed by Kobak, González-Márquez, Horvát and Lause . We exclude specific topical words such as pandemics. Underscore stays near 11% through 2022. In 2024–2026 it",
+      "date": "2026-12-17",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<img src=\"https://lemire.me/blog/wp-content/uploads/2026/12/theses-cover-150x150.jpg\" alt=\"Blank clothbound volumes on a library table\"><p>We examined the vocabulary of 50,122 master’s and doctoral theses published from 2015 to 2026 at six Quebec universities.</p> <p>For each word we take the share of theses that use it at least once. We fit a straight line from 2015–2022 and extend it. The gap between the trend line and 2024–2026 is the surplus vocabulary, following a model developed by <a href=\"https://doi.org/10.1126/sciadv.adt3813\">Kobak, González-Márquez, Horvát and Lause</a>. We exclude specific topical words such as pandemics.</p> <p><em>Underscore</em> stays near 11% through 2022. In 2024–2026 it i…</p>"
+    },
+    {
+      "link": "https://lemire.me/blog/2026/12/16/each-extra-a-doubles-the-time-of-this-regular-expression/",
+      "title": "It is easy to make regular expressions blow up in Node.js",
+      "description": "/^(a+)+$/.test('a'.repeat(30) + 'b'); I timed it on an Apple M4 Max in Node.js 25.9.0 (V8 14.1.146). It takes 4.7 seconds. Let me vary the length. Call the number of a‘s k. /^(a+)+$/.test('a'.repeat(k) + 'b'); I get… k milliseconds 20 4.48 21 9.35 22 18.3 23 36.0 24 71.6 25 145 26 289 27 580 28 … Continue reading It is easy to make regular expressions blow up in Node.js",
+      "date": "2026-12-16",
+      "topics": [
+        "regex"
+      ],
+      "description_html": "<img src=\"https://lemire.me/blog/wp-content/uploads/2026/12/noderegex-cover-150x150.jpg\" alt=\"\">/^(a+)+$/.test('a'.repeat(30) + 'b'); I timed it on an Apple M4 Max in Node.js 25.9.0 (V8 14.1.146). It takes 4.7 seconds. Let me vary the length. Call the number of a‘s k. /^(a+)+$/.test('a'.repeat(k) + 'b'); I get… k milliseconds 20 4.48 21 9.35 22 18.3 23 36.0 24 71.6 25 145 26 289 27 580 28 … <a href=\"https://lemire.me/blog/2026/12/16/each-extra-a-doubles-the-time-of-this-regular-expression/\">Continue reading It is easy to make regular expressions blow up in Node.js</a>"
+    }
+  ]
+}

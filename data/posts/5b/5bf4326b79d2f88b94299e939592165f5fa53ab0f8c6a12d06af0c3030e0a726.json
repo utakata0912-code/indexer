@@ -1,0 +1,36 @@
+{
+  "url": "https://makslevental.github.io/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "The Zen of GPU",
+      "description": "TL;DR : GPUs achieve high throughput by hiding memory latency by using many “in flight” warps/waves/simdgroups. GPUs are notoriously tough to program, probably for many reasons: the algorithms which are ported to GPU are themselves difficult to understand, the programming model is weird (“WTF is SIMT??? Don’t we already have SIMD???”), there’s some kind of weird pseudo-spatial hierarchy to consider (“WTF is a warp, block, grid…???”), there are memory hierarchies to consider, there are also now e",
+      "date": "2026-12-03",
+      "topics": [
+        "gpu"
+      ],
+      "description_html": "<p><strong>TL;DR</strong>: GPUs achieve high throughput by hiding memory latency by using many “in flight” warps/waves/simdgroups. </p> <p>GPUs are notoriously tough to program, probably for many reasons: the algorithms which are ported to GPU are themselves difficult to understand, the programming model is weird (“WTF is SIMT??? Don’t we already have SIMD???”), there’s some kind of weird pseudo-spatial hierarchy to consider (“WTF is a warp, block, grid…???”), there are memory hierarchies to consider, there are also now ev…</p>"
+    },
+    {
+      "link": null,
+      "title": "What happens when you use float induction variables",
+      "description": "TL;DR : A story about investigating a performance regression and the frustrations of fixing it. Background What happens when you do something like this in Clang/LLVM? float out [ 8 ]; for ( float f = 0 ; f < 8 ; f += 1 ) out [( int ) f ] = f * f ; Before #90942 , it will probably be fully unrolled. But after #90942, it might not be and that’s “probably bad”™ 1 . Specifically if you compile with -ffast-math , which the PR identifies as “non-deterministic” w.r.t constant folding, this loop will no",
+      "date": "2026-10-30",
+      "topics": [
+        "clang-llvm"
+      ],
+      "description_html": "<p><strong>TL;DR</strong>: A story about investigating a performance regression and the frustrations of fixing it. </p> <h1>Background</h1> <p>What happens when you do something like this in Clang/LLVM?</p> <pre><code>float out[8];\nfor (float f = 0; f &lt; 8; f += 1)\n  out[(int)f] = f * f;\n</code></pre> <p>Before <a href=\"https://github.com/llvm/llvm-project/pull/90942\">#90942</a>, it will probably be fully unrolled. But <em>after</em> #90942, it might not be and that’s “probably bad”™<a>1</a>. Specifically if you compile with <code>-ffast-math</code>, which the PR identifies as “non-deterministic” w.r.t constant folding, this loop will not be unrolled (see…</p>"
+    },
+    {
+      "link": null,
+      "title": "Working with MLIR",
+      "description": "Random tips on working with the MLIR (LLVM) (and, possibly, other large C++ codebases). These are in no particular order 1 . Skim (don’t peruse) and come back and use ctrl+f . CMake CMake is annoying/complicated/widely used (and LLVM’s CMake patterns are triply so). Enough said. This is just a 5s intro (there are tutorials but who wants to be a CMake expert 🤷). Configure/build Standard (LLVM) flow: \\$ pwd ~dev_projects/llvm-project/llvm \\$ git fetch --all && git pull \\$ mkdir build && cd build \\",
+      "date": "2023-01-23",
+      "topics": [
+        "build-systems",
+        "c++"
+      ],
+      "description_html": "<p>Random tips on working with the MLIR (LLVM) (and, possibly, other large C++ codebases). These are in no particular order<a>1</a>. Skim (don’t peruse) and come back and use <code>ctrl+f</code>.</p> <h1>CMake</h1> <p>CMake is annoying/complicated/widely used (and LLVM’s CMake patterns are triply so). Enough said. This is just a 5s intro (there are <a href=\"https://cliutils.gitlab.io/modern-cmake/\">tutorials</a> but who wants to be a CMake expert 🤷).</p> <h2>Configure/build</h2> <p>Standard (LLVM) flow:</p> <pre><code>\\$ pwd\n~dev_projects/llvm-project/llvm\n\\$ git fetch --all &amp;&amp; git pull\n\\$ mkdir build &amp;&amp; cd build\n\\$ c…</code></pre>"
+    }
+  ]
+}

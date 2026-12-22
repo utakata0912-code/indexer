@@ -1,0 +1,37 @@
+{
+  "url": "https://wadetregaskis.com/feed/",
+  "posts": [
+    {
+      "link": "https://wadetregaskis.com/core-image-drops-a-jpeg-xls-alpha-channel/",
+      "title": "Core Image drops a JPEG XL’s alpha channel",
+      "description": "A JPEG XL image with an alpha channel, loaded by Core Image itself – CIImage(data:) or CIImage(contentsOf:) – comes out with alpha 1.0 everywhere (i.e. no transparency) ImageIO decodes the same file correctly ( CGImageSourceCreateImageAtIndex gives a CGImage with alphaInfo == .last and the right alpha), and CIImage(cgImage:) of that is right. So that’s one workaround. Also, WebP and PNG files of the same picture load correctly by every route. So it’s Core Image’s own JPEG XL loading that messes",
+      "date": "2026-11-22",
+      "topics": [
+        "image-formats",
+        "binary-encoding",
+        "images"
+      ],
+      "description_html": " <p>A JPEG XL image with an alpha channel, loaded by Core Image itself – <code>CIImage(data:)</code> or <code>CIImage(contentsOf:)</code> – comes out with alpha 1.0 everywhere (i.e. no transparency)</p> <p>ImageIO decodes the same file correctly (<code>CGImageSourceCreateImageAtIndex</code> gives a <code>CGImage</code> with <code>alphaInfo == .last</code> and the right alpha), and <code>CIImage(cgImage:)</code> of <em>that</em> is right. So that’s one workaround.</p> <p>Also, WebP and PNG files of the same picture load correctly by every route. So it’s Core Image’s own JPEG XL loading that messes u…</p>"
+    },
+    {
+      "link": "https://wadetregaskis.com/vmware-fusion-crashing-on-vm-launch-on-macos-27-golden-gate/",
+      "title": "VMware Fusion crashing on VM launch on macOS 27 Golden Gate",
+      "description": "After installing macOS 27 (up from 15 Sequoia) I found that VMware Fusion was basically useless – the app would launch, but as soon as I started any VM it would just exit. No crash report dialog, no error message, just gone. Long story short, it’s due to a change in behaviour in AppKit: Fusion calls -[NSSegmentedCell setSegmentCount:] from inside – [NSToolbarItemViewer layout] – while layout is happening – and AppKit now throws an exception in that case. But this only happens if you have the too",
+      "date": "2026-11-20",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": " <p>After installing macOS 27 (up from 15 Sequoia) I found that VMware Fusion was basically useless – the app <em>would</em> launch, but as soon as I started any VM it would just exit. No crash report dialog, no error message, just gone.</p> <p>Long story short, it’s due to a change in behaviour in AppKit: Fusion calls <code>-[NSSegmentedCell setSegmentCount:]</code> from inside –<code>[NSToolbarItemViewer layout]</code> – while layout is happening – and AppKit now throws an exception in that case.</p> <p>But this only happens if you have the tool…</p>"
+    },
+    {
+      "link": "https://wadetregaskis.com/unifi-express-7-mlo-breaks-apple-airplay/",
+      "title": "UniFi Express 7 MLO breaks Apple AirPlay",
+      "description": "In UniFi / Ubiquiti’s defence, MLO is disabled by default and presents a warning in the settings when enabled: ⚠️ Although MLO can boost performance by combining bands, most WiFi 7 devices still operate on a single band — so any benefits may be limited. To avoid potential interoperability issues, we recommend not enabling it at this time. I wish it were more specific, though. It sounds like a generic ‘this is a new feature, no promises’ disclaimer, which falls foul of the ‘cry wolf’ effect. Cont",
+      "date": "2026-11-13",
+      "topics": [
+        "wifi"
+      ],
+      "description_html": " <p>In UniFi / Ubiquiti’s defence, MLO is disabled by default <em>and</em> presents a warning in the settings when enabled:</p> <blockquote> <p>⚠️ Although MLO can boost performance by combining bands, most WiFi 7 devices still operate on a single band — so any benefits may be limited. To avoid potential interoperability issues, we recommend not enabling it at this time.</p> </blockquote> <p>I wish it were more specific, though. It sounds like a generic ‘this is a new feature, no promises’ disclaimer, which falls foul of the ‘cry wolf’ effect.</p> <p>Cont…</p>"
+    }
+  ]
+}

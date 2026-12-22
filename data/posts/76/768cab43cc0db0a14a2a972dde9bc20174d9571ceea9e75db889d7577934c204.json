@@ -1,0 +1,37 @@
+{
+  "url": "https://www.maxhaesslein.de/notes.rss",
+  "posts": [
+    {
+      "link": "https://www.maxhaesslein.de/notes/my-favorite-mft-lenses",
+      "title": "My favorite (MFT) lenses",
+      "description": "I use the Olympus PEN E-P7 as my everyday camera. Here are some of my favorite lenses for taking pictures: ☥ Laowa Argus 18mm f/0.95 By far my favorite lens is the Laowa Argus 18mm f/0.95 MFT APO . With the MFT crop factor, it's comparable to a 36mm f/1.9 full frame lens. The optical quality is stunning, especially for the price, but it is also one of the harder lenses to use because the focus is fully manual. Especially at f/0.95 it's hard to nail the sharp area, which means I discard a lot of",
+      "date": "2026-03-11",
+      "topics": [
+        "film-cameras",
+        "camera-lenses"
+      ],
+      "description_html": "<p>I use the <a href=\"https://en.wikipedia.org/wiki/Olympus_PEN_E-P7\">Olympus PEN E-P7</a> as my everyday camera. Here are some of my favorite lenses for taking pictures:</p><h2> <a href=\"https://www.maxhaesslein.de/notes/my-favorite-mft-lenses/#heading-7d549bb4-6e60-4224-bdeb-58dfed68f0ef\">☥</a> Laowa Argus 18mm f/0.95 </h2> <p>By far my favorite lens is the <a href=\"https://www.venuslens.net/product/laowa-argus-18mm-f-0-95-mft-apo/\">Laowa Argus 18mm f/0.95 MFT APO</a>. With the MFT crop factor, it's comparable to a 36mm f/1.9 full frame lens. The optical quality is stunning, especially for the price, but it is also one of the harder lenses to use because the focus is fully manual. Especially at f/0.95 it's hard to nail the sharp area, which means I discard a lot of p…</p>"
+    },
+    {
+      "link": "https://www.maxhaesslein.de/notes/timemachine-backup-to-a-linux-server",
+      "title": "TimeMachine Backup to a Linux Server",
+      "description": "I tested these instructions on Ubuntu Server 22.04, but they should work anywhere you can install Samba. Install Samba: sudo apt install samba Add a specific user for the TimeMachine backup. This user doesn't need a home directory, a Unix password or a login. After creating the user, add a password for Samba. sudo adduser --no-create-home --disabled-password --disabled-login timemachine sudo smbpasswd -a timemachine Edit the Samba config /etc/samba/smb.conf and add the following: # add these lin",
+      "date": "2026-02-27",
+      "topics": [
+        "backups"
+      ],
+      "description_html": "<p>I tested these instructions on Ubuntu Server 22.04, but they should work anywhere you can install Samba.</p><p>Install Samba:</p><pre><code>sudo apt install samba</code></pre> <p>Add a specific user for the TimeMachine backup. This user doesn't need a home directory, a Unix password or a login. After creating the user, add a password for Samba.</p><pre><code>sudo adduser --no-create-home --disabled-password --disabled-login timemachine\nsudo smbpasswd -a timemachine</code></pre> <p>Edit the Samba config <code>/etc/samba/smb.conf</code> and add the following:</p><pre><code># add these lines f…</code></pre>"
+    },
+    {
+      "link": "https://www.maxhaesslein.de/notes/shadowdark-player-driven-death-mechanics",
+      "title": "Shadowdark - Player-Driven Death Mechanics",
+      "description": "I love that the Shadowdark RPG is deadly and character creation is fast; players can rejoin almost instantly. But sometimes you want to follow a character's story longer or give them one last heroic moment before death takes them. So here are some alternative death rules: ☥ Player-Driven Death Mechanics Optional death rules that give some agency to the players, adapted from the Daggerheart RPG . Replaces death rules (p. 89 core rulebook). No death timer or stabilization. At 0 HP, choose one of t",
+      "date": "2025-11-12",
+      "topics": [
+        "death",
+        "dice"
+      ],
+      "description_html": "<p>I love that the <a href=\"https://www.thearcanelibrary.com/pages/shadowdark\">Shadowdark RPG</a> is deadly and character creation is fast; players can rejoin almost instantly. But sometimes you want to follow a character's story longer or give them one last heroic moment before death takes them. So here are some alternative death rules:</p><h2> <a href=\"https://www.maxhaesslein.de/notes/shadowdark-player-driven-death-mechanics/#heading-79e6b227-30a9-4bd6-a0a0-566fcc146786\">☥</a> Player-Driven Death Mechanics </h2> <p>Optional death rules that give some agency to the players, adapted from the <a href=\"https://daggerheartsrd.com/rules/death/\">Daggerheart RPG</a>.</p><p>Replaces death rules (p. 89 core rulebook). No death timer or stabilization.</p><p>At 0 HP, choose one of the…</p>"
+    }
+  ]
+}

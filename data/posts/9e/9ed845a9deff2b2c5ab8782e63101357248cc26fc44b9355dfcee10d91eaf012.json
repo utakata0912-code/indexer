@@ -1,0 +1,35 @@
+{
+  "url": "https://crushingcode.nisrulz.com/blog/index.xml",
+  "posts": [
+    {
+      "link": "http://crushingcode.nisrulz.com/blog/faster-at-what-exactly/",
+      "title": "Faster at What, Exactly?",
+      "description": "Companies are racing to be AI native, paying for tokens and cutting headcount, while the release still takes six weeks. The code got faster. Nothing else did. Every conversation about a slow release ends the same way. Flaky tests, manual QA, three approvals before a deploy. Then someone in a meeting says it. “Why don’t you just use Codex?” Fellow engineers tell me this line shows up everywhere. Any friction gets the same answer: use AI, it’ll be faster. Faster at What, Exactly? Ask that out loud",
+      "date": "2026-11-20",
+      "topics": [],
+      "description_html": " <p><img src=\"http://crushingcode.nisrulz.com/blog/faster-at-what-exactly/header.webp\" alt=\"Banner\"></p> <p>Companies are racing to be AI native, paying for tokens and cutting headcount, while the release still takes six weeks. The code got faster. Nothing else did.</p> <p>Every conversation about a slow release ends the same way. Flaky tests, manual QA, three approvals before a deploy. Then someone in a meeting says it.</p> <blockquote> <p>“Why don’t you just use Codex?”</p> </blockquote> <p>Fellow engineers tell me this line shows up everywhere. Any friction gets the same answer: use AI, it’ll be faster.</p> <p><strong>Faster at What, Exactly?</strong></p> <p>Ask that out loud…</p>"
+    },
+    {
+      "link": "http://crushingcode.nisrulz.com/blog/coding-agents-need-trust-boundaries-not-full-machine-access/",
+      "title": "Coding Agents Need Trust Boundaries, Not Full Machine Access",
+      "description": "I added deny patterns for destructive commands and secret files in an earlier post . It works, but it is still agent-level policy. The model can mess up, pick a different executable, or run an npm install whose postinstall hook deletes files. Without an OS sandbox, OpenCode runs with my user permissions. It can reach other projects, SSH keys, and credential files, and the docs say it plainly : shell commands run with the full authority of my user. None of that is needed to edit a project. A perm",
+      "date": "2026-11-14",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": " <p><img src=\"http://crushingcode.nisrulz.com/blog/coding-agents-need-trust-boundaries-not-full-machine-access/header.webp\" alt=\"Banner\"></p> <p>I added deny patterns for destructive commands and secret files in an <a href=\"http://crushingcode.nisrulz.com/blog/hardening-ai-agents/\">earlier post</a>. It works, but it is still agent-level policy. The model can mess up, pick a different executable, or run an <code>npm install</code> whose <code>postinstall</code> hook deletes files.</p> <p>Without an OS sandbox, <a href=\"https://opencode.ai\">OpenCode</a> runs with my user permissions. It can reach other projects, SSH keys, and credential files, and <a href=\"https://opencode.ai/docs/permissions/\">the docs say it plainly</a>: shell commands run with the full authority of my user. None of that is needed to edit a project.</p> <p>A permis…</p>"
+    },
+    {
+      "link": "http://crushingcode.nisrulz.com/blog/measure-improve-repeat/",
+      "title": "Measure. Improve. Repeat.",
+      "description": "I was losing hours every week to bottlenecks I couldn’t name. My OpenCode session database had the evidence the whole time. I wrote a prompt that reads it and tells me where the time went. Audit my development work from the last 7 days using the OpenCode session database. - Measure time per session, user turns, tool calls, failed commands, context growth, and repeated environment friction - Identify the top bottlenecks that slowed my velocity, with evidence for each, and rank the fixes by time s",
+      "date": "2026-10-20",
+      "topics": [
+        "bottlenecks",
+        "profiling"
+      ],
+      "description_html": " <p><img src=\"http://crushingcode.nisrulz.com/blog/measure-improve-repeat/header.webp\" alt=\"Banner\"></p> <p>I was losing hours every week to bottlenecks I couldn’t name. My OpenCode session database had the evidence the whole time. I wrote a prompt that reads it and tells me where the time went.</p> <pre><code>Audit my development work from the last 7 days using the OpenCode\nsession database.\n\n- Measure time per session, user turns, tool calls, failed commands,\n context growth, and repeated environment friction\n- Identify the top bottlenecks that slowed my velocity, with evidence\n for each, and rank the fixes by time s…</code></pre>"
+    }
+  ]
+}

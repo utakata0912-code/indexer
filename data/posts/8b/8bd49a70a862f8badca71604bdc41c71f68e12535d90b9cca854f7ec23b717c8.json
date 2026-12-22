@@ -1,0 +1,37 @@
+{
+  "url": "https://brunoarine.com/index.xml",
+  "posts": [
+    {
+      "link": "https://brunoarine.com/blog/i-v-curve-of-a-few-solar-panels/",
+      "title": "I-V curve of a few small solar panels",
+      "description": "Shortly after diving heads down into the MeshCore craze, I naturally started amassing solar panels for my MeshCore-related projects. Upon working with these panels in practice, I realized that most of them are sold with notoriously deceptive technical specs. (A 10x10 cm panel delivering 5W? Seriously?) And when the ads try to be honest with regard to power output, you never know if they are talking about power at maximum power point or open-circuit voltage times short-circuit current (most likel",
+      "date": "2026-07-28",
+      "topics": [
+        "solar-power",
+        "electronics"
+      ],
+      "description_html": "<p>Shortly after diving heads down into the <a href=\"https://meshcore.io/\">MeshCore</a> craze, I naturally started amassing solar panels for my MeshCore-related projects.</p> <p>Upon working with these panels in practice, I realized that most of them are sold with notoriously deceptive technical specs. (A 10x10 cm panel delivering 5W? Seriously?) And when the ads try to be honest with regard to power output, you never know if they are talking about power at maximum power point or open-circuit voltage times short-circuit current (most likel…</p>"
+    },
+    {
+      "link": "https://brunoarine.com/blog/org-crypt-gpg-error/",
+      "title": "org-crypt GPG error",
+      "description": "I’m running Doom Emacs v3.0.0-pre, and was trying to use org-crypt to encrypt org headings tagged with :crypt: . I couldn’t make it work, even by manually invoking org-encrypt-entries . The error message didn’t help: GPG error: \"Encrypt failed\", \"Exit\" Turns out epg-pinentry-mode should be loopback , but for some reason defaulted to nil in my setup. Here’s my working config now: ( use-package! org-crypt :config ( org-crypt-use-before-save-magic ) ( setq epg-gpg-program \"gpg\" ) ( setq org-tags-ex",
+      "date": "2025-08-08",
+      "topics": [
+        "pgp",
+        "disk-encryption"
+      ],
+      "description_html": "<p>I’m running Doom Emacs v3.0.0-pre, and was trying to use <code>org-crypt</code> to encrypt org headings tagged with <code>:crypt:</code>. I couldn’t make it work, even by manually invoking <code>org-encrypt-entries</code>. The error message didn’t help:</p> <pre><code>GPG error: \"Encrypt failed\", \"Exit\"\n</code></pre><p>Turns out <code>epg-pinentry-mode</code> should be <code>loopback</code>, but for some reason defaulted to <code>nil</code> in my setup.</p> <p>Here’s my working config now:</p> <pre><code>(use-package! org-crypt\n  :config\n  (org-crypt-use-before-save-magic)\n  (setq epg-gpg-program \"gpg\")\n  (setq org-tags-exclude-fro…</code></pre>"
+    },
+    {
+      "link": "https://brunoarine.com/blog/compiling-c-programs-on-freebsd/",
+      "title": "Compiling C Programs on FreeBSD",
+      "description": "Today I tried to install Simon Willison’s llm tool on FreeBSD. I use uv as my Python package manager, and no matter what I did, I was hitting the same error: $ uv tool install llm --with pysqlite3 ... In file included from src/blob.c:1: src/blob.h:4:10: fatal error: 'sqlite3.h' file not found 4 | #include \"sqlite3.h\" | ^~~~~~~~~~~ 1 error generated. error: command '/usr/bin/cc' failed with exit code 1 hint: This error likely indicates that you need to install a library that provides \"sqlite3.h\"",
+      "date": "2025-07-29",
+      "topics": [
+        "bsd"
+      ],
+      "description_html": "<p>Today I tried to install Simon Willison’s <a href=\"https://llm.datasette.io/en/stable/\">llm</a> tool on FreeBSD. I use <code>uv</code> as my Python package manager, and no matter what I did, I was hitting the same error:</p> <pre><code>$ uv tool install llm --with pysqlite3\n\n...\n\n      In file included from src/blob.c:1:\n      src/blob.h:4:10: fatal error: 'sqlite3.h' file not found\n          4 | #include \"sqlite3.h\"\n            |          ^~~~~~~~~~~\n      1 error generated.\n      error: command '/usr/bin/cc' failed with exit code 1\n\n      hint: This error likely indicates that you need to install a library that provides \"sqlite3.h\"…</code></pre>"
+    }
+  ]
+}

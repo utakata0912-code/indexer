@@ -1,0 +1,34 @@
+{
+  "url": "https://samuelpapin.com/atom/",
+  "posts": [
+    {
+      "link": "https://samuelpapin.com/a-software-antipattern-software-entanglement/",
+      "title": "A software antipattern: Software Entanglement",
+      "description": "Let's assume the following: Service A assembles boxes of chocolates and boxes of candy. Chocolates have 12 pieces in the box, candy have 10. Service B labels the box. To do so, it looks at how many pieces are in the box, if it's 12 the label is chocolate, if it's 10 the label is candy. The software works, but it creates an entanglement between the two services. Service B knows that Service A only makes chocolates of 12 pieces, and candy of 10 pieces. Nothing else. Of course this is true today —",
+      "date": "2026-11-22",
+      "topics": [],
+      "description_html": "<p>Let's assume the following:</p> <p>Service A assembles boxes of chocolates and boxes of candy. Chocolates have 12 pieces in the box, candy have 10.</p> <p>Service B labels the box. To do so, it looks at how many pieces are in the box, if it's 12 the label is chocolate, if it's 10 the label is candy.</p> <p><img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/samuelpapin/chocolates.webp\" alt=\"chocolates\"></p> <p>The software works, but it creates an entanglement between the two services. Service B <em>knows</em> that Service A only makes chocolates of 12 pieces, and candy of 10 pieces. Nothing else.</p> <p><img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/samuelpapin/untitled-2026-11-21-2349.webp\" alt=\"Untitled-2026-11-21-2349\"></p> <p>Of course this is true today —…</p>"
+    },
+    {
+      "link": "https://samuelpapin.com/test-failing-computer-too-fast/",
+      "title": "Test Failing: Computer Too Fast",
+      "description": "A peculiar bug Today I fixed a very interesting bug. The code reads //Segment lineage entries are sorted in chronological order by lineageEntries . entrySet () . stream () . sorted ( Map . Entry . comparingByValue ( Comparator . comparingLong ( LineageEntry :: getTimestamp ) )); The test creates two LineageEntry , then prints them, and ensures they are sorted by time of creation — that is to say the first one created is printed before the second one. It works fine most of the time.... Except on",
+      "date": "2026-06-26",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<h3>A peculiar bug</h3><p>Today I fixed a very interesting bug. The code reads</p> <pre>//Segment lineage entries are sorted in chronological order by \nlineageEntries.entrySet()\n  .stream()\n  .sorted(Map.Entry.comparingByValue(\n    Comparator.comparingLong(LineageEntry::getTimestamp)\n  ));\n</pre> <p>The test creates two <code>LineageEntry</code>, then prints them, and ensures they are sorted by time of creation — that is to say the first one created is printed before the second one.</p> <p>It works fine most of the time.... Except on a computer that is jus…</p>"
+    },
+    {
+      "link": "https://samuelpapin.com/super-daddio/",
+      "title": "Super Daddio!",
+      "description": "My son got me a super Daddio Coffee mug for father's day. He's very proud of it. He finds it hilarious. So I took a few pictures to share with him — and with you — to show how much that gift matters to me. Happy fathers' day",
+      "date": "2026-06-26",
+      "topics": [
+        "fatherhood",
+        "gifts"
+      ],
+      "description_html": "<p>My son got me a super Daddio Coffee mug for father's day.</p> <p><img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/samuelpapin/dsc00007.webp\" alt=\"DSC00007\"></p> <p>He's very proud of it. He finds it hilarious. <img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/samuelpapin/dsc00005.webp\" alt=\"DSC00005\"></p> <p>So I took a few pictures to share with him — and with you — to show how much that gift matters to me. <img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/samuelpapin/dsc00016.webp\" alt=\"Super daddio Coffee cup\"></p> <p>Happy fathers' day </p> "
+    }
+  ]
+}

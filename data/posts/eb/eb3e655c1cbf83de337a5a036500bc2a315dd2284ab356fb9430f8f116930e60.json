@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.n.ichol.ai/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.n.ichol.ai/packaging-latent-reasoning-as-a-real-model",
+      "title": "Packaging Latent Reasoning as a Real Model",
+      "description": "DeepSeek-V4-Flash-0731-Latent-Reasoning. A self-contained model that does thinking in latent space, NVFP4-quantized, with a production vllm form for serving runtime. https://huggingface.co/nmitchko/DeepSeek-V4-Flash-0731-Latent-Reasoning Published on blog.n.ichol.ai Quick overview The goal of this model is to employ latent thinking in an open source model. The idea is to compress thinking tokens and keep them within latent forms not in the output emission. The backbone is quantized down to NVFP4",
+      "date": "2026-08-06",
+      "topics": [
+        "reasoning",
+        "llms",
+        "open-source-ai"
+      ],
+      "description_html": "<p><strong>DeepSeek-V4-Flash-0731-Latent-Reasoning. A self-contained model that does thinking in latent space, NVFP4-quantized, with a production vllm form for serving runtime.</strong></p> <p><a href=\"https://huggingface.co/nmitchko/DeepSeek-V4-Flash-0731-Latent-Reasoning\">https://huggingface.co/nmitchko/DeepSeek-V4-Flash-0731-Latent-Reasoning</a></p> <p><em>Published on</em> <a href=\"https://blog.n.ichol.ai/\"><em>blog.n.ichol.ai</em></a></p> <h2>Quick overview</h2> <p>The goal of this model is to employ latent thinking in an open source model. The idea is to compress thinking tokens and keep them within latent forms not in the output emission.</p> <p>The backbone is quantized down to NVFP4…</p>"
+    },
+    {
+      "link": "https://blog.n.ichol.ai/the-doctor-is-not-the-mother",
+      "title": "The Doctor is NOT the Mother",
+      "description": "Adding a CoLaR Head to DeepSeek Flash v4 for Latent Reasoning with Learned Stop Criteria Published on blog.n.ichol.ai The Riddle A father and his son are driving down the road. They crash. Only the son survives, but he is injured. The son is taken to the hospital where the doctor proclaims, \"I cannot operate on my son!\" ...How is this possible? So the doctor is the boy's mother, not a huge leap to make that conclusion. And this riddle is all over the internet, and certainly in many LLM's trainin",
+      "date": "2026-07-17",
+      "topics": [
+        "family"
+      ],
+      "description_html": "<p><strong>Adding a CoLaR Head to DeepSeek Flash v4 for Latent Reasoning with Learned Stop Criteria</strong></p> <p><em>Published on</em> <a href=\"https://blog.n.ichol.ai/\"><em>blog.n.ichol.ai</em></a></p> <h2>The Riddle</h2> <blockquote> <p>A father and his son are driving down the road. They crash. Only the son survives, but he is injured. The son is taken to the hospital where the doctor proclaims, \"I cannot operate on my son!\"</p> <p>...How is this possible?</p> </blockquote> <p>So the doctor is the boy's mother, not a huge leap to make that conclusion. And this riddle is all over the internet, and certainly in many LLM's trainin…</p>"
+    },
+    {
+      "link": "https://blog.n.ichol.ai/llm-activation-engineering-an-easy-foray",
+      "title": "LLM Activation Engineering: An Easy Foray",
+      "description": "This is a recap of an old project from May 2024. Credit to Neel Nanda for llm lens and Mihaiiii for llm steer python modules. I've been playing around with steering LLM outputs by manipulating their internal activation vectors rather than just writing better prompts. It's a fascinating technique that sits somewhere between interpretability research and actual control. Here's what I've learned. The Core Idea When you inputs text through an LLM, every layer produces a set of activations. They repr",
+      "date": "2026-03-31",
+      "topics": [
+        "llms",
+        "ai-writing"
+      ],
+      "description_html": "<p>This is a recap of an old project from May 2024.</p> <p>Credit to Neel Nanda for llm lens and Mihaiiii for llm steer python modules.</p> <p>I've been playing around with steering LLM outputs by manipulating their internal activation vectors rather than just writing better prompts. It's a fascinating technique that sits somewhere between interpretability research and actual control. Here's what I've learned.</p> <h2>The Core Idea</h2> <p>When you inputs text through an LLM, every layer produces a set of activations. They repr…</p>"
+    }
+  ]
+}

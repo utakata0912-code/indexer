@@ -1,0 +1,36 @@
+{
+  "url": "https://michalzuber.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://michalzuber.wordpress.com/2026/02/26/nano-banana-drawing-reconstruct/",
+      "title": "Nano Banana drawing reconstruct",
+      "description": "Was watching movie One Mile: Chapter Two and was curious about the drawing. Wanted a more detailed look so from screenshot Nano Banana reconstructed the following It suggestion re-doing it with Nano Banana Pro so I tried and got I’m really impressed",
+      "date": "2026-02-26",
+      "topics": [
+        "illustration"
+      ],
+      "description_html": "Was watching movie One Mile: Chapter Two and was curious about the drawing. Wanted a more detailed look so from screenshot Nano Banana reconstructed the following It suggestion re-doing it with Nano Banana Pro so I tried and got I’m really impressed"
+    },
+    {
+      "link": "https://michalzuber.wordpress.com/2025/12/22/mikrotik-monitoring-in-grafana/",
+      "title": "Mikrotik monitoring in Grafana",
+      "description": "Had some performance issues with my Mikrotik router. Looking at Tools > Profile, firewall was consuming over 70% CPU After downgrade to version 6 from 7 and config reset it looks stable. Wanted to monitor it and found a pretty nice solution https://github.com/akpw/mktxp-stack A Grafana dashboard https://grafana.com/grafana/dashboards/13679-mikrotik-mktxp-exporter/ exists. A Mikrotik data exporter via API is available at https://github.com/akpw/mktxp/ docker-compose.yml services: mktxp: image: gh",
+      "date": "2025-12-22",
+      "topics": [
+        "grafana"
+      ],
+      "description_html": " <p>Had some performance issues with my Mikrotik router. Looking at Tools &gt; Profile, firewall was consuming over 70% CPU</p> <p>After downgrade to version 6 from 7 and config reset it looks stable.</p> <p>Wanted to monitor it and found a pretty nice solution <a href=\"https://github.com/akpw/mktxp-stack\">https://github.com/akpw/mktxp-stack</a></p> <p>A Grafana dashboard <a href=\"https://grafana.com/grafana/dashboards/13679-mikrotik-mktxp-exporter/\">https://grafana.com/grafana/dashboards/13679-mikrotik-mktxp-exporter/</a> exists.</p> <a href=\"https://michalzuber.wordpress.com/wp-content/uploads/2025/12/2025-12-22_13-18-17.png\"><img src=\"https://michalzuber.wordpress.com/wp-content/uploads/2025/12/2025-12-22_13-18-17.png?w=1024\" alt=\"\"></a> <p>A Mikrotik data exporter via API is available at <a href=\"https://github.com/akpw/mktxp/\">https://github.com/akpw/mktxp/</a></p> <p>docker-compose.yml</p> <pre><code>services:\n  mktxp:\n    image: gh…</code></pre>"
+    },
+    {
+      "link": "https://michalzuber.wordpress.com/2025/12/22/internet-speed-tracking/",
+      "title": "Internet speed tracking",
+      "description": "Had some issues with internet speed and to provide more info to my ISP I was looking for some internet speed tracking solution. Found https://github.com/henrywhitaker3/Speedtest-Tracker which uses https://www.speedtest.net/ under the hood. services: speedtest-tracker: container_name: speedtest-tracker image: lscr.io/linuxserver/speedtest-tracker:latest environment: - APP_KEY=base64:wNEbBQtMj7cCO8OVs= - AUTH=true - DB_CONNECTION=mariadb - DB_HOST=db - DB_PORT=3306 - DB_DATABASE=speedtest_tracker",
+      "date": "2025-12-22",
+      "topics": [
+        "internet-speed",
+        "profiling"
+      ],
+      "description_html": " <p>Had some issues with internet speed and to provide more info to my ISP I was looking for some internet speed tracking solution.</p> <p>Found <a href=\"https://github.com/henrywhitaker3/Speedtest-Tracker\">https://github.com/henrywhitaker3/Speedtest-Tracker</a> which uses <a href=\"https://www.speedtest.net/\">https://www.speedtest.net/</a> under the hood.</p> <a href=\"https://michalzuber.wordpress.com/wp-content/uploads/2025/12/2025-12-22_13-20-34.png\"><img src=\"https://michalzuber.wordpress.com/wp-content/uploads/2025/12/2025-12-22_13-20-34.png?w=1024\" alt=\"Speedtest tracker dashboard\"></a> <pre><code>services:\n  speedtest-tracker:\n    container_name: speedtest-tracker\n    image: lscr.io/linuxserver/speedtest-tracker:latest\n    environment:\n      - APP_KEY=base64:wNEbBQtMj7cCO8OVs=\n      - AUTH=true\n      - DB_CONNECTION=mariadb\n      - DB_HOST=db\n      - DB_PORT=3306\n      - DB_DATABASE=speedtest_tracker…</code></pre>"
+    }
+  ]
+}

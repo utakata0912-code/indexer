@@ -1,0 +1,31 @@
+{
+  "url": "https://sandroroth.com/feeds/blog.xml",
+  "posts": [
+    {
+      "link": "https://sandroroth.com/blog/wordle-in-types/",
+      "title": "Type-Level Wordle in TypeScript",
+      "description": "After type-level Hangman , here’s the next game: Wordle , implemented in TypeScript at the type level . Your guessed words are represented as a type, and the result is also a type. There’s no runtime code - just pure type manipulation. The colors work like in the real game: 🟩 means the letter is in the right spot, 🟨 means it’s in the word but in the wrong spot, and ⬜️ means it’s not in the word at all. How many languages let you do this? TypeScript is impressive! Implementation Here’s the full c",
+      "date": "2026-07-08",
+      "topics": [
+        "typescript"
+      ]
+    },
+    {
+      "link": "https://sandroroth.com/blog/schema-validation/",
+      "title": "Evaluating Schema Validation Libraries",
+      "description": "Recently 1 , I evaluated schema validation libraries for our React app as part of our migration to TanStack Router. The schemas for our routes are relatively simple, so I tried implementing validation for a form instead. Form My hypothetical form consists of three fields: ╭─────────────────────────────╮ │ Name * │ ╰─────────────────────────────╯ ╭─────────────────────────────╮ │ Description │ ╰─────────────────────────────╯ ╭─────────────────────────────╮ │ Item * ▾ │ ╰──────────────────────────",
+      "date": "2026-04-15",
+      "topics": []
+    },
+    {
+      "link": "https://sandroroth.com/blog/migration-to-astro/",
+      "title": "Migrating my site from Eleventy to Astro",
+      "description": "Almost exactly two years ago, I migrated my website and blog from Next.js to Eleventy , a static site generator. It’s an unwritten law that developers have to rebuild their website once in a while, so it was time for a fresh start. Previous Stack This website was built with Eleventy, a static site generator with support for different template languages like Nunjucks and Liquid. The maintainers also built WebC , a more modern approach than traditional template languages, with single-file web comp",
+      "date": "2025-12-21",
+      "topics": [
+        "web-development",
+        "static-site-generators"
+      ]
+    }
+  ]
+}

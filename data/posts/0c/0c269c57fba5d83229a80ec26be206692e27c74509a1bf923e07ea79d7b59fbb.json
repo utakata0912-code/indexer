@@ -1,0 +1,34 @@
+{
+  "url": "https://jack.bonatak.is/feed.xml",
+  "posts": [
+    {
+      "link": "https://jack.bonatak.is/blah/table-bloat-pg-repack/",
+      "title": "Fixing Postgres table bloat with pg_repack",
+      "description": "Crash Course: Postgres data storage topology Every row in a table in Postgres is stored as a tuple. Tuples are stored in an 8 KB container referred to as a page. A page is a range of space within an actual file on disk, located within the file via an offset. These files exist within a directory for the specific database that they make up, and are up to 1 GB in size. Example: $PGDATA / └── base ├── 16384/ # database OID (example) │ ├── 24576 # table heap (main fork, relfilenode) │ ├── 24576.1 # n",
+      "date": "2026-03-07",
+      "topics": [
+        "postgresql"
+      ]
+    },
+    {
+      "link": "https://jack.bonatak.is/blah/differ/",
+      "title": "Differ",
+      "description": "One thing I’ve noticed as I’ve been using AI more and more to build projects and features: there’s often just a lot of code. And not only source code, but tests, specs, docs, diagrams, etc. It can make reviewing PRs…intimidating. A couple examples. Blackbird When adding a recent feature that allows for parent tasks to serve as a review for all child tasks in blackbird ( PR here ), I had to iterate quite a bit. It turned into a pretty large changeset, encompasing 80+ files and ~15k LOC 😅 Now, I’m",
+      "date": "2026-02-14",
+      "topics": [
+        "ai-coding",
+        "ai"
+      ]
+    },
+    {
+      "link": "https://jack.bonatak.is/blah/killer-context/",
+      "title": "Killer Context",
+      "description": "TL;DR: I theorize that coding agent errors compound over time leading to increasingly worse outcomes as a session continues. I built Blackbird based on this theory, which restarts each task in a plan with a fresh context window, with a new task’s instructions as its starting point. This minimizes deviation from intention leading to better outcomes. Note This post (like all of my posts) was written by a human. The rise of spec-driven development In my circles, spec driven development is all the r",
+      "date": "2026-02-08",
+      "topics": [
+        "ai-coding",
+        "spec-driven-development"
+      ]
+    }
+  ]
+}

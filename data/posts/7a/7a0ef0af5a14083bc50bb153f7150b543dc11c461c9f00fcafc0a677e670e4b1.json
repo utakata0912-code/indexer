@@ -1,0 +1,32 @@
+{
+  "url": "https://blog.sebastiansastre.co/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.sebastiansastre.co/posts/do-not-vibe-the-autopilot/",
+      "title": "Do Not Vibe the Autopilot",
+      "description": "A proof of concept that used to take a week can be on a screen before lunch. An AI can do it in a language you would not have reached for, with frameworks you were not familiar with, in a shape a senior would recognize. The bottleneck moved. What about verifications? What about your understanding of the system? The people who feel a cost drop like that first are the people whose misses are cheap. A side project that is fine staying a toy. Or even internal tools nobody really adopts . A demo that",
+      "date": "2026-12-16",
+      "topics": []
+    },
+    {
+      "link": "https://blog.sebastiansastre.co/posts/eight-bytes-are-already-a-number/",
+      "title": "Eight Bytes Are Already a Number",
+      "description": "When you need to parse data for downstream processing, the enthusiasm to get the processing outcome quickly might induce you to overlook one interesting nuance: the cost of how it’s parsed. See this “parse me a u64 ” function for example: fn parse_id ( bytes : & [ u8 ]) -> Result < u64 , ParserError > { if bytes . len () < 8 { return Err ( ParserError :: InputTooShortForU64 ); } let owned = bytes [ .. 8 ]. to_vec (); Ok ( u64 :: from_le_bytes ( owned . try_into (). map_err ( ParserError :: Inval",
+      "date": "2026-09-30",
+      "topics": [
+        "bytes",
+        "binary-encoding"
+      ]
+    },
+    {
+      "link": "https://blog.sebastiansastre.co/posts/dear-user-of-the-universe/",
+      "title": "Dear User of the Universe",
+      "description": "Make truth and reality have a special place for you. Make them be your compass. Make genuine mistakes earn gentle corrections seventy times seven. Do that while staying firm in this course. Intentionally preserve lies and manipulations in their despicable status: aberrations. While you do that, demons, mistaken ideas and temptations to promote them will insist until you prove yourself stronger than them; that’s when they desist; maybe that’s why they exist. Call this what you want: deep-psycholo",
+      "date": "2026-09-28",
+      "topics": [
+        "demons",
+        "good-and-evil"
+      ]
+    }
+  ]
+}

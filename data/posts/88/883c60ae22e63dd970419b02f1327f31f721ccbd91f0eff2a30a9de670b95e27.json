@@ -1,0 +1,35 @@
+{
+  "url": "https://linux-ipsec.org/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://linux-ipsec.org/2026-linux-ipsec-workshop-vienna-16-17-july.html",
+      "title": "2026 Linux IPsec workshop, Vienna (16 - 17 July)",
+      "description": "The 2026 Linux IPsec workshop was held in Vienna from July 16th to 17th. Presentation Notes and Slides VPN Measurements on two host systems by Hannes Tschofenig and Paul Wouters Hannes and Paul have been testing VPN performance with IPsec and Wireguard on a two host system. The hosts were equipped with Connectix 7 NICs. VPN Performance Experiment by Simo Soini For his Master's thesis Simo has been experimenting with traffic forwarded via VPN using IPsec, IP-TFS, Wireguard and OpenVPN. Some of th",
+      "date": "2026-06-02",
+      "topics": [
+        "linux-networking",
+        "vpn"
+      ],
+      "description_html": "<p>The 2026 Linux IPsec workshop was held in Vienna from July 16th to 17th.</p> <p><img alt=\"Group picture\" src=\"https://linux-ipsec.org/images/workshop_2026_group_picture.jpg\"></p> <h2>Presentation Notes and Slides</h2> <h3><a href=\"https://linux-ipsec.org/slides/2026/tschofenig-vpn-measurements.pdf\">VPN Measurements on two host systems</a> by Hannes Tschofenig and Paul Wouters</h3> <p>Hannes and Paul have been testing VPN performance with IPsec and Wireguard on a two host system. The hosts were equipped with Connectix 7 NICs.</p> <h3><a href=\"https://linux-ipsec.org/slides/2026/soini-vpn-performance-experiment.pdf\">VPN Performance Experiment</a> by Simo Soini</h3> <p>For his Master's thesis Simo has been experimenting with traffic forwarded via VPN using IPsec, IP-TFS, Wireguard and OpenVPN. Some of th…</p>"
+    },
+    {
+      "link": "https://linux-ipsec.org/2026-trex-testing-frankfurt-10-12-feb.html",
+      "title": "2026 TRex Testing (Frankfurt, 10-12 Feb)",
+      "description": "Overview This guide provides a quick start for installing and testing TRex (Cisco's Traffic Generator) on Ubuntu 24.04 (Noble Numbat) LTS Prerequisites Before installing TRex, ensure your system meets the following requirements: Operating System: Ubuntu 24.04 LTS Python: Python 3.12 (TRex v3.08 is tied to this version) CPU: Multi-core processor with NICs bound to the cores you are using Network: Tested with Mellanox ConnectX-5 or ConnectX-7 DOCA-OFED: Must match your OS distribution — https://de",
+      "date": "2026-02-12",
+      "topics": [],
+      "description_html": "<h2>Overview</h2> <p>This guide provides a quick start for installing and testing TRex (Cisco's Traffic Generator) on Ubuntu 24.04 (Noble Numbat) LTS</p> <h2>Prerequisites</h2> <p>Before installing TRex, ensure your system meets the following requirements:</p> <ul> <li><strong>Operating System:</strong> Ubuntu 24.04 LTS</li> <li><strong>Python:</strong> Python 3.12 (TRex v3.08 is tied to this version)</li> <li><strong>CPU:</strong> Multi-core processor with NICs bound to the cores you are using</li> <li><strong>Network:</strong> Tested with Mellanox ConnectX-5 or ConnectX-7</li> <li><strong>DOCA-OFED:</strong> Must match your OS distribution — https://de…</li></ul>"
+    },
+    {
+      "link": "https://linux-ipsec.org/2025-linux-kernel-flowtable-bulk-forwarding-and-xfrm-pcpu-forwarding-testing-results.html",
+      "title": "2025 Linux Kernel Flowtable Bulk Forwarding and XFRM pCPU Forwarding — Testing Results",
+      "description": "Introduction This is a short summary of testing done jointly with Pablo Neira Ayuso, Steffen Klassert, and Antony Antony. We are testing work-in-progress Linux kernel support for forwarding data path using Netfilter flowtable for bulk forwarding, to improve forwarding data path performance, especially IPsec forwarding as IPsec gateway. Tests use developmental kernel versions v6.16 and v6.17. Test Setup The test setup is the same as described in 2025 Linux IPsec pCPU testing (Madrid) . Flowtable",
+      "date": "2025-10-10",
+      "topics": [
+        "linux-networking",
+        "networking"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>This is a short summary of testing done jointly with Pablo Neira Ayuso, Steffen Klassert, and Antony Antony. We are testing work-in-progress Linux kernel support for forwarding data path using Netfilter <a href=\"https://docs.kernel.org/networking/nf_flowtable.html\">flowtable</a> for bulk forwarding, to improve forwarding data path performance, especially IPsec forwarding as IPsec gateway. Tests use developmental kernel versions v6.16 and v6.17.</p> <h2>Test Setup</h2> <p>The test setup is the same as described in <a href=\"https://linux-ipsec.org/2025-linux-ipsec-pcpu-testing-madrid-20-26-july.html\">2025 Linux IPsec pCPU testing (Madrid)</a>.</p> <h2>Flowtable B…</h2>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://cantpwn.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://cantpwn.com/posts/ruler-release",
+      "title": "Ruler: A Webapp for Testing, Writing, and Sharing Suricata Rules",
+      "description": "At Merlon, we have started taking engineering network detection more seriously, and found detection rules hard to evaluate and share easily. What we wanted was a simple application that allows us to test Suricata/Snort detection rules against a set of PCAPs, and to quickly let colleagues vet the results. To solve this detection evaluation and sharing problem, we have made Ruler : a super simple and lightweight webapp for running Suricata/Snort style detection rules against a user-provided set of",
+      "date": "2026-07-29",
+      "topics": [
+        "network-security"
+      ],
+      "description_html": "<p>At Merlon, we have started taking engineering network detection more seriously, and found detection rules hard to evaluate and share easily. What we wanted was a simple application that allows us to test Suricata/Snort detection rules against a set of PCAPs, and to quickly let colleagues vet the results.</p> <p>To solve this detection evaluation and sharing problem, we have made <a href=\"https://codeberg.org/merlon/ruler\">Ruler</a>: a super simple and lightweight webapp for running Suricata/Snort style detection rules against a user-provided set of…</p>"
+    },
+    {
+      "link": "https://cantpwn.com/posts/skill-issues",
+      "title": "Skill Issues: An OpenClaw Malware Campaign",
+      "description": "Introduction By now, its hard to have missed the OpenClaw (aka MoltBot aka ClawdBot) moment. For me, it started with a video from Theo and a crazy tweet . If you’ve somehow missed it: OpenClaw is a self-hosted ChatGPT-style agent where the “sandbox” is not a browser tab, but your own machine. Instead of interacting primarily through a web UI, users often talk to it via Telegram, WhatsApp, or similar messengers. The agent, in turn, can read files, execute commands, and generally behave like a mil",
+      "date": "2026-02-02",
+      "topics": [
+        "openclaw",
+        "ai-agents"
+      ],
+      "description_html": "<h2>Introduction</h2><p>By now, its hard to have missed the OpenClaw (aka MoltBot aka ClawdBot) moment. For me, it started with <a href=\"https://www.youtube.com/watch?v=cTJbjM0T_Fs\">a video from Theo</a> and <a href=\"https://x.com/AlexFinn/status/2017305997212323887\">a crazy tweet</a>.</p><p>If you’ve somehow missed it: OpenClaw is a self-hosted ChatGPT-style agent where the “sandbox” is not a browser tab, but your own machine. Instead of interacting primarily through a web UI, users often talk to it via Telegram, WhatsApp, or similar messengers. The agent, in turn, can read files, execute commands, and generally behave like a mildly…</p>"
+    },
+    {
+      "link": "https://cantpwn.com/posts/you_know_0xdiablos",
+      "title": "Writeup: you_know_0xdiablos",
+      "description": "The challenge is one of the first pwn challenges in HTB and can be found here . Finding the Vulnerability First thing I do after downloading the challenge (unzip with the password hackthebox !), I try running it. After that, I use IDA to decompile it: int __cdecl main(int argc, const char **argv, const char **envp) { __gid_t v4; // [esp+0h] [ebp-Ch] setvbuf(stdout, 0, 2, 0); v4 = getegid(); setresgid(v4, v4, v4); puts(\"You know who are 0xDiablos: \"); vuln(); return 0; } Cool, nothing necessarily",
+      "date": "2026-01-17",
+      "topics": [
+        "binary-encoding"
+      ],
+      "description_html": "<p>The challenge is one of the first <code>pwn</code> challenges in HTB and can be found <a href=\"https://app.hackthebox.com/challenges/You%2520know%25200xDiablos\">here</a>.</p> <h2>Finding the Vulnerability</h2> <p>First thing I do after downloading the challenge (unzip with the password <code>hackthebox</code>!), I try running it. After that, I use IDA to decompile it:</p> <pre><code>int __cdecl main(int argc, const char **argv, const char **envp)\n{\n  __gid_t v4; // [esp+0h] [ebp-Ch]\n\n  setvbuf(stdout, 0, 2, 0);\n  v4 = getegid();\n  setresgid(v4, v4, v4);\n  puts(\"You know who are 0xDiablos: \");\n  vuln();\n  return 0;\n}\n</code></pre> <p>Cool, nothing necessarily i…</p>"
+    }
+  ]
+}

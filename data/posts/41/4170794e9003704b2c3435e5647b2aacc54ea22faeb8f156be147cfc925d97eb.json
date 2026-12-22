@@ -1,0 +1,37 @@
+{
+  "url": "https://dominik.info/index.xml",
+  "posts": [
+    {
+      "link": "https://dominik.info/blog/introducing-openlune/",
+      "title": "Introducing OpenLune: AI Development Environments as Code",
+      "description": "OpenLune on GitHub Today, AI-assisted software projects usually include project instructions, specialized agents, reusable skills, and several MCP servers. These resources are not portable – every AI coding agent expects its own directory structure and config format. When teammates in a company prefer different AI clients, collaborators on an open source project use different AI subscriptions, or an individual engineer is switching back and forth, they need to maintain parallel setups by hand. T",
+      "date": "2026-12-08",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "<a href=\"https://github.com/dominikbraun/openlune\"> OpenLune on GitHub </a> <p>Today, AI-assisted software projects usually include project instructions, specialized agents, reusable skills, and several MCP servers.</p> <p>These resources are not portable – every AI coding agent expects its own directory structure and config format. When teammates in a company prefer different AI clients, collaborators on an open source project use different AI subscriptions, or an individual engineer is switching back and forth, they need to maintain parallel setups by hand.</p> <p>T…</p>"
+    },
+    {
+      "link": "https://dominik.info/blog/physics-of-cold-ev-batteries/",
+      "title": "The Physics of Cold EV Batteries",
+      "description": "Winter temperatures are said to reduce an electric vehicle’s range and throttle its peak performance. But what really happens inside an EV when the temperature drops? This article dives into the physical properties of batteries in cold weather and explains how these properties dynamically change while driving. Lithium-Ion Batteries Modern electric vehicles rely on a variety of battery cell chemistries, depending on whether they prioritize energy density, performance, thermal stability, or cost.",
+      "date": "2026-10-05",
+      "topics": [
+        "batteries"
+      ],
+      "description_html": "<p>Winter temperatures are said to reduce an electric vehicle’s range and throttle its peak performance. But what really happens inside an EV when the temperature drops? This article dives into the physical properties of batteries in cold weather and explains how these properties dynamically change while driving.</p> <h2>Lithium-Ion Batteries</h2> <p>Modern electric vehicles rely on a variety of battery cell chemistries, depending on whether they prioritize energy density, performance, thermal stability, or cost.…</p>"
+    },
+    {
+      "link": "https://dominik.info/blog/go-generic-methods/",
+      "title": "Generic Methods in Go 1.27",
+      "description": "When Go 1.18 introduced Generics in 2022, it brought generic type parameters to functions and structs, but left out methods. With the release of Go 1.27, this long-standing limitation has been removed. Methods can now define their own type parameters without adding them to the receiving struct. Why This Change Was Introduced If you want to create a graph node that holds a generic value, you might implement it like this: type Node [ T any ] struct { value T } Imagine adding a method Map that tran",
+      "date": "2026-08-20",
+      "topics": [
+        "structs",
+        "golang",
+        "type-systems"
+      ],
+      "description_html": "<p>When <a href=\"https://dominik.info/blog/go-generics-introduction\">Go 1.18 introduced Generics</a> in 2022, it brought generic type parameters to functions and structs, but left out methods. With the release of Go 1.27, this long-standing limitation has been removed. Methods can now define their own type parameters without adding them to the receiving struct.</p> <h2>Why This Change Was Introduced</h2> <p>If you want to create a graph node that holds a generic value, you might implement it like this:</p> <pre><code>type Node[T any] struct {\n    value T\n}\n</code></pre><p>Imagine adding a method <code>Map</code> that transfo…</p>"
+    }
+  ]
+}

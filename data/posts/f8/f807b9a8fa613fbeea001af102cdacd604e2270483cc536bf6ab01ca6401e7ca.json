@@ -1,0 +1,39 @@
+{
+  "url": "https://code.geohack.top/rss.xml",
+  "posts": [
+    {
+      "link": "https://code.geohack.top/post/a-friendlier-way-to-test-apis-httpie",
+      "title": "A friendlier way to test apiS(HTTPie)",
+      "description": "If youve worked with APIs from the terminal, chances are that you have used curl. It's reliable, powerful and almost available everywhere. But some of its commands can get unnecessarily verbose, like when dealing with headers, JSON payloads, authentication and HTTP methods. This is where HTTPie comes in. HTTPie is an open-source command-line HTTP client that makes interacting with APIs more intuitive. Has a human-friendly syntax, readable output and handles JSON without making you jump through h",
+      "date": "2026-12-02",
+      "topics": [
+        "http",
+        "curl",
+        "apis"
+      ],
+      "description_html": "<p>If youve worked with APIs from the terminal, chances are that you have used curl. It's reliable, powerful and almost available everywhere. But some of its commands can get unnecessarily verbose, like when dealing with headers, JSON payloads, authentication and HTTP methods.</p> <p>This is where <a href=\"https://code.geohack.top/bookmarks/6b1008463d0136b0d8edc30f\">HTTPie</a> comes in.</p> <p>HTTPie is an open-source command-line HTTP client that makes interacting with APIs more intuitive. Has a human-friendly syntax, readable output and handles JSON without making you jump through h…</p>"
+    },
+    {
+      "link": "https://code.geohack.top/post/lightdash-unauthenticated-rce-update-rotate-secrets",
+      "title": "Lightdash fixed a critical unauthenticated RCE. Update, then rotate secrets.",
+      "description": "Lightdash maintainers disclosed a critical unauthenticated code-execution flaw on November 24. The issue is in request logging: untrusted request data was treated as template input before authentication. An unauthenticated request could run code as the backend process. GitHub rates it 9.8 (Critical). Check the exact version The advisory marks Lightdash versions 1.92.0 through 3.327.1 as affected. Version 3.327.2 contains the fix; the release was published November 19. Versions before 1.92.0 are",
+      "date": "2026-11-25",
+      "topics": [
+        "bugs",
+        "authentication"
+      ],
+      "description_html": "<p>Lightdash maintainers disclosed a critical unauthenticated code-execution flaw on November 24. The issue is in request logging: untrusted request data was treated as template input before authentication. An unauthenticated request could run code as the backend process. GitHub rates it 9.8 (Critical).</p> <h2>Check the exact version</h2> <p>The advisory marks Lightdash versions 1.92.0 through 3.327.1 as affected. Version 3.327.2 contains the fix; the release was published November 19. Versions before 1.92.0 are…</p>"
+    },
+    {
+      "link": "https://code.geohack.top/post/rds-mysql-97-upgrade-path-topology-client-checks",
+      "title": "RDS MySQL 9.7 is GA. Check the path, topology, and clients.",
+      "description": "Amazon RDS for MySQL 9.7 is generally available. It is the next Long-Term Support (LTS) line after MySQL 8.4, but a safe upgrade takes more than confirming that the engine starts: your source version, deployment shape, and clients all need to be ready. Start with a valid hop The MySQL upgrade model allows a move to the next LTS series, not a jump over one. For RDS, that means 8.4 to 9.7; an 8.0 database must move to 8.4 first. AWS also says a 5.7 source must move through 8.0 and 8.4 before 9.7.",
+      "date": "2026-11-23",
+      "topics": [
+        "mysql",
+        "aws"
+      ],
+      "description_html": "<p>Amazon RDS for MySQL 9.7 is generally available. It is the next Long-Term Support (LTS) line after MySQL 8.4, but a safe upgrade takes more than confirming that the engine starts: your source version, deployment shape, and clients all need to be ready.</p> <h2>Start with a valid hop</h2> <p>The MySQL upgrade model allows a move to the next LTS series, not a jump over one. For RDS, that means 8.4 to 9.7; an 8.0 database must move to 8.4 first. AWS also says a 5.7 source must move through 8.0 and 8.4 before 9.7.</p> <p>…</p>"
+    }
+  ]
+}

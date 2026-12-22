@@ -1,0 +1,35 @@
+{
+  "url": "https://raphting.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://raphting.dev/go-sumdb-duplicates-and-pqc/",
+      "title": "Go Sumdb Duplicates and PQC",
+      "description": "In June 2023 I wrote and published a witness for the Go sumdb . The sumdb protects the Go module / package ecosystem. The question it is supposed to answer is “am I seeing the same version of the package that everyone else sees?”, which is supposed to rule out attacks in which different contents are served to different users. My witness started reporting a duplicate in the merkle tree. I investigated the issue and found three different tiles Tile 274641 github.com/benr00t3d/go-byteman-crosswrite",
+      "date": "2026-12-20",
+      "topics": [
+        "golang"
+      ],
+      "description_html": "<p>In June 2023 I wrote and <a href=\"https://monitor.raphting.dev/gosumdb/\">published a witness for the Go sumdb</a>. The sumdb protects the Go module / package ecosystem. The question it is supposed to answer is “am I seeing the same version of the package that everyone else sees?”, which is supposed to rule out attacks in which different contents are served to different users.</p> <p>My witness started reporting a duplicate in the merkle tree. I investigated the issue and found three different tiles</p> <pre><code>Tile 274641\ngithub.com/benr00t3d/go-byteman-crosswrite-…</code></pre>"
+    },
+    {
+      "link": "https://raphting.dev/remove-elliptic-curve-from-dkim/",
+      "title": "Remove Elliptic Curve from DKIM",
+      "description": "Yesterday I explained which challenges the email community faces, especially self-hosters, in the light of the latest push to Post Quantum Cryptography (PQC). If you use Stalwart, under Settings -> Outbound -> Sender Authentication -> DKIM -> DKIM Signing , you can remove ed25519 signatures. I stopped signing my outgoing mails with ed25519 (but keep RSA signatures active). I’ll wait 7 days. Then remove the ed25519 public keys from DNS. Changing DNS later will prevent slowly traveling mails from",
+      "date": "2026-12-05",
+      "topics": [],
+      "description_html": "<p>Yesterday <a href=\"https://raphting.dev/post-quantum-email-tls-dkim/\">I explained</a> which challenges the email community faces, especially self-hosters, in the light of the latest push to Post Quantum Cryptography (PQC).</p> <p>If you use Stalwart, under <code>Settings -&gt; Outbound -&gt; Sender Authentication -&gt; DKIM -&gt; DKIM Signing</code>, you can remove ed25519 signatures. I stopped signing my outgoing mails with ed25519 (but keep RSA signatures active). I’ll wait 7 days. Then remove the ed25519 public keys from DNS. Changing DNS later will prevent slowly traveling mails from a…</p>"
+    },
+    {
+      "link": "https://raphting.dev/post-quantum-email-tls-dkim/",
+      "title": "Post Quantum Email, TLS, DKIM",
+      "description": "Cryptography is an important part for email delivery, used to keep emails confidential during transmission, and authenticated so that receivers can verify the sender domain. Cryptography is in the news this week, because the NSA gave a Post Quantum Cryptography (PQC) advisory in December 2026 . For email self-hosters, this raises the question of how to stay up-to-date. When it comes to email encryption during transmission, most self-hosters rely on Let’s Encrypt. In their latest statement from 3",
+      "date": "2026-12-04",
+      "topics": [
+        "post-quantum",
+        "email",
+        "cryptography"
+      ],
+      "description_html": "<p>Cryptography is an important part for email delivery, used to keep emails confidential during transmission, and authenticated so that receivers can verify the sender domain.</p> <p>Cryptography is in the news this week, because the <a href=\"https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQCC.PDF\">NSA gave a Post Quantum Cryptography (PQC) advisory in December 2026</a>.</p> <p>For email self-hosters, this raises the question of how to stay up-to-date.</p> <p>When it comes to email encryption during transmission, most self-hosters rely on Let’s Encrypt. In their <a href=\"https://letsencrypt.org/2026/12/03/crypto-algorithms\">latest statement</a> from 3r…</p>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://vegard.blog.engen.priv.no/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://vegard.blog.engen.priv.no/?p=704",
+      "title": "CrowdSec Web Application Firewall – my next step to home lab security",
+      "description": "Running renovate updates and vulnerability scans and making sure my software stack is updated feels already pretty good. I also have a good firewall on the network layer. But there’s a different kind of firewall that’s quite popular, and that’s a layer7 firewall, on the application layer. And when it’s web applications we are talking about, the usual term is Web Application Firewall, short WAF. A WAF picks up the ball after the layer3 (network) firewall has done it’s job. The traffic is allowed",
+      "date": "2026-12-14",
+      "topics": [
+        "firewalls",
+        "web-apps",
+        "security"
+      ],
+      "description_html": " <p>Running renovate updates and vulnerability scans and making sure my software stack is updated feels already pretty good. I also have a good firewall on the network layer. But there’s a different kind of firewall that’s quite popular, and that’s a layer7 firewall, on the application layer. And when it’s web applications we are talking about, the usual term is Web Application Firewall, short WAF.</p> <p>A WAF picks up the ball after the layer3 (network) firewall has done it’s job. The traffic is allowed…</p>"
+    },
+    {
+      "link": "https://vegard.blog.engen.priv.no/?p=701",
+      "title": "Stepping up the security game – vulnerability scans",
+      "description": "Keeping up with renovate PRs and reviewing and merging them often is a huge step in the right direction. However, sometimes it’s not truly enogh: Projects go unmaintained New versions of containers might not be built often enough for your taste Trusting someone else fully is never a good idea – verify is better! Running on kubernetes, we have the perfect environment to verify all we want, we can do things when new containers are merged, and we can run periodic jobs in the cluster that verifies a",
+      "date": "2026-12-12",
+      "topics": [
+        "containers",
+        "kubernetes"
+      ],
+      "description_html": " <p>Keeping up with <a href=\"https://docs.renovatebot.com/\">renovate</a> PRs and reviewing and merging them often is a huge step in the right direction. However, sometimes it’s not truly enogh:</p> <ul> <li>Projects go unmaintained</li> <li>New versions of containers might not be built often enough for your taste</li> <li>Trusting someone else fully is never a good idea – verify is better!</li> </ul> <p>Running on kubernetes, we have the perfect environment to verify all we want, we can do things when new containers are merged, and we can run periodic jobs in the cluster that verifies a…</p>"
+    },
+    {
+      "link": "https://vegard.blog.engen.priv.no/?p=688",
+      "title": "A mesh VPN with tailscale and headscale",
+      "description": "Tailscale has been on my radar for long, but being on a self-hosted journey, I have intentionally tried limiting my reliance on external services. I was not aware that there exists an open source server, Headscale , I could self-host. The client, Tailscale, is not open source, but at least I can run it towards my own service. What is tailscale? Tailscale can be used for a lot of things. In essence, it’s a service that lets devices run dedicated Wireguard VPNs between each other. And with a contr",
+      "date": "2026-12-12",
+      "topics": [
+        "tailscale",
+        "vpn"
+      ],
+      "description_html": " <p>Tailscale has been on my radar for long, but being on a self-hosted journey, I have intentionally tried limiting my reliance on external services.</p> <p>I was not aware that there exists an open source server, <a href=\"https://headscale.net/stable/\">Headscale</a>, I could self-host. The client, Tailscale, is not open source, but at least I can run it towards my own service.</p> <h2>What is tailscale?</h2> <p>Tailscale can be used for a lot of things. In essence, it’s a service that lets devices run dedicated Wireguard VPNs between each other. And with a contro…</p>"
+    }
+  ]
+}

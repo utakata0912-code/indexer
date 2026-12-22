@@ -1,0 +1,37 @@
+{
+  "url": "https://djdumpling.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://djdumpling.github.io/2026/08/09/megagem.html",
+      "title": "Learning MegaGem, from self-play to price discovery",
+      "description": "We study MegaGem, a multi-player, general-sum, imperfect-information auction game developed by Jane Street, and train Qwen3-4B-Instruct to play it. SFT raises it’s elo rating from 551 to 1158, ahead of Claude Sonnet 4.6, Claude Opus 4.8, and GPT-5.5. Distilling an analytic expert raises it further to 1275, the highest rating in the benchmark and roughly equal with Gemini 3.1 Pro. ( soon! we train a 750k parameter neural net via self-play to achieve near superhuman performance and comfortably bea",
+      "date": "2026-08-09",
+      "topics": [
+        "game-ai",
+        "gaming"
+      ],
+      "description_html": "<p>We study MegaGem, a multi-player, general-sum, imperfect-information auction game developed by Jane Street, and train Qwen3-4B-Instruct to play it. SFT raises it’s elo rating from 551 to 1158, ahead of Claude Sonnet 4.6, Claude Opus 4.8, and GPT-5.5. Distilling an analytic expert raises it further to 1275, the highest rating in the benchmark and roughly equal with Gemini 3.1 Pro. (<strong>soon!</strong> we train a 750k parameter neural net via self-play to achieve near superhuman performance and comfortably beat…</p>"
+    },
+    {
+      "link": "https://djdumpling.github.io/2026/05/27/modded-nanoGPT-WR.html",
+      "title": "hunting for headroom on modded-nanoGPT (WR #82)",
+      "description": "Modded-nanoGPT speedrunning is a popular benchmark that asks how fast 8xH100s can drive a 124M-parameter model to 3.28 validation loss on FineWeb. After iterating on dozens of failed experiments (mainly algorithmic including optimizers, activations, schedules), we propose a learnable per-(layer, head) $\\tanh(\\alpha)$ gate on Exclusive Self-Attention , broadened across all non-paired attention layers, which funds a 30-step schedule cut and brings the record down to 81.2 s (-0.6 s). Our submission",
+      "date": "2026-05-27",
+      "topics": [
+        "performance"
+      ],
+      "description_html": "<p><a href=\"https://github.com/KellerJordan/modded-nanogpt\">Modded-nanoGPT speedrunning</a> is a popular benchmark that asks how fast 8xH100s can drive a 124M-parameter model to 3.28 validation loss on FineWeb. After iterating on dozens of failed experiments (mainly algorithmic including optimizers, activations, schedules), we propose a learnable per-(layer, head) $\\tanh(\\alpha)$ gate on <a href=\"https://arxiv.org/abs/2603.09078\">Exclusive Self-Attention</a>, broadened across all non-paired attention layers, which funds a 30-step schedule cut and brings the record down to 81.2 s (-0.6 s). Our submission…</p>"
+    },
+    {
+      "link": "https://djdumpling.github.io/2026/01/31/frontier_training.html",
+      "title": "frontier model training methodologies",
+      "description": "How do labs train a frontier, multi-billion parameter model? We look towards seven open-weight frontier models: Hugging Face’s SmolLM3 , Prime Intellect’s Intellect 3 , Nous Research’s Hermes 4 , OpenAI’s gpt-oss-120b , Moonshot’s Kimi K2 , DeepSeek’s DeepSeek-R1 , and Arcee’s Trinity series . This blog is an attempt at distilling the techniques, motivations, and considerations used to train their models with an emphasis on training methodology over infrastructure. These notes are largely struct",
+      "date": "2026-01-31",
+      "topics": [
+        "llms",
+        "open-source-ai"
+      ],
+      "description_html": "<p>How do labs train a frontier, multi-billion parameter model? We look towards seven open-weight frontier models: Hugging Face’s <a href=\"https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook\">SmolLM3</a>, Prime Intellect’s <a href=\"https://arxiv.org/abs/2512.16144\">Intellect 3</a>, Nous Research’s <a href=\"https://arxiv.org/abs/2508.18255\">Hermes 4</a>, OpenAI’s <a href=\"https://arxiv.org/pdf/2508.10925\">gpt-oss-120b</a>, Moonshot’s <a href=\"https://arxiv.org/pdf/2507.20534\">Kimi K2</a>, DeepSeek’s <a href=\"https://arxiv.org/pdf/2501.12948\">DeepSeek-R1</a>, and Arcee’s <a href=\"https://github.com/arcee-ai/trinity-large-tech-report/blob/main/Arcee%20Trinity%20Large.pdf\">Trinity series</a>. This blog is an attempt at distilling the techniques, motivations, and considerations used to train their models with an emphasis on training methodology over infrastructure.</p> <p>These notes are largely structured ba…</p>"
+    }
+  ]
+}

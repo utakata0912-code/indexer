@@ -1,0 +1,39 @@
+{
+  "url": "https://jnidzwetzki.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and DWARF",
+      "description": "Tracing PostgreSQL with eBPF is a powerful technique to understand the internals of the database. However, tracing production builds of PostgreSQL (i.e., the optimized and stripped binaries that distributions ship) can be challenging due to compiler optimizations and missing debug symbols. For a long time, my pg-lock-tracer tool collection needed a debug build of PostgreSQL (i.e., a build compiled without optimizations and with debug symbols) to work properly. The tools trace the locking activit",
+      "date": "2026-12-12",
+      "topics": [
+        "postgresql",
+        "debugging"
+      ],
+      "description_html": "Tracing PostgreSQL with eBPF is a powerful technique to understand the internals of the database. However, tracing production builds of PostgreSQL (i.e., the optimized and stripped binaries that distributions ship) can be challenging due to compiler optimizations and missing debug symbols. For a long time, my pg-lock-tracer tool collection needed a debug build of PostgreSQL (i.e., a build compiled without optimizations and with debug symbols) to work properly. The tools trace the locking activit…"
+    },
+    {
+      "link": "https://jnidzwetzki.github.io/2026/11/26/memory-ordering-postgresql.html",
+      "title": "Barriers, Volatile, and Atomics: How PostgreSQL Orders Memory Accesses",
+      "description": "In the PostgreSQL source code, you will find memory and compiler barriers in various places like pg_memory_barrier() , pg_write_barrier() , pg_read_barrier() , or pg_compiler_barrier() . These macros are needed to ensure that the compiler and CPU do not reorder memory accesses in a way that would break the correctness of the code. Closely related are volatile variables and atomic operations, which you will find in the source code as well. PostgreSQL uses a process-based architecture, where a sep",
+      "date": "2026-11-26",
+      "topics": [
+        "concurrency",
+        "postgresql",
+        "programming-languages"
+      ],
+      "description_html": "<p>In the PostgreSQL source code, you will find memory and compiler barriers in various places like <code>pg_memory_barrier()</code>, <code>pg_write_barrier()</code>, <code>pg_read_barrier()</code>, or <code>pg_compiler_barrier()</code>. These macros are needed to ensure that the compiler and CPU do not reorder memory accesses in a way that would break the correctness of the code. Closely related are <code>volatile</code> variables and atomic operations, which you will find in the source code as well.</p> <p>PostgreSQL uses a process-based architecture, where a separat…</p>"
+    },
+    {
+      "link": "https://jnidzwetzki.github.io/2026/05/08/ebpf-hw-breakpoints-postgresql.html",
+      "title": "Tracing PostgreSQL Using eBPF and Hardware Breakpoints",
+      "description": "Hardware breakpoints can trigger eBPF programs when specific memory addresses are accessed, leveraging CPU hardware support for low overhead. By utilizing these hardware breakpoints, we can efficiently monitor PostgreSQL’s internal variable updates, such as transaction ID generation and OID assignment. In this post, we will discuss what hardware breakpoints are, whether they have less overhead than uprobes, and how to answer questions like “How many transaction IDs are assigned per second?” or “",
+      "date": "2026-05-08",
+      "topics": [
+        "postgresql",
+        "profiling"
+      ],
+      "description_html": "<p>Hardware breakpoints can trigger eBPF programs when specific memory addresses are accessed, leveraging CPU hardware support for low overhead. By utilizing these hardware breakpoints, we can efficiently monitor PostgreSQL’s internal variable updates, such as transaction ID generation and OID assignment. In this post, we will discuss what hardware breakpoints are, whether they have less overhead than uprobes, and how to answer questions like “How many transaction IDs are assigned per second?” or “…</p>"
+    }
+  ]
+}

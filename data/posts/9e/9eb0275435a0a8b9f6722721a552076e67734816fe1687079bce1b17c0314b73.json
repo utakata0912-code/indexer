@@ -1,0 +1,35 @@
+{
+  "url": "https://shnatsel.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://shnatsel.github.io/state-of-simd-rust-2026/",
+      "title": "The state of SIMD in Rust in 2026",
+      "description": "A lot of progress was made since last year, and I made some of it! After last year's survey I started contributing to the SIMD library that seemed the most promising. One thing led to another, and now I'm a maintainer of Fearless SIMD. To avoid a conflict of interest, I invited authors of other libraries ( std::simd , wide , pulp , macerator ) to review and provide feedback on a draft of this article. However, I retained editorial control, and all mistakes are my own. This year's survey is more",
+      "date": "2026-09-25",
+      "topics": [],
+      "description_html": "<p>A lot of progress was made since last year, and I made some of it!</p> <p>After <a href=\"https://shnatsel.medium.com/the-state-of-simd-in-rust-in-2025-32c263e5f53d\">last year's survey</a> I started contributing to the SIMD library that seemed the most promising. One thing led to another, and now I'm a maintainer of Fearless SIMD.</p> <p>To avoid a conflict of interest, I invited authors of other libraries (<code>std::simd</code>, <code>wide</code>, <code>pulp</code>, <code>macerator</code>) to review and provide feedback on a draft of this article. However, I retained editorial control, and all mistakes are my own.</p> <p>This year's survey is more in-de…</p>"
+    },
+    {
+      "link": "https://shnatsel.github.io/implementing-fma-finding-bugs-in-std/",
+      "title": "Implementing FMA and finding bugs in C and Rust standard libraries",
+      "description": "This is a story of how I tried to compute a * b + c , and found that Rust and musl libc get it subtly wrong. Fused multiply-add (FMA) computes a * b + c with only one rounding error instead of two. It's an important building block for e.g. trigonometric functions like sin(x) and cos(x) if you want to implement them accurately. It's a basic primitive that is usually implemented in hardware, but there is still some hardware out there that doesn't have it. You'd think it would be something like che",
+      "date": "2026-08-20",
+      "topics": [
+        "rust",
+        "c-programming"
+      ],
+      "description_html": "<p>This is a story of how I tried to compute <code>a * b + c</code>, and found that Rust and musl libc get it subtly wrong.</p> <p><strong>Fused multiply-add</strong> (FMA) computes <code>a * b + c</code> with only one rounding error instead of two. It's an important building block for e.g. trigonometric functions like <code>sin(x)</code> and <code>cos(x)</code> if you want to implement them accurately.</p> <p>It's a basic primitive that is usually implemented in hardware, but there is still some hardware out there that doesn't have it. You'd think it would be something like chea…</p>"
+    },
+    {
+      "link": "https://shnatsel.github.io/improving-std-simd-swizzle-dyn/",
+      "title": "Improving std::simd::swizzle_dyn",
+      "description": "Fearless SIMD recently received a pull request that started like this: Swizzles are a whole can of worm and I do not intend to figure out how we should implement this generically right now. 😄 The pull request author only wanted to convert RGBA image layouts, e.g. RGBA <-> BGRA, so we solved the immediate need by implementing a simpler version that shuffles bytes within 128-bit blocks. That way we can trivially support this operation even on 512-bit vectors on 128-bit hardware, and 512-bit hardwa",
+      "date": "2026-06-20",
+      "topics": [
+        "c++",
+        "low-level-programming"
+      ],
+      "description_html": "<p><a href=\"https://github.com/linebender/fearless_simd\">Fearless SIMD</a> recently received a <a href=\"https://github.com/linebender/fearless_simd/pull/265\">pull request</a> that started like this:</p> <blockquote> <p>Swizzles are a whole can of worm and I do not intend to figure out how we should implement this generically right now. 😄</p> </blockquote> <p>The pull request author only wanted to convert RGBA image layouts, e.g. RGBA &lt;-&gt; BGRA, so we solved the immediate need by implementing a <a href=\"https://github.com/linebender/fearless_simd/pull/266\">simpler version</a> that shuffles bytes within 128-bit blocks. That way we can trivially support this operation even on 512-bit vectors on 128-bit hardware, and 512-bit hardwa…</p>"
+    }
+  ]
+}

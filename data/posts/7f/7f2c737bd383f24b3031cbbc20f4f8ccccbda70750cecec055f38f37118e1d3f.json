@@ -1,0 +1,39 @@
+{
+  "url": "https://ronaknathani.com/index.xml",
+  "posts": [
+    {
+      "link": "https://ronaknathani.com/blog/2026/07/spend-the-ai-dividend-on-quality/",
+      "title": "Spend the AI Dividend on Quality",
+      "description": "Coding agents make quality cheaper. One thing I’ve been thinking about lately is that coding agents don’t just help us ship more software. They can help us ship better software. If you’ve used a coding agent, you’ve probably seen the agent say something like this: “I could also add X.” “We could improve this by building Y.” “Just say the word and I’ll implement it.” It’s incredibly tempting to say yes because adding another feature is almost free. But that’s rarely what makes software good. The",
+      "date": "2026-07-13",
+      "topics": [
+        "ai-coding",
+        "ai-business"
+      ],
+      "description_html": "<p>Coding agents make quality cheaper.</p> <p>One thing I’ve been thinking about lately is that coding agents don’t just help us ship more software. They can help us ship <em>better</em> software.</p> <p>If you’ve used a coding agent, you’ve probably seen the agent say something like this:</p> <blockquote> <p>“I could also add X.”</p> <p>“We could improve this by building Y.”</p> <p>“Just say the word and I’ll implement it.”</p> </blockquote> <p>It’s incredibly tempting to say yes because adding another feature is almost free. But that’s rarely what makes software good.</p> <p>The…</p>"
+    },
+    {
+      "link": "https://ronaknathani.com/blog/2026/07/keeping-external-systems-in-lockstep-with-kubernetes/",
+      "title": "A Sync Loop Is Not a Handshake: Keeping External Systems in Lockstep with Kubernetes",
+      "description": "“How do you keep an external system in lockstep with what Kubernetes knows?” Kubernetes is the source of truth for a lot of state. Which pods exist, which ones are ready to serve traffic, which ones are going away. Plenty of systems outside the cluster need that same state. A service discovery registry is the obvious one. It needs to know the exact set of endpoints that can take traffic right now. The usual answer is a controller. Watch the objects you care about, push the changes to the externa",
+      "date": "2026-07-07",
+      "topics": [
+        "kubernetes",
+        "containers",
+        "compute-clusters"
+      ],
+      "description_html": "<p>“How do you keep an external system in lockstep with what Kubernetes knows?”</p> <p>Kubernetes is the source of truth for a lot of state. Which pods exist, which ones are ready to serve traffic, which ones are going away. Plenty of systems outside the cluster need that same state. A service discovery registry is the obvious one. It needs to know the exact set of endpoints that can take traffic right now.</p> <p>The usual answer is a controller. Watch the objects you care about, push the changes to the externa…</p>"
+    },
+    {
+      "link": "https://ronaknathani.com/blog/2026/06/kubernetes-has-no-done-modeling-rollout-progress-and-success/",
+      "title": "Kubernetes Has No \"Done\": Modeling Rollout Progress and Success",
+      "description": "“When should a rollout be considered successful?” The answer is that Kubernetes gives you the signals to decide, not the decision itself. A controller is not an operation that completes. It is an always-converging loop. To a user, a rollout is a concrete event: “I deployed version X. Did it succeed or fail?” The controller does not see it that way. It moves current state towards desired state and keeps reconciling whenever they drift apart. The moments when they match are snapshots, not an endin",
+      "date": "2026-06-19",
+      "topics": [
+        "kubernetes",
+        "deployment"
+      ],
+      "description_html": "<p>“When should a rollout be considered successful?”</p> <p>The answer is that Kubernetes gives you the signals to decide, not the decision itself. A controller is not an operation that completes. It is an always-converging loop.</p> <p>To a user, a rollout is a concrete event: “I deployed version X. Did it succeed or fail?” The controller does not see it that way. It moves current state towards desired state and keeps reconciling whenever they drift apart. The moments when they match are snapshots, not an endin…</p>"
+    }
+  ]
+}

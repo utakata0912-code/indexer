@@ -1,0 +1,39 @@
+{
+  "url": "https://aparcar.org/index.xml",
+  "posts": [
+    {
+      "link": "https://aparcar.org/100-reproducible-openwrt/",
+      "title": "100% Reproducible OpenWrt",
+      "description": "This one has been cooking for a long time. tl;dr: OpenWrt (SNAPSHOT) is now 100% reproducible, see here I planned a blog post like this back in 2019 when I first worked on the reproducibility of OpenWrt. The work was initially fueled by h01ger , who kindly invited me to the Reproducible Builds Summit 2019 in Marrakesh . Discussions at the conference motivated me to look into rebuilding firmware rather than building twice in different environments . Previous OpenWrt CI tests would build the same",
+      "date": "2026-10-19",
+      "topics": [
+        "openwrt",
+        "firmware"
+      ],
+      "description_html": "<p>This one has been cooking for a long time.</p> <blockquote> <p>tl;dr: OpenWrt (SNAPSHOT) is now 100% reproducible, see <a href=\"https://rebuilder-01.infra.openwrt.org\">here</a></p> </blockquote> <p>I planned a blog post like this back in 2019 when I first worked on the reproducibility of OpenWrt. The work was initially fueled by <a href=\"http://layer-acht.org/thinking/\">h01ger</a>, who kindly invited me to the <a href=\"https://reproducible-builds.org/events/Marrakesh2019/\">Reproducible Builds Summit 2019 in Marrakesh</a>. Discussions at the conference motivated me to look into <em>rebuilding firmware</em> rather than <em>building twice in different environments</em>. <a href=\"https://tests.reproducible-builds.org/openwrt/openwrt.html\">Previous OpenWrt CI tests</a> would build the same Ope…</p>"
+    },
+    {
+      "link": "https://aparcar.org/multi-wan-over-wireguard-on-openwrt/",
+      "title": "Multi-WAN over WireGuard on OpenWrt",
+      "description": "For the last two years I ogranized the IT infrastructure of a small festival, including providing internet access for the crew. The festival is located in a rural area, specifically an old airport on a hill, with now celluar coverage and no fixed internet connection. The only way reasonable way to provide Internet access is via satellite, namely Starlink. Providing uplink for multiple hundgred crew members in the weeks before the festival revealed two challenges for the uplink:",
+      "date": "2025-02-08",
+      "topics": [
+        "openwrt",
+        "networking",
+        "home-networking"
+      ],
+      "description_html": "<p>For the last two years I ogranized the IT infrastructure of a small festival, including providing internet access for the crew. The festival is located in a rural area, specifically an old airport on a hill, with now celluar coverage and no fixed internet connection. The only way reasonable way to provide Internet access is via satellite, namely Starlink.</p> <p>Providing uplink for multiple hundgred crew members in the weeks before the festival revealed two challenges for the uplink:</p>"
+    },
+    {
+      "link": "https://aparcar.org/openwrt-with-wireguard-vpn-ipv6/",
+      "title": "OpenWrt with Wireguard VPN (IPv6)",
+      "description": "This is a follow up on the previous post on how to set up Wireguard . In case IPv6 traffic on OpenWrt clients should be handled as well, this post describes how to distribute a IPv6 subnet to clients of the tunnel server. The setup assumes that the tunnel server uses an IPv6 subnet that is big enough to split into multiple smaller networks. In this setup the tunnel server has a /64 subnet and distributes /80 networks to clients.",
+      "date": "2021-10-27",
+      "topics": [
+        "openwrt",
+        "vpn"
+      ],
+      "description_html": "<blockquote> <p>This is a follow up on the previous post on <a href=\"https://aparcar.org/openwrt-with-wireguard-vpn/\">how to set up Wireguard</a>.</p> </blockquote> <p>In case IPv6 traffic on OpenWrt clients should be handled as well, this post describes how to distribute a IPv6 subnet to clients of the tunnel server.</p> <p>The setup assumes that the tunnel server uses an IPv6 subnet that is big enough to split into multiple smaller networks. In this setup the tunnel server has a <code>/64</code> subnet and distributes <code>/80</code> networks to clients.</p>"
+    }
+  ]
+}

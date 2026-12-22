@@ -1,0 +1,37 @@
+{
+  "url": "https://www.hackerstack.org/rss/",
+  "posts": [
+    {
+      "link": "https://www.hackerstack.org/practical-kubernetes-tips-for-everyday-ops/",
+      "title": "Practical Kubernetes Tips for Everyday Ops",
+      "description": "Formating outputs Listing resources Here is an example kubectl command to list resource of type pod: $ kubectl -n kube-system get pods NAME READY STATUS RESTARTS AGE coredns-7d764666f9-q7mlf 1/1 Running 0 17m etcd-minikube 1/1 Running 0 17m kube-apiserver-minikube 1/1 Running 0 17m kube-controller-manager-minikube 1/1 Running 0 17m kube-proxy-6p24v 1/1 Running 0 17m kube-scheduler-minikube 1/1 Running 0 17m storage-provisioner 1/1 Running 1 (16m ago) 17m This is the default output. You can use t",
+      "date": "2026-10-21",
+      "topics": [
+        "kubernetes"
+      ],
+      "description_html": " <h3>Formating outputs</h3> <h4>Listing resources</h4> <img src=\"https://digitalpress.fra1.cdn.digitaloceanspaces.com/bzg4z45/2026/10/photo-1683530332951-5d09fcc37457.webp\" alt=\"Practical Kubernetes Tips for Everyday Ops\"><p>Here is an example <code>kubectl</code> command to list resource of type pod:</p> <pre><code>$ kubectl -n kube-system get pods\nNAME                               READY   STATUS    RESTARTS      AGE\ncoredns-7d764666f9-q7mlf           1/1     Running   0             17m\netcd-minikube                      1/1     Running   0             17m\nkube-apiserver-minikube            1/1     Running   0             17m\nkube-controller-manager-minikube   1/1     Running   0             17m\nkube-proxy-6p24v                   1/1     Running   0             17m\nkube-scheduler-minikube            1/1     Running   0             17m\nstorage-provisioner                1/1     Running   1 (16m ago)   17m\n</code></pre> <p>This is the default output. You can use t…</p>"
+    },
+    {
+      "link": "https://www.hackerstack.org/linux-uefi-secure-boot-with-systemd-boot/",
+      "title": "Linux UEFI Secure Boot with systemd-boot",
+      "description": "What is UEFI UEFI stands for Unified Extended Firmware Interface. It is a sofware extension that runs with BIOS (shipped into the motherboard) and brings modern features to the boot process. Unlike BIOS, UEFI has the ability to read and load operating systems from modern block devices like SSD (Solid State Drive), partitions like LVM and RAID or block devices formatted with the modern GUID Partition Table (GPT). Where are UEFI settings stored UEFI settings are stored inside the NVRAM (Non-volati",
+      "date": "2026-10-18",
+      "topics": [
+        "uefi",
+        "secure-boot",
+        "bootloaders"
+      ],
+      "description_html": " <h3>What is UEFI</h3> <img src=\"https://digitalpress.fra1.cdn.digitaloceanspaces.com/bzg4z45/2026/10/photo-1523961131990-5ea7c61b2107.webp\" alt=\"Linux UEFI Secure Boot with systemd-boot\"><p>UEFI stands for Unified Extended Firmware Interface. It is a sofware extension that runs with <a href=\"https://www.hackerstack.org/understanding-bios-and-uefi/#bios-basic-inputoutput-system\">BIOS</a> (shipped into the motherboard) and brings modern features to the boot process.</p> <p>Unlike BIOS, UEFI has the ability to read and load operating systems from modern block devices like SSD (Solid State Drive), partitions like LVM and RAID or block devices formatted with the modern GUID Partition Table (GPT).</p> <h3>Where are UEFI settings stored</h3> <p>UEFI settings are stored inside the NVRAM (Non-volati…</p>"
+    },
+    {
+      "link": "https://www.hackerstack.org/gitlab-ci-workbook-hands-on-ci-cd-essentials/",
+      "title": "GitLab CI Workbook - Hands‑On CI/CD Essentials",
+      "description": "Pipelines Pipelines | .gitlab-ci.yml reference The Gitlab CI feature creates a pipeline to run tasks according to the main Gitlab CI configuration file: the .gitlab-ci.yml . Tasks that run inside a Gitlab CI/CD pipeline are called jobs and run inside specific stages. Stages are used to organize jobs execution. Jobs run inside runners that should be available for the Gitlab project. The list of stages that are available for a Gitlab CI pipeline is declared inside the .gitlab-ci.yml file as follow",
+      "date": "2026-09-25",
+      "topics": [
+        "gitlab"
+      ],
+      "description_html": " <h3>Pipelines</h3> <img src=\"https://digitalpress.fra1.cdn.digitaloceanspaces.com/bzg4z45/2026/09/photo-7493163131990-5ea7c91b2107.webp\" alt=\"GitLab CI Workbook - Hands‑On CI/CD Essentials\"><p><a href=\"https://docs.gitlab.com/ci/pipelines/?ref=hackerstack.org\">Pipelines</a> | <a href=\"https://docs.gitlab.com/ci/yaml/?ref=hackerstack.org\">.gitlab-ci.yml reference</a></p> <p>The Gitlab CI feature creates a pipeline to run tasks according to the main Gitlab CI configuration file: the <a href=\"https://docs.gitlab.com/ci/yaml/?ref=hackerstack.org\">.gitlab-ci.yml</a>.</p> <p>Tasks that run inside a Gitlab CI/CD pipeline are called <a href=\"https://www.hackerstack.org/gitlab-ci-workbook-hands-on-ci-cd-essentials/#jobs\">jobs</a> and run inside specific stages. Stages are used to organize jobs execution. Jobs run inside <a href=\"https://www.hackerstack.org/gitlab-ci-workbook-hands-on-ci-cd-essentials/#runners\">runners</a> that should be available for the Gitlab project.</p> <p>The list of stages that are available for a Gitlab CI pipeline is declared inside the <code>.gitlab-ci.yml</code> file as follows…</p>"
+    }
+  ]
+}

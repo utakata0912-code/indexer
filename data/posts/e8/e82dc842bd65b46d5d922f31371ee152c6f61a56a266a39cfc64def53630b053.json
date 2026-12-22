@@ -1,0 +1,36 @@
+{
+  "url": "https://arcanenibble.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://arcanenibble.com/how-to-call-linux-code-from-a-wine-process.html",
+      "title": "How to call Linux code from a Wine process",
+      "description": "But why? There has been a longstanding shitpost that \"Win32 is the stable Linux ABI\". A huge amount of software (including/especially older games) designed for Windows works just as well (or sometimes better ) on Linux when running via Wine / Proton . Meanwhile, the solutions for robustly packaging user-facing software for Linux continue to remain in flux with various technical issues that \"someone\" really ought to fix. As a complementary solution to fixing Linux software distribution problems,",
+      "date": "2026-07-04",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<h1>But why?</h1> <p>There has been a longstanding shitpost that \"Win32 is the stable Linux ABI\". A <em>huge</em> amount of software (including/especially older games) designed for Windows works just as well (or sometimes <em>better</em>) on Linux when running via <a href=\"https://www.winehq.org/\">Wine</a>/<a href=\"https://github.com/valvesoftware/proton\">Proton</a>. Meanwhile, the solutions for robustly packaging user-facing software for Linux continue to remain in flux with various technical issues that \"someone\" really ought to fix.</p> <p>As a complementary solution to fixing Linux software distribution problems, supp…</p>"
+    },
+    {
+      "link": "https://arcanenibble.com/demystifying-systems-programming-linux-android-binder-driver.html",
+      "title": "Demystifying systems programming: Linux (Android) binder driver",
+      "description": "Introduction Binder is an IPC mechanism pretty much only used on Android (although it didn't originate there). Even though Android uses a Linux kernel, the software running on top of that kernel looks very different from a \"typical\" Linux system. Much of what makes Android \"actually work like Android\" probably involves Binder under the hood. Linux already has a ton of IPC mechanisms, such as pipes , FIFOs (also called \"named pipes\"), sockets (networking and networking-adjacent protocols), System",
+      "date": "2026-05-11",
+      "topics": [
+        "android",
+        "network-protocols"
+      ],
+      "description_html": "<h1>Introduction</h1> <p><em>Binder</em> is an IPC mechanism pretty much only used on Android (although it didn't originate there). Even though Android uses a Linux kernel, the software running on top of that kernel looks very different from a \"typical\" Linux system. Much of what makes Android \"actually work like Android\" probably involves Binder under the hood.</p> <p>Linux already has a ton of IPC mechanisms, such as <a href=\"https://man7.org/linux/man-pages/man2/pipe.2.html\">pipes</a>, <a href=\"https://man7.org/linux/man-pages/man3/mkfifo.3.html\">FIFOs</a> (also called \"named pipes\"), <a href=\"https://man7.org/linux/man-pages/man2/socket.2.html\">sockets</a> (networking and networking-adjacent protocols), <a href=\"https://man7.org/linux/man-pages/man7/svipc.7.html\">System…</a></p>"
+    },
+    {
+      "link": "https://arcanenibble.com/hardware-hotplug-events-on-linux-the-gory-details.html",
+      "title": "Hardware hotplug events on Linux, the gory details",
+      "description": "tl;dr go here One day, I suddenly wondered how to detect when a USB device is plugged or unplugged from a computer running Linux. For most users, this would be solved by relying on libusb . However, the use case I was investigating might not actually want to do so, and so this led me down a poorly-documented rabbit hole. udev By browsing the libusb source code , we can see that there are two hotplug backends: linux_netink.c and linux_udev.c . What is the difference? If we pull up the original co",
+      "date": "2026-03-01",
+      "topics": [
+        "usb"
+      ],
+      "description_html": "<p>tl;dr go <a href=\"https://arcanenibble.com/hardware-hotplug-events-on-linux-the-gory-details.html#format\">here</a></p> <p>One day, I suddenly wondered how to detect when a USB device is plugged or unplugged from a computer running Linux. For most users, this would be solved by relying on <a href=\"https://libusb.sourceforge.io/api-1.0/libusb_hotplug.html\">libusb</a>. However, the use case I was investigating might not actually <em>want</em> to do so, and so this led me down a poorly-documented rabbit hole.</p> <h1>udev</h1> <p>By browsing the <a href=\"https://github.com/libusb/libusb/tree/7ff29f2cd35604ad146dadb7466d7c7c83c43e63/libusb/os\">libusb source code</a>, we can see that there are two hotplug backends: <code>linux_netink.c</code> and <code>linux_udev.c</code>. What is the difference?</p> <p>If we pull up the <a href=\"https://github.com/libusb/libusb/commit/6853291ed0c7a783d01be3f8813988fc6e5c5ac3\">original commi…</a></p>"
+    }
+  ]
+}

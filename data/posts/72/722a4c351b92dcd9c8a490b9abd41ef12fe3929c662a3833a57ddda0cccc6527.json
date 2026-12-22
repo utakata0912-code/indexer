@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.nawaz.org/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.nawaz.org/posts/2026/Dec/adding-more-raytraced-pelicans/",
+      "title": "Adding More Raytraced Pelicans",
+      "description": "It’s been over a year since I last updated the Pelicans on a bicycle . I wrote a script to quickly help me generate the images by providing the models as the input. In addition to the Anthropic, OpenAI and Gemini models, I also added DeepSeek, GLM and a few Kimi models. I won’t go over all the new additions here, but here are some highlights: Anthropic Sonnet 5.5 was the first Sonnet to make a decent Pelican: And it added a helmet on it! Opus 5 was the first semi-decent Pelican in the Opus famil",
+      "date": "2026-12-19",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>It’s been over a year since I last updated the <a href=\"https://blog.nawaz.org/posts/2025/Oct/pelican-on-a-bike-raytracer-edition/\">Pelicans on a bicycle</a>.</p> <p>I wrote a script to quickly help me generate the images by providing the models as the input. In addition to the Anthropic, OpenAI and Gemini models, I also added DeepSeek, GLM and a few Kimi models.</p> <p>I won’t go over all the new additions here, but here are some highlights:</p> <h2>Anthropic</h2> <p>Sonnet 5.5 was the first Sonnet to make a decent Pelican:</p> <a href=\"https://blog.nawaz.org/images/pelican/claude-sonnet-5.5.png\"> <img alt=\"A helmeted pelican rides a red bicycle, with its wings on the handlebars.\" src=\"https://blog.nawaz.org/images/pelican/claude-sonnet-5.5.png\"> </a> <p>And it added a helmet on it!</p> <p>Opus 5 was the first semi-decent Pelican in the Opus family…</p>"
+    },
+    {
+      "link": "https://blog.nawaz.org/posts/2026/Dec/fixing-my-hauppauge-tv-tuner-card-on-linux/",
+      "title": "Fixing my Hauppauge TV Tuner Card on Linux",
+      "description": "In March, my TV tuner card on my Linux machine stopped working. I couldn’t watch any of my channels. As a result, the DVR in Plex stopped recording my shows. I spent more than a day trying to root cause the problem. I figured out that a kernel upgrade caused the failure. But why it worked in the previous kernel - I didn’t know. Today I unleashed the LLM on the problem. It turns out that the old kernel had a config setting ( CONFIG_PCI_MMCONFIG ) that was not set, whereas in the newer kernel it d",
+      "date": "2026-12-01",
+      "topics": [
+        "hardware-troubleshooting",
+        "smart-tvs",
+        "linux-kernel"
+      ],
+      "description_html": "<p>In March, my TV tuner card on my Linux machine stopped working. I couldn’t watch any of my channels. As a result, the DVR in Plex stopped recording my shows.</p> <p>I spent more than a day trying to root cause the problem. I figured out that a kernel upgrade caused the failure. But why it worked in the previous kernel - I didn’t know.</p> <p>Today I unleashed the LLM on the problem. It turns out that the old kernel had a config setting (CONFIG_PCI_MMCONFIG) that was not set, whereas in the newer kernel it def…</p>"
+    },
+    {
+      "link": "https://blog.nawaz.org/posts/2026/Apr/all-the-movies-ive-ever-watched/",
+      "title": "All the Movies I’ve Ever Watched",
+      "description": "I’ve watched a lot of movies in my life. During the winter break of 1998, I started rating them on IMDB . I tried to remember all the movies I’d seen up to that point and rated those. I have rated every movie I’ve seen since. For years I worried that I would lose access to all my ratings data. IMDB did not provide an API , and knowing Amazon owned IMDB , I felt insecure about the plug being pulled one day. A few months ago I finally wrote a script to download the data and present it in a nice fo",
+      "date": "2026-04-03",
+      "topics": [
+        "movies",
+        "ratings"
+      ],
+      "description_html": "<p>I’ve watched a lot of movies in my life.</p> <p>During the winter break of 1998, I started rating them on <a href=\"https://www.imdb.com/\">IMDB</a>. I tried to remember all the movies I’d seen up to that point and rated those. I have rated every movie I’ve seen since.</p> <p>For years I worried that I would lose access to all my ratings data. IMDB did not provide an API, and knowing Amazon owned IMDB, I felt insecure about the plug being pulled one day.</p> <p>A few months ago I finally wrote a script to download the data and present it in a nice form.</p>…"
+    }
+  ]
+}

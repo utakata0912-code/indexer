@@ -1,0 +1,35 @@
+{
+  "url": "https://andrewphunter.com/index.xml",
+  "posts": [
+    {
+      "link": "https://andrewphunter.com/writing/three-patterns-for-enterprise-ai-agents/",
+      "title": "Three Patterns for Enterprise AI Agents",
+      "description": "If you’ve read Agents in Production and Agentic Systems, Outside In , you may have noticed I made the same architectural decision twice. I started with an enterprise application, worked out what it was responsible for and then figured out where I could use a model. I gave away my bias back in March when I described an agent as “an actor, with inference where the decision used to be.” Quite a few teams start with a capable model and work out how to give it access to the enterprise. You can arrive",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>If you’ve read <a href=\"https://andrewphunter.com/series/agents-in-production/\">Agents in Production</a> and <a href=\"https://andrewphunter.com/series/agentic-systems-outside-in/\">Agentic Systems, Outside In</a>, you may have noticed I made the same architectural decision twice. I started with an enterprise application, worked out what it was responsible for and then figured out where I could use a model.</p> <p>I gave away my bias back in March when I <a href=\"https://andrewphunter.com/writing/agents-are-actors-with-intent/\">described an agent</a> as “an actor, with inference where the decision used to be.”</p> <p>Quite a few teams start with a capable model and work out how to give it access to the enterprise. You can arrive…</p>"
+    },
+    {
+      "link": "https://andrewphunter.com/writing/know-whether-the-work-was-useful/",
+      "title": "Know Whether the Work Was Useful",
+      "description": "I’d like to make the problem we left in Part 6 a little worse. The alternate model took three seconds to tell the rep the customer owed a redelivery fee. It quoted the agreement accurately and missed an exception two paragraphs down. Suppose we ask a second model to grade the answer using those same passages. It passes. At that point we’ve established that two models can read the same paragraph. Someone in billing gets to straighten this out when the customer calls back. How do we find the custo",
+      "date": "2026-12-14",
+      "topics": [
+        "customers"
+      ],
+      "description_html": "<p>I’d like to make the problem we left in <a href=\"https://andrewphunter.com/writing/make-capacity-cost-and-failover-part-of-the-design/\">Part 6</a> a little worse. The alternate model took three seconds to tell the rep the customer owed a redelivery fee. It quoted the agreement accurately and missed an exception two paragraphs down.</p> <p>Suppose we ask a second model to grade the answer using those same passages. It passes. At that point we’ve established that two models can read the same paragraph.</p> <p>Someone in billing gets to straighten this out when the customer calls back. <strong>How do we find the custo…</strong></p>"
+    },
+    {
+      "link": "https://andrewphunter.com/writing/make-capacity-cost-and-failover-part-of-the-design/",
+      "title": "Make Capacity, Cost and Failover Part of the Design",
+      "description": "At 9 a.m. a rep takes a call about a redelivery fee. The overnight job is still reviewing ten thousand similar charges. Both use the same model to read the carrier agreements, and the customer is waiting. Would a second region help? Maybe. Another GPU fleet could take the overnight work. A second endpoint on the same exhausted account quota buys us nothing. I’d start by finding out what the rep is waiting for.",
+      "date": "2026-12-13",
+      "topics": [
+        "gpu"
+      ],
+      "description_html": "<p>At 9 a.m. a rep takes a call about a redelivery fee. The overnight job is still reviewing ten thousand similar charges. Both use the same model to read the carrier agreements, and the customer is waiting. Would a second region help?</p> <p>Maybe. Another GPU fleet could take the overnight work. A second endpoint on the same exhausted account quota buys us nothing. I’d start by finding out what the rep is waiting for.</p>"
+    }
+  ]
+}

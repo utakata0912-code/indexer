@@ -1,0 +1,38 @@
+{
+  "url": "https://json-structure.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://json-structure.org/2026/12/09/json-structure-draft-updates.html",
+      "title": "What's New in the December JSON Structure Drafts",
+      "description": "Eight updated JSON Structure Internet-Drafts are now on the Internet Engineering Task Force (IETF) Datatracker. These are drafts, not finished standards. The changes I want to call out are the ones that affect what a processor accepts and what a reader can learn from a schema. A list of known values need not be a closed list Suppose a device reports a status string. You know about idle and running , but newer devices can send a status your software has not seen. In Core -05 , you can write this",
+      "date": "2026-12-09",
+      "topics": [
+        "json"
+      ],
+      "description_html": "<p>Eight updated JSON Structure Internet-Drafts are now on the Internet Engineering Task Force (IETF) Datatracker. These are drafts, not finished standards. The changes I want to call out are the ones that affect what a processor accepts and what a reader can learn from a schema.</p> <h2>A list of known values need not be a closed list</h2> <p>Suppose a device reports a status string. You know about <code>idle</code> and <code>running</code>, but newer devices can send a status your software has not seen. In <a href=\"https://datatracker.ietf.org/doc/html/draft-vasters-json-structure-core-05#enum-keyword\">Core <code>-05</code></a>, you can write this fr…</p>"
+    },
+    {
+      "link": "https://json-structure.org/2026/11/10/using-structurize-through-mcp.html",
+      "title": "Using Structurize Through MCP",
+      "description": "Structurize exposes its conversion catalog through a local Model Context Protocol (MCP) server. An MCP client can discover a conversion, inspect its options, invoke it, and examine the generated files. MCP and CLI invoke the same converter implementation. Resolve imports before conversion. The Structurize converters tested here follow local references but do not implement $import or $importdefs . Structurize parses the closed schema, follows local references, applies its target policy, and write",
+      "date": "2026-11-10",
+      "topics": [
+        "mcp",
+        "serialization",
+        "module-imports"
+      ],
+      "description_html": "<p>Structurize exposes its conversion catalog through a local Model Context Protocol (MCP) server. An MCP client can discover a conversion, inspect its options, invoke it, and examine the generated files. MCP and CLI invoke the same converter implementation.</p> <p>Resolve imports before conversion. The Structurize converters tested here follow local references but do not implement <code>$import</code> or <code>$importdefs</code>.</p> <p>Structurize parses the closed schema, follows local references, applies its target policy, and writes…</p>"
+    },
+    {
+      "link": "https://json-structure.org/2026/11/06/three-clocks-in-one-observation.html",
+      "title": "Three Clocks in One Observation",
+      "description": "Keep separate timestamps for separate events. A weather observation can carry three: phenomenonTime says when the value applied to the world, resultTime says when the result became available, and ingestionTime says when a declared receiving system accepted the record. The values may be close or even equal, but a generic timestamp leaves consumers guessing which event it records. A weather observation with three timestamps This station samples air temperature, computes a quality-controlled result",
+      "date": "2026-11-06",
+      "topics": [
+        "clocks",
+        "weather"
+      ],
+      "description_html": "<p>Keep separate timestamps for separate events. A weather observation can carry three:</p> <p><a href=\"https://json-structure.github.io/semantic-annotations/draft-vasters-json-structure-sem-ann.html#phenomenon-time\"><code>phenomenonTime</code></a> says when the value applied to the world, <a href=\"https://json-structure.github.io/semantic-annotations/draft-vasters-json-structure-sem-ann.html#result-time\"><code>resultTime</code></a> says when the result became available, and <a href=\"https://json-structure.github.io/semantic-annotations/draft-vasters-json-structure-sem-ann.html#ingestion-time\"><code>ingestionTime</code></a> says when a declared receiving system accepted the record. The values may be close or even equal, but a generic <code>timestamp</code> leaves consumers guessing which event it records.</p> <h2>A weather observation with three timestamps</h2> <p>This station samples air temperature, computes a quality-controlled result…</p>"
+    }
+  ]
+}

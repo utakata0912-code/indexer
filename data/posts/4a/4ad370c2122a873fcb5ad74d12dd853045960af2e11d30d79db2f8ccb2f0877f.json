@@ -1,0 +1,35 @@
+{
+  "url": "https://gctl.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://gctl.io/blog/2026/an-exploration-of-the-vmm-in-10-20-30-years/",
+      "title": "An exploration of the VMM in 10, 20 and 30 years",
+      "description": "“The most dangerous phrase in the language is, ‘We’ve always done it this way.’” — Rear Admiral Grace Hopper Grace Hopper in her office in Washington DC, 1978. Photo: Lynn Gilbert , CC BY-SA 4.0 , cropped. What would a virtual machine monitor look like if it were ten years ahead of everything we have today? What about twenty years ahead? Thirty? I have been turning this question over for a while, and this post is my exploration of it. It is not a prediction. Nobody in 1996 would have predicted 2",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": " <img src=\"https://gctl.io/assets/img/posts/2026-12-14-grace-hopper-1978.jpg\" alt=\"Black-and-white photograph of Grace Hopper in her naval uniform, arms folded, standing in front of the cabinets of a DEC PDP-11 computer, with tape reels on top and a badge reading You're the Boss.\"> <blockquote> <p>“The most dangerous phrase in the language is, ‘We’ve always done it this way.’”</p> <p>— Rear Admiral Grace Hopper</p> </blockquote> <p>Grace Hopper in her office in Washington DC, 1978. Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Grace_Murray_Hopper,_in_her_office_in_Washington_DC,_1978,_%C2%A9Lynn_Gilbert.jpg\">Lynn Gilbert</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>, cropped.</p> <p>What would a virtual machine monitor look like if it were ten years ahead of everything we have today? What about twenty years ahead? Thirty?</p> <p>I have been turning this question over for a while, and this post is my exploration of it. <strong>It is not a prediction.</strong> Nobody in 1996 would have predicted 202…</p>"
+    },
+    {
+      "link": "https://gctl.io/blog/2026/microvms-from-scratch-is-out/",
+      "title": "My book, microVMs from Scratch, is out",
+      "description": "My book is out! 🎉 It is called microVMs from Scratch: KVM, virtio and Firecracker in Rust , and you can get it on Leanpub or Gumroad today. If you have ever called an AWS Lambda function, a tiny virtual machine started, ran your code and was thrown away. That small machine is a microVM . The book is about how one works, and you learn it the slow, honest way: by building one. 🤔 Why I wrote it I kept running into the same wall. The pieces of this subject are all out there, and many of them are exc",
+      "date": "2026-11-20",
+      "topics": [
+        "aws-lambda",
+        "virtualization"
+      ],
+      "description_html": " <img src=\"https://gctl.io/assets/img/posts/2026-11-21-microvm-book-banner.png\" alt=\"Hand-drawn banner on dotted notebook paper: microVMs from Scratch. KVM, virtio and Firecracker, in Rust. Build a tiny virtual machine. Boot Linux in it. The book's real cover, a red title band over an exploded stack of layers from host hardware up to the guest program, taped to the page, with a pink sticky note reading out now and a yellow one reading free sample, free updates.\"> <p>My book is out! 🎉 It is called <strong><a href=\"https://leanpub.com/microvm-book\">microVMs from Scratch: KVM, virtio and Firecracker in Rust</a></strong>, and you can get it on Leanpub or <a href=\"https://ishworgurung.gumroad.com/l/microvm-book\">Gumroad</a> today.</p> <p>If you have ever called an AWS Lambda function, a tiny virtual machine started, ran your code and was thrown away. That small machine is a <em>microVM</em>. The book is about how one works, and you learn it the slow, honest way: by building one.</p> <h2>🤔 Why I wrote it</h2> <p>I kept running into the same wall. The pieces of this subject are all out there, and many of them are excel…</p>"
+    },
+    {
+      "link": "https://gctl.io/blog/2026/teleporting-a-running-counter-across-cpus/",
+      "title": "Teleporting a running counter across x86, Arm and RISC-V",
+      "description": "What if a running program could pick up and move, without restarting? Imagine it counting, part way through its loop. You pause it on an Intel machine and set it down on an Arm machine, and it carries on from the very same number. Then you hand it to a RISC-V machine, and it carries on again. No restart, no lost work, and no care for which chip is underneath. If that worked, a program would no longer belong to the machine it started on. Intel, Arm and RISC-V chips speak three different machine l",
+      "date": "2026-11-19",
+      "topics": [
+        "syscall-tracing",
+        "unix-processes"
+      ],
+      "description_html": " <img src=\"https://gctl.io/assets/img/posts/2026-11-20-teleport-banner.png\" alt=\"Hand-drawn banner on dotted notebook paper: Teleporting a running counter. x86-64 to Arm to RISC-V to x86-64, mid-loop. No restart. No lost iteration. Four chips, x86-64 Intel, Arm aarch64, RISC-V riscv64 and x86-64 AMD, are joined by arrows labelled pause, move, resume, with yellow sticky notes reading counter 1000, 2000, 3000 and 4000.\"> <p>What if a running program could pick up and move, without restarting? Imagine it counting, part way through its loop. You pause it on an Intel machine and set it down on an Arm machine, and it carries on from the very same number. Then you hand it to a RISC-V machine, and it carries on again. No restart, no lost work, and no care for which chip is underneath. If that worked, a program would no longer belong to the machine it started on.</p> <p>Intel, Arm and RISC-V chips speak three different machine l…</p>"
+    }
+  ]
+}

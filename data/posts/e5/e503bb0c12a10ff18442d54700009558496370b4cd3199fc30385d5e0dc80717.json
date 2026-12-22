@@ -1,0 +1,37 @@
+{
+  "url": "https://freebird.in/feed/",
+  "posts": [
+    {
+      "link": "https://freebird.in/how-to-check-whether-sshd-on-linux-is-post-quantum-cryptography-ready/",
+      "title": "How to check whether SSHD on Linux is Post Quantum Cryptography ready ?",
+      "description": "NSA has advised Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems. This will create upgrade cycles similar to Y2K. One of the quick items is to secure transport layer. Many has tools to test for PQC readiness in domain SSL like https://www.wiz.io/pqc-tester One of the other low hanging fruits with readily available solution is SSH with OpenSSH publishing support. (WireGurard, we are looking at you!) To check whether your Linux SSH server ( sshd ) uses Post-Qu",
+      "date": "2026-12-03",
+      "topics": [
+        "ssh",
+        "post-quantum"
+      ],
+      "description_html": " <p>NSA has <a href=\"https://web.archive.org/web/20261203062730/https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">advised</a> Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems. This will create upgrade cycles similar to Y2K. One of the quick items is to secure transport layer. </p> <p>Many has tools to test for PQC readiness in domain SSL like <a href=\"https://www.wiz.io/pqc-tester\">https://www.wiz.io/pqc-tester</a></p> <p>One of the other low hanging fruits with readily available solution is SSH with OpenSSH publishing support. (WireGurard, we are looking at you!) </p> <p></p> <p>To check whether your Linux SSH server (<code>sshd</code>) uses Post-Quan…</p>"
+    },
+    {
+      "link": "https://freebird.in/cve-2026-98432-mitigation-script-for-ubuntu/",
+      "title": "CVE-2026-98432 mitigation script for Ubuntu",
+      "description": "There is a severe TCP Use-After-Free: CVE-2026-98432 without proper mitigation via stock Linux Kernels from Ubuntu. However Ubuntu has published an advisory. Here is a script that applies temporary mitigation on Ubuntu This script is based on the advisory : https://web.archive.org/web/20261103091553/https://ubuntu.com/security/CVE-2026-98432 How to run: bash cve-2026-98432-mitigation.sh apply The script: #! /usr/bin/env bash # # Mitigation for CVE-2026-98432 (Linux kernel IPv4 TCP ireq_opt use-a",
+      "date": "2026-11-03",
+      "topics": [
+        "cve",
+        "network-protocols"
+      ],
+      "description_html": " <p>There is a severe TCP Use-After-Free: CVE-2026-98432 without proper mitigation via stock Linux Kernels from Ubuntu. However Ubuntu has published an advisory. Here is a script that applies temporary mitigation on Ubuntu<br><br>This script is based on the advisory : <a href=\"https://web.archive.org/web/20261103091553/https://ubuntu.com/security/CVE-2026-98432\">https://web.archive.org/web/20261103091553/https://ubuntu.com/security/CVE-2026-98432</a></p> <p>How to run:<br><br>bash cve-2026-98432-mitigation.sh apply</p> <p><strong>The script:</strong></p> <p></p> <table> <tbody><tr> <td></td> <td>#!/usr/bin/env bash</td> </tr> <tr> <td></td> <td>#</td> </tr> <tr> <td></td> <td># Mitigation for CVE-2026-98432 (Linux kernel IPv4 TCP ireq_opt use-afte…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://freebird.in/date-with-a-scammer-vulture/",
+      "title": "Date with a scammer",
+      "description": "TLDR ; I had the “opportunity” to interact with a recruitment scammer and test their “code base” using the software reliability and security tool called Vulture which I am building. This post discusses the encounter, successful analysis and detection of the codebase with my tool and a discussion of the codebase with the backdoor. Shout-out : Beware of job offers/business/partnership proposals do research. Never download/clone/run unknown software or source code on your computers. The Recruitment",
+      "date": "2026-09-09",
+      "topics": [
+        "scams"
+      ],
+      "description_html": " <p><strong><em>TLDR</em>; </strong>I had the “opportunity” to interact with a recruitment scammer and test their “code base” using the software reliability and security tool called <strong><a href=\"https://github.com/bobinson/vulture\">Vulture</a></strong> which I am building. This post discusses the encounter, successful analysis and detection of the codebase with my tool and a discussion of the codebase with the backdoor.</p> <p><strong>Shout-out : Beware of job offers/business/partnership proposals do research. Never download/clone/run unknown software or source code on your computers.</strong></p> <h2>The Recruitment…</h2>"
+    }
+  ]
+}

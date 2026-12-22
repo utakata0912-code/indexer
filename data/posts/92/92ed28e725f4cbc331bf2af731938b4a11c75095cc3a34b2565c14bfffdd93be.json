@@ -1,0 +1,37 @@
+{
+  "url": "https://brudtkuhl.com/blog/feed.atom",
+  "posts": [
+    {
+      "link": "https://brudtkuhl.com/blog/finding-broken-link-sources/",
+      "title": "Finding the Pages Behind Broken Links",
+      "description": "Broken links are the most ordinary audit task there is, and one where the output is easy to get wrong. Most broken link reports give you the dead URLs. That's the easy half. A crawler fetches a page, gets a 404, and writes it down. The harder half is knowing which pages contain the link, because that's where someone has to make the edit. Recording the link, not just the response When Calm Toad crawls a site, it records each internal link it finds along with the page it came from. That means ever",
+      "date": "2026-12-18",
+      "topics": [
+        "links",
+        "urls",
+        "web-crawlers"
+      ],
+      "description_html": " <p>Broken links are the most ordinary audit task there is, and one where the output is easy to get wrong.</p> <p>Most broken link reports give you the dead URLs. That's the easy half. A crawler fetches a page, gets a 404, and writes it down. The harder half is knowing which pages contain the link, because that's where someone has to make the edit.</p> <h3>Recording the link, not just the response</h3> <p>When Calm Toad crawls a site, it records each internal link it finds along with the page it came from. That means ever…</p>"
+    },
+    {
+      "link": "https://brudtkuhl.com/blog/using-jev-to-check-website-spelling/",
+      "title": "Using Jev to Check Website Spelling",
+      "description": "I wanted to make the spell checking in Site Spell Checker more deterministic. The existing engine sent page copy to a generative AI model and asked it to find spelling and grammar issues. That gives the model a lot of jobs: find the mistake, decide whether it's actually wrong, and suggest a correction. Website copy makes that tricky. A word a dictionary doesn't recognize might be a typo. It might also be a product name, a person's name, an acronym, or some weird capitalization the designer insis",
+      "date": "2026-12-18",
+      "topics": [
+        "magic-spells"
+      ],
+      "description_html": " <p>I wanted to make the spell checking in <a href=\"https://sitespellchecker.com/\">Site Spell Checker</a> more deterministic. The existing engine sent page copy to a generative AI model and asked it to find spelling and grammar issues. That gives the model a lot of jobs: find the mistake, decide whether it's actually wrong, and suggest a correction.</p> <p>Website copy makes that tricky. A word a dictionary doesn't recognize might be a typo. It might also be a product name, a person's name, an acronym, or some weird capitalization the designer insis…</p>"
+    },
+    {
+      "link": "https://brudtkuhl.com/blog/one-month-of-calm-toad-v0-3-to-v0-22/",
+      "title": "One Month of Calm Toad: v0.3 to v0.22",
+      "description": "A month ago I wrote about building Calm Toad , a free desktop SEO crawler written in Rust. At the time it was at v0.3.0: mostly URL tables, basic HTML checks, sitemap discovery, and a signed in-app updater. I ended that post saying JavaScript rendering, accessibility auditing, and cloud crawl history were things I wanted to explore next. Twenty releases later, Calm Toad is at v0.22.0. I've been running it across all my own projects, and almost everything on that list is now in the app. Release t",
+      "date": "2026-12-14",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <p>A month ago I wrote about <a href=\"https://brudtkuhl.com/blog/building-calm-toad-desktop-seo-crawler/\">building Calm Toad</a>, a free desktop SEO crawler written in Rust. At the time it was at v0.3.0: mostly URL tables, basic HTML checks, sitemap discovery, and a signed in-app updater.</p> <p>I ended that post saying JavaScript rendering, accessibility auditing, and cloud crawl history were things I wanted to explore next.</p> <p>Twenty releases later, Calm Toad is at v0.22.0. I've been running it across all my own projects, and almost everything on that list is now in the app.</p> <p>Release ti…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://ultrarare.space/en/index.xml",
+  "posts": [
+    {
+      "link": "https://ultrarare.space/en/posts/manage-nix-packages-in-guix/",
+      "title": "Manage Nix packages in GNU Guix",
+      "description": "I read about GuixPkgs recently, its author plans a long-term project to transfer Guix packages into Nix ones, based on their prior work on guix-transfer . guix-transfer is an interesting project. It transforms Guix derivations 1 into ones that can be used by Nix. Theoretically this is not substantially surprising, considering Guix and Nix have the same root that shares the derivation concept and on-disk format. The current guix-daemon implementation 2 was forked from nix-daemon and Guix started",
+      "date": "2026-07-03",
+      "topics": [
+        "guix",
+        "nix"
+      ],
+      "description_html": "<p>I read about <a href=\"https://fzakaria.com/2026/06/25/guixpkgs-every-guix-package-as-a-nix-flake\">GuixPkgs</a> recently, its author plans a long-term project to transfer Guix packages into Nix ones, based on their prior work on <a href=\"https://fzakaria.com/2026/06/05/the-guix-nix-abomination-leveraging-guix-derivations-in-nix\">guix-transfer</a>.</p> <p>guix-transfer is an interesting project. It transforms Guix <a href=\"https://guix.gnu.org/manual/1.5.0/en/html_node/Derivations.html\">derivations</a><a href=\"https://ultrarare.space/en/posts/manage-nix-packages-in-guix/#fn:1\">1</a> into ones that can be used by Nix.</p> <p>Theoretically this is not substantially surprising, considering Guix and Nix have <a href=\"https://nixos.org/~eelco/pubs/phd-thesis.pdf\">the same root</a> that shares the derivation concept and on-disk format. The current guix-daemon implementation<a href=\"https://ultrarare.space/en/posts/manage-nix-packages-in-guix/#fn:2\">2</a> was <a href=\"https://codeberg.org/guix/guix/commit/c2033df432af87d0176347858c7d11acfe2ed89f\">forked from</a> nix-daemon and Guix started wit…</p>"
+    },
+    {
+      "link": "https://ultrarare.space/en/posts/guix-build-farm/",
+      "title": "\"Guix Moe\": Build farm and mirrors for community channels",
+      "description": "UPDATE : The mirroring approach in this post has been deprecated and replaced to mirror-substitutes . Merging with Nonguix is still in progress and the server infrastructure has already been part of Nonguix. UPDATE 2026-08-07 : Merge announced ! This post will be rewritten after the merge. ci.guix.moe is a small build farm I run that builds packages and serves substitutes (pre-built binary cache) for the Guix community. It’s the primary service under “ Guix Moe ” and provides infrastructure for",
+      "date": "2025-09-02",
+      "topics": [
+        "guix"
+      ],
+      "description_html": "<p><strong>UPDATE</strong>: The mirroring approach in this post has been deprecated and replaced to <a href=\"https://codeberg.org/hako/mirror-substitutes\">mirror-substitutes</a>. <a href=\"https://codeberg.org/hako/guix.moe/issues/3\">Merging with Nonguix</a> is still in progress and the server infrastructure has already been part of Nonguix.</p> <p><strong>UPDATE 2026-08-07</strong>: <a href=\"https://lists.gnu.org/archive/html/guix-devel/2026-08/msg00041.html\">Merge announced</a>! This post will be rewritten after the merge.</p> <p><a href=\"https://ci.guix.moe/\">ci.guix.moe</a> is a small build farm I run that builds packages and serves substitutes (pre-built binary cache) for the Guix community. It’s the primary service under “<a href=\"https://codeberg.org/hako/guix.moe\">Guix Moe</a>” and provides infrastructure for other…</p>"
+    },
+    {
+      "link": "https://ultrarare.space/en/posts/guix-rust-packaging-preview/",
+      "title": "Previewing the new Rust packaging model for Guix",
+      "description": "UPDATE 2025-06-08 : Blog post published at: https://guix.gnu.org/en/blog/2025/a-new-rust-packaging-model/ . UPDATE 2025-04-30 : Switched to hash table for Cargo inputs lookup. Renamed cargo-inputs in the example to my-cargo-inputs to avoid conflicts with rust-team merge. On the next merge of rust-team branch, Guix will support importing Rust dependencies from the generated lockfile Cargo.lock. A simplified Rust packaging model utilizing the new feature will be introduced, and a workflow will als",
+      "date": "2025-04-22",
+      "topics": [
+        "rust",
+        "guix"
+      ],
+      "description_html": "<p><strong>UPDATE 2025-06-08</strong>: Blog post published at: <a href=\"https://guix.gnu.org/en/blog/2025/a-new-rust-packaging-model/\">https://guix.gnu.org/en/blog/2025/a-new-rust-packaging-model/</a>.</p> <p><strong>UPDATE 2025-04-30</strong>: Switched to hash table for Cargo inputs lookup. Renamed cargo-inputs in the example to my-cargo-inputs to avoid conflicts with rust-team merge.</p> <p>On the next merge of rust-team branch, Guix will support importing Rust dependencies from the generated lockfile Cargo.lock. A simplified Rust packaging model utilizing the new feature will be introduced, and a workflow will also b…</p>"
+    }
+  ]
+}

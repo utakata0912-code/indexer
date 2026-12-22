@@ -1,0 +1,34 @@
+{
+  "url": "https://www.ramimassoud.com/feed",
+  "posts": [
+    {
+      "link": "https://www.ramimassoud.com/2026/10/16/putting-a-decade-of-read-it-later-to-work",
+      "title": "Putting a Decade of Read It Later To Work 📖",
+      "description": "I've been using read it later apps since maybe 2010. RIP Pocket ✌️. The category went stale and lost steam until Readwise Reader spun up. It's the best version of that type of tool that I've ever tried. They have always leaned into AI tooling to make it even better. Being able to save a YouTube video and read its transcript has been a fantastic unlock for me. For some reason I've never been the type to spend hours watching YouTube videos. My problem was saving is easy and reading is not. At the",
+      "date": "2026-10-16",
+      "topics": [
+        "e-readers",
+        "reading"
+      ],
+      "description_html": "<p><img src=\"https://www.ramimassoud.com/img/containers/assets/articles/dad-lift-code-banner-v2.png/ff224bf3866e8f172e761134bfa58dd0/dad-lift-code-banner-v2.png\" alt=\"\"></p><p>I've been using read it later apps since maybe 2010. RIP <a href=\"https://en.wikipedia.org/wiki/Pocket_(service)\">Pocket</a> ✌️. The category went stale and lost steam until Readwise Reader spun up. It's the best version of that type of tool that I've ever tried. They have always leaned into AI tooling to make it even better. Being able to save a YouTube video and read its transcript has been a fantastic unlock for me. For some reason I've never been the type to spend hours watching YouTube videos.</p> <p>My problem was saving is easy and reading is not. At the…</p>"
+    },
+    {
+      "link": "https://www.ramimassoud.com/til/gnu-tee",
+      "title": "Using tee To Split CLI Output",
+      "description": "Store the output of some CLI operation and see the results in real-time tail -f /var/log/postgresql/postgresql-13-main.log \\ | grep deadlock \\ | tee ~/postgres-deadlocks.log This command will stream the logs written to /var/log/postgresql/postgresql-13-main.log , filter for lines containing deadlock , writes those lines to ~/postgres-deadlocks.log , and finally display that output to the terminal. Use tee --append to append to the specified file instead of the default of overwriting it.",
+      "date": "2022-04-01",
+      "topics": [],
+      "description_html": "<p>Store the output of some CLI operation and see the results in real-time</p> <pre><code>tail -f /var/log/postgresql/postgresql-13-main.log \\\n  | grep deadlock \\\n  | tee ~/postgres-deadlocks.log\n</code></pre> <p>This command will stream the logs written to <code>/var/log/postgresql/postgresql-13-main.log</code>, filter for lines containing <code>deadlock</code>, writes those lines to <code>~/postgres-deadlocks.log</code>, and finally display that output to the terminal.</p> <p>Use <code>tee --append</code> to append to the specified file instead of the default of overwriting it.</p> "
+    },
+    {
+      "link": "https://www.ramimassoud.com/til/grouping-by-partial-date-in-postgresql",
+      "title": "Grouping by Partial Date in PostgreSQL",
+      "description": "To be able to count by some subset of a timestamp, date_trunc(field, source [, time_zone ]) can be used to modify the date. With a table users that only has columns id, created_at , the number of users created per month can be queried with SELECT date_trunc('month', created_at), COUNT(*) as user_count FROM users GROUP BY date_trunc('month', created_at) Which produces date_trunc | count ---------------------+------- 2021-02-01 00:00:00 | 96 2021-07-01 00:00:00 | 49 2021-04-01 00:00:00 | 76 2021-0",
+      "date": "2021-10-26",
+      "topics": [
+        "sql"
+      ],
+      "description_html": "<p>To be able to count by some subset of a timestamp, <code>date_trunc(field, source [, time_zone ])</code> can be used to modify the date.</p> <p>With a table <code>users</code> that only has columns <code>id, created_at</code>, the number of users created per month can be queried with</p> <pre><code>SELECT date_trunc('month', created_at), COUNT(*) as user_count\n  FROM users\n GROUP BY date_trunc('month', created_at)\n</code></pre> <p>Which produces</p> <pre><code>     date_trunc      | count\n---------------------+-------\n 2021-02-01 00:00:00 |    96\n 2021-07-01 00:00:00 |    49\n 2021-04-01 00:00:00 |    76\n 2021-08…</code></pre>"
+    }
+  ]
+}

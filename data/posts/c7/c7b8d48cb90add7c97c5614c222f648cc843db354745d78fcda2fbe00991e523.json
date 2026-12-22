@@ -1,0 +1,36 @@
+{
+  "url": "https://r3verii.github.io/feed",
+  "posts": [
+    {
+      "link": "https://r3verii.github.io/cve/2026/10/16/symfony-cache-control-redos.html",
+      "title": "CVE-2026-108082: Symfony ReDoS. One request. Seconds of CPU",
+      "description": "TL;DR A regex in symfony/http-foundation goes into catastrophic backtracking (ReDoS) if you send it a header built on purpose. On its own it’s worth little, but you find it reachable by default, remotely, unauthenticated, on basically every version of Symfony from 2018 to today, and therefore on everything built on top of it: Laravel, Drupal and friends. A single GET can pin a core at 100% for several seconds. With a hundred-ish requests you can time out a lot of Laravel webapps. CVE-2026-108082",
+      "date": "2026-10-16",
+      "topics": [
+        "http",
+        "laravel"
+      ]
+    },
+    {
+      "link": "https://r3verii.github.io/cve/2026/04/14/haproxy-h3-standalone-fin-smuggling.html",
+      "title": "HAProxy HTTP/3 -> HTTP/1 Desync: Cross-Protocol Smuggling via a Standalone QUIC FIN (CVE-2026-33555)",
+      "description": "TL;DR — A single QUIC STREAM frame with zero payload and the FIN bit set is enough to trick HAProxy into forwarding a Content-Length: N request with zero body bytes to the backend. The backend waits for N bytes that never come. The next user’s request on the same pooled TCP connection gets its first N bytes eaten as the missing body. Result: cross-user, cross-protocol HTTP request smuggling. CVE-2026-33555 . Affected: HAProxy 2.6 through 3.3.5 with USE_QUIC=1 . Fixed in 3.3.6 / 3.2.15 / 3.0.19 /",
+      "date": "2026-04-14",
+      "topics": [
+        "proxies",
+        "http",
+        "network-protocols"
+      ]
+    },
+    {
+      "link": "https://r3verii.github.io/cve/2026/02/27/nodejs-toctou.html",
+      "title": "The Forgotten Bug: How a Node.js Core Design Flaw Enables HTTP Request Splitting",
+      "description": "RESPONSIBLE DISCLOSURE NOTICE This vulnerability was reported to Node.js through their HackerOne program. The Node.js security team has assessed it and determined it is not a vulnerability under their current threat model . This paper is published to inform the ecosystem and help developers protect their applications. Table of Contents Prologue: A Bug That Won’t Die The 2018 Precedent: CVE-2018-12116 The Root Cause: Anatomy of the TOCTOU Walking Through the Source Code “Possible” fix for the roo",
+      "date": "2026-02-27",
+      "topics": [
+        "security-vulnerabilities",
+        "http"
+      ]
+    }
+  ]
+}

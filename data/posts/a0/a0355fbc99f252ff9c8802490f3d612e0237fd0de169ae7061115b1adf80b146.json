@@ -1,0 +1,36 @@
+{
+  "url": "https://betaveros.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://betaveros.bearblog.dev/what-is-communication-a-vaguepost/",
+      "title": "What is communication? (a vaguepost)",
+      "description": "The definition I'm thinking about today is something like: Communication is getting people to believe things by telling them things. This is meant to feel a bit slimy. You could tell me something different from what you want me to believe, say, by cleverly using weasel words so you're technically telling the truth, but in a misleading way. (Imagine a company saying, \"We have no evidence we were hacked,\" when they didn't try to collect any evidence.) But it also covers the honest, straightforward",
+      "date": "2026-12-20",
+      "topics": [
+        "communication"
+      ],
+      "description_html": "<p>The definition I'm thinking about today is something like: Communication is getting people to believe things by telling them things.</p> <p>This is meant to feel a bit slimy. You could tell me something different from what you want me to believe, say, by cleverly using weasel words so you're technically telling the truth, but in a misleading way. (Imagine a company saying, \"We have no evidence we were hacked,\" when they didn't try to collect any evidence.) But it also covers the honest, straightforward…</p>"
+    },
+    {
+      "link": "https://betaveros.bearblog.dev/javascript-is-the-user-on-an-apple-device/",
+      "title": "JavaScript: is the user on an Apple device?",
+      "description": "Often, you should just use feature detection instead of asking this question. But if your underlying question is \"does the user expect Control or Command as a modifier key?\", there's currently (November 2026) no good alternative. The short answer: const isApple = /Mac|iPod|iPhone|iPad/ . test ( navigator . platform ); const isModified = ( event ) => isApple ? event . metaKey : event . ctrlKey ; const modifierLabel = isApple ? \"⌘\" : \"Ctrl\" ; (Even then, you might just want to check either metaKey",
+      "date": "2026-11-26",
+      "topics": [
+        "keybindings"
+      ],
+      "description_html": "<p>Often, you should just use <a href=\"https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Feature_detection\">feature detection</a> instead of asking this question. But if your underlying question is \"does the user expect Control or Command as a modifier key?\", there's currently (November 2026) no good alternative. The short answer:</p> <pre>const isApple = /Mac|iPod|iPhone|iPad/.test(navigator.platform);\nconst isModified = (event) =&gt; isApple ? event.metaKey : event.ctrlKey;\nconst modifierLabel = isApple ? \"⌘\" : \"Ctrl\";\n</pre> <p>(Even then, you might just want to check <em>either</em> <code>metaKey</code> or <code>ctrlKey</code>, it…</p>"
+    },
+    {
+      "link": "https://betaveros.bearblog.dev/ipa-tutorial-for-literally-just-me/",
+      "title": "IPA tutorial for literally just me",
+      "description": "who speaks American English; Mandarin Chinese, with a Taiwanese accent, probably; and Spanish (one semester of middle school) Notation: I'll write IPA unadorned, example English words or \"intuitive\" fragments in quotes, and X-SAMPA as code . Example: the IPA ə is the \"a\" in \"about\" and has X-SAMPA @ . Vowels The bad news is that none of the lowercase vowels (a e i o u) are intuitive for an English speaker; the good news is that all of them are intuitive for a Spanish speaker. The \"English 101\" s",
+      "date": "2026-10-28",
+      "topics": [
+        "pronunciation",
+        "chinese-language"
+      ],
+      "description_html": "<p>who speaks American English; Mandarin Chinese, with a Taiwanese accent, probably; and Spanish (one semester of middle school)</p> <p>Notation: I'll write IPA unadorned, example English words or \"intuitive\" fragments in quotes, and <a href=\"https://en.wikipedia.org/wiki/X-SAMPA\">X-SAMPA</a> as <code>code</code>. Example: the IPA ə is the \"a\" in \"about\" and has X-SAMPA <code>@</code>.</p> <h2>Vowels</h2><p>The bad news is that none of the lowercase vowels (a e i o u) are intuitive for an English speaker; the good news is that all of them are intuitive for a Spanish speaker.</p> <p>The \"English 101\" soun…</p>"
+    }
+  ]
+}

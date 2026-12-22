@@ -1,0 +1,38 @@
+{
+  "url": "https://belderbos.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://belderbos.dev/blog/your-first-tech-opportunity-might-be-in-your-current-job/",
+      "title": "Your next tech opportunity might be in your current job",
+      "description": "I didn't have a CS degree. I studied finance, then moved from the Netherlands to Spain. In 2004, Sun Microsystems needed Dutch-speaking support engineers in Madrid, and that was my way in. At the time, I didn't even know what a CPU was. Three weeks of training later, I was diagnosing servers for customers over the phone. Being self-taught was demanding, especially at the start, but also really gratifying when things started to click. Here are five things Tim Frazer and I talked about on his Self",
+      "date": "2026-12-11",
+      "topics": [
+        "engineering-careers",
+        "cs-education"
+      ],
+      "description_html": "<p>I didn't have a CS degree. I studied finance, then moved from the Netherlands to Spain. In 2004, Sun Microsystems needed Dutch-speaking support engineers in Madrid, and that was my way in.</p> <p>At the time, I didn't even know what a CPU was. Three weeks of training later, I was diagnosing servers for customers over the phone.</p> <p><img src=\"https://belderbos.dev/images/first-tech-job-sun-workstation.png\" alt=\"Sun Microsystems workstation beside the words My first tech job\"></p> <p>Being self-taught was demanding, especially at the start, but also really gratifying when things started to click. Here are five things <a href=\"https://www.linkedin.com/in/iamtimfrazer/\">Tim Frazer</a> and I talked about on his <a href=\"https://selftaught.engineer\">Self…</a></p>"
+    },
+    {
+      "link": "https://belderbos.dev/blog/seven-python-features-worth-trying/",
+      "title": "Seven new Python features worth trying",
+      "description": "I haven't kept up with the last couple of Python releases. Today I sat down with Codex and played with seven new features I could see myself using. 1. Flatten a list of lists · Python 3.15 Put the star on the expression inside the comprehension. Each batch contributes its items, and an empty batch contributes nothing. PEP 798 batches = [[ 1 , 2 ], [], [ 3 ]] # Before Python 3.15 flat = [x for batch in batches for x in batch] # Python 3.15 flat = [ * batch for batch in batches] print (flat) # [1,",
+      "date": "2026-12-10",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>I haven't kept up with the last couple of Python releases. Today I sat down with Codex and played with seven new features I could see myself using.</p> <h2>1. Flatten a list of lists · Python 3.15</h2> <p>Put the star on the expression inside the comprehension. Each batch contributes its items, and an empty batch contributes nothing. <a href=\"https://peps.python.org/pep-0798/\">PEP 798</a></p> <pre><code>batches = [[1, 2], [], [3]]\n# Before Python 3.15\nflat = [x for batch in batches for x in batch]\n# Python 3.15\nflat = [*batch for batch in batches]\nprint(flat)  # [1, 2, 3]</code></pre> <p>L…</p>"
+    },
+    {
+      "link": "https://belderbos.dev/blog/terminal-mastery/",
+      "title": "Practice Bash, Vim, and Git before things break",
+      "description": "A hard reset just ate a commit you hadn't pushed yet. Can you get it back? I built Terminal Mastery to practice fixes like this with real Bash, Vim and Git in your browser. When I put together Ship Your First Python App , I wanted to teach the work around writing Python, too. You spend a fair bit of time in the shell, editing files and figuring out what Git thinks you just did. I wanted somewhere to practice those skills with a small, realistic problem and a way to tell when you'd fixed it. A ti",
+      "date": "2026-12-08",
+      "topics": [
+        "git",
+        "python",
+        "command-line"
+      ],
+      "description_html": "<p>A hard reset just ate a commit you hadn't pushed yet. Can you get it back? I built <a href=\"https://terminal.belderbos.dev/\">Terminal Mastery</a> to practice fixes like this with real Bash, Vim and Git in your browser.</p> <p><img src=\"https://belderbos.dev/images/terminal-mastery/landing-page.webp\" alt=\"The Terminal Mastery landing page with links to start a mission and an example of feedback on a payment log exercise.\"></p> <p>When I put together <a href=\"https://belderbos.dev/foundations/\">Ship Your First Python App</a>, I wanted to teach the work around writing Python, too. You spend a fair bit of time in the shell, editing files and figuring out what Git thinks you just did. I wanted somewhere to practice those skills with a small, realistic problem and a way to tell when you'd fixed it.</p> <h2>A tic…</h2>"
+    }
+  ]
+}

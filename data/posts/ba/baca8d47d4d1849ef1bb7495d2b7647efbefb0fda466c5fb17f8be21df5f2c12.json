@@ -1,0 +1,34 @@
+{
+  "url": "https://gameutility.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://gameutility.bearblog.dev/hexagon-rendering/",
+      "title": "Hexagon Rendering",
+      "description": "A procedural field of hexes ( shader link ). Introducing Proximity You are making a turn based strategy game with a hexagonal landscape. To get started, you whip up a procedural hex renderer. You decide you want to have spaces between the hexes, and need to detect whether the user's mouse is in a hex or a space. Oddly enough, the proper execution of any of these 3 ideas requires a mathematical concept I have never seen explicitly defined. In this article, I will propose the concept of hex proxim",
+      "date": "2026-03-01",
+      "topics": [],
+      "description_html": "<table> <thead> <tr> <th><img src=\"https://imgur.com/lDy7htr.jpg\" alt=\"Procedural Hexes\"></th> </tr> </thead> <tbody> <tr> <td><em>A procedural field of hexes (<a href=\"https://www.shadertoy.com/view/tXfGRr\">shader link</a>).</em></td> </tr> </tbody> </table> <h2>Introducing Proximity</h2><p>You are making a turn based strategy game with a hexagonal landscape. To get started, you whip up a procedural hex renderer. You decide you want to have spaces between the hexes, and need to detect whether the user's mouse is in a hex or a space. Oddly enough, the proper execution of any of these 3 ideas requires a mathematical concept I have never seen explicitly defined.</p> <p>In this article, I will propose the concept of <em>hex proximity</em>…</p>"
+    },
+    {
+      "link": "https://gameutility.bearblog.dev/bug-free-ui-in-unity/",
+      "title": "Bug-free UI in Unity",
+      "description": "A feature prototype (for Airspace Defender ) created entirely with Unity Canvas Rendering. Game UI Generalities Before we begin, I want to establish a few facts about UI rendering, and Unity's UI approach in particular. First is that there are 2 general approaches to UI: Immediate Mode (Simple), where the application constructs the UI with draw commands each frame Retained Mode (Flexible), where the UI is a persistent \"scene\" which the application can modify during the frame The difference is in",
+      "date": "2025-05-10",
+      "topics": [
+        "ui"
+      ],
+      "description_html": "<table> <thead> <tr> <th><img src=\"https://i.imgur.com/II4BkqM.png\" alt=\"ASD Strategy Prototype\"></th> </tr> </thead> <tbody> <tr> <td><em>A feature prototype (for <a href=\"https://www.notsuspicious.biz/airspace-defender\">Airspace Defender</a>) created entirely with Unity Canvas Rendering.</em></td> </tr> </tbody> </table> <h2>Game UI Generalities</h2><p>Before we begin, I want to establish a few facts about UI rendering, and Unity's UI approach in particular. First is that there are 2 general approaches to UI:</p> <ul> <li><p><strong>Immediate Mode</strong> (Simple), where the application constructs the UI with draw commands each frame</p> </li> <li><p><strong>Retained Mode</strong> (Flexible), where the UI is a persistent \"scene\" which the application can modify during the frame</p> </li> </ul> <p>The difference is in w…</p>"
+    },
+    {
+      "link": "https://gameutility.bearblog.dev/mixing-fake-physics-with-real-physics/",
+      "title": "Mixing Fake Physics with \"Real\" Physics",
+      "description": "Physics-like behavior in Airspace Defender . Physics-driven Action In gamedev, the word \"Physics\" often refers to the black box api which comes with every modern game engine. You assign a physics component to an actor, and now it has a center of mass, and a velocity, and so on. One of my earliest games was an attempt to make a physics-driven combat simulator, and I learned a tough lesson -- gameplay actions can't happen entirely in the black box. The designer and user need them to be at least mo",
+      "date": "2025-05-10",
+      "topics": [
+        "physics",
+        "simulations"
+      ],
+      "description_html": "<table> <thead><tr><th></th></tr></thead> <tbody> <tr><td><em>Physics-like behavior in <a href=\"https://www.notsuspicious.biz/airspace-defender\">Airspace Defender</a>.</em></td></tr></tbody> </table> <h2>Physics-driven Action</h2><p>In gamedev, the word \"Physics\" often refers to the black box api which comes with every modern game engine. You assign a physics component to an actor, and now it has a center of mass, and a velocity, and so on.</p> <p>One of my earliest games was an attempt to make a physics-driven combat simulator, and I learned a tough lesson -- gameplay actions can't happen entirely in the black box. The designer and user need them to be at least <em>mode…</em></p>"
+    }
+  ]
+}

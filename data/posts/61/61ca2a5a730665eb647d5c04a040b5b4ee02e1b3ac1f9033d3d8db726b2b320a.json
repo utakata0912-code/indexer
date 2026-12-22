@@ -1,0 +1,37 @@
+{
+  "url": "https://tcm.codes/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://tcm.codes/blog/client-server-boundary.html",
+      "title": "The Client/Server Boundary",
+      "description": "Every full-stack app has a line running through it: some code runs on the server, some runs in the browser, and a network sits between them. Most tools make you draw that line yourself. You might split your code into a server/ and a client/ package. You might write \"use server\" and \"use client\" at the top of files. You might write an API route, then a fetch to call it, then types to keep the two in step. All of that is bookkeeping, and it goes wrong in familiar ways. A secret ends up in the brow",
+      "date": "2026-11-08",
+      "topics": [
+        "client-server",
+        "web-development"
+      ],
+      "description_html": "<p>Every full-stack app has a line running through it: some code runs on the server, some runs in the browser, and a network sits between them. Most tools make you draw that line yourself.</p> <p>You might split your code into a <code>server/</code> and a <code>client/</code> package. You might write <code>\"use server\"</code> and <code>\"use client\"</code> at the top of files. You might write an API route, then a <code>fetch</code> to call it, then types to keep the two in step.</p> <p>All of that is bookkeeping, and it goes wrong in familiar ways. A secret ends up in the brow…</p>"
+    },
+    {
+      "link": "https://tcm.codes/blog/code-validation.html",
+      "title": "Code Validation",
+      "description": "One thing that representing your code as a graph of values unlocks is far more incremental builds. Packages, files, folders and apps are a poor way to tell whether a piece of code needs to be checked again. Traditional JS An app might be split into packages like these: core/ : shared functionality for the apps components/ : frontend UI apps/dashboard/ : an internal dashboard apps/client/ : the user-facing UI Whenever anything in core/ changes, everything that depends on core/ has to be rebuilt,",
+      "date": "2026-11-08",
+      "topics": [
+        "code-quality"
+      ],
+      "description_html": "<p>One thing that representing your code as a graph of values unlocks is far more incremental builds. Packages, files, folders and apps are a poor way to tell whether a piece of code needs to be checked again.</p> <h2>Traditional JS</h2> <p>An app might be split into packages like these:</p> <ul> <li><code>core/</code>: shared functionality for the apps</li> <li><code>components/</code>: frontend UI</li> <li><code>apps/dashboard/</code>: an internal dashboard</li> <li><code>apps/client/</code>: the user-facing UI</li> </ul> <p>Whenever anything in <code>core/</code> changes, everything that depends on <code>core/</code> has to be rebuilt, re-l…</p>"
+    },
+    {
+      "link": "https://tcm.codes/blog/why-files.html",
+      "title": "Why Files",
+      "description": "The core idea behind tcm is that there are no files: your code is stored in a database (called a codebase). But that raises the question: why do we store code in files at all? Well, the answer is kind of obvious: that's just how computers work! But that's not the full story. Files are there because we put them there. Files help us define something, organize similar things into groups, and then group those further into folders. Seems necessary? Maybe not. The downsides of files for code So files",
+      "date": "2026-11-08",
+      "topics": [
+        "files",
+        "folders"
+      ],
+      "description_html": "<p>The core idea behind tcm is that there are no files: your code is stored in a database (called a codebase). But that raises the question: why do we store code in files at all?</p> <p>Well, the answer is kind of obvious: that's just how computers work! But that's not the full story. Files are there because we put them there. Files help us define something, organize similar things into groups, and then group those further into folders. Seems necessary? Maybe not.</p> <h2>The downsides of files for code</h2> <p>So files…</p>"
+    }
+  ]
+}

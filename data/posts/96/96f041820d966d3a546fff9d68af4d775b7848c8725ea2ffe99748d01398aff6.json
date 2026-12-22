@@ -1,0 +1,31 @@
+{
+  "url": "https://kerrickstaley.com/feed",
+  "posts": [
+    {
+      "link": "https://kerrickstaley.com/2026/07/01/floor-plan-area-micro-eval",
+      "title": "Floor plan area micro-eval",
+      "description": "I made an LLM agent micro-eval where I asked the agent to compute the square footage of an apartment given a floor plan of the apartment. This involved two steps: determining the scale of the floor plan by looking at room dimension labels (e.g. 20’ x 12’), and marking the parts of the floor plan that count as square footage (interior areas and exterior walls, but not exterior areas like balconies). I evaluated GPT-5.5 in Codex CLI and Claude Opus 4.8 and Fable 5 in Claude Code CLI on a set of 15",
+      "date": "2026-07-01",
+      "topics": []
+    },
+    {
+      "link": "https://kerrickstaley.com/2026/02/22/can-frontier-llms-solve-cad-tasks",
+      "title": "Can frontier LLMs solve CAD tasks?",
+      "description": "Frontier LLMs like GPT-5.3-Codex, Gemini 3.1 Pro, and Claude Opus 4.6 have spiky capabilities, performing several stddevs above median human performance at some tasks while failing at some “easy” ones. LLM pretraining datamixes often emphasize general knowledge, reasoning, and coding. The human “training mix” includes far more samples of visual/spatial/motor tasks, which come about naturally in the embodied human experience. World models like Sora and Genie are pretrained on video and 3D video g",
+      "date": "2026-02-22",
+      "topics": [
+        "cad",
+        "llms"
+      ]
+    },
+    {
+      "link": "https://kerrickstaley.com/2026/01/21/the-law-of-total-variance-is-counterintuitive",
+      "title": "The Law of Total Variance Is Counterintuitive",
+      "description": "The law of total variance states that for two random variables \\(X\\) and \\(Y\\), \\[\\mathrm{Var}(Y) = E[\\mathrm{Var}(Y | X)] + \\mathrm{Var}(E[Y | X])\\] If \\(Y\\) is a mixture of distributions, this tells you that \\(\\mathrm{Var}(Y)\\) is the mean variance of the components plus the variance of the means of the components (\\(X\\) in this case is a discrete variable indicating which component you selected). At first blush this makes sense: jumping from \\(\\bar{Y}\\) to \\(\\mu_i\\) (the mean of component \\(i",
+      "date": "2026-01-21",
+      "topics": [
+        "statistics"
+      ]
+    }
+  ]
+}

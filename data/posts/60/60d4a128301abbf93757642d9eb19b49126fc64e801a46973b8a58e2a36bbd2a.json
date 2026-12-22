@@ -1,0 +1,37 @@
+{
+  "url": "https://irvin.quest/rss.xml",
+  "posts": [
+    {
+      "link": "https://irvin.quest/distilling-zero-shot-control/",
+      "title": "Claude as a Robot Teacher",
+      "description": "My goal last time was to use the world model for the control task of centering an object in the view of the robot arm. Here’s the result. There were two stages to get this to work. The first was making a Claude based controller, which worked by using the world model to predict the outcome of each candidate move (pan left, pan right, or hold) then having Claude review and decide which action was better. This was really slow so the second stage was to use this Claude controller to generate data th",
+      "date": "2026-05-30",
+      "topics": [
+        "claude",
+        "robotics"
+      ],
+      "description_html": "<p>My goal <a href=\"https://irvin.quest/ai-take-the-wheel/\">last time</a> was to use the <a href=\"https://github.com/ih/canvas-world-model\">world model</a> for the control task of centering an object in the view of the robot arm. Here’s the result.</p> <p>There were two stages to get this to work. The first was making a Claude based controller, which worked by using the world model to predict the outcome of each candidate move (pan left, pan right, or hold) then having Claude review and decide which action was better. This was really slow so the second stage was to use this Claude controller to generate data th…</p>"
+    },
+    {
+      "link": "https://irvin.quest/ai-take-the-wheel/",
+      "title": "AI, Take The Wheel",
+      "description": "In my last post I had some success with a world model in a synthetic toy domain and my next step was applying what I learned to simple real world robot data. Here are some results that demonstrate action-conditioned predictions on data from a SO-101 arm using a GPT inspired model as well as a diffusion transformer (DiT) based model. I initially tried the model from the toroidal environment adapted to the SO-101 arm data, but didn’t see much success. There were several different experiments and c",
+      "date": "2026-03-25",
+      "topics": [
+        "robotics",
+        "machine-learning"
+      ],
+      "description_html": "<p>In my <a href=\"https://irvin.quest/toroidal-world/\">last post</a> I had some success with a world model in a synthetic toy domain and my next step was applying what I learned to simple real world robot data. Here are some results that demonstrate action-conditioned predictions on data from a SO-101 arm using a GPT inspired model as well as a diffusion transformer (DiT) based model.</p> <p> <a href=\"https://irvin.quest/static/659cfc3932261fe932f6f38518b1ee35/82158/ground-truth.png\"> <img alt=\"Ground truth canvas\" src=\"https://irvin.quest/static/659cfc3932261fe932f6f38518b1ee35/f058b/ground-truth.png\"> </a> </p> <p> <a href=\"https://irvin.quest/static/49f8aaef20cb73afcd215a9c4268bb60/82158/best-gpt-result.png\"> <img alt=\"GPT model predictions\" src=\"https://irvin.quest/static/49f8aaef20cb73afcd215a9c4268bb60/f058b/best-gpt-result.png\"> </a> </p> <p> <a href=\"https://irvin.quest/static/ec93ede901b742d197c87f45c9303e5e/82158/best-diffusion-result.png\"> <img alt=\"Diffusion model predictions\" src=\"https://irvin.quest/static/ec93ede901b742d197c87f45c9303e5e/f058b/best-diffusion-result.png\"> </a> </p> <p>I initially tried the model from the toroidal environment adapted to the SO-101 arm data, but didn’t see much success. There were several different experiments and c…</p>"
+    },
+    {
+      "link": "https://irvin.quest/toroidal-world/",
+      "title": "Learning a Toy-roidal World Model",
+      "description": "I decided to try out a transformer based architecture after my initial explorations into world modelling with a U-Net based diffusion approach. The new architecture combined a vision transformer-based masked autoencoder (MAE) with a transformer-based predictor. The predictor interleaved encoded frames with encoded actions to predict the next frame in latent space, which the MAE decoder then reconstructed. You can see an initial version of this here . I spent a few months trying to get something",
+      "date": "2026-01-27",
+      "topics": [
+        "transformers"
+      ],
+      "description_html": "<p>I decided to try out a transformer based architecture after my <a href=\"https://irvin.quest/minimum-viable-world/\">initial explorations</a> into world modelling with a U-Net based diffusion approach. The new architecture combined a vision transformer-based masked autoencoder (MAE) with a transformer-based predictor. The predictor interleaved encoded frames with encoded actions to predict the next frame in latent space, which the MAE decoder then reconstructed. You can see an initial version of this <a href=\"https://github.com/ih/developmental-robot-movement/commit/e5d6a40d18e88975ade5d7a8f35ecc140461a2d3#diff-9764b72c2d921e14e0a42829f23e8eff03c53bd9f361b15b84f5ea69896c3eee\">here</a>. I spent a few months trying to get something w…</p>"
+    }
+  ]
+}

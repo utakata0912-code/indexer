@@ -1,0 +1,39 @@
+{
+  "url": "https://dfinke.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://dougfinke.dev/powershell/ai/agents/2026/12/12/the-agent-gets-a-powershell-prompt.html",
+      "title": "What If the Best AI Agent for PowerShell Had One Tool?",
+      "description": "What if an AI agent did not need a separate tool for every kind of work? What if it could use a capable shell, keep track of its own working context, and decide what to do next? That question pulled me into Freehand , a Microsoft Research project and paper about giving a model room to act instead of surrounding it with a long list of preset steps. The paper describes a deliberately small harness: a shell, an editable transcript the model can manage, and a meter for usage and time. The interestin",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-agents",
+        "powershell"
+      ],
+      "description_html": "<p><img src=\"https://dougfinke.dev/images/posts/ai-agent-powershell-workbench.png\" alt=\"A PowerShell prompt opening into data, a reusable script, and a report.\"></p> <p>What if an AI agent did not need a separate tool for every kind of work? What if it could use a capable shell, keep track of its own working context, and decide what to do next?</p> <p>That question pulled me into <a href=\"https://github.com/microsoft/FreeHand\">Freehand</a>, a Microsoft Research project and paper about giving a model room to act instead of surrounding it with a long list of preset steps. The <a href=\"https://arxiv.org/abs/2612.02442\">paper</a> describes a deliberately small harness: a shell, an editable transcript the model can manage, and a meter for usage and time.</p> <p>The interesting…</p>"
+    },
+    {
+      "link": "https://dougfinke.dev/powershell/ai/agents/2026/12/12/give-ai-a-hand-in-powershell.html",
+      "title": "Give AI a Hand in PowerShell",
+      "description": "PowerShell is where I go to get work done: inspect files, query services, shape data, and connect systems. AI gets more useful when it can work with those same capabilities—and when I decide how it gets to use them. I’ve been building PSAISuite for a while. It gives PowerShell a shared interface to models from different providers. That still matters, but the interesting question for me now is what happens after a model asks to use a tool. Give the model a way to act A model can answer from the p",
+      "date": "2026-12-12",
+      "topics": [
+        "powershell",
+        "llms",
+        "using-ai"
+      ],
+      "description_html": "<p><img src=\"https://dougfinke.dev/images/posts/give-ai-a-hand-in-powershell.png\" alt=\"A developer works at a PowerShell terminal as a robotic hand offers a tool.\"></p> <p>PowerShell is where I go to get work done: inspect files, query services, shape data, and connect systems. AI gets more useful when it can work with those same capabilities—and when I decide how it gets to use them.</p> <p>I’ve been building <a href=\"https://github.com/dfinke/psaisuite\">PSAISuite</a> for a while. It gives PowerShell a shared interface to models from different providers. That still matters, but the interesting question for me now is what happens after a model asks to use a tool.</p> <h2>Give the model a way to act</h2> <p>A model can answer from the p…</p>"
+    },
+    {
+      "link": "https://dougfinke.dev/powershell/ai/google/2026/12/06/gemini-decisions-powershell-routing.html",
+      "title": "One Ticket, Three Routes, One Useful Label",
+      "description": "“I was charged twice for my order and want a refund.” That message needs a destination. Billing, sales, or technical support? If the only thing your script needs is a label, asking a general chat model to write a paragraph first can be more than the task requires. Google’s Gemini Decisions API is built for this kind of bounded choice. Give it the input, the question, and the options your application allows. It returns a selected option with probabilities and confidence instead of generating a re",
+      "date": "2026-12-06",
+      "topics": [
+        "ticketing",
+        "gemini"
+      ],
+      "description_html": "<p><img src=\"https://dougfinke.dev/images/posts/gemini-decisions-powershell-routing.png\" alt=\"A support ticket flows through a compact decision engine and branches toward a billing destination.\"></p> <p>“I was charged twice for my order and want a refund.”</p> <p>That message needs a destination. Billing, sales, or technical support? If the only thing your script needs is a label, asking a general chat model to write a paragraph first can be more than the task requires.</p> <p>Google’s <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/\">Gemini Decisions API</a> is built for this kind of bounded choice. Give it the input, the question, and the options your application allows. It returns a selected option with probabilities and confidence instead of generating a re…</p>"
+    }
+  ]
+}

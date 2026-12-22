@@ -1,0 +1,38 @@
+{
+  "url": "https://christopher.xyz/rss.xml",
+  "posts": [
+    {
+      "link": "https://christopher.xyz/2023/09/26/image-sizes.html",
+      "title": "Image compression in messaging apps",
+      "description": "Images sent over messaging apps are compressed before being delivered. This makes messages faster to send, but comes at a cost of visual fidelity. For this comparison, I used an iPhone running iOS27. Images iMessage has the highest image quality. For RAW images, iMessage downsizes 12MP RAW to 3MP JPEG and 48MP RAW to 12MP JPEG. Original iMessage WhatsApp (HD) WhatsApp Signal (HD) Signal Instagram DM (HD) Instagram DM Resolution (MP) 24 24 19 3 12 3 8 2 Encoding HEIF HEIF JPEG JPEG JPEG JPEG JPEG",
+      "date": "2026-11-15",
+      "topics": [
+        "images",
+        "image-formats"
+      ],
+      "description_html": "<p>Images sent over messaging apps are compressed before being delivered. This makes messages faster to send, but comes at a cost of visual fidelity.</p> <p>For this comparison, I used an iPhone running iOS27.</p> <h2>Images</h2> <p>iMessage has the highest image quality.</p> <p>For RAW images, iMessage downsizes 12MP RAW to 3MP JPEG and 48MP RAW to 12MP JPEG.</p> …<table> <thead> <tr> <th> </th> <th>Original</th> <th>iMessage</th> <th>WhatsApp (HD)</th> <th>WhatsApp</th> <th>Signal (HD)</th> <th>Signal</th> <th>Instagram DM (HD)</th> <th>Instagram DM</th> </tr> </thead> <tbody> <tr> <td>Resolution (MP)</td> <td>24</td> <td>24</td> <td>19</td> <td>3</td> <td>12</td> <td>3</td> <td>8</td> <td>2</td> </tr> <tr> <td>Encoding</td> <td>HEIF</td> <td>HEIF</td> <td>JPEG</td> <td>JPEG</td> <td>JPEG</td> <td>JPEG</td> <td>JP…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://christopher.xyz/2026/03/23/firebase-storage-latency.html",
+      "title": "Firebase Storage vs Cloud Storage Latency",
+      "description": "Firebase Storage provides an easy way to save and retrieve files in Google Cloud Storage, without needing a server. The downside of Firebase Storage is the added 500ms of latency over using Google Cloud Storage directly. Comparison To compare the two services, I accessed the same file, multiple times via Firebase Storage and Cloud Storage. The DNS, TCP, TLS, and download speeds are similar, but the Time to First Byte (TTFB) averages 549ms for Firebase Storage versus 41ms for Google Cloud Storage",
+      "date": "2026-03-23",
+      "topics": [
+        "data-storage"
+      ],
+      "description_html": "<p>Firebase Storage provides an easy way to save and retrieve files in Google Cloud Storage, without needing a server.</p> <p>The downside of Firebase Storage is the added <em>500ms</em> of latency over using Google Cloud Storage directly.</p> <h1>Comparison</h1> <p>To compare the two services, I accessed the same file, multiple times via Firebase Storage and Cloud Storage.</p> <p>The DNS, TCP, TLS, and download speeds are similar, but the Time to First Byte (TTFB) averages 549ms for Firebase Storage versus 41ms for Google Cloud Storage…</p>"
+    },
+    {
+      "link": "https://christopher.xyz/2026/02/22/feedly-api-tokens.html",
+      "title": "Feedly API Tokens",
+      "description": "For a personal project, I need API access to my Feedly account. Previously, with a paid Feedly account you could generate an API token for programmatic API access. Now, Feedly locks this feature behind an Enterprise account ($2,400/month, billed annually). So I needed to find another way to get API access. Browser Dev Tools My first idea was to copy the Feedly Authorization header from my browser’s network tools. But this token expires after a few days. OAuth Applications My second idea was to c",
+      "date": "2026-02-22",
+      "topics": [
+        "oauth",
+        "apis",
+        "api-keys"
+      ],
+      "description_html": "<p>For a personal project, I need API access to my Feedly account.</p> <p>Previously, with a paid Feedly account you could generate an API token for programmatic API access.</p> <p>Now, Feedly locks this feature behind an Enterprise account ($2,400/month, billed annually).</p> <p>So I needed to find another way to get API access.</p> <h2>Browser Dev Tools</h2> <p>My first idea was to copy the Feedly <code>Authorization</code> header from my browser’s network tools. But this token expires after a few days.</p> <h2>OAuth Applications</h2> <p>My second idea was to c…</p>"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://blog.kose.systems/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.kose.systems/posts/the-risks-of-trusting-physical-clocks-in-distributed-databases/",
+      "title": "The risks of trusting physical clocks in distributed databases",
+      "description": "Some distributed databases use physical clocks to be correct. If the clock stays within a certain error bound, a node can use it to assign timestamps and decide ordering without coordinating with every other node. That's a useful optimization, especially across regions. But what happens if the clock is outside that range? Will the database just slow down, or can it start returning incorrect results? I've been on customer calls for latency spikes, dead replicas, overloaded nodes, bad query plans,",
+      "date": "2026-12-20",
+      "topics": [
+        "clocks",
+        "time-sync"
+      ],
+      "description_html": "<p>Some distributed databases use physical clocks to be correct. If the clock stays within a certain error bound, a node can use it to assign timestamps and decide ordering without coordinating with every other node. That's a useful optimization, especially across regions. But what happens if the clock is outside that range? Will the database just slow down, or can it start returning incorrect results?</p> <p>I've been on customer calls for latency spikes, dead replicas, overloaded nodes, bad query plans,…</p>"
+    }
+  ]
+}

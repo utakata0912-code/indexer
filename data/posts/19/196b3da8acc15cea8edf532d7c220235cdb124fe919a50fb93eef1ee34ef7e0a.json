@@ -1,0 +1,36 @@
+{
+  "url": "https://stephantul.github.io/feed",
+  "posts": [
+    {
+      "link": "https://stephantul.github.io/blog/prompt/",
+      "title": "Hiding a prompt in a tokenizer",
+      "description": "The Hugging Face tokenizer.json spec allows you to hide a prompt in a post processor. In this post, I show you how that works, and how it improves portability for tokenizers. Prefix prompts Prompting, or maybe more technically, setting a system prompt, has become ubiquitous ever since OpenAI allowed users to send their own system prompts in API calls to their models. Maybe less well known is that many regular transformers are trained with simple prompts prefixed to their documents, not as separa",
+      "date": "2026-08-23",
+      "topics": [
+        "prompt-engineering",
+        "llm-tokens"
+      ]
+    },
+    {
+      "link": "https://stephantul.github.io/blog/tnf/",
+      "title": "From continuing subword markers to word-initial markers",
+      "description": "Under a very specific but nevertheless very common reading of the practice of “tokenization”, tokenizers are things that turn a string into sequences of atomic identifiers, i.e., integers. These identifiers are then sent to a downstream model, which uses them in some way. 1 Modern tokenizers are subword tokenizers . As the name implies, these tokenizers can segment text into pieces which are shorter than a word, which, in turn, makes them able to meaningfully segment words that would have been o",
+      "date": "2026-08-17",
+      "topics": [
+        "llm-tokens",
+        "vocabulary",
+        "word-games"
+      ]
+    },
+    {
+      "link": "https://stephantul.github.io/blog/skeletoken-update/",
+      "title": "Skeletoken 0.4.0 release",
+      "description": "skeletoken has a new version! For those not in the know: skeletoken is a set of Pydantic datamodels that fully describe the Hugging Face tokenizer.json format, so you can validate, edit, and transform tokenizers as typed objects instead of editing JSON files. So: version 0.4.0 is out, and it’s a pretty big jump from 0.3.3, which is why I decided to write a blog post about it. Highlights Consolidating vocabularies Adding a normalizer or pre-tokenizer can leave a vocabulary with entries that have",
+      "date": "2026-08-02",
+      "topics": [
+        "software-releases",
+        "hugging-face"
+      ]
+    }
+  ]
+}

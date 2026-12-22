@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.dustinoprea.com/feed/",
+  "posts": [
+    {
+      "link": "https://blog.dustinoprea.com/2026/10/21/see-in-flight-writes-to-a-block-device-linux/",
+      "title": "See In-Flight Writes To A Block Device (Linux)",
+      "description": "It’s not possible to see the number of write-buffered bytes for a block device. If you want to confirm that a device is safe to remove, the second-best gauge would be to check if there are any active writes. If you were recently copying something, this should drop to zero as soon as the kernel finishes flushing bytes. Here is an example of interrupting a copy to /dev/sda1 and then doing a soft eject of the device. The kernel finishes the current write and then the procfs folder disappears: $ cat",
+      "date": "2026-10-21",
+      "topics": [
+        "storage-writes",
+        "buffers",
+        "filesystems"
+      ],
+      "description_html": " <p>It’s not possible to see the number of write-buffered bytes for a block device. If you want to confirm that a device is safe to remove, the second-best gauge would be to check if there are any active writes. If you were recently copying something, this should drop to zero as soon as the kernel finishes flushing bytes.</p> <p>Here is an example of interrupting a copy to /dev/sda1 and then doing a soft eject of the device. The kernel finishes the current write and then the procfs folder disappears:</p> <pre><code>$ cat…</code></pre>"
+    },
+    {
+      "link": "https://blog.dustinoprea.com/2026/05/27/aws-getting-month-to-date-account-balance-from-cli-boto/",
+      "title": "AWS: Getting The Month-To-Date Account Balance From CLI/Boto",
+      "description": "I’m trying to post metrics for the current balance. The balance in the current account is 513.66 . The suggestions I found online were variations of this with the same result: $ aws ce get-cost-and-usage --time-period Start=2026-05-01,End=2026-06-01 --granularity MONTHLY --metrics \"UnblendedCost\" --query 'ResultsByTime[0].Total.UnblendedCost.Amount' --output text -0.0000001087 The response is typically 0.0, plus/minus some degree of tiny floating-point error. Clicking on the amount in the Consol",
+      "date": "2026-05-27",
+      "topics": [
+        "aws"
+      ],
+      "description_html": " <p>I’m trying to post metrics for the current balance. The balance in the current account is 513.66 . The suggestions I found online were variations of this with the same result:</p> <pre><code>$ aws ce get-cost-and-usage --time-period Start=2026-05-01,End=2026-06-01 --granularity MONTHLY --metrics \"UnblendedCost\" --query 'ResultsByTime[0].Total.UnblendedCost.Amount' --output text-0.0000001087</code></pre> <p></p> <p>The response is typically 0.0, plus/minus some degree of tiny floating-point error. </p> <p>Clicking on the amount in the Console…</p>"
+    },
+    {
+      "link": "https://blog.dustinoprea.com/2026/05/05/connecting-llm-cli-to-n8n-on-private-network-using-n8n-mcp/",
+      "title": "Connecting an LLM CLI to N8N On a Private Network Using n8n-mcp",
+      "description": "The “n8n-mcp” MCP by default restricts access to a local, private network. This is an example of a config template that allows for it: { \"mcpServers\": { \"n8n-mcp\": { \"command\": \"npx\", \"args\": [\"n8n-mcp\"], \"env\": { \"MCP_MODE\": \"stdio\", \"LOG_LEVEL\": \"error\", \"DISABLE_CONSOLE_OUTPUT\": \"true\", \"N8N_API_URL\": \"http://192.168.10.5:55678\", \"N8N_API_KEY\": \"<API key>\", \"WEBHOOK_SECURITY_MODE\": \"permissive\" } } } } We have an SSH connection from the remote N8N system (in another part of the world) to a lo",
+      "date": "2026-05-05",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": " <p>The “n8n-mcp” MCP by default restricts access to a local, private network. This is an example of a config template that allows for it:</p> <pre><code>{  \"mcpServers\": {    \"n8n-mcp\": {      \"command\": \"npx\",      \"args\": [\"n8n-mcp\"],      \"env\": {        \"MCP_MODE\": \"stdio\",        \"LOG_LEVEL\": \"error\",        \"DISABLE_CONSOLE_OUTPUT\": \"true\",        \"N8N_API_URL\": \"http://192.168.10.5:55678\",        \"N8N_API_KEY\": \"&lt;API key&gt;\",        \"WEBHOOK_SECURITY_MODE\": \"permissive\"      }    }  }}</code></pre> <p>We have an SSH connection from the remote N8N system (in another part of the world) to a loc…</p>"
+    }
+  ]
+}

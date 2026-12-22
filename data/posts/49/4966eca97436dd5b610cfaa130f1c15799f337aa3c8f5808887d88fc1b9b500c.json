@@ -1,0 +1,37 @@
+{
+  "url": "https://agileotter.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://agileotter.dev/posts/2026-11-30-performance-reviews-research-and-alternatives.html",
+      "title": "Performance Reviews: Research and Alternatives",
+      "description": "(last update, Nov 2026) This maintained collection brings together my 2011 resource list , 2015 rundown , and later research. Since the 2015 rundown, the question has moved from whether annual reviews are effective (in general, less so than you might think) to whether their replacements actually help. Here are the papers and articles, newest first. Research reviews, individual studies, reporting, opinion, and company accounts are identified in the notes; they offer different kinds of evidence. J",
+      "date": "2026-11-30",
+      "topics": [
+        "performance"
+      ],
+      "description_html": " <p>(last update, Nov 2026)</p> <p>This maintained collection brings together my <a href=\"https://agileotter.dev/posts/2011-12-01-performance-appraisal-time.html\">2011 resource list</a>, <a href=\"https://agileotter.dev/posts/2015-07-14-a-quick-rundown-on-performance.html\">2015 rundown</a>, and later research.</p> <p>Since the 2015 rundown, the question has moved from whether annual reviews are effective (in general, less so than you might think) to whether their replacements actually help.</p> <p>Here are the papers and articles, newest first.</p> <p>Research reviews, individual studies, reporting, opinion, and company accounts are identified in the notes; they offer different kinds of evidence. Jou…</p>"
+    },
+    {
+      "link": "https://agileotter.dev/posts/2026-11-15-knowledge-in-code.html",
+      "title": "Code as Knowledge",
+      "description": "How is Source Code the Truth? Code is the truth I’ve often repeated that line. I credit it to Ron Jeffries, though the very first use may be lost to time. I’ve heard it also from Bob Martin who was one of my key tech mentors in the late 1990s and early 2000s. When I mention it in social media, I’m often greeted with “helpful corrections” by various people, who usually are strangers to me. They tell me that the real truth is not in the code, but in the documents, or the heads of subject matter ex",
+      "date": "2026-11-15",
+      "topics": [
+        "programming",
+        "code-quality",
+        "code"
+      ],
+      "description_html": " <h2>How is Source Code the Truth?</h2> <blockquote> <p>Code is the truth</p> </blockquote> <p>I’ve often repeated that line. I credit it to Ron Jeffries, though the very first use may be lost to time. I’ve heard it also from Bob Martin who was one of my key tech mentors in the late 1990s and early 2000s.</p> <p>When I mention it in social media, I’m often greeted with “helpful corrections” by various people, who usually are strangers to me. They tell me that the real truth is not in the code, but in the documents, or the heads of subject matter ex…</p>"
+    },
+    {
+      "link": "https://agileotter.dev/posts/2026-11-14-disguising-and-unmasking-antipattern.html",
+      "title": "Disguising and Unmasking Antipattern",
+      "description": "x = get_something() if x is none: return [] elif isinstance (x, Item): return [x] elif isinstance (x, List): return x else : raise \"Unknown type\" This made-up example is based on some actual agentically-written code. The get_something() method returns Any , essentially (it’s not that obvious, but the type union might as well be Any ). There are a few things going wrong here - one being the sloppy return types, but the other being more crucial and appearing in many other forms in rather too much",
+      "date": "2026-11-14",
+      "topics": [
+        "python"
+      ],
+      "description_html": " <pre><code>\n    x = get_something()\n    if x is none:\n        return []\n    elif isinstance(x, Item):\n        return [x]\n    elif isinstance(x, List):\n        return x\n    else:\n        raise \"Unknown type\"</code></pre> <p>This made-up example is based on some actual agentically-written code.</p> <p>The <code>get_something()</code> method returns <code>Any</code>, essentially (it’s not that obvious, but the type union might as well be <code>Any</code>).</p> <p>There are a few things going wrong here - one being the sloppy return types, but the other being more crucial and appearing in many other forms in rather too much code…</p>"
+    }
+  ]
+}

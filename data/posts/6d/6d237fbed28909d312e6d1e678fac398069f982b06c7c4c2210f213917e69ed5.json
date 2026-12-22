@@ -1,0 +1,36 @@
+{
+  "url": "https://strebkov.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://strebkov.dev/posts/freehand-vs-claude-code/",
+      "title": "Don't sleep on it: Freehand vs Claude Code on two real bug fixes",
+      "description": "Update, December 20: Freehand 0.1.6 ships a fix for the cache cost this post measures. It keeps the Anthropic prompt cache warm while a command runs, and it came out of the issue I filed from this post. The runs below predate it. Microsoft Research open-sourced Freehand this month: an agent harness that hands the model one bash tool and a prompt of about 200 words. The paper , posted on December 1, reports that it outscores Codex, Claude Code and Gemini CLI while costing far less. I ran it again",
+      "date": "2026-12-09",
+      "topics": [
+        "bugs",
+        "command-line",
+        "claude-code"
+      ],
+      "description_html": "<p><strong>Update, December 20:</strong> Freehand 0.1.6 ships a fix for the cache cost this post measures. It keeps the Anthropic prompt cache warm while a command runs, and it came out of <a href=\"https://github.com/microsoft/FreeHand/issues/695\">the issue</a> I filed from this post. The runs below predate it.</p> <p>Microsoft Research open-sourced <a href=\"https://github.com/microsoft/FreeHand\">Freehand</a> this month: an agent harness that hands the model one bash tool and a prompt of about 200 words. The <a href=\"https://arxiv.org/abs/2612.02442\">paper</a>, posted on December 1, reports that it outscores Codex, Claude Code and Gemini CLI while costing far less. I ran it agains…</p>"
+    },
+    {
+      "link": "https://strebkov.dev/posts/tell-clients-no/",
+      "title": "Tell clients no: load spikes, slowdowns and retries, live",
+      "description": "I took the simulated pipeline from Shed your load and rebuilt it as a real distributed system (browser clients, a Go frontend, a Redis queue, a Go backend). I hit it with an eight-second load spike, watched it collapse, and then did what any on-call engineer would do: I cleared the queue. Goodput came back for about one second. Then it collapsed again. TL;DR : a short spike plus clients that retry on timeout gives you a collapse that outlives its cause: throughput pinned at 80 ops/s, goodput at",
+      "date": "2026-11-24",
+      "topics": [
+        "outages",
+        "retries"
+      ],
+      "description_html": "<p>I took the simulated pipeline from <a href=\"https://strebkov.dev/posts/shed-your-load/\">Shed your load</a> and rebuilt it as a real distributed system (browser clients, a Go frontend, a Redis queue, a Go backend). I hit it with an eight-second load spike, watched it collapse, and then did what any on-call engineer would do: I cleared the queue. Goodput came back for about one second. Then it collapsed again.</p> <p><strong>TL;DR</strong>: a short spike plus clients that retry on timeout gives you a collapse that outlives its cause: throughput pinned at 80 ops/s, goodput at <strong>z…</strong></p>"
+    },
+    {
+      "link": "https://strebkov.dev/posts/hand-rolled-vs-libraries/",
+      "title": "Do you even need to? Sharded maps vs xsync and otter",
+      "description": "Last time I built the same in-memory cache six ways with nothing but Go’s standard library, and a 256-way sharded map won: it scaled near-linearly and beat a single sync.Mutex by up to 8×. The conclusion was “shard your locks.” The most common reply — including a pull request from Michael Gebetsroither — was fair: stdlib-only is a nice constraint, but in the real world you’d reach for a library. How does hand-rolled actually compare? So I dropped the constraint and added the two everyone names:",
+      "date": "2026-06-28",
+      "topics": [],
+      "description_html": "<p><a href=\"https://strebkov.dev/posts/shard-your-locks/\">Last time</a> I built the same in-memory cache six ways with nothing but Go’s standard library, and a 256-way sharded map won: it scaled near-linearly and beat a single <code>sync.Mutex</code> by up to 8×. The conclusion was “shard your locks.” The most common reply — including a <a href=\"https://github.com/kluyg/in-memory-cache/pull/1\">pull request</a> from Michael Gebetsroither — was fair: <strong>stdlib-only is a nice constraint, but in the real world you’d reach for a library. How does hand-rolled actually compare?</strong></p> <p>So I dropped the constraint and added the two everyone names: <a href=\"https://github.com/puzpuzpuz/xsync\"><code>…</code></a></p>"
+    }
+  ]
+}

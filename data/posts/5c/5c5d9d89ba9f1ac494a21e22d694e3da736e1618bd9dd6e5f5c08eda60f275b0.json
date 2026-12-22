@@ -1,0 +1,36 @@
+{
+  "url": "https://openpgp.foo/index.xml",
+  "posts": [
+    {
+      "link": "https://openpgp.foo/posts/2026-06-file-encryption/",
+      "title": "File encryption with SOP/OpenPGP (and age)",
+      "description": "This article explores file encryption with Stateless OpenPGP (SOP) tools, and contrasts this use of SOP with the age tool. SOP is a CLI standard for (vendor-agnostic) OpenPGP tools. There are numerous independent implementations of SOP, based on a variety of OpenPGP implementations in different languages. The msop implementation of SOP # In this article, we’ll use the msop implementation of SOP. It is based on the very small minipgp6 Rust library. minipgp6 supports only a narrow modern set of al",
+      "date": "2026-06-03",
+      "topics": [
+        "cryptography"
+      ],
+      "description_html": "<p>This article explores file encryption with <a href=\"https://www.ietf.org/archive/id/draft-dkg-openpgp-stateless-cli-15.html\">Stateless OpenPGP (SOP)</a> tools, and contrasts this use of SOP with the <code>age</code> tool.</p> <p>SOP is a CLI standard for (vendor-agnostic) OpenPGP tools. There are <a href=\"https://www.ietf.org/archive/id/draft-dkg-openpgp-stateless-cli-15.html#name-known-implementations\">numerous independent implementations</a> of SOP, based on a variety of OpenPGP implementations in different languages.</p> <h2> The msop implementation of SOP <a href=\"https://openpgp.foo/posts/2026-06-file-encryption/#the-msop-implementation-of-sop\">#</a> </h2> <p>In this article, we’ll use the <code>msop</code> implementation of SOP. It is based on the very small <a href=\"https://minipgp6.org\"><em>minipgp6</em></a> Rust library. minipgp6 supports only a narrow modern set of al…</p>"
+    },
+    {
+      "link": "https://openpgp.foo/posts/2025-09-rsop-decrypt-gnupg-proprietary/",
+      "title": "rsop now decrypts GnuPG-proprietary messages",
+      "description": "This is a short writeup about a new feature in the rsop CLI tool: Since version 0.8.0, rsop can decrypt a GnuPG-proprietary message encryption format. GnuPG sometimes produces non-standard encrypted messages # Unfortunately, under some circumstances, GnuPG produces encrypted messages that are not compatible with the OpenPGP standard . This issue started in its 2.4.x series. GnuPG calls its proprietary format “OCB encrypted data”. However, note that practically all big Linux distributions disable",
+      "date": "2025-09-25",
+      "topics": [
+        "pgp"
+      ],
+      "description_html": "<p>This is a short writeup about a new feature in the <code>rsop</code> CLI tool:</p> <p>Since version 0.8.0, <code>rsop</code> can decrypt a GnuPG-proprietary message encryption format.</p> <h1> GnuPG sometimes produces non-standard encrypted messages <a href=\"https://openpgp.foo/posts/2025-09-rsop-decrypt-gnupg-proprietary/#gnupg-sometimes-produces-non-standard-encrypted-messages\">#</a> </h1> <p>Unfortunately, under some circumstances, GnuPG produces encrypted messages that are <a href=\"https://wiki.archlinux.org/title/GnuPG#OpenPGP_compatibility\">not compatible with the OpenPGP standard</a>. This issue started in its 2.4.x series. GnuPG calls its proprietary format “OCB encrypted data”.</p> <p>However, note that practically all big Linux distributions <a href=\"https://freepg.org/\">disable…</a></p>"
+    },
+    {
+      "link": "https://openpgp.foo/posts/2025-08-certificate-status/",
+      "title": "Inspecting OpenPGP certificates",
+      "description": "This article outlines using the new rpgp CLI tool to inspect OpenPGP certificates (aka “public keys”) 1 . The rpgp tool is available as part of the rpgpie crate. This article describes the tool as of rpgpie version 0.6.6. rpgp can be installed with the Rust cargo tool like this: cargo install rpgpie --features=cli ). Different views of OpenPGP certificate internals # The rpgp tool can show information about OpenPGP certificates in two different modes:",
+      "date": "2025-08-25",
+      "topics": [
+        "pgp",
+        "tls"
+      ],
+      "description_html": "<p>This article outlines using the new <code>rpgp</code> CLI tool to inspect <a href=\"https://openpgp.dev/book/certificates.html#certificates\">OpenPGP certificates</a> (aka “public keys”)<a href=\"https://openpgp.foo/posts/2025-08-certificate-status/#fn:1\">1</a>.</p> <p>The <code>rpgp</code> tool is available as part of the <a href=\"https://crates.io/crates/rpgpie\"><code>rpgpie</code></a> crate. This article describes the tool as of rpgpie version 0.6.6.</p> <p><code>rpgp</code> can be installed with the Rust <a href=\"https://doc.rust-lang.org/cargo/\"><code>cargo</code></a> tool like this: <code>cargo install rpgpie --features=cli</code>).</p> <h2> Different views of OpenPGP certificate internals <a href=\"https://openpgp.foo/posts/2025-08-certificate-status/#different-views-of-openpgp-certificate-internals\">#</a> </h2> <p>The <code>rpgp</code> tool can show information about OpenPGP certificates in two different modes:</p>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://theburningmonk.com/feed/",
+  "posts": [
+    {
+      "link": "https://theburningmonk.com/2026/06/what-you-need-to-know-about-lambda-microvms/",
+      "title": "What you need to know about Lambda MicroVMs",
+      "description": "AWS launched Lambda MicroVMs this week, and it solves the very timely problem of “how to create sandboxed environments so we can safely run AI-generated or user-supplied code?” It offers a unique combination of properties amongst AWS’s compute services: Strong isolation guarantees. Fast boot time. Stateful executions. and is suitable for multi-tenant applications that require per-user or per-session execution environments without a shared kernel. The Problem Imagine you’re building a product whe",
+      "date": "2026-06-23",
+      "topics": [
+        "aws-lambda",
+        "aws"
+      ]
+    },
+    {
+      "link": "https://theburningmonk.com/2026/05/inbox-outbox-patterns-for-reliable-event-processing/",
+      "title": "Inbox & Outbox patterns for reliable event processing",
+      "description": "Modern applications rarely do just one thing at a time. An API request creates an order, and then another service needs to reserve stock, another to charge the customer, another to send an email, and so on. In a serverless or event-driven architecture, follow-up actions are usually triggered by messages (either events or commands). That gives us loose coupling, better scalability, and independent services. But it also introduces a reliability problem. “What happens when the database update succe",
+      "date": "2026-05-04",
+      "topics": [
+        "event-driven-architecture",
+        "reliability"
+      ]
+    },
+    {
+      "link": "https://theburningmonk.com/2026/02/the-anti-polling-pattern-for-step-functions/",
+      "title": "The anti-polling pattern for Step Functions",
+      "description": "Step Functions is often used to poll long-running processes, e.g. when starting a new data migration task with Amazon Database Migration. There’s usually a Wait -> Poll -> Choice loop that runs until the task is complete (or failed), like the one below. Polling is inefficient and can add unnecessary cost as standard workflows are charged based on the number of state transitions. There is an event-driven alternative to this approach. Here’s the high level approach: To start the data migration, th",
+      "date": "2026-02-06",
+      "topics": [
+        "queues"
+      ]
+    }
+  ]
+}

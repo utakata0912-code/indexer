@@ -1,0 +1,36 @@
+{
+  "url": "https://www.scaramanga.co.uk/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.scaramanga.co.uk/journal/resynth-v0-7-0-is-released/",
+      "title": "Resynth v0.7.0 is Released",
+      "description": "resynth v0.7.0 changes how a program is compiled. Earlier versions read a .rsyn file a line at a time and ran each statement as soon as it was parsed. Now the whole program is lexed, parsed and type-checked before the pcap is opened, then run by a new interpreter. Most mistakes, such as a typo in an argument name or a value of the wrong type, are now reported with a precise location before any packets are written. Before, they showed up at run time, after half the pcap had been written. This rel",
+      "date": "2026-11-23",
+      "topics": [
+        "async-programming"
+      ],
+      "description_html": "<p><a href=\"https://github.com/giannitedesco/resynth/\">resynth</a> v0.7.0 changes how a program is compiled. Earlier versions read a <code>.rsyn</code> file a line at a time and ran each statement as soon as it was parsed. Now the whole program is lexed, parsed and type-checked before the pcap is opened, then run by a new interpreter. Most mistakes, such as a typo in an argument name or a value of the wrong type, are now reported with a precise location before any packets are written. Before, they showed up at run time, after half the pcap had been written.</p> <p>This rel…</p>"
+    },
+    {
+      "link": "https://www.scaramanga.co.uk/journal/arbitrary-remote-code-exec/",
+      "title": "Arbitrary Remote Code Execution is (Still) Arbitrary Remote Code Execution",
+      "description": "Long gone are the days when servers were like little pets. You logged in to them, you stroked them, you ran little commands on them. Probably some commands you copied and pasted out of stackoverflow or that you found in some google search results. Then when the server died, you had a little funeral, buried it in a little pet cemetery, and then tried to remember how the hell you had set it up. But that was fine, you were in grief, you didn't want another pet to be identical to your dead pet anywa",
+      "date": "2020-02-08",
+      "topics": [
+        "servers"
+      ],
+      "description_html": "<p>Long gone are the days when servers were like little pets. You logged in to them, you stroked them, you ran little commands on them. Probably some commands you copied and pasted out of stackoverflow or that you found in some google search results.</p> <p>Then when the server died, you had a little funeral, buried it in a little pet cemetery, and then tried to remember how the hell you had set it up.</p> <p>But that was fine, you were in grief, you didn't want another pet to be identical to your dead pet anywa…</p>"
+    },
+    {
+      "link": "https://www.scaramanga.co.uk/journal/abusing-add/",
+      "title": "Abusing the CPU's adder circuits",
+      "description": "Have you ever been asked the interview question \"how do you count the number of bits set in an integer?\" A smart-ass like myself might answer something like: unsigned int count_set_bits ( unsigned int x ) { return __builtin_popcount ( x ) ; } Which, on x86_64 , produces: xor eax, eax popcnt eax, edi ret The interviewer, of course, doesn't like that. He wants to see you come up with an algorithm. So you come up with something like this: unsigned int count_set_bits ( uint32_t x ) { unsigned int i",
+      "date": "2019-06-15",
+      "topics": [
+        "binary-bits",
+        "cpus"
+      ],
+      "description_html": "<p>Have you ever been asked the interview question \"how do you count the number of bits set in an integer?\"</p> <p>A smart-ass like myself might answer something like:</p> <pre><code>unsigned int count_set_bits(unsigned int x)\n{\n\treturn __builtin_popcount(x);\n}\n</code></pre> <p>Which, on <code>x86_64</code>, produces:</p> <pre><code>\txor\teax, eax\n\tpopcnt\teax, edi\n\tret\n</code></pre> <p>The interviewer, of course, doesn't like that. He wants to see you come up with an algorithm. So you come up with something like this:</p> <pre><code>unsigned int count_set_bits(uint32_t x)\n{\n\tunsigned int i, ret;\n\tfor(r…</code></pre>"
+    }
+  ]
+}

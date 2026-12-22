@@ -1,0 +1,39 @@
+{
+  "url": "https://edeca.net/index.xml",
+  "posts": [
+    {
+      "link": "https://edeca.net/post/2026-05-14-my-first-sstv/",
+      "title": "My first SSTV",
+      "description": "Over the past few weeks I have been experimenting with receiving data from satellites. I built a ground station for both TinyGS and SatNOGS using spare parts. The most interesting signals received so far were pictures from the International Space Station and a Russian satellite UmKA-1 , transmitted using SSTV . ISS image 1 - the cleanest I received from the ISS Whilst the ISS is a giant space station, UmKA-1 is a tiny cubesat that would fit in a backpack. Both transmit images regularly, the IIS",
+      "date": "2026-05-14",
+      "topics": [
+        "satellites",
+        "television"
+      ],
+      "description_html": "<p>Over the past few weeks I have been experimenting with receiving data from satellites. I built a ground station for both <a href=\"https://tinygs.com/\">TinyGS</a> and <a href=\"https://network.satnogs.org/\">SatNOGS</a> using spare parts.</p> <p>The most interesting signals received so far were pictures from the International Space Station and a Russian satellite <a href=\"https://db.satnogs.org/satellite/SDUV-9624-5611-1090-5908\">UmKA-1</a>, transmitted using <a href=\"https://en.wikipedia.org/wiki/Slow-scan_television\">SSTV</a>.</p> <img alt=\"SSTV image of a person looking out at earth\" src=\"https://edeca.net/post/2026-05-14-my-first-sstv/iss-sstv-1_hudff6638580e14299a7d58a4b4f9644a7_22036_5a4b3b7bb5b984b1183df81559e4e209.webp\"> ISS image 1 - the cleanest I received from the ISS <p>Whilst the ISS is a giant space station, UmKA-1 is a tiny cubesat that would fit in a backpack. Both transmit images regularly, the IIS im…</p>"
+    },
+    {
+      "link": "https://edeca.net/post/2025-02-09-updating-hp-enterprise-ssd-firmware-on-debian/",
+      "title": "Updating HP enterprise SSD firmware on Debian",
+      "description": "I recently bought two used HP enterprise SSDs for VM storage on Proxmox. These are rebranded Intel drives, the specific ones I bought are designed for read intensive workloads because that’s what was available second hand. 960GB of Intel enterprise SSD, branded HP SMART attributes - before When they arrived I wanted to check basic SMART attributes. Unfortunately, the output of smartctl was not particularly helpful. Many attributes were missing, and others such as Program_Fail_Count_Chip had raw",
+      "date": "2025-02-09",
+      "topics": [
+        "ssds",
+        "firmware",
+        "hard-drives"
+      ],
+      "description_html": "<p>I recently bought two used HP enterprise SSDs for VM storage on Proxmox. These are rebranded Intel drives, the specific ones I bought are designed for read intensive workloads because that’s what was available second hand.</p> <img alt=\"Picture of two HP enterprise SSDs in anti-static bags\" src=\"https://edeca.net/post/2025-02-09-updating-hp-enterprise-ssd-firmware-on-debian/ssds_hu80cffc4bfb8ddd5f6733e28fd35baa45_336914_35549f6824f5324fa4a675bb59b6243c.webp\"> 960GB of Intel enterprise SSD, branded HP <h2>SMART attributes - before</h2> <p>When they arrived I wanted to check basic SMART attributes. Unfortunately, the output of <code>smartctl</code> was not particularly helpful. Many attributes were missing, and others such as <code>Program_Fail_Count_Chip</code> had raw…</p>"
+    },
+    {
+      "link": "https://edeca.net/post/2024-09-21-cloudflared_on_debian_with_ansible/",
+      "title": "cloudflared on Debian with Ansible",
+      "description": "Today I wanted to make a web service internet facing without exposing the origin server. Cloudflare offers cloudflared , a tool that tunnels traffic from the origin server to Cloudflare’s network. This gives the benefit of Cloudflare’s protection. Below is a simple Ansible task that will: Add the Cloudflare repository. Install the cloudflared daemon. Configure the tunnel in an idempotent manner (by checking for the systemd service file). The variable cloudflare_tunnel_token needs to be configure",
+      "date": "2024-09-21",
+      "topics": [
+        "cloudflare",
+        "ansible"
+      ],
+      "description_html": "<p>Today I wanted to make a web service internet facing without exposing the origin server. Cloudflare offers <a href=\"https://github.com/cloudflare/cloudflared\"><code>cloudflared</code></a>, a tool that tunnels traffic from the origin server to Cloudflare’s network. This gives the benefit of Cloudflare’s protection.</p> <p>Below is a simple Ansible task that will:</p> <ul> <li>Add the Cloudflare repository.</li> <li>Install the <code>cloudflared</code> daemon.</li> <li>Configure the tunnel in an idempotent manner (by checking for the <code>systemd</code> service file).</li> </ul> <p>The variable <code>cloudflare_tunnel_token</code> needs to be configured…</p>"
+    }
+  ]
+}

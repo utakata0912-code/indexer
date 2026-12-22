@@ -1,0 +1,35 @@
+{
+  "url": "https://henrikwarne.com/feed/",
+  "posts": [
+    {
+      "link": "https://henrikwarne.com/2026/08/15/lessons-learned-from-fixing-flaky-tests-with-claude/",
+      "title": "Lessons Learned from Fixing Flaky Tests with Claude",
+      "description": "We recently sped up our integration tests by a factor of ten by running many of them in parallel. There were several flaky tests in the new test suite. Claude was really useful in getting rid of almost all flakyness, but I made some mistakes along the way. Here is what I learnt. Our system is very well covered by integration tests. We have a complete local system running, and all integration tests interact with the running system via FIX connections (traffic) and HTTP connections (administration",
+      "date": "2026-08-15",
+      "topics": [
+        "testing"
+      ],
+      "description_html": " <p>We recently sped up our integration tests by a factor of ten by running many of them in parallel. There were several flaky tests in the new test suite. Claude was really useful in getting rid of almost all flakyness, but I made some mistakes along the way. Here is what I learnt.</p> <a href=\"https://henrikwarne.com/wp-content/uploads/2026/08/pxl_20260809_074659139-e1786791646792.jpg\"><img src=\"https://henrikwarne.com/wp-content/uploads/2026/08/pxl_20260809_074659139-e1786791646792.jpg?w=500\" alt=\"\"></a> <p>Our system is very well covered by integration tests. We have a complete local system running, and all integration tests interact with the running system via FIX connections (traffic) and HTTP connections (administration…</p>"
+    },
+    {
+      "link": "https://henrikwarne.com/2026/05/31/with-claude-less-coding-more-testing/",
+      "title": "With Claude: Less Coding, More Testing",
+      "description": "Having used Claude Code for a few months now, I have noticed how software development has changed for me. I write a lot less code, but I spend more time understanding and testing the code Claude has written. The proportions have changed, but it still feels like software development. I also use Claude to better understand existing code that I didn’t develop. On balance, using an LLM coding agent is very positive for me. It speeds up many parts of development, without losing the joy of creating so",
+      "date": "2026-05-31",
+      "topics": [
+        "claude-code",
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": " <p>Having used Claude Code for a few months now, I have noticed how software development has changed for me. I write a lot less code, but I spend more time understanding and testing the code Claude has written. The proportions have changed, but it still feels like software development.</p> <a href=\"https://henrikwarne.com/wp-content/uploads/2026/05/syrener-e1780212708726.jpg\"><img src=\"https://henrikwarne.com/wp-content/uploads/2026/05/syrener-e1780212708726.jpg?w=500\" alt=\"\"></a> <p>I also use Claude to better understand existing code that I didn’t develop. On balance, using an LLM coding agent is very positive for me. It speeds up many parts of development, without losing the joy of creating so…</p>"
+    },
+    {
+      "link": "https://henrikwarne.com/2026/01/31/in-praise-of-dry-run/",
+      "title": "In Praise of –dry-run",
+      "description": "For the last few months, I have been developing a new reporting application. Early on, I decided to add a –dry-run option to the run command. This turned out to be quite useful – I have used it many times a day while developing and testing the application. Background The application will generate a set of reports every weekday. It has a loop that checks periodically if it is time to generate new reports. If so, it will read data from a database, apply some logic to create the reports, zip the re",
+      "date": "2026-01-31",
+      "topics": [],
+      "description_html": " <p>For the last few months, I have been developing a new reporting application. Early on, I decided to add a <em>–dry-run</em> option to the run command. This turned out to be quite useful – I have used it many times a day while developing and testing the application.</p> <a href=\"https://henrikwarne.com/wp-content/uploads/2026/01/snow.jpg\"><img src=\"https://henrikwarne.com/wp-content/uploads/2026/01/snow.jpg?w=1024\" alt=\"\"></a> <h2>Background</h2> <p>The application will generate a set of reports every weekday. It has a loop that checks periodically if it is time to generate new reports. If so, it will read data from a database, apply some logic to create the reports, zip the re…</p>"
+    }
+  ]
+}

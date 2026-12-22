@@ -1,0 +1,38 @@
+{
+  "url": "https://jacobbrazeal.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://jacobbrazeal.wordpress.com/2026/05/03/asyncio-in-promise-terms/",
+      "title": "Asyncio in Promise Terms",
+      "description": "Let’s learn how asyncio works in Python by comparing it to Promises in Javascript. To be clear, this is for my own benefit: I learned about Promises long before I knew any theory about coroutines , like any self-respecting frontend engineer in the 2010’s. The lightbulb moment for me was this code snippet: const sleep = ms => new Promise((res, rej)=>setTimeout(res, ms)) A promise triggers its handler — possibly including I/O or timeouts or library code — and the handler is passed “hooks” it can c",
+      "date": "2026-05-03",
+      "topics": [
+        "asyncio",
+        "async-programming"
+      ],
+      "description_html": " <p>Let’s learn how asyncio works in Python by comparing it to Promises in Javascript.</p> <p>To be clear, this is for my own benefit: I learned about Promises long before I knew any theory about <a href=\"https://en.wikipedia.org/wiki/Coroutine\">coroutines</a>, like any self-respecting frontend engineer in the 2010’s. The lightbulb moment for me was this code snippet:</p> <p><em>const sleep = ms =&gt; new Promise((res, rej)=&gt;setTimeout(res, ms))</em></p> <p>A promise triggers its handler — possibly including I/O or timeouts or library code — and the handler is passed “hooks” it can ca…</p>"
+    },
+    {
+      "link": "https://jacobbrazeal.wordpress.com/2026/04/19/review-stripes-payments-apis/",
+      "title": "Looking back on Stripe’s payment API migration",
+      "description": "This 2020 post walks through the first and second iteration of Stripe’s payment API. The original API was designed for credit card charges and was delightfully simple. You could move money with a single curl command! However, as Stripe added support for payment methods like Bitcoin, the flow became more complex and often required customers to perform a delicate choreography of webhooks and API calls. Stripe set out to improve the situation with its v2 PaymentIntent API, a years-long but triumpha",
+      "date": "2026-04-19",
+      "topics": [
+        "stripe",
+        "credit-cards"
+      ],
+      "description_html": " <p>This <a href=\"https://stripe.dev/blog/payment-api-design?utm_source=chatgpt.com\">2020 post</a> walks through the first and second iteration of Stripe’s payment API. The original API was designed for credit card charges and was delightfully simple. You could move money with a single curl command! However, as Stripe added support for payment methods like Bitcoin, the flow became more complex and often required customers to perform a delicate choreography of webhooks and API calls. Stripe set out to improve the situation with its v2 PaymentIntent API, a years-long but triumpha…</p>"
+    },
+    {
+      "link": "https://jacobbrazeal.wordpress.com/2026/04/18/review-machines-of-loving-grace/",
+      "title": "Review: Machines of Loving Grace",
+      "description": "This famous 2024 essay by Dario Amodei makes the case that “powerful AI” could bring wondrous benefits to society. Powerful AI is defined as a technology that can interact with the digital world in all the ways that a human can but is universally more competent and intelligent than any human, such as (for example) a Nobel Prize winning scientist. What’s more, powerful A.I. will also be faster than humans, producing output at a 10-100x rate per unit of time, and we will be able to operate million",
+      "date": "2026-04-18",
+      "topics": [
+        "ai-risks",
+        "ai"
+      ],
+      "description_html": " <p>This <a href=\"https://www.darioamodei.com/essay/machines-of-loving-grace#1-biology-and-health\">famous 2024 essay</a> by Dario Amodei makes the case that “powerful AI” could bring wondrous benefits to society. Powerful AI is defined as a technology that can interact with the digital world in all the ways that a human can but is universally more competent and intelligent than any human, such as (for example) a Nobel Prize winning scientist. What’s more, powerful A.I. will also be <em>faster</em> than humans, producing output at a 10-100x rate per unit of time, and we will be able to operate million…</p>"
+    }
+  ]
+}

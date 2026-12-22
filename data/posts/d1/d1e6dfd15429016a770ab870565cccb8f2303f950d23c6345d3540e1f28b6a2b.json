@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.cubieserver.de/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.cubieserver.de/2026/troubleshooting-too-many-open-files-errors-in-my-homelab/",
+      "title": "Troubleshooting too many open files errors in my homelab",
+      "description": "Recently I started seeing error messages like the following whenever tailing (following) Kubernetes pod logs in my k3s homelab: 1 failed to create fsnotify watcher: too many open files These errors are not just happening inside the Kubernetes environment, but also when I directly SSH onto the host and execute commands, such as: 1 2 3 4 5 6 $ journalctl -fu ssh Insufficient watch descriptors available. Reverting to -n. Feb 16 20:48:01 hp-prodesk-g4 systemd [ 1 ] : Starting ssh.service - OpenBSD S",
+      "date": "2026-02-20",
+      "topics": [
+        "debugging"
+      ]
+    },
+    {
+      "link": "https://blog.cubieserver.de/2025/reducing-heat-and-noise-of-my-homelab-mini-pc/",
+      "title": "Reducing heat and noise of my homelab mini PC",
+      "description": "Recently, the machine which I’m using for selfhosting various services at home has been getting increasingly noisy. This was starting to be annoying since HP Prodesk G4 is located in my living room as this happens to be the most convenient spot because it’s right next to the Internet router. Especially given the fact that the fan inside this machine is tiny (it’s essentially a standard laptop fan) and therefore makes a high pitched sound when it’s spins at high RPMs. While I have certainly incre",
+      "date": "2025-11-15",
+      "topics": [
+        "cooling-fans",
+        "thermal"
+      ]
+    },
+    {
+      "link": "https://blog.cubieserver.de/2025/using-openshift-oauth-for-grafana-authentication/",
+      "title": "Using OpenShift OAuth for Grafana Authentication",
+      "description": "A common frustration among system administrators is user management: when I spin up a new tool in my cluster, the last thing I want to do is manage a separate set of credentials, or worse, hand out a single admin password for something like Grafana. I just want my users to log in with their existing cluster accounts. You can go the route of configuring Grafana’s generic OAuth2 integration , but I’ve found that to be a bit fiddly. You have to create an OAuth client manually, manage client secrets",
+      "date": "2025-11-11",
+      "topics": [
+        "oauth",
+        "grafana",
+        "authentication"
+      ]
+    }
+  ]
+}

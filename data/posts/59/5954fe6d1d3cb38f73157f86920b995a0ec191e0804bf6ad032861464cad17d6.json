@@ -1,0 +1,37 @@
+{
+  "url": "https://xaviergeerinck.com/rss/",
+  "posts": [
+    {
+      "link": "https://xaviergeerinck.com/writing/the-great-talent-fracture/",
+      "title": "The Great Talent Fracture: Moving from 10x to 100x (and the Fall to 0.1x)",
+      "description": "The tech industry loves a good linear narrative. For decades, we believed that tools level the playing field. We assumed that the rise of LLMs and autonomous coding agents would democratize engineering, lifting the floor so that anyone could ship production-grade software. It was a comforting theory. It’s also completely wrong. What we are actually witnessing in production environment development isn’t a rising tide; it’s a violent, asymmetric split in the talent distribution. The middle is evap",
+      "date": "2026-06-12",
+      "topics": [
+        "tech-industry"
+      ],
+      "description_html": "<p>The tech industry loves a good linear narrative. For decades, we believed that tools level the playing field. We assumed that the rise of LLMs and autonomous coding agents would democratize engineering, lifting the floor so that anyone could ship production-grade software.</p> <blockquote>It was a comforting theory. It’s also completely wrong.</blockquote> <p>What we are actually witnessing in production environment development isn’t a rising tide; it’s a violent, asymmetric split in the talent distribution. The middle is evap…</p>"
+    },
+    {
+      "link": "https://xaviergeerinck.com/writing/compiling-tanstack-start-with-bun/",
+      "title": "Compiling TanStack Start with Bun",
+      "description": "TL;DR If you're shipping a TanStack Start app to Kubernetes today, your runner image is probably 2-3 GB: Bun + node_modules + the workspace graph + the SSR bundle. With bun build --compile you can collapse all of that into a single self-contained linux/x64 ELF and ship it on a vanilla alpine:3.19 base. Across seven apps in our monorepo the change went from this: App Before After Δ agentic 2.8 GB 355 MB -87% platform 2-3 GB 132 MB -94% cortex 2-3 GB 134 MB -94% analytics 2-3 GB 145 MB -94% Same D",
+      "date": "2026-05-19",
+      "topics": [
+        "kubernetes",
+        "linux"
+      ],
+      "description_html": "<h2>TL;DR</h2> <p>If you're shipping a TanStack Start app to Kubernetes today, your runner image is probably 2-3 GB: Bun + <code>node_modules</code> + the workspace graph + the SSR bundle. </p> <p>With <code>bun build --compile</code> you can collapse all of that into a single self-contained <code>linux/x64</code> ELF and ship it on a vanilla <code>alpine:3.19</code> base. Across seven apps in our monorepo the change went from this:</p> <table><thead><tr><th>App</th><th>Before</th><th>After</th><th>Δ</th></tr></thead><tbody><tr><td>agentic</td><td>2.8 GB</td><td>355 MB</td><td>-87%</td></tr><tr><td>platform</td><td>2-3 GB</td><td>132 MB</td><td>-94%</td></tr><tr><td>cortex</td><td>2-3 GB</td><td>134 MB</td><td>-94%</td></tr><tr><td>analytics</td><td>2-3 GB</td><td>145 MB</td><td>-94%</td></tr></tbody></table> <p>Same Docker image → AKS p…</p>"
+    },
+    {
+      "link": "https://xaviergeerinck.com/writing/scaling-agentic-ai-in-production/",
+      "title": "Why Scaling Agentic AI Applications in Production is Hard",
+      "description": "Imagine you are building an Agentic AI tool that fetches the latest changes in your GitHub codebase and returns the results! Sounds simple right? In the end, it is just us wiring up an agentic workflow. Single LLM, a handful of tools, a durable runtime so it survives restarts, and it should work beautifully on the happy path: Turn 1: the model calls list_pull_requests , sees the response, picks a candidate. Turn 2: it calls get_commit , reads the diff, decides on a change. Turn 3: it calls searc",
+      "date": "2026-05-14",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>Imagine you are building an Agentic AI tool that fetches the latest changes in your GitHub codebase and returns the results! Sounds simple right? In the end, it is just us wiring up an agentic workflow. Single LLM, a handful of tools, a durable runtime so it survives restarts, and it should work beautifully on the happy path:</p> <ul><li>Turn 1: the model calls <code>list_pull_requests</code>, sees the response, picks a candidate.</li><li>Turn 2: it calls <code>get_commit</code>, reads the diff, decides on a change.</li><li>Turn 3: it calls <code>search_co…</code></li></ul>"
+    }
+  ]
+}

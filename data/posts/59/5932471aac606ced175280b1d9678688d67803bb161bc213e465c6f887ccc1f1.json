@@ -1,0 +1,32 @@
+{
+  "url": "https://anagogistis.com/index.xml",
+  "posts": [
+    {
+      "link": "https://anagogistis.com/posts/understanding-mcp/",
+      "title": "Understanding MCP",
+      "description": "MCP (Model Context Protocol) is easier to understand than its name suggests. At its core, it standardizes how AI applications discover tools, read their descriptions and argument schemas, and call them using JSON-RPC 2.0 . An MCP server exposes those tools and implements what they do. A tool might read a local file, query a database, run a program, or call an ordinary HTTP API. The server then returns the result to the AI application. MCP does not replace those APIs, and the server does not need",
+      "date": "2026-10-07",
+      "topics": [
+        "mcp"
+      ]
+    },
+    {
+      "link": "https://anagogistis.com/posts/git-worktrees/",
+      "title": "Git worktrees: why not just clone the repo?",
+      "description": "Why use Git worktrees for parallel coding agents when we can just clone the repository for each agent and use GitHub to synchronize their work? Each clone gives an agent its own working directory, staging area and branch. They can edit, test and commit independently. When one needs another’s changes, a push and fetch will do the job. This works, so what do worktrees add? The useful difference is what happens locally. Separate clones are separate repositories, even when they sit next to each othe",
+      "date": "2026-10-03",
+      "topics": [
+        "git"
+      ]
+    },
+    {
+      "link": "https://anagogistis.com/posts/hopsum/",
+      "title": "Parasitic computing with ICMP",
+      "description": "When a router discards a packet because its TTL has reached zero, it will usually send back an ICMP Time Exceeded message explaining what happened. The reply includes the original IPv4 header and at least the first eight bytes of the data that followed it. Since these quoted bytes become part of the ICMP message, they also participate in its checksum. This raises an interesting question: can we construct the original packet so that the checksum returned by the router is, in effect, the checksum",
+      "date": "2026-07-26",
+      "topics": [
+        "bytes"
+      ]
+    }
+  ]
+}

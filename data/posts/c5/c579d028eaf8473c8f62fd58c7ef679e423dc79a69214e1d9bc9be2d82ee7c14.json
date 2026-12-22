@@ -1,0 +1,39 @@
+{
+  "url": "http://erdos.dev/feed.xml",
+  "posts": [
+    {
+      "link": "http://erdos.dev/2026/11/20/better-macroexpand.html",
+      "title": "Better macroexpand-all for Clojure",
+      "description": "Better macroexpand-all for Clojure This is a small note about an aspect of macroexpansion I find keep returning to. According to the docs, what clojure.walk/macroexpand-all does is that it Recursively performs all possible macroexpansions in form. . It is a bit tricky though, because calling this macro does not always give the same result as the macroexpansion step of the Clojure compiler would. Take the following simple expression: ( let [] ' ( -> a b c ))) When evaluated as Clojure code, it ex",
+      "date": "2026-11-20",
+      "topics": [
+        "clojure",
+        "syntax",
+        "macros"
+      ],
+      "description_html": "<h1>Better macroexpand-all for Clojure</h1> <p>This is a small note about an aspect of macroexpansion I find keep returning to.</p> <p>According to the docs, what <code>clojure.walk/macroexpand-all</code> does is that it <code>Recursively performs all possible macroexpansions in form.</code>. It is a bit tricky though, because calling this macro does not always give the same result as the macroexpansion step of the Clojure compiler would. Take the following simple expression:</p> <pre><code>(let [] '(-&gt; a b c)))\n</code></pre> <p>When evaluated as Clojure code, it expands…</p>"
+    },
+    {
+      "link": "http://erdos.dev/2024/10/09/vega-with-clojure-graaljs.html",
+      "title": "Vega-Lite charts with Clojure and GraalJs",
+      "description": "Vega-Lite charts with Clojure and GraalJS For a recent side project I needed a charting tool I could operate on the server-side. I initially used gnuplot which was really nice but had some limitations (for example, making plots clickable) and found the DSL somewhat complex. Then I discovered Vega and Vega-Lite and I really liked the elegant style and flexibility. But since these libraries are written in Javascript to be used in the frontend, I had to find a way to be able to integrate them in my",
+      "date": "2024-10-09",
+      "topics": [
+        "clojure",
+        "charts",
+        "visualization"
+      ],
+      "description_html": "<h1>Vega-Lite charts with Clojure and GraalJS</h1> <p>For a recent side project I needed a charting tool I could operate on the server-side. I initially used <a href=\"http://www.gnuplot.info/\">gnuplot</a> which was really nice but had some limitations (for example, making plots clickable) and found the DSL somewhat complex. Then I discovered <a href=\"https://vega.github.io/\">Vega</a> and <a href=\"https://vega.github.io/vega-lite/\">Vega-Lite</a> and I really liked the elegant style and flexibility. But since these libraries are written in Javascript to be used in the frontend, I had to find a way to be able to integrate them in my…</p>"
+    },
+    {
+      "link": "http://erdos.dev/2024/07/11/clojure-faster-tree-seq.html",
+      "title": "Faster tree-seq in Clojure with transducers",
+      "description": "Faster tree-seq in Clojure with transducers The tree-seq is one of my favourite functions in Clojure. It can be used to lazily iterate in any tree-like data structure in a depth-first order. The definition of the function goes something like this: ( defn tree-seq [ branch? children root ] (( fn walk [ node ] ( lazy-seq ( cons node ( when ( branch? node ) ( mapcat walk ( children node )))))) root )) Let’s create a big tree and see how it works. Quickly create an n-ary tree of height h where n=4 a",
+      "date": "2024-07-11",
+      "topics": [
+        "clojure"
+      ],
+      "description_html": "<h1>Faster tree-seq in Clojure with transducers</h1> <p>The <a href=\"https://clojuredocs.org/clojure.core/tree-seq\">tree-seq</a> is one of my favourite functions in Clojure. It can be used to lazily iterate in any tree-like data structure in a depth-first order. The definition of the function goes something like this:</p> <pre><code>(defn tree-seq [branch? children root]\n  ((fn walk [node]\n     (lazy-seq\n      (cons node\n            (when (branch? node)\n              (mapcat walk (children node)))))) root))\n</code></pre> <p>Let’s create a big tree and see how it works. Quickly create an <em>n-ary</em> tree of height <em>h</em> where <code>n=4</code> and <code>h=10</code>.</p> <pre><code>(defn…</code></pre>"
+    }
+  ]
+}

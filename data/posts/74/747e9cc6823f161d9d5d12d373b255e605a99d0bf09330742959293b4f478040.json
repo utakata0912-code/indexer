@@ -1,0 +1,39 @@
+{
+  "url": "https://terroir.systems/feed/",
+  "posts": [
+    {
+      "link": "https://terroir.systems/compile-time-cpu-feature-detection-in-c/",
+      "title": "Compile-Time Target CPU Feature Detection in C",
+      "description": "The goal is to detect whether the compilation target (instruction set architecture or ISA to be precise) supports certain features that the compiler is allowed to use, such as instructions or registers. Typically this is done to use the appropriate, often more performant, implementation, or to verify if the program is compatible with the target at all. This doesn't actually involve detecting CPU features directly but rather exposes properties of the compiler's current target, either as specified",
+      "date": "2026-10-29",
+      "topics": [
+        "cpus",
+        "c-programming",
+        "compilers"
+      ],
+      "description_html": "<p>The goal is to detect whether the compilation target (instruction set architecture or <a href=\"https://en.wikipedia.org/wiki/Instruction_set_architecture\">ISA</a> to be precise) supports certain features that the compiler is allowed to use, such as instructions or registers. Typically this is done to use the appropriate, often more performant, implementation, or to verify if the program is compatible with the target at all. This doesn't actually involve detecting CPU features directly but rather exposes properties of the compiler's current target, either as specified…</p>"
+    },
+    {
+      "link": "https://terroir.systems/can-kafka-support-elastic-partitioning/",
+      "title": "Can Kafka Support Elastic Partitioning?",
+      "description": "The Promise of Dynamic Partitioning Partitioning is a recurring challenge around building systems on top of Apache Kafka distributed message log. Some common issues are: The static partitioning model — changing the number of partitions and assignment of messages 1 to partitions is complicated as it leads to losing the ordering guarantees 2 . This leaves engineers with a bad trade-off. Over-partition and pay the cost of lower efficiency due to per-partition overhead and smaller batches. Under-par",
+      "date": "2026-08-28",
+      "topics": [
+        "kafka",
+        "disk-partitions",
+        "scalability"
+      ],
+      "description_html": "<h2>The Promise of Dynamic Partitioning</h2><p>Partitioning is a recurring challenge around building systems on top of Apache Kafka distributed message log. Some common issues are:</p> <ul> <li>The static partitioning model — changing the number of partitions and assignment of messages<a href=\"https://terroir.systems/can-kafka-support-elastic-partitioning/#fn-1\">1</a> to partitions is complicated as it leads to losing the ordering guarantees<a href=\"https://terroir.systems/can-kafka-support-elastic-partitioning/#fn-2\">2</a>. This leaves engineers with a bad trade-off. Over-partition and pay the cost of lower efficiency due to per-partition overhead and smaller batches. Under-partiti…</li></ul>"
+    },
+    {
+      "link": "https://terroir.systems/what-is-event-debouncing/",
+      "title": "What is Event Debouncing?",
+      "description": "This post explores what debouncing is and how it is applied in software engineering in general and event processing in particular. With debouncing, for each sequence of successive events only the last one is processed, discarding the rest. The two reasons to make use of the technique: performance - avoiding unnecessary work, and correctness - eliminating undesired effects of repeated actions. Debouncing is useful when the most recent event contains the most relevant data - the latest temperature",
+      "date": "2026-08-07",
+      "topics": [
+        "event-driven-architecture"
+      ],
+      "description_html": "<p>This post explores what debouncing is and how it is applied in software engineering in general and event processing in particular.</p> <p>With debouncing, for each sequence of successive events only the last one is processed, discarding the rest. The two reasons to make use of the technique: performance - avoiding unnecessary work, and correctness - eliminating undesired effects of repeated actions. Debouncing is useful when the most recent event contains the most relevant data - the latest temperature…</p>"
+    }
+  ]
+}

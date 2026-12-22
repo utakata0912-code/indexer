@@ -1,0 +1,33 @@
+{
+  "url": "https://swiftunwrap.com/feed.rss",
+  "posts": [
+    {
+      "link": "https://swiftunwrap.com/article/binding-side-effect",
+      "title": "The unexpected @Binding side effect",
+      "description": "I recently stumbled upon a view defining a @Binding while never using the setter. Pretty much useless, don't you think? Sure enough I just replaced it with a simple let . If we never use the setter, nothing could go wrong, right? Well of course... it did. But why and how? Once stated it actually makes sense but this is something you probably didn't realise until now. The scenario Let's grab the culprit code: a simple view having a Boolean binding. When isAddingCard changes from true to false , t",
+      "date": "2026-01-20",
+      "topics": [
+        "variable-scope"
+      ]
+    },
+    {
+      "link": "https://swiftunwrap.com/article/running-package-from-xcode-build-phase",
+      "title": "Running a package from Xcode Build phase",
+      "description": "I’ve been recently struggling with Xcode while I was facing (twice) the need of running a SPM package from it. First with Apollo after migration to 1.x and which does no more support generating models from Build phase. Then with https://github.com/pjechris/AnnotationInject (my homemade dependency injection library) where someone also asked how to integrate it with Xcode . After many searches and failures here is the final solution I came up with! The problem But first let me explain you why I ne",
+      "date": "2024-06-25",
+      "topics": [
+        "xcode",
+        "build-systems"
+      ]
+    },
+    {
+      "link": "https://swiftunwrap.com/article/dangerswift",
+      "title": "DangerSwift",
+      "description": "Have you ever heard about Danger ? It’s a tool created by Orta allowing to use your merge request metadata to automate reviewing such as linting, naming convention, … Today I’ll show you its Swift counterpart: DangerSwift . See this article as a cheat sheet… for myself 🤣: while the tool is not complex we/I tend to always forget how to use it. Here are the steps we’ll see: Installing the tool Making our own Dangerfile.swift Testing locally Connecting the tool to our CI Installation You have plent",
+      "date": "2024-04-16",
+      "topics": [
+        "swift"
+      ]
+    }
+  ]
+}

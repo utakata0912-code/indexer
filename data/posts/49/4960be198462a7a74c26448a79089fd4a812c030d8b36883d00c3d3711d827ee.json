@@ -1,0 +1,37 @@
+{
+  "url": "https://timereshared.com/index.xml",
+  "posts": [
+    {
+      "link": "https://timereshared.com/tss-360-programming/",
+      "title": "TSS/360: Programming in Fortran",
+      "description": "For the last post in the series on IBM's TSS/360 we'll look at programming, specifically using Fortran 66 and some of the facilities the operating system provides. Programming tools The disk images we are using include an assembler and compilers for Fortran 66, COBOL and PL/I. The PL/I compiler is a port from OS/360 and only runs in batch mode; the others can all be run interactively. Compiling and running TPK Let's use the compiler to run the TPK algorithm . The source code can be found here ;",
+      "date": "2026-12-19",
+      "topics": [
+        "compilers",
+        "assembly-language"
+      ],
+      "description_html": " <p> For the last post in the series on <a href=\"https://timereshared.com/ibm-tss-360/\">IBM's TSS/360</a> we'll look at programming, specifically using Fortran 66 and some of the facilities the operating system provides.</p> <h3> Programming tools </h3> <p> The <a href=\"https://timereshared.com/tss-360-getting-data-in-and-out/\">disk images</a> we are using include an assembler and compilers for Fortran 66, COBOL and PL/I. The PL/I compiler is a port from OS/360 and only runs in batch mode; the others can all be run interactively.</p> <h3> Compiling and running TPK </h3> <p> Let's use the compiler to run the <a href=\"https://github.com/timereshared/project-tpk\">TPK algorithm</a>. The source code can be found <a href=\"https://github.com/timereshared/project-tpk/tree/main/programs/Fortran%2066\">here</a>; th…</p>"
+    },
+    {
+      "link": "https://timereshared.com/tss-360-editors/",
+      "title": "TSS/360: Editors",
+      "description": "This week we'll look at text editing on TSS/360 , mostly concentrating on the EDIT command for indexed line data sets, but with a brief look at the DATA editor for sequential data sets. The line editor EDIT Invoke the editor with EDIT data-set-name . If the data set already exists then you can immediately enter edit commands (note that prompt does not change). If it's a new data set, it will prompt you with a line number and you can start entering text. To break out of insert mode you enter the",
+      "date": "2026-12-13",
+      "topics": [
+        "text-editing",
+        "command-line"
+      ],
+      "description_html": " <p> This week we'll look at text editing on <a href=\"https://timereshared.com/ibm-tss-360/\">TSS/360</a>, mostly concentrating on the <code>EDIT</code> command for indexed line data sets, but with a brief look at the <code>DATA</code> editor for sequential data sets.</p> <h3> The line editor <code>EDIT</code> </h3> <p> Invoke the editor with <code>EDIT data-set-name</code>. If the data set already exists then you can immediately enter edit commands (note that prompt does not change). If it's a new data set, it will prompt you with a line number and you can start entering text. To break out of insert mode you enter the br…</p>"
+    },
+    {
+      "link": "https://timereshared.com/tss-360-command-creation-user-profiles/",
+      "title": "TSS/360: Command creation and user profiles",
+      "description": "This week we'll look at some of the more advanced features of TSS/360: creating scripts that represent new user commands and customising your profile. Command creation Just to recap, when you compile a source code data set SOURCE.HWORLD the system will create a binary object file that you can execute using RUN HWORLD . But this is different from system commands that you can start directly without the RUN , eg LINE? or CDS . What if you want to just type HWORLD and it will run the program directl",
+      "date": "2026-12-05",
+      "topics": [
+        "command-line"
+      ],
+      "description_html": " <p> This week we'll look at some of the more advanced features of TSS/360: creating scripts that represent new user commands and customising your profile.</p> <h3> Command creation </h3> <p> Just to recap, when you compile a source code data set <code>SOURCE.HWORLD</code> the system will create a binary object file that you can execute using <code>RUN HWORLD</code>. But this is different from system commands that you can start directly without the <code>RUN</code>, eg <code>LINE?</code> or <code>CDS</code>. What if you want to just type <code>HWORLD</code> and it will run the program directly?</p> <p>…</p>"
+    }
+  ]
+}

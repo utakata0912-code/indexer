@@ -1,0 +1,34 @@
+{
+  "url": "https://ossature.dev/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://ossature.dev/blog/bring-your-own-tests/",
+      "title": "Bring your own tests",
+      "description": "Ossature 0.2 is out. The main addition is VMD, a third spec file where you write test cases yourself, and the model that generates the code never sees them. Some context for why. Ossature generates code from specs: you write what the software should do, review the plan it produces, and an LLM generates the code with a verify command after each step. Until now, when a task needed tests, the same model that generated the code generated the tests. If it misread a requirement, it misread it in both",
+      "date": "2026-07-21",
+      "topics": [
+        "testing"
+      ]
+    },
+    {
+      "link": "https://ossature.dev/blog/code-compiles-but-is-wrong/",
+      "title": "Ossature can now catch code that compiles but is wrong",
+      "description": "Ossature generates code from specs. You write what a piece of software should do, it turns that into a plan you can review, then it generates the code with an LLM and runs a verify command after each step. Until 0.1, that verify command often just compiled the code, which tells you the code builds, not that it does what you asked. 0.1 adds a way to write down how the code should behave, and a step that checks the generated code against it. A real example: I was testing it on a small Rust clone o",
+      "date": "2026-06-18",
+      "topics": [
+        "formal-verification",
+        "testing"
+      ]
+    },
+    {
+      "link": "https://ossature.dev/blog/what-makes-a-good-llm-spec/",
+      "title": "What Makes a Good LLM Spec",
+      "description": "Vibe coding stops working as soon as you want to keep what you generated. After a few hundred lines, the agent contradicts decisions you thought were settled, the chat history is no longer the source of truth, and any non-trivial change risks rewriting things you already agreed on. The responses to this tend to split in two directions. One piles more rules into AGENTS.md , more skill files, longer instruction preambles, and hopes the model will read and follow them on every turn, which is essent",
+      "date": "2026-05-13",
+      "topics": [
+        "ai-agents",
+        "vibe-coding"
+      ]
+    }
+  ]
+}

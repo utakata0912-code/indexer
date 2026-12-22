@@ -1,0 +1,38 @@
+{
+  "url": "https://osr.im/feed.xml",
+  "posts": [
+    {
+      "link": "https://osr.im/notes/brew-greedy",
+      "title": "Upgrade all Homebrew casks with --greedy",
+      "description": "brew upgrade skips casks that update themselves, like VS Code, Zed or Raycast. Add --greedy to make Homebrew upgrade them too. These casks are set to auto_updates true , and Homebrew leaves them to the app’s own updater ( Homebrew FAQ ). To see which casks --greedy adds: brew outdated --cask --greedy Then upgrade them. The flag also picks up casks with version :latest : brew upgrade --cask --greedy To make it the default, add this to ~/.zshrc : export HOMEBREW_UPGRADE_GREEDY = 1 --greedy compare",
+      "date": "2026-10-19",
+      "topics": [
+        "homebrew"
+      ],
+      "description_html": "<p><code>brew upgrade</code> skips casks that update themselves, like VS Code, Zed or Raycast. Add <code>--greedy</code> to make <a href=\"https://brew.sh/\">Homebrew</a> upgrade them too.</p> <p>These casks are set to <code>auto_updates true</code>, and Homebrew leaves them to the app’s own updater (<a href=\"https://docs.brew.sh/FAQ\">Homebrew FAQ</a>).</p> <p>To see which casks <code>--greedy</code> adds:</p> <pre><code>brew outdated --cask --greedy</code></pre> <p>Then upgrade them. The flag also picks up casks with <code>version :latest</code>:</p> <pre><code>brew upgrade --cask --greedy</code></pre> <p>To make it the default, add this to <code>~/.zshrc</code>:</p> <pre><code>export HOMEBREW_UPGRADE_GREEDY=1</code></pre> <blockquote> <p><code>--greedy</code> compares the c…</p></blockquote>"
+    },
+    {
+      "link": "https://osr.im/notes/tailscale-truenas",
+      "title": "Tailscale HTTPS certificates on TrueNAS",
+      "description": "I have been using Tailscale in my homelab for over two years at this point, and I use their MagicDNS feature to access my TrueNAS server on the go: https://truenas.tail123456.ts.net . After adding TrueNAS to a tailnet ( official guide ), the browser flags its web UI as not secure, since TrueNAS has no certificate for its ts.net name. Let’s fix that. In reality, the certificate warning matters less on a tailnet, since WireGuard encrypts the traffic between your devices. So in my case, this is mor",
+      "date": "2026-10-11",
+      "topics": [
+        "tailscale",
+        "https",
+        "tls"
+      ],
+      "description_html": "<p>I have been using Tailscale in my homelab for over two years at this point, and I use their <a href=\"https://tailscale.com/docs/features/magicdns\">MagicDNS</a> feature to access my TrueNAS server on the go: <code>https://truenas.tail123456.ts.net</code>.</p> <p>After adding TrueNAS to a tailnet (<a href=\"https://tailscale.com/docs/integrations/truenas\">official guide</a>), the browser flags its web UI as not secure, since TrueNAS has no certificate for its <code>ts.net</code> name. Let’s fix that.</p> <p><img alt=\"Chrome flags the TrueNAS sign-in page on its ts.net name as Not Secure\" src=\"https://osr.im/_astro/tailscale-truenas.RtEdjymY_q6WXK.webp\"></p> <blockquote> <p>In reality, the certificate warning matters less on a tailnet, since WireGuard encrypts the traffic between your devices. So in my case, this is more o…</p></blockquote>"
+    },
+    {
+      "link": "https://osr.im/notes/claude-code-model-picker-older-opus",
+      "title": "Bring back old Opus in Claude Code",
+      "description": "I still use Opus 4.6 and 4.8 regularly, as I often find Opus 5 too verbose (and Fable too expensive). Here is how to add them back to the /model picker. Add this to ~/.claude/settings.json . The rows appear after the built-in ones: \"modelPicker\" : { \"options\" : [ { \"model\" : \"claude-opus-4-8\" , \"label\" : \"Opus 4.8\" }, { \"model\" : \"claude-opus-4-6\" , \"label\" : \"Opus 4.6\" } ] } Set modelPicker.replaceBuiltInOptions: true to show only these rows.",
+      "date": "2026-09-19",
+      "topics": [
+        "claude-code",
+        "llms"
+      ],
+      "description_html": "<p>I still use Opus 4.6 and 4.8 regularly, as I often find Opus 5 too verbose (and Fable too expensive). Here is how to add them back to the <code>/model</code> picker.</p> <p>Add this to <code>~/.claude/settings.json</code>. The rows appear after the built-in ones:</p> <pre><code>\"modelPicker\": {\n  \"options\": [\n    { \"model\": \"claude-opus-4-8\", \"label\": \"Opus 4.8\" },\n    { \"model\": \"claude-opus-4-6\", \"label\": \"Opus 4.6\" }\n  ]\n}</code></pre> <blockquote> <p>Set <code>modelPicker.replaceBuiltInOptions: true</code> to show only these rows.</p> </blockquote> "
+    }
+  ]
+}

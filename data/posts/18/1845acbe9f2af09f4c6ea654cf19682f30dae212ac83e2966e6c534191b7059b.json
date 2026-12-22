@@ -1,0 +1,39 @@
+{
+  "url": "https://adamadam.blog/feed/",
+  "posts": [
+    {
+      "link": "https://adamadam.blog/2026/06/10/retrospective-spending-500-billion-codex-tokens/",
+      "title": "Retrospective: spending 500 billion Codex tokens",
+      "description": "For the last month, I’ve had unlimited access to OpenAI Codex. It’s been such a weird experience! This post is about my experience, learnings, and reflections. What I ended up shipping Quite a lot. I’m sharing this early in the post to put the rest of it in perspective. PHP ports of libsqlite, LightningCSS, gitoxide, and markerPDF (Pandoc still in progress). WordPress Playground stuff: Playground Autosave , custom PHP extensions , next PHP version preview (8.6) , Symfony in Playground example ,",
+      "date": "2026-06-10",
+      "topics": [
+        "php",
+        "openai"
+      ],
+      "description_html": " <p>For the last month, I’ve had unlimited access to OpenAI Codex. It’s been such a weird experience! This post is about my experience, learnings, and reflections.</p> <h3>What I ended up shipping</h3> <p>Quite a lot. I’m sharing this early in the post to put the rest of it in perspective.</p> <ul> <li><a href=\"https://github.com/adamziel/port-libs/tree/main\">PHP ports of libsqlite, LightningCSS, gitoxide, and markerPDF</a> (Pandoc still in progress).</li> <li>WordPress Playground stuff: <a href=\"https://github.com/WordPress/wordpress-playground\">Playground Autosave</a>, <a href=\"https://wordpress.github.io/wordpress-playground/developers/apis/javascript-api/php-extensions/\">custom PHP extensions</a>, <a href=\"https://github.com/WordPress/wordpress-playground\">next PHP version preview (8.6)</a>, <a href=\"https://github.com/WordPress/blueprints\">Symfony in Playground example</a>, <a href=\"https://wordpress.github.io/wordpress-playground/guides/php-code-snippets\"><code>&lt;php…</code></a></li></ul>"
+    },
+    {
+      "link": "https://adamadam.blog/2026/06/10/general-automated-wordpress-to-wordpress-sync-is-unsolvable/",
+      "title": "General, automated WordPress-to-WordPress sync is unsolvable",
+      "description": "Twenty-three years into WordPress, the general problem of site synchronization is still unsolved. We have great tools for the slices, but nothing for the whole. You can’t reliably automate any of these tasks beyond basic sites: Export posts, media, Woo products, and all their associated plugin data, and import it all on another live site. Publish posts on a staging site and sync them to the production site upon acceptance. Clone a live site, install and configure a plugin, and deploy it all back",
+      "date": "2026-06-09",
+      "topics": [
+        "wordpress",
+        "syncing",
+        "blog-migration"
+      ],
+      "description_html": " <p>Twenty-three years into WordPress, the general problem of site synchronization is still unsolved. We have great tools for the slices, but nothing for the whole. You can’t reliably automate any of these tasks beyond basic sites:</p> <ul> <li>Export posts, media, Woo products, and all their associated plugin data, and import it all on another live site.</li> <li>Publish posts on a staging site and sync them to the production site upon acceptance.</li> <li>Clone a live site, install and configure a plugin, and deploy it all back…</li></ul>"
+    },
+    {
+      "link": "https://adamadam.blog/2026/05/26/running-80-concurrent-codex-sessions/",
+      "title": "Running 80 concurrent Codex sessions",
+      "description": "With unlimited tokens, the constraint becomes compute power: CPU, memory, disk space. Dan Luu’s and Dennis Snell’s work inspired me to move from managing Codex sessions to assigning it a big task and a pool of compute resources to maximize. It burns tokens! I’ve got through ~120 billion tokens since Thursday. Dan is at ~300 billion total. How I’ve started 80 codex sessions My home cluster has a total of ~80 CPU threads, 288 GB of RAM, and 20TB worth of fast SSDs: I’ve started two VMs with 20 CPU",
+      "date": "2026-05-26",
+      "topics": [
+        "llm-tokens",
+        "cpus"
+      ],
+      "description_html": " <p>With unlimited tokens, the constraint becomes compute power: CPU, memory, disk space. Dan Luu’s and Dennis Snell’s work inspired me to move from managing Codex sessions to assigning it a big task and a pool of compute resources to maximize.</p> <p>It <strong>burns</strong> tokens! I’ve got through ~120 billion tokens since Thursday. Dan is at ~300 billion total.</p> <h2>How I’ve started 80 codex sessions</h2> <p>My home cluster has a total of ~80 CPU threads, 288 GB of RAM, and 20TB worth of fast SSDs:</p> <a href=\"https://adamadam.blog/wp-content/uploads/2026/05/img_6902-1.jpg\"><img src=\"https://adamadam.blog/wp-content/uploads/2026/05/img_6902-1.jpg\" alt=\"An indoor workspace featuring three labeled servers: Server #1 and Server #2 on a shelf with clutter, and Server #3 in a corner, accompanied by various cables and equipment.\"></a> <p>I’ve started two VMs with 20 CPU…</p>"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://blog.mathieuacher.com/feed",
+  "posts": [
+    {
+      "link": "http://blog.mathieuacher.com/DifferentialTestingBuildVariantsOpenSSH/",
+      "title": "Build Variants × Differential Testing: A Severe OpenSSH Bug",
+      "description": "OpenSSH on musl Linux is in big trouble (lots of Docker images impacted). And there is an impressive, pedagogical write-up on sshhole.com . Original X thread here . My software engineering take is that it’s a by-the-book differential testing over variants with 3 ideas: Build variants : sshd × {glibc, musl} × {PAM, no PAM} Feature interaction : each is safe alone.. musl + no PAM lets locked accounts in with any 257+ char password Differential testing : same logins on all variants, one disagrees P",
+      "date": "2026-11-05",
+      "topics": [
+        "ssh",
+        "testing"
+      ]
+    },
+    {
+      "link": "http://blog.mathieuacher.com/LKMLLinusGregCommunicationStyleReplication/",
+      "title": "Do Linus Torvalds and Greg Kroah-Hartman Still “Sound” Different on the Linux Kernel Mailing List?",
+      "description": "In our VEM 2026 (Workshop on Software Visualization, Maintenance and Evolution, co-located with CBSoft 2026) paper, A Replication Study of Communication Style Analysis in the Linux Kernel Mailing List , we rerun a classic 2016 analysis (Schneider, Spurlock & Squire, Differentiating Communication Styles of Leaders on the Linux Kernel Mailing List ) on a modern dataset. Short answer: yes, they still sound different. The original study showed that a classifier could tell the two kernel leaders apar",
+      "date": "2026-09-22",
+      "topics": [
+        "linux-kernel"
+      ]
+    },
+    {
+      "link": "http://blog.mathieuacher.com/LangagesProgrammationIAGenerativeSemaineIA2026/",
+      "title": "Langages de programmation à l’ère de l’IA générative : COBOL, M&M’s, français… ou peu importe ?",
+      "description": "Vendredi 4 septembre 2026, j’ai donné un exposé dans le cadre de la Semaine de l’IA de l’Université de Rennes , devant quelque 230 étudiantes et étudiants (en cœur IA ou coloration IA), sur ce que les agents de codage font des langages de programmation, de Python à COBOL en passant par Brainfuck et les M&M’s. L’enregistrement est en ligne, ainsi que les slides, en français et en anglais. Vidéo de l’exposé : youtube.com/watch?v=Aj5arTQzMQ4 (l’exposé commence à 13 min 42 s) Slides en français : bl",
+      "date": "2026-09-07",
+      "topics": []
+    }
+  ]
+}

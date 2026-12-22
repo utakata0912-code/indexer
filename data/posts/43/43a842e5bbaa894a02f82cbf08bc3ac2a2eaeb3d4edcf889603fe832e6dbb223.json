@@ -1,0 +1,38 @@
+{
+  "url": "https://johnoreilly.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://johnoreilly.dev/posts/embeddinggemma-biomed-kmp/",
+      "title": "Using EmbeddingGemma for Biomedicine with LiteRT-LM in a Compose Multiplatform app",
+      "description": "Google recently announced EmbeddingGemma for Biomedicine , an embedding model for medical data. It can take medical images (chest X-rays, for example) and medical text (like a radiology report or a description of a condition), and map both into the same “embedding space”, so an image and a piece of text can be compared directly. It’s based on EmbeddingGemma 2, but has been further trained on medical images (chest X-rays, mammograms, skin and eye images, pathology slides) and medical text, so it",
+      "date": "2026-12-17",
+      "topics": [
+        "embeddings"
+      ],
+      "description_html": "<p>Google recently announced <a href=\"https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/\">EmbeddingGemma for Biomedicine</a>, an embedding model for medical data. It can take medical images (chest X-rays, for example) and medical text (like a radiology report or a description of a condition), and map both into the same “embedding space”, so an image and a piece of text can be compared directly. It’s based on EmbeddingGemma 2, but has been further trained on medical images (chest X-rays, mammograms, skin and eye images, pathology slides) and medical text, so it c…</p>"
+    },
+    {
+      "link": "https://johnoreilly.dev/posts/bikeshare-mlkit-agent/",
+      "title": "An on-device agent for BikeShare using the ML Kit GenAI agent API and AppFunctions",
+      "description": "In a recent article I looked at using AppFunctions to expose functionality in the Confetti app to AI agents running on the device. I had also added AppFunctions support to the BikeShare sample, exposing three functions: listNetworks , listStations and findNearbyStations . Google recently released an ML Kit GenAI agent API which lets you run an AI agent on the device using Gemini Nano, with your app’s AppFunctions as its tools. Given BikeShare already had those, I thought it would be a good oppor",
+      "date": "2026-11-21",
+      "topics": [
+        "using-ai",
+        "ai",
+        "ai-agents"
+      ],
+      "description_html": "<p>In a <a href=\"https://johnoreilly.dev/posts/confetti-appfunctions/\">recent article</a> I looked at using <a href=\"https://developer.android.com/ai/appfunctions\">AppFunctions</a> to expose functionality in the Confetti app to AI agents running on the device. I had also added AppFunctions support to the <a href=\"https://github.com/joreilly/BikeShare\">BikeShare</a> sample, exposing three functions: <code>listNetworks</code>, <code>listStations</code> and <code>findNearbyStations</code>. Google recently released an <a href=\"https://developers.google.com/ml-kit/genai/agent/android\">ML Kit GenAI agent API</a> which lets you run an AI agent on the device using Gemini Nano, with your app’s AppFunctions as its tools. Given BikeShare already had those, I thought it would be a good opportu…</p>"
+    },
+    {
+      "link": "https://johnoreilly.dev/posts/confetti-appfunctions/",
+      "title": "Exposing Confetti sessions and bookmarks to AI agents using Android AppFunctions",
+      "description": "AppFunctions allow an Android app to expose functionality that can then be used by AI agents and assistants running on the device. With the recent announcement of Android MCP (which is powered by the AppFunctions API and allows Gemini to make use of functionality in your app) I thought it was a good time to look at adding AppFunctions support to the Confetti conference app. This article will outline the changes made to do that (included in this PR ). ✨ This is huge 👀: We're launching Android MCP",
+      "date": "2026-11-01",
+      "topics": [
+        "using-ai",
+        "apps"
+      ],
+      "description_html": "<p><a href=\"https://developer.android.com/ai/appfunctions\">AppFunctions</a> allow an Android app to expose functionality that can then be used by AI agents and assistants running on the device. With the recent announcement of Android MCP (which is powered by the AppFunctions API and allows Gemini to make use of functionality in your app) I thought it was a good time to look at adding AppFunctions support to the <a href=\"https://github.com/joreilly/Confetti\">Confetti</a> conference app. This article will outline the changes made to do that (included in <a href=\"https://github.com/joreilly/Confetti/pull/1987\">this PR</a>).</p> <blockquote><p>✨ This is huge 👀: We're launching Android MCP,…</p></blockquote>"
+    }
+  ]
+}

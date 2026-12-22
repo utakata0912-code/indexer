@@ -1,0 +1,39 @@
+{
+  "url": "https://francisbach.com/feed/",
+  "posts": [
+    {
+      "link": "https://francisbach.com/asymptotic-analyses-of-sgd/",
+      "title": "Asymptotic analyses of stochastic gradient descent",
+      "description": "There are a huge number of available analyses for stochastic gradient descent (SGD), which can account for its behavior in many different scenarios, from convex to non-convex objectives, with or without acceleration, within Euclidean geometry or beyond, with or without pre-conditioning, and with an infinite variation regarding the decay of step sizes. Recently, while these were a bit looked down upon for quite a while, a lot of focus has come back to asymptotic scaling laws (see earlier blog pos",
+      "date": "2026-12-06",
+      "topics": [
+        "optimization",
+        "applied-math"
+      ],
+      "description_html": " <p>There are a huge number of available analyses for stochastic gradient descent (SGD), which can account for its behavior in many different scenarios, from convex to non-convex objectives, with or without acceleration, within Euclidean geometry or beyond, with or without pre-conditioning, and with an infinite variation regarding the decay of step sizes.</p> <p>Recently, while these were a bit looked down upon for quite a while, a lot of focus has come back to <em>asymptotic</em> scaling laws (see earlier blog pos…</p>"
+    },
+    {
+      "link": "https://francisbach.com/spectral_log_density_estimation/",
+      "title": "Exploding variance of means of exponentials: least-squares to the rescue",
+      "description": "A common task in machine learning is to estimate or optimize “log-sum-exp” functions with (potentially continuously) many terms such as $$ \\log \\Big( \\int_{\\mathcal{X}} e^{v(x)} dq(x) \\Big),$$ where \\(v: \\mathcal{X} \\to \\mathbb{R}\\) is some potential function, and \\(q\\) is a probability distribution on the set \\(\\mathcal{X}\\). This has many applications throughout data science, often through the normalization of probabilistic models , but also as a smooth approximation to the maximum , in transf",
+      "date": "2026-09-25",
+      "topics": [
+        "statistics",
+        "optimization"
+      ],
+      "description_html": " <p>A common task in machine learning is to estimate or optimize <a href=\"https://fr.wikipedia.org/wiki/LogSumExp\">“log-sum-exp”</a> functions with (potentially continuously) many terms such as $$ \\log \\Big( \\int_{\\mathcal{X}} e^{v(x)} dq(x) \\Big),$$ where \\(v: \\mathcal{X} \\to \\mathbb{R}\\) is some potential function, and \\(q\\) is a probability distribution on the set \\(\\mathcal{X}\\). This has <strong>many</strong> applications throughout data science, often through the <a href=\"https://en.wikipedia.org/wiki/Exponential_family#log-partition_function\">normalization of probabilistic models</a>, but also as a <a href=\"https://en.wikipedia.org/wiki/Smooth_maximum\">smooth approximation to the maximum</a>, in <a href=\"https://en.wikipedia.org/wiki/Transformer_(deep_learning)\">transfor…</a></p>"
+    },
+    {
+      "link": "https://francisbach.com/closed-form-dynamics/",
+      "title": "Closed-form dynamics beyond quadratics",
+      "description": "Quadratic functions are the workhorse of the analysis of iterative algorithms such as gradient-based optimization. They lead, in discrete and continuous time, to closed-form dynamics that treat all eigensubspaces of the Hessian matrix independently. This leads to simple math for understanding convergence behaviors (maximal step-size, condition number, acceleration , scaling laws for gradient descent or its stochastic version , etc.). An important success of the optimization field is to have show",
+      "date": "2026-03-05",
+      "topics": [
+        "optimization",
+        "differential-equations",
+        "linear-algebra"
+      ],
+      "description_html": " <p>Quadratic functions are the workhorse of the analysis of iterative algorithms such as gradient-based optimization. They lead, in discrete and continuous time, to closed-form dynamics that treat all eigensubspaces of the Hessian matrix independently. This leads to simple math for understanding convergence behaviors (maximal step-size, condition number, <a href=\"https://francisbach.com/jacobi-polynomials/\">acceleration</a>, scaling laws for gradient descent or its <a href=\"https://francisbach.com/scaling-laws-of-optimization/\">stochastic version</a>, etc.).</p> <p>An important success of the optimization field is to have shown…</p>"
+    }
+  ]
+}

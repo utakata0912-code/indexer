@@ -1,0 +1,38 @@
+{
+  "url": "https://kevinmahoney.co.uk/feed.xml",
+  "posts": [
+    {
+      "link": "http://kevinmahoney.co.uk/articles/ai-review-loops/",
+      "title": "AI Review Loops Don’t Always Stabilise",
+      "description": "AI Review Loops Don’t Always Stabilise It’s tempting to think that having AI review code and then implement fixes in a loop will create a flawless diamond at the end of the process. Some are accidentally doing the slow version of this loop where dev A creates an AI-generated PR, dev B lazily AI-reviews it, then dev A AI-fixes it, ad infinitum . With careful guardrails this can work, but doing it naively will often create a mess for a few reasons: AI does not have a consistent set of opinions. Wh",
+      "date": "2026-08-25",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<h1>AI Review Loops Don’t Always Stabilise</h1> <p>It’s tempting to think that having AI review code and then implement fixes in a loop will create a flawless diamond at the end of the process. Some are accidentally doing the slow version of this loop where dev A creates an AI-generated PR, dev B lazily AI-reviews it, then dev A AI-fixes it, <em>ad infinitum</em>.</p> <p>With careful guardrails this can work, but doing it naively will often create a mess for a few reasons:</p> <ul> <li> <p>AI does not have a consistent set of opinions. Wha…</p></li></ul>"
+    },
+    {
+      "link": "http://kevinmahoney.co.uk/articles/focustro/",
+      "title": "Focustro: Development Notes for a Replicating React Application",
+      "description": "Focustro: Development Notes for a Replicating React Application Contents: “Offline-first” The Application Summary Synchronising Data React State Management NixOS Deployment “Offline-first” There is a an approach to application development sometimes called ‘offline first’ whereby the application stores its data locally (for example, in IndexedDB ) and can replicate its data to a remote server. I’m looking for a better name for this because, for me at least, the main benefit of these applications",
+      "date": "2023-08-28",
+      "topics": [
+        "react",
+        "database-replication",
+        "software"
+      ],
+      "description_html": "<h1>Focustro: Development Notes for a Replicating React Application</h1> <p>Contents:</p> <ul> <li><a href=\"http://kevinmahoney.co.uk/articles/focustro/#offline-first\">“Offline-first”</a></li> <li><a href=\"http://kevinmahoney.co.uk/articles/focustro/#the-application\">The Application</a></li> <li><a href=\"http://kevinmahoney.co.uk/articles/focustro/#summary\">Summary</a></li> <li><a href=\"http://kevinmahoney.co.uk/articles/focustro/#synchronising-data\">Synchronising Data</a></li> <li><a href=\"http://kevinmahoney.co.uk/articles/focustro/#react-state-management\">React State Management</a></li> <li><a href=\"http://kevinmahoney.co.uk/articles/focustro/#nixos-deployment\">NixOS Deployment</a></li> </ul> <h2>“Offline-first”</h2> <p>There is a an approach to application development sometimes called ‘offline first’ whereby the application stores its data locally (for example, in <a href=\"https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API\">IndexedDB</a>) and can replicate its data to a remote server.</p> <p>I’m looking for a better name for this because, for me at least, the main benefit of these applications i…</p>"
+    },
+    {
+      "link": "http://kevinmahoney.co.uk/articles/files-that-change-together/",
+      "title": "Files That Change Together Should Stick Together",
+      "description": "Files That Change Together Should Stick Together I find it is easier to navigate, understand, and edit a codebase when the files that are edited together are closer together in the file system hierarchy. You have to keep less of the structure in your working memory, and it helps with discovery. So, I propose this as more of a heuristic than a rule: the more likely files are to be edited together, the closer in the file system hierarchy they should be . It is not possible to get this perfect. I r",
+      "date": "2022-08-17",
+      "topics": [
+        "files",
+        "folders"
+      ],
+      "description_html": "<h1>Files That Change Together Should Stick Together</h1> <p>I find it is easier to navigate, understand, and edit a codebase when the files that are edited together are closer together in the file system hierarchy. You have to keep less of the structure in your working memory, and it helps with discovery.</p> <p>So, I propose this as more of a heuristic than a rule: <strong>the more likely files are to be edited together, the closer in the file system hierarchy they should be</strong>.</p> <p>It is not possible to get this perfect.</p> <p>I re…</p>"
+    }
+  ]
+}

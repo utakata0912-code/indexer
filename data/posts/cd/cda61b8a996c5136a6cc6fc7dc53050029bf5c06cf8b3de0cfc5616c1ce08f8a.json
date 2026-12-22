@@ -1,0 +1,32 @@
+{
+  "url": "https://www.benmccann.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.benmccann.com/cheat-sheet-modifying-dates-with-exiftool/",
+      "title": "Cheat sheet: modifying dates with exiftool",
+      "description": "To view info for a file: exiftool -s -G myphoto.jpg To set the date based on the filename: exiftool -overwrite_original \"-alldates<filename\" myphoto.jpg To set the date based on the XMP metadata date: exiftool -overwrite_original \"-alldates<MetadataDate\" myphoto.jpg To set the date to a manually specified date if the photo doesn’t already have a date: exiftool -overwrite_original -if 'not $DateTimeOriginal' -alldates=\"2017:04:16 00:00:00\" myphoto.jpg To make a relative adjustment to the date: ex",
+      "date": "2026-01-09",
+      "topics": []
+    },
+    {
+      "link": "https://www.benmccann.com/css-or-js-first-for-performance/",
+      "title": "Include CSS or JS first in your HTML page for best performance?",
+      "description": "I was recently having a discussion with Rich Harris about performance optimizations for CSS and JS handling. A few questions came up for which I didn’t have a good answer. One of those is whether the old advice that you should include and load CSS first in your HTML page for best performance was still true today. The best answer I found was a StackOverflow thread from 2012 where folks who really knew this stuff like Jeff Atwood and Steve Souders were participating. It turns out that even in 2012",
+      "date": "2020-09-05",
+      "topics": [
+        "css"
+      ]
+    },
+    {
+      "link": "https://www.benmccann.com/ergonomics/",
+      "title": "Ergonomics",
+      "description": "Being on the computer forces your shoulders forward and together. A split keyboard helps bring your shoulders back into a natural position. I recommend the Kinesis Freestyle 2 , but there are quite a few alternatives on the market like the Ultimate Hacking Keyboard and KeyMouse . There’s a lot of research about how sitting all day is harmful to your health. E.g. a 2010 study in the American Journal of Epidemiology tracked 123,000 adults over 14 years and found that those who sat more than six ho",
+      "date": "2017-01-23",
+      "topics": [
+        "ergonomics",
+        "keyboards",
+        "posture"
+      ]
+    }
+  ]
+}

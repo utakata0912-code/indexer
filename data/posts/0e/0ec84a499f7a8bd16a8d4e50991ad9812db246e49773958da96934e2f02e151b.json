@@ -1,0 +1,26 @@
+{
+  "url": "https://einheit.dev/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://einheit.dev/blog/introducing-f/",
+      "title": "Introducing einheit f: a firewall you program",
+      "description": "einheit f (f for short) is a firewall you program, not configure. It runs on a Linux server or router, and as the network of a Kubernetes cluster, and in both places the policy is a short program in one small language, FWL. I build it, it is MIT-licensed, and as I write the release is 0.16.0. This post is the overview: what a policy looks like, what f can do on a box and in a cluster, and how you test a policy before it runs. A policy is a program A rule in a firewall usually says who may talk t",
+      "date": "2026-12-10",
+      "topics": [
+        "firewalls"
+      ],
+      "description_html": "<img src=\"https://einheit.dev/assets/images/introducing-f-1d28921fd5521ae3f04fb8645375dfa5.png#gh-light-mode-only\" alt=\"\"><img src=\"https://einheit.dev/assets/images/introducing-f-dark-657871da797a2b6b5ccfc5b735ad4251.png#gh-dark-mode-only\" alt=\"\"> <p>einheit f (f for short) is a firewall you program, not configure. It runs on a Linux server or router, and as the network of a Kubernetes cluster, and in both places the policy is a short program in one small language, FWL. I build it, it is MIT-licensed, and as I write the release is 0.16.0.</p> <p>This post is the overview: what a policy looks like, what f can do on a box and in a cluster, and how you test a policy before it runs.</p> <h2>A policy is a program<a href=\"https://einheit.dev/blog/introducing-f/#a-policy-is-a-program\">​</a></h2> <p>A rule in a firewall usually says who may talk…</p>"
+    },
+    {
+      "link": "https://einheit.dev/blog/f-kubernetes-cni/",
+      "title": "A Kubernetes CNI with a firewall you program",
+      "description": "einheit f is a Kubernetes CNI with a firewall you program built in. It is the cluster's pod network and replaces kube-proxy: pod networking, NetworkPolicy, Services of every type, masquerade, IPv4 and IPv6, and WireGuard between nodes. The introduction covers f as a whole. This post is about the CNI: what I measured against Cilium, and the three things f adds to NetworkPolicy. The numbers are from release 0.15.0. Measured against upstream Cilium on GKE I ran f 0.15.0, as released and installed w",
+      "date": "2026-12-06",
+      "topics": [
+        "kubernetes",
+        "cilium"
+      ],
+      "description_html": "<img src=\"https://einheit.dev/assets/images/f-kubernetes-cni-4846b00033777661d6e99bf2bab8cb67.png#gh-light-mode-only\" alt=\"\"><img src=\"https://einheit.dev/assets/images/f-kubernetes-cni-dark-7c50bb752477ac820f3f11b7d1260a1c.png#gh-dark-mode-only\" alt=\"\"> <p>einheit f is a Kubernetes CNI with a firewall you program built in. It is the cluster's pod network and replaces kube-proxy: pod networking, NetworkPolicy, Services of every type, masquerade, IPv4 and IPv6, and WireGuard between nodes. The <a href=\"https://einheit.dev/blog/introducing-f/\">introduction</a> covers f as a whole.</p> <p>This post is about the CNI: what I measured against Cilium, and the three things f adds to NetworkPolicy. The numbers are from release 0.15.0.</p> <h2>Measured against upstream Cilium on GKE<a href=\"https://einheit.dev/blog/f-kubernetes-cni/#measured-against-upstream-cilium-on-gke\">​</a></h2> <p>I ran f 0.15.0, as released and installed…</p>"
+    }
+  ]
+}

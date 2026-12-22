@@ -1,0 +1,36 @@
+{
+  "url": "http://extrowerk.com/feed.xml",
+  "posts": [
+    {
+      "link": "http://extrowerk.com/2026-03-03/ZFS-replacation-with-zrepl.html",
+      "title": "ZFS replication using ZRepl",
+      "description": "Till yesterday I used a simple USB disk as a ZFS backup pool. I had a moderately complex script started by cron at 6’o clok every morning to create a new snapshot about some vital information storing datasets and then zfs send and zfs recv it to the USB disk. It wasn’t too elegant and it made me always a bit nervous knowing how volitaile USB disks are. My 2 cents: do not use USB disks for ZFS, but If you have to, then at least sure you have some proper redundancy with non-USB disks. Nevertheless",
+      "date": "2026-03-03",
+      "topics": [
+        "zfs"
+      ],
+      "description_html": "Till yesterday I used a simple USB disk as a ZFS backup pool. I had a moderately complex script started by cron at 6’o clok every morning to create a new snapshot about some vital information storing datasets and then zfs send and zfs recv it to the USB disk. It wasn’t too elegant and it made me always a bit nervous knowing how volitaile USB disks are. My 2 cents: do not use USB disks for ZFS, but If you have to, then at least sure you have some proper redundancy with non-USB disks. Nevertheless…"
+    },
+    {
+      "link": "http://extrowerk.com/2025-10-09/Runing-Redis-in-LX-zone.html",
+      "title": "Running Redis in LX zone",
+      "description": "Systemctl throws a hiss if you attempt to run redis in a LX branded zone. Oct 08 21:37:57 paperless (s-s[4078]: redis-server.service: Failed at step USER spawning /usr/bin/redis-server: Operation not permitted Oct 08 21:37:57 paperless (s-s[4078]: redis-server.service: Failed to set up user namespacing: Operation not permitted The solusion is pretty simple, we need to create an override.conf file with the following content: root@paperless:~# mkdir -p /etc/systemd/system/redis.service.d/ root@pap",
+      "date": "2025-10-09",
+      "topics": [
+        "redis"
+      ],
+      "description_html": "Systemctl throws a hiss if you attempt to run redis in a LX branded zone. Oct 08 21:37:57 paperless (s-s[4078]: redis-server.service: Failed at step USER spawning /usr/bin/redis-server: Operation not permitted Oct 08 21:37:57 paperless (s-s[4078]: redis-server.service: Failed to set up user namespacing: Operation not permitted The solusion is pretty simple, we need to create an override.conf file with the following content: root@paperless:~# mkdir -p /etc/systemd/system/redis.service.d/ root@pap…"
+    },
+    {
+      "link": "http://extrowerk.com/2025-07-03/OmniOS-automatically-load-IPF-rules.html",
+      "title": "Automatically load IPF rules after reboot",
+      "description": "I had configured some firewall rules on my NAS, which initially seemed to work correctly. However, I later noticed that the rules were not being applied after the NAS was rebooted. I began investigating the issue. First, I removed all customizations and disabled, then re-enabled the IP filter service. After rebooting the NAS, I examined the current state of the system: root@omnios:~# svcs |grep ipf online 11:03:32 svc:/network/ipfilter:default Okay, ipfilter service is enabled and running. Let’s",
+      "date": "2025-07-03",
+      "topics": [
+        "linux-networking",
+        "network-troubleshooting"
+      ],
+      "description_html": "I had configured some firewall rules on my NAS, which initially seemed to work correctly. However, I later noticed that the rules were not being applied after the NAS was rebooted. I began investigating the issue. First, I removed all customizations and disabled, then re-enabled the IP filter service. After rebooting the NAS, I examined the current state of the system: root@omnios:~# svcs |grep ipf online 11:03:32 svc:/network/ipfilter:default Okay, ipfilter service is enabled and running. Let’s…"
+    }
+  ]
+}

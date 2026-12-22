@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.rectorsquid.com/feed/",
+  "posts": [
+    {
+      "link": "https://blog.rectorsquid.com/can-unsuccessful-memory-searches-improve-long-term-llm-conversation/",
+      "title": "Can Unsuccessful Memory Searches Improve Long-Term LLM Conversation?",
+      "description": "I’ve recently been considering an architecture for persistent conversational memory using existing LLM APIs. More info can be found here . The proposed system uses three LLM operations for each conversational exchange: Generate keyword and phrase searches based on recent conversational context. Generate a normal response using recent conversation history and retrieved historical memories. Analyze the latest exchange to identify new information that should be stored or used to update existing mem",
+      "date": "2026-12-04",
+      "topics": [
+        "llms",
+        "computer-memory",
+        "memories"
+      ],
+      "description_html": " <p>I’ve recently been considering an architecture for persistent conversational memory using existing LLM APIs. More info <a href=\"https://www.rectorsquid.com/Persistent%20Conversational%20Memory%20for%20Large%20Language%20Models.pdf\">can be found here</a>.</p> <p>The proposed system uses three LLM operations for each conversational exchange:</p> <ol> <li>Generate keyword and phrase searches based on recent conversational context.</li> <li>Generate a normal response using recent conversation history and retrieved historical memories.</li> <li>Analyze the latest exchange to identify new information that should be stored or used to update existing memo…</li></ol>"
+    },
+    {
+      "link": "https://blog.rectorsquid.com/progress-on-the-show-control-app/",
+      "title": "Progress on the Show Control App",
+      "description": "The Spectrophonix (a better name to be determined later) is coming along nicely. I’ve been posting a few photos to Facebook and forgetting to write blog posts about it. So here is a lot of work documented for a single status update… Almost a year ago, I wrote a post about this app . Since I’ve been working on it again for the last few months, I need to post an update. The app, if you remember, is a show control application designed primarily for small-scale interactive attractions that incorpora",
+      "date": "2026-11-27",
+      "topics": [
+        "apps"
+      ],
+      "description_html": "<img src=\"https://blog.rectorsquid.com/wp-content/uploads/2026/11/image-2-768x522.png\" alt=\"\"> <p>The Spectrophonix (a better name to be determined later) is coming along nicely. I’ve been posting a few photos to Facebook and forgetting to write blog posts about it. So here is a lot of work documented for a single status update…</p> <p>Almost a year ago, I wrote <a href=\"https://blog.rectorsquid.com/spectrophonix-the-audio-and-effects-queueing-app/\">a post about this app</a>. Since I’ve been working on it again for the last few months, I need to post an update. The app, if you remember, is a show control application designed primarily for small-scale interactive attractions that incorporat…</p>"
+    },
+    {
+      "link": "https://blog.rectorsquid.com/dont-use-if-blocks/",
+      "title": "Don’t Use “if” Blocks",
+      "description": "I want to show you a bit of pseudo code. This is what I see at work in some of our code, and also looks a bit like code I’ve seen elsewhere. This adds items to a menu. The actual items is not relevant so I skip showing the item details: if( isAdmin ) { AddMenuItem( ... ); } AddMenuItem( ... ); AddMenuItem( ... ); if( isAdmin ) { AddMenuItem( ... ); } if( isSuperAdmin ) { AddMenuItem( ... ); AddMenuItem( ... ); } else { AddMenuItem( ... ); } AddMenuItem( ... ); AddMenuItem( ... ); if( isRegionalA",
+      "date": "2026-10-10",
+      "topics": [
+        "conditionals"
+      ],
+      "description_html": " <p>I want to show you a bit of pseudo code. This is what I see at work in some of our code, and also looks a bit like code I’ve seen elsewhere. This adds items to a menu. The actual items is not relevant so I skip showing the item details:</p> <pre>if( isAdmin ) {<br>    AddMenuItem( ... );<br>}<br>AddMenuItem( ... );<br>AddMenuItem( ... );<br>if( isAdmin ) {<br>    AddMenuItem( ... );<br>}<br>if( isSuperAdmin ) {<br>    AddMenuItem( ... );<br>    AddMenuItem( ... );<br>} else {<br>    AddMenuItem( ... );<br>}<br>AddMenuItem( ... );<br>AddMenuItem( ... );<br>if( isRegionalAdmin  || isS…</pre>"
+    }
+  ]
+}

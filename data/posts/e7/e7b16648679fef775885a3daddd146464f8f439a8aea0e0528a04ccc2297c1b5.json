@@ -1,0 +1,38 @@
+{
+  "url": "https://xahteiwi.eu/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://xahteiwi.eu/blog/2026/10/10/frustration/",
+      "title": "Nobody wants to hear \"I understand your frustration\"",
+      "description": "Suppose one of your reports approaches you with a perfectly legitimate gripe or complaint: they’re not getting the help or money or support they need to get a project off the ground. They’re denied benefits to which they are entitled by law. They are faced with discrimination, bullying, or even just sheer incompetence from a coworker. Then it’s your job to listen to those concerns, note them down, ask for clarification so you understand the situation sufficiently well, and potentially cross-chec",
+      "date": "2026-10-10",
+      "topics": [
+        "frustration",
+        "work"
+      ],
+      "description_html": "<p>Suppose one of your reports approaches you with a perfectly legitimate gripe or complaint: they’re not getting the help or money or support they need to get a project off the ground. They’re denied benefits to which they are entitled by law. They are faced with discrimination, bullying, or even just sheer incompetence from a coworker.</p> <p>Then it’s your job to listen to those concerns, note them down, ask for clarification so you understand the situation sufficiently well, and potentially cross-chec…</p>"
+    },
+    {
+      "link": "https://xahteiwi.eu/resources/hints-and-kinks/podman-compose-rootless-userns-mode/",
+      "title": "Podman Compose and Rootless Mode, an Update",
+      "description": "I have previously discussed my approach to running OpenCode in rootless Podman containers, based on an earlier article on the general subject. Having recently upgraded my system to Ubuntu Resolute (which ships with Podman 5.7), I came across this curveball: In release 5.6, Podman started disallowing the use of --pod and --userns in the same container, which tripped up plenty of users. At some point (I don’t know when, exactly), podman-compose apparently started chucking all services defined in o",
+      "date": "2026-10-05",
+      "topics": [
+        "containers"
+      ],
+      "description_html": "<p>I have <a href=\"https://xahteiwi.eu/resources/hints-and-kinks/opencode-podman/\">previously</a> discussed my approach to running OpenCode in rootless Podman containers, based on an <a href=\"https://xahteiwi.eu/resources/hints-and-kinks/rootless-podman-docker-compose/\">earlier article</a> on the general subject.</p> <p>Having recently upgraded my system to Ubuntu Resolute (which ships with Podman 5.7), I came across this curveball:</p> <ol> <li>In release 5.6, Podman started disallowing the use of <code>--pod</code> and <code>--userns</code> in the same container, which <a href=\"https://discussion.fedoraproject.org/t/error-userns-and-pod-cannot-be-set-together/164595/4\">tripped up</a> plenty of users.</li> <li>At some point (I don’t know when, exactly), <code>podman-compose</code> apparently started chucking all services defined in o…</li></ol>"
+    },
+    {
+      "link": "https://xahteiwi.eu/resources/hints-and-kinks/opencode-podman/",
+      "title": "Containing OpenCode with Podman",
+      "description": "OpenCode is an MIT-licensed agentic coding assistant. It’s not completely trivial to run it in rootless Podman , but it can be done. Here’s how. The OpenCode container image Although the OpenCode documentation makes it a bit hard to find, an official Docker image for OpenCode does exist, and is available from the GitHub Container Registry (GHCR). It runs in TUI mode , out of the box, with podman run , like so: podman run -it ghcr.io/anomalyco/opencode Images are released along with new OpenCode",
+      "date": "2026-04-18",
+      "topics": [
+        "ai-coding",
+        "containers",
+        "docker"
+      ],
+      "description_html": "<p><a href=\"https://opencode.ai/\">OpenCode</a> is an MIT-licensed agentic coding assistant. It’s not completely trivial to run it in <a href=\"https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md\">rootless Podman</a>, but it can be done. Here’s how.</p> <h2>The OpenCode container image</h2> <p>Although the OpenCode documentation makes it a bit hard to find, an official Docker image for OpenCode does exist, and is available from the <a href=\"https://ghcr.io/anomalyco/opencode\">GitHub Container Registry</a> (GHCR).</p> <p>It runs in <a href=\"https://opencode.ai/docs/tui/\">TUI mode</a>, out of the box, with <code>podman run</code>, like so:</p> <pre><code>podman run -it ghcr.io/anomalyco/opencode\n</code></pre> <p>Images are released along with new OpenCode ver…</p>"
+    }
+  ]
+}

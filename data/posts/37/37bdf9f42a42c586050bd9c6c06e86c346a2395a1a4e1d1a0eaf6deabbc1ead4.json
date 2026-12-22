@@ -1,0 +1,33 @@
+{
+  "url": "https://isabelroses.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://isabelroses.com/blog/nixos-and-secrets",
+      "title": "NixOS and secrets",
+      "description": "Introduction To start this off I will say that I’ve been using NixOS for 3 years now and I have used the main 6 (or 7 if we include ragenix) secrets management tools on NixOS. This consists of: sops-nix agenix or ragenix using your filesystem to its full potential but loosing reproducibility on another machine putting your secrets into private git repo storing them in the main repo with git-crypt writing the secrets directly into your nix configuration Before we go any further I want to say DO N",
+      "date": "2026-05-08",
+      "topics": [
+        "nix",
+        "secrets-management"
+      ]
+    },
+    {
+      "link": "https://isabelroses.com/blog/custom-lib-nixossystem",
+      "title": "My custom lib.nixosSystem",
+      "description": "Introduction I’ve been using NixOS for a while now, and my biggest issue was that I have a lot of machines. Which leads to having a lot of different systems on my flake because of that hardware. The normal solution would be to use the module system, but a new issue arises when we add nix-darwin . We suddenly start to fail eval over issues because some modules don’t exist that are in the normal NixOS module system. So my new issue is that I can no longer use my small abstraction over lib.nixosSys",
+      "date": "2026-04-20",
+      "topics": [
+        "nix"
+      ]
+    },
+    {
+      "link": "https://isabelroses.com/blog/nix-pds-guide",
+      "title": "A NixOS PDS hosting guide",
+      "description": "Introduction Over the last number of days leading up to writing this guide I have been sharing my dotfiles left and right as a way to help people setting up their own personal data server, which I shall start to refer to as PDS going forwards. Understanding my assumptions Before we go any further I think it’s best you understand some of the assumptions I have made when writing this guide. I am going to make a logical leap to assume you already are using NixOS as the host for your server. If you",
+      "date": "2025-12-09",
+      "topics": [
+        "nix"
+      ]
+    }
+  ]
+}

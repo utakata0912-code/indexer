@@ -1,0 +1,37 @@
+{
+  "url": "https://aaronstuyvenberg.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://aaronstuyvenberg.com/posts/clawd-bought-a-car",
+      "title": "Clawdbot bought me a car",
+      "description": "Car buying in 2026 still sucks Buying a car from a dealership is an objectively awful experience. There’s a long history behind why manufacturers can’t sell directly to customers (without certain workarounds like Tesla/Rivian), so unless you’re going that route you’ll inevitably need to talk with someone trying to sell you a car ASAP. Salespeople are typically paid on commission so they’re incentivized to get you out of the test drive and into the finance office as quickly as possible. It’s also",
+      "date": "2026-01-24",
+      "topics": [
+        "cars",
+        "selling"
+      ],
+      "description_html": "<h2>Car buying in 2026 still sucks</h2> <p>Buying a car from a dealership is an objectively awful experience. There’s a long history behind why manufacturers can’t sell directly to customers (without certain workarounds like Tesla/Rivian), so unless you’re going that route you’ll inevitably need to talk with someone trying to sell you a car ASAP. Salespeople are typically paid on commission so they’re incentivized to get you out of the test drive and into the finance office as quickly as possible.</p> <p>It’s also…</p>"
+    },
+    {
+      "link": "https://aaronstuyvenberg.com/posts/does-lambda-have-a-silent-crash",
+      "title": "Does AWS Lambda have a silent crash in the runtime?",
+      "description": "A blog post went very viral in the AWS space recently which asserts that there’s a silent crash in AWS Lambda’s NodeJS runtime when HTTP calls are made from a Lambda function. The post is nearly 23 pages long and mostly pertains to the handling of the issue by AWS (which seems like it could have been better), but ultimately my focus here is on the technical aspects of the post. This post has been updated to the archive link, as the original has been experiencing a hug of death and is unavailable",
+      "date": "2025-07-16",
+      "topics": [
+        "aws-lambda",
+        "aws"
+      ],
+      "description_html": "<p>A <a href=\"https://web.archive.org/web/20250707165527/https://lyons-den.com/whitepapers/aws-lambda-silent-crash.pdf\">blog post</a> went very viral in the AWS space recently which asserts that there’s a silent crash in AWS Lambda’s NodeJS runtime when HTTP calls are made from a Lambda function. The post is nearly 23 pages long and mostly pertains to the handling of the issue by AWS (which seems like it could have been better), but ultimately my focus here is on the technical aspects of the post.</p> <p>This post has been updated to the archive link, as the original has been experiencing a hug of death and is <a href=\"https://lyons-den.com/whitepapers/aws-lambda-silent-crash.pdf\">unavailable</a>…</p>"
+    },
+    {
+      "link": "https://aaronstuyvenberg.com/posts/lambda-timeout-doom-loop",
+      "title": "Avoiding the Lambda Doom Loop",
+      "description": "There have been a number of recent changes in the Lambda sandbox environment, mostly transparent ones like changing the Runtime API IP address and port to a link-local IP. But recently I noticed a change in how Lambda handles function crashes and re-initialization, and after confirming this behavior with the Lambda team I wanted to take some time to help explain how it works now and why. In a previous post I’ve demonstrated how not all cold starts are identical. Specifically, cold starts after a",
+      "date": "2024-10-03",
+      "topics": [
+        "aws-lambda"
+      ],
+      "description_html": "<p>There have been a number of recent changes in the Lambda sandbox environment, mostly transparent ones like changing the <a href=\"https://x.com/astuyve/status/1825676633673769334\">Runtime API IP address and port</a> to a link-local IP. But recently I noticed a change in how Lambda handles function crashes and re-initialization, and after confirming this behavior with the Lambda team I wanted to take some time to help explain how it works now and why.</p> <p>In a <a href=\"https://aaronstuyvenberg.com/posts/ice-cold-starts\">previous post</a> I’ve demonstrated how not all cold starts are identical. Specifically, cold starts after a…</p>"
+    }
+  ]
+}

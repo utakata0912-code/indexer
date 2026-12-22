@@ -1,0 +1,34 @@
+{
+  "url": "https://blog.c0nrad.io/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.c0nrad.io/posts/rl-tsp-vrp-2/",
+      "title": "RL'ing a TSP/VRP (Part 2)",
+      "description": "Just a set of experiments/improvements on the TSP model. Vectorize Training (make_vec_env) The first goal was to speed up training. The simplest way to do this is to use multiple environments at the same time. This will batch the policy inference. Since the game is so simple, that is probably(?) the bottleneck. It also helps with training by reducing correlation. With 16 games occurring at the same time, we’ll get a wider range of varying game states to train on each training step, so we don’t r",
+      "date": "2026-10-07",
+      "topics": [
+        "reinforcement-learning"
+      ],
+      "description_html": "<p>Just a set of experiments/improvements on the TSP model.</p> <h3>Vectorize Training (make_vec_env)</h3> <p>The first goal was to speed up training. The simplest way to do this is to use multiple environments at the same time. This will batch the policy inference. Since the game is so simple, that is probably(?) the bottleneck. It also helps with training by reducing correlation. With 16 games occurring at the same time, we’ll get a wider range of varying game states to train on each training step, so we don’t r…</p>"
+    },
+    {
+      "link": "https://blog.c0nrad.io/posts/rl-tsp-vrp-1/",
+      "title": "RL'ing a TSP/VRP (Part 1)",
+      "description": "Dipping my toes into Reinforcement Learning (RL) by playing with the Traveling Salesman Problem (TSP). Motivation I recently competed in the kaggle competition Kaggriculture . It was a lot of fun, but sadly I didn’t do as well as I would have liked. I placed around 135/11337. (I was shooting for top 10). I (incorrectly) thought that due to the competition having market functions (the prices of crops fluctuated), that a rules based heuristics bot would do better than a reinforcement learning (RL)",
+      "date": "2026-10-06",
+      "topics": [
+        "reinforcement-learning",
+        "competition"
+      ],
+      "description_html": "<p>Dipping my toes into Reinforcement Learning (RL) by playing with the Traveling Salesman Problem (TSP).</p> <h2>Motivation</h2> <p>I recently competed in the kaggle competition <a href=\"https://www.kaggle.com/competitions/kaggriculture/overview\">Kaggriculture</a>. It was a lot of fun, but sadly I didn’t do as well as I would have liked. I placed around 135/11337. (I was shooting for top 10).</p> <p>I (incorrectly) thought that due to the competition having market functions (the prices of crops fluctuated), that a rules based heuristics bot would do better than a reinforcement learning (RL)…</p>"
+    },
+    {
+      "link": "https://blog.c0nrad.io/posts/rsc-flight-protocol/",
+      "title": "RSC Flight Protocol",
+      "description": "I’m currently building an app using Next.js ( dmarcdefender.io ). I’m not sure how I feel about it (it being Next.JS, dmarcdefender is amazing). It’s both amazing and terrifying, seamlessly jumping between client-side and server-side code. I don’t really like magic, but it is nice having one single environment, one set of types, complete DRY across the client and server, and SSR/SSG for free. Part of the magic is the Flight protocol. If you’ve ever inspected the network tab of a Next.js app, you",
+      "date": "2026-03-13",
+      "topics": [],
+      "description_html": "<p>I’m currently building an app using Next.js ( <a href=\"https://dmarcdefender.io\">dmarcdefender.io</a>). I’m not sure how I feel about it (it being Next.JS, dmarcdefender is amazing). It’s both amazing and terrifying, seamlessly jumping between client-side and server-side code. I don’t really like magic, but it is nice having one single environment, one set of types, complete DRY across the client and server, and SSR/SSG for free.</p> <p>Part of the magic is the Flight protocol. If you’ve ever inspected the network tab of a Next.js app, you’…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://veitner.bearblog.dev/atom/",
+  "posts": [
+    {
+      "link": "https://veitner.bearblog.dev/radix-top-k/",
+      "title": "Radix Top-K",
+      "description": "Radix Top-K is an algorithm for finding the top-k elements in an array without sorting the full array. For simplicity, assume the values are unsigned integers. The same idea can be extended to other representations. Initial setup: Choose TOP_K and BITS_PER_ITER , and assume every element can be represented with NUM_BITS bits. Then iteratively apply the following procedure: Extract the next BITS_PER_ITER bits from all current candidates, starting from the most significant bits. Count how many can",
+      "date": "2026-06-10",
+      "topics": [
+        "binary-bits",
+        "algorithms",
+        "algorithm-problems"
+      ],
+      "description_html": "<p>Radix Top-K is an algorithm for finding the top-k elements in an array without sorting the full array.</p> <p>For simplicity, assume the values are unsigned integers. The same idea can be extended to other representations.</p> <p>Initial setup: Choose <code>TOP_K</code> and <code>BITS_PER_ITER</code>, and assume every element can be represented with <code>NUM_BITS</code> bits.</p> <p>Then iteratively apply the following procedure:</p> <ol> <li>Extract the next <code>BITS_PER_ITER</code> bits from all current candidates, starting from the most significant bits.</li> <li>Count how many cand…</li></ol>"
+    },
+    {
+      "link": "https://veitner.bearblog.dev/tile-scheduling-cute-dsl/",
+      "title": "Tile Scheduling in CuTeDSL",
+      "description": "In CuTeDSL, it is often convenient to use StaticPersistentTileScheduler when writing persistent kernels. In this blogpost I give a brief intro to how it works. Usage in Kernel Typical usage within a CuTeDSL program is that we first set up the grid and the scheduler params in a dedicated function: tile_sched_params = utils . PersistentTileSchedulerParams ( problem_shape_ntile_mnl , self . cluster_shape_mnk , swizzle_size = self . swizzle_size , raster_along_m = self . raster_along_m , ) grid = ut",
+      "date": "2026-05-15",
+      "topics": [
+        "scheduling"
+      ],
+      "description_html": "<p>In CuTeDSL, it is often convenient to use <code>StaticPersistentTileScheduler</code> when writing persistent kernels. In this blogpost I give a brief intro to how it works.</p> <h2>Usage in Kernel</h2><p>Typical usage within a CuTeDSL program is that we first set up the grid and the scheduler params in a dedicated function:</p> <pre>tile_sched_params = utils.PersistentTileSchedulerParams(\n    problem_shape_ntile_mnl,\n    self.cluster_shape_mnk,\n    swizzle_size=self.swizzle_size,\n    raster_along_m=self.raster_along_m,\n)\ngrid = utils.StaticPersiste…</pre>"
+    },
+    {
+      "link": "https://veitner.bearblog.dev/sbo-and-lbo-explained-visually/",
+      "title": "SBO and LBO explained visually",
+      "description": "SBO and LBO are essential to write correct Kernels on B200 GPUs that leverage Tensor Cores. That is because they need to be provided to the SMEM descriptor that the tcgen05 MMA op expects the programmer to provide as an operand. The corresponding section in the PTX docs commonly is perceived as confusing and in this blogpost I try to explain the mechanism for both K-Major and M-Major matrix operands. Swizzle Atoms To understand notation of swizzle in CUDA C++ we need to first familiarise ourselv",
+      "date": "2026-04-18",
+      "topics": [],
+      "description_html": "<p>SBO and LBO are essential to write correct Kernels on B200 GPUs that leverage Tensor Cores. That is because they need to be provided to the SMEM descriptor that the tcgen05 MMA op expects the programmer to provide as an operand. The corresponding section in the PTX docs commonly is perceived as confusing and in this blogpost I try to explain the mechanism for both K-Major and M-Major matrix operands.</p> <h3>Swizzle Atoms</h3><p>To understand notation of swizzle in CUDA C++ we need to first familiarise ourselve…</p>"
+    }
+  ]
+}

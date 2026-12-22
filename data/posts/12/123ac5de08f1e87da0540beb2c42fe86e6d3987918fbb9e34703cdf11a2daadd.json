@@ -1,0 +1,33 @@
+{
+  "url": "https://raviatluri.in/rss.xml",
+  "posts": [
+    {
+      "link": "https://raviatluri.in/articles/redesigning-macos-on-screen-keyboard",
+      "title": "Redesigning the macOS On-Screen Keyboard",
+      "description": "I got bored of the macOS on-screen keyboard that I have been using for years. I had a brainwave and decided to redesign it. I knew nothing about SwiftUI or Swift, so I obviously got my partner-in-getting-shit-done to build it for me. So far, I have been using the mac's built-in accessibility keyboard since 2022. Last year, I built September , a communication assistant for myself to talk to my son and wife. But by the time I switched to a browser, opened the app, and typed out the message, my 8-y",
+      "date": "2026-02-28",
+      "topics": [
+        "keyboards",
+        "swiftui"
+      ]
+    },
+    {
+      "link": "https://raviatluri.in/articles/introducing-xapi",
+      "title": "Introducing xapi - Type-Safe HTTP APIs in Go",
+      "description": "Building HTTP APIs with Go's standard library means writing the same pattern repeatedly: func CreateUserHandler(w http.ResponseWriter, r http.Request) { var req CreateUserRequest if err := json.NewDecoder(r.Body).Decode(&req); err != nil { http.Error(w, \"Invalid request\", http.StatusBadRequest) return } defer r.Body.Close() // Extract additional data from request req.Language = r.Header.Get(\"Language\") // Validate the request err := req.Validate() if err != nil { http.Error(w, err.Error(), http.",
+      "date": "2025-10-15",
+      "topics": [
+        "golang"
+      ]
+    },
+    {
+      "link": "https://raviatluri.in/articles/building-september",
+      "title": "Building September - A Communication Assistant",
+      "description": "September is a communication assistant for people living with neurodegenerative conditions like ALS (Amyotrophic Lateral Sclerosis, also known as Lou Gehrig's disease), MND (Motor Neuron Disease), or other speech & motor difficulties. Background I was diagnosed with ALS in 2019, and have gradually lost the ability to speak and type. I relied on a combination of dictation, one-handed typing, and a mouse. However, as my speech became more slurred and my arms weakened, I continued working, coding,",
+      "date": "2025-09-09",
+      "topics": [
+        "september"
+      ]
+    }
+  ]
+}

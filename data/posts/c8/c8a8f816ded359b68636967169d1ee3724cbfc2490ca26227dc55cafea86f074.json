@@ -1,0 +1,39 @@
+{
+  "url": "https://hacktivis.me/feed.atom",
+  "posts": [
+    {
+      "link": "https://hacktivis.me/articles/tlds-without-whois-nor-rdap",
+      "title": "TLDs without whois nor RDAP",
+      "description": "Was curious how well we can query domain names currently with either whois or RDAP, specially with the ton of vanity TLDs we have these days that tends to just catch whois clients off-guard. So I pulled the json from IANA which is probably meant to bootstrap RDAP clients and poked around: $ wget https://data.iana.org/TLD/v1/tlds.json $ jq .meta tlds.json { \"generated\": \"2026-11-21T02:49:03+00:00\", \"source\": \"https://www.iana.org/domains/root/db\", \"schema\": \"https://data.iana.org/TLD/v1/tlds-sche",
+      "date": "2026-11-21",
+      "topics": [
+        "domain-names",
+        "json"
+      ],
+      "description_html": " <p> Was curious how well we can query domain names currently with either whois or RDAP, specially with the ton of vanity TLDs we have these days that tends to just catch whois clients off-guard.<br><br> So I pulled the json from IANA which is probably meant to bootstrap RDAP clients and poked around: </p> <pre><code>\n$ wget https://data.iana.org/TLD/v1/tlds.json\n$ jq .meta tlds.json\n{\n  \"generated\": \"2026-11-21T02:49:03+00:00\",\n  \"source\": \"https://www.iana.org/domains/root/db\",\n  \"schema\": \"https://data.iana.org/TLD/v1/tlds-sche…</code></pre>"
+    },
+    {
+      "link": "https://hacktivis.me/articles/cloudflare-turnstile-vs-webkit",
+      "title": "Cloudflare Turnstile requiring fingerprintable WebGL",
+      "description": "Since about a week, Cloudflare Turnstile (their \"Verify you're human\" device verification) has been looping indefinitely in my webkit-gtk based browser. Preventing access to quite few websites (previously, but it even went worse lately). Turns out it's because Cloudflare wants to have a fingerprint of your device via WebGL, the only reason for doing this would be tracking. Screenshot of Turnstile test page, \"WebGL renderer info is spoofed\" Their pro-tracking non-justification copied here just in",
+      "date": "2026-05-30",
+      "topics": [
+        "cloudflare",
+        "website-security"
+      ],
+      "description_html": " <p> Since about a week, Cloudflare Turnstile (their \"Verify you're human\" device verification) has been looping indefinitely in my <a href=\"https://hacktivis.me/projects/badwolf\">webkit-gtk based browser</a>. Preventing access to quite few websites (<a href=\"https://hacktivis.me/articles/blocking%20cloudflare%20IP-range%20be%20like\">previously</a>, but it even went worse lately). <br><br> Turns out it's because Cloudflare wants to have a fingerprint of your device via WebGL, the only reason for doing this would be tracking. </p> <img src=\"https://hacktivis.me/images/cloudflare-webgl-fingerprinting.png?serial=2026053100\"> Screenshot of <a href=\"https://browser-compat.turnstile.workers.dev/\">Turnstile test page</a>, \"WebGL renderer info is spoofed\" <p> Their pro-tracking non-justification copied here just in…</p>"
+    },
+    {
+      "link": "https://hacktivis.me/articles/cmd-timer-intro",
+      "title": "intro: timer(1) - run command at a specific interval",
+      "description": "timer [-w] [-c clockid] interval command [arguments...] At some point I got a bit annoyed with how cron would always mean sending an email on command output, even for things like munin-cron which typically runs every 5 minutes. Plus what seems to be rather awkward error handling, specially for directories like /etc/cron.daily containing multiple scripts where if one fails the others wouldn't be ran. So wrote a timer command, which simply launches a single command at a specified internal relative",
+      "date": "2026-05-26",
+      "topics": [
+        "timers",
+        "cron",
+        "clocks"
+      ],
+      "description_html": " <code>timer [-w] [-c clockid] interval command [arguments...]</code> <p> At some point I got a bit annoyed with how cron would always mean sending an email on command output, even for things like munin-cron which typically runs every 5 minutes.<br><br> Plus what seems to be rather awkward error handling, specially for directories like <code>/etc/cron.daily</code> containing multiple scripts where if one fails the others wouldn't be ran. </p> <p> So wrote a <code>timer</code> command, which simply launches a single command at a specified internal relative…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://www.0xkato.xyz/feed.xml",
+  "posts": [
+    {
+      "link": "https://0xkato.xyz/what-codex-actually-sends-to-the-model/",
+      "title": "What Codex Actually Sends to the Model",
+      "description": "I recorded the requests Codex generated for a 16-character prompt, then measured what changed as it loaded instructions, exposed tools, read files, ran commands, received images, and compacted its history. When I typed Reply with pong., the prompt was 16 characters long. The request Codex sent was 42,980 bytes. Encoded locally as JSON with o200k_base, it came to roughly 9,435 tokens. The wrapped prompt accounted for about 25 of them, or 0.3%. The rest came from Codex itself: instructions, tool d",
+      "date": "2026-08-04",
+      "topics": [
+        "llm-tokens",
+        "ai-coding",
+        "llms"
+      ]
+    },
+    {
+      "link": "https://0xkato.xyz/how-to-research-technical-topics-with-ai/",
+      "title": "How to Research Technical Topics With AI",
+      "description": "I used AI throughout the process of learning how LLMs work. I did not begin with an article in mind, I first learned the topic well enough to explain it then decided to turn that understanding into How LLMs Actually Work . I used it to find the right terminology, locate useful material, question my explanations and expose gaps in what I thought I understood. I still had to understand the transformer stack well enough to explain every important part and defend the simplifications I made. This is",
+      "date": "2026-07-28",
+      "topics": [
+        "using-ai",
+        "llms"
+      ]
+    },
+    {
+      "link": "https://0xkato.xyz/how-llms-actually-work/",
+      "title": "How LLMs Actually Work",
+      "description": "This post is a walkthrough of how LLMs work. Modern LLMs are mostly built by stacking transformer blocks over and over, so understanding the transformer machinery gets you most of the way there. I’ll cover the core mechanisms inside modern transformer-based LLMs, without all that sticky math stuff. Don’t get me wrong, you should learn the math, but this can serve as an introduction. Most modern LLMs share the same transformer-family skeleton. The differences come from what each one was trained o",
+      "date": "2026-06-01",
+      "topics": [
+        "llms",
+        "using-ai"
+      ]
+    }
+  ]
+}

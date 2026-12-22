@@ -1,0 +1,37 @@
+{
+  "url": "https://www.tamthai.de/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.tamthai.de/blog/2026/01/29/Cloudflare-hide-IP-Access-Rules",
+      "title": "Cloudflare hide IP Access Rules",
+      "description": "I have recently signed up for freeshell.de (a free server with shared users) and set up Uptime Kuma (monitoring service). Things were going great, all my services are green. But when I monitored a site behind Cloudflare tunnels , it got 403 ! Hmm, that's weird. I can still access the site on my browser perfectly fine, so why can't Uptime Kuma? Why it got 403 I checked with curl -I https://site-behind-cloudflare inside the Uptime Kuma. It got challenged by Cloudflare bot detection. Aha, that's th",
+      "date": "2026-01-29",
+      "topics": [
+        "cloudflare"
+      ],
+      "description_html": "<p>I have recently signed up for <a href=\"https://freeshell.de/\">freeshell.de</a> (a free server with shared users) and set up <a href=\"https://uptimekuma.org/\">Uptime Kuma</a> (monitoring service). Things were going great, all my services are green. But when I monitored a site behind <a href=\"https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/\">Cloudflare tunnels</a>, it got <strong>403</strong>! Hmm, that's weird. I can still access the site on my browser perfectly fine, so why can't Uptime Kuma?</p> <h2>Why it got 403</h2> <p>I checked with <code>curl -I https://site-behind-cloudflare</code> inside the Uptime Kuma. It got challenged by Cloudflare bot detection. Aha, that's the…</p>"
+    },
+    {
+      "link": "https://www.tamthai.de/blog/2026/01/29/Redirect-any-websites-with-Redirector",
+      "title": "Redirect any websites with Redirector",
+      "description": "If you like me and want to see posts from X (formerly Twitter), but don't want to see it on x.com because it requires a login. An alternative way to view content from X is to use XCancel instead. But it's just tiring to have to edit the link from x.com/post-id to xcancel.com/post-id every time. Luckily, there is just an extension that does exactly that: Redirector Usage Set it up on your browser of choice, and the link will redirect automatically. For example, I create a new redirect with Redire",
+      "date": "2026-01-29",
+      "topics": [
+        "urls",
+        "links",
+        "twitter"
+      ],
+      "description_html": "<p>If you like me and want to see posts from <a href=\"https://x.com\">X</a> (formerly Twitter), but don't want to see it on x.com because it requires a login. An alternative way to view content from X is to use <a href=\"https://xcancel.com/\">XCancel</a> instead. But it's just tiring to have to edit the link from <code>x.com/post-id</code> to <code>xcancel.com/post-id</code> every time.</p> <p>Luckily, there is just an extension that does exactly that: <a href=\"https://github.com/einaregilsson/Redirector\">Redirector</a></p> <h2>Usage</h2> <p>Set it up on your browser of choice, and the link will redirect automatically. For example, I create a new redirect with</p> <pre><code>Redire…</code></pre>"
+    },
+    {
+      "link": "https://www.tamthai.de/blog/2026/01/28/RSS-feeds-and-why-I-like-it",
+      "title": "RSS feeds and why I like it",
+      "description": "I have been aware of RSS feeds for a while now, but I was not entirely sure how or why people use them. Why not instead just bookmark the websites you like, then read blogs and posts in them? That question eventually led me to try RSS for myself to see if I was missing out. It turns out, I was. My first RSS feed To start with RSS feeds, I just do the easiest way possible: I search on Google how to use RSS. I remembered it recommended something like a web extension, so I used Feedbro (a Firefox e",
+      "date": "2026-01-28",
+      "topics": [
+        "rss"
+      ],
+      "description_html": "<p>I have been aware of RSS feeds for a while now, but I was not entirely sure how or why people use them. Why not instead just bookmark the websites you like, then read blogs and posts in them? That question eventually led me to try RSS for myself to see if I was missing out. It turns out, I was.</p> <h2>My first RSS feed</h2> <p>To start with RSS feeds, I just do the easiest way possible: I search on Google how to use RSS. I remembered it recommended something like a web extension, so I used <a href=\"https://nodetics.com/feedbro/\">Feedbro</a> (a Firefox e…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.magnusson.io/index.xml",
+  "posts": [
+    {
+      "link": "https://www.magnusson.io/post/math-and-ai/",
+      "title": "Math and AI",
+      "description": "What’s going on? The use of AI in mathematics began modestly. Between 2021 and 2025, Google, Facebook, and Math Inc. released a handful of results. Some were computer formalizations of known results, fewer are new incremental improvements. For example, one was a more efficient algorithm to multiply \\( 4 \\times 4 \\) matrices that used fewer arithmetic operations than earlier ones. The results were elementary and not very deep. In February 2026, Google brute forced some Erdős problems and found ne",
+      "date": "2026-11-28",
+      "topics": [
+        "ai-and-math"
+      ],
+      "description_html": " <h2>What’s going on?</h2> <p>The use of AI in mathematics began modestly. Between 2021 and 2025, Google, Facebook, and Math Inc. released a handful of results. Some were computer formalizations of known results, fewer are new incremental improvements. For example, one was a more efficient algorithm to multiply \\( 4 \\times 4 \\) matrices that used fewer arithmetic operations than earlier ones. The results were elementary and not very deep. In February 2026, Google brute forced some Erdős problems and found ne…</p>"
+    },
+    {
+      "link": "https://www.magnusson.io/post/private-nix-flakes/",
+      "title": "Using private Nix flake inputs",
+      "description": "I want to use Nix flakes for some projects at work. Those projects live in private Gitlab repositories that I use SSH keys to access. Furthermore, the project layout doesn’t mirror the usual GitHub namespace/project convention, but is something more like Company/Prefix/Username/Something/project . Nix’s flake input mechanisms do not like this, and figuring out how to get them to cooperate was a bit of a romp through various abandoned forum posts. The incredibly hacky solution I finally came up w",
+      "date": "2025-10-29",
+      "topics": [
+        "nix",
+        "gitlab",
+        "credentials"
+      ],
+      "description_html": " <p>I want to use Nix flakes for some projects at work. Those projects live in private Gitlab repositories that I use SSH keys to access. Furthermore, the project layout doesn’t mirror the usual GitHub <code>namespace/project</code> convention, but is something more like <code>Company/Prefix/Username/Something/project</code>. Nix’s flake input mechanisms <strong>do not</strong> like this, and figuring out how to get them to cooperate was a bit of a romp through various abandoned forum posts.</p> <p>The incredibly hacky solution I finally came up wi…</p>"
+    },
+    {
+      "link": "https://www.magnusson.io/post/curvature-examples/",
+      "title": "Counterexamples of positivity implications in Kähler curvature tensors",
+      "description": "It is well-known that the curvature properties of Kähler metrics \"flow downward\". To give meaning to this statement, let us say that a tensor \\( \\alpha \\) dominates a tensor \\( \\beta \\) if any of the following implications hold: \\begin{align*} \\alpha > 0 &\\implies \\beta > 0, & \\alpha &\\geq 0 \\implies \\beta \\geq 0, \\\\ \\alpha < 0 &\\implies \\beta < 0, & \\alpha &\\leq 0 \\implies \\beta \\leq 0. \\end{align*} Strictly speaking we need to specify what it means for a tensor to be \"positive\" or \"negative\" f",
+      "date": "2025-06-03",
+      "topics": [
+        "math-physics"
+      ],
+      "description_html": " <p>It is well-known that the curvature properties of Kähler metrics \"flow downward\". To give meaning to this statement, let us say that a tensor \\( \\alpha \\) <em>dominates</em> a tensor \\( \\beta \\) if any of the following implications hold: \\begin{align*} \\alpha &gt; 0 &amp;\\implies \\beta &gt; 0, &amp; \\alpha &amp;\\geq 0 \\implies \\beta \\geq 0, \\\\ \\alpha &lt; 0 &amp;\\implies \\beta &lt; 0, &amp; \\alpha &amp;\\leq 0 \\implies \\beta \\leq 0. \\end{align*} Strictly speaking we need to specify what it means for a tensor to be \"positive\" or \"negative\" f…</p>"
+    }
+  ]
+}

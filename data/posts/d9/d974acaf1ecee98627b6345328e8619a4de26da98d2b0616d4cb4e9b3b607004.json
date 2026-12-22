@@ -1,0 +1,39 @@
+{
+  "url": "https://gmpy.dev/feeds/atom.all.xml",
+  "posts": [
+    {
+      "link": "https://gmpy.dev/blog/2026/play-movies-from-laptop-on-tv",
+      "title": "Playing movies from my laptop on the TV",
+      "description": "In my previous post I removed everything Google-related from my old Sony Bravia TV, Chromecast included (which I never used anyway). This made the TV much faster and more usable. One thing still bothered me, though: every time I want to watch a movie I copy it onto a USB stick, then plug it into the TV. I wanted to avoid this, and use my laptop to stream the movie directly. The idea ¶ The TV has VLC installed. It turns out you can tell VLC to read a movie from an HTTP server (click on Media → Op",
+      "date": "2026-12-14",
+      "topics": [
+        "smart-tvs",
+        "vlc"
+      ],
+      "description_html": "<p>In my <a href=\"https://gmpy.dev/blog/2026/debloat-degoogle-sony-bravia-tv\">previous post</a> I removed everything Google-related from my old Sony Bravia TV, Chromecast included (which I never used anyway). This made the TV much faster and more usable.</p> <p>One thing still bothered me, though: every time I want to watch a movie I copy it onto a USB stick, then plug it into the TV. I wanted to avoid this, and use my laptop to stream the movie directly.</p> <h2>The idea<a href=\"https://gmpy.dev/blog/2026/play-movies-from-laptop-on-tv#the-idea\">¶</a></h2> <p>The TV has VLC installed. It turns out you can tell VLC to read a movie from an HTTP server (click on <code>Media</code> → <code>Ope…</code></p>"
+    },
+    {
+      "link": "https://gmpy.dev/blog/2026/debloat-degoogle-sony-bravia-tv",
+      "title": "Debloating and de-Googling my old Sony Bravia TV",
+      "description": "Even though I never watch TV, I have one at home. It stays there turned off for months, and I occasionally turn it on to watch a movie with the family from a USB stick or on Prime Video. It has always been painfully slow, bloated with all sorts of features, previews, recommendations and services I neither need nor care about. This is what it looks like: As an experiment, I decided to see how much of this stuff I could get rid of and whether it would make the old TV any faster. Setup ¶ This Sony",
+      "date": "2026-11-26",
+      "topics": [
+        "smart-tvs",
+        "television",
+        "performance"
+      ],
+      "description_html": "<p>Even though I never watch TV, I have one at home. It stays there turned off for months, and I occasionally turn it on to watch a movie with the family from a USB stick or on Prime Video. It has always been painfully slow, bloated with all sorts of features, previews, recommendations and services I neither need nor care about. This is what it looks like:</p> <p><img alt=\"Stock home screen\" src=\"https://gmpy.dev/images/bravia-stock-home.webp\"></p> <p><img alt=\"Stock apps\" src=\"https://gmpy.dev/images/bravia-stock-apps.webp\"></p> <p>As an experiment, I decided to see how much of this stuff I could get rid of and whether it would make the old TV any faster.</p> <h2>Setup<a href=\"https://gmpy.dev/blog/2026/debloat-degoogle-sony-bravia-tv#setup\">¶</a></h2> <p>This Sony T…</p>"
+    },
+    {
+      "link": "https://gmpy.dev/blog/2026/event-driven-process-waiting",
+      "title": "From Python 3.3 to today: ending 15 years of subprocess polling",
+      "description": "One of the less fun aspects of process management on POSIX systems is waiting for a process to terminate. The standard library's subprocess module has relied on a busy-loop polling approach since the timeout parameter was added to subprocess.Popen.wait() in Python 3.3, around 15 years ago (see source ). And psutil's Process.wait() method uses exactly the same technique (see source ). The logic is straightforward: check whether the process has exited using non-blocking waitpid(WNOHANG) , sleep br",
+      "date": "2026-01-27",
+      "topics": [
+        "unix-processes",
+        "python"
+      ],
+      "description_html": "<p>One of the less fun aspects of process management on POSIX systems is waiting for a process to terminate. The standard library's <a href=\"https://docs.python.org/3/library/subprocess.html#module-subprocess\">subprocess</a> module has relied on a busy-loop polling approach since the <em>timeout</em> parameter was added to <a href=\"https://docs.python.org/3/library/subprocess.html#subprocess.Popen.wait\">subprocess.Popen.wait()</a> in Python 3.3, around 15 years ago (see <a href=\"https://github.com/python/cpython/blob/8def603d853c7f5e4ff57f95de289f99e1943669/Lib/subprocess.py#L2056-L2077\">source</a>). And psutil's <a href=\"https://psutil.io/api/#psutil.Process.wait\">Process.wait()</a> method uses exactly the same technique (see <a href=\"https://github.com/giampaolo/psutil/blob/700b7e6a/psutil/_psposix.py#L95-L160\">source</a>).</p> <p>The logic is straightforward: check whether the process has exited using non-blocking waitpid(WNOHANG), sleep brief…</p>"
+    }
+  ]
+}

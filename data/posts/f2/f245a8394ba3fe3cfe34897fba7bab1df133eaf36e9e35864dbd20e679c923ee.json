@@ -1,0 +1,39 @@
+{
+  "url": "https://deinde.dev/feed/",
+  "posts": [
+    {
+      "link": "https://deinde.dev/blog/a-new-u-boot-phase-in-48-lines-mon-a-secure-monitor/",
+      "title": "A new U-Boot phase in 48 lines: MON, a secure monitor",
+      "description": "U-Boot builds several programs from one source tree. TPL, VPL and SPL each do a little set-up and load the next one, and U-Boot proper comes last, with the command line and the boot logic. Each of these is a phase , with its own build directory and its own configuration. For most of U-Boot’s history the list of phases was written into the build system, Kconfig, the C headers and the Python tools, so adding one meant finding every place which knew the list. Over the last few series in Deinde Conc",
+      "date": "2026-12-18",
+      "topics": [
+        "bootloaders",
+        "secure-boot"
+      ],
+      "description_html": " <p>U-Boot builds several programs from one source tree. TPL, VPL and SPL each do a little set-up and load the next one, and U-Boot proper comes last, with the command line and the boot logic. Each of these is a <em>phase</em>, with its own build directory and its own configuration.</p> <p>For most of U-Boot’s history the list of phases was written into the build system, Kconfig, the C headers and the Python tools, so adding one meant finding every place which knew the list. Over the last few series in Deinde Conce…</p>"
+    },
+    {
+      "link": "https://deinde.dev/blog/a-loop-that-documents-and-tests-u-boots-commands/",
+      "title": "A loop that documents and tests U-Boot’s commands",
+      "description": "U-Boot has a few hundred shell commands. Many grew up over two decades without a documentation page, without a test, or both, and most parse their arguments by hand. Each command is a small, well-bounded job: read the code, write a page, write a test that runs on sandbox, then move the command to the getopt() command signature so that its options are parsed the same way as everyone else’s. There are hundreds of these jobs, and that makes them good work for an AI agent running in a loop. This pos",
+      "date": "2026-12-15",
+      "topics": [
+        "command-line",
+        "ai-agents"
+      ],
+      "description_html": " <p>U-Boot has a few hundred shell commands. Many grew up over two decades without a documentation page, without a test, or both, and most parse their arguments by hand. Each command is a small, well-bounded job: read the code, write a page, write a test that runs on sandbox, then move the command to the getopt() command signature so that its options are parsed the same way as everyone else’s. There are hundreds of these jobs, and that makes them good work for an AI agent running in a loop.</p> <p>This pos…</p>"
+    },
+    {
+      "link": "https://deinde.dev/blog/making-binman-faster/",
+      "title": "Making binman faster",
+      "description": "Binman runs near the end of almost every U-Boot build, so it needs to be quick: when buildman builds a series across many boards, a slow binman adds up quickly. A recent series speeds it up substantially for some of the slower boards. Finding the slow parts Binman’s own test suite is quick, at 770 tests in about 18 seconds on a single CPU, and no test is slow because of binman itself. So the tests do not show where binman is slow in practice. Instead, the series measures real builds. It builds 1",
+      "date": "2026-12-11",
+      "topics": [
+        "testing",
+        "build-times",
+        "performance"
+      ],
+      "description_html": " <p>Binman runs near the end of almost every U-Boot build, so it needs to be quick: when buildman builds a series across many boards, a slow binman adds up quickly. A recent series speeds it up substantially for some of the slower boards.</p> <h2>Finding the slow parts</h2> <p>Binman’s own test suite is quick, at 770 tests in about 18 seconds on a single CPU, and no test is slow because of binman itself. So the tests do not show where binman is slow in practice.</p> <p>Instead, the series measures real builds. It builds 1…</p>"
+    }
+  ]
+}

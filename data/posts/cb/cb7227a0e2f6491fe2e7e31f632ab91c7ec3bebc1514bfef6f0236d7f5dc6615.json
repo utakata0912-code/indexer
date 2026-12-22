@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.raw.pm/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.raw.pm/en/adopt-free-uncensored-dns-server/",
+      "title": "Adopt a free uncensored DNS server now!",
+      "description": "There’s a shortage of free speech in France # Cisco bought OpenDNS in 2015 and left France in 2024. Mullvad shut down their public encrypted DNS in November 2026 and chose to sponsor Quad9 instead. Quad9 moved from the USA to Switzerland in 2021 but withdrawn their DNS service from France [ 2 , 3 , 4 , 5 ] 2 weeks after Mullvad asked to switch to it. Why? Because the European Union (EU) and actual French government are against free speech and want to censor dissenting voices. Of course national",
+      "date": "2026-11-29",
+      "topics": [
+        "dns",
+        "france"
+      ],
+      "description_html": " <h2>There’s a shortage of free speech in France<a href=\"https://blog.raw.pm/en/adopt-free-uncensored-dns-server/#There%E2%80%99s-a-shortage-of-free-speech-in-France\">#</a></h2><p><a href=\"https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2015/m08/cisco-completes-acquisition-of-opendns.html\">Cisco bought OpenDNS</a> in 2015 and <a href=\"https://www.bortzmeyer.org/opendns-quitte-france.html\">left France</a> in 2024. <a href=\"https://mullvad.net/en/blog/2026/9/3/shutting-down-our-public-encrypted-dns-servers-and-sponsoring-quad9-instead\">Mullvad shut down their public encrypted DNS</a> in November 2026 and chose to sponsor Quad9 instead. <a href=\"https://quad9.net/news/blog/quad9-public-domain-name-service-moves-to-switzerland-for-maximum-internet-privacy-protection/\">Quad9 moved from the USA to Switzerland</a> in 2021 but <a href=\"https://quad9.net/news/blog/au-revoir-france/\">withdrawn their DNS service from France</a> [<a href=\"https://quad9.net/news/blog/there-is-strength-in-numbers/\">2</a>, <a href=\"https://quad9.net/news/blog/quad9-service-deactivation-in-france/\">3</a>, <a href=\"https://mullvad.net/fr/blog/quad9-will-withdraw-their-service-from-france\">4</a>, <a href=\"https://blog.cloudflare.com/quad9-withdrawal-from-france/\">5</a>] 2 weeks after Mullvad asked to switch to it. Why? Because the European Union (EU) and actual French government are against free speech and want to censor dissenting voices.</p><p>Of course national ISP DNS…</p>"
+    },
+    {
+      "link": "https://blog.raw.pm/en/reolink-enabling-http-without-app-from-linux/",
+      "title": "Enabling Reolink cameras HTTP(S) interface without app, client or NVR from Linux",
+      "description": "Finding the IP address # To find the IP address of the camera, perform an ICMP scan of the LAN with nmap: $ nmap -sn 10.42.0.1/24 Starting Nmap 7.99 ( https://nmap.org ) at 2026-05-07 23:23 +0200 […] Nmap scan report for 10.42.0.13 Host is up (0.0014s latency). […] Nmap done: 256 IP addresses (3 hosts up) scanned in 2.97 seconds Enabling HTTP(S) # However, you'll quickly discover your camera is only exposing the port tcp/9000 (proprietary Baichuan protocol). $ nmap -p- 10.42.0.13 Starting Nmap 7",
+      "date": "2026-11-29",
+      "topics": [
+        "cameras",
+        "network-security"
+      ],
+      "description_html": " <h2>Finding the IP address<a href=\"https://blog.raw.pm/en/reolink-enabling-http-without-app-from-linux/#Finding-the-IP-address\">#</a></h2><p>To find the IP address of the camera, perform an ICMP scan of the LAN with nmap:</p><pre><code>$ nmap -sn 10.42.0.1/24Starting Nmap 7.99 ( https://nmap.org ) at 2026-05-07 23:23 +0200[…]Nmap scan report for 10.42.0.13Host is up (0.0014s latency).[…]Nmap done: 256 IP addresses (3 hosts up) scanned in 2.97 seconds</code></pre><h2>Enabling HTTP(S)<a href=\"https://blog.raw.pm/en/reolink-enabling-http-without-app-from-linux/#Enabling-HTTP-S\">#</a></h2><p>However, you'll quickly discover your camera is only exposing the port tcp/9000 (proprietary Baichuan protocol).</p><pre><code>$ nmap -p- 10.42.0.13Starting Nmap 7.99 ( https://…</code></pre>"
+    },
+    {
+      "link": "https://blog.raw.pm/en/TryHackMe-Hacker-Holidays-After-Hours-write-up/",
+      "title": "After Hours (Hacker Holidays) - Write-up - TryHackMe",
+      "description": "Information Room # Name: After Hours Profile: tryhackme.com Difficulty: Medium Description : Bar closed. Guests asleep. Something on the network just clocked in for a shift off the rotation. Write-up Overview # Install tools used in this WU on BlackArch Linux : sudo pacman -S wmi-forensics ruby Lore 🛎️ Concierge Briefing Long after the front desk closes and the pool lights dim, the resort's back-office machines keep humming. Someone, or something, has been logging in during the small hours, well",
+      "date": "2026-09-07",
+      "topics": [
+        "hackathons",
+        "login"
+      ],
+      "description_html": " <h1>Information</h1><h2>Room<a href=\"https://blog.raw.pm/en/TryHackMe-Hacker-Holidays-After-Hours-write-up/#Room\">#</a></h2><ul><li><strong>Name:</strong> After Hours</li><li><strong>Profile:</strong> <a href=\"https://tryhackme.com/room/hh-afterhours-b090d1f0\">tryhackme.com</a></li><li><strong>Difficulty:</strong> Medium</li><li><strong>Description</strong>: Bar closed. Guests asleep. Something on the network just clocked in for a shift off the rotation.</li></ul><p><img src=\"https://blog.raw.pm/images/TryHackMe/Hacker_Holidays.png\" alt=\"After Hours\"></p><h1>Write-up</h1><h2>Overview<a href=\"https://blog.raw.pm/en/TryHackMe-Hacker-Holidays-After-Hours-write-up/#Overview\">#</a></h2><p>Install tools used in this WU on <a href=\"https://blackarch.org\">BlackArch Linux</a>:</p><pre><code>sudo pacman -S wmi-forensics ruby</code></pre> <h1>Lore</h1><p>🛎️ Concierge Briefing</p><blockquote><p>Long after the front desk closes and the pool lights dim, the resort's back-office machines keep humming. Someone, or something, has been logging in during the small hours, well after the nigh…</p></blockquote>"
+    }
+  ]
+}

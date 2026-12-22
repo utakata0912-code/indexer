@@ -1,0 +1,36 @@
+{
+  "url": "https://vinayakkulkarni.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://vinayakkulkarni.dev/articles/typescript-7-1-and-the-vue-type-checker",
+      "title": "vue-tsc never needed TypeScript 7.1. It needs to stop existing.",
+      "description": "TypeScript 7.1.2 is out, but vue-tsc still cannot start on it, and tsc plus the content mapper fails lint, tests and build. So my Vue repos stay on 6.0.3.",
+      "date": "2026-12-19",
+      "topics": [
+        "typescript"
+      ],
+      "description_html": "TypeScript 7.1.2 is out, but vue-tsc still cannot start on it, and tsc plus the content mapper fails lint, tests and build. So my Vue repos stay on 6.0.3."
+    },
+    {
+      "link": "https://vinayakkulkarni.dev/articles/til-container-query-units",
+      "title": "TIL: cqw scales with the card, not the viewport",
+      "description": "I spotted 1.5cqw in a font shorthand inside opentunnel's stylesheet and had to look it up. Container query units are vw and vh for a component. 1cqw is 1% of the nearest container width, so a card can size itself to its own slot instead of the page.",
+      "date": "2026-10-08",
+      "topics": [
+        "screen-resolution"
+      ],
+      "description_html": "I spotted 1.5cqw in a font shorthand inside opentunnel's stylesheet and had to look it up. Container query units are vw and vh for a component. 1cqw is 1% of the nearest container width, so a card can size itself to its own slot instead of the page."
+    },
+    {
+      "link": "https://vinayakkulkarni.dev/articles/tin-index-and-a-schema-that-was-never-written",
+      "title": "I added a TIN index to my Postgres output and found the schema had never been written",
+      "description": "PlanetScale shipped TIN, a BM25 text index for Postgres, and I wanted it as an option for my geocoding output. Adding one flag exposed that the function writing the table schema was fully unit-tested and had no production caller. Along the way I turned an outage banner into a design constraint and named a flag after a vendor.",
+      "date": "2026-09-24",
+      "topics": [
+        "postgresql",
+        "feature-flags"
+      ],
+      "description_html": "PlanetScale shipped TIN, a BM25 text index for Postgres, and I wanted it as an option for my geocoding output. Adding one flag exposed that the function writing the table schema was fully unit-tested and had no production caller. Along the way I turned an outage banner into a design constraint and named a flag after a vendor."
+    }
+  ]
+}

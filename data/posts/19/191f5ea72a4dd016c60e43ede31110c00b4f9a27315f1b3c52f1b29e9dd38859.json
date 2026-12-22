@@ -1,0 +1,38 @@
+{
+  "url": "https://ishan.page/index.xml",
+  "posts": [
+    {
+      "link": "https://ishan.page/blog/cloudflare-r2-workers-presigned/",
+      "title": "How to Generate Presigned URLs for R2 When Using Cloudflare Workers (And Make Sure They Actually Work)",
+      "description": "So you want to let users upload files directly to Cloudflare R2 from their browser? Great idea! Presigned URLs are the way to do it. You follow the documentation, you generate a presigned URL, and… 403 Forbidden . Let me show you how to fix all of this. Step 1: Use the Right Library Don’t use the official AWS SDK. It doesn’t work in Cloudflare Workers because it needs Node.js APIs that Workers don’t have. Do use aws4fetch - it’s built specifically for Workers and uses the Web APIs that Workers a",
+      "date": "2026-01-14",
+      "topics": [
+        "cloudflare",
+        "aws"
+      ],
+      "description_html": "<p>So you want to let users upload files directly to Cloudflare R2 from their browser? Great idea! Presigned URLs are the way to do it.</p> <p>You follow the documentation, you generate a presigned URL, and… <strong>403 Forbidden</strong>.</p> <p>Let me show you how to fix all of this.</p> <h2>Step 1: Use the Right Library</h2> <p><strong>Don’t use</strong> the official AWS SDK. It doesn’t work in Cloudflare Workers because it needs Node.js APIs that Workers don’t have.</p> <p><strong>Do use</strong> <code>aws4fetch</code> - it’s built specifically for Workers and uses the Web APIs that Workers ac…</p>"
+    },
+    {
+      "link": "https://ishan.page/blog/dbms-neon/",
+      "title": "What I Learned Using Neon Postgres for a Week of Live Traffic",
+      "description": "I recently built a SQL practice platform for my DBMS course at IITM BS Degree . About 50-100 students were hitting it simultaneously during peak exam prep. I chose Neon as the backend database, mostly because I was curious about their serverless Postgres offering. Here’s what I learned after a week of actual traffic. Let me be clear about what this actually tested: student queries don’t hit Neon at all. Those run in WASM on the client side (which I’ll write about in Part 2 because that setup was",
+      "date": "2025-12-09",
+      "topics": [
+        "postgresql",
+        "databases",
+        "database-performance"
+      ],
+      "description_html": "<p>I recently built a <a href=\"https://oppe.dev\">SQL practice platform</a> for my DBMS course at <a href=\"https://ishan.page/blog/jeeification\">IITM BS Degree</a>. About 50-100 students were hitting it simultaneously during peak exam prep. I chose Neon as the backend database, mostly because I was curious about their serverless Postgres offering. Here’s what I learned after a week of actual traffic.</p> <p>Let me be clear about what this actually tested: student queries don’t hit Neon at all. Those run in WASM on the client side (which I’ll write about in Part 2 because that setup was <em>…</em></p>"
+    },
+    {
+      "link": "https://ishan.page/blog/fastapi-query-arrays/",
+      "title": "How to Handle \"Bracket\" Array Query Parameters (key[]=val) in FastAPI",
+      "description": "FastAPI expects array parameters in the standard key=v1&key=v2 format. However, many frontend client generators like my favourite, Orval , default to key[]=v1&key[]=v2 . If you cannot change the client configuration, FastAPI will fail to validate these lists. The fix is to add a middleware that strips the brackets from keys before the request reaches the routing layer. The Code This middleware intercepts the HTTP scope, reconstructs the query_string , and ensures it is re-encoded to bytes to avo",
+      "date": "2025-11-27",
+      "topics": [
+        "apis"
+      ],
+      "description_html": "<p>FastAPI expects array parameters in the standard <code>key=v1&amp;key=v2</code> format. However, many frontend client generators like my favourite, <strong>Orval</strong>, default to <code>key[]=v1&amp;key[]=v2</code>.</p> <p>If you cannot change the client configuration, FastAPI will fail to validate these lists.</p> <p>The fix is to add a middleware that strips the brackets from keys before the request reaches the routing layer.</p> <h2>The Code</h2> <p>This middleware intercepts the HTTP scope, reconstructs the <code>query_string</code>, and ensures it is re-encoded to <code>bytes</code> to avoid <code>…</code></p>"
+    }
+  ]
+}

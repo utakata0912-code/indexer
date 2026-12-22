@@ -1,0 +1,39 @@
+{
+  "url": "https://ayende.com/blog/rss",
+  "posts": [
+    {
+      "link": "http://ayende.com/204357-a/recording-brownfield-ai-integrating-safe-ai-agents-into-legacy-systems-without-a-rewrite?Key=511eb2dd-998a-496c-a78d-9e80b4380778",
+      "title": "Recording: Brownfield AI: Integrating Safe AI Agents into Legacy Systems Without a Rewrite",
+      "description": "Most enterprise applications aren't clean greenfield projects. They are a decades-old mesh of relational databases, strict compliance rules, and legacy systems that actually make the business money. Simply slapping an MCP server or API wrapper onto legacy databases exposes sensitive data and leaves you wide open to prompt injection. I recently gave a webinar on this exact problem, and the recording is now up. In this talk, I break down the architectural realities of Brownfield AI using Quill and",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-security",
+        "ai-agents"
+      ],
+      "description_html": "<p>Most enterprise applications aren't clean greenfield projects. They are a decades-old mesh of relational databases, strict compliance rules, and legacy systems that actually make the business money. Simply slapping an MCP server or API wrapper onto legacy databases exposes sensitive data and leaves you wide open to prompt injection.</p> <p>I recently gave a webinar on this exact problem, and the recording is now up. In this talk, I break down the architectural realities of <strong>Brownfield AI</strong> using <a href=\"https://ravendb.net/quill\">Quill</a> and…</p>"
+    },
+    {
+      "link": "http://ayende.com/204355-a/the-architectural-impact-of-small-decisions?Key=8e3832ac-f9d6-404a-89c1-a20506c2078a",
+      "title": "The architectural impact of small decisions",
+      "description": "I want to talk today about a pretty small decision. In a SaaS system, I want to show the charges to the customer and let them download the relevant invoice. You have seen this like a thousand times, most probably. Here is what this looks like: Now, let’s talk about the backend of this button. What will happen when the user clicks on it? Let’s explore two options. The first one is to redirect the user to get the file from an S3 bucket, like so: app . get ( \"/api/invoices/:id/download\" , async ( r",
+      "date": "2026-12-16",
+      "topics": [
+        "invoicing",
+        "s3-storage"
+      ],
+      "description_html": "<p>I want to talk today about a pretty small decision. In a SaaS system, I want to show the charges to the customer and let them download the relevant invoice. You have seen this like a thousand times, most probably. </p><p>Here is what this looks like:</p><p><img src=\"http://ayende.com/blog/Images/sbwul3wn2rnakdxt8-_ilw.png\"></p><p>Now, let’s talk about the <em>backend</em> of this button. What will happen when the user clicks on it?</p><p>Let’s explore two options. The first one is to redirect the user to get the file from an S3 bucket, like so:</p><p></p><pre><code>app.get(\"/api/invoices/:id/download\", async (req, res)…</code></pre>"
+    },
+    {
+      "link": "http://ayende.com/204323-a/the-ghost-in-the-write?Key=5fe87f98-047c-43b1-a3ea-e8029a64d67a",
+      "title": "The ghost in the write",
+      "description": "Every now and then, you run into the sort of bugs that are flat-out impossible to figure out. Recently one of our RavenDB servers started to throw impossible errors. Now, I know what you are going to say, you’ve all seen “impossible” bugs that were very clear in retrospect. In this case, this is a piece of code that worked tirelessly for over a decade, so it has both tenure and length of service to show that there is no obvious bad stuff there. The relevant failure was in writing RavenDB’s journ",
+      "date": "2026-11-18",
+      "topics": [
+        "bugs",
+        "errors",
+        "databases"
+      ],
+      "description_html": "<p>Every now and then, you run into the sort of bugs that are flat-out impossible to figure out. Recently one of our RavenDB servers started to throw impossible errors. Now, I <em>know</em> what you are going to say, you’ve all seen “impossible” bugs that were very clear in retrospect.</p><p>In this case, this is a piece of code that worked tirelessly for over a decade, so it has both tenure and length of service to show that there is no <em>obvious</em> bad stuff there. The relevant failure was in writing RavenDB’s journa…</p>"
+    }
+  ]
+}

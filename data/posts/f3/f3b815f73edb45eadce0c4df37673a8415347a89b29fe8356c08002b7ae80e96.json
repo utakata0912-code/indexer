@@ -1,0 +1,34 @@
+{
+  "url": "https://redixhumayun.github.io/feed",
+  "posts": [
+    {
+      "link": "https://redixhumayun.github.io/databases/2026/04/14/zero-copy-pages-in-rust.html",
+      "title": "Zero-Copy Pages in Rust: Or How I Learned To Stop Worrying And Love Lifetimes",
+      "description": "You can find the source code for the project here Zero-copy is a way to elide CPU copies between the kernel and user space buffers that is particularly useful in high throughput applications like database engines. It makes a huge difference in performance under high load, particularly when your working set is no longer cache resident. What Is Zero-Copy Here is what a typical database engine looks like. For this post, focus on two copy boundaries: the OS boundary, and the path from the buffer poo",
+      "date": "2026-04-14",
+      "topics": [
+        "rust"
+      ]
+    },
+    {
+      "link": "https://redixhumayun.github.io/concurrency/2025/06/05/the-concurrency-trap-how-an-atomic-counter-stalled-a-pipeline.html",
+      "title": "The Concurrency Trap: How An Atomic Counter Stalled A Pipeline",
+      "description": "Note: I wrote this post for Conviva. You can read the version published on Conviva’s website here On February 2nd, Conviva’s streaming analytics platform suddenly ground to a crawl but only for one customer. P99 latency spiked without clear reason, pushing our DAG engine to its limits. What started as a puzzling slowdown soon became a deep dive into concurrency pitfalls. Conviva’s platform is built to handle 5 trillion daily events , powered by a DAG (directed acyclic graph) based analytics engi",
+      "date": "2025-06-05",
+      "topics": [
+        "concurrency"
+      ]
+    },
+    {
+      "link": "https://redixhumayun.github.io/performance/2025/01/27/cache-conscious-hash-maps.html",
+      "title": "Cache Conscious Hash Maps",
+      "description": "Here’s a link to the code on GitHub I’ve been trying to understand profiling and performance tooling better, and there didn’t seem to be a better way than to try to write a cache aware hash map. The hard part here is getting familiar with the tooling and semantics of tools on different platforms (hint: avoid OSX) Setting Up The Tooling My only recommendation in this section is to avoid using any platform other than Linux for profiling. perf is a godsend, and Apple is a locked down nightmare of a",
+      "date": "2025-01-27",
+      "topics": [
+        "hashing",
+        "profiling",
+        "benchmarks"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://bayton.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://bayton.org/projects/kiosk-app-generator/support/troubleshooting/",
+      "title": "Troubleshooting issues with KIOSK APP GENERATOR",
+      "description": "If you're having issues building, deploying or running a KIOSK APP GENERATOR build, the guidance below may help. If not, raise an issue at github.com/baytonorg/kag/issues or join the BAYTON Discord . Build-time errors # Invalid keystore The uploaded keystore is not a recognisable JKS or PKCS12. Confirm the file extension matches the actual format, and that the file isn't corrupt. keytool -list -keystore <file> will refuse to read a non-keystore. Key alias not found The alias entered on the form",
+      "date": "2026-12-18",
+      "topics": [
+        "debugging"
+      ],
+      "description_html": "<p>If you're having issues building, deploying or running a KIOSK APP GENERATOR build, the guidance below may help. If not, raise an issue at <a href=\"https://github.com/baytonorg/kag/issues\">github.com/baytonorg/kag/issues</a> or join the <a href=\"https://discord.gg/YUY7jAjayr\">BAYTON Discord</a>.</p> <h2>Build-time errors</h2> <a href=\"https://bayton.org/projects/kiosk-app-generator/support/troubleshooting/#buildtime-errors\">#</a> <strong>Invalid keystore</strong> The uploaded keystore is not a recognisable JKS or PKCS12. Confirm the file extension matches the actual format, and that the file isn't corrupt. <code>keytool -list -keystore &lt;file&gt;</code> will refuse to read a non-keystore. <strong>Key alias not found</strong> The alias entered on the form d…"
+    },
+    {
+      "link": "https://bayton.org/projects/kiosk-app-generator/support/supported-configurations/",
+      "title": "KIOSK APP GENERATOR configurations",
+      "description": "Default behaviour heads-up Out of the box, the launcher renders an empty 4x5 grid in auto orientation with no apps and the system Settings surface hidden. If no wallpaper is uploaded and no theme colour is explicitly chosen, KAG renders a default procedural gradient wallpaper. Apps are not bundled into the launcher; they're referenced by package name and must be installed separately on the target devices, typically by your EMM. The following configurations are available for KIOSK APP GENERATOR:",
+      "date": "2026-12-18",
+      "topics": [
+        "mac"
+      ],
+      "description_html": " Default behaviour heads-up <p>Out of the box, the launcher renders an empty 4x5 grid in auto orientation with no apps and the system Settings surface hidden. If no wallpaper is uploaded and no theme colour is explicitly chosen, KAG renders a default procedural gradient wallpaper. Apps are not bundled into the launcher; they're referenced by package name and must be installed separately on the target devices, typically by your EMM.</p> <p>The following configurations are available for KIOSK APP GENERATOR:</p> <h2>…</h2>"
+    },
+    {
+      "link": "https://bayton.org/projects/kiosk-app-generator/support/get-started/",
+      "title": "KIOSK APP GENERATOR quick start",
+      "description": "Head's up KIOSK APP GENERATOR runs entirely in the browser. There is nothing to install locally and no Android development environment to set up. You'll need a list of the apps you want to expose (by package name), and an EMM (or adb ) to push the resulting launcher artefact to a device. Prepare # Before you build, have the following to hand: The list of apps you want to expose, identified by their Android package name (e.g. com.android.chrome , com.example.myapp ). Apps are not bundled into the",
+      "date": "2026-12-18",
+      "topics": [
+        "apps",
+        "web-apps",
+        "android"
+      ],
+      "description_html": " Head's up <p>KIOSK APP GENERATOR runs entirely in the browser. There is nothing to install locally and no Android development environment to set up. You'll need a list of the apps you want to expose (by package name), and an EMM (or <code>adb</code>) to push the resulting launcher artefact to a device.</p> <h2>Prepare</h2> <a href=\"https://bayton.org/projects/kiosk-app-generator/support/get-started/#prepare\">#</a> <p>Before you build, have the following to hand:</p> <ul> <li>The <strong>list of apps</strong> you want to expose, identified by their Android package name (e.g. <code>com.android.chrome</code>, <code>com.example.myapp</code>). Apps are not bundled into the la…</li></ul>"
+    }
+  ]
+}

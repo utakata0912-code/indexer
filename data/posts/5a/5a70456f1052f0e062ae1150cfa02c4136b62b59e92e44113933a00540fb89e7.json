@@ -1,0 +1,34 @@
+{
+  "url": "https://shreyansh26.github.io/feed",
+  "posts": [
+    {
+      "link": "https://shreyansh26.github.io/post/2026-07-06_softmax-cross-entropy-backprop/",
+      "title": "Softmax and Cross-Entropy Backward Pass",
+      "description": "Softmax backward is a Jacobian-vector product. Cross-entropy with logits turns it into the familiar p - y gradient. Softmax plus cross-entropy gets summarized so often as p - y that it is easy to forget where that expression comes from: \\[\\frac{\\partial L}{\\partial z} = p - y\\] The formula is right, but two implementation details are easy to miss. First, softmax is not elementwise. Every output probability depends on every logit in the same row because the classes share one normalization denomin",
+      "date": "2026-07-06",
+      "topics": [
+        "softmax"
+      ],
+      "description_html": " <img src=\"https://shreyansh26.github.io/assets/img/posts_images/softmax_cross_entropy_backward/featured.png\" alt=\"Softmax backward is a Jacobian-vector product. Cross-entropy with logits turns it into the familiar p - y gradient.\"> Softmax backward is a Jacobian-vector product. Cross-entropy with logits turns it into the familiar p - y gradient. <br> <p>Softmax plus cross-entropy gets summarized so often as <code>p - y</code> that it is easy to forget where that expression comes from:</p> \\[\\frac{\\partial L}{\\partial z} = p - y\\] <p>The formula is right, but two implementation details are easy to miss.</p> <p>First, softmax is not elementwise. Every output probability depends on every logit in the same row because the classes share one normalization denomin…</p>"
+    },
+    {
+      "link": "https://shreyansh26.github.io/post/2026-06-21_decompose-k-triton/",
+      "title": "Decompose-K: From torch.compile to Hand-Tuned Triton Kernels for Skinny Large‑K Matmuls",
+      "description": "The source code for this post is available on GitHub: shreyansh26/MLSys-Experiments/decompose-k . The idea of Decompose-K and the custom-op autotuning workflow comes from the PyTorch Conference talk Lightning Talk: Faster Than SOTA Kernels in Torch.compile With Subgraph Fusions and Custom Op Autotuning - Elias Ellison & Paul Zhang, Meta . This post is my own implementation walkthrough and benchmark study built around that idea. The skinny large-K matmul problem A standard matmul is C[M, N] = A[M",
+      "date": "2026-06-21",
+      "topics": [],
+      "description_html": "<p><em>The source code for this post is available on GitHub: <a href=\"https://github.com/shreyansh26/MLSys-Experiments/tree/main/decompose-k\">shreyansh26/MLSys-Experiments/decompose-k</a>.</em></p> <p><em>The idea of Decompose-K and the custom-op autotuning workflow comes from the PyTorch Conference talk <a href=\"https://www.youtube.com/watch?v=rKQbHSs7dBo\">Lightning Talk: Faster Than SOTA Kernels in Torch.compile With Subgraph Fusions and Custom Op Autotuning - Elias Ellison &amp; Paul Zhang, Meta</a>. This post is my own implementation walkthrough and benchmark study built around that idea.</em></p> <h2>The skinny large-K matmul problem</h2> <p>A standard matmul is</p> <pre><code>C[M, N] = A[M,…</code></pre>"
+    },
+    {
+      "link": "https://shreyansh26.github.io/post/2026-06-01_kv-cache-compaction-compression/",
+      "title": "KV Cache Compaction and Compression: From Attention Sinks to Learned Memory",
+      "description": "A useful map for KV cache work: are we selecting existing token states, or synthesizing new compact states? Is the cost paid per query, per corpus, or once as reusable training? Code: cartridges , STILL-Towards-Infinite-Context-Windows , kv-cache-compression Primary sources: Cartridges , STILL / neural KV-cache compaction , StreamingLLM / Attention Sinks , H2O , SnapKV , L2 norm KV compression Long context is not only a modeling problem. It is also a memory residency problem. During autoregressi",
+      "date": "2026-06-01",
+      "topics": [
+        "kv-cache",
+        "memory-management"
+      ],
+      "description_html": " <img src=\"https://shreyansh26.github.io/assets/img/posts_images/kv_cache_compaction/kv-cache-taxonomy.svg\" alt=\"A taxonomy of KV cache compression methods.\"> <p>A useful map for KV cache work: are we selecting existing token states, or synthesizing new compact states? Is the cost paid per query, per corpus, or once as reusable training?</p> <p><strong>Code:</strong> <a href=\"https://github.com/shreyansh26/cartridges\">cartridges</a>, <a href=\"https://github.com/shreyansh26/STILL-Towards-Infinite-Context-Windows\">STILL-Towards-Infinite-Context-Windows</a>, <a href=\"https://github.com/shreyansh26/kv-cache-compression\">kv-cache-compression</a></p> <p><strong>Primary sources:</strong> <a href=\"https://arxiv.org/abs/2506.06266\">Cartridges</a>, <a href=\"https://www.baseten.co/research/towards-infinite-context-windows-neural-kv-cache-compaction/\">STILL / neural KV-cache compaction</a>, <a href=\"https://arxiv.org/abs/2309.17453\">StreamingLLM / Attention Sinks</a>, <a href=\"https://arxiv.org/abs/2306.14048\">H2O</a>, <a href=\"https://arxiv.org/abs/2404.14469\">SnapKV</a>, <a href=\"https://arxiv.org/abs/2406.11430\">L2 norm KV compression</a></p> <p>Long context is not only a modeling problem. It is also a memory residency problem.</p> <p>During autoregressive deco…</p>"
+    }
+  ]
+}

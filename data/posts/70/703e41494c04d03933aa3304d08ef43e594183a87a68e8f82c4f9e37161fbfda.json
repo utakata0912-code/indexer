@@ -1,0 +1,37 @@
+{
+  "url": "https://borutzki.github.io/feed",
+  "posts": [
+    {
+      "link": null,
+      "title": "How to assert exception message in PyTest?",
+      "description": "I kept forgetting how to assert exception messages in PyTest, so I finally checked the docs . Here’s a reference snippet. import pytest def broken () -> None : raise ValueError ( \"something went wrong\" ) def test_broken () -> None : with pytest . raises ( ValueError , match = \"went wrong\" ): broken () That’s it for today. Happy hacking! 🐍",
+      "date": "2026-03-30",
+      "topics": [
+        "python",
+        "error-handling"
+      ]
+    },
+    {
+      "link": null,
+      "title": "How to use overloaded signatures in Python?",
+      "description": "Sometimes a function takes multiple arguments of different types, and the return type depends on specific combinations of inputs. It’s often easy to understand by reading code, but how do you tell the type checker that this is the case? This is where the @overload decorator from the typing module comes handy. But what’s the problem to solve? Let’s take the function below as an example. def generate_config ( context : dict , action : Action ) -> dict | list [ str ]: config = build_from_context (",
+      "date": "2026-02-07",
+      "topics": [
+        "functions",
+        "python",
+        "type-systems"
+      ]
+    },
+    {
+      "link": null,
+      "title": "How to dump Django ORM data to JSON while debugging?",
+      "description": "Sometimes, I need to debug specific high-level tests by inspecting what gets created in the database as a side effect. I could use a debugger and poke around the Django ORM at a breakpoint - but quite often it’s simply faster to dump the entire table to JSON, see what’s there, and then apply fixes accordingly. Normally, to do that, manage.py dumpdata could be used. But since tests are ephemeral and don’t necessarily preserve the database after they finish, a more scripted approach is often more",
+      "date": "2026-01-25",
+      "topics": [
+        "json",
+        "debugging",
+        "django"
+      ]
+    }
+  ]
+}

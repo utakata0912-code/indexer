@@ -1,0 +1,38 @@
+{
+  "url": "https://davidtorcivia.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://davidtorcivia.com/posts/steadq",
+      "title": "SteadQ - the filesystem is a message queue",
+      "description": "I've spent the last few weeks obsessing about an idea that is either very old Unix wisdom, or a symptom of spending too much time around software: files should be true . By \"true\" I mean authoritative . Not a serialization of some state that actually lives in a database, not an export from someone's pet application, or any other kind of convenient human-readable shadow. The files themselves should be the thing. If some program disappears, if I delete a bunch of databases and come back to it in f",
+      "date": "2026-08-19",
+      "topics": [
+        "filesystems",
+        "files"
+      ],
+      "description_html": "<p>I've spent the last few weeks obsessing about an idea that is either very old Unix wisdom, or a symptom of spending too much time around software: <strong>files should be true</strong>.</p> <p>By \"true\" I mean <strong>authoritative</strong>. Not a serialization of some state that actually lives in a database, not an export from someone's pet application, or any other kind of convenient human-readable shadow. The files themselves should be the thing.</p> <p>If some program disappears, if I delete a bunch of databases and come back to it in fiv…</p>"
+    },
+    {
+      "link": "https://davidtorcivia.com/posts/dtcom---yes-another-static-site",
+      "title": "DTCOM - Yes, Another Static Site",
+      "description": "Yes, yet another static site generator, but this one is mine with all the idiosyncrasies attached. I'm a big fan of static sites as they're performant, secure, and simple. The less I have to think about frameworks or plumbing for front end the better. My own sites for years have been some variation of hand edited HTML or hugo generated static constructions, but hand editing is inefficient and running hugo to generate and upload is just somehow not satisfying. Beyond that, having a nice admin bac",
+      "date": "2026-08-10",
+      "topics": [
+        "static-sites",
+        "frontend-backend",
+        "static-site-generators"
+      ],
+      "description_html": "<p>Yes, yet another static site generator, but this one is mine with all the idiosyncrasies attached. I'm a big fan of static sites as they're performant, secure, and simple. The less I have to think about frameworks or plumbing for front end the better. My own sites for years have been some variation of hand edited HTML or hugo generated static constructions, but hand editing is inefficient and running hugo to generate and upload is just somehow not satisfying. Beyond that, having a nice admin bac…</p>"
+    },
+    {
+      "link": "https://davidtorcivia.com/posts/macos-26-shipped-with-time-wait-sockets-that-never-expire",
+      "title": "macOS 26 shipped with TIME_WAIT sockets that never expire",
+      "description": "This bug was identified in macOS 26.0 and was patched somewhere between then and 26.5.2 . This is simply a documentation of my experience with it. If you are still running an early build of macOS 26 and you find your machine randomly hanging for minutes at a time when connecting to localhost, then this documentation is for you (update your OS). In mid July I was working on creating a training corpus using a local inference server on my Mac Studio. I had three worker threads using a 120B model to",
+      "date": "2026-07-27",
+      "topics": [
+        "outages"
+      ],
+      "description_html": "<p><strong>This bug was identified in macOS 26.0 and was patched somewhere between then and 26.5.2</strong>. This is simply a documentation of my experience with it. If you are still running an early build of macOS 26 and you find your machine randomly hanging for minutes at a time when connecting to localhost, then this documentation is for you (update your OS).</p> <p>In mid July I was working on creating a training corpus using a local inference server on my Mac Studio. I had three worker threads using a 120B model to…</p>"
+    }
+  ]
+}

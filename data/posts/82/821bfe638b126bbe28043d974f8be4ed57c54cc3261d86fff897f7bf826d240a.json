@@ -1,0 +1,38 @@
+{
+  "url": "https://rornic.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://rornic.dev/posts/teaching-claude-to-write-like-zweig/",
+      "title": "Teaching Claude to Write Like Zweig",
+      "description": "I recently finished reading Stefan Zweig’s memoir, The World of Yesterday. It’s less a memoir than an elegy for an entire European culture, burned to the ground by two wars and fascism. He finished it in exile in Brazil, 1942, a long way from the Vienna he was mourning, one day before he and his wife took their own lives. That’s a heavy place to find writing advice. A short, reflective passage on his process caught my attention regardless.",
+      "date": "2026-07-01",
+      "topics": [
+        "claude",
+        "writing"
+      ],
+      "description_html": "<p>I recently finished reading Stefan Zweig’s memoir, The World of Yesterday. It’s less a memoir than an elegy for an entire European culture, burned to the ground by two wars and fascism. He finished it in exile in Brazil, 1942, a long way from the Vienna he was mourning, one day before he and his wife took their own lives.</p> <p>That’s a heavy place to find writing advice. A short, reflective passage on his process caught my attention regardless.</p>"
+    },
+    {
+      "link": "https://rornic.dev/posts/serverless-meilisearch-on-google-cloud/",
+      "title": "Serverless Search with Cloud Run and Meilisearch",
+      "description": "For a while now, I’ve been building findatechjob.dev to help developers find their dream jobs without all the spam and distractions of the big jobs boards. At 8am every morning, I’d be filled with dread as I checked my website to see whether the daily jobs load had succeeded. Most of the time it worked. When it didn’t, I had to manually restart the VM. Shocking. What Went Wrong To get fresh jobs data into findatechjob, I ran a Cloud Run Job each morning. It hit various job APIs, transformed the",
+      "date": "2025-09-25",
+      "topics": [
+        "search",
+        "job-queues"
+      ],
+      "description_html": "<p>For a while now, I’ve been building <a href=\"https://findatechjob.dev\">findatechjob.dev</a> to help developers find their dream jobs without all the spam and distractions of the big jobs boards.</p> <p>At 8am every morning, I’d be filled with dread as I checked my website to see whether the daily jobs load had succeeded.</p> <p>Most of the time it worked. When it didn’t, I had to manually restart the VM. Shocking.</p> <h2>What Went Wrong</h2> <p>To get fresh jobs data into findatechjob, I ran a Cloud Run Job each morning. It hit various job APIs, transformed the…</p>"
+    },
+    {
+      "link": "https://rornic.dev/posts/using-tracing-to-profile-a-bevy-project/",
+      "title": "Using Tracing to Profile a Bevy Project",
+      "description": "Bevy is an open-source game engine built with Rust. It uses the Entity Component System (ECS) paradigm to simplify building performant parallel games. When building games dealing with large numbers of entities in parallel, performance problems are common. I have recently encountered these problems with rustcraft , a voxel project that I’m now building with Bevy. Read A Minecraft Experiment with Rust and OpenGL for more details on that. This is a short introduction to tracing and how it can be us",
+      "date": "2024-06-09",
+      "topics": [
+        "rust",
+        "profiling"
+      ],
+      "description_html": "<p><a href=\"https://bevyengine.org/\">Bevy</a> is an open-source game engine built with Rust. It uses the Entity Component System (ECS) paradigm to simplify building performant parallel games.</p> <p>When building games dealing with large numbers of entities in parallel, performance problems are common.</p> <p>I have recently encountered these problems with <a href=\"https://github.com/rornic/rustcraft/\">rustcraft</a>, a voxel project that I’m now building with Bevy. Read <a href=\"https://rornic.dev/posts/a-minecraft-experiment-with-rust-and-opengl/\">A Minecraft Experiment with Rust and OpenGL</a> for more details on that.</p> <p>This is a short introduction to tracing and how it can be use…</p>"
+    }
+  ]
+}

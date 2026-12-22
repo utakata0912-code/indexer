@@ -1,0 +1,37 @@
+{
+  "url": "https://www.htmhell.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://htmhell.dev/adventcalendar/2026/20/",
+      "title": "HTML I refuse to use",
+      "description": "by Ida Franceen Have you heard that HTML is accessible by default ? I used to believe that when I was younger. Surely the smart people writing specifications, deciding what elements should exist and implementing them in the browser made sure that it works for everyone. Guess what? That's not the case. HTML might be problematic for several reasons. There are gaps in the specification. Implementations in browsers are sometimes not good enough. Even if both the specification and the implementation",
+      "date": "2026-12-20",
+      "topics": [
+        "html",
+        "browsers"
+      ],
+      "description_html": "by Ida Franceen<br><p>Have you heard that HTML is accessible by default? I used to believe that when I was younger. Surely the smart people writing specifications, deciding what elements should exist and implementing them in the browser made sure that it works for everyone. Guess what?<br> That's not the case. HTML might be problematic for several reasons.</p> <ol> <li>There are gaps in the specification.</li> <li>Implementations in browsers are sometimes not good enough.</li> <li>Even if both the specification and the implementation ar…</li></ol>"
+    },
+    {
+      "link": "https://htmhell.dev/adventcalendar/2026/19/",
+      "title": "text-scale and what it solves",
+      "description": "by Kilian Valkhof If you're reading this post, you are probably using rem s or em s to size your fonts. You do this because, when a user resizes their default font, your text will automatically scale to accommodate that. But what if I told you that's not exactly how it works? Read on to learn why and how to opt into text-scaling properly. Using rems Just a quick refresher: your browser has a default stylesheet for pages, and the default root font size is set to 100% (or, more specifically, the k",
+      "date": "2026-12-19",
+      "topics": [
+        "scalability",
+        "fonts"
+      ],
+      "description_html": "by Kilian Valkhof<br><p>If you're reading this post, you are probably using <code>rem</code>s or <code>em</code>s to size your fonts. You do this because, when a user resizes their default font, your text will automatically scale to accommodate that. But what if I told you that's not exactly how it works? Read on to learn why and how to opt into text-scaling properly.</p> <h2>Using rems</h2> <p>Just a quick refresher: your browser has a default stylesheet for pages, and the default root font size is set to <code>100%</code> (or, more specifically, the keyw…</p>"
+    },
+    {
+      "link": "https://htmhell.dev/adventcalendar/2026/18/",
+      "title": "Conditionally loading images",
+      "description": "by Sid Vishnoi In a design I worked on, the hero section featured two images arranged in an asymmetric grid ( preview ). On mobile, stacking both images pushed the actual content too far down, so we showed only one. The second image wasn't purely decorative, but it wasn't worth downloading on a phone either. We may be tempted to do something like this: < img src = \" image.png \" class = \" desktop-only \" alt = \" description of image \" width = \" 600 \" height = \" 400 \" /> < style > @media ( max-widt",
+      "date": "2026-12-18",
+      "topics": [
+        "images"
+      ],
+      "description_html": "by Sid Vishnoi<br><p>In a design I worked on, the hero section featured two images arranged in an asymmetric grid (<a href=\"https://htmhell.dev/adventcalendar/2026/18/sample-layout.png\">preview</a>). On mobile, stacking both images pushed the actual content too far down, so we showed only one. The second image wasn't purely decorative, but it wasn't worth downloading on a phone either.</p> <p>We may be tempted to do something like this:</p> <pre><code>&lt;img<br>  src=\"image.png\"<br>  class=\"desktop-only\"<br>  alt=\"description of image\"<br>  width=\"600\"<br>  height=\"400\"<br>/&gt;<br><br>&lt;style&gt;<br>  @media (max-width: 480px) {<br>    img.desktop-only…</code></pre>"
+    }
+  ]
+}

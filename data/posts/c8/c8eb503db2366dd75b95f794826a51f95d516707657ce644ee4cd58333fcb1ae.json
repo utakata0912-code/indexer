@@ -1,0 +1,17 @@
+{
+  "url": "https://juanpabloaj.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://juanpabloaj.com",
+      "title": "Why log.Fatalf skips deferred functions in Go",
+      "description": "Using log.Fatalf in main can prevent deferred functions from running. log.Fatalf logs the message and then calls os.Exit(1). Unlike a normal return, os.Exit terminates the process immediately, so Go does not unwind the stack and pending defer statements are not executed. For example: package main import ( \"fmt\" \"log\" ) func main() { defer fmt.Println(\"cleanup executed\") fmt.Println(\"starting\") log.Fatalf(\"something went wrong\") } Go playground example . Output starting something went wrong The “",
+      "date": "2026-10-04",
+      "topics": [
+        "unix-processes",
+        "error-handling",
+        "golang"
+      ],
+      "description_html": "<p>Using log.Fatalf in main can prevent deferred functions from running.</p> <p>log.Fatalf logs the message and then calls os.Exit(1). Unlike a normal return, os.Exit terminates the process immediately, so Go does not unwind the stack and pending defer statements are not executed.</p> <p>For example:</p> <pre><code>package main\n\nimport (\n    \"fmt\"\n    \"log\"\n)\n\nfunc main() {\n    defer fmt.Println(\"cleanup executed\")\n\n    fmt.Println(\"starting\")\n    log.Fatalf(\"something went wrong\")\n}\n</code></pre> <p>Go playground <a href=\"https://go.dev/play/p/Spw1NxzMPm3\">example</a>.</p> <p>Output</p> <pre><code>starting\nsomething went wrong\n</code></pre> <p>The “c…</p>"
+    }
+  ]
+}

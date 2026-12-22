@@ -1,0 +1,34 @@
+{
+  "url": "https://mihai.dinculescu.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://mihai.dinculescu.dev/posts/tapo-speaks-tpap/",
+      "title": "tapo speaks TPAP: Third-Party Compatibility can stay off",
+      "description": "Your script has been switching a Tapo plug on and off for months. Then the plug quietly updates its firmware, and the next request comes back with 403 Forbidden . Nothing in your code changed. The cause is a switch called \"Third-Party Compatibility\", tucked away in the Tapo app under Me > Third-Party Services. Since firmware 1.4.0, a plug only talks to third-party clients the way it used to while that switch is on. It has tripped people up again and again. At least nine issues tell the same stor",
+      "date": "2026-10-06",
+      "topics": [
+        "firmware"
+      ]
+    },
+    {
+      "link": "https://mihai.dinculescu.dev/til/raise-the-minimum-size-of-an-eks-node-group/",
+      "title": "Raise the minimum size of an EKS node group",
+      "description": "A managed node group's scaling config has three numbers: desiredSize is the number of nodes right now. With the Cluster Autoscaler it moves on its own, up on pending pods and down on idle nodes, and AWS says not to change it by hand . minSize is the floor the autoscaler will not scale below. maxSize is the ceiling it will not scale above. The autoscaler never touches the floor or the ceiling; those are yours. To keep spare capacity around, such as headroom for bursty deployments, raise minSize a",
+      "date": "2026-09-24",
+      "topics": [
+        "scalability",
+        "compute-clusters"
+      ]
+    },
+    {
+      "link": "https://mihai.dinculescu.dev/posts/two-git-ignore-files-nobody-told-me-about/",
+      "title": "Two git ignore files nobody told me about",
+      "description": "One of my many bad habits is carrying untracked files around in the repositories I work on. I did learn, some time ago, that those files must never contain secrets, because sooner or later they get committed by mistake. I learned it the easy way, by watching a colleague learn it the hard way: furiously rewriting history to cover his tracks, then rotating cloud credentials in a panic. These days the untracked files are harmless. Random markdown notes and, more often than not, agent plans. I haven",
+      "date": "2026-09-23",
+      "topics": [
+        "git",
+        "files"
+      ]
+    }
+  ]
+}

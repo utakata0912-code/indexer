@@ -1,0 +1,34 @@
+{
+  "url": "https://feeds.feedburner.com/DayToDayStuff",
+  "posts": [
+    {
+      "link": "http://day-to-day-stuff.blogspot.com/2026/01/system-hardening-migrating-from-docker.html",
+      "title": "System hardening: Migrating from docker compose to podman-compose",
+      "description": "TL;DR: Podman-Compose provides essential security features for homelabbers, albeit with a few inconveniences. Many applications that appeal to homelabbers can be installed with a docker-compose file. Docker-compose files are awesome! They provide a nice uniform way to install wildly different applications. The most used runtime is Docker. Unfortunately, docker runs as root and",
+      "date": "2026-12-05",
+      "topics": [
+        "docker",
+        "containers"
+      ],
+      "description_html": "TL;DR: Podman-Compose provides essential security features for homelabbers, albeit with a few inconveniences. Many applications that appeal to homelabbers can be installed with a docker-compose file. Docker-compose files are awesome! They provide a nice uniform way to install wildly different applications. The most used runtime is Docker. Unfortunately, docker runs as root and "
+    },
+    {
+      "link": "http://day-to-day-stuff.blogspot.com/2026/12/reading-disk-swap-size-after-installing.html",
+      "title": "Reading disk swap size after installing zswap",
+      "description": "Zswap is a Unix kernel module that —under memory pressure— swaps out memory to compressed memory and, —under further memory pressure— swaps out to disk. I wanted to monitor how much disk is used for swap. Unfortunately, the standard tools only report total-swap-size. With zswap enabled this is the amount swapped, either to compressed memory, or to disk. To get disk swap usage only, we",
+      "date": "2026-12-05",
+      "topics": [],
+      "description_html": " Zswap is a Unix kernel module that —under memory pressure— swaps out memory to compressed memory and, —under further memory pressure— swaps out to disk. I wanted to monitor how much disk is used for swap. Unfortunately, the standard tools only report total-swap-size. With zswap enabled this is the amount swapped, either to compressed memory, or to disk. To get disk swap usage only, we "
+    },
+    {
+      "link": "http://day-to-day-stuff.blogspot.com/2026/11/passing-internetnl-tests-with-stalwart.html",
+      "title": "Passing internet.nl tests with Stalwart",
+      "description": "Stalwart, the up and coming new open source email server, fails the connection tests on internet.nl unless you take measures. This is because internet.nl makes many concurrent connections, and Stalwart will immediately block the IP. Here are some tips on making the tests pass. In short: Make Stalwart see external IP addresses Allow IP addresses of internet.nl Disable rate limiting for",
+      "date": "2026-11-18",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "Stalwart, the up and coming new open source email server, fails the connection tests on internet.nl unless you take measures. This is because internet.nl makes many concurrent connections, and Stalwart will immediately block the IP. Here are some tips on making the tests pass. In short: Make Stalwart see external IP addresses Allow IP addresses of internet.nl Disable rate limiting for "
+    }
+  ]
+}

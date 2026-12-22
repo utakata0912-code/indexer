@@ -1,0 +1,33 @@
+{
+  "url": "https://osdk.org/rss.php",
+  "posts": [
+    {
+      "link": "https://www.osdk.org/index.php?page=articles&ref=ART22&title=OSDK_2",
+      "title": "OSDK 2",
+      "description": "The long-awaited \"better OSDK\" is now available, and it comes with so many changes that instead of polluting the change history, I decided to dedicate an article for it. Please fasten your seatbelt because it may be a long journey! OSDK 2.0 First I need to address the version number : Why 2.0 instead of 1.24? There are a few main reasons: There are many, many changes , so it's worth a proper update The Visual Studio Code extension needs these changes, so a proper version bump makes it easier to",
+      "date": "2026-07-27",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "The long-awaited <b>\"better OSDK\"</b> is now available, and it comes with so many changes that instead of polluting the change history, I decided to dedicate an article for it.<br> <br> Please fasten your seatbelt because it may be a long journey!<br> <br> <h2>OSDK 2.0</h2> First I need to address the <b>version number</b>: <br> <br> <b>Why 2.0 instead of 1.24?</b> <br> <br> There are a few main reasons:<br> <ul> <li>There are many, <b>many changes</b>, so it's worth a proper update<br> </li><li>The <b>Visual Studio Code extension</b> needs these changes, so a proper version bump makes it easier to tr…</li></ul>"
+    },
+    {
+      "link": "https://www.osdk.org/files/osdk_2_0.zip",
+      "title": "OSDK Release 2.0",
+      "description": "OSDK Version 2.0 Please check this article for a full dive-in on all the changes. Upgraded Compiler to version 2.0: Arguments can be passed in registers with __fastcall instead of on the software stack long and unsigned long are now 32 bit instead of 16 char arithmetic stays in 8 bits instead of being promoted to 16 Uninitialized statics are now moved into the .bss section #pragma optimize now allow for function level optimization settings -g1 emits the source line and type information needed to",
+      "date": "2026-07-27",
+      "topics": [
+        "compilers"
+      ],
+      "description_html": "<p><img src=\"https://www.osdk.org/pics/osdk_logo_large.png\" alt=\"OSDK\"></p><h2>OSDK Version 2.0</h2><ul><li>Please check <a href=\"https://www.osdk.org/files/index.php?page=articles&amp;ref=ART22&amp;title=OSDK_2\">this article</a> for a full dive-in on all the changes.</li><li>Upgraded <a href=\"https://www.osdk.org/index.php?page=documentation&amp;subpage=compiler\">Compiler</a> to version 2.0: <ul><li>Arguments can be passed in registers with __fastcall instead of on the software stack</li><li>long and unsigned long are now 32 bit instead of 16</li><li>char arithmetic stays in 8 bits instead of being promoted to 16</li><li>Uninitialized statics are now moved into the .bss section</li><li>#pragma optimize now allow for function level optimization settings</li><li>-g1 emits the source line and type information needed to debug…</li></ul></li></ul>"
+    },
+    {
+      "link": "https://www.osdk.org/files/osdk_1_23.zip",
+      "title": "OSDK Release 1.23",
+      "description": "OSDK Version 1.23 Upgraded XA to version 2.3.1: Many bug fixes: defined() in #if, 0x prefix parsing, division by zero, macro expansion in strings, and more 65816 instructions disabled by default (use -w to enable) Added .assert, .bin, cheap local labels (@prefix), unnamed labels (-a flag), and #error directive (from official XA ) Added .asserteq pseudo-opcode, -E flag for symbol export, and str() preprocessor function .align now works in absolute mode with optional fill byte Upgraded Linker to v",
+      "date": "2026-04-20",
+      "topics": [],
+      "description_html": "<p><img src=\"https://www.osdk.org/pics/osdk_logo_large.png\" alt=\"OSDK\"></p><h2>OSDK Version 1.23</h2><ul><li>Upgraded <a href=\"https://www.osdk.org/index.php?page=documentation&amp;subpage=assembler\">XA</a> to version 2.3.1: <ul><li>Many bug fixes: defined() in #if, 0x prefix parsing, division by zero, macro expansion in strings, and more</li><li>65816 instructions disabled by default (use -w to enable)</li><li>Added .assert, .bin, cheap local labels (@prefix), unnamed labels (-a flag), and #error directive (from <a href=\"https://www.floodgap.com/retrotech/xa/\">official XA</a>)</li><li>Added .asserteq pseudo-opcode, -E flag for symbol export, and str() preprocessor function</li><li>.align now works in absolute mode with optional fill byte</li></ul></li><li>Upgraded <a href=\"https://www.osdk.org/index.php?page=documentation&amp;subpage=linker\">Linker</a> to version…</li></ul>"
+    }
+  ]
+}

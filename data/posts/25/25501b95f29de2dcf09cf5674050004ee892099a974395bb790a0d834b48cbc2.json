@@ -1,0 +1,36 @@
+{
+  "url": "https://theroks.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://theroks.com/typescript-7-1-upgrade/",
+      "title": "TypeScript 7.1 Upgrade Guide: What Changed and What to Test",
+      "description": "A project can run tsc on TypeScript 7 and still need TypeScript 6 to lint the same files. TypeScript 7.0 shipped the native compiler before its programmatic API was ready. The 7.1 release gives tools such as linters, framework checkers, and code generators an API they can migrate to. Your upgrade depends on whether the versions you use have made that move. TypeScript 7.0 announcement · TypeScript 7.1 release notes Run 7.1 alongside your current compiler to see what changes in the diagnostics. Th",
+      "date": "2026-12-19",
+      "topics": [
+        "typescript"
+      ],
+      "description_html": "<p>A project can run <code>tsc</code> on TypeScript 7 and still need TypeScript 6 to lint the same files. TypeScript 7.0 shipped the native compiler before its programmatic API was ready. The 7.1 release gives tools such as linters, framework checkers, and code generators an API they can migrate to. Your upgrade depends on whether the versions you use have made that move. <a href=\"https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/\">TypeScript 7.0 announcement</a> · <a href=\"https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/\">TypeScript 7.1 release notes</a></p> <p>Run 7.1 alongside your current compiler to see what changes in the diagnostics. Th…</p>"
+    },
+    {
+      "link": "https://theroks.com/git-index-checksum-libgit2sharp/",
+      "title": "When Git’s Index Checksum Breaks LibGit2Sharp",
+      "description": "LibGit2Sharp.LibGit2SharpException: invalid data in index - calculated checksum does not match expected Git could still read the index. The clue was at the end of the file, where every byte in the checksum field was zero. The repository had feature.manyFiles enabled, so Git was skipping the checksum when it wrote the index. The version of libgit2 reading it still expected a checksum it could verify. Restore the checksum without restaging files Use this fix if checksum skipping was enabled when G",
+      "date": "2026-12-17",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<pre><code>LibGit2Sharp.LibGit2SharpException:\ninvalid data in index - calculated checksum does not match expected</code></pre> <p>Git could still read the index. The clue was at the end of the file, where every byte in the checksum field was zero. The repository had <code>feature.manyFiles</code> enabled, so Git was skipping the checksum when it wrote the index. The version of libgit2 reading it still expected a checksum it could verify.</p> <h2>Restore the checksum without restaging files</h2> <p>Use this fix if checksum skipping was enabled when G…</p>"
+    },
+    {
+      "link": "https://theroks.com/auto-switch-node-version-nvmrc/",
+      "title": ".nvmrc: How to Set and Auto-Switch Node.js Versions",
+      "description": "A .nvmrc file tells nvm which Node.js version to use for a project. Create a file named .nvmrc in the project root and put the version on one line: 22.22.2 With nvm loaded on macOS, Linux, or Windows Subsystem for Linux (WSL), run these commands from the project directory: nvm use node --version nvm use reads .nvmrc and activates that version in the current shell. If the version is missing, run nvm install from the same directory and retry. For this example, node --version prints v22.22.2 . Comm",
+      "date": "2026-04-05",
+      "topics": [
+        "npm",
+        "version-control"
+      ],
+      "description_html": "<p>A <code>.nvmrc</code> file tells nvm which Node.js version to use for a project. Create a file named <code>.nvmrc</code> in the project root and put the version on one line:</p> <pre><code>22.22.2</code></pre> <p>With <a href=\"https://github.com/nvm-sh/nvm\">nvm</a> loaded on macOS, Linux, or Windows Subsystem for Linux (WSL), run these commands from the project directory:</p> <pre><code>nvm use\nnode --version</code></pre> <p><code>nvm use</code> reads <code>.nvmrc</code> and activates that version in the current shell. If the version is missing, run <code>nvm install</code> from the same directory and retry. For this example, <code>node --version</code> prints <code>v22.22.2</code>. Commi…</p>"
+    }
+  ]
+}

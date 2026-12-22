@@ -1,0 +1,34 @@
+{
+  "url": "https://dteather.com/blogs/rss.xml",
+  "posts": [
+    {
+      "link": "https://dteather.com/blogs/false-sharing/",
+      "title": "False Sharing, Visualized",
+      "description": "Cache lines Padding Recently I've been going through the Systems Performance book and it described an interesting situation that I wanted to visualize. A simple program writes to a field in memory, say a counter, from two threads. It gets slower the more threads you add, even though they don't contend for the same spot in memory. type counters struct { a atomic . Uint64 b atomic . Uint64 } var c counters go func () { for range n { c.a. Add ( 1 ) } }() go func () { for range n { c.b. Add ( 1 ) }",
+      "date": "2026-10-17",
+      "topics": [
+        "caching",
+        "concurrency"
+      ]
+    },
+    {
+      "link": "https://dteather.com/blogs/the-outbox-pattern/",
+      "title": "The Transactional Outbox Pattern, Visualized",
+      "description": "Dual write problems The fix: write to one system atomically Visualized outbox worker What the simulation illustrates The poller is your new bottleneck Lag becomes a more important metric than error rate Failure recovery is easy Ordering Downsides Eventual consistency breaks typical CRUD Downstream Validation When to use it Conclusion You have an order service. When a new order comes in, it does two things: writes a row to the orders table, then publishes an order.created event to Kafka for downs",
+      "date": "2026-05-23",
+      "topics": [
+        "transactions",
+        "kafka"
+      ]
+    },
+    {
+      "link": "https://dteather.com/blogs/js-dropped-my-nn/",
+      "title": "Solving \"I Dropped a Neural Net\"",
+      "description": "What Is a Neural Network? The Puzzle What We're Working With Solving the Pairing Problem Solving the Ordering Problem How the Score Evolved How Much Did Ordering Actually Matter? \"I Dropped a Neural Net\" is a puzzle where you get 97 weight tensors, every layer from a trained neural network shuffled into a pile, plus 10,000 rows of what the original model predicted. The goal is to recover the correct layer order. I don't have much of an ML background (some coursework in undergrad and not much sin",
+      "date": "2026-04-24",
+      "topics": [
+        "machine-learning"
+      ]
+    }
+  ]
+}

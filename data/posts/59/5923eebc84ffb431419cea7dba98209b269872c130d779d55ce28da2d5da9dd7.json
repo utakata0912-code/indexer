@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.jarv.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.jarv.dev//reverse-engineering-a-legacy-nooie-camera",
+      "title": "Reverse-Engineering a Legacy Nooie Camera",
+      "description": "I bought a Nooie Cam 360 ( IPC100B ) five years ago when my son was a baby. For five years, it has been stuck behind the vendor’s Android app: useful for checking in from a phone, useless for everything else. Now that reverse engineering a proprietary protocol is fairly trivial, I finally decided to pull it into Home Assistant (and from there into Google Home and onto the TV). You spin up nooie-proxy , hit connect, and get code=1104 on create_session . Or, if it gets past session creation, it si",
+      "date": "2026-11-21",
+      "topics": [
+        "cameras"
+      ],
+      "description_html": "<p>I bought a Nooie Cam 360 (<code>IPC100B</code>) five years ago when my son was a baby. For five years, it has been stuck behind the vendor’s Android app: useful for checking in from a phone, useless for everything else.</p> <p>Now that reverse engineering a proprietary protocol is fairly trivial, I finally decided to pull it into Home Assistant (and from there into Google Home and onto the TV).</p> <p>You spin up <code>nooie-proxy</code>, hit connect, and get <code>code=1104</code> on <code>create_session</code>. Or, if it gets past session creation, it sits t…</p>"
+    },
+    {
+      "link": "https://blog.jarv.dev//every-joplin-mcp-server-had-the-same-problem-so-i-wrote-one-in-rust",
+      "title": "Every Joplin MCP Server Had the Same Problem, So I Wrote One in Rust",
+      "description": "You open three terminal panes to run three concurrent agent sessions. Each session boots its configured MCP servers over stdio . Two seconds later, two of them are wedged waiting on the uv cache lock while the third spends a second and a half warming up a Python interpreter just to read a note from localhost. If you run a single agent at a time, uvx is lovely. The moment you run parallel sessions across Claude Code, Codex, and Antigravity ( agy ), every new session spawns its own uvx wrapper, co",
+      "date": "2026-11-16",
+      "topics": [
+        "ai-agents",
+        "mcp"
+      ],
+      "description_html": "<p>You open three terminal panes to run three concurrent agent sessions. Each session boots its configured MCP servers over <code>stdio</code>. Two seconds later, two of them are wedged waiting on the <code>uv</code> cache lock while the third spends a second and a half warming up a Python interpreter just to read a note from localhost.</p> <p>If you run a single agent at a time, <code>uvx</code> is lovely. The moment you run parallel sessions across Claude Code, Codex, and Antigravity (<code>agy</code>), every new session spawns its own <code>uvx</code> wrapper, conte…</p>"
+    },
+    {
+      "link": "https://blog.jarv.dev//the-edge-and-node-trap",
+      "title": "The Edge-and-Node Trap: Why Makefiles Were Never Meant for Tasks",
+      "description": "There is a particular flavour of quiet resignation that settles over an engineering team when someone types this into CI: make -j $( nproc ) all || make -j $( nproc ) all || make -j $( nproc ) all We laugh because it’s absurd. We keep typing it because it passes the build. And we keep using Make because of sheer institutional inertia. Thibaud recently published a crisp, surgical post titled The case against Makefiles . His thesis is deceptively simple: Make was built in 1976 for C code; modern b",
+      "date": "2026-11-01",
+      "topics": [
+        "build-systems"
+      ],
+      "description_html": "<p>There is a particular flavour of quiet resignation that settles over an engineering team when someone types this into CI:</p> <pre><code>make -j$(nproc) all || make -j$(nproc) all || make -j$(nproc) all\n</code></pre> <p>We laugh because it’s absurd. We keep typing it because it passes the build. And we keep using Make because of sheer institutional inertia.</p> <p>Thibaud recently published a crisp, surgical post titled <a href=\"https://thibaud.space/2026/10/the-case-against-makefiles.html\"><em>The case against Makefiles</em></a>. His thesis is deceptively simple: Make was built in 1976 for C code; modern build syste…</p>"
+    }
+  ]
+}

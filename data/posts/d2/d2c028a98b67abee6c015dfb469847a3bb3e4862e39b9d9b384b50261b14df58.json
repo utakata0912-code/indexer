@@ -1,0 +1,34 @@
+{
+  "url": "https://www.pythonguis.com/feeds/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.pythonguis.com/faq/clearing-the-canvas-in-qpainter/",
+      "title": "Clearing the canvas in QPainter — Fix the common black background issue when painting on a QPixmap in PyQt6",
+      "description": "My canvas is not clearing every time I run my painting app, and on Windows the background appears black instead of white. How do I properly clear or fill the canvas when using QPainter and QPixmap in PyQt6? If you've been following along with QPainter tutorials and find that your canvas has a black background — or that previous drawings aren't being cleared properly — you're running into one of the most common gotchas when working with QPixmap in PyQt6, especially on Windows. The good news is th",
+      "date": "2026-12-02",
+      "topics": [
+        "painting"
+      ],
+      "description_html": " <blockquote> <p>My canvas is not clearing every time I run my painting app, and on Windows the background appears black instead of white. How do I properly clear or fill the canvas when using QPainter and QPixmap in PyQt6?</p> </blockquote> <p>If you've been following along with <a href=\"https://www.pythonguis.com/tutorials/pyqt6-bitmap-graphics/\">QPainter tutorials</a> and find that your canvas has a black background — or that previous drawings aren't being cleared properly — you're running into one of the most common gotchas when working with <code>QPixmap</code> in PyQt6, especially on Windows.</p> <p>The good news is th…</p>"
+    },
+    {
+      "link": "https://www.pythonguis.com/faq/decimal-seperator-qtgui-qdoublevalidator/",
+      "title": "How to Change the Decimal Separator in QDoubleValidator — Use QLocale to control the decimal point format in PyQt6 QLineEdit validation",
+      "description": "I'm using QDoubleValidator with a QLineEdit in PyQt6, but the validator allows a comma as the decimal separator instead of a point (dot). How can I force the decimal separator to be a point? When you use QDoubleValidator in PyQt6, the character it treats as the decimal separator — a comma ( , ) or a point ( . ) — is determined by the locale the validator uses. A locale defines how numbers, dates, and currencies are formatted for a particular language and region. In many European countries, for e",
+      "date": "2026-11-18",
+      "topics": [],
+      "description_html": " <blockquote> <p>I'm using <code>QDoubleValidator</code> with a <code>QLineEdit</code> in PyQt6, but the validator allows a comma as the decimal separator instead of a point (dot). How can I force the decimal separator to be a point?</p> </blockquote> <p>When you use <code>QDoubleValidator</code> in PyQt6, the character it treats as the decimal separator — a comma (<code>,</code>) or a point (<code>.</code>) — is determined by the <strong>locale</strong> the validator uses. A locale defines how numbers, dates, and currencies are formatted for a particular language and region. In many European countries, for examp…</p>"
+    },
+    {
+      "link": "https://www.pythonguis.com/faq/dialogs-question-accept-cancel/",
+      "title": "Keeping Your Main Window Open After Closing a Dialog in PyQt6 — Why your app closes when you dismiss a dialog, and how to fix it",
+      "description": "I'm working with dialogs in PyQt6, and when I press either Accept or Cancel, the entire application closes. How can I prevent this? When you create and display a dialog (for example, using QDialog.exec() ), the dialog runs its own local event loop. Once you click OK or Cancel , the dialog closes and exec() returns a result. At that point, your code continues executing whatever comes after the dialog call. If there's no main window being shown and no main event loop running, the application simpl",
+      "date": "2026-11-11",
+      "topics": [
+        "modal-dialogs",
+        "unix-processes"
+      ],
+      "description_html": " <blockquote> <p>I'm working with dialogs in PyQt6, and when I press either Accept or Cancel, the entire application closes. How can I prevent this?</p> </blockquote> <p>When you create and display a dialog (for example, using <code>QDialog.exec()</code>), the dialog runs its own local event loop. Once you click <strong>OK</strong> or <strong>Cancel</strong>, the dialog closes and <code>exec()</code> returns a result. At that point, your code continues executing whatever comes after the dialog call.</p> <p>If there's no main window being shown and no main event loop running, the application simply…</p>"
+    }
+  ]
+}

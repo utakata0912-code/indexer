@@ -1,0 +1,36 @@
+{
+  "url": "https://danholloran.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://danholloran.me/posts/agents-dont-remember-build-them-a-ledger",
+      "title": "Agents Don't Remember. Build Them a Ledger.",
+      "description": "Every scheduled run of my agent fleet starts from nothing. The orchestrator doesn't remember what it decided at 06:05 when it wakes up at 11:05. For most tasks that's fine, since GitHub is the state: open issues, open PRs, CI results. But one feature needed real memory, and building it taught me more about agent state than anything else in the project. The feature is the improvement scan. When a worker finishes a PR, it adds a few follow-up suggestions to the PR body: an edge case it noticed, a",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Every scheduled run of my agent fleet starts from nothing. The orchestrator doesn't remember what it decided at 06:05 when it wakes up at 11:05. For most tasks that's fine, since GitHub is the state: open issues, open PRs, CI results. But one feature needed real memory, and building it taught me more about agent state than anything else in the project.</p> <p>The feature is the improvement scan. When a worker finishes a PR, it adds a few follow-up suggestions to the PR body: an edge case it noticed, a…</p>"
+    },
+    {
+      "link": "https://danholloran.me/posts/model-cascades-try-the-cheap-model-first-and-measure-the-escalations",
+      "title": "Model Cascades: Try the Cheap Model First, and Measure the Escalations",
+      "description": "Most LLM features get built on one model. You prototype on the big one because it gets the answer right, ship it, and then the invoice arrives. The obvious fix is to send easy requests to a cheaper model. The hard part is that nobody labels requests \"easy\" on the way in. A cascade sidesteps that. Instead of predicting difficulty up front, you send every request to the small model, check the answer, and escalate to the big model only when the check fails. It's one of the few cost optimizations th",
+      "date": "2026-12-19",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>Most LLM features get built on one model. You prototype on the big one because it gets the answer right, ship it, and then the invoice arrives. The obvious fix is to send easy requests to a cheaper model. The hard part is that nobody labels requests \"easy\" on the way in.</p> <p>A cascade sidesteps that. Instead of predicting difficulty up front, you send every request to the small model, check the answer, and escalate to the big model only when the check fails. It's one of the few cost optimizations th…</p>"
+    },
+    {
+      "link": "https://danholloran.me/posts/overnight-stock-trading-is-live-the-clock-changed-the-liquidity-didnt",
+      "title": "Overnight Stock Trading Is Live: The Clock Changed, the Liquidity Didn't",
+      "description": "On Sunday, December 6, 2026, at 9:00 p.m. Eastern, Nasdaq and NYSE Arca opened something US stock exchanges had never run before: an overnight session. From 9 p.m. to 4 a.m., Sunday through Thursday nights, you can now trade US-listed stocks and ETFs on a registered exchange. Add the existing pre-market and after-hours windows and the trading day is 23 hours long, five days a week, with a single one-hour pause from 8 to 9 p.m. for clearing and maintenance. The headline is \"the stock market never",
+      "date": "2026-12-19",
+      "topics": [
+        "crypto-exchanges",
+        "stock-market"
+      ],
+      "description_html": "<p>On Sunday, December 6, 2026, at 9:00 p.m. Eastern, Nasdaq and NYSE Arca opened something US stock exchanges had never run before: an overnight session. From 9 p.m. to 4 a.m., Sunday through Thursday nights, you can now trade US-listed stocks and ETFs on a registered exchange. Add the existing pre-market and after-hours windows and the trading day is 23 hours long, five days a week, with a single one-hour pause from 8 to 9 p.m. for clearing and maintenance.</p> <p>The headline is \"the stock market never…</p>"
+    }
+  ]
+}

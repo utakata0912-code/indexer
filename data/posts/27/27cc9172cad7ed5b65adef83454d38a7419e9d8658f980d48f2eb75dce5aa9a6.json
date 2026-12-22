@@ -1,0 +1,40 @@
+{
+  "url": "https://varol.org/posts/index.xml",
+  "posts": [
+    {
+      "link": "https://varol.org/posts/fine-tuning-a-35b-coding-model-with-lora-on-16gb-gpu/",
+      "title": "Fine-Tuning a 35B Coding Model on 16 GB VRAM: Why v1 Regressed and What Actually Worked",
+      "description": "We had been talking about GDPR and keeping sensitive customer data off cloud LLMs. Later, thinking about it on my own, a simple question hit me: why don’t we run our own local LLM? Usually that constraint feels like a dead end. Either you ban AI agents from real production work, or you rent dedicated GPU clusters. Nobody wants to pay for or operate those clusters. I already had a single 16 GB RTX 5080 and 32 GB of RAM under my desk. I paired it with Qwen4-35B-A3B ( UD-Q4_K_XL ). It is a 35B Mixt",
+      "date": "2026-12-16",
+      "topics": [
+        "llms",
+        "computer-memory",
+        "ram"
+      ],
+      "description_html": "<p>We had been talking about GDPR and keeping sensitive customer data off cloud LLMs. Later, thinking about it on my own, a simple question hit me: <em>why don’t we run our own local LLM?</em></p> <p>Usually that constraint feels like a dead end. Either you ban AI agents from real production work, or you rent dedicated GPU clusters. Nobody wants to pay for or operate those clusters.</p> <p>I already had a single <strong>16 GB RTX 5080</strong> and 32 GB of RAM under my desk. I paired it with <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\"><strong>Qwen4-35B-A3B</strong></a> (<code>UD-Q4_K_XL</code>). It is a 35B Mixtur…</p>"
+    },
+    {
+      "link": "https://varol.org/posts/green-ci-wrong-architecture/",
+      "title": "Green CI, Wrong Architecture: How Coding Agents Convince Us to Overbuild",
+      "description": "Everyone talks about the loud ways coding agents fail: hallucinated APIs, subtle bugs, broken tests. Those still happen, of course, but they are the easy kind of failure. Broken code shouts at you. A test fails, CI turns red, or a reviewer spots the bug in two minutes. What worries me much more lately is the quiet failure mode. You start with what was supposed to be a small customer-facing feature. Every check is green. Hundreds of unit tests pass. There is a clean markdown design doc explaining",
+      "date": "2026-12-15",
+      "topics": [
+        "testing",
+        "ai-coding",
+        "reliability"
+      ],
+      "description_html": "<p>Everyone talks about the loud ways coding agents fail: hallucinated APIs, subtle bugs, broken tests. Those still happen, of course, but they are the easy kind of failure. Broken code shouts at you. A test fails, CI turns red, or a reviewer spots the bug in two minutes.</p> <p>What worries me much more lately is the quiet failure mode.</p> <p>You start with what was supposed to be a small customer-facing feature. Every check is green. Hundreds of unit tests pass. There is a clean markdown design doc explaining…</p>"
+    },
+    {
+      "link": "https://varol.org/posts/agentic-ai-workflows-for-software-engineers/",
+      "title": "How I Use Coding Agents in Real Engineering Work",
+      "description": "I was not excited by AI coding tools when they were mostly autocomplete with a bigger text box. They were fine, but they did not change much for the kind of work I usually do: debugging existing systems, moving data paths, checking production-like behavior, writing runbooks, and making changes that other people need to review. The shift happened when I stopped treating agents as “please write code” tools and started treating them as controlled engineering workflows: context first, small change,",
+      "date": "2026-05-26",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>I was not excited by AI coding tools when they were mostly autocomplete with a bigger text box. They were fine, but they did not change much for the kind of work I usually do: debugging existing systems, moving data paths, checking production-like behavior, writing runbooks, and making changes that other people need to review.</p> <p>The shift happened when I stopped treating agents as “please write code” tools and started treating them as controlled engineering workflows: context first, small change,…</p>"
+    }
+  ]
+}

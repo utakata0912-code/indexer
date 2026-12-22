@@ -1,0 +1,38 @@
+{
+  "url": "https://r-tty.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://r-tty.blogspot.com/2026/09/qbao-bao-as-resource-partitioner-on.html",
+      "title": "QBao: bao as a Resource Partitioner on RVA23",
+      "description": "There is an excellent RISC-V board on my desk: a SpacemiT PicoITX/K3. And an excellent emulator installed on my workstation: QEMU with RVA23 support. So I thought: since this is the most advanced virtualization technology available, which hypervisor matching my idea of a \"Resource Partitioner\" already exists? Bao, of course. There was a very interesting recording about it recently, from this year's RISC-V summit in Bologna. Bao is a static partitioning hypervisor. No scheduler, no dynamic memory",
+      "date": "2026-09-01",
+      "topics": [
+        "virtualization",
+        "risc-v",
+        "disk-partitions"
+      ],
+      "description_html": "<h1></h1> <p>There is an excellent RISC-V board on my desk: a SpacemiT PicoITX/K3. And an excellent emulator installed on my workstation: QEMU with RVA23 support. So I thought: since this is the most advanced virtualization technology available, which hypervisor matching my idea of a \"Resource Partitioner\" already exists?</p> <p>Bao, of course. There was a very interesting recording about it recently, from this year's RISC-V summit in Bologna.</p> <p>Bao is a static partitioning hypervisor. No scheduler, no dynamic memory…</p>"
+    },
+    {
+      "link": "https://r-tty.blogspot.com/2026/07/gk208-videobios-part-88-datasheet.html",
+      "title": "gk208-videobios, part 8/8 — The Datasheet: Handing a Live Controller to an Operating System",
+      "description": "Last in a series on building a firmware-free VideoBIOS for RISC-V. In Part 7 the card drew text I controlled — a grid of cells turned into pixels by a compute kernel on the GPU's own engines, with no firmware anywhere. That made it a video controller. This post is about the part that makes a controller worth building: letting something else drive it. The story so far. A cold GK208, brought up from nothing by RISC-V code, now shows text I choose, generated on the card's own engines. But it was st",
+      "date": "2026-07-08",
+      "topics": [
+        "hardware"
+      ],
+      "description_html": "<p><i>Last in a series on building a firmware-free VideoBIOS for RISC-V. In <a href=\"https://r-tty.blogspot.com/2026/07/gk208-videobios-part-78-first-pixel.html\">Part 7</a> the card drew text I controlled — a grid of cells turned into pixels by a compute kernel on the GPU's own engines, with no firmware anywhere. That made it a video controller. This post is about the part that makes a controller worth building: letting something else drive it.</i></p> <blockquote> <p><b>The story so far.</b> A cold GK208, brought up from nothing by RISC-V code, now shows text I choose, generated on the card's own engines. But it was st…</p></blockquote>"
+    },
+    {
+      "link": "https://r-tty.blogspot.com/2026/07/gk208-videobios-part-78-first-pixel.html",
+      "title": "gk208-videobios, part 7/8 — First Pixel: Content I Control, and the Character Generator",
+      "description": "Seventh in a series on building a firmware-free VideoBIOS for RISC-V. In Part 6 a cold GK208, driven only by my own modeset, put out a live 720×400 analog signal the monitor recognized — but the picture it scanned held nothing I had put there. This post is about crossing that last gap: making the card show pixels I chose, and then making text with no text mode to lean on. The story so far. With the x86 firmware gone, my own EVO modeset locked the pixel clock and the monitor read the exact mode b",
+      "date": "2026-07-07",
+      "topics": [
+        "displays",
+        "pixels"
+      ],
+      "description_html": "<p><em>Seventh in a series on building a firmware-free VideoBIOS for RISC-V. In <a href=\"https://r-tty.blogspot.com/2026/07/gk208-videobios-part-68-first-light.html\">Part 6</a> a cold GK208, driven only by my own modeset, put out a live 720×400 analog signal the monitor recognized — but the picture it scanned held nothing I had put there. This post is about crossing that last gap: making the card show pixels I chose, and then making text with no text mode to lean on.</em></p> <blockquote> <p><strong>The story so far.</strong> With the x86 firmware gone, my own EVO modeset locked the pixel clock and the monitor read the exact mode b…</p></blockquote>"
+    }
+  ]
+}

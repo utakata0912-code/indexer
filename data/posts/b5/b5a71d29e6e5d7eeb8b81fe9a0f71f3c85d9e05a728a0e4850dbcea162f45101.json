@@ -1,0 +1,38 @@
+{
+  "url": "https://samhuri.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://samhuri.net/posts/2026/07/migrating-to-swift-6-by-keeping-code-on-swift-5-forever",
+      "title": "Migrating to Swift 6 by keeping code on Swift 5 forever",
+      "description": "22nd July, 2026 This week I’m at the inaugural Swift Rockies conference in Calgary and it’s been great so far. At Matt Massicotte’s lab yesterday there was a whole lot of discussion about Swift concurrency which was enlightening and fun (seriously). Those discussions made me realize that I should share a trick that I haven’t seen mentioned anywhere yet. Recently while migrating to Swift 6, I came across some code that was seemingly never gonna compile, no matter how many non-isolated unsafe decl",
+      "date": "2026-07-23",
+      "topics": [
+        "swift"
+      ],
+      "description_html": " <p>22nd July, 2026</p><p>This week I’m at <a href=\"https://swiftrockies.com\">the inaugural Swift Rockies conference</a> in Calgary and it’s been great so far. At <a href=\"https://samhuri.net/posts/2026/06/swift-concurrency-lab-next-month/\">Matt Massicotte’s lab</a> yesterday there was a whole lot of discussion about Swift concurrency which was enlightening and fun (seriously).</p> <p>Those discussions made me realize that I should share a trick that I haven’t seen mentioned anywhere yet.</p> <p>Recently while migrating to Swift 6, I came across some code that was seemingly never gonna compile, no matter how many non-isolated unsafe decla…</p>"
+    },
+    {
+      "link": "https://samhuri.net/posts/2026/06/swift-concurrency-lab-next-month",
+      "title": "→ Swift Concurrency Lab at Swift Rockies",
+      "description": "22nd June, 2026 Join Matt Massicotte for an open Swift Concurrency Lab at Swift Rockies 2026. Bring your questions and code. July 21st, 2026. Can’t wait to see what I learn here next month! And I really need to prep a few questions by trying to convert some of my trickier Swift 5 code to find out what’s lurking. ∞",
+      "date": "2026-06-22",
+      "topics": [
+        "swift",
+        "events"
+      ],
+      "description_html": " <p>22nd June, 2026</p><blockquote> <p>Join Matt Massicotte for an open Swift Concurrency Lab at Swift Rockies 2026. Bring your questions and code. July 21st, 2026.</p> </blockquote> <p>Can’t wait to see what I learn here next month! And I really need to prep a few questions by trying to convert some of my trickier Swift 5 code to find out what’s lurking.</p> <p><a href=\"https://samhuri.net/posts/2026/06/swift-concurrency-lab-next-month\">∞</a></p> "
+    },
+    {
+      "link": "https://samhuri.net/posts/2025/06/type-safe-notifications-and-async-stream-monitoring-with-swift-6",
+      "title": "Type-safe notifications and async stream monitoring with Swift 6",
+      "description": "6th June, 2025 Swift 6 concurrency checking made handling notifications without warnings kinda tedious. The old Combine approach doesn’t work with @Sendable closures and manually managing tasks gets repetitive. I made a couple of tiny Swift packages to help out with the situation: AsyncMonitor which wraps task management, and NotificationSmuggler which adds a type-safe interface on top of Notification and NotificationCenter . The manual approach Here’s what I was writing over and over: // Causes",
+      "date": "2025-06-06",
+      "topics": [
+        "swift",
+        "notifications",
+        "async-programming"
+      ],
+      "description_html": " <p>6th June, 2025</p><p>Swift 6 concurrency checking made handling notifications without warnings kinda tedious. The old Combine approach doesn’t work with <code>@Sendable</code> closures and manually managing tasks gets repetitive. I made a couple of tiny Swift packages to help out with the situation: <a href=\"https://github.com/samsonjs/AsyncMonitor\">AsyncMonitor</a> which wraps task management, and <a href=\"https://github.com/samsonjs/NotificationSmuggler\">NotificationSmuggler</a> which adds a type-safe interface on top of <code>Notification</code> and <code>NotificationCenter</code>.</p> <h2>The manual approach</h2> <p>Here’s what I was writing over and over:</p> <pre><code>// Causes S…</code></pre>"
+    }
+  ]
+}

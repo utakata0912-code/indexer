@@ -1,0 +1,36 @@
+{
+  "url": "https://articles.inqk.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://articles.inqk.net/2025/11/20/introducing-jeep.html",
+      "title": "Introducing Jeep",
+      "description": "I’m excited to introduce Jeep , a bundle manager for the Janet programming language. A bundle is the term used in Janet to describe a distributable collection of files. It’s akin to a package in Node, a gem in Ruby or a crate in Rust. In v1.35.0, Janet gained the ability to install bundles without any additional tooling. Prior to that, bundles were installed with JPM , the Janet Project Manager. Jeep is built around various subcommands . There are global subcommands that can be used anywhere (e.",
+      "date": "2026-08-23",
+      "topics": [
+        "vehicles"
+      ],
+      "description_html": "<p>I’m excited to introduce <a href=\"https://github.com/pyrmont/jeep\">Jeep</a>, a bundle manager for the Janet programming language.</p> <p>A <em>bundle</em> is the term used in Janet to describe a distributable collection of files. It’s akin to a package in Node, a gem in Ruby or a crate in Rust. In v1.35.0, Janet gained the ability to install bundles without any additional tooling. Prior to that, bundles were installed with <a href=\"https://github.com/janet-lang/jpm\">JPM</a>, the Janet Project Manager.</p> <p>Jeep is built around various <em>subcommands</em>. There are global subcommands that can be used anywhere (e.g. <code>…</code></p>"
+    },
+    {
+      "link": "https://articles.inqk.net/2025/09/15/janet-bundles.html",
+      "title": "Bundles in Janet",
+      "description": "This post originally used the terms legacy bundles and modern bundles. I now prefer JPM bundles and Janet bundles. Naming is hard. I’m currently working on Jeep , a bundle manager for the Janet programming language. As you might expect, I’ve had to learn quite a bit about how bundles work in Janet. One of the things that I’ve struggled with is what to call various aspects. In this post, I want to describe some of the concepts and suggest some terminology for the Janet community to consider using",
+      "date": "2026-08-06",
+      "topics": [
+        "terminology"
+      ],
+      "description_html": "<p><strong><em>This post originally used the terms legacy bundles and modern bundles. I now prefer JPM bundles and Janet bundles. Naming is hard.</em></strong></p> <p>I’m currently working on <a href=\"https://github.com/pyrmont/jeep\">Jeep</a>, a bundle manager for the Janet programming language. As you might expect, I’ve had to learn quite a bit about how bundles work in Janet. One of the things that I’ve struggled with is what to call various aspects. In this post, I want to describe some of the concepts and suggest some terminology for the Janet community to consider using.</p>…"
+    },
+    {
+      "link": "https://articles.inqk.net/2025/09/18/revised-janet-dir-structure.html",
+      "title": "Recommended Directory Structure for Janet Bundles",
+      "description": "In January 2025, I recommended a directory structure for what I would now call JPM bundles 1 . This post is a revised version for Janet bundles. I like making bundles for the Janet programming language. I also like things to be neat and consistent. This has led to me spending too much time thinking about a directory structure I can use for Janet bundles. For a bundle called <bundle> 2 , here’s what I’ve come up with: <bundle> ├─ bin/ ├─ bundle/ │ └─ init.janet ├─ deps/ ├─ lib/ ├─ res/ ├─ src/ ├─",
+      "date": "2026-08-06",
+      "topics": [
+        "folders",
+        "packaging"
+      ],
+      "description_html": "<p><strong><em>In January 2025, <a href=\"https://articles.inqk.net/2025/01/09/janet-dir-structure.html\">I recommended a directory structure</a> for what I would now call JPM bundles﻿<a href=\"https://articles.inqk.net/2025/09/18/revised-janet-dir-structure.html#fn-terms\">1</a>. This post is a revised version for Janet bundles.</em></strong></p> <p>I like making bundles for the Janet programming language. I also like things to be neat and consistent. This has led to me spending too much time thinking about a directory structure I can use for Janet bundles.</p> <p>For a bundle called <code>&lt;bundle&gt;</code>﻿<a href=\"https://articles.inqk.net/2025/09/18/revised-janet-dir-structure.html#fn-name\">2</a>, here’s what I’ve come up with:</p> <pre><code>&lt;bundle&gt;\n├─ bin/\n├─ bundle/\n│  └─ init.janet\n├─ deps/\n├─ lib/\n├─ res/\n├─ src/\n├─ t…</code></pre>"
+    }
+  ]
+}

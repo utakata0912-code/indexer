@@ -1,0 +1,37 @@
+{
+  "url": "https://pragmaticpineapple.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://pragmaticpineapple.com/how-to-block-bots-from-visiting-your-website/",
+      "title": "How to Block Bots from Visiting Your Website",
+      "description": "Photo by Zoshua Colah on Unsplash Google Analytics is quiet until Saturday 14 March 2026. After that the site picks up a few thousand users a day and stays there. The form checks in Stop Bots From Spamming Your ConvertKit Form came a month later. On 13 April 2026 I shipped them in pull request 150 . A junk signup had to get past a honeypot, a timer, and Turnstile before ConvertKit heard about it. The requests kept coming. They were reading the blog post about adding a subscription form to a Reac",
+      "date": "2026-10-27",
+      "topics": [
+        "bots"
+      ],
+      "description_html": "<p> <img src=\"https://pragmaticpineapple.com/static/76cb116e95d38c578f8b1900df7e10fb/8a7c7/cover.jpg\" alt=\"A wooden door held shut with a bolt and padlock\"> </p> Photo by <a href=\"https://unsplash.com/@zoshuacolah?utm_content=creditCopyText&amp;utm_medium=referral&amp;utm_source=unsplash\">Zoshua Colah</a> on <a href=\"https://unsplash.com/photos/a-door-secured-with-a-bolt-and-padlock-2QjkAa5QaqY?utm_content=creditCopyText&amp;utm_medium=referral&amp;utm_source=unsplash\">Unsplash</a> <p>Google Analytics is quiet until Saturday 14 March 2026. After that the site picks up a few thousand users a day and stays there. The form checks in <a href=\"https://pragmaticpineapple.com/stop-bots-from-spamming-your-convertkit-form\">Stop Bots From Spamming Your ConvertKit Form</a> came a month later. On 13 April 2026 I shipped them in <a href=\"https://github.com/nikolalsvk/blog/pull/150\">pull request 150</a>. A junk signup had to get past a honeypot, a timer, and <a href=\"https://developers.cloudflare.com/turnstile/\">Turnstile</a> before <a href=\"https://partners.convertkit.com/oqs53bno6l4l\">ConvertKit</a> heard about it. The requests kept coming.</p> <p>They were reading <a href=\"https://pragmaticpineapple.com/add-newsletter-subscription-form-to-react-website\">the blog post about adding a subscription form to a React…</a></p>"
+    },
+    {
+      "link": "https://pragmaticpineapple.com/one-agent-rules-folder/",
+      "title": "One Rules Folder for All Your Coding Agents",
+      "description": "Photo by Nguyen Phan Nam Anh on Unsplash I had a pile of project rules written for Cursor. Claude Code never saw them. Codex only saw them if someone remembered to open the file. The first fix was a script that copied every rule into Claude’s folder on commit. The copy worked. It was also the start of two sources of truth. Do not duplicate. Keep one source of truth when the tool will let you. That is the rule. The markdown lives in one folder, .agents . Cursor and Claude open that same file thro",
+      "date": "2026-10-25",
+      "topics": [
+        "ai-coding",
+        "markdown"
+      ],
+      "description_html": "<p> <img src=\"https://pragmaticpineapple.com/static/e9317826e7ca4cb790f67e0f4b588e57/8a7c7/cover.jpg\" alt=\"Laptop on a wooden desk by a window\"> </p> Photo by <a href=\"https://unsplash.com/@dying_apricity?utm_content=creditCopyText&amp;utm_medium=referral&amp;utm_source=unsplash\">Nguyen Phan Nam Anh</a> on <a href=\"https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-v6vxTvqeVuo?utm_content=creditCopyText&amp;utm_medium=referral&amp;utm_source=unsplash\">Unsplash</a> <p>I had a pile of project rules written for Cursor. Claude Code never saw them. Codex only saw them if someone remembered to open the file. The first fix was a script that copied every rule into Claude’s folder on commit. The copy worked. It was also the start of two sources of truth.</p> <p>Do not duplicate. Keep one source of truth when the tool will let you. That is the rule.</p> <p>The markdown lives in one folder, <code>.agents</code>. Cursor and Claude open that same file throu…</p>"
+    },
+    {
+      "link": "https://pragmaticpineapple.com/stop-bots-from-spamming-your-convertkit-form/",
+      "title": "Stop Bots From Spamming Your ConvertKit Form",
+      "description": "A while ago I wrote about building a custom newsletter form in React and sending the signup straight to ConvertKit . That form still works. It is also very easy for a bot to abuse. The browser posts to a public URL, https://api.convertkit.com/v3/forms/<form_id>/subscribe , with a public API key. Anyone who can read the page can replay that request from a script. They do not even need to open the form. I started seeing a pile of junk signups, so I moved the submit behind a small backend check. Th",
+      "date": "2026-10-24",
+      "topics": [
+        "bots",
+        "forms"
+      ],
+      "description_html": "<p> <a href=\"https://pragmaticpineapple.com/static/3bad14ad7fb3d609b6b2fd45f0d7131d/9469a/cover.jpg\"> <img src=\"https://pragmaticpineapple.com/static/3bad14ad7fb3d609b6b2fd45f0d7131d/8a7c7/cover.jpg\" alt=\"Pink paper curled against a blue background\"> </a> </p> <p>A while ago I wrote about <a href=\"https://pragmaticpineapple.com/add-newsletter-subscription-form-to-react-website\">building a custom newsletter form in React</a> and sending the signup straight to <a href=\"https://partners.convertkit.com/oqs53bno6l4l\">ConvertKit</a>. That form still works. It is also very easy for a bot to abuse.</p> <p>The browser posts to a public URL, <code>https://api.convertkit.com/v3/forms/&lt;form_id&gt;/subscribe</code>, with a public API key. Anyone who can read the page can replay that request from a script. They do not even need to open the form. I started seeing a pile of junk signups, so I moved the submit behind a small backend check.</p> <p>This…</p>"
+    }
+  ]
+}

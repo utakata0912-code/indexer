@@ -1,0 +1,33 @@
+{
+  "url": "https://srivatsp.com/feed-rss.xml",
+  "posts": [
+    {
+      "link": "https://srivatsp.com/obs-rhel-extra/",
+      "title": "Enabling extra repos for RHEL on OBS",
+      "description": "It took me a bit of time and effort to figure this out, so thought I’d post it for other people’s benefit (and for future-forgetful-me!). If you use Open Build Service (OBS) to build Linux RPM packages on RHEL-compatible distros like Alma Linux or Rocky Linux and your builds fail due to dependencies not being found, read on. This might help. Starting RHEL 8, RedHat (and clones) shifted to a multi-repo layout for packages named BaseOS, CodeReady Builder (CRB), AppStream etc. Packages are now divi",
+      "date": "2026-01-20",
+      "topics": [
+        "package-managers"
+      ]
+    },
+    {
+      "link": "https://srivatsp.com/ostinato/macos-feth/",
+      "title": "veth on MacOS",
+      "description": "Linux virtual-Ethernet (veth) interfaces are quite useful for a variety of purposes - for me, that’s to test Ostinato . I recently discovered MacOS also supports something similar - though they are called Fake Ethernet (feth) there. Not much information is available on these interfaces and their capabilities, but they do seem to work like basic veth pairs on Linux. Here’s how you can create veth-like or feth interfaces on MacOS. Run the following commands using sudo - ifconfig feth0 create ifcon",
+      "date": "2025-12-10",
+      "topics": [
+        "mac",
+        "ethernet"
+      ]
+    },
+    {
+      "link": "https://srivatsp.com/ostinato/ostinato-save-port/",
+      "title": "Saving Ostinato port config",
+      "description": "Back in Feb, as I was telling yet another customer that the easy way to start with Ostinato Python API is not to write python script from scratch, but to save your streams as a python script from the GUI, I remembered that python code is generated only for streams, not for emulated devices or port settings. High time I fixed that. File Format infra The infra is already there. I just need to do some code generation for port settings (Tx mode, port reservation, stream stats etc.) and device groups",
+      "date": "2025-04-22",
+      "topics": [
+        "python"
+      ]
+    }
+  ]
+}

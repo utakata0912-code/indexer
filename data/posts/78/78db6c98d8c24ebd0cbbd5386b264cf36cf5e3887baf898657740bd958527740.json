@@ -1,0 +1,35 @@
+{
+  "url": "https://skylar.tech/rss/",
+  "posts": [
+    {
+      "link": "https://skylar.tech/home-assistant-internet-monitoring-packet-loss-latency-and-automatic-modem-reboots/",
+      "title": "Home Assistant Internet Monitoring: Packet Loss, Latency, and Automatic Modem Reboots",
+      "description": "I’ve been having ongoing issues with my internet service provider. At seemingly random times throughout the day, I’ll start seeing high packet loss or the connection will drop entirely. In most cases, a simple modem reboot immediately resolves it, which strongly suggests the problem isn’t persistent infrastructure failure but something transient along the path. Rather than manually power-cycling my modem every time this happens, I built a flow in Node-RED to continuously monitor average latency",
+      "date": "2026-02-02",
+      "topics": [
+        "modems",
+        "network-connections",
+        "network-troubleshooting"
+      ],
+      "description_html": "<img src=\"https://skylar.tech/content/images/2026/02/home-assistant-ping-tracking.png\" alt=\"Home Assistant Internet Monitoring: Packet Loss, Latency, and Automatic Modem Reboots\"><p>I’ve been having ongoing issues with my internet service provider. At seemingly random times throughout the day, I’ll start seeing high packet loss or the connection will drop entirely. In most cases, a simple modem reboot immediately resolves it, which strongly suggests the problem isn’t persistent infrastructure failure but something transient along the path.</p><p>Rather than manually power-cycling my modem every time this happens, I built a flow in Node-RED to continuously monitor average latency a…</p>"
+    },
+    {
+      "link": "https://skylar.tech/fix-for-concurrent-requests-breaking-symfonys-rememberme/",
+      "title": "Fix for concurrent requests breaking Symfony's Remember Me",
+      "description": "Currently I am building software in Symfony 5.2 and noticed that my remember me was not working correctly (many of my users kept complaining about getting logged out everyday). I debugged it and found that concurrent requests can actually break the remember me system because for some reason the PersistentTokenBasedRememberMeServices class updates the remember me cookie on every request. The reason this was happening for me was I recently moved to store remember me tokens in the database by follo",
+      "date": "2021-03-25",
+      "topics": [
+        "auth-tokens"
+      ],
+      "description_html": "<p>Currently I am building software in Symfony 5.2 and noticed that my remember me was not working correctly (many of my users kept complaining about getting logged out everyday). I debugged it and found that concurrent requests can actually break the remember me system because for some reason the <code>PersistentTokenBasedRememberMeServices</code> class updates the remember me cookie on every request.</p><p>The reason this was happening for me was I recently moved to store remember me tokens in the database by follow…</p>"
+    },
+    {
+      "link": "https://skylar.tech/symfony-doctrine-fixture-always-exclude-table/",
+      "title": "Doctrine Fixtures always exclude table",
+      "description": "In application development you usually have migrations you run to pre-seed default application schema and data into the database (it is also used for updating and rolling back database changes). There is an issue if you use this approach with Fixtures though because Fixtures will automatically clear every table when they run. This isn't really what you want if you have default application data that shouldn't be cleared. You've been able to exclude tables from being cleared by passing the --exclu",
+      "date": "2021-01-05",
+      "topics": [],
+      "description_html": "<img src=\"https://skylar.tech/content/images/2021/01/pexels-pixabay-270348.jpg\" alt=\"Doctrine Fixtures always exclude table\"><p>In application development you usually have migrations you run to pre-seed default application schema and data into the database (it is also used for updating and rolling back database changes). There is an issue if you use this approach with Fixtures though because Fixtures will automatically clear every table when they run. This isn't really what you want if you have default application data that shouldn't be cleared.</p><p>You've been able to exclude tables from being cleared by passing the <code>--exclud…</code></p>"
+    }
+  ]
+}

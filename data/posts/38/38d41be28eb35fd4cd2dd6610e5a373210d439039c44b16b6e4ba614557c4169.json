@@ -1,0 +1,38 @@
+{
+  "url": "https://delicate-pegasus-aac583.netlify.app/feed.xml",
+  "posts": [
+    {
+      "link": "https://delicate-pegasus-aac583.netlify.app/posts/can-llm-write-poetry.html",
+      "title": "Can LLMs write poetry?",
+      "description": "Random things about linguistics Like a lot of people in the tech industry right now, I’ve been exploring and learning a lot about LLMs for the past few months. And weirdly enough, I feel like my life has been taking a strange turn back to the 2010s, when I was at university studying theoretical linguistics. In 2012, I wrote a master’s thesis describing how the way we communicate and talk can be explored through systems theory. I explored the idea that communication works like a system that regul",
+      "date": "2026-12-08",
+      "topics": [
+        "poetry",
+        "using-ai"
+      ],
+      "description_html": " <h2>Random things about linguistics</h2> <p>Like a lot of people in the tech industry right now, I’ve been exploring and learning a lot about LLMs for the past few months. And weirdly enough, I feel like my life has been taking a strange turn back to the 2010s, when I was at university studying theoretical linguistics.</p> <p>In 2012, I wrote a master’s thesis describing how the way we communicate and talk can be explored through systems theory. I explored the idea that communication works like a system that regul…</p>"
+    },
+    {
+      "link": "https://delicate-pegasus-aac583.netlify.app/posts/octmode.html",
+      "title": "You probably don’t care about Unix File Mode & octmode bitwise comparison but let’s talk about it anyway",
+      "description": "For some reason during the summer holidays I was browsing the R source code and stumbled upon this piece of code in check_permissions . ## Phase A. Directories at least 700, files at least 400. if ( length (allfiles)) { mode <- file.mode (allfiles) bad_files <- allfiles[(mode & \"400\" ) < as.octmode ( \"400\" )] } And at that exact moment, (mode & \"400\") < as.octmode(\"400\") became a mystery I needed to understand. (And yes, I ended up going to bed later than expected because of that). File mode If",
+      "date": "2026-11-29",
+      "topics": [
+        "files",
+        "permissions"
+      ],
+      "description_html": " <p>For some reason during the summer holidays I was browsing the R source code and stumbled upon this piece of code in <a href=\"https://github.com/wch/r-source/blob/trunk/src/library/tools/R/check.R#L926\">check_permissions</a>.</p> <pre><code>## Phase A.  Directories at least 700, files at least 400.\nif (length(allfiles)) {\n  mode &lt;- file.mode(allfiles)\n  bad_files &lt;- allfiles[(mode &amp; \"400\") &lt; as.octmode(\"400\")]\n}</code></pre> <p>And at that exact moment, <code>(mode &amp; \"400\") &lt; as.octmode(\"400\")</code> became a mystery I needed to understand. (And yes, I ended up going to bed later than expected because of that).</p> <h2>File mode</h2> <p>If you’re u…</p>"
+    },
+    {
+      "link": "https://delicate-pegasus-aac583.netlify.app/posts/webrcli-and-spidyr-whats-new.html",
+      "title": "webrcli & spidyr: What’s new",
+      "description": "Find all my posts about webR here . Note: the first post of this series explaining roughly what webR is, I won’t introduce it again here. In this blogpost, you’ll find some updates about some recent changes made in webrcli & spidyr . What webrcli & spidy wants to achieve In a nutshell, the goal of webrcli & spidyr is to provide an interface for bringing your R functions inside a NodeJS runtime. Think of it as something that wants to achieve the following interation: An R dev writes, builds and s",
+      "date": "2024-06-14",
+      "topics": [
+        "r-language",
+        "javascript"
+      ],
+      "description_html": " <p>Find all my posts about webR <a href=\"https://colinfay.me/categories/#webr\">here</a>.</p> <blockquote> <p>Note: the first post of this series explaining roughly what <code>webR</code> is, I won’t introduce it again here.</p> </blockquote> <p>In this blogpost, you’ll find some updates about some recent changes made in <code>webrcli</code> &amp; <code>spidyr</code>.</p> <h2>What webrcli &amp; spidy wants to achieve</h2> <p>In a nutshell, the goal of <code>webrcli</code> &amp; <code>spidyr</code> is to provide an interface for bringing your R functions inside a NodeJS runtime.</p> <p>Think of it as something that wants to achieve the following interation:</p> <ul> <li><p>An R dev writes, builds and sha…</p></li></ul>"
+    }
+  ]
+}

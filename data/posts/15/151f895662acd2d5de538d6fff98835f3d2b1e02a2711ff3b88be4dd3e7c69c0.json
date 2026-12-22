@@ -1,0 +1,38 @@
+{
+  "url": "https://eduortegadev.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://eduortegadev.github.io/typescript/dont-use-enums/",
+      "title": "Enum in Typescript is leaky",
+      "description": "Enums exist. They’re not evil. But if you’ve written a TypeScript enum, you’ve already lost the argument. Take a look a the following example: // This looks fine. It's not. enum Language { CSharp = ' csharp ' , Python = ' python ' , PHP = ' php ' } function checkLanguage ( language : Language ) { /* ... */ } checkLanguage (( Language as any ). CSharp ) //This compiles The type Language is not the union ‘csharp’ ‘python’ ‘php’. It’s an enum type, a different thing entirely. TypeScript coerces bet",
+      "date": "2026-08-21",
+      "topics": [
+        "enums",
+        "type-systems"
+      ],
+      "description_html": "<p>Enums exist. They’re not evil. But if you’ve written a TypeScript enum, you’ve already lost the argument. Take a look a the following example:</p> <pre><code>// This looks fine. It's not.\nenum Language {\n  CSharp = 'csharp',\n  Python = 'python',\n  PHP = 'php'\n}\n\nfunction checkLanguage(language: Language) { /* ... */ }\n\ncheckLanguage((Language as any).CSharp) //This compiles\n</code></pre> <table> <tbody> <tr> <td>The type Language is not the union ‘csharp’</td> <td>‘python’</td> <td>‘php’. It’s an enum type, a different thing entirely. TypeScript coerces between them silentl…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://eduortegadev.github.io/.net/c%23/linqpad/",
+      "title": "LINQPad, the scratchpad for .NET!",
+      "description": "A long time ago (Before AI, before agentic engineering), we created code by hand. As a .NET developer, one of the most time-consuming things was crafting complex LINQ queries for the database. I’d execute the app, hit a breakpoint, and start playing with different LINQ expressions in a debugger. Then I had to create a full Visual Studio project just to test a small piece of logic: a .csproj file, a Program.cs, model definitions, connection strings. All the boilerplate. Then I found LINQPad. It l",
+      "date": "2026-08-18",
+      "topics": [
+        "dotnet",
+        "sql"
+      ],
+      "description_html": "<p>A long time ago (Before AI, before agentic engineering), we created code by hand. As a .NET developer, one of the most time-consuming things was crafting complex LINQ queries for the database. I’d execute the app, hit a breakpoint, and start playing with different LINQ expressions in a debugger.</p> <p>Then I had to create a full Visual Studio project just to test a small piece of logic: a .csproj file, a Program.cs, model definitions, connection strings. All the boilerplate.</p> <p>Then I found LINQPad.</p> <p>It l…</p>"
+    },
+    {
+      "link": "https://eduortegadev.github.io/containers/devops/docker-vs-podman/",
+      "title": "Docker vs. Podman",
+      "description": "Your docker run nginx -p 80:80 command works perfectly. Until the Docker daemon crashes, you lose all container management capabilities. That’s it — a single point of failure. Containerization powers modern development, but the landscape has moved beyond Docker’s early dominance. Teams now want better security, simpler architecture, and native Kubernetes alignment. Podman has emerged as a serious alternative. This post breaks down the architectural differences between Docker and Podman, why one",
+      "date": "2026-08-10",
+      "topics": [
+        "docker",
+        "containers"
+      ],
+      "description_html": " <p>Your <code>docker run nginx -p 80:80</code> command works perfectly. Until the Docker daemon crashes, you lose all container management capabilities. That’s it — a single point of failure.</p> <p>Containerization powers modern development, but the landscape has moved beyond Docker’s early dominance. Teams now want better security, simpler architecture, and native Kubernetes alignment. Podman has emerged as a serious alternative.</p> <p>This post breaks down the architectural differences between Docker and Podman, why one…</p>"
+    }
+  ]
+}

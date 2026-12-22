@@ -1,0 +1,37 @@
+{
+  "url": "https://coders-home.de/en/feed",
+  "posts": [
+    {
+      "link": "https://coders-home.de/en/running-blkdiscard-on-a-samsung-pro-endurance-128gb-microsdxc-card-erase-error-110-2065.html",
+      "title": "Running blkdiscard on a SAMSUNG Pro Endurance 128GB microSDXC card: “erase error -110”",
+      "description": "… does not work without additional parameters. blkdiscard -v -f /dev/mmcblk0 yields mmc_erase: erase error -110, status 0x800 so fixating the TRIM steps from a single one to a step every 16M, by blkdiscard -v -f -p 16M /dev/mmcblk0 works. Afterwards I recommend formatting the card with the official sd-card formatting tool of the SD Card Association : SDCardFormatterv1.0.3_Linux_x86_64# ./format_sd /dev/mmcblk0 SD Card Formatter version 1.0.3 (build 3023.2.3.15) Developed by Tuxera Inc. Done [===",
+      "date": "2026-12-08",
+      "topics": [
+        "sd-cards"
+      ],
+      "description_html": " <p>… does not work without additional parameters.</p> <pre>blkdiscard -v -f /dev/mmcblk0\n</pre> <p>yields</p> <pre>mmc_erase: erase error -110, status 0x800\n</pre> <p>so fixating the TRIM steps from a single one to a step every 16M, by</p> <pre>blkdiscard -v -f -p 16M /dev/mmcblk0\n</pre> <p>works.</p> <p>Afterwards I recommend formatting the card with <a href=\"https://www.sdcard.org/downloads/sd-memory-card-formatter-for-linux/sd-memory-card-formatter-for-linux-x86-64-download/\">the official sd-card formatting tool of the SD Card Association</a>:</p> <pre>SDCardFormatterv1.0.3_Linux_x86_64# ./format_sd /dev/mmcblk0\nSD Card Formatter version 1.0.3 (build 3023.2.3.15)\nDeveloped by Tuxera Inc.\nDone\n[====…</pre>"
+    },
+    {
+      "link": "https://coders-home.de/en/genesys-logic-gl9750-gl9755-issues-with-linux-kernels-and-sandisk-ultra-uhs-i-cards-2062.html",
+      "title": "Genesys Logic GL9750/GL9755 issues with Linux kernels and SanDisk Ultra UHS-I cards",
+      "description": "If you found this, you likely run a recent (0-5 years) Linux kernel and experience issues on your Lenovo or Dell business notebook with the integrated card reader. There is some serious issues with the named card reader hardware and some specific microSDXC cards that obtain their high data rates by using high clock speeds. In my case the combination of gray/white SanDisk Ultra 256 GB UHS-I cards and the GL9755 chipset is deadly. Data corruption, sudden hanging states, regular “the card is consum",
+      "date": "2026-12-07",
+      "topics": [
+        "sd-cards",
+        "hardware-troubleshooting",
+        "pc-hardware"
+      ],
+      "description_html": " <p>If you found this, you likely run a recent (0-5 years) Linux kernel and experience issues on your Lenovo or Dell business notebook with the integrated card reader.</p> <p>There is some serious issues with the named card reader hardware and some specific microSDXC cards that obtain their high data rates by using high clock speeds. In my case the combination of gray/white SanDisk Ultra 256 GB UHS-I cards and the GL9755 chipset is deadly. Data corruption, sudden hanging states, regular “the card is consum…</p>"
+    },
+    {
+      "link": "https://coders-home.de/en/saltstack-not-recognizing-new-branches-even-if-configured-and-salt-master-restarted-1998.html",
+      "title": "Saltstack not recognizing new branches even if configured and salt-master restarted",
+      "description": "When working with Saltstack, it happens that when adding new branches via the salt-master configuration, the branches do not immediately get picked up. IMHO it is an unpractical flaw, but the people remaining to develop Saltstack may have other opinions or deeper knowledge about the constraints the git backends gitpython and pygit2 may impose. I figured two easy options to get the new branches to work immediately: Variant 1: Change config, flush the gitfs caches and restart systemctl stop salt-m",
+      "date": "2026-10-30",
+      "topics": [
+        "security-vulnerabilities"
+      ],
+      "description_html": " <p>When working with Saltstack, it happens that when adding new branches via the salt-master configuration, the branches do not immediately get picked up. IMHO it is an unpractical flaw, but the people remaining to develop Saltstack may have other opinions or deeper knowledge about the constraints the git backends gitpython and pygit2 may impose.</p> <p>I figured two easy options to get the new branches to work immediately:</p> <p>Variant 1: Change config, flush the gitfs caches and restart</p> <pre>systemctl stop salt-m…</pre>"
+    }
+  ]
+}

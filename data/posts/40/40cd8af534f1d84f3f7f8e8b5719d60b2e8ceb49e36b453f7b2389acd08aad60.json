@@ -1,0 +1,32 @@
+{
+  "url": "https://rushed-reflections.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://rushed-reflections.bearblog.dev/sixteen-branches-is-all-you-get/",
+      "title": "Sixteen branches is all you ... get?",
+      "description": "In my last post I experimented with the unlikely macro from the Linux kernel and learned about how compilers organize instructions to improve performance. I also had originally assumed that these macros were for influencing branch prediction values, but that was actually not the case! I decided to go learn a bit about branch prediction and stumbled on this awesome video by BitLemon . In his video he shows a progression of simple branch prediction algorithms to more complex ones, describing how t",
+      "date": "2026-09-01",
+      "topics": [
+        "git"
+      ]
+    },
+    {
+      "link": "https://rushed-reflections.bearblog.dev/an-unlikely-experiment/",
+      "title": "An unlikely experiment",
+      "description": "There are so many great places to learn about out there on the internet, and one of those great places is the legendary Linux Kernel. If you stumble around some of that codebase (even if you don't understand much) you might see an interesting pattern littered throughout: if ( unlikely ( condition_that_does_not_happen_much )) { // do thing } else { // do more common thing } What is this mysterious unlikely ? Why do we need to tell the computer that something is unlikely , and what does that even",
+      "date": "2026-08-23",
+      "topics": [
+        "linux"
+      ]
+    },
+    {
+      "link": "https://rushed-reflections.bearblog.dev/whats-an-event-loop-anyways/",
+      "title": "What's an event loop anyways?",
+      "description": "Event loops are a paradigm for processing events different than your typical single-threaded or multi-threaded application. Your request gets broken down into async \"events\" that are executed in a loop to improve performance and minimize synchronization across threads. It is famously used by Node.js as the backbone of their event processing and also by several other technologies like Redis and Nginx . In this article I'll explain the reason for why this paradigm was created and what it tries to",
+      "date": "2026-08-20",
+      "topics": [
+        "feedback-loops"
+      ]
+    }
+  ]
+}

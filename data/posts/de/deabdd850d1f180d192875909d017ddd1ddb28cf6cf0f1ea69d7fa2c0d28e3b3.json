@@ -1,0 +1,38 @@
+{
+  "url": "https://hegdenu.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://hegdenu.net/posts/max-560-qps/",
+      "title": "max 560 qps",
+      "description": "I had a fun riddle a few months ago, a webserver rewrite from Python to Rust that used half the CPU, but showed the same throughput in performance tests. the setup We've got a Python webserver ( Tornado ) that wraps a C++ library that does pretty much all the work. Python passes in validated request parameters and a pointer to a byte buffer, C++ looks up content in an in-memory index and then writes a protobuf response directly into the buffer. Python then returns the buffer contents as the resp",
+      "date": "2026-11-24",
+      "topics": [
+        "cpus",
+        "python"
+      ],
+      "description_html": "<p>I had a fun riddle a few months ago, a webserver rewrite from Python to Rust that used half the CPU, but showed the same throughput in performance tests.</p> <h2>the setup</h2> <p>We've got a Python webserver (<a href=\"https://www.tornadoweb.org\">Tornado</a>) that wraps a C++ library that does pretty much all the work.</p> <p>Python passes in validated request parameters and a pointer to a byte buffer, C++ looks up content in an in-memory index and then writes a protobuf response directly into the buffer. Python then returns the buffer contents as the respon…</p>"
+    },
+    {
+      "link": "https://hegdenu.net/posts/how-big-is-your-future/",
+      "title": "how big is your future?",
+      "description": "I am, of course, talking about std::future::Future . There are two ways of creating a Future in Rust, you can define some struct or enum , and then implement the Future trait on it or via Rust's async keyword. Any async block ( async { .. } ) or async function ( async fn foo() { .. } ) returns a future. If you want to learn more about how this works, have a look at my series of posts on how I finally understood async/await in Rust . In the case of the async block or function, the type is opaque.",
+      "date": "2024-10-31",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>I am, of course, talking about <a href=\"https://doc.rust-lang.org/std/future/trait.Future.html\"><code>std::future::Future</code></a>.</p> <p>There are two ways of creating a <code>Future</code> in Rust, you can define some <code>struct</code> or <code>enum</code>, and then implement the <code>Future</code> trait on it or via Rust's <code>async</code> keyword. Any async block (<code>async { .. }</code>) or async function (<code>async fn foo() { .. }</code>) returns a future. If you want to learn more about how this works, have a look at my series of posts on <a href=\"https://hegdenu.net/posts/understanding-async-await-1/\">how I finally understood async/await in Rust</a>.</p> <p>In the case of the async block or function, the type is opaque. You, a…</p>"
+    },
+    {
+      "link": "https://hegdenu.net/posts/kubernetes-memory/",
+      "title": "kubernetes memory",
+      "description": "I've been trying to get my head around the memory metrics reported by kubernetes and what the numbers mean. Especially since the gaps caused us problems a while back. (Thanks to Maksym and Chris for explaining!) My issue was that I hadn't entirely understood how page caches get represented in the cAdvisor metrics which you get from kubernetes. This is the best analysis I've found (thanks Ellie !): From RSS to WSS: Navigating the Depths of Kubernetes Memory Metrics by Yuval That post is focussed",
+      "date": "2024-09-30",
+      "topics": [
+        "kubernetes",
+        "metrics",
+        "caching"
+      ],
+      "description_html": "<p>I've been trying to get my head around the memory metrics reported by kubernetes and what the numbers mean. Especially since the gaps caused us problems a while back. (Thanks to Maksym and Chris for explaining!)</p> <p>My issue was that I hadn't entirely understood how page caches get represented in the cAdvisor metrics which you get from kubernetes.</p> <p>This is the best analysis I've found (thanks <a href=\"https://ellie.wtf/\">Ellie</a>!):</p> <ul> <li><a href=\"https://itnext.io/from-rss-to-wss-navigating-the-depths-of-kubernetes-memory-metrics-4d7d77d8fdcb\">From RSS to WSS: Navigating the Depths of Kubernetes Memory Metrics</a> by <a href=\"https://medium.com/@yuval_az\">Yuval</a></li> </ul> <p>That post is focussed o…</p>"
+    }
+  ]
+}

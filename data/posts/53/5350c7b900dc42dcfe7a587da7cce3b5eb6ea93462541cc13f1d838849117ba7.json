@@ -1,0 +1,32 @@
+{
+  "url": "https://charlesxu.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://charlesxu.io/tp-cp-sp-ep-dp-pp/",
+      "title": "Trace a Token Through TP + CP + SP + EP + DP + PP in MoE Inference",
+      "description": "Let’s trace one prompt token through prefill of a Mixture-of-Experts (MoE) model on 32 GPUs with six parallelisms: data (DP), context (CP), sequence (SP), tensor (TP), expert (EP), and pipeline (PP). Prefill is the forward pass over the prompt that fills the KV cache before the first output token. Each is easy alone. The hard part is how they compose: which GPUs form which group, why the layout is ordered as it is, and why data-parallel replicas stop being independent once you add experts. Follo",
+      "date": "2026-05-11",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "link": "https://charlesxu.io/parallel-tokenizer/",
+      "title": "5.5x Faster HuggingFace Tokenizers for a Single Sequence",
+      "description": "I made HuggingFace tokenizers encode a single long input on all cores. The Llama 3 tokenizer now encodes 4MB of text 4.9x faster, in 163ms instead of 805ms, and the four tokenizers in the main benchmark are 2.1-5.5x faster at that size. The output is identical to serial encode() : same ids, tokens, offsets and word ids, and not just on the inputs I tried. Each stage of the tokenizer proves that the way the input is cut can’t change its output, and tokenizers that can’t prove it get a slower exac",
+      "date": "2025-11-25",
+      "topics": [
+        "llm-tokens"
+      ]
+    },
+    {
+      "link": "https://charlesxu.io/speculative-decoding/",
+      "title": "Accelerate LLM Inference with Speculative Decoding",
+      "description": "Many inference speedup techniques mirror the classic systems regime—such as caching, paging, tiling, pipelining, and speculative execution (e.g. branch prediction and cache prefetch). Speculative decoding, generalizing speculative execution to stochastic settings, produces several tokens in each forward pass, without changing the output distribution (model quality) or model parameters. This post discusses two approaches of Speculative Decoding: Speculative sampling with a draft model (2023 paper",
+      "date": "2025-03-11",
+      "topics": [
+        "llm-inference"
+      ]
+    }
+  ]
+}

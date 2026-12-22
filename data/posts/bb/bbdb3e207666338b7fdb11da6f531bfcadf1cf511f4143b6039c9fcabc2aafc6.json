@@ -1,0 +1,40 @@
+{
+  "url": "https://mark-watson.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://mark-watson.blogspot.com/2026/10/skillmd-file-to-convert-large-python.html",
+      "title": "SKILL.md file to convert large Python and Common Lisp projects to single file scripts in ~/bin",
+      "description": "I have a few large projects written in Common Lisp and Python that I wanted to convert to executable single file applications. I offer my skill file below without additional comments, except that I have tested it with: Laguna-XS-2.1-6bit (run locally with oMLX and pool) deepseek-v4p1-flash with Deepseek Harness My SKILL.md file is: --- name: command-line-prog-creator description: Creates command line programs in ~/bin for Python and Common Lisp --- # Skill: Command Line Program Creator This skil",
+      "date": "2026-10-11",
+      "topics": [
+        "python",
+        "executables",
+        "open-source-ai"
+      ],
+      "description_html": "<p> I have a few large projects written in Common Lisp and Python that I wanted to convert to executable single file applications.</p><p>I offer my skill file below without additional comments, except that I have tested it with:</p><p></p><ul><li>Laguna-XS-2.1-6bit (run locally with oMLX and pool)</li><li>deepseek-v4p1-flash with Deepseek Harness</li></ul><br><b>My SKILL.md file is:</b><p></p>---<p></p><p></p>name: command-line-prog-creatordescription: Creates command line programs in ~/bin for Python and Common Lisp---<br># Skill: Command Line Program Creator<br>This skill creates…"
+    },
+    {
+      "link": "https://mark-watson.blogspot.com/2026/04/setting-up-hermes-agent-in-docker-on.html",
+      "title": "Setting up Hermes Agent in Docker on macOS",
+      "description": "These are my notes: Setup # Install Docker and the Colima container runtime brew install docker colima # Start the runtime colima start (Note, I had to run: colima stop -f ; colima delete — then run Colima start again) # create docker image: docker run -d \\\\n -v \"$(pwd):/workspace\" \\\\n -v ollama_data:/root/.ollama \\\\n -p 11434:11434 \\\\n --name ollama-dev \\\\n ollama/ollama:0.21.0\\n docker exec -it ollama-dev ollama pull glm-5.1:cloud docker exec -u 0 -it ollama-dev sh -c \"apt-get update && apt-ge",
+      "date": "2026-04-18",
+      "topics": [
+        "ai-agents",
+        "docker"
+      ],
+      "description_html": "<p> These are my notes:</p><p><b>Setup</b></p><p><br></p><p># Install Docker and the Colima container runtime</p><p>brew install docker colima</p><p><br></p><p># Start the runtime</p><p>colima start</p><p><br></p><p>(Note, I had to run: colima stop -f ; colima delete — then run Colima start again)</p><p><br></p><p># create docker image:</p><p>docker run -d \\\\n -v \"$(pwd):/workspace\" \\\\n -v ollama_data:/root/.ollama \\\\n -p 11434:11434 \\\\n --name ollama-dev \\\\n ollama/ollama:0.21.0\\n</p><p><br></p><p>docker exec -it ollama-dev ollama pull glm-5.1:cloud</p><p>docker exec -u 0 -it ollama-dev sh -c \"apt-get update &amp;&amp; apt-get install…</p>"
+    },
+    {
+      "link": "https://mark-watson.blogspot.com/2026/04/my-ai-tool-stack-for-this-week.html",
+      "title": "My AI Tool Stack (for this week 😀)",
+      "description": "I try to only change my default tool stack slowly. Stability saves time at the cost of missing out on the fun of continually trying new things. To get stuff done, and since I am retired this is mostly writing, creating new example programs for my books, and updating older books, I rely on: Proton's Lumo private AI Chat: almost all web searching and casual AI Chat. Google's Gemini: research. Google's gemini-cli and Antigravity for simple coding. Hermes Agent using GLM-5.1 on a dedicated VPS: all",
+      "date": "2026-04-17",
+      "topics": [
+        "using-ai",
+        "chatbots",
+        "ai-agents"
+      ],
+      "description_html": "<p> I try to only change my default tool stack slowly. Stability saves time at the cost of missing out on the fun of continually trying new things.</p><p>To get stuff done, and since I am retired this is mostly writing, creating new example programs for my books, and updating older books, I rely on:</p><p></p><ul><li>Proton's Lumo private AI Chat: almost all web searching and casual AI Chat.</li><li>Google's Gemini: research.</li><li>Google's gemini-cli and Antigravity for simple coding.</li><li>Hermes Agent using GLM-5.1 on a dedicated VPS: all compl…</li></ul>"
+    }
+  ]
+}

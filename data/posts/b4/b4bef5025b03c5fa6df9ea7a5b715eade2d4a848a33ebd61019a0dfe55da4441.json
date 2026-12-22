@@ -1,0 +1,37 @@
+{
+  "url": "https://tusacentral.net/joomla/index.php?format=feed&type=atom",
+  "posts": [
+    {
+      "link": "https://tusacentral.net/index.php/mysql-blogs/275-what-the-duck-speeding-up-mysql-analytics-without-a-whole-second-system",
+      "title": "What the Duck? Speeding Up MySQL Analytics Without a Whole Second System.",
+      "description": "In my career I have seen the same pattern many times. A database grows without control, but not evenly. The live dataset, the rows the application really works on, stays relatively small. Next to it, a few huge tables keep growing, kept only because someone needs them for reporting or just because they initially do not care to clean it up. Sometimes a single table holds 80% of the data or, trust me, even worse. The worst case I met more than once is reporting run directly on the OLTP system. A r",
+      "date": "2026-11-30",
+      "topics": [
+        "database-performance",
+        "databases"
+      ],
+      "description_html": "<p>In my career I have seen the same pattern many times.<img src=\"https://tusacentral.net/images/stories/duckdb/duck_goath_small.jpg\" alt=\"\"> <br>A database grows without control, but not evenly. The live dataset, the rows the application really works on, stays relatively small. <br>Next to it, a few huge tables keep growing, kept only because someone needs them for reporting or just because they initially do not care to clean it up. Sometimes a single table holds 80% of the data or, trust me, even worse.</p> <p>The worst case I met more than once is reporting run directly on the OLTP system. <br>A r…</p>"
+    },
+    {
+      "link": "https://tusacentral.net/index.php/mysql-blogs/274-just-because-you-can-doesnt-mean-you-should-re-evaluating-galera-node-weights",
+      "title": "Just Because You Can, Doesn't Mean You Should: Re-evaluating Galera Node Weights",
+      "description": "We all know that when using a cluster based on Galera (Codership) such as Percona XtraDB Cluster (PXC), it is recommended to deploy an odd number of nodes. The generic answer to this recommendation is that otherwise the risk of having an inconsistent cluster (like split-brain) is higher. (see Get started with Percona XtraDB Cluster - Percona XtraDB Cluster ) As a reminder, when split-brain occurs, a cluster will stop accepting queries, which is what a safe solution should do while waiting for th",
+      "date": "2026-11-13",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>We all know that when using a cluster based on Galera (Codership) such as Percona XtraDB Cluster (PXC), it is recommended to deploy an odd number of nodes. <a href=\"https://www.percona.com/wp-content/uploads/2026/11/goat_small.jpg\"><img src=\"https://www.percona.com/wp-content/uploads/2026/11/goat_small.jpg\" alt=\"\"></a></p> <p>The generic answer to this recommendation is that otherwise the risk of having an inconsistent cluster (like split-brain) is higher. (see <a href=\"https://docs.percona.com/percona-xtradb-cluster/8.4/get-started-cluster.html\">Get started with Percona XtraDB Cluster - Percona XtraDB Cluster</a> ) </p> <p>As a reminder, when split-brain occurs, a cluster will stop accepting queries, which is what a safe solution should do while waiting for th…</p>"
+    },
+    {
+      "link": "https://tusacentral.net/index.php/mysql-blogs/273-the-galera-crossroads-part-2-swap-the-binaries-keep-the-cluster",
+      "title": "The Galera Crossroads, Part 2: Swap the Binaries, Keep the Cluster",
+      "description": "Zero downtime, zero new hardware: converting MySQL Galera Cluster to Percona XtraDB Cluster node by node In my previous blog I have highlighted how the ones that were using the Codership version of MySQL + Galera are at a crossroad and must take a decision about their freedom and future. Percona with the new PXC 8.4.11 had made things very simple for users to keep shifting from the dismissed Codership version to the fully maintained Percona Xtradb Cluster (PXC). While you can get more informatio",
+      "date": "2026-11-02",
+      "topics": [
+        "mysql",
+        "compute-clusters"
+      ],
+      "description_html": "<p><em>Zero downtime, zero new hardware: converting MySQL Galera Cluster to Percona XtraDB Cluster node by node <img src=\"https://tusacentral.net/images/stories/codership_migration/goat1.jpg\" alt=\"goat1\"></em></p> <p>In my previous <a href=\"https://tusacentral.net/index.php/mysql-blogs/268-the-galera-crossroads-why-pxc-is-the-lifeline-for-mariadb-community-users\">blog</a> I have highlighted how the ones that were using the Codership version of MySQL + Galera are at a crossroad and must take a decision about their freedom and future. </p> <p>Percona with the new PXC 8.4.11 had made things very simple for users to keep shifting from the dismissed Codership version to the fully maintained Percona Xtradb Cluster (PXC).</p> <p>While you can get more informatio…</p>"
+    }
+  ]
+}

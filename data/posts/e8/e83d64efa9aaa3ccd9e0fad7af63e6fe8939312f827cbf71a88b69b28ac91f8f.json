@@ -1,0 +1,36 @@
+{
+  "url": "https://boston.conman.org/index.atom",
+  "posts": [
+    {
+      "link": "https://boston.conman.org/2026/12/17.1",
+      "title": "Three years of sky",
+      "description": "Norman Revere filmed the night sky for three years and the resulting video is a sight to behold (pun intended). He was able to slice and dice the footage to show the progression of the sky over the three years with different “points of view”—holding the video fixed to a star to show the planets moving, or the earth's roatation, or fixing the view to a planet to show the stars moving. Showing the entire progression of the night sky as a single image, and then, it turns into the trippy stargate se",
+      "date": "2026-12-19",
+      "topics": [
+        "videos",
+        "astronomy"
+      ],
+      "description_html": "<p>Norman Revere filmed the night sky for three years and <a href=\"https://www.youtube.com/watch?v=0I7C8mhPLvQ\">the resulting video</a> is a sight to behold (pun intended). He was able to slice and dice the footage to show the progression of the sky over the three years with different “points of view”—holding the video fixed to a star to show the planets moving, or the earth's roatation, or fixing the view to a planet to show the stars moving. Showing the entire progression of the night sky as a single image, and then, it turns into the trippy stargate se…</p>"
+    },
+    {
+      "link": "https://boston.conman.org/2026/12/16.1",
+      "title": "I found an interesting bug on Mac OS-X",
+      "description": "On Sunday, during the regular D&D game with friends (conducted via Zoom since we're now spread out across the country) I hit a rather obscure bug on my Mac laptop—when the battery goes to 0% while it's plugged into the wall, every CPU core (physical and virtual) goes to at least 60% utilization in the kernel. My friends were then subjected to some rather colorful language from me about the computer industry's conspriacy to keep us paying for new computers every three or four years and thus contr",
+      "date": "2026-12-19",
+      "topics": [
+        "cpus"
+      ],
+      "description_html": "<p>On Sunday, during the regular D&amp;D game with friends (conducted via Zoom since we're now spread out across the country) I hit a rather obscure bug on my Mac laptop—when the battery goes to 0% while it's plugged into the wall, <em>every</em> CPU core (physical and virtual) goes to at least 60% utilization in the kernel. My friends were then subjected to some rather colorful language from me about the computer industry's conspriacy to keep us paying for new computers every three or four years and thus contr…</p>"
+    },
+    {
+      "link": "https://boston.conman.org/2026/12/14.1",
+      "title": "A bug report with LLM assistance",
+      "description": "I received an email about two small bugs in SPCDNS , my DNS encoder/decoder library: From 국호연 < XXXXX XXXXX XXXXX XXXXX X > To sean@conman.org Subject SPCDNS: out-of-bounds reads in dns_decode() on truncated input (read_domain, decode_rr_opt) Date Mon, 14 Dec 2026 04:38:43 +0100 … A malicious DNS response can make an application that uses SPCDNS read a few bytes past the receive buffer, or abort if it was built with assertions on. I have not found a write. My estimate is low severity: CVSS 3.1 A",
+      "date": "2026-12-14",
+      "topics": [
+        "dns"
+      ],
+      "description_html": "<p>I received an email about two small bugs in <a href=\"https://github.com/spc476/SPCDNS\">SPCDNS</a>, my DNS encoder/decoder library:</p> <blockquote> From 국호연 &lt;XXXXX­XXXXX­XXXXX­XXXXX­X&gt; To sean@conman.org Subject SPCDNS: out-of-bounds reads in dns_decode() on truncated input (read_domain, decode_rr_opt) Date Mon, 14 Dec 2026 04:38:43 +0100 <p></p><p>…</p> <p>A malicious DNS response can make an application that uses SPCDNS read a few bytes past the receive buffer, or abort if it was built with assertions on. I have not found a write. My estimate is low severity: CVSS 3.1 AV:N…</p></blockquote>"
+    }
+  ]
+}

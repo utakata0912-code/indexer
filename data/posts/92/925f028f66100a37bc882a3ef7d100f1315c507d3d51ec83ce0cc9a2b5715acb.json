@@ -1,0 +1,37 @@
+{
+  "url": "https://servo.org/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+      "title": "Servo 0.9.0 (or November in Servo): popovers, smarter forms, and Google Docs",
+      "description": "Servo 0.9.0 is out, with 585 commits since 0.8.0! This time we’re trying something different for this blog post, instead of going through every change in detail, we’ll cover the highlights in the post, and you can find all the details about the changes in our new curated changelog , included with the release . Thanks to all 67 contributors who made this release happen. Popovers and dialogs Servo now supports the popover attribute, so you can build things like menus or tooltips without JavaScript",
+      "date": "2026-12-11",
+      "topics": [
+        "modal-dialogs"
+      ],
+      "description_html": "<p><a href=\"https://github.com/servo/servo/releases/tag/v0.9.0\"><strong>Servo 0.9.0</strong></a> is out, with <strong>585 commits</strong> since 0.8.0! This time we’re trying something different for this blog post, instead of going through every change in detail, we’ll cover the highlights in the post, and you can find all the details about the changes in our new <strong>curated changelog</strong>, included <a href=\"https://github.com/servo/servo/releases/tag/v0.9.0\">with the release</a>. Thanks to all <strong>67 contributors</strong> who made this release happen.</p> <a href=\"https://servo.org/img/blog/2026-12-servo-0.9.png\"><img src=\"https://servo.org/img/blog/2026-12-servo-0.9.png\" alt=\"Churuleto, a grey cat, with boxes showing new features in Servo 0.9.0: popover, :user-valid and :user-invalid, RTL lists, random(), align-content and text-underline-offset\"></a> <h2>Popovers and dialogs <a href=\"https://servo.org/blog/2026/12/11/servo-0.9.0-release/#popovers-and-dialogs\"> <i></i> </a></h2> <p>Servo now supports the <strong>popover</strong> attribute, so you can build things like menus or tooltips without JavaScript.…</p>"
+    },
+    {
+      "link": "https://servo.org/blog/2026/11/25/october-in-servo/",
+      "title": "October in Servo: video captions and inert content",
+      "description": "Servo 0.8.0 contains all of the changes we landed in October, spanning 588 commits (a new record)! Servo now renders subtitles and captions over <video> elements ( @TimvdLippe , #48809 )! Servo 0.8 showing a video playing with captions that change over time We’ve shipped new web platform features: the spelling-error and grammar-error values for text-decoration-line ( @yezhizhen , #48883 ) the progress() CSS math function ( @Loirooriol , #48474 ) <input type=image> ( @SilvioPilato , #48265 ) the",
+      "date": "2026-11-25",
+      "topics": [
+        "subtitles",
+        "software-releases"
+      ],
+      "description_html": " <p><a href=\"https://github.com/servo/servo/releases/tag/v0.8.0\"><strong>Servo 0.8.0</strong></a> contains all of the changes we landed in October, spanning 588 commits (a new record)!</p> <a href=\"https://servo.org/img/blog/2026-11-gary.png\"><img src=\"https://servo.org/img/blog/2026-11-gary.png\" alt=\"a black and white cat named Gary showing off new visual web platform features\"></a> <p>Servo now renders <strong>subtitles and captions</strong> over <code>&lt;video&gt;</code> elements (<a href=\"https://github.com/TimvdLippe\">@TimvdLippe</a>, <a href=\"https://github.com/servo/servo/pull/48809\">#48809</a>)!</p> Servo 0.8 showing a video playing with captions that change over time <p>We’ve shipped new web platform features:</p> <ul> <li>the <strong>spelling-error</strong> and <strong>grammar-error</strong> values for <strong>text-decoration-line</strong> (<a href=\"https://github.com/yezhizhen\">@yezhizhen</a>, <a href=\"https://github.com/servo/servo/pull/48883\">#48883</a>)</li> <li>the <a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/progress\"><strong>progress()</strong></a> CSS math function (<a href=\"https://github.com/Loirooriol\">@Loirooriol</a>, <a href=\"https://github.com/servo/servo/pull/48474\">#48474</a>)</li> <li><strong>&lt;input type=image&gt;</strong> (<a href=\"https://github.com/SilvioPilato\">@SilvioPilato</a>, <a href=\"https://github.com/servo/servo/pull/48265\">#48265</a>)</li> <li>the <strong>:focus-visib…</strong></li></ul>"
+    },
+    {
+      "link": "https://servo.org/blog/2026/11/05/september-in-servo/",
+      "title": "September in Servo: <progress>, rounded rectangles, and more!",
+      "description": "Servo 0.7.0 contains all of the changes we landed in September, spanning 527 commits! The developer tools console now eagerly evaluates JS inputs, allowing faster feedback ( @freyacodes , #47527 ). We’ve shipped new web platform features: the :checked pseudoclass ( @skyz1 , #47987 ) the user-select property ( @SimonSapin , @mrobinson , #48137 , #48242 ) the <progress> element ( @rayguo17 , #46974 ) CSS typed arithmetic ( @Loirooriol , #48338 ) the alpha() CSS function ( @Loirooriol , #48344 ) th",
+      "date": "2026-11-05",
+      "topics": [
+        "software-releases",
+        "javascript"
+      ],
+      "description_html": " <p><a href=\"https://github.com/servo/servo/releases/tag/v0.7.0\"><strong>Servo 0.7.0</strong></a> contains all of the changes we landed in September, spanning 527 commits!</p> <a href=\"https://servo.org/img/blog/2026-10-gary-banner.png\"><img src=\"https://servo.org/img/blog/2026-10-gary-banner.png\" alt=\"a black and white cat named Gary showing off new visual web platform features\"></a> <p>The developer tools console now <strong>eagerly evaluates</strong> JS inputs, allowing faster feedback (<a href=\"https://github.com/freyacodes\">@freyacodes</a>, <a href=\"https://github.com/servo/servo/pull/47527\">#47527</a>).</p> <p>We’ve shipped new web platform features:</p> <ul> <li>the <strong>:checked</strong> pseudoclass (<a href=\"https://github.com/skyz1\">@skyz1</a>, <a href=\"https://github.com/servo/servo/pull/47987\">#47987</a>)</li> <li>the <strong>user-select</strong> property (<a href=\"https://github.com/SimonSapin\">@SimonSapin</a>, <a href=\"https://github.com/mrobinson\">@mrobinson</a>, <a href=\"https://github.com/servo/servo/pull/48137\">#48137</a>, <a href=\"https://github.com/servo/servo/pull/48242\">#48242</a>)</li> <li>the <strong>&lt;progress&gt;</strong> element (<a href=\"https://github.com/rayguo17\">@rayguo17</a>, <a href=\"https://github.com/servo/servo/pull/46974\">#46974</a>)</li> <li>CSS <a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Values_and_units/Using_typed_arithmetic\">typed arithmetic</a> (<a href=\"https://github.com/Loirooriol\">@Loirooriol</a>, <a href=\"https://github.com/servo/servo/pull/48338\">#48338</a>)</li> <li>the <strong>alpha()</strong> CSS function (<a href=\"https://github.com/Loirooriol\">@Loirooriol</a>, <a href=\"https://github.com/servo/servo/pull/48344\">#48344</a>)</li> <li>the <strong>font-width</strong> propert…</li></ul>"
+    }
+  ]
+}

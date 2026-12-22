@@ -1,0 +1,38 @@
+{
+  "url": "https://defn.io/index.xml",
+  "posts": [
+    {
+      "link": "https://defn.io/2026/10/04/ann-franz-open-source",
+      "title": "Franz now Open Source",
+      "description": "What it says on the tin. Almost 4 years after Announcing Franz , I've decided to open source it under the 3-clause BSD license and to stop selling commercial licenses. The code is available on GitHub and free builds of the latest version are now available on its website . Why now? Sales tapered off and I wanted to have one less thing on my mind. Commercial Postmortem Over its commercial lifetime, Franz made approximately $5.5k in license sales, and I've given out on the order of 10-15 free licen",
+      "date": "2026-10-04",
+      "topics": [
+        "open-source",
+        "licensing"
+      ],
+      "description_html": "<p>What it says on the tin. Almost 4 years after <a href=\"https://defn.io/2022/11/20/ann-franz\">Announcing Franz</a>, I've decided to open source it under the 3-clause BSD license and to stop selling commercial licenses. The code is available on <a href=\"https://github.com/Bogdanp/Franz\">GitHub</a> and free builds of the latest version are now available on <a href=\"https://franz.defn.io\">its website</a>.</p><h2>Why now?</h2><p>Sales tapered off and I wanted to have one less thing on my mind.</p><h2>Commercial Postmortem</h2><p>Over its commercial lifetime, Franz made approximately $5.5k in license sales, and I've given out on the order of 10-15 free licenses to…</p>"
+    },
+    {
+      "link": "https://defn.io/2026/03/31/ann-ruckus",
+      "title": "Announcing Ruckus",
+      "description": "I'm happy to announce the public release of Ruckus , a Racket IDE for iPhone and iPad. Check it out and let me know what you think! Ruckus is open source and based on Noise . The frontend was coded almost entirely by Claude Code, with a lot of architecture guidance and code review from me. The project was on the back of my mind for a while, but I probably would never have started it were it not for CC becoming quite good at (what I find to be) mundane tasks like this. My workflow was 1 pretty si",
+      "date": "2026-03-31",
+      "topics": [
+        "side-projects"
+      ],
+      "description_html": "<p>I'm happy to announce the public release of <a href=\"https://ruckus.defn.io\">Ruckus</a>, a Racket IDE for iPhone and iPad. Check it out and let me know what you think!</p><p>Ruckus is <a href=\"https://github.com/Bogdanp/Ruckus\">open source</a> and based on <a href=\"https://github.com/Bogdanp/Noise\">Noise</a>. The frontend was coded almost entirely by Claude Code, with a lot of architecture guidance and code review from me. The project was on the back of my mind for a while, but I probably would never have started it were it not for CC becoming quite good at (what I find to be) mundane tasks like this.</p><p>My workflow was<a href=\"https://defn.io/2026/03/31/ann-ruckus#fn_1\">1</a> pretty simple.…</p>"
+    },
+    {
+      "link": "https://defn.io/2025/07/31/so-keepalive-slow-on-macos",
+      "title": "SO_KEEPALIVE Slow (?) on macOS",
+      "description": "Update: Mystery solved! Pete Kazmier reached out over e-mail asking if I could share some packet captures of the problem. I sent them to him, and he figured out the issue. The Racket implementation was passing the wrong level to setsockopt , namely IPPROTO_TCP instead of SOL_SOCKET . The particular combination of the values of IPPROTO_TCP and SO_KEEPALIVE on macOS happens to map to a configuration where the use of TCP options is disabled altogether. See Pete's explanation on GitHub. When I made",
+      "date": "2025-07-31",
+      "topics": [
+        "performance",
+        "network-troubleshooting",
+        "network-protocols"
+      ],
+      "description_html": "<p><i>Update: Mystery solved!</i></p><p><a href=\"https://github.com/pkazmier\">Pete Kazmier</a> reached out over e-mail asking if I could share some packet captures of the problem. I sent them to him, and he figured out the issue.</p><p>The Racket implementation was passing the wrong <code>level</code> to <code>setsockopt</code>, namely <code>IPPROTO_TCP</code> instead of <code>SOL_SOCKET</code>. The particular combination of the values of <code>IPPROTO_TCP</code> and <code>SO_KEEPALIVE</code> on macOS happens to map to a configuration where the use of TCP options is disabled altogether. See <a href=\"https://github.com/racket/racket/commit/1c9468f029b37c5bb6ea140f6001a9a4639c216b#commitcomment-163229892\">Pete's explanation</a> on GitHub.</p><p>When I made my re…</p>"
+    }
+  ]
+}

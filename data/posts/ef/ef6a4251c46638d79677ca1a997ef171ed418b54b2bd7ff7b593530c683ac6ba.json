@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.michalp.net/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.michal.pawlik.dev/posts/agentic-ai/vocabulary/",
+      "title": "Agentic Coding #1 - Vocabulary",
+      "description": "Coding with AI means different things to different people. Some call it glorified autocomplete with Github Copilot, others copy-paste code snippets from ChatGPT, and some hand over control over their computer to Claude Code and never look into the code again. This post starts the agentic coding series. Our goal is to structure our knowledge around interacting with LLMs (Large Language Models). We’ll discuss different ways of interacting with LLMs, understand the difference between agent loop and",
+      "date": "2026-08-17",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>Coding with AI means different things to different people. Some call it glorified autocomplete with Github Copilot, others copy-paste code snippets from ChatGPT, and some hand over control over their computer to Claude Code and never look into the code again.</p> <p>This post starts the agentic coding series. Our goal is to structure our knowledge around interacting with LLMs (Large Language Models). We’ll discuss different ways of interacting with LLMs, understand the difference between agent loop and…</p>"
+    },
+    {
+      "link": "https://blog.michal.pawlik.dev/posts/til/sbt-task-with-custom-settings/",
+      "title": "How to run sbt tasks with custom settings",
+      "description": "When preparing build configuration in sbt, you might want to write custom sbt task. Task in sbt is like a function that can depend on other tasks and project settings. Custom sbt tasks To illustrate it, let’s write a simple task that validates environment, runs tests and builds an app scala import sbt. * lazy val validateAndBuild = taskKey [ Unit ]( \"Validates env, runs tests and builds the app\" ) val root = project . in ( file ( \".\" )). settings ( validateAndBuild : = { validateEnvVars test ass",
+      "date": "2025-10-01",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>When preparing build configuration in sbt, you might want to write custom sbt task. Task in sbt is like a function that can depend on other tasks and project settings.</p> <h2>Custom sbt tasks</h2> <p>To illustrate it, let’s write a simple task that validates environment, runs tests and builds an app</p> scala <i></i> <pre><code>import sbt.*\n\nlazy val validateAndBuild = taskKey[Unit](\"Validates env, runs tests and builds the app\")\n\nval root = project.in(file(\".\")).settings(\n  validateAndBuild := {\n    validateEnvVars\n    test\n    assembly\n  }\n)</code></pre> <h2>Tasks…</h2>"
+    },
+    {
+      "link": "https://blog.michal.pawlik.dev/posts/scala/tooling-spree-recap/",
+      "title": "Scala Tooling Spree #1 recap",
+      "description": "On January 30, 2025, the first Scala Tooling Spree took place, and I had the pleasure of being part of it. Here’s a recap of the event. Spoiler alert: it was awesome! Event details The first Scala Tooling Spree was announced on Discord and Bluesky . The event brought together 9 participants who formed 4 teams. Over the course of a 2-hour call, we tackled 4 issues, resulting in 3 pull requests. We had participants with diverse backgrounds, ranging from business application developers to tooling a",
+      "date": "2025-01-31",
+      "topics": [
+        "apache-spark"
+      ],
+      "description_html": "<p>On January 30, 2025, the first Scala Tooling Spree took place, and I had the pleasure of being part of it. Here’s a recap of the event. Spoiler alert: it was awesome!</p> <h2>Event details</h2> <p>The first Scala Tooling Spree was announced on <a href=\"https://discord.com/channels/632642981228314653/632652693013528589/1331562385978429491\">Discord</a> and <a href=\"https://bsky.app/profile/michal.pawlik.dev/post/3lgq2kx7d6s2d\">Bluesky</a>. The event brought together 9 participants who formed 4 teams. Over the course of a 2-hour call, we tackled 4 issues, resulting in 3 pull requests. We had participants with diverse backgrounds, ranging from business application developers to tooling an…</p>"
+    }
+  ]
+}

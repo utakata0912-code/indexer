@@ -1,0 +1,35 @@
+{
+  "url": "https://exploiting.systems/rss.xml",
+  "posts": [
+    {
+      "link": "https://exploiting.systems/posts/2026-11-04-turning-a-cloud-serial-console-into-a-socks5-proxy.html",
+      "title": "Turning a Cloud Serial Console into a SOCKS5 Proxy",
+      "description": "Introduction Many cloud providers, including AWS and GCP , have some form of console access to the virtual private servers hosted on their infrastructure. This is so users can access them even if their network interfaces are down and is commonly referred to as out-of-band management. Generally speaking, it's only meant to provide an interface to run setup or recovery commands on the remote host. Sending network traffic over this channel is usually not supported. Linode's implementation is called",
+      "date": "2026-11-04",
+      "topics": [
+        "proxies",
+        "cloud"
+      ]
+    },
+    {
+      "link": "https://exploiting.systems/posts/2026-08-08-prompt-injection-in-virustotals-code-insights-api.html",
+      "title": "Prompt Injection in VirusTotal's Code Insights API",
+      "description": "TL;DR VirusTotal has an AI analysis API called Code Insights . I discovered it was very easy to suppress or alter analysis results by forcing the API to return an undocumented schema as well as create false negative and false positive analysis by embedding false pretext in large block comments. This means that attackers could pollute malware analysis pipelines which rely on this API endpoint and is a good example of the deepening imbalance between using LLMs for offensive versus defensive purpos",
+      "date": "2026-08-08",
+      "topics": [
+        "ai-security",
+        "malware"
+      ]
+    },
+    {
+      "link": "https://exploiting.systems/posts/2026-05-17-learning-focused-ctfs-are-facing-a-restructure.html",
+      "title": "Learning-focused CTFs are Facing a Restructure",
+      "description": "There have been a large number of blog posts in the past month or two talking about the end of the CTF as we know it. I've been working on this post since April, and have trimmed it down to ensure it is additive and not redundant. Background About a decade ago, I participated in my first Capture the Flag (CTF) competition and was immediately hooked. The rush of solving a challenge, getting the flag, and inching up the scoreboard scratched an itch I didn't know I had. CTFs became a cornerstone of",
+      "date": "2026-05-17",
+      "topics": [
+        "ctf",
+        "learning"
+      ]
+    }
+  ]
+}

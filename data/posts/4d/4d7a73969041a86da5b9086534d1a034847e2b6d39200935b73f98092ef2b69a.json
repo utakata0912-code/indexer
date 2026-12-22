@@ -1,0 +1,35 @@
+{
+  "url": "https://akrabat.com/feed/",
+  "posts": [
+    {
+      "link": "https://akrabat.com/sort-git-branches-by-date/",
+      "title": "Sort git branches by date",
+      "description": "I'm sure everyone is already doing this, but I've just discovered: git config --global branch.sort -committerdate Now, `git branch` sorts my branches by last commit date, most recent first. To reset: git config --global --unset branch.sort",
+      "date": "2026-10-26",
+      "topics": [
+        "git"
+      ],
+      "description_html": "I'm sure everyone is already doing this, but I've just discovered: git config --global branch.sort -committerdate Now, `git branch` sorts my branches by last commit date, most recent first. To reset: git config --global --unset branch.sort"
+    },
+    {
+      "link": "https://akrabat.com/find-the-slowest-phpunit-tests/",
+      "title": "Find the slowest PHPUnit tests",
+      "description": "Note: If you are using PHPUnit 13.2+, then look into Open Test Reporting and the otr-report tool. We have a PHPUnit test suite that's taking a while, so I wanted to find out the which tests were taking the longest. With the help of Google, I discovered the --log-junit phpunit-results.xml command line option to phpunit which creates an XML file with the info I need. Running on Slim 's codebase, we create the XML file with: $ ./vendor/bin/phpunit --log-junit phpunit-results.xml ... Tests: 436, Ass",
+      "date": "2026-10-20",
+      "topics": [
+        "testing"
+      ],
+      "description_html": " <strong>Note:</strong><br> If you are using PHPUnit 13.2+, then look into <a href=\"https://phpunit.expert/articles/what-your-test-run-already-knows.html\">Open Test Reporting</a> and the <a href=\"https://github.com/sebastianbergmann/phpunit-otr-report\">otr-report</a> tool. <p>We have a <a href=\"https://phpunit.de\">PHPUnit</a> test suite that's taking a while, so I wanted to find out the which tests were taking the longest.</p> <p>With the help of Google, I discovered the --log-junit phpunit-results.xml command line option to phpunit which creates an XML file with the info I need. Running on <a href=\"https://www.slimframework.com\">Slim</a>'s codebase, we create the XML file with: </p> <pre>$ ./vendor/bin/phpunit --log-junit phpunit-results.xml\n...\nTests: 436, Asse…</pre>"
+    },
+    {
+      "link": "https://akrabat.com/apidays-london-2026/",
+      "title": "Apidays London 2026",
+      "description": "Last week I attended FOST London 2026 , mostly I was there for apidays and the OpenAPI Initiative track . As ever, there was a set of excellent talks and I particularly liked Abby Bangser's opening keynote, Steven Willmott's talk on how to think about software systems as AI is added to them, and Kristof Van Tomme's thoughts on where developer portals fit into today's AI world. The OpenAPI track was excellent. We started with Frank Kilcommins covering API workflows before Lorna Mitchell talked ab",
+      "date": "2026-10-05",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<p>Last week I attended <a href=\"https://joinfost.io/events/london\">FOST London 2026</a>, mostly I was there for <a href=\"https://apidays.global/events/london\">apidays</a> and the <a href=\"https://events.openapis.org/events/api-days-london-2026/\">OpenAPI Initiative track</a>. As ever, there was a set of excellent talks and I particularly liked Abby Bangser's opening keynote, Steven Willmott's talk on how to think about software systems as AI is added to them, and Kristof Van Tomme's thoughts on where developer portals fit into today's AI world.</p> <p>The OpenAPI track was excellent. We started with Frank Kilcommins covering API workflows before Lorna Mitchell talked abou…</p>"
+    }
+  ]
+}

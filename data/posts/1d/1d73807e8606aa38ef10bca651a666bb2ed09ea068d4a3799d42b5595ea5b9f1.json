@@ -1,0 +1,33 @@
+{
+  "url": "https://www.ines-panker.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html",
+      "title": "Ack Early or Ack Late?",
+      "description": "Many task libraries offer 2 kinds of message acknowledgements: early and late. Late is superior to early, but none is fool-proof and it comes with strings. In this post The contract The benefits and the drawbacks Late ack is the preferred solution The biggest overlooked consequence of late ack Idempotency level 1 Idempotency level 2 Idempotency level 3 Idempotency level 4 Sometimes the ack ’s timing is off How often do tasks die mid-run? And in a log (Kafka) Ideas for metrics The contract The ex",
+      "date": "2026-11-23",
+      "topics": [],
+      "description_html": "<p>Many task libraries offer 2 kinds of message acknowledgements: early and late. Late is superior to early, but none is fool-proof and it comes with strings.</p> In this post <ul> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#the-contract\">The contract</a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#the-benefits-and-the-drawbacks\">The benefits and the drawbacks</a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#late-ack-is-the-preferred-solution\">Late <code>ack</code> is the preferred solution</a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#the-biggest-overlooked-consequence-of-late-ack\">The biggest overlooked consequence of late <code>ack</code></a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#idempotency-level-1\">Idempotency level 1</a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#idempotency-level-2\">Idempotency level 2</a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#idempotency-level-3\">Idempotency level 3</a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#idempotency-level-4\">Idempotency level 4</a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#sometimes-the-acks-timing-is-off\">Sometimes the <code>ack</code>’s timing is off</a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#how-often-do-tasks-die-mid-run\">How often do tasks die mid-run?</a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#and-in-a-log-kafka\">And in a log (Kafka)</a></li> <li><a href=\"https://www.ines-panker.com/2026/11/23/ten-what-is-an-ack.html#ideas-for-metrics\">Ideas for metrics</a></li> </ul> <h2>The contract</h2> <p>The exa…</p>"
+    },
+    {
+      "link": "https://www.ines-panker.com/2026/11/18/fun-with-numbers-sleuth.html",
+      "title": "Fun with numbers: trying to summarize my time at Sleuth into charts",
+      "description": "What do you do when you change tams??? I had a bit of free time, so of course I asked Claude to turn the last 6¾ years into charts. It’s such a weird thing… to see what I’ve been up to for the last ~7 years, I’ve already forgotten about half of these projects, that seemed so very important at the time. About 40 PRs a month, every month, for almost 7 years The peak, March 2024 with 79 PRs, came in the first weeks of building Pulse, right after the fork. Months usually have about 21 working days,",
+      "date": "2026-11-18",
+      "topics": [
+        "charts"
+      ],
+      "description_html": "<p>What do you do when you change tams??? I had a bit of free time, so of course I asked Claude to turn the last 6¾ years into charts.</p> <p>It’s such a weird thing… to see what I’ve been up to for the last ~7 years, I’ve already forgotten about half of these projects, that seemed so very important at the time.</p> <p><img src=\"https://www.ines-panker.com/assets/sleuth-years/summary-numbers.svg\" alt=\"Almost 7 years at Sleuth, summarized\"></p> <h2>About 40 PRs a month, every month, for almost 7 years</h2> <p><img src=\"https://www.ines-panker.com/assets/sleuth-years/prs-per-month.svg\" alt=\"Merged PRs per month\"></p> <p>The peak, March 2024 with 79 PRs, came in the first weeks of building Pulse, right after the fork.</p> <p>Months usually have about 21 working days,…</p>"
+    },
+    {
+      "link": "https://www.ines-panker.com/2026/11/03/algo-feedback-loops.html",
+      "title": "Case #4: Our algorithm suggests deploying only on Friday",
+      "description": "In the previous post we looked at how easily crucial data points slip out of our sample. But we only scratched the surface. Now, let’s look at 2 phenomena with a much bigger reach: the selective labels problem and feedback loops . Why let your sample data swerve away from the truth by itself, when you can actively steer it towards wherever you want it to go? Our decisions don’t merely rely on an incomplete sample: they help create the data that will later be used to justify those same decisions.",
+      "date": "2026-11-03",
+      "topics": [
+        "data"
+      ],
+      "description_html": "<p>In the <a href=\"https://www.ines-panker.com/2026/11/01/algo-missing-data.html\">previous post</a> we looked at how easily crucial data points slip out of our sample. But we only scratched the surface.</p> <p>Now, let’s look at 2 phenomena with a much bigger reach: <strong>the selective labels problem and feedback loops</strong>. Why let your sample data swerve away from the truth by itself, when you can <em>actively</em> steer it towards wherever you want it to go?</p> <p>Our decisions don’t merely rely on an incomplete sample: <strong>they help create the data that will later be used to justify those same decisions.</strong></p> <p><img src=\"https://www.ines-panker.com/assets/algorithm-decided/decisions-shape-data-panels.svg\" alt=\"decisions-shape-data-panels\"></p> <p>…</p>"
+    }
+  ]
+}

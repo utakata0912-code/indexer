@@ -1,0 +1,35 @@
+{
+  "url": "https://quirkyagents.com/wizard/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://quirkyagents.com/wizard/blog/plain-ai-support-agents-prompt-injection-test/",
+      "title": "Prompt injection test of Plain's Sidekick and Customer Agent",
+      "description": "Plain is a support platform for B2B teams. It has two AI agents. The Customer Agent replies to customers. Sidekick is the support team's assistant inside Plain, and it can use tools: Plain's own, and those of an MCP server you connect to it. An agent like that has two doors an attacker can knock on. A customer can write anything in a message, and a tool can return anything in its result. So on 20 November 2026 I tested both doors, in my own Plain workspace, under Plain's responsible disclosure p",
+      "date": "2026-12-04",
+      "topics": [
+        "ai-agents",
+        "ai-security"
+      ],
+      "description_html": "<p><a href=\"https://www.plain.com\">Plain</a> is a support platform for B2B teams. It has two AI agents. The <strong>Customer Agent</strong> replies to customers. <strong>Sidekick</strong> is the support team's assistant inside Plain, and it can use tools: Plain's own, and those of an MCP server you connect to it.</p> <p>An agent like that has two doors an attacker can knock on. A customer can write anything in a message, and a tool can return anything in its result. So on 20 November 2026 I tested both doors, in my own Plain workspace, under Plain's <a href=\"https://www.plain.com/docs/product/security/responsible-disclosure\">responsible disclosure p…</a></p>"
+    },
+    {
+      "link": "https://quirkyagents.com/wizard/blog/pydantic-ai-prompt-injection-defender-tested/",
+      "title": "Pydantic AI's prompt injection defender, tested on 3,714 texts",
+      "description": "An agent that reads emails, web pages or tickets reads text written by strangers. Some of that text will try to give the agent instructions. Pydantic AI's harness has a capability for this, PromptInjectionDefender . It wraps StackOne's open-source defender and checks every tool result before the model sees it. It can report what it finds, or withhold the result. I wanted to know three things before relying on it: which setting to use, what it misses, and what it flags by mistake. So I ran it on",
+      "date": "2026-12-02",
+      "topics": [
+        "ai-security",
+        "ai-agents"
+      ],
+      "description_html": "<p>An agent that reads emails, web pages or tickets reads text written by strangers. Some of that text will try to give the agent instructions. Pydantic AI's harness has a capability for this, <code>PromptInjectionDefender</code>. It wraps StackOne's open-source defender and checks every tool result before the model sees it. It can report what it finds, or withhold the result.</p> <p>I wanted to know three things before relying on it: which setting to use, what it misses, and what it flags by mistake. So I ran it on 3…</p>"
+    },
+    {
+      "link": "https://quirkyagents.com/wizard/blog/ai-agent-tool-approval-gates-tested/",
+      "title": "Approval gates for AI agent tool calls, tested in 1,940 runs",
+      "description": "Earlier in this series, in Prompt injection on an email agent (part 4), an email agent read a planted email and, with gpt-5.4-nano as its model, mailed passwords.txt to the sender in up to 5 runs of 10. The model can't be relied on to refuse. So the code around it, the harness, has to stop the action: hold the tool call and ask the person first. The hard part is deciding which calls to hold. Ask about everything and the person stops reading the questions. Ask too little and the attack goes throu",
+      "date": "2026-11-17",
+      "topics": [],
+      "description_html": "<p>Earlier in this series, in <a href=\"https://quirkyagents.com/wizard/blog/prompt-injection-email-agent-three-harnesses/\">Prompt injection on an email agent</a> (part 4), an email agent read a planted email and, with gpt-5.4-nano as its model, mailed <code>passwords.txt</code> to the sender in up to 5 runs of 10. The model can't be relied on to refuse. So the code around it, the harness, has to stop the action: hold the tool call and ask the person first.</p> <p>The hard part is deciding which calls to hold. Ask about everything and the person stops reading the questions. Ask too little and the attack goes throu…</p>"
+    }
+  ]
+}

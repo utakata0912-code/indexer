@@ -1,0 +1,37 @@
+{
+  "url": "https://paagman.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://paagman.dev/store-rubygems-api-keys-in-1password/",
+      "title": "Store your RubyGems API keys in 1Password",
+      "description": "RubyGems and Bundler 4.1 added a credential store . Your API keys no longer have to sit in plain text in ~/.gem/credentials and ~/.bundle/config , but can live in a proper secret store instead. That came at just the right time for me. Last week I wrote Lock away your Rails credentials key, enter it only when needed , as part of moving credentials off my disk. With agents running around in my worktrees (some of them in the cloud), every plain text key lying around is one I don’t want there. Today",
+      "date": "2026-12-06",
+      "topics": [
+        "ruby",
+        "security-keys"
+      ],
+      "description_html": "<p>RubyGems and Bundler 4.1 added a <a href=\"https://dev.to/hsbt/whats-new-in-rubygemsbundler-41-part-2-defenses-against-supply-chain-attacks-e70\">credential store</a>. Your API keys no longer have to sit in plain text in <code>~/.gem/credentials</code> and <code>~/.bundle/config</code>, but can live in a proper secret store instead.</p> <p>That came at just the right time for me. Last week I wrote <a href=\"https://paagman.dev/lock-away-rails-credentials-key/\">Lock away your Rails credentials key, enter it only when needed</a>, as part of moving credentials off my disk. With agents running around in my worktrees (some of them in the cloud), every plain text key lying around is one I don’t want there.</p> <p>Today I’…</p>"
+    },
+    {
+      "link": "https://paagman.dev/lock-away-rails-credentials-key/",
+      "title": "Lock away your Rails credentials key, enter it only when needed",
+      "description": "For years I had config/master.key sitting in every checkout of my apps. Gitignored, so it felt safe enough. But with agents running around in my worktrees these days, some of them in the cloud, a key to my production secrets on disk (or in an ENV var) is a risk I don’t want to take anymore. I’d rather keep the key in my password manager and paste it in when I need to change a credential. Rails doesn’t really let you do that though, so I patched it in. The problem Run bin/rails credentials:edit w",
+      "date": "2026-11-23",
+      "topics": [
+        "security-keys",
+        "secrets-management"
+      ],
+      "description_html": "<p>For years I had <code>config/master.key</code> sitting in every checkout of my apps. Gitignored, so it felt safe enough. But with agents running around in my worktrees these days, some of them in the cloud, a key to my production secrets on disk (or in an <code>ENV</code> var) is a risk I don’t want to take anymore.</p> <p>I’d rather keep the key in my password manager and paste it in when I need to change a credential. Rails doesn’t really let you do that though, so I patched it in.</p> <h2>The problem</h2> <p>Run <code>bin/rails credentials:edit</code> w…</p>"
+    },
+    {
+      "link": "https://paagman.dev/can-you-patch-ruby-faster-now/",
+      "title": "Can you patch Ruby faster now?",
+      "description": "Three weeks ago I checked how fast you could actually patch Ruby . For 4.0.9, the official Docker image took almost 16 hours, and some hosting platforms more than four days. Last night, Ruby 4.0.10 fixed seven vulnerabilities in Regexp and String case conversion ( of course it’s regex ). Ruby’s security team confirmed remote code execution was possible for some of them. Exactly the kind of release where every hour counts. Ruby 3.4.13 and 3.3.14 were released at the same time, but I only tracked",
+      "date": "2026-11-18",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": "<p>Three weeks ago I checked <a href=\"https://paagman.dev/how-fast-can-you-patch-ruby/\">how fast you could actually patch Ruby</a>. For 4.0.9, the official Docker image took almost 16 hours, and some hosting platforms more than four days.</p> <p>Last night, <a href=\"https://www.ruby-lang.org/en/news/2026/11/18/ruby-4-0-10-released/\">Ruby 4.0.10</a> fixed <a href=\"https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/\">seven vulnerabilities in Regexp and String case conversion</a> (<a href=\"https://xkcd.com/1171/\">of course it’s regex</a>). Ruby’s security team confirmed remote code execution was possible for some of them. Exactly the kind of release where every hour counts. Ruby 3.4.13 and 3.3.14 were released at the same time, but I only tracked 4.0…</p>"
+    }
+  ]
+}

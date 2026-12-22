@@ -1,0 +1,37 @@
+{
+  "url": "https://pickles.dev/rss/",
+  "posts": [
+    {
+      "link": "https://pickles.dev/your-agent-didnt-read-that-page-a-smaller-one-did/",
+      "title": "Your agent didn't read that page. A smaller one did.",
+      "description": "A friend and coworker, Martin Emde , dropped an offhand observation that's been rattling around my head ever since: when Claude Code fetches an llms.txt file, the structure comes back squashed. Indentation gone, the careful nesting collapsed into mush. He figured a well-built HTML page might actually make better WebFetch input than the plain-text file that was designed for exactly this. Which is a weird thing to be true. llms.txt is a plain text file. There's nothing to parse, nothing to render,",
+      "date": "2026-07-07",
+      "topics": [
+        "html",
+        "the-web"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/25/78/2578bc40-4d9a-4ed6-aeea-3bc1a2fd4bb4/content/images/2026/07/hero.png\" alt=\"Your agent didn't read that page. A smaller one did.\"><p>A friend and coworker, <a href=\"https://martinemde.com/?ref=pickles.dev\">Martin Emde</a>, dropped an offhand observation that's been rattling around my head ever since: when Claude Code fetches an <code>llms.txt</code> file, the structure comes back squashed. Indentation gone, the careful nesting collapsed into mush. He figured a well-built HTML page might actually make better WebFetch input than the plain-text file that was designed for exactly this.</p><p>Which is a weird thing to be true. <code>llms.txt</code> is a plain text file. There's nothing to parse, nothing to render, n…</p>"
+    },
+    {
+      "link": "https://pickles.dev/claude-codes-permission-layers-a-map-of-the-territory/",
+      "title": "Claude Code's Permission Layers: A Map of the Territory",
+      "description": "Anthropic says Claude Code users approve 93% of permission prompts . That number cuts two ways. It's the whole motivation for auto mode (if you're going to rubber-stamp, let an AI rubber-stamp on your behalf). It's also a quiet admission that a lot of readers think of the permission prompt as \"the thing keeping Claude from doing something bad.\" Reader, it is not the thing. It is one of several things, and the prompt is the only one you see. What I actually found, staring at this long enough to w",
+      "date": "2026-04-24",
+      "topics": [
+        "claude-code",
+        "claude"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/25/78/2578bc40-4d9a-4ed6-aeea-3bc1a2fd4bb4/content/images/2026/04/glitch-kitchen-1776948756310.png\" alt=\"Claude Code's Permission Layers: A Map of the Territory\"><p>Anthropic says <a href=\"https://www.anthropic.com/engineering/claude-code-auto-mode?ref=pickles.dev\">Claude Code users approve 93% of permission prompts</a>. That number cuts two ways. It's the whole motivation for auto mode (if you're going to rubber-stamp, let an AI rubber-stamp on your behalf). It's also a quiet admission that a lot of readers think of the permission prompt as \"the thing keeping Claude from doing something bad.\" Reader, it is not the thing. It is one of several things, and the prompt is the only one you see.</p> <p>What I actually found, staring at this long enough to wr…</p>"
+    },
+    {
+      "link": "https://pickles.dev/the-sandbox-config-that-actually-works/",
+      "title": "The Sandbox Config That Actually Works",
+      "description": "I turned on Claude Code's sandbox two weeks ago expecting to turn it off within the hour. Two weeks in, I'm keeping it on. If you read ~/.claude/ Is Production , you know I care about not letting AI tools run loose on my machine. Sandbox is the feature that's supposed to help with that. On macOS, it wraps every Bash tool call in sandbox-exec (Apple's seatbelt sandboxing), restricting filesystem writes and network access at the OS level. Deny-default. If you don't explicitly allow a path or host,",
+      "date": "2026-04-14",
+      "topics": [
+        "sandboxing"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/25/78/2578bc40-4d9a-4ed6-aeea-3bc1a2fd4bb4/content/images/2026/04/glitch-kitchen-1776195324190.png\" alt=\"The Sandbox Config That Actually Works\"><p>I turned on Claude Code's <a href=\"https://code.claude.com/docs/en/sandboxing?ref=pickles.dev\">sandbox</a> two weeks ago expecting to turn it off within the hour. Two weeks in, I'm keeping it on.</p> <p>If you read <a href=\"https://pickles.dev/testing-claude-code-plugins-without-trashing-your-config/\">~/.claude/ Is Production</a>, you know I care about not letting AI tools run loose on my machine. Sandbox is the feature that's supposed to help with that. On macOS, it wraps every Bash tool call in <code>sandbox-exec</code> (Apple's <a href=\"https://reverse.put.as/wp-content/uploads/2011/09/Apple-Sandbox-Guide-v1.0.pdf?ref=pickles.dev\">seatbelt</a> sandboxing), restricting filesystem writes and network access at the OS level. Deny-default. If you don't explicitly allow a path or host,…</p>"
+    }
+  ]
+}

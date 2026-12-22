@@ -1,0 +1,38 @@
+{
+  "url": "https://lovethepenguin.com/rss/",
+  "posts": [
+    {
+      "link": "https://lovethepenguin.com/find-delete-old-large-log-files/",
+      "title": "find -mtime +7 -size +1M -delete: clearing old, oversized logs",
+      "description": "Scenario: /srv/kl-logs on a Docker host is filling the disk. The job is to delete every .log file under it, in any subdirectory, that is older than 7 days and larger than 1 MiB . Everything else stays: recent logs, small old logs, and the compressed .gz archives, however old or large they are. One find command does it. But every test in that command has a quirk, and you want to know them before you point -delete at a disk in production. This is the exercise \"Clear out the old, oversized logs\" (",
+      "date": "2026-11-18",
+      "topics": [
+        "logging",
+        "file-search",
+        "deletion"
+      ],
+      "description_html": "<img src=\"https://lovethepenguin.com/content/images/2026/11/find-delete-old-large-log-files-cover.png\" alt=\"find -mtime +7 -size +1M -delete: clearing old, oversized logs\"><p>Scenario: <code>/srv/kl-logs</code> on a Docker host is filling the disk. The job is to delete every <code>.log</code> file under it, in any subdirectory, that is <strong>older than 7 days and larger than 1 MiB</strong>. Everything else stays: recent logs, small old logs, and the compressed <code>.gz</code> archives, however old or large they are. One <code>find</code> command does it. But every test in that command has a quirk, and you want to know them before you point <code>-delete</code> at a disk in production.</p><p>This is the exercise <strong>\"Clear out the old, oversized logs\"</strong> (<code>lin…</code></p>"
+    },
+    {
+      "link": "https://lovethepenguin.com/systemd-203-exec-service-never-started/",
+      "title": "systemd status=203/EXEC: The Service That Never Started",
+      "description": "Logged into a box today and systemctl status greeted me with State: degraded and Failed: 1 units . One service had died, and it had died in a very specific way: status=203/EXEC . That status means the program never ran at all. Here is how to read it, why systemd is so quiet about the reason, and the one command that tells you straight away. The broken service comes from the exercise \"The service that never starts\" ( linux-002 ) in awesome_labs . That's my collection of hands-on labs that run on",
+      "date": "2026-11-16",
+      "topics": [
+        "systemd",
+        "unix-processes"
+      ],
+      "description_html": "<img src=\"https://lovethepenguin.com/content/images/2026/11/systemd-203-exec-service-never-started-cover.png\" alt=\"systemd status=203/EXEC: The Service That Never Started\"><p>Logged into a box today and <code>systemctl status</code> greeted me with <code>State: degraded</code> and <code>Failed: 1 units</code>. One service had died, and it had died in a very specific way: <code>status=203/EXEC</code>. That status means the program never ran at all. Here is how to read it, why systemd is so quiet about the reason, and the one command that tells you straight away.</p><p>The broken service comes from the exercise <strong>\"The service that never starts\"</strong> (<code>linux-002</code>) in <a href=\"https://github.com/kpatr1981/awesome_labs?ref=lovethepenguin.com\">awesome_labs</a>. That's my collection of hands-on labs that run on local…</p>"
+    },
+    {
+      "link": "https://lovethepenguin.com/git-find-the-first-bad-commit-with-a-one-liner/",
+      "title": "Git: Find the First Bad Commit With a One-Liner",
+      "description": "Scenario: a test fails on your current commit and you have no idea when it broke. This one-liner searches the whole Git history and prints just the hash of the commit that introduced the problem. git bisect start HEAD $(git rev-list --max-parents=0 HEAD) > /dev/null 2>&1 && git bisect run ./test.sh 2>&1 | grep -i ' is the first bad commit' | cut -d \" \" -f1 Output: 7a9f828538ddf19ba23389630bdf56b3b8e91d03 The test script test.sh is whatever tells a good commit from a bad one, and Git only looks a",
+      "date": "2026-11-09",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<img src=\"https://lovethepenguin.com/content/images/2026/11/git-find-the-first-bad-commit-with-a-one-liner-cover-1.png\" alt=\"Git: Find the First Bad Commit With a One-Liner\"><p>Scenario: a test fails on your current commit and you have no idea when it broke. This one-liner searches the whole Git history and prints just the hash of the commit that introduced the problem.</p><pre><code>git bisect start HEAD $(git rev-list --max-parents=0 HEAD) &gt; /dev/null 2&gt;&amp;1 &amp;&amp; git bisect run ./test.sh 2&gt;&amp;1 | grep -i ' is the first bad commit' | cut -d \" \" -f1</code></pre><p>Output:</p><pre><code>7a9f828538ddf19ba23389630bdf56b3b8e91d03</code></pre><h4>The test script</h4><p><code>test.sh</code> is whatever tells a good commit from a bad one, and Git only looks at its…</p>"
+    }
+  ]
+}

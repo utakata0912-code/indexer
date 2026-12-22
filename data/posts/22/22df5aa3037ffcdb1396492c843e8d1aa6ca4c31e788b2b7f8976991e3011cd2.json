@@ -1,0 +1,31 @@
+{
+  "url": "https://jerrington.me/atom.xml",
+  "posts": [
+    {
+      "link": "https://jerrington.me/posts/2025-12-23-grids-without-indices.html",
+      "title": "Grids without indices",
+      "description": "Posted on December 23, 2025 Working with grids in Haskell (or any purely functional language, I’m sure) can be pretty painful, but it doesn’t have to be. The reason it’s so painful is that we’re tempted to manipulate grids using indices. Now maybe if we’re using a nice array library such as vector , then index-based manipulations aren’t so gross, but in this article, I’ll show you a way to manipulate grids that is based on good ol’ lists, and which generalizes to structures beyond grids. A commo",
+      "date": "2025-12-23",
+      "topics": []
+    },
+    {
+      "link": "https://jerrington.me/posts/2025-10-19-refunctionalizing-an-integer.html",
+      "title": "Refunctionalizing an integer?",
+      "description": "Posted on October 19, 2025 First imagine that the OCaml type int is infinite. Now what happens when you refunctionalize an infinite datatype? Let make a concrete program to work with. This will be a stateful generator that outputs the integers, starting at 0 , and ending at an exclusive limit n . type 'a gen = { next : unit -> 'a option } let range n = let r = ref 0 in { next = fun () -> let i = !r in if i < n then Some (r := i+ 1 ; i) else None } This program stores an integer in a reference ce",
+      "date": "2025-10-19",
+      "topics": [
+        "programming"
+      ]
+    },
+    {
+      "link": "https://jerrington.me/posts/2025-07-31-depty-impl-part-2.html",
+      "title": "Implementing dependent types: how hard could it be? (Part 2)",
+      "description": "Posted on July 31, 2025 Short answer: hard, but not as hard as I thought. This is part 2 of a series of posts on the implementation of a dependently-typed lambda-calculus. In part 1, we discussed the need for normalization of terms, and used a powerful, extensible approach called Normalization by Evaluation to implement a normalization procedure. In this post, we’ll implement the typechecking procedure for our small calculus, and crucially use the normalization procedure to do. Bidirectional typ",
+      "date": "2025-07-31",
+      "topics": [
+        "type-systems",
+        "formal-logic"
+      ]
+    }
+  ]
+}

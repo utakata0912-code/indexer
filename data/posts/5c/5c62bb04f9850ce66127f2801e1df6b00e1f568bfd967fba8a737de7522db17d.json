@@ -1,0 +1,36 @@
+{
+  "url": "https://atfzl.com/index.xml",
+  "posts": [
+    {
+      "link": "https://atfzl.com/caching-indexhtml-in-a-service-worker-without-breaking-lazy-routes/",
+      "title": "Caching index.html in a Service Worker Without Breaking Lazy Routes",
+      "description": "Our app's HTML, JavaScript and CSS load with 0 bytes from the network. The service worker serves all of it from its cache, index.html included. That speed brings two problems: users run one deploy behind, and a lazy route can ask for a chunk that the last deploy deleted, which fails with Failed to fetch dynamically imported module . We fix both with a version file and one Vite plugin. This setup has run in production for two years. The examples come from that app. Note: Chrome 159, 2026-12-16. v",
+      "date": "2026-12-19",
+      "topics": [
+        "caching"
+      ],
+      "description_html": "<p>Our app's HTML, JavaScript and CSS load with 0 bytes from the network. The service worker serves all of it from its cache, <code>index.html</code> included. That speed brings two problems: users run one deploy behind, and a lazy route can ask for a chunk that the last deploy deleted, which fails with <code>Failed to fetch dynamically imported module</code>.</p> <p>We fix both with a version file and one Vite plugin. This setup has run in production for two years. The examples come from that app.</p> <p><em>Note: Chrome 159, 2026-12-16. <code>vi…</code></em></p>"
+    },
+    {
+      "link": "https://atfzl.com/coding-agents-need-better-systems/",
+      "title": "Coding agents need better systems, not smarter models",
+      "description": "If your team builds software with coding agents, the agents are rarely what holds you back. Your engineering system is: the information agents get, the power you give them, and the feedback loops that check their work. This post uses ideas from Donella Meadows' Thinking in Systems to show which parts of that system to fix first. TL;DR Agents are like people we can summon on demand. Put them in a weak system and they make the same mistakes people make. The answer is a better engineering system: c",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>If your team builds software with coding agents, the agents are rarely what holds you back. Your engineering system is: the information agents get, the power you give them, and the feedback loops that check their work. This post uses ideas from Donella Meadows' <a href=\"https://www.amazon.com/dp/1603580557\">Thinking in Systems</a> to show which parts of that system to fix first.</p> <h2>TL;DR</h2><ul> <li>Agents are like people we can summon on demand. Put them in a weak system and they make the same mistakes people make.</li> <li>The answer is a better engineering system: c…</li></ul>"
+    },
+    {
+      "link": "https://atfzl.com/micro-frontends-are-overkill/",
+      "title": "Micro frontends are overkill. Use static analysis instead.",
+      "description": "TL;DR If the only problem you're solving is \"multiple teams working in the same codebase without stepping on each other,\" you don't need micro frontends. An ESLint plugin that enforces module boundaries at lint time gives you the same isolation with a fraction of the complexity. At a previous company, I worked on the platform team. We had a micro frontend architecture: hundreds of packages, separate build pipelines, shared dependency management, managing tooling for each package: it becomes unwi",
+      "date": "2026-04-02",
+      "topics": [
+        "microservices"
+      ],
+      "description_html": "<h2>TL;DR</h2><p>If the only problem you're solving is \"multiple teams working in the same codebase without stepping on each other,\" you don't need micro frontends. An ESLint plugin that enforces module boundaries at lint time gives you the same isolation with a fraction of the complexity.</p> <p>At a previous company, I worked on the platform team. We had a micro frontend architecture: hundreds of packages, separate build pipelines, shared dependency management, managing tooling for each package: it becomes unwie…</p>"
+    }
+  ]
+}

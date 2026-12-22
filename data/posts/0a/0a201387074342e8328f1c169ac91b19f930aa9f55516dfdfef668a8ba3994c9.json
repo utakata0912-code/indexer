@@ -1,0 +1,35 @@
+{
+  "url": "https://admin.brennt.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://admin.brennt.net/what-got-me-thinking-regarding-the-the-files-are-editable-ai-trollpost",
+      "title": "What got me thinking regarding the \"The files are editable!\" AI trollpost",
+      "description": "Recently someone on Reddit made a satirical post, most likely, meant to troll people. Read it here , screenshot below. And, yeah, I get it. It's meant to trigger the anti-AI faction and mock them. I, however, read this and immediately had another sort of, well, not quite a thought, more of a feeling. A feeling of what could really become reality - or in some cases maybe already is. Current AI technology enables many people to create things they previously lacked the skills for. Things like image",
+      "date": "2026-11-29",
+      "topics": [],
+      "description_html": "<p>Recently someone on Reddit made a satirical post, most likely, meant to troll people. <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1y65hxs/the_files_are_editable/\">Read it here</a>, screenshot below.</p> <p><img src=\"https://admin.brennt.net/bl-content/uploads/pages/e38eada4135977e786df1c451d7f97f7/the-files-are-editable-png.png\"></p> <p>And, yeah, I get it. It's meant to trigger the anti-AI faction and mock them.</p> <p>I, however, read this and immediately had another sort of, well, not quite a thought, more of a feeling. A feeling of what could really become reality - or in some cases maybe already is.</p> <p>Current AI technology enables many people to create things they previously lacked the skills for. Things like images…</p>"
+    },
+    {
+      "link": "https://admin.brennt.net/never-add-commands-to-sudoers-without-parameters",
+      "title": "Never add commands to sudoers without parameters",
+      "description": "The server of a friend got hacked. Vulnerable web application, so the attacker had a local shell as the user the webserver ran under ( www-data ). Ok, but how did the attacker get root? Well.. Let's say that this line in /etc/sudoers.d/some-tool didn't help: www-data ALL=(ALL) NOPASSWD: /usr/bin/apt-get It was for some self-crafted maintenance tool to allow updating of the package lists via a webinterface. The attacker did run sudo -l listing all sudo rules for www-data and there the line above",
+      "date": "2026-10-29",
+      "topics": [
+        "sudo",
+        "security"
+      ],
+      "description_html": "<p>The server of a friend got hacked. Vulnerable web application, so the attacker had a local shell as the user the webserver ran under (<code>www-data</code>). Ok, but how did the attacker get root?</p> <p>Well.. Let's say that this line in <code>/etc/sudoers.d/some-tool</code> didn't help:</p> <pre><code>www-data ALL=(ALL) NOPASSWD: /usr/bin/apt-get</code></pre> <p>It was for some self-crafted maintenance tool to allow updating of the package lists via a webinterface. The attacker did run <code>sudo -l</code> listing all <code>sudo</code> rules for <code>www-data</code> and there the line above wa…</p>"
+    },
+    {
+      "link": "https://admin.brennt.net/yt-dlp-error-no-video-formats-found-and-how-i-learned-about-dash-and-that-my-yt-dlp-filter-could-be-improved",
+      "title": "yt-dlp error \"No video formats found\" and how I learned about DASH and that my yt-dlp filter could be improved",
+      "description": "I participated in an only workshop at the weekend and the organisers kindly provided the recording as an unlisted YouTube video. As I wanted to watch the video again at a later time I used my MeTube installation to download the YouTube video. Or rather: Tried to. As the download would fail. MeTube would say no requested formats could be found. The video however played nicely on YouTube!? The setup I use a self-hosted web frontend for yt-dlp in Docker called MeTube , configured through the YTDL_O",
+      "date": "2026-10-11",
+      "topics": [
+        "videos",
+        "web-video"
+      ],
+      "description_html": "<p>I participated in an only workshop at the weekend and the organisers kindly provided the recording as an unlisted YouTube video. As I wanted to watch the video again at a later time I used my <a href=\"https://github.com/alexta69/metube\">MeTube installation</a> to download the YouTube video. Or rather: Tried to.</p> <p>As the download would fail. MeTube would say no requested formats could be found. The video however played nicely on YouTube!?</p> <h2>The setup</h2> <p>I use a self-hosted web frontend for yt-dlp in Docker called <a href=\"https://github.com/alexta69/metube\">MeTube</a>, configured through the YTDL_OP…</p>"
+    }
+  ]
+}

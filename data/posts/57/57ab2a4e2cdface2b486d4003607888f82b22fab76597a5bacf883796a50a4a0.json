@@ -1,0 +1,33 @@
+{
+  "url": "https://ctrlspice.codes/index.xml",
+  "posts": [
+    {
+      "link": "https://ctrlspice.codes/claude-needs-a-telescope/",
+      "title": "Claude needs a telescope",
+      "description": "Many moons ago (2023) otel-desktop-viewer had a fairly predictable audience: humans writing and debugging code by hand. As we started handing more of that work to agents, an interface designed for the human visual cortex became a bit awkward. What good is a trace viewer to an agent? Turns out, they need feedback just as much as humans do, if not more! Without that feedback loop an agent is flying blind. Stopgaps like redirecting stdout to a file for your agent to read or grep work okay, but don’",
+      "date": "2026-11-26",
+      "topics": [
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://ctrlspice.codes/viewer-ui-improvements/",
+      "title": "11 UI improvements in otel-desktop-viewer",
+      "description": "The hyperfocus gods have been generous to me lately, but switching activities is hard, so most of that energy has gone directly into otel-desktop-viewer, and very little none has gone into writing about it. I’m working on longer posts about agent support (that I shipped without telling anyone, sorry 🇨🇦) and upgrading to DuckDB 2 (a native VARIANT type y’all). In the meantime, here’s a tour of UI improvements! 1. Look! A new theme! I loved the previous colour scheme ( Rosé Pine ), but accessibili",
+      "date": "2026-11-08",
+      "topics": [
+        "gui"
+      ]
+    },
+    {
+      "link": "https://ctrlspice.codes/building-trace-trees-with-recursive-ctes/",
+      "title": "Generating Trace Waterfalls with Recursive CTEs in DuckDB",
+      "description": "Jeremy Morrell @jeremymorrell.dev y’all @ctrlspice.bsky.social is doing some SQL dark magic with @duckdb.org . This builds and flattens a trace waterfall from the raw OpenTelemetry span data in one SQL query 🤯 (It even handles incomplete traces with orphan subtrees) August 23, 2025 I think dark magic is a bit generous. This is intermediate transmutation 1 at best, by which I mean graph traversal. A trace waterfall shows a request as nested operations over time. We don’t receive the data as a tre",
+      "date": "2026-09-10",
+      "topics": [
+        "graphs",
+        "duckdb"
+      ]
+    }
+  ]
+}

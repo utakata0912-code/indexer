@@ -1,0 +1,38 @@
+{
+  "url": "https://benword.com/feed",
+  "posts": [
+    {
+      "link": "https://benword.com/discourse-to-markdown-serve-your-forum-to-ai-agents",
+      "title": "Discourse to Markdown: Serve Your Forum to AI Agents",
+      "description": "I built roots/discourse-to-markdown , a Discourse plugin that does content negotiation on every forum route. Send Accept: text/markdown or append .md to any URL and you get Markdown back instead of HTML. What it does Every route a reader hits has a Markdown equivalent: Route HTML Markdown Topic /t/:slug/:id /t/:slug/:id.md Single post /t/:slug/:id/:post_number /t/:slug/:id/:post_number.md Category /c/:slug/:id /c/:slug/:id.md Tag /tag/:tag /tag/:tag.md Latest /latest /latest.md Top /top /top.md",
+      "date": "2026-04-21",
+      "topics": [
+        "forums",
+        "html"
+      ],
+      "description_html": "<p>I built <a href=\"https://github.com/roots/discourse-to-markdown\">roots/discourse-to-markdown</a>, a Discourse plugin that does <a href=\"https://benword.com/serving-markdown-to-ai-agents-via-accept-headers\">content negotiation</a> on every forum route. Send <code>Accept: text/markdown</code> or append <code>.md</code> to any URL and you get Markdown back instead of HTML.</p> <h2>What it does</h2> <p>Every route a reader hits has a Markdown equivalent:</p> <table> <thead> <tr> <th>Route</th> <th>HTML</th> <th>Markdown</th> </tr> </thead> <tbody> <tr> <td>Topic</td> <td><code>/t/:slug/:id</code></td> <td><code>/t/:slug/:id.md</code></td> </tr> <tr> <td>Single post</td> <td><code>/t/:slug/:id/:post_number</code></td> <td><code>/t/:slug/:id/:post_number.md</code></td> </tr> <tr> <td>Category</td> <td><code>/c/:slug/:id</code></td> <td><code>/c/:slug/:id.md</code></td> </tr> <tr> <td>Tag</td> <td><code>/tag/:tag</code></td> <td><code>/tag/:tag.md</code></td> </tr> <tr> <td>Latest</td> <td><code>/latest</code></td> <td><code>/latest.md</code></td> </tr> <tr> <td>Top</td> <td><code>/top</code></td> <td><code>/top.md</code></td> </tr> <tr> <td>H…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://benword.com/the-free-data-sitting-in-common-crawl",
+      "title": "The Free Data Sitting in Common Crawl",
+      "description": "Common Crawl crawls ~3 billion pages every few months and publishes all of it for free: pages, link graph, and ranks. A lot of paid SaaS is a nicer UI over data you could pull yourself. If you wanted to, nothing stops you from building the tool you’re paying for. Backlink tools like Ahrefs, Semrush, and Moz charge hundreds a month for who-links-to-whom data that’s in the domain edge file. Domain authority scores are a pagerank-ish function over that edge list. CC ships harmonic centrality and pa",
+      "date": "2026-04-20",
+      "topics": [
+        "web-crawlers",
+        "links"
+      ],
+      "description_html": "<p><a href=\"https://commoncrawl.org/\">Common Crawl</a> crawls ~3 billion pages every few months and publishes all of it for free: pages, link graph, and ranks. A lot of paid SaaS is a nicer UI over data you could pull yourself. If you wanted to, nothing stops you from building the tool you’re paying for.</p> <ul> <li><strong>Backlink tools</strong> like Ahrefs, Semrush, and Moz charge hundreds a month for who-links-to-whom data that’s in the domain edge file.</li> <li><strong>Domain authority scores</strong> are a pagerank-ish function over that edge list. CC ships harmonic centrality and pa…</li></ul>"
+    },
+    {
+      "link": "https://benword.com/serving-markdown-to-ai-agents-via-accept-headers",
+      "title": "Serving Markdown to AI Agents via Accept Headers",
+      "description": "Bun announced they started serving their documentation as raw Markdown to Claude Code instead of rendered HTML. The results were a 10× reduction in token usage. It’s a great idea. I immediately wanted to implement it on our roots.io docs. The catch: doing it correctly — parsing the Accept header properly, ranking by q-values, setting Vary: Accept so CDNs don’t poison caches, returning 406 Not Acceptable when appropriate — turned out to be more nuanced than a quick str_contains check. I ended up",
+      "date": "2026-04-18",
+      "topics": [
+        "markdown",
+        "http"
+      ],
+      "description_html": "<p><a href=\"https://x.com/bunjavascript/status/1839686605326569955\">Bun announced</a> they started serving their documentation as raw Markdown to Claude Code instead of rendered HTML. The results were a 10× reduction in token usage.</p> <p>It’s a great idea. I immediately wanted to implement it on our <a href=\"https://roots.io/\">roots.io</a> docs.</p> <p>The catch: doing it <em>correctly</em> — parsing the <code>Accept</code> header properly, ranking by q-values, setting <code>Vary: Accept</code> so CDNs don’t poison caches, returning <code>406 Not Acceptable</code> when appropriate — turned out to be more nuanced than a quick <code>str_contains</code> check. I ended up…</p>"
+    }
+  ]
+}

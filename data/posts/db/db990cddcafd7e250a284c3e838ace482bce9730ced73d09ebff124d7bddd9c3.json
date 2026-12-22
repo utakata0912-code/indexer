@@ -1,0 +1,38 @@
+{
+  "url": "https://gshell.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://gshell.dev/blog/wake-on-request-vllm/",
+      "title": "vLLM and suspend: 1-2 GB to disk per sleep instead of 31",
+      "description": "My GPU host alpha has 32 GB of VRAM in total (two RTX 5060 Ti 16 GB) and serves one model, Qwen4-35B-A3B, to coding agents and to an assistant I talk to from my phone. Most of the day nobody asks it anything, yet the whole machine keeps running. I want it off while there are no requests, and back by itself when one comes. Suspend to RAM (S3) with Wake-on-LAN does that. The catch is the GPU memory. Before the cards lose power, the NVIDIA driver copies every allocated buffer to disk, and on resume",
+      "date": "2026-12-17",
+      "topics": [
+        "gpu",
+        "suspend-and-wake",
+        "computer-memory"
+      ],
+      "description_html": "<p>My GPU host <code>alpha</code> has 32 GB of VRAM in total (two RTX 5060 Ti 16 GB) and serves one model, Qwen4-35B-A3B, to coding agents and to an assistant I talk to from my phone. Most of the day nobody asks it anything, yet the whole machine keeps running. I want it off while there are no requests, and back by itself when one comes.</p> <p>Suspend to RAM (S3) with Wake-on-LAN does that. The catch is the GPU memory. Before the cards lose power, the NVIDIA driver copies every allocated buffer to disk, and on resume…</p>"
+    },
+    {
+      "link": "https://gshell.dev/blog/parallel-agents-on-qwen4/",
+      "title": "Parallel agents on Qwen4: four coding agents on two RTX 5060 Ti",
+      "description": "In the Qwen4 post the best all-round setup for Qwen4-35B-A3B on two RTX 5060 Ti 16 GB was f10: NVFP4 on vLLM, tensor parallel, MTP 3, and two requests at once. Two is enough for one agent and its side requests. It is not enough for what I want next: several coding agents working on separate tasks at the same time, each of them in a session that often grows past 100K tokens before it compacts. So this time the question is not which engine is fastest, but how to serve one model to four agents at o",
+      "date": "2026-12-12",
+      "topics": [
+        "llms",
+        "ai-agents"
+      ],
+      "description_html": "<p>In <a href=\"https://gshell.dev/blog/qwen4-35b-rtx-5060-ti/\">the Qwen4 post</a> the best all-round setup for Qwen4-35B-A3B on two RTX 5060 Ti 16 GB was f10: NVFP4 on vLLM, tensor parallel, MTP 3, and two requests at once. Two is enough for one agent and its side requests. It is not enough for what I want next: several coding agents working on separate tasks at the same time, each of them in a session that often grows past 100K tokens before it compacts.</p> <p>So this time the question is not which engine is fastest, but how to serve one model to four agents at o…</p>"
+    },
+    {
+      "link": "https://gshell.dev/blog/claude-qwen-codex-local-llm/",
+      "title": "Claude Code, Qwen Code and Codex on the same local model",
+      "description": "Most people hear \"Claude Code\" and think of Anthropic: an account, a subscription, a bill per token. Codex means OpenAI, Qwen Code means Alibaba's Qwen. Here all three are the terminal clients, the command-line agents you start in a project directory, not the desktop or web apps that carry the same names. As such they are programs that send requests to an API, and all three can send them to an API you run yourself. Claude Code works against a local model with no Anthropic account at all; the pre",
+      "date": "2026-12-06",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>Most people hear \"Claude Code\" and think of Anthropic: an account, a subscription, a bill per token. Codex means OpenAI, Qwen Code means Alibaba's Qwen. Here all three are the terminal clients, the command-line agents you start in a project directory, not the desktop or web apps that carry the same names. As such they are programs that send requests to an API, and all three can send them to an API you run yourself. Claude Code works against a local model with no Anthropic account at all; <a href=\"https://gshell.dev/blog/claude-code-local-llm/\">the pre…</a></p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://notes.labordata.bunkum.us/feed.xml",
+  "posts": [
+    {
+      "link": "https://notes.labordata.bunkum.us/2026/12/11/cps-union-underreporting",
+      "title": "The CPS is very likely wrong about both the level and trend of unionization",
+      "description": "The Current Population Survey is the main source for data about union density. The data ultimately comes from a two-part question asked as part of the monthly survey. “On this job, are you a member of a labor union or of an employee association similar to a union?” “On this job, are you covered by a union or employee association contract?” The second question is only asked if the respondent says no to the membership question. The first question goes into CPS’s measure of union membership. The fi",
+      "date": "2026-12-11",
+      "topics": [
+        "labor-unions",
+        "census-data",
+        "surveys"
+      ],
+      "description_html": "<p>The Current Population Survey is the main source for data about union density. The data ultimately comes from a two-part question asked as part of the monthly survey.</p> <ol> <li>“On this job, are you a member of a labor union or of an employee association similar to a union?”</li> <li>“On this job, are you covered by a union or employee association contract?”</li> </ol> <p>The second question is only asked if the respondent says no to the membership question.</p> <p>The first question goes into CPS’s measure of union membership. The fi…</p>"
+    },
+    {
+      "link": "https://notes.labordata.bunkum.us/2026/07/16/duckdb-backend",
+      "title": "DuckDB backend for labordata",
+      "description": "Last month, I switched the backend database for labordata from SQLite to DuckDB for clearer and faster queries. Labordata should be easier to use and much snappier. Unfortunately, some older saved queries may not work because of changes between the SQL dialect. Please get in touch if you need help or have run into any other problems. Dialect Improvements SQLite’s minimalist SQL dialect and loose typing can lead to complicated queries. Here are two queries that both get the upper and lower bound",
+      "date": "2026-07-16",
+      "topics": [
+        "duckdb",
+        "sqlite"
+      ],
+      "description_html": "<p>Last month, I switched the backend database for labordata from <a href=\"https://en.wikipedia.org/wiki/SQLite\">SQLite</a> to <a href=\"https://en.wikipedia.org/wiki/DuckDB\">DuckDB</a> for clearer and faster queries.</p> <p>Labordata should be easier to use and much snappier. Unfortunately, some older saved queries may not work because of changes between the SQL dialect. Please get in touch if you need help or have run into any other problems.</p> <h2>Dialect Improvements</h2> <p>SQLite’s minimalist SQL dialect and loose typing can lead to complicated queries.</p> <p>Here are two queries that both get the upper and lower bound…</p>"
+    },
+    {
+      "link": "https://notes.labordata.bunkum.us/2026/06/15/lm30",
+      "title": "LM 30 (and recovered LM 10, 20, & 21)",
+      "description": "Labordata now has LM 30 data . These are forms that union officers and employees are supposed to submit to the Department of Labor if they have a financial interest or dealing that could pose a conflict of interest. I’ve not priortized this data previously, but I had to do some major refactors of the scrapers of the LM 10 , 20, and 21 data (which are now working again), and after those changes it was easy to add the LM 30 data, so I have. Speaking of the LM 20 and 21 data, I was thrilled to see",
+      "date": "2026-06-15",
+      "topics": [
+        "employment"
+      ],
+      "description_html": "<p><a href=\"https://labordata.bunkum.us\">Labordata</a> now has <a href=\"https://labordata.bunkum.us/lm30\">LM 30 data</a>. These are forms that union officers and employees are supposed to submit to the Department of Labor if they have a financial interest or dealing that could pose a conflict of interest.</p> <p>I’ve not priortized this data previously, but I had to do some major refactors of the scrapers of the <a href=\"https://labordata.bunkum.us/lm10\">LM 10</a>, <a href=\"https://labordata.bunkum.us/lm20\">20, and 21</a> data (which are now working again), and after those changes it was easy to add the LM 30 data, so I have.</p> <p>Speaking of the LM 20 and 21 data, I was thrilled to see th…</p>"
+    }
+  ]
+}

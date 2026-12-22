@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.schuetze.link/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.schuetze.link/notes-on-pep-740-attestations/",
+      "title": "Notes on implementing PEP 740 Attestations",
+      "description": "We’re adding PEP 740 attestations in uv, so I thought I share my notes on how the process works, step by step. I’m assuming you’re using libraries for the cryptography itself, so I’ll only cover the JSON-level steps. These are notes, they are not really polished. They also still use the P-256 keys that PyPI and Sigstore require. This work has unlucky timing: We started this work before NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems was publishe",
+      "date": "2026-12-18",
+      "topics": [
+        "cryptography",
+        "public-key-crypto",
+        "post-quantum"
+      ],
+      "description_html": "<p>We’re adding PEP 740 attestations in uv, so I thought I share my notes on how the process works, step by step. I’m assuming you’re using libraries for the cryptography itself, so I’ll only cover the JSON-level steps. These are notes, they are not really polished. They also still use the P-256 keys that PyPI and Sigstore require.</p> <p>This work has unlucky timing: We started this work before <a href=\"https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation\">NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems</a> was publishe…</p>"
+    },
+    {
+      "link": "https://blog.schuetze.link/what-makes-uv-slow/",
+      "title": "What makes uv slow?",
+      "description": "A lot has been said about uv being fast, but not about how and when uv is slow. Let's talk about both. The paragraphs are in no particular order, except the first two (overview and benchmarks) and the last one (tooling). Overview We get a lot of questions what the hidden magic for uv's performance is, or if there are shortcuts we're taking, but in practice it's mainly two things: Trying optimizations that worked well for others, and a loop of profile , poke at the code , benchmark , PR, repeat.",
+      "date": "2026-11-07",
+      "topics": [],
+      "description_html": "<p>A lot has been said about uv being fast, but not about how and when uv is slow. Let's talk about both.</p> <p>The paragraphs are in no particular order, except the first two (overview and benchmarks) and the last one (tooling).</p> <h2><a href=\"https://blog.schuetze.link/what-makes-uv-slow/#overview\">Overview</a></h2> <p>We get a lot of questions what the hidden magic for uv's performance is, or if there are shortcuts we're taking, but in practice it's mainly two things: Trying optimizations that worked well for others, and a loop of <a href=\"https://github.com/mstange/samply\">profile</a>, <a href=\"https://jyn.dev/i-m-just-having-fun/\">poke at the code</a>, <a href=\"https://github.com/sharkdp/hyperfine\">benchmark</a>, PR, repeat.</p> <img src=\"https://blog.schuetze.link/what-makes-uv-slow/platypus-no-background.png\" alt=\"A blue-purple python packaging platypus in flannel and trousers carrying an stack of packages almost toppling over\"> <p>Fig…</p>"
+    },
+    {
+      "link": "https://blog.schuetze.link/friction-in-packaging-peps/",
+      "title": "Friction in the Python Packaging Standards Process",
+      "description": "This post is about shortcomings in the python packaging PEP process. With a process to make governance decisions , i'm writing this to start a discussion about how we can improve the process. This post is intentionally light on suggestions and focuses on the problems instead. Editing comes first To propose a PEP, you need to follow the template outlined in PEP 1 . Before you get to propose the PEP, you have to pass an editing step. It means spending a significant amount of time polishing a text",
+      "date": "2026-11-01",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>This post is about shortcomings in the python packaging PEP process. With a <a href=\"https://peps.python.org/pep-0772/\">process to make governance decisions</a>, i'm writing this to start a discussion about how we can improve the process. This post is intentionally light on suggestions and focuses on the problems instead.</p> <p><strong>Editing comes first</strong> To propose a PEP, you need to follow the template outlined in <a href=\"https://peps.python.org/pep-0001/\">PEP 1</a>. Before you get to propose the PEP, you have to pass an editing step. It means spending a significant amount of time polishing a text th…</p>"
+    }
+  ]
+}

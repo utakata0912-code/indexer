@@ -1,0 +1,37 @@
+{
+  "url": "https://www.christianengvall.se/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.christianengvall.se/writing/miscellaneous/new-site-design/",
+      "title": "A fresh design for the site",
+      "description": "I’ve given christianengvall.se a fresh design. The site had been running on the same WordPress-migrated theme for years. I rebuilt it from the ground up as a light, calm portfolio — new typography (Outfit for headlines, IBM Plex for everything else), a green accent, and a lot less visual noise. It’s still a static Jekyll site, so it stays fast and simple to maintain. What changed A proper portfolio front page that leads with the work, plus a cleaner writing index you can filter by topic. Reorgan",
+      "date": "2026-10-19",
+      "topics": [
+        "website-redesign"
+      ],
+      "description_html": "<p>I’ve given christianengvall.se a fresh design.</p> <p>The site had been running on the same WordPress-migrated theme for years. I rebuilt it from the ground up as a light, calm portfolio — new typography (Outfit for headlines, IBM Plex for everything else), a green accent, and a lot less visual noise. It’s still a static Jekyll site, so it stays fast and simple to maintain.</p> <h2>What changed</h2> <ul> <li><strong>A proper portfolio front page</strong> that leads with the work, plus a cleaner writing index you can filter by topic.</li> <li><strong>Reorgan…</strong></li></ul>"
+    },
+    {
+      "link": "https://www.christianengvall.se/writing/javascript/setting-up-cypress-for-a-react-application/",
+      "title": "Setting up Cypress for a React application",
+      "description": "I took the lead on setting up Cypress for end-to-end testing in a React + Vite + TypeScript application. The app is a shipping logistics portal and the test suite now covers 31 test files across the application. Here is how I approached the setup. Installing Cypress pnpm add -D cypress Then add scripts to package.json : \"cy:open\" : \"cypress open\" , \"cy:open:frontend\" : \"cypress open --env CYPRESS_BASE=frontend\" , \"cy:open:localhost\" : \"cypress open --env CYPRESS_BASE=localhost\" , \"cy:run\" : \"cyp",
+      "date": "2026-03-11",
+      "topics": [
+        "testing",
+        "react"
+      ],
+      "description_html": "<p>I took the lead on setting up <a href=\"https://www.cypress.io/\">Cypress</a> for end-to-end testing in a React + Vite + TypeScript application. The app is a shipping logistics portal and the test suite now covers 31 test files across the application. Here is how I approached the setup.</p> <h2>Installing Cypress</h2> <pre><code>pnpm add -D cypress</code></pre> <p>Then add scripts to <strong>package.json</strong>:</p> <pre><code>\"cy:open\": \"cypress open\",\n\"cy:open:frontend\": \"cypress open --env CYPRESS_BASE=frontend\",\n\"cy:open:localhost\": \"cypress open --env CYPRESS_BASE=localhost\",\n\"cy:run\": \"cypress run…</code></pre>"
+    },
+    {
+      "link": "https://www.christianengvall.se/writing/miscellaneous/update-pihole-docker/",
+      "title": "Update pihole running in a Docker container",
+      "description": "The Pihole web interface tells you to run pihole -up to get the latest version. But if you are running pihole as a docker container we need to do it a little bit different. To update pihole; Open a terminal and do the following: Stop the container: docker stop pihole Pull the latest Pihole docker pull pihole/pihole Remove your existing pihole container docker rm -f pihole Start container #Depending on how you set it up you might run ./docker-run.sh #or docker run pihole/pihole After updating thi",
+      "date": "2022-07-03",
+      "topics": [
+        "docker",
+        "software-releases"
+      ],
+      "description_html": "<p>The Pihole web interface tells you to run <code>pihole -up</code> to get the latest version. But if you are running <a href=\"https://github.com/pi-hole/docker-pi-hole#upgrading-persistence-and-customizations\">pihole as a docker container we need to do it a little bit different.</a></p> <p>To update pihole; Open a terminal and do the following:</p> <p>Stop the container:</p> <pre><code>docker stop pihole</code></pre> <p>Pull the latest Pihole</p> <pre><code>docker pull pihole/pihole</code></pre> <p>Remove your existing pihole container</p> <pre><code>docker rm -f pihole</code></pre> <p>Start container</p> <pre><code>#Depending on how you set it up you might run\n./docker-run.sh\n\n#or\n\ndocker run pihole/pihole</code></pre> <p>After updating thi…</p>"
+    }
+  ]
+}

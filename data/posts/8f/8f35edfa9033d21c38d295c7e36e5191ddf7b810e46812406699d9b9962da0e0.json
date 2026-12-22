@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.sly.so/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://sly.so/blog/actually-the-referer-that-bought-provenance.html",
+      "title": "Actually, the 403 Answered the Wrong Question: Three Days of a Distributed Fetch",
+      "description": "A refusal count is an easy number to love. It goes up when a defense works, and it fits on a dashboard. It does not tell you what was still served. Over three days we counted 1,637 successful responses on a repository file-view route whose sibling route was refused 1,098 times out of 1,098. The served route entered the ledger through the batch detector's local rule, which does not match the shared rule printed later in this post. The difference was not one clean detector verdict; it was a claim",
+      "date": "2026-12-02",
+      "topics": [
+        "backend-performance"
+      ],
+      "description_html": "<p>A refusal count is an easy number to love. It goes up when a defense works, and it fits on a dashboard. It does not tell you what was still served.</p> <p>Over three days we counted 1,637 successful responses on a repository file-view route whose sibling route was refused 1,098 times out of 1,098. The served route entered the ledger through the batch detector's local rule, which does not match the shared rule printed later in this post. The difference was not one clean detector verdict; it was a claim…</p>"
+    },
+    {
+      "link": "https://sly.so/blog/actually-the-100-microsecond-safety-net-was-the-bug.html",
+      "title": "Actually, the 100 Microsecond Safety Net Was the Bug, and What Rebuilding the Measurement Taught Us About Broadcast Channels",
+      "description": "Twenty threads calling recv() on a broadcast channel burned roughly a quarter of a CPU on an idle machine. The library's own README warned about it. The cause was a single constant: SPINTIME = 100_000 nanoseconds, used as the timeout on thread::park_timeout . Every parked thread woke ten thousand times a second for nothing. The fix was the smaller part of the problem. Once the idle number was right, the next question was which channel to use. Answering it meant rebuilding the benchmark, because",
+      "date": "2026-12-01",
+      "topics": [
+        "outages",
+        "multi-threading"
+      ],
+      "description_html": "<p>Twenty threads calling <code>recv()</code> on a broadcast channel burned roughly a quarter of a CPU on an idle machine. The library's own README warned about it. The cause was a single constant: <code>SPINTIME = 100_000</code> nanoseconds, used as the timeout on <code>thread::park_timeout</code>. Every parked thread woke ten thousand times a second for nothing.</p> <p>The fix was the smaller part of the problem. Once the idle number was right, the next question was which channel to use. Answering it meant rebuilding the benchmark, because t…</p>"
+    },
+    {
+      "link": "https://sly.so/blog/actually-aim-where-the-line-will-be.html",
+      "title": "Actually, Aim Where the Line Will Be — Predictive Diff Estimation in a Streaming Edit Card",
+      "description": "⚠️ Banner : this is an engineering log. The geometry figures are measured against the shipped build of the r coding harness on one machine; the timing figures are a property of one provider's delivery pattern and are marked as such. Nothing here is a benchmark of anything but this card. TL;DR: A live diff card has to predict its own height before it has the diff. Its height is decided by the provisional rows drawn mid-stream, the authoritative rows drawn at the settle, and the band that holds th",
+      "date": "2026-10-10",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "<blockquote> <p>⚠️ <strong>Banner</strong>: this is an engineering log. The geometry figures are measured against the shipped build of the <code>r</code> coding harness on one machine; the timing figures are a property of one provider's <em>delivery pattern</em> and are marked as such. Nothing here is a benchmark of anything but this card.</p> </blockquote> <p><strong>TL;DR:</strong> A live diff card has to predict its own height before it has the diff. Its height is decided by the provisional rows drawn mid-stream, the authoritative rows drawn at the settle, and the band that holds the…</p>"
+    }
+  ]
+}

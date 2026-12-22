@@ -1,0 +1,37 @@
+{
+  "url": "https://aldur.blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://aldur.blog/articles/2026/10/24/single-app-vms-in-chromeos",
+      "title": "A poor man’s Qubes OS",
+      "description": "We have talked about wrapping AutoFirma into its own VM to prevent it from modifying the host’s keychain and to keep it properly packaged and configured. I liked the approach and I have recently extended it to a few more things: I now use WhatsApp and Signal in single-app VMs in ChromeOS. Through this setup I’ll be able to access those services as long as I have one of my hardware keys and a recent-enough VM backup. When I started playing around with the idea, I wanted to achieve the equivalent",
+      "date": "2026-10-24",
+      "topics": [
+        "security-keys"
+      ],
+      "description_html": "<p>We have talked about wrapping <a href=\"https://aldur.blog/micros/2026/09/22/a-vm-guest-for-autofirma/\">AutoFirma into its own VM</a> to prevent it from modifying the host’s keychain and to keep it properly packaged and configured. I liked the approach and I have recently extended it to a few more things: I now use WhatsApp and Signal in single-app VMs in ChromeOS. Through this setup I’ll be able to access those services as long as I have one of my hardware keys and a recent-enough VM backup.</p> <p>When I started playing around with the idea, I wanted to achieve the equivalent…</p>"
+    },
+    {
+      "link": "https://aldur.blog/articles/2026/10/05/offline-local-inference-on-macos",
+      "title": "Offline local inference on macOS",
+      "description": "Local inference lets me run agentic workflows on sensitive data (e.g., financial or health records) while keeping both the computation and the data offline. That’s my number one reason for it: confidentiality . Ensuring that (rogue) agents don’t wander around is a hot topic . My setup pairs: Sandboxed inference on macOS , which uses seatbelt to harden the runtime and prevent remote connections. An offline Apple container that bundles pi and a few useful tools in a NixOS image. Zebra stripes repr",
+      "date": "2026-10-05",
+      "topics": [
+        "mac",
+        "ai-agents"
+      ],
+      "description_html": "<p>Local inference lets me run agentic workflows on sensitive data (e.g., financial or health records) while keeping both the computation and the data offline. That’s my number one reason for it: <em>confidentiality</em>.</p> <p>Ensuring that (rogue) agents don’t wander around is a <a href=\"https://blog.cryptographyengineering.com/2026/09/30/is-sandboxing-sufficient-to-contain-rogue-agents/\">hot topic</a>. My setup pairs:</p> <ol> <li><a href=\"https://aldur.blog/articles/2026/03/12/sandboxing-local-models-on-macos\">Sandboxed inference on macOS</a>, which uses <code>seatbelt</code> to harden the runtime and prevent remote connections.</li> <li>An <em>offline</em> <a href=\"https://aldur.blog/articles/2026/06/11/nixos-for-apple-container\">Apple container</a> that bundles <code>pi</code> and a few useful tools in a NixOS image.</li> </ol> <p> <img src=\"https://aldur.blog/images/sandboxed-ai.svg\" alt=\"A diagram showing a sandboxed llama-cpp server and an offline pi agent running in Apple container, everything under macOS.\"> <em>Zebra stripes represe…</em></p>"
+    },
+    {
+      "link": "https://aldur.blog/articles/2025/10/29/nixos-baguette-images-in-chromeos",
+      "title": "NixOS Baguette images in ChromeOS",
+      "description": "Baguette 🥖 allows running VM images in ChromeOS. It supersedes Crostini , which used to run containers through LXC, and gives users better performance and more freedom (e.g., to run Kubernetes without KVM or access the GPU). The nixos-crostini repository already includes the magic glue to build NixOS containers that fully integrate with Crostini. When someone asked if it would be possible to support Baguette as well, I peeked at what that would take. This post describes the results. tl;dr : You",
+      "date": "2026-09-03",
+      "topics": [
+        "nix",
+        "containers"
+      ],
+      "description_html": "<p><a href=\"https://developers.google.com/chromeos/app-development/develop/news\"><em>Baguette</em> 🥖</a> allows running VM images in ChromeOS. It supersedes <a href=\"https://www.chromium.org/chromium-os/developer-library/guides/containers/containers-and-vms/#Crostini\">Crostini</a>, which used to run containers through LXC, and gives users better performance and more freedom (e.g., to run Kubernetes without KVM or access the GPU).</p> <p>The <a href=\"https://github.com/aldur/nixos-crostini\"> <code>nixos-crostini</code></a> repository already includes the magic glue to build NixOS containers that fully integrate with Crostini. When <a href=\"https://github.com/aldur/nixos-crostini/issues/1\"> someone asked</a> if it would be possible to support Baguette as well, I peeked at what that would take. This post describes the results.</p> <p><em>tl;dr</em>: You ca…</p>"
+    }
+  ]
+}

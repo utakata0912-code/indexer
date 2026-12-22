@@ -1,0 +1,37 @@
+{
+  "url": "http://fitzgeraldnick.com/weblog/feeds/latest-atom/",
+  "posts": [
+    {
+      "link": "http://fitzgeraldnick.com/2026/06/01/structure-aware-fuzzing-experiment.html",
+      "title": "A Structure-Aware Fuzzing Experiment",
+      "description": "Structure-aware fuzzing can better exercise the system under test (SUT) by crafting inputs in the format expected by the SUT, rather than throwing pseudorandom bytes against it. That is, it avoids “shallow” inputs that the SUT will reject early (for example, syntactically invalid source text when fuzzing a programming language’s compiler) and only produces inputs that go “deep” into the SUT (e.g. programs that type-check and exercise the mid-end optimizer and backend code generator). The Rust fu",
+      "date": "2026-06-01",
+      "topics": [
+        "fuzzing",
+        "compilers"
+      ],
+      "description_html": "<p>Structure-aware fuzzing can better exercise the system under test (SUT) by crafting inputs in the format expected by the SUT, rather than throwing pseudorandom bytes against it. That is, it avoids “shallow” inputs that the SUT will reject early (for example, syntactically invalid source text when fuzzing a programming language’s compiler) and only produces inputs that go “deep” into the SUT (e.g. programs that type-check and exercise the mid-end optimizer and backend code generator). The Rust fu…</p>"
+    },
+    {
+      "link": "http://fitzgeraldnick.com/2025/11/19/inliner.html",
+      "title": "A Function Inliner for Wasmtime and Cranelift",
+      "description": "Note: I cross-posted this to the Bytecode Alliance blog . Function inlining is one of the most important compiler optimizations, not because of its direct effects, but because of the follow-up optimizations it unlocks. It may reveal, for example, that an otherwise-unknown function parameter value is bound to a constant argument, which makes a conditional branch unconditional, which in turn exposes that the function will always return the same value. Inlining is the catalyst of modern compiler op",
+      "date": "2025-11-19",
+      "topics": [
+        "compilers",
+        "programming-languages"
+      ],
+      "description_html": "<blockquote> <p><em>Note: I cross-posted this to the <a href=\"https://bytecodealliance.org/articles/inliner\">Bytecode Alliance blog</a>.</em></p> </blockquote> <p>Function inlining is one of the most important compiler optimizations, not because of its direct effects, but because of the follow-up optimizations it unlocks. It may reveal, for example, that an otherwise-unknown function parameter value is bound to a constant argument, which makes a conditional branch unconditional, which in turn exposes that the function will always return the same value. Inlining is the catalyst of modern compiler opt…</p>"
+    },
+    {
+      "link": "http://fitzgeraldnick.com/2024/09/10/new-stack-maps-for-wasmtime.html",
+      "title": "New Stack Maps for Wasmtime and Cranelift",
+      "description": "Note: This post was originally published on the Bytecode Alliance blog . As part of implementing the WebAssembly garbage collection proposal in Wasmtime, which is an ongoing process, we’ve overhauled the stack map infrastructure in Cranelift. This post will explain what stack maps are, why we needed to change them, and how the new stack maps work. Wasmtime is a lightweight WebAssembly runtime that is fast, secure, and standards-compliant. Cranelift is its compiler backend, which aims to strike a",
+      "date": "2024-09-10",
+      "topics": [
+        "webassembly"
+      ],
+      "description_html": "<blockquote> <p>Note: This post was originally published on the <a href=\"https://bytecodealliance.org/articles/new-stack-maps-for-wasmtime\">Bytecode Alliance blog</a>.</p> </blockquote> <p>As part of implementing the WebAssembly garbage collection proposal in Wasmtime, which is an ongoing process, we’ve overhauled the stack map infrastructure in Cranelift. This post will explain what stack maps are, why we needed to change them, and how the new stack maps work.</p> <p><a href=\"https://wasmtime.dev/\">Wasmtime</a> is a lightweight WebAssembly runtime that is fast, secure, and standards-compliant. <a href=\"https://cranelift.dev/\">Cranelift</a> is its compiler backend, which aims to strike a…</p>"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.drewhyde.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://drewhyde.io/blog/envsave-conductor-worktrees",
+      "title": "Envsave: keeping secrets across worktrees",
+      "description": "I've started using Conductor recently and it's been great. You give each coding agent its own Git worktree, set them off on different bits of work and they all crack on without trampling over each other's files. It's now my daily driver. But in learning to work with worktrees, I've found one recurring gripe: env files. Files like .env.local are gitignored, because committing your API keys to GitHub is generally a bad idea. The downside is they don't follow you into new worktrees either. So if I",
+      "date": "2026-08-29",
+      "topics": [
+        "git",
+        "github",
+        "files"
+      ],
+      "description_html": "<p>I've started using <a href=\"https://conductor.build/\">Conductor</a> recently and it's been great. You give each coding agent its own Git worktree, set them off on different bits of work and they all crack on without trampling over each other's files. It's now my daily driver.</p> <p>But in learning to work with worktrees, I've found one recurring gripe: env files.</p> <p>Files like <code>.env.local</code> are gitignored, because committing your API keys to GitHub is generally a bad idea. The downside is they don't follow you into new worktrees either.</p> <p>So if I…</p>"
+    },
+    {
+      "link": "https://drewhyde.io/blog/cc-alias-claude-code",
+      "title": "Bonnie and Claude: Aliasing --dangerously-skip-permissions",
+      "description": "There's a flag in Claude Code called --dangerously-skip-permissions . It does exactly what it sounds like. Instead of Claude asking you \"can I run this command?\" or \"can I edit this file?\" every thirty seconds, it just... does it. No prompts, no confirmation dialogs, no safety net. The first time I used it I was nervous. The flag has \"dangerously\" right there in the name — that implies danger. But I was spinning up a new project and got bored of typing out --dangerously-skip-permissions every si",
+      "date": "2026-03-05",
+      "topics": [
+        "permissions",
+        "claude",
+        "claude-code"
+      ],
+      "description_html": "<p>There's a flag in Claude Code called <code>--dangerously-skip-permissions</code>. It does exactly what it sounds like. Instead of Claude asking you \"can I run this command?\" or \"can I edit this file?\" every thirty seconds, it just... does it. No prompts, no confirmation dialogs, no safety net.</p> <p>The first time I used it I was nervous. The flag has \"dangerously\" right there in the name — that implies danger. But I was spinning up a new project and got bored of typing out <code>--dangerously-skip-permissions</code> every sin…</p>"
+    },
+    {
+      "link": "https://drewhyde.io/blog/claude-code-beep-hooks",
+      "title": "Making Claude Beep: a dive into hooks with Claude Code",
+      "description": "So I have ADHD and whilst Claude Code is a great tool for my short-lived attention span, it takes anywhere from a few seconds to dozens of minutes to finish a task, and in that time I’ll inevitably find something else to focus on: Twitter (I’ll never call it X), Hacker News, or exploring a map of Malta. You get the picture. By the time I remember I was supposed to be prompting, it's been fifteen minutes and Claude has been sat there patiently waiting for me to get my arse in gear. So I wanted a",
+      "date": "2026-02-28",
+      "topics": [
+        "claude-code",
+        "claude"
+      ],
+      "description_html": "<p>So I have ADHD and whilst Claude Code is a great tool for my short-lived attention span, it takes anywhere from a few seconds to dozens of minutes to finish a task, and in that time I’ll inevitably find something else to focus on: Twitter (I’ll never call it X), Hacker News, or exploring a map of Malta. You get the picture.⁠</p> <p>By the time I remember I was supposed to be prompting, it's been fifteen minutes and Claude has been sat there patiently waiting for me to get my arse in gear.</p> <p>So I wanted a…</p>"
+    }
+  ]
+}

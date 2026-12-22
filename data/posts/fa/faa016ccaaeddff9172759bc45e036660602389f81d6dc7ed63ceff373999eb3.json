@@ -1,0 +1,37 @@
+{
+  "url": "https://andrea.corbellini.name/feed.atom",
+  "posts": [
+    {
+      "link": "https://andrea.corbellini.blog/2026/10/20/new-domain/",
+      "title": "This blog has moved to a new domain",
+      "description": "TL;DR: This blog has moved from https://andrea.corbellini .name to https://andrea.corbellini .blog . Please update all URLs pointing to this blog, and sorry for the inconvenience. Me and .name Back in 2014 (12 years ago), I wanted to claim my small slice of the internet, and so I purchased my first personal domain name, where I would have hosted my blog: andrea.corbellini.name . To be honest with you, I would have liked a more creative domain name, but I’m notoriously not good at giving names to",
+      "date": "2026-10-20",
+      "topics": [
+        "domain-names",
+        "blog-migration"
+      ],
+      "description_html": "<p><strong>TL;DR:</strong> This blog has moved from <a href=\"https://andrea.corbellini.name\">https://andrea.corbellini<strong>.name</strong></a> to <a href=\"https://andrea.corbellini.blog\">https://andrea.corbellini<strong>.blog</strong></a>. Please update all URLs pointing to this blog, and sorry for the inconvenience.</p> <h1>Me and .name</h1> <p>Back in 2014 (12 years ago), I wanted to claim my small slice of the internet, and so I purchased my first personal domain name, where I would have hosted my blog: <code>andrea.corbellini.name</code>. To be honest with you, I would have liked a more creative domain name, but I’m notoriously not good at giving names to thi…</p>"
+    },
+    {
+      "link": "https://andrea.corbellini.blog/2025/09/09/testing-crash-recovery-features-in-ci/",
+      "title": "Testing crash recovery features in a CI environment",
+      "description": "About two years ago I wrote a Rust crate to fulfill this promise: If a crash occurs while updating a file, the file either contains the old contents, or the new contents, nothing in between. This crate essentially solves the following problem: when you update a file, generally you open it, truncate it, write to it block-by-block, and eventually close it. The problem with this process is that if a crash occurs at any point during this process (the program segfaults, the kernel panics, the machine",
+      "date": "2025-09-09",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>About two years ago I wrote a Rust crate to fulfill this promise:</p> <blockquote> <p>If a crash occurs while updating a file, the file either contains the old contents, or the new contents, nothing in between.</p> </blockquote> <p>This crate essentially solves the following problem: when you update a file, generally you open it, truncate it, write to it block-by-block, and eventually close it. The problem with this process is that if a crash occurs at any point during this process (the program segfaults, the kernel panics, the machine…</p>"
+    },
+    {
+      "link": "https://andrea.corbellini.blog/2025/08/20/it-will-take-decades-to-undo-the-damage-done-by-ai/",
+      "title": "It will take decades to undo the damage done by \"AI\"",
+      "description": "Many business owners in the software development industry are investing a lot into LLM bots, marketed as “generative AI”. Some of them go as far as forcing software developers to use such tools under the threat of being fired if they don’t comply. After all, why shouldn’t they? This technology has a catchy name, it produces very convincing output that sometimes is correct (or close to being correct), and companies producing these tools are very good at downplaying their limitations and at promis",
+      "date": "2025-08-20",
+      "topics": [
+        "ai",
+        "llms"
+      ],
+      "description_html": "<p>Many business owners in the software development industry are investing a lot into LLM bots, marketed as “generative AI”. Some of them go as far as <em>forcing</em> software developers to use such tools under the threat of being fired if they don’t comply. After all, why shouldn’t they? This technology has a catchy name, it produces very convincing output that sometimes is correct (or close to being correct), and companies producing these tools are very good at downplaying their limitations and at promis…</p>"
+    }
+  ]
+}

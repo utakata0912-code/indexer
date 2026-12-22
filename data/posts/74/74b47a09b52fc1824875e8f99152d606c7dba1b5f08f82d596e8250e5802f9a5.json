@@ -1,0 +1,34 @@
+{
+  "url": "https://ily.rs/rss.xml",
+  "posts": [
+    {
+      "link": "https://ily.rs/inflect/",
+      "title": "inflect-rs",
+      "description": "Making RUST-RL years ago I struggled for a long time trying to get grammar right in the message log. I made some a(foo) function that appended a or an before the word and it ended up being right some of the time but it wasn’t really reliable at all. I had some other similar function for pluralisation, pl(\"apple\") , which was even less reliable, and then eventually I swapped over to just specifically declaring what the plural was of everything because it was less effort. I used inflect for the sa",
+      "date": "2026-10-15",
+      "topics": [
+        "spelling",
+        "rust"
+      ],
+      "description_html": "<p>Making RUST-RL years ago I struggled for a long time trying to get grammar right in the message log. I made some <code>a(foo)</code> function that appended <code>a</code> or <code>an</code> before the word and it ended up being right some of the time but it wasn’t really reliable at all. I had some other similar function for pluralisation, <code>pl(\"apple\")</code>, which was even less reliable, and then eventually I swapped over to just specifically declaring what the plural was of everything because it was less effort.</p> <p>I used <a href=\"https://pypi.org/project/inflect/\">inflect</a> for the sam…</p>"
+    },
+    {
+      "link": "https://ily.rs/versioning/",
+      "title": "Versioning",
+      "description": "I like MAJOR.YEAR.WEEK[.PATCH] . SemVer’s major number is too important to lose to know if something is breaking or not, but all the other numbers are pretty meaningless. Knowing what date something released with calendar versioning is usually just as meaningless (especially if something is feature complete) but at least it conveys slightly more information. 0.26.42 0.26.42.2 0.26.43 1.26.44 1.27.1 1.27.4 2.27.4 etc.",
+      "date": "2026-10-15",
+      "topics": [
+        "version-control"
+      ],
+      "description_html": "<p>I like <code>MAJOR.YEAR.WEEK[.PATCH]</code>.</p> <p>SemVer’s major number is too important to lose to know if something is breaking or not, but all the other numbers are pretty meaningless. Knowing what date something released with calendar versioning is usually just as meaningless (especially if something is feature complete) but at least it conveys slightly more information.</p> <ul> <li>0.26.42</li> <li>0.26.42.2</li> <li>0.26.43</li> <li>1.26.44</li> <li>1.27.1</li> <li>1.27.4</li> <li>2.27.4</li> <li>etc.</li> </ul> "
+    },
+    {
+      "link": "https://ily.rs/lite/",
+      "title": "lite.ily.rs",
+      "description": "I’ve just got around to setting up a mirror of this site over at lite.ily.rs . It’s a text-only version of the site with no JavaScript and more or less zero CSS. It was far easier to set up (and maintain) than I envisioned. I made a lite config for Zola which is pretty much identical to my standard config, except it has an extra bit of metadata saying that lite is true; and everywhere that the sites need to diverge there’s an if-else checking if we’re currently lite or not. lite.ily.rs/blog/rl (",
+      "date": "2026-07-02",
+      "topics": [],
+      "description_html": "<p>I’ve just got around to setting up a mirror of this site over at <a href=\"https://lite.ily.rs/lite\">lite.ily.rs</a>. It’s a text-only version of the site with no JavaScript and more or less zero CSS.</p> <p>It was far easier to set up (and maintain) than I envisioned. I made a lite config for Zola which is pretty much identical to my standard config, except it has an extra bit of metadata saying that <code>lite</code> is true; and everywhere that the sites need to diverge there’s an if-else checking if we’re currently lite or not.</p> <a href=\"https://ily.rs/lite/compare.png\"> <img src=\"https://ily.rs/processed_images/compare.5a4ce940797ca106.webp\" alt=\"side-by-side screenshots of lite.ily.rs and ily.rs\"> </a> lite.ily.rs/blog/rl (l…"
+    }
+  ]
+}

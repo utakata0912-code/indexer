@@ -1,0 +1,39 @@
+{
+  "url": "https://www.novatechflow.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://www.novatechflow.com/2026/01/connect-bacnet-to-cloud-with-bacnet.html",
+      "title": "Connect BACnet to the cloud with an open source BACnet MQTT gateway",
+      "description": "BACnet to MQTT is the practical way to get building data into the cloud. BACnet/IP finds devices with UDP broadcasts that stay inside the subnet, and it has no real security, so it should stay on the building network. A gateway on that network polls BACnet objects and publishes the values as JSON over MQTT, where any broker, IoT platform or Home Assistant can use them. This guide uses the open source bacnet-mqtt-gateway (Apache-2.0) and covers how BACnet devices, objects and properties map to MQ",
+      "date": "2026-12-19",
+      "topics": [
+        "cloud",
+        "networking",
+        "home-networking"
+      ],
+      "description_html": " <p>BACnet to MQTT is the practical way to get building data into the cloud. BACnet/IP finds devices with UDP broadcasts that stay inside the subnet, and it has no real security, so it should stay on the building network. A gateway on that network polls BACnet objects and publishes the values as JSON over MQTT, where any broker, IoT platform or Home Assistant can use them. This guide uses the open source bacnet-mqtt-gateway (Apache-2.0) and covers how BACnet devices, objects and properties map to MQ…</p>"
+    },
+    {
+      "link": "https://www.novatechflow.com/2026/11/kafka-to-s3-for-large-messages-with-kaf.html",
+      "title": "Kafka to S3 for large messages with kaf-s3",
+      "description": "To move large Kafka messages through S3, you can use kaf-s3-connector, a small open source (MIT) Python library at github.com/novatechflow/kaf-s3. Its producer sends small payloads to Kafka as they are and uploads anything above a size limit (900,000 bytes by default) to an S3 bucket, then writes a short JSON reference with the bucket, key and a SHA-256 to the topic. Its consumer spots those references, downloads the object under a size cap, checks the hash and hands you the original bytes. It w",
+      "date": "2026-12-19",
+      "topics": [
+        "kafka",
+        "s3-storage"
+      ],
+      "description_html": " <p>To move large Kafka messages through S3, you can use kaf-s3-connector, a small open source (MIT) Python library at github.com/novatechflow/kaf-s3. Its producer sends small payloads to Kafka as they are and uploads anything above a size limit (900,000 bytes by default) to an S3 bucket, then writes a short JSON reference with the bucket, key and a SHA-256 to the topic. Its consumer spots those references, downloads the object under a size cap, checks the hash and hands you the original bytes. It w…</p>"
+    },
+    {
+      "link": "https://www.novatechflow.com/2026/12/hadoop-snappy-compression-today-and.html",
+      "title": "Snappy is no longer the automatic choice. zstd usually wins on size",
+      "description": "Snappy is still a good codec in 2026, but it is no longer the automatic choice. Use it where speed matters more than file size, like hot Parquet tables read many times, Hive and Spark intermediate data, and Kafka topics where producer CPU is tight. For new Iceberg tables, archives and long Kafka retention, zstd usually gives smaller files at a speed you can live with, and Iceberg has used it as the Parquet default for new tables since 1.4.0. Since Hadoop 3.3.1 the SnappyCodec runs on snappy-java",
+      "date": "2026-12-15",
+      "topics": [
+        "databases",
+        "parquet"
+      ],
+      "description_html": " <p>Snappy is still a good codec in 2026, but it is no longer the automatic choice. Use it where speed matters more than file size, like hot Parquet tables read many times, Hive and Spark intermediate data, and Kafka topics where producer CPU is tight. For new Iceberg tables, archives and long Kafka retention, zstd usually gives smaller files at a speed you can live with, and Iceberg has used it as the Parquet default for new tables since 1.4.0. Since Hadoop 3.3.1 the SnappyCodec runs on snappy-java…</p>"
+    }
+  ]
+}

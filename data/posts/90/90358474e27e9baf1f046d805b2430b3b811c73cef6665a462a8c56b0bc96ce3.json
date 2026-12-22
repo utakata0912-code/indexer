@@ -1,0 +1,30 @@
+{
+  "url": "https://haironthecircuits.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://haironthecircuits.net/wiki/jrl/CNRS-AIST%20Joint%20Robotics%20Laboratory.html",
+      "title": "JRL photos I took",
+      "description": "if you want to see what i actually worked on, click here .",
+      "date": "2026-11-02",
+      "topics": [
+        "photography"
+      ]
+    },
+    {
+      "link": "https://haironthecircuits.net/brain/warp-jax-1.html",
+      "title": "Warp for the jax mind (and a bit of mujoco)",
+      "description": "Personal notes I took when learning to use NVIDIA's Warp. Warp JAX analogue wp.array a GPU array, but mutable. arr.requires_grad = True gives the array a .grad array of the same shape, where gradients accumulate @wp.kernel + wp.launch(k, dim=(B,n), inputs=[...], outputs=[...]) a hand-written elementwise op; wp.tid() returns the thread index (like vmap indices) wp.Tape() a stateful jax.vjp . record with with tape: , write the output cotangent into out.grad , call tape.backward() , then read in.gr",
+      "date": "2026-10-27",
+      "topics": []
+    },
+    {
+      "link": "https://haironthecircuits.net/wiki/differentiable_policies/differentiable%20policies%20in%20mjx.html",
+      "title": "differentiable policies in mjx",
+      "description": "reimplementing Schwarke et al. in MuJoCo MJX, so the environment, the physics and the training are one JAX program. first ANYmal, then a 29-dof humanoid. if you want the theory first (why backprop through a simulator, what SHAC is, why contacts kill the gradient), read Differentiable Robotics . this page is just my process. the paper Schwarke et al. train locomotion policies with SHAC : unroll the simulator for a short window, backprop the reward straight into the policy, and let a critic cover",
+      "date": "2026-10-06",
+      "topics": [
+        "reinforcement-learning"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://vrong.me/index.xml",
+  "posts": [
+    {
+      "link": "https://vrong.me/blog/what-is-pinning-in-rust/",
+      "title": "What is `std::pin::Pin` in Rust?",
+      "description": "std::pin::Pin is a pointer wrapper that represents the guarantee that the pointee will not be moved through that pointer. Why is it required? The need for pinning arises from self-referential types. Self-referential structs are the most common example of address-sensitive types, and are the primary motivation for Pin . Take the following struct for example: 1 struct SelfRef { 2 data : i32 , 3 ptr : * const i32 , // points to self.data 4 } If we move an instance of this struct (for example, by mo",
+      "date": "2026-06-29",
+      "topics": [
+        "rust",
+        "structs",
+        "c++"
+      ],
+      "description_html": "<p><code>std::pin::Pin</code> is a pointer wrapper that represents the guarantee that the pointee will not be moved through that pointer.</p> <h2>Why is it required?</h2> <p>The need for pinning arises from self-referential types. Self-referential structs are the most common example of address-sensitive types, and are the primary motivation for <code>Pin</code>. Take the following struct for example:</p> <pre><code>1struct SelfRef {\n2    data: i32,\n3    ptr: *const i32, // points to self.data\n4}</code></pre><p>If we move an instance of this struct (for example, by moving owne…</p>"
+    },
+    {
+      "link": "https://vrong.me/blog/going-from-2023-to-2025/",
+      "title": "Going from 2024 to 2025",
+      "description": "I have never been a firm believer in things magically changing because the calendar flips from December 31 to January 1. But there’s something about this transition that invites reflection. It’s a moment to pause, to look back on the past year — to introspect, to be grateful for the good things that happened, and to stay grounded as I plan for what’s to come. In 2024 … I spent quality time with the people I love and care about. I tried cooking new recipes. I explored many new places to eat. I lo",
+      "date": "2024-12-31",
+      "topics": [
+        "year-in-review"
+      ],
+      "description_html": "<p>I have never been a firm believer in things magically changing because the calendar flips from December 31 to January 1. But there’s something about this transition that invites reflection. It’s a moment to pause, to look back on the past year — to introspect, to be grateful for the good things that happened, and to stay grounded as I plan for what’s to come.</p> <h2>In 2024 …</h2> <ul> <li>I spent quality time with the people I love and care about.</li> <li>I tried cooking new recipes.</li> <li>I explored many new places to eat.</li> <li>I lo…</li></ul>"
+    },
+    {
+      "link": "https://vrong.me/blog/vrongmeal-origins/",
+      "title": "@vrongmeal Origins",
+      "description": "If you’re wondering why I call myself a “wrong meal”, well, you would be very vrong because I don’t. Years ago, young Vaibhav had a brilliant idea of creating different usernames on all the platforms using a very simple algorithm: INITIALS = \"vr\" # Vaibhav Rabber username = lambda site : f \" { INITIALS } on { site } \" Unfortunately, however I tried, Gmail did not allow me to create an email with \"gmail\" as part of the username. I ended up replacing the 'a' with an 'e' so it spelled out “g-meal”.",
+      "date": "2024-12-31",
+      "topics": [
+        "personal-life"
+      ],
+      "description_html": "<p>If you’re wondering why I call myself a “wrong meal”, well, you would be very <em>vrong</em> because I don’t. Years ago, young Vaibhav had a brilliant idea of creating different usernames on all the platforms using a very simple algorithm:</p> <pre><code>INITIALS = \"vr\" # Vaibhav Rabber\nusername = lambda site: f\"{INITIALS}on{site}\"</code></pre><p>Unfortunately, however I tried, Gmail did not allow me to create an email with <code>\"gmail\"</code> as part of the username. I ended up replacing the <code>'a'</code> with an <code>'e'</code> so it spelled out “g-meal”. This littl…</p>"
+    }
+  ]
+}

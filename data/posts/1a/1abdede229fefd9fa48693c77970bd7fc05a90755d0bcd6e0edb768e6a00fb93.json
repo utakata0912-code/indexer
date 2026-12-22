@@ -1,0 +1,25 @@
+{
+  "url": "https://cachemiss.xyz/blog/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "CUDA and OpenGL interop",
+      "description": "Introduction I’d like to write a fluid simulator with CUDA and document every step of the way in order to improve my writing skills. I want to keep the simulator simple and just display the result with OpenGL. This will be done using raylib . It’s a library in C to easily prototype games, which will make it easy to display and manipulate the fluid. For CUDA this will be done with the help of this c++ wrapper to simplify the CUDA code. CUDA and OpenGL interop CUDA has facilities for interopabilit",
+      "date": "2026-03-31",
+      "topics": [
+        "graphics-programming",
+        "cuda"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Parallel reduce and scan on the GPU",
+      "description": "Introduction GPUs are formidable parallel machines, capable of running thousands of threads simultaniously. They are excellent for embarassily parallel algorithms, but are quite different than the ones on the CPU due to the way GPUs work. You can’t just build and run an application. You need to interact with the GPU driver via one of several APIs available (CUDA, OpenCL, Vulkan, DirectX, OpenGL, etc), manage the device memory, organize the transfers between the host and the device, and dispatch",
+      "date": "2018-12-10",
+      "topics": [
+        "gpu",
+        "nvidia"
+      ]
+    }
+  ]
+}

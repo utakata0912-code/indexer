@@ -1,0 +1,38 @@
+{
+  "url": "https://ispeters.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://ispeters.bearblog.dev/moving-to-nix/",
+      "title": "Moving to Nix",
+      "description": "Some time after fixing my Neovim config , I decided to follow up on early search result hints that maybe I should be using Nix instead of Homebrew to manage my configuration. I think the catalyst was two HackerNews posts that crossed my feed recently: My Linux Odyssey: How I Ended Up on NixOS , which links to Dimitri Nesterenko's blog ; and Asahi Linux 7.1 Progress Report , which links to the Asahi Linux blog . Anyway, I went to Back Market and ordered myself a refurbished MacBook Pro with an M2",
+      "date": "2026-07-16",
+      "topics": [
+        "nix",
+        "neovim"
+      ],
+      "description_html": "<p>Some time after <a href=\"https://ispeters.bearblog.dev/updating-neovims-treesitter-config/\">fixing my Neovim config</a>, I decided to follow up on early search result hints that maybe I should be using <a href=\"https://nixos.org/\">Nix</a> instead of <a href=\"https://brew.sh/\">Homebrew</a> to manage my configuration. I think the catalyst was two HackerNews posts that crossed my feed recently:</p> <ul> <li><a href=\"https://news.ycombinator.com/item?id=48708487\">My Linux Odyssey: How I Ended Up on NixOS</a>, which links to <a href=\"https://nezutero.dev/my-linux-odyssey-how-i-ended-up-on-nixos/\">Dimitri Nesterenko's blog</a>; and</li> <li><a href=\"https://news.ycombinator.com/item?id=48744518\">Asahi Linux 7.1 Progress Report</a>, which links to <a href=\"https://asahilinux.org/2026/06/progress-report-7-1/\">the Asahi Linux blog</a>.</li> </ul> <p>Anyway, I went to <a href=\"https://backmarket.com\">Back Market</a> and ordered myself a refurbished MacBook Pro with an M2 chip…</p>"
+    },
+    {
+      "link": "https://ispeters.bearblog.dev/claude-taught-me-about-bash/",
+      "title": "Claude taught me about Bash",
+      "description": "I was confused by which today. I want to use the Homebrew version of g++ on my dev machine rather than Apple's /usr/bin/g++ , which is a front for Apple Clang. I tried to arrange this by putting ~/.local/bin at the front of my $PATH variable and symlinking from ~/.local/bin/g++ to /opt/homebrew/bin/g++-16 , like so: $ ls -l ~/.local/bin total 7448 -rwxr-xr-x@ 1 ianpetersen staff 3812896 Nov 18 2025 clang-format-21.1.6 lrwxr-xr-x@ 1 ianpetersen staff 24 Jul 2 14 :08 g++ -> /opt/homebrew/bin/g++-1",
+      "date": "2026-07-02",
+      "topics": [
+        "homebrew",
+        "clang-llvm",
+        "folders"
+      ],
+      "description_html": "<p>I was confused by <code>which</code> today. I want to use the Homebrew version of <code>g++</code> on my dev machine rather than Apple's <code>/usr/bin/g++</code>, which is a front for Apple Clang. I tried to arrange this by putting <code>~/.local/bin</code> at the front of my <code>$PATH</code> variable and symlinking from <code>~/.local/bin/g++</code> to <code>/opt/homebrew/bin/g++-16</code>, like so:</p> <pre>$ ls -l ~/.local/bin\ntotal 7448\n-rwxr-xr-x@ 1 ianpetersen  staff  3812896 Nov 18  2025 clang-format-21.1.6\nlrwxr-xr-x@ 1 ianpetersen  staff       24 Jul  2 14:08 g++ -&gt; /opt/homebrew/bin/g++-16\n$…</pre>"
+    },
+    {
+      "link": "https://ispeters.bearblog.dev/what-is-a-scheduler/",
+      "title": "What is a scheduler?",
+      "description": "Someone said to me today, in the context of C++26's new std::execution , \"starting from the scheduler, I do not understand how this works or how it is integrated in the sender/receiver paradigm.\" I decided that expanding on the private answer I gave would make for a good blog post and might also help with the dearth of documentation about std::execution so here we go. If you have any thoughts, send me an email ! Breaking down the official definition The official definition of a scheduler is in [",
+      "date": "2026-06-24",
+      "topics": [
+        "scheduling"
+      ],
+      "description_html": "<p>Someone said to me today, in the context of C++26's new <code>std::execution</code>, \"starting from the scheduler, I do not understand how this works or how it is integrated in the sender/receiver paradigm.\" I decided that expanding on the private answer I gave would make for a good blog post and might also help with the dearth of documentation about <code>std::execution</code> so here we go.</p> <p>If you have any thoughts, <a>send me an email</a>!</p> <h2>Breaking down the official definition</h2><p>The official definition of a scheduler is in <a href=\"https://eel.is/c++draft/exec.async.ops#10\">[exe…</a></p>"
+    }
+  ]
+}

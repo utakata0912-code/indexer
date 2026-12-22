@@ -1,0 +1,40 @@
+{
+  "url": "https://sergiocipriano.com/atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Mixing Debian-packaged Neovim plugins with Lazy.nvim",
+      "description": "Mixing Debian-packaged Neovim plugins with Lazy.nvim I've been packaging Neovim plugins for Debian for some time, and a few other people are doing the same. Debian unstable now ships a good number of Neovim plugins. I wanted my config to use these packages, both to dogfood and test them and to gradually migrate to them. However, I still rely on plugins that aren't available in the archive. So I figured out how to make Lazy work with Debian packages. Why are we packaging plugins in the first plac",
+      "date": "2026-11-30",
+      "topics": [
+        "neovim",
+        "package-managers"
+      ],
+      "description_html": "<h1>Mixing Debian-packaged Neovim plugins with Lazy.nvim</h1> <p>I've been packaging Neovim plugins for Debian for some time, and a few other people are doing the same. Debian unstable now ships a good number of Neovim plugins. I wanted my config to use these packages, both to dogfood and test them and to gradually migrate to them.</p> <p>However, I still rely on plugins that aren't available in the archive. So I figured out how to make Lazy work with Debian packages.</p> <h2>Why are we packaging plugins in the first plac…</h2>"
+    },
+    {
+      "link": null,
+      "title": "Using socat to create a TCP Proxy",
+      "description": "Using socat to create a TCP Proxy I wanted to set up a small TCP proxy so I could run a few tests, and I wasn't in the mood to run nginx or Envoy just for this. I stumbled upon socat (SOcket CAT) and found it pretty useful. Every time I discover a tool like this one that has been around for decades, I'm happy. Here's how I used it: socat TCP-LISTEN:5001,fork,reuseaddr TCP:127.0.0.1:5000 It listens on port 5001 and forwards incoming connections to 127.0.0.1:5000. Here's what each option does: TCP",
+      "date": "2026-11-28",
+      "topics": [
+        "proxies",
+        "network-ports",
+        "network-protocols"
+      ],
+      "description_html": "<h1>Using socat to create a TCP Proxy</h1> <p>I wanted to set up a small TCP proxy so I could run a few tests, and I wasn't in the mood to run nginx or Envoy just for this. I stumbled upon socat (SOcket CAT) and found it pretty useful. Every time I discover a tool like this one that has been around for decades, I'm happy.</p> <p>Here's how I used it:</p> <pre><code>socat TCP-LISTEN:5001,fork,reuseaddr TCP:127.0.0.1:5000</code></pre> <p>It listens on port 5001 and forwards incoming connections to 127.0.0.1:5000.</p> <p>Here's what each option does:</p> <ol> <li><p><code>TCP…</code></p></li></ol>"
+    },
+    {
+      "link": null,
+      "title": "My experience at Debian Brazil Reunion 2026 in São Paulo",
+      "description": "My experience at Debian Brazil Reunion 2026 in São Paulo Last weekend, I attended the first Debian Brazil Reunion. Inspired by similar events organized in other countries, we decided to bring the idea to Brazil and organize a three-day event focused on contributing to Debian. Every day, we started at 9 a.m. and worked until around 8 p.m. I was so immersed in the event that even after getting back to the hotel, I kept working. I was having so much fun that I just couldn't get out of the mood of g",
+      "date": "2026-11-28",
+      "topics": [
+        "conferences",
+        "brazil",
+        "events"
+      ],
+      "description_html": "<h1>My experience at Debian Brazil Reunion 2026 in São Paulo</h1> <p><img alt=\"The Debian Brazil Reunion Group Photo\"></p> <p>Last weekend, I attended the first Debian Brazil Reunion.</p> <p>Inspired by similar events organized in other countries, we decided to bring the idea to Brazil and organize a three-day event focused on contributing to Debian.</p> <p>Every day, we started at 9 a.m. and worked until around 8 p.m.</p> <p>I was so immersed in the event that even after getting back to the hotel, I kept working. I was having so much fun that I just couldn't get out of the mood of g…</p>"
+    }
+  ]
+}

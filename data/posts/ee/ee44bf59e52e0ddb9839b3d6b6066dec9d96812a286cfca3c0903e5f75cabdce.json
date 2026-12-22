@@ -1,0 +1,34 @@
+{
+  "url": "https://fpaul.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://fpaul.dev/writing/reporting-a-redos-to-axios/",
+      "title": "Reporting a ReDoS to axios: The Mutant That Talked Me Out of the Right Answer",
+      "description": "## Eleven weeks of silence I filed the report on June 29th. The fix landed in the axios tree forty-four days later, on August 12th, in commit `d19040bd`, and shipped in axios 1.20.0 on August 24th. The advisory — [GHSA-mghh-pgcx-3jjj](https://github.com/axios/axios/security/advisories/GHSA-mghh-pgcx-3jjj) ([CVE-2026-101906](https://www.cve.org/CVERecord?id=CVE-2026-101906)), reporter credit accepted — went out on September 16th, five weeks after the commit. So for three weeks the bug was fixed i",
+      "date": "2026-09-28",
+      "topics": [
+        "bugs"
+      ]
+    },
+    {
+      "link": "https://fpaul.dev/writing/state-of-agents-md-2026/",
+      "title": "The State of AGENTS.md: Scoring the Agent-Makers' Own Instructions",
+      "description": "16 repos. About 1.46 million GitHub stars between them. Zero A grades. `AGENTS.md` has quietly become the cross-tool standard for repo-level agent instructions — a single file that Cursor, Codex, Copilot, Claude Code and a growing list of others read on startup. So I went looking for how the AI-agent ecosystem itself uses the convention it created. I swept 36 of the best-known AI coding-agent and agent-framework repositories, found 16 with at least 20k stars shipping a root `AGENTS.md`, and scor",
+      "date": "2026-07-07",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ]
+    },
+    {
+      "link": "https://fpaul.dev/writing/loop-engineering/",
+      "title": "Loop Engineering",
+      "description": "## The Loop That Picked Its Own Bedtime The agent had finished a round of work and now had to answer one small question before going dark: how long to wait before waking up again. It picked 270 seconds. Not because the next task would be ready in 270 seconds, nobody knew when the next task would be ready, but because the prompt cache holds for about five minutes and 270 stays inside that window. The delay was chosen against a cache TTL. The actual work had no opinion about it at all. That gap is",
+      "date": "2026-06-25",
+      "topics": [
+        "feedback-loops",
+        "suspend-and-wake"
+      ]
+    }
+  ]
+}

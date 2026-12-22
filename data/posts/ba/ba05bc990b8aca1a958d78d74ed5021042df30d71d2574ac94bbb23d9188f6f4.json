@@ -1,0 +1,38 @@
+{
+  "url": "https://explainmeasured.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://explainmeasured.com/posts/skip-scan-virtual-columns-null-lookups-pg18/",
+      "title": "Skip scan, virtual columns, NULL lookups and WAL compression on PostgreSQL 18",
+      "description": "Thirteen small measurements this week, three of them on things that are new in PostgreSQL 18. I had to run two of them again, and I say why below. Setup PostgreSQL 18.6, built from source, default settings (work_mem 4MB, shared_buffers 128MB, random_page_cost 4). MacBook Air M5, 24 GB RAM. Same machine as my previous posts. Query times are EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) execution time, run four times in one session, first run thrown away, median of the other 3. Buffers are from the top p",
+      "date": "2026-12-10",
+      "topics": [
+        "postgresql",
+        "database-performance"
+      ],
+      "description_html": "<p>Thirteen small measurements this week, three of them on things that are new in PostgreSQL 18. I had to run two of them again, and I say why below.</p> <h2>Setup</h2> <p>PostgreSQL 18.6, built from source, default settings (work_mem 4MB, shared_buffers 128MB, random_page_cost 4). MacBook Air M5, 24 GB RAM. Same machine as my previous posts.</p> <p>Query times are <code>EXPLAIN (ANALYZE, BUFFERS, TIMING OFF)</code> execution time, run four times in one session, first run thrown away, median of the other 3. Buffers are from the top p…</p>"
+    },
+    {
+      "link": "https://explainmeasured.com/posts/upserts-partitions-string-matching-pg18/",
+      "title": "Upserts, partitions, triggers and string matching on PostgreSQL 18",
+      "description": "Twenty-one small measurements this week, mostly about writing rows and matching text. Two of them went the other way from what I expected. Setup PostgreSQL 18.6, built from source, default settings (work_mem 4MB, shared_buffers 128MB). The database collation is C. MacBook Air M5, 24 GB RAM. Same machine as my previous posts. Query times are EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) execution time, run several times in one session, first run thrown away, median of the rest (3 unless I say otherwise)",
+      "date": "2026-11-29",
+      "topics": [
+        "postgresql",
+        "database-performance"
+      ],
+      "description_html": "<p>Twenty-one small measurements this week, mostly about writing rows and matching text. Two of them went the other way from what I expected.</p> <h2>Setup</h2> <p>PostgreSQL 18.6, built from source, default settings (work_mem 4MB, shared_buffers 128MB). The database collation is C. MacBook Air M5, 24 GB RAM. Same machine as my previous posts.</p> <p>Query times are <code>EXPLAIN (ANALYZE, BUFFERS, TIMING OFF)</code> execution time, run several times in one session, first run thrown away, median of the rest (3 unless I say otherwise)…</p>"
+    },
+    {
+      "link": "https://explainmeasured.com/posts/hash-joins-statistics-index-upkeep-pg18/",
+      "title": "Hash joins, planner statistics and index upkeep on PostgreSQL 18",
+      "description": "A second sitting of small measurements this week, mostly about what the planner believes and what indexes cost to keep. One result went the opposite way from what I expected. Setup PostgreSQL 18.6, built from source, default settings (work_mem 4MB, shared_buffers 128MB, maintenance_work_mem 64MB, 2 parallel workers per gather, 2 parallel maintenance workers). The database collation is C. MacBook Air M5, 10 cores, 24 GB RAM, internal SSD. Same machine as my previous posts. Query times are EXPLAIN",
+      "date": "2026-11-25",
+      "topics": [
+        "postgresql",
+        "database-performance"
+      ],
+      "description_html": "<p>A second sitting of small measurements this week, mostly about what the planner believes and what indexes cost to keep. One result went the opposite way from what I expected.</p> <h2>Setup</h2> <p>PostgreSQL 18.6, built from source, default settings (work_mem 4MB, shared_buffers 128MB, maintenance_work_mem 64MB, 2 parallel workers per gather, 2 parallel maintenance workers). The database collation is C. MacBook Air M5, 10 cores, 24 GB RAM, internal SSD. Same machine as my previous posts.</p> <p>Query times are <code>EXPLAIN…</code></p>"
+    }
+  ]
+}

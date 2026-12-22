@@ -1,0 +1,37 @@
+{
+  "url": "https://giodicanio.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://giodicanio.com/2026/12/12/new-youtube-video-my-c-plus-plus-solution-to-the-day-2-puzzle-part-1-of-advent-of-code-2026/",
+      "title": "New YouTube Video: My C++ Solution to the Day 2 Puzzle (Part 1) of Advent of Code 2026",
+      "description": "I published on YouTube a new video discussing how I solved the first part of the Day 2 puzzle of Advent of Code 2026 using C++ : Enjoy!",
+      "date": "2026-12-12",
+      "topics": [
+        "advent-of-code"
+      ],
+      "description_html": " <p>I published on YouTube a new video discussing how I solved the first part of the <strong>Day 2</strong> puzzle of <strong>Advent of Code 2026</strong> using <strong>C++</strong>:</p> <p>Enjoy!</p> <p></p> "
+    },
+    {
+      "link": "https://giodicanio.com/2026/12/04/new-youtube-video-my-c-plus-plus-solution-to-the-day-1-puzzle-of-advent-of-code-2026/",
+      "title": "New YouTube video: My C++ Solution to the Day 1 Puzzle of Advent of Code 2026",
+      "description": "I published on YouTube a video discussing how I solved the Day 1 puzzle of Advent of Code 2026 using C++ . Enjoy!",
+      "date": "2026-12-05",
+      "topics": [
+        "advent-of-code"
+      ],
+      "description_html": " <p>I published on YouTube a video discussing how I solved the <strong>Day 1</strong> puzzle of <a href=\"https://adventofcode.com/2026\">Advent of Code 2026</a> using <strong>C++</strong>.</p> <p>Enjoy!</p> <p></p> "
+    },
+    {
+      "link": "https://giodicanio.com/2026/10/12/where-to-put-nodiscard-a-silent-trap-with-msvc/",
+      "title": "Where to Put [[nodiscard]]: A Silent Trap with MSVC!",
+      "description": "Consider the following C++ code snippet: static [[nodiscard]] int GetSomething() { return 64; } If you invoke this function like this: int main() { GetSomething(); } the code compiles successfully with MSVC! Even at warning level 4 (/W4, which I use on almost all my VC++ projects)! Why am I upset? Because in the above code I do discard the return value of GetSomething(), and even with the [[nodiscard]] attribute applied to the function, and compiling at /W4, the MSVC C++ compiler does not compla",
+      "date": "2026-11-28",
+      "topics": [
+        "c++",
+        "pointers",
+        "compilers"
+      ],
+      "description_html": " <p>Consider the following C++ code snippet:</p> <pre>static [[nodiscard]] int GetSomething()\n{\n    return 64;\n}\n</pre> <p>If you invoke this function like this:</p> <pre>int main()\n{\n    GetSomething();\n}\n</pre> <p>the code compiles <em>successfully</em> with MSVC!</p> <p>Even at <strong>warning level 4 </strong>(/W4, which I use on almost <em>all</em> my VC++ projects)!</p> <p>Why am I upset? Because in the above code I do <em>discard </em>the return value of GetSomething(), and even with the <strong>[[nodiscard]]</strong> attribute applied to the function, and compiling at /W4, the MSVC C++ compiler does <em>not </em>compla…</p>"
+    }
+  ]
+}

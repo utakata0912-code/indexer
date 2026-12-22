@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.pgxn.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.pgxn.org/2026/github-actions/",
+      "title": "Build, Test and Release Extensions with the New PGXN GitHub Actions",
+      "description": "I’ve made three new GitHub actions in the past few months to replace the venerable Docker-based pgxn/pgxn-tools , which has become bloated and requires more work to maintain than I’d like. The new actions require much less maintenance, support all GitHub runner OSes and architectures, and run more quickly. What they do: pgxn/postgres-action starts a local, specific version of Postgres server pgxn/matrix-action generates a matrix of Postgres versions to test pgxn/release-action releases an extens",
+      "date": "2026-11-16",
+      "topics": [
+        "github-actions",
+        "postgresql"
+      ],
+      "description_html": "<p>I’ve made three new GitHub actions in the past few months to replace the venerable Docker-based <a href=\"https://github.com/pgxn/docker-pgxn-tools\">pgxn/pgxn-tools</a>, which has become bloated and requires more work to maintain than I’d like. The new actions require much less maintenance, support all GitHub runner OSes and architectures, and run more quickly. What they do:</p> <ul> <li><a href=\"https://github.com/pgxn/postgres-action/\">pgxn/postgres-action</a> starts a local, specific version of Postgres server</li> <li><a href=\"https://github.com/pgxn/matrix-action/\">pgxn/matrix-action</a> generates a matrix of Postgres versions to test</li> <li><a href=\"https://github.com/pgxn/release-action/\">pgxn/release-action</a> releases an extensi…</li></ul>"
+    },
+    {
+      "link": "https://blog.pgxn.org/2026/new-blog/",
+      "title": "Welcome to the New PGXN Blog",
+      "description": "After a couple years putting off, I finally made some time to migrate the PGXN Blog — the canonical site where this very post lives — from the original Tumblr blog set up in 2010. It now lives in Git as Markdown files and relies on Hugo to build the site and GitHub Pages to serve it. I even migrated the old Twitter cross-posts; their titles all end in “ⓣ” to distinguish them from normal posts. I’ve made quite a few Hugo sites over the years, including my personal blog and a couple of internal bl",
+      "date": "2026-11-16",
+      "topics": [
+        "tumblr"
+      ],
+      "description_html": "<p>After a couple years putting off, I finally made some time to migrate the <a href=\"https://blog.pgxn.org\">PGXN Blog</a> — the canonical site where this very post lives — from the original Tumblr blog set up in 2010. It now lives <a href=\"https://github.com/pgxn/pgxn-blog\">in Git</a> as Markdown files and relies on <a href=\"https://gohugo.io\">Hugo</a> to build the site and GitHub Pages to serve it. I even migrated the old Twitter cross-posts; their titles all end in “ⓣ” to distinguish them from normal posts.</p> <p>I’ve made quite a few Hugo sites over the years, including my <a href=\"https://justatheory.com/\">personal blog</a> and a couple of internal bl…</p>"
+    },
+    {
+      "link": "https://blog.pgxn.org/2026/relative-links/",
+      "title": "Inter-documentation and image links now work on PGXN",
+      "description": "Way back in 2015, I opened a PGXN API issue to allow links between documents rendered by PGXN to work. In 2024 I followed up with another issue to enable relative links to images to work. I mean, everyone wants this, right? It’s how your favorite source code sit works. Now so does PGXN. As of today, links between documents and to images work. Check it out in the newly-released chdb extension docs , which both link to the chdb and chdb_hook docs and to some nice benchmark graphs. Or see the Apach",
+      "date": "2026-11-16",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": "<p>Way back in 2015, I opened a <a href=\"https://github.com/pgxn/pgxn-api/issues/38\">PGXN API issue</a> to allow links between documents rendered by PGXN to work. In 2024 I followed up with <a href=\"https://github.com/pgxn/pgxn-api/issues/40\">another issue</a> to enable relative links to images to work. I mean, everyone wants this, right? It’s how your favorite source code sit works.</p> <p>Now so does PGXN. As of today, links between documents and to images work. Check it out in the newly-released <a href=\"https://pgxn.org/dist/chdb/0.1.1/\">chdb extension docs</a>, which both link to the <code>chdb</code> and <code>chdb_hook</code> docs and to some nice benchmark graphs.</p> <p>Or see the <a href=\"https://pgxn.org/dist/apacheage/1.4.0/\">Apache…</a></p>"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "url": "https://davidbern.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://davidbern.com/blog/2026/claude-code-dev-containers/",
+      "title": "Dangerboxing: Claude Code in a Dev Container",
+      "description": "Like the One Ring, --dangerously-skip-permissions is powerful and tempting. But without adequate precautions, AI Agents could accidentally exfiltrate data, mess with other files on your system, or run bad migrations against any sets of credentials it happens to find. Sandbox tools exist for this purpose like Vagrant, VirtualBox, and Bubblewrap. All can work, though some are heavy and others are better suited for things like programmatically creating sandboxes. Between them though is a lightweigh",
+      "date": "2026-01-20",
+      "topics": [
+        "sandboxing",
+        "ai-coding",
+        "ai-security"
+      ],
+      "description_html": "<p>Like the One Ring, <code>--dangerously-skip-permissions</code> is powerful and tempting. But without adequate precautions, AI Agents could accidentally exfiltrate data, mess with other files on your system, or run bad migrations against any sets of credentials it happens to find. Sandbox tools exist for this purpose like Vagrant, VirtualBox, and Bubblewrap. All can work, though some are heavy and others are better suited for things like programmatically creating sandboxes.</p> <p>Between them though is a lightweigh…</p>"
+    },
+    {
+      "link": "https://davidbern.com/blog/2025/celery-gevent/",
+      "title": "Celery: 63% RAM reduction and 100x concurrency with gevent",
+      "description": "Celery is the most popular task queue for Python. It’s used when you need to run a background job, such as sending emails, scraping APIs, or any long-running task that you don’t want your Flask, Django, or FastAPI application to handle in the request/response cycle. Out of the box, Celery needs some tweaks to achieve good performance and concurrency. Without them, you’re going to constantly be dealing with latency, memory, and broker issues. The Default Worker celery worker -A celery_worker.cele",
+      "date": "2025-12-26",
+      "topics": [
+        "python",
+        "message-queues"
+      ],
+      "description_html": "<p>Celery is the most popular task queue for Python. It’s used when you need to run a background job, such as sending emails, scraping APIs, or any long-running task that you don’t want your Flask, Django, or FastAPI application to handle in the request/response cycle.</p> <p>Out of the box, Celery needs some tweaks to achieve good performance and concurrency. Without them, you’re going to constantly be dealing with latency, memory, and broker issues.</p> <h2>The Default Worker</h2> <pre><code>celery worker -A celery_worker.cele…</code></pre>"
+    }
+  ]
+}

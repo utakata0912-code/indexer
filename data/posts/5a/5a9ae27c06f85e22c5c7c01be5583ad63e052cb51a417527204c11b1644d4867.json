@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.michielborkent.nl/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.michielborkent.nl/thanksgiving-2026.html",
+      "title": "Thanksgiving OSS sponsor appreciation post!",
+      "description": "Dear sponsors, As we approach Thanksgiving again, it's time for me to reflect on the past year and in particular on my activities in Clojure open source. I'm very grateful that my main projects babashka, clj-kondo, SCI, squint and all other related projects are thriving so far thanks to your ongoing support through GitHub Sponsors and Clojurists Together. Your contributions make a real difference: my Clojure projects wouldn't be nearly as polished, maintained, or ambitious without your help. I w",
+      "date": "2026-11-23",
+      "topics": [
+        "clojure",
+        "fundraising"
+      ],
+      "description_html": "<p>Dear sponsors,</p><p>As we approach Thanksgiving again, it's time for me to reflect on the past year and in particular on my activities in Clojure open source. I'm very grateful that my main projects babashka, clj-kondo, SCI, squint and all other related projects are thriving so far thanks to your ongoing support through GitHub Sponsors and Clojurists Together. Your contributions make a real difference: my Clojure projects wouldn't be nearly as polished, maintained, or ambitious without your help. I wi…</p>"
+    },
+    {
+      "link": "https://blog.michielborkent.nl/sci-sandboxing-js-host-unsafe.html",
+      "title": "SCI sandboxing on JS host considered unsafe",
+      "description": "SCI for sandboxing SCI is a Clojure interpreter that is mostly known for its use in babashka , a Clojure environment for scripting. SCI gives access to Clojure scripting in environments where it would otherwise be difficult. Babashka runs as a GraalVM native-image, which until recently did not allow dynamic class loading. SCI, being an interpreter rather than a compiler that targets bytecode, still offers you Clojure evaluation. SCI can also be used in the browser, where ClojureScript eval norma",
+      "date": "2026-11-17",
+      "topics": [
+        "clojure",
+        "sandboxing"
+      ],
+      "description_html": "<h2>SCI for sandboxing</h2><p><a href=\"https://github.com/babashka/sci\">SCI</a> is a Clojure interpreter that is mostly known for its use in <a href=\"https://github.com/babashka/babashka\">babashka</a>, a Clojure environment for scripting. SCI gives access to Clojure scripting in environments where it would otherwise be difficult. Babashka runs as a GraalVM native-image, which until recently did not allow dynamic class loading. SCI, being an interpreter rather than a compiler that targets bytecode, still offers you Clojure evaluation. SCI can also be used in the browser, where ClojureScript <code>eval</code> normall…</p>"
+    },
+    {
+      "link": "https://blog.michielborkent.nl/babashka-vs-cream.html",
+      "title": "Babashka vs cream",
+      "description": "I've given a lot of thought to whether cream should affect babashka. Cream is based on Crema , a native-image compatible bytecode interpreter, basically a JVM inside of native-image. What it concretely would mean to move babashka to Crema is that we could run virtually any Clojure program without changes. This is exciting. Crema is an impressive piece of engineering. Native-image could not define classes at run time before, which is the reason SCI exists. Instead of using eval , SCI allows you t",
+      "date": "2026-11-02",
+      "topics": [
+        "clojure",
+        "dairy"
+      ],
+      "description_html": "<p>I've given a lot of thought to whether <a href=\"https://github.com/borkdude/cream\">cream</a> should affect babashka. Cream is based on <a href=\"https://github.com/oracle/graal/issues/11327\">Crema</a>, a native-image compatible bytecode interpreter, basically a JVM inside of native-image.</p><p>What it concretely would mean to move babashka to Crema is that we could run virtually any Clojure program without changes. This is exciting.</p><p>Crema is an impressive piece of engineering. Native-image could not define classes at run time before, which is the reason <a href=\"https://github.com/babashka/sci\">SCI</a> exists. Instead of using <code>eval</code>, SCI allows you to in…</p>"
+    }
+  ]
+}

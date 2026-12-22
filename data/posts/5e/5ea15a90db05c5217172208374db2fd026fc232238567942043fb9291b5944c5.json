@@ -1,0 +1,34 @@
+{
+  "url": "https://leelearns.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://leelearns.bearblog.dev/ceph-101/",
+      "title": "Ceph 101",
+      "description": "Ceph is a distributed storage system built that consists of a few daemon processes. OSDs - object storage daemons are the workers that actually store bytes, one per disk. your data gets broken into objects and spread across OSDs monitors (mons) - hold the cluster map and know which OSDs exist, which are up, where data lives. RADOS - reliable autonomic distributed object store. the object layer that the ceph interfaces (RBD, CephFS, RGW) is built on RBD images - RADOS block device images. Ceph's",
+      "date": "2026-08-11",
+      "topics": [
+        "filesystems"
+      ]
+    },
+    {
+      "link": "https://leelearns.bearblog.dev/azure-service-principals-entra/",
+      "title": "Azure service principals and Entra",
+      "description": "I was trying to create an OpenShift cluster on Azure and kept running into this concept of a Service Principal. Let's take a look. First of all, when you create a new ARO (Azure RedHat OpenShift) cluster deployment, a service principal is automatically created. To interact with Azure APIs, a Microsoft Azure Red Hat OpenShift cluster requires a Microsoft Entra service principal. This service principal is used to dynamically create, manage, or access other Azure resources, such as an Azure load ba",
+      "date": "2026-08-11",
+      "topics": [
+        "azure",
+        "microsoft-entra"
+      ]
+    },
+    {
+      "link": "https://leelearns.bearblog.dev/secrets-management-on-eks/",
+      "title": "Secrets management on EKS",
+      "description": "Using the AWS Secrets and Configuration Provider (ASCP) with the Kubernetes Secrets Store CSI Driver, you can mount secrets stored in Secrets Manager as volumes in Kubernetes Pods. External secrets is another approach. There is no single \"best\" choice between AWS Secrets and Configuration Provider (ASCP) and External Secrets Operator (ESO) for managing AWS Secrets Manager secrets. Each tool has distinct advantages: ASCP can mount secrets directly from AWS Secrets Manager as volumes, avoiding exp",
+      "date": "2026-08-10",
+      "topics": [
+        "secrets-management",
+        "kubernetes"
+      ]
+    }
+  ]
+}

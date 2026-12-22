@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.xiangpeng.systems/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.xiangpeng.systems/posts/bbtree/",
+      "title": "bbtree: fastest ordered map",
+      "description": "B-trees are by far the most important access path structure in database and file systems. — Jim Gray and Andreas Reuter 1 1 Jim Gray and Andreas Reuter, Transaction Processing: Concepts and Techniques (1993), as quoted by Goetz Graefe in Modern B-Tree Techniques (2011). bbtree is by far the fastest B-tree (that I’m aware of): 5× faster than std’s BTreeMap on a single thread, 12× faster than crossbeam-skiplist at 96 threads. 30% lower memory usage. Zero dependencies, no_std compatible. bbtree::un",
+      "date": "2026-10-23",
+      "topics": [
+        "performance",
+        "databases"
+      ],
+      "description_html": " <blockquote> <p>B-trees are by far the most important access path structure in database and file systems. — <a href=\"https://en.wikipedia.org/wiki/Jim_Gray_(computer_scientist)\">Jim Gray</a> and Andreas Reuter1</p> </blockquote><p>1 Jim Gray and Andreas Reuter, <em>Transaction Processing: Concepts and Techniques</em> (1993), as quoted by Goetz Graefe in <a href=\"https://doi.org/10.1561/1900000028\">Modern B-Tree Techniques</a> (2011).</p> <p><strong>bbtree</strong> is by far the fastest B-tree (that I’m aware of):</p> <ol> <li>5× faster than std’s <code>BTreeMap</code> on a single thread, 12× faster than <code>crossbeam-skiplist</code> at 96 threads.</li> <li>30% lower memory usage.</li> <li>Zero dependencies, <code>no_std</code> compatible.</li> <li><code>bbtree::uns…</code></li></ol>"
+    },
+    {
+      "link": "https://blog.xiangpeng.systems/posts/what-is-worth-doing/",
+      "title": "What is worth doing?",
+      "description": "Building software used to be like painting: you need a good idea of what to paint, but most importantly, you need the skill to paint it. Today, software is going through the shift from painting to photography. Almost everything has changed, and most painting skills are now irrelevant. But some things stay the same: you still need to know what is worth capturing. This post records my reasoning about what remains valuable in the age of AI. The ultimate value The ultimate value of everything is to",
+      "date": "2026-09-30",
+      "topics": [
+        "ai"
+      ],
+      "description_html": " <p>Building software used to be like painting: you need a good idea of what to paint, but most importantly, you need the skill to paint it.</p> <p>Today, software is going through the shift from painting to photography. Almost everything has changed, and most painting skills are now irrelevant. But some things stay the same: you still need to know what is worth capturing.</p> <p>This post records my reasoning about what remains valuable in the age of AI.</p> <h3>The ultimate value</h3> <p>The ultimate value of everything is to…</p>"
+    },
+    {
+      "link": "https://blog.xiangpeng.systems/posts/how-to-llm-inference/",
+      "title": "A system programmer’s guide to LLM inference",
+      "description": "Warning Acknowledgments Let’s take a moment to thank my PhD sponsors: InfluxData , Bauplan , SpiralDB , and the taxpayers of the State of Wisconsin and the federal government. LLMs have become so important that I (probably you as well) want to understand them better, and the best way to learn is to build one. In this blog post, I’ll share what I’ve learned about LLM inference, from the perspective of a systems programmer. I pick the model Qwen3.6-35B-A3B-UD-Q4_K_M.gguf so that it runs on most ma",
+      "date": "2026-06-08",
+      "topics": [
+        "llms",
+        "using-ai"
+      ],
+      "description_html": " <i></i> WarningAcknowledgments <p>Let’s take a moment to thank my PhD sponsors: <a href=\"https://influxdata.com\">InfluxData</a>, <a href=\"https://www.bauplanlabs.com\">Bauplan</a>, <a href=\"https://spiraldb.com\">SpiralDB</a>, and the taxpayers of the State of Wisconsin and the federal government.</p> <p>LLMs have become so important that I (probably you as well) want to understand them better, and the best way to learn is to build one.</p> <p>In this blog post, I’ll share what I’ve learned about LLM inference, from the perspective of a systems programmer.</p> <p>I pick the model <a href=\"https://huggingface.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF\"><code>Qwen3.6-35B-A3B-UD-Q4_K_M.gguf</code></a> so that it runs on most machin…</p>"
+    }
+  ]
+}

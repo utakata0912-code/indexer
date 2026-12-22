@@ -1,0 +1,39 @@
+{
+  "url": "https://www.jakelow.com/blog/feed.atom",
+  "posts": [
+    {
+      "link": "https://www.jakelow.com/blog/why-i-made-sourdough",
+      "title": "Why I made Sourdough, a new vector tile schema for OpenStreetMap",
+      "description": "This blog post is adapted from a talk I gave about Sourdough at the CUGOS Fall Fling on November 14, 2025. If you’d rather watch it you can view the recording on YouTube In case you aren’t familiar, OpenStreetMap is a free map of the world that anyone can edit. It’s a lot like if Wikipedia were a map. If you go to openstreetmap.org you can view the map, search for places, get directions, etc. But unlike Google Maps or other commercial options, you can also click the “Edit” button at the top of t",
+      "date": "2026-04-25",
+      "topics": [
+        "openstreetmap",
+        "maps"
+      ],
+      "description_html": " <p><em>This blog post is adapted from a talk I gave about <a href=\"https://sourdough.osm.fyi/\">Sourdough</a> at the CUGOS Fall Fling on November 14, 2025. If you’d rather watch it you can <a href=\"https://www.youtube.com/watch?v=cwW64JP7J1U&amp;list=PLOGHIiOJVqag5fJ7CfAikccCUh7ABsz9F&amp;index=4\">view the recording on YouTube</a></em></p> <p>In case you aren’t familiar, OpenStreetMap is a free map of the world that anyone can edit. It’s a lot like if Wikipedia were a map. If you go to <a href=\"https://openstreetmap.org/\">openstreetmap.org</a> you can view the map, search for places, get directions, etc. But unlike Google Maps or other commercial options, you can also click the “Edit” button at the top of t…</p>"
+    },
+    {
+      "link": "https://www.jakelow.com/blog/introducing-grex",
+      "title": "Ruh-roh, XML! Introducing grex",
+      "description": "I’m being haunted by XML. Or I must be, because this is the second Halloween that I’ve spent writing a little CLI tool to wrangle it. Last year it was xpath-cli , which evaluates XPath expressions on XML or HTML documents. It’s simple (just a tiny wrapper around libxml2 ), but it has seen me through many perils. This year, the apparitions are back, and to fend them off I wrote grex . grex flattens an XML document into a line-oriented format that’s easy to work on with UNIX tools like grep , sed",
+      "date": "2025-10-31",
+      "topics": [
+        "xml",
+        "command-line-tools"
+      ],
+      "description_html": " <p>I’m being haunted by XML. Or I must be, because this is the second Halloween that I’ve spent writing a little CLI tool to wrangle it. Last year it was <a href=\"https://github.com/jake-low/xpath-cli\">xpath-cli</a>, which evaluates <a href=\"https://en.wikipedia.org/wiki/XPath\">XPath</a> expressions on XML or HTML documents. It’s simple (just a tiny wrapper around <a href=\"https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home\">libxml2</a>), but it has seen me through many perils.</p> <p>This year, the apparitions are back, and to fend them off I wrote <a href=\"https://github.com/jake-low/grex\">grex</a>. <code>grex</code> flattens an XML document into a line-oriented format that’s easy to work on with UNIX tools like <code>grep</code>, <code>sed</code>, <code>awk</code>…</p>"
+    },
+    {
+      "link": "https://www.jakelow.com/blog/introducing-gh-log",
+      "title": "Introducing gh-log",
+      "description": "This weekend I finished and released a small tool I’ve been wanting to write for a few months. It is called gh-log and it is a plugin for GitHub’s gh CLI tool. The plugin adds a gh log subcommand which is sort of like git log but for actions you take on GitHub, such as creating or closing issues, reviewing or merging PRs, pushing branches and tags, etc. When you run gh log , it prints out a summary of what you did on GitHub over the past 7 days, in chronological order. You can specify a differen",
+      "date": "2025-03-23",
+      "topics": [
+        "logging",
+        "github-actions",
+        "devlogs"
+      ],
+      "description_html": " <p>This weekend I finished and released a small tool I’ve been wanting to write for a few months. It is called <a href=\"https://github.com/jake-low/gh-log\"><code>gh-log</code></a> and it is a plugin for GitHub’s <code>gh</code> CLI tool. The plugin adds a <code>gh log</code> subcommand which is sort of like <code>git log</code> but for actions you take on GitHub, such as creating or closing issues, reviewing or merging PRs, pushing branches and tags, etc.</p> <p>When you run <code>gh log</code>, it prints out a summary of what you did on GitHub over the past 7 days, in chronological order. You can specify a different…</p>"
+    }
+  ]
+}

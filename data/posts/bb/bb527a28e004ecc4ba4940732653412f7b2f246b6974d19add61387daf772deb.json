@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.yoshuawuyts.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.yoshuawuyts.com/linear-types-assume-convergence/",
+      "title": "Linear Types Assume Convergence",
+      "description": "Introduction Linear types are types whose values must be used exactly once, in all branches a program can take. To be “used” here means “used by some operation”, for example by passing, returning, storing, or destroying the value. This is as opposed to not being used in an operation, which in a stack language would be akin to the value being popped off the stack. 1 1 To expand on this: linear types are types which in the substructural types framework allow for “exchange”, but not “weakening” or",
+      "date": "2026-12-02",
+      "topics": [
+        "type-systems",
+        "programming-languages"
+      ],
+      "description_html": "<h2>Introduction</h2><p>Linear types are types whose values must be used exactly once, in all branches a program can take. To be “used” here means “used by some operation”, for example by passing, returning, storing, or destroying the value. This is as opposed to not being used in an operation, which in a stack language would be akin to the value being popped off the stack.<a href=\"https://blog.yoshuawuyts.com/linear-types-assume-convergence/#stackful\">1</a></p> 1<p>To expand on this: linear types are types which in the substructural types framework allow for “exchange”, but not “weakening” or “co…</p>"
+    },
+    {
+      "link": "https://blog.yoshuawuyts.com/a-by-based-delegation-notation/",
+      "title": "A by-based delegation notation",
+      "description": "Introduction In a recent lang design meeting Petrochenkov outlined a design for delegation based on a new reuse keyword. I unfortunately had to drop off early because of a work conflict, so unfortunately I couldn’t participate in the discussion. I've been thinking a little more about delegation since. Though I like the idea of delegation and the scope at which it's applied, I feel like the reuse proposal isn't quite where it needs to be yet. Kotlin’s by keyword (“ provided by ”) also provides de",
+      "date": "2026-11-13",
+      "topics": [
+        "delegation"
+      ],
+      "description_html": "<h2>Introduction</h2><p>In a recent lang design meeting Petrochenkov outlined a design for delegation based on a new <code>reuse</code> keyword. I unfortunately had to drop off early because of a work conflict, so unfortunately I couldn’t participate in the discussion.</p> <p>I've been thinking a little more about delegation since. Though I like the idea of delegation and the scope at which it's applied, I feel like the <code>reuse</code> proposal isn't quite where it needs to be yet. <a href=\"https://kotlinlang.org/docs/delegation.html#overriding-a-member-of-an-interface-implemented-by-delegation\">Kotlin’s <code>by</code> keyword</a> (“<em>provided by</em>”) also provides deleg…</p>"
+    },
+    {
+      "link": "https://blog.yoshuawuyts.com/the-future-trait-has-a-missing-state/",
+      "title": "The Missing Future State",
+      "description": "Introduction In async Rust the Future::poll method is called to progress the state of the future, which reports its progress via the Poll enum. This enum contains two variants: Poll::Pending : means that the future is not yet ready to produce a value, and poll will need to be invoked again later. Poll::Ready(T) : means the future is ready to yield some value T . Futures are called that because they will eventually resolve to a value, in the future . But that’s value singular, not values plural.",
+      "date": "2026-10-29",
+      "topics": [
+        "the-future",
+        "rust"
+      ],
+      "description_html": "<h2>Introduction</h2><p>In async Rust the <code>Future::poll</code> method is called to progress the state of the future, which reports its progress via the <code>Poll</code> enum. This enum contains two variants:</p> <ul> <li><strong>Poll::Pending</strong>: means that the future is not yet ready to produce a value, and <code>poll</code> will need to be invoked again later.</li> <li><strong>Poll::Ready(T)</strong>: means the future is ready to yield some value <code>T</code>.</li> </ul> <p>Futures are called that because they will eventually resolve to a value, <em>in the future</em>. But that’s value singular, not values plural. The s…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://www.rogerbinns.com/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.rogerbinns.com/blog/apsw-has-bugs.html",
+      "title": "APSW has bugs",
+      "description": "As many others have noted, there was a transition earlier this year with AI tools that can find bugs in code such as APSW. Before those reports used to seem plausible but on closer investigation would show they got the wrong end of the stick, and weren't useful. Now they find real bugs. Lots of real bugs. To see examples look at issues 624 , 627 , and 637 . It isn't just APSW - for example see the stream of reports for SQLite . Contents What does the code look like? But APSW shouldn't have bugs",
+      "date": "2026-10-11",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<p>As many others have noted, there was a transition earlier this year with AI tools that can find bugs in code such as APSW. Before those reports used to seem plausible but on closer investigation would show they got the wrong end of the stick, and weren't useful.</p> <p>Now they find real bugs. <strong>Lots</strong> of real bugs. To see examples look at issues <a href=\"https://github.com/rogerbinns/apsw/issues/624\">624</a>, <a href=\"https://github.com/rogerbinns/apsw/issues/627\">627</a>, and <a href=\"https://github.com/rogerbinns/apsw/issues/637\">637</a>.</p> <p>It isn't just APSW - for example see the <a href=\"https://sqlite.org/bugs/forum\">stream of reports for SQLite</a>.</p> <p><a href=\"https://www.rogerbinns.com/blog/apsw-has-bugs.html#top\">Contents</a></p> <ul> <li><a href=\"https://www.rogerbinns.com/blog/apsw-has-bugs.html#what-does-the-code-look-like\">What does the code look like?</a></li> <li><a href=\"https://www.rogerbinns.com/blog/apsw-has-bugs.html#but-apsw-shouldn-t-have-bugs\">But APSW shouldn't have bugs ...</a></li> <li><a href=\"https://www.rogerbinns.com/blog/apsw-has-bugs.html#apsw-does-have-bugs\">…</a></li></ul>"
+    },
+    {
+      "link": "https://www.rogerbinns.com/blog/exit-review-harmony-remote.html",
+      "title": "Exit Review: Harmony Remote",
+      "description": "I have nothing but praise for the Harmony Remote, I touched one multiple times a day for 25 years , went through multiple models, and bought them for friends and family. They worked and worked well. There is a potted history on Wikipedia putting them under the Logitech badge. In those 25 years I've had TVs with CRT, plasma, LCD HD and 4K, multiple generations of game consoles, content coming from DVDs, laserdiscs, camcorders, cameras, HTPC, Roku, Apple TV, and Chromecast, video over composite, c",
+      "date": "2026-06-07",
+      "topics": [
+        "smart-tvs"
+      ],
+      "description_html": "<p>I have nothing but praise for the Harmony Remote, I touched one multiple times a day for <strong>25 years</strong>, went through multiple models, and bought them for friends and family. They worked and worked well. There is a <a href=\"https://en.wikipedia.org/wiki/Logitech_Harmony\">potted history on Wikipedia</a> putting them under the Logitech badge.</p> <p>In those 25 years I've had TVs with CRT, plasma, LCD HD and 4K, multiple generations of game consoles, content coming from DVDs, laserdiscs, camcorders, cameras, HTPC, Roku, Apple TV, and Chromecast, video over composite, co…</p>"
+    },
+    {
+      "link": "https://www.rogerbinns.com/blog/async-apsw.html",
+      "title": "APSW in colour (async)",
+      "description": "I've implemented full async support in APSW with documentation here . This is about the how of the implementation. The why is that I kept getting requests for it, and async programming has become very popular. Contents What is async? Consequences Async Python SQLite APSW async principles It begins Contextvars for the win Controller Calls Timeouts and cancellation Fine tuning Benchmarking insights AnyIO Auto controller Documentation and type stubs Mistake: tasks not coroutines Test all the things",
+      "date": "2026-03-09",
+      "topics": [
+        "async-programming"
+      ],
+      "description_html": "<p>I've implemented full async support in <a href=\"https://rogerbinns.github.io/apsw/about.html#what-apsw-does\">APSW</a> with <a href=\"https://rogerbinns.github.io/apsw/async.html\">documentation here</a>. This is about the how of the implementation. The why is that I kept getting requests for it, and async programming has become very popular.</p> <p><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#top\">Contents</a></p> <ul> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#what-is-async\">What is async?</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#consequences\">Consequences</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#async-python-sqlite\">Async Python SQLite</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#apsw-async-principles\">APSW async principles</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#it-begins\">It begins</a><ul> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#contextvars-for-the-win\">Contextvars for the win</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#controller\">Controller</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#calls\">Calls</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#timeouts-and-cancellation\">Timeouts and cancellation</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#fine-tuning\">Fine tuning</a><ul> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#benchmarking-insights\">Benchmarking insights</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#anyio\">AnyIO</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#auto-controller\">Auto controller</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#documentation-and-type-stubs\">Documentation and type stubs</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#mistake-tasks-not-coroutines\">Mistake: tasks not coroutines</a></li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#test-all-the-things\">Test all the things</a></li> </ul> </li> </ul> </li> <li><a href=\"https://www.rogerbinns.com/blog/async-apsw.html#success\">…</a></li></ul>"
+    }
+  ]
+}

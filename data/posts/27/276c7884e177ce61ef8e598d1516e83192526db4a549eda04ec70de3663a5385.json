@@ -1,0 +1,39 @@
+{
+  "url": "https://arievisser.com/blog/feed.atom",
+  "posts": [
+    {
+      "link": "https://arievisser.com/blog/guardrails-for-ai-assisted-development-in-laravel",
+      "title": "Guardrails for AI-Assisted Development in Laravel",
+      "description": "Why guardrails? Guardrails have always been an important aspect of software engineering. At the beginning of my career, I was fully focused on developing new features and fixing bugs. But when a new senior joined the team, they did not start by developing new features as fast as possible. They first spent most of their time on improving the tools we could use as a team, such as improving the CI pipeline and introducing code quality tools. I think focusing on these tools and guardrails has become",
+      "date": "2026-11-25",
+      "topics": [
+        "laravel",
+        "guardrails",
+        "using-ai"
+      ],
+      "description_html": "<h2>Why guardrails?</h2> <p>Guardrails have always been an important aspect of software engineering.</p> <p>At the beginning of my career, I was fully focused on developing new features and fixing bugs. But when a new senior joined the team, they did not start by developing new features as fast as possible. They first spent most of their time on improving the tools we could use as a team, such as improving the CI pipeline and introducing code quality tools.</p> <p>I think focusing on these tools and guardrails has become…</p>"
+    },
+    {
+      "link": "https://arievisser.com/blog/differences-between-updateorcreate-and-updateorinsert",
+      "title": "The Differences Between UpdateOrCreate And UpdateOrInsert in Laravel",
+      "description": "When you want to update a record and create it when it doesn't exist, you can use the updateOrCreate or updateOrInsert method in Laravel. The so-called \"upsert\" methods. I've always wondered what the exact differences are, and it turns that quite some aspects of Laravel have to be discussed to make this clear. I hope this article will give some insight in the anatomy of these methods, and how to use them. How to call \"upsert\" methods in Laravel? Both updateOrCreate and updateOrInsert can be call",
+      "date": "2023-11-21",
+      "topics": [
+        "laravel"
+      ],
+      "description_html": "<p>When you want to update a record and create it when it doesn't exist, you can use the <code>updateOrCreate</code> or <code>updateOrInsert</code> method in Laravel.</p> <p>The so-called \"upsert\" methods.</p> <p>I've always wondered what the exact differences are, and it turns that quite some aspects of Laravel have to be discussed to make this clear.</p> <p>I hope this article will give some insight in the anatomy of these methods, and how to use them.</p> <h3>How to call \"upsert\" methods in Laravel?</h3> <p>Both <code>updateOrCreate</code> and <code>updateOrInsert</code> can be call…</p>"
+    },
+    {
+      "link": "https://arievisser.com/blog/mock-request-dependency-in-laravel",
+      "title": "Mock Request Dependency in Laravel",
+      "description": "In Laravel it is seen as good practice to dependency inject the Illuminuate\\Http\\Request object in your methods when possible, instead of using the request() helper. One of the benefits of dependency injection is that it makes it possible to mock the dependency when testing. In this article I will show you how you can mock the Request object in Laravel. Mock the Request object in Laravel Should you ever mock the Request object in your tests? It is recommended in the Laravel documentation to use",
+      "date": "2023-10-25",
+      "topics": [
+        "mocks",
+        "laravel",
+        "testing"
+      ],
+      "description_html": "<p>In Laravel it is seen as good practice to dependency inject the <code>Illuminuate\\Http\\Request</code> object in your methods when possible, instead of using the <code>request()</code> helper. One of the benefits of dependency injection is that it makes it possible to mock the dependency when testing.</p> <p>In this article I will show you how you can mock the <code>Request</code> object in Laravel.</p> <h3>Mock the Request object in Laravel</h3> <p>Should you ever mock the <code>Request</code> object in your tests? It is recommended in the Laravel documentation to use…</p>"
+    }
+  ]
+}

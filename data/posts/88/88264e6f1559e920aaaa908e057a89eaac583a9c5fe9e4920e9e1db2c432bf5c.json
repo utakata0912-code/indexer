@@ -1,0 +1,38 @@
+{
+  "url": "https://ardentperf.com/feed/",
+  "posts": [
+    {
+      "link": "https://ardentperf.com/2026/12/16/pg_duckdb-copy-parquet-out-of-memory-error/",
+      "title": "pg_duckdb COPY Parquet Out of Memory Error",
+      "description": "Lot of time lately with pg_duckdb postgres extension. Great extension. Easy to run on CloudNativePG: https://cnpg-extensions.github.io/extensions/pg-duckdb I’ve exported TB of data from postgres into S3 parquet files. Turns out DuckDB can be a major resource hog . TLDR: After much pain, I now have a SQL query to estimate parquet-export memory requirements on pg_duckdb 1.2.3 (bundles DuckDB 2.0.1) – scroll down. [ I also opened PR 30422 ] against DuckDB with a mere 13 LOC which fixes this bad mem",
+      "date": "2026-12-16",
+      "topics": [
+        "duckdb",
+        "postgresql",
+        "parquet"
+      ],
+      "description_html": " <p>Lot of time lately with pg_duckdb postgres extension. Great extension. Easy to run on CloudNativePG:</p> <p><a href=\"https://cnpg-extensions.github.io/extensions/pg-duckdb\">https://cnpg-extensions.github.io/extensions/pg-duckdb</a></p> <p>I’ve exported TB of data from postgres into S3 parquet files. Turns out <strong>DuckDB can be a major resource hog</strong>.</p> <p>TLDR: After much pain, I now have <strong>a SQL query to estimate parquet-export memory requirements</strong> on pg_duckdb 1.2.3 (bundles DuckDB 2.0.1) – scroll down.</p> <p>[<a href=\"https://github.com/duckdb/duckdb/pull/30422\">I also opened PR 30422</a>] against DuckDB with a mere 13 LOC which fixes this bad memory…</p>"
+    },
+    {
+      "link": "https://ardentperf.com/2026/11/30/introducing-cnpg-extensions-catalog/",
+      "title": "Introducing CNPG Extensions Catalog",
+      "description": "Postgres is an extensible platform, not just a database. I’ve been cooking this year on a side project with Postgres extensions and Kubernetes – finally ready to share what I’ve built. The CNPG Extensions Catalog is over a hundred extension images for CloudNativePG with inspectable SBOMs, rapid updates (driven by renovate with automerge when tests pass), a framework for building extensions from source when it makes sense, and a website to browse the catalog. https://cnpg-extensions.github.io Bef",
+      "date": "2026-11-30",
+      "topics": [
+        "postgresql",
+        "databases"
+      ],
+      "description_html": " <p>Postgres is an extensible platform, not just a database. I’ve been cooking this year on a side project with Postgres extensions and Kubernetes – finally ready to share what I’ve built.</p> <p>The CNPG Extensions Catalog is over a hundred extension images for CloudNativePG with inspectable SBOMs, rapid updates (driven by renovate with automerge when tests pass), a framework for building extensions from source when it makes sense, and a website to browse the catalog.</p> <p><a href=\"https://cnpg-extensions.github.io\">https://cnpg-extensions.github.io</a></p> <p>Bef…</p>"
+    },
+    {
+      "link": "https://ardentperf.com/2026/11/13/postgres-18-7-debian-and-redhat-packagers-protect-you/",
+      "title": "Postgres 18.7 Debian and Redhat Packagers Protect You",
+      "description": "Just a short & quick follow-up to [ yesterdays blog ] before I run out the door. I hadn’t been paying attention, and yesterday’s postgres release had a few surprises for me. I’m catching up now. First: read [ Devrim’s blog ] and [ Lukas’ 5-minutes-of-postgres ] for the TLDR. Second: I had this in yesterday’s blog – “RPM packaging now adds a header to require a specific minor. I haven’t checked Debian ecosystem yet but it might also be addressing this.” I took a quick look this morning, and Debia",
+      "date": "2026-11-13",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": " <p>Just a short &amp; quick follow-up to [<a href=\"https://ardentperf.com/2026/11/12/postgres-18-7-minor-breaks-abi-compatibility-again/\">yesterdays blog</a>] before I run out the door.</p> <p>I hadn’t been paying attention, and yesterday’s postgres release had a few surprises for me. I’m catching up now.</p> <p>First: read [<a href=\"https://people.planetpostgresql.org/devrim/index.php?/archives/138-PostgreSQL-November-2026-minor-releases-update-the-server-and-extensions-together.html\">Devrim’s blog</a>] and [<a href=\"https://pganalyze.com/blog/5mins-postgres-18-7-security-release-cve-2026-6460\">Lukas’ 5-minutes-of-postgres</a>] for the TLDR.</p> <p>Second: I had this in yesterday’s blog – <em>“RPM packaging now adds a header to require a specific minor. I haven’t checked Debian ecosystem yet but it might also be addressing this.”</em></p> <p>I took a quick look this morning, and Debian pack…</p>"
+    }
+  ]
+}

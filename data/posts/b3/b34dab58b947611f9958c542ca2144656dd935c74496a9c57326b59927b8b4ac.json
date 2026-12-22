@@ -1,0 +1,38 @@
+{
+  "url": "https://www.sagarunagar.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.sagarunagar.com/blog/swift-task-cancellation-shields/",
+      "title": "Swift Task Cancellation Shields - Finish Cleanup After Cancel",
+      "description": "Cancellation in Swift concurrency is cooperative. When a task is cancelled, nothing stops it immediately. Instead, the code inside the task checks Task.isCancelled , calls Task.checkCancellation() , or awaits an API that does those checks for it, and wraps up early. That's exactly what you want for the main work. It's not what you want for cleanup. Once a task is cancelled, every check in your cleanup code sees the cancellation too, so the code that should close a connection, release a lock on t",
+      "date": "2026-12-19",
+      "topics": [
+        "unix-processes",
+        "cancellations",
+        "swift"
+      ],
+      "description_html": "<p>Cancellation in Swift concurrency is cooperative. When a task is cancelled, nothing stops it immediately. Instead, the code inside the task checks <code>Task.isCancelled</code>, calls <code>Task.checkCancellation()</code>, or awaits an API that does those checks for it, and wraps up early.</p> <p>That's exactly what you want for the main work. It's not what you want for cleanup. Once a task is cancelled, every check in your cleanup code sees the cancellation too, so the code that should close a connection, release a lock on the…</p>"
+    },
+    {
+      "link": "https://www.sagarunagar.com/blog/export-xcode-27-agent-skills/",
+      "title": "Export Xcode 27 Agent Skills for SwiftUI",
+      "description": "Xcode 27 ships with a set of agent skills written by Apple. The coding assistant in Xcode uses them to follow current conventions and to adopt the APIs from the 2027 releases correctly. Two of them focus on SwiftUI: a SwiftUI Specialist skill with general best practices, and a What's New in SwiftUI skill that covers the changes in iOS 27 and the aligned releases. These skills aren't locked inside Xcode. The xcrun agent skills export command writes them to disk as plain Markdown, so you can read",
+      "date": "2026-12-12",
+      "topics": [
+        "xcode",
+        "swiftui"
+      ],
+      "description_html": "<p>Xcode 27 ships with a set of <a href=\"https://developer.apple.com/wwdc26/guides/swiftui/\">agent skills</a> written by Apple. The coding assistant in Xcode uses them to follow current conventions and to adopt the APIs from the 2027 releases correctly. Two of them focus on SwiftUI: a <strong>SwiftUI Specialist</strong> skill with general best practices, and a <strong>What's New in SwiftUI</strong> skill that covers the changes in iOS 27 and the aligned releases.</p> <p>These skills aren't locked inside Xcode. The <code>xcrun agent skills export</code> command writes them to disk as plain Markdown, so you can read…</p>"
+    },
+    {
+      "link": "https://www.sagarunagar.com/blog/swiftui-appearsactive-inactive-windows/",
+      "title": "SwiftUI appearsActive - Dim Views in Inactive Windows",
+      "description": "When several windows share the screen, people need to see at a glance which one has focus. The Mac has always done this by dimming inactive windows. In iPadOS 27, iPad windows do the same: when someone moves to another window, the sidebar icons and text in the window they left fade, so the focused window stands out. System views get this appearance without any code changes. Your custom views don't. A footer you drew yourself, a capsule filled with your accent color, or a badge built from shapes",
+      "date": "2026-12-05",
+      "topics": [
+        "swiftui"
+      ],
+      "description_html": "<p>When several windows share the screen, people need to see at a glance which one has focus. The Mac has always done this by dimming inactive windows. In iPadOS 27, iPad windows do the same: when someone moves to another window, the sidebar icons and text in the window they left fade, so the focused window stands out.</p> <p>System views get this appearance without any code changes. Your custom views don't. A footer you drew yourself, a capsule filled with your accent color, or a badge built from shapes…</p>"
+    }
+  ]
+}

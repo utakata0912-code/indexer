@@ -1,0 +1,38 @@
+{
+  "url": "https://its.mw/atom.xml",
+  "posts": [
+    {
+      "link": "https://its.mw/tils/not-quite-doing-the-right-thing-fix-feed/",
+      "title": "Not quite doing the right thing to fix ma feed",
+      "description": "Quick one today. A lovely reader sent me a bug report with this pic: They told me they saw this in NetNewsWire (NNW) so I dug into the issue queue and found this thread . I don’t remember how I came to have <title type=\"html\"> in my template, but I do remember that the XML style wrapping of <![CDATA[title text]]> ended up as the answer to dealing with posts such as this beauty . Digging into the spec and well there you go, one wants xhtml as the type. Alas, today that still shows the same thing",
+      "date": "2026-10-13",
+      "topics": [
+        "bugs",
+        "html",
+        "rss"
+      ],
+      "description_html": "<p>Quick one today.</p> <p>A <a href=\"https://evantravers.com\">lovely reader</a> sent me a bug report with this pic:</p> <img src=\"https://its.mw/tils/not-quite-doing-the-right-thing-fix-feed/images/20261013101114_2x.png\" alt=\"phone screenshot from an RSS reader\"><p>They told me they saw this in NetNewsWire (NNW) so I dug into the issue queue and found <a href=\"https://github.com/Ranchero-Software/NetNewsWire/issues/722\">this thread</a>.</p> <p>I don’t remember how I came to have <code>&lt;title type=\"html\"&gt;</code> in my template, but I <em>do</em> remember that the XML style wrapping of <code>&lt;![CDATA[title text]]&gt;</code> ended up as the answer to dealing with posts such as <a href=\"https://its.mw/tils/kbd-element/\">this beauty</a>.</p> <p>Digging into <a href=\"https://datatracker.ietf.org/doc/html/rfc4287#section-3.1.1.3\">the spec</a> and well there you go, one wants <code>xhtml</code> as the type.</p> <p>Alas, today that still shows the same thing in…</p>"
+    },
+    {
+      "link": "https://its.mw/links/giving-a-shit/",
+      "title": "Giving a Shit",
+      "description": "If I had to boil down everything I’ve learned about hiring into one sentence: Optimize for people who give a shit.",
+      "date": "2026-08-27",
+      "topics": [
+        "job-search"
+      ],
+      "description_html": "<blockquote> <p>If I had to boil down everything I’ve learned about hiring into one sentence:</p> <p>Optimize for people who give a shit.</p> </blockquote>"
+    },
+    {
+      "link": "https://its.mw/tils/wheels-within-wheels/",
+      "title": "Wheels within (mouse) wheels",
+      "description": "In the latest installment of why we can’t have nice things, I noticed that my markdown viewer of choice, md-tui didn’t support mouse scroll wheel handling… or did it? Running md-tui inside of Tmux, inside the terminal, no work . Running md-tui outside of Tmux, do work . Neovim inside of Tmux, do work . Scrolling the buffer history, inside of Tmux, do work . Hmmmmmmmmmmm. I guess one thing for it and send a bot down the rabbit hole, enable mouse events in md-tui , and come up with a tidy and reas",
+      "date": "2026-08-18",
+      "topics": [
+        "tmux",
+        "scrolling"
+      ],
+      "description_html": "<p>In the latest installment of why we can’t have nice things, I noticed that my markdown viewer of choice, <a href=\"https://github.com/henriklovhaug/md-tui\">md-tui</a> didn’t support mouse scroll wheel handling… or did it?</p> <p>Running <code>md-tui</code> inside of Tmux, inside the terminal, <em>no work</em>.<br> Running <code>md-tui</code> outside of Tmux, <em>do work</em>.<br> Neovim inside of Tmux, <em>do work</em>.<br> Scrolling the buffer history, inside of Tmux, <em>do work</em>.</p> <p>Hmmmmmmmmmmm.</p> <p>I guess one thing for it and send a bot down the rabbit hole, enable mouse events in <code>md-tui</code>, and come up with a tidy and reasonabl…</p>"
+    }
+  ]
+}

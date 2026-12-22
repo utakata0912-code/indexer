@@ -1,0 +1,36 @@
+{
+  "url": "https://paneflow.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://paneflow.dev/blog/agent-status-osc-7501",
+      "title": "Agent status in Paneflow: from screen rules to OSC 7501",
+      "description": "Since Paneflow 0.17.7 , the sidebar takes an agent's turn state from exactly one place: a status the agent writes into its own terminal. An agent that stops for a permission writes a sequence of this shape (the example comes from the spec): ESC ] 7501 ; state=blocked:kind=permission:app=terraform:msg=QXBwbHkgMyB0byBhZGQs... ESC \\ The usual assumption is that a tool running agents has to watch them from the outside: match the spinner, spot the permission prompt, notice the input box came back. I",
+      "date": "2026-11-03",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Since <a href=\"https://github.com/arthjean/paneflow/releases/tag/v0.17.7\">Paneflow 0.17.7</a>, the sidebar takes an agent's turn state from exactly one place: a status the agent writes into its own terminal. An agent that stops for a permission writes a sequence of this shape (the example comes from the spec):</p> <pre><code>ESC ] 7501 ; state=blocked:kind=permission:app=terraform:msg=QXBwbHkgMyB0byBhZGQs... ESC \\\n</code></pre> <p>The usual assumption is that a tool running agents has to watch them from the outside: match the spinner, spot the permission prompt, notice the input box came back. I b…</p>"
+    },
+    {
+      "link": "https://paneflow.dev/blog/libghostty-windows",
+      "title": "libghostty-vt on Windows: replacing Alacritty in Paneflow 0.8.1",
+      "description": "About version 0.8.1. This article records the Windows migration in July 2026. The terminal.backend settings below apply to that release. Paneflow 0.19.1 uses Ghostty on all shipped platforms and no longer includes Alacritty. For setup today, see the Windows installation guide . Paneflow 0.8.1 made libghostty-vt the default terminal engine in the official Windows x64 build. New sessions used Ghostty when terminal.backend was omitted or set to auto . The migration followed Linux support in Paneflo",
+      "date": "2026-07-21",
+      "topics": [
+        "command-line",
+        "terminals"
+      ],
+      "description_html": "<blockquote> <p><strong>About version 0.8.1.</strong> This article records the Windows migration in July 2026. The <code>terminal.backend</code> settings below apply to that release. Paneflow 0.19.1 uses Ghostty on all shipped platforms and no longer includes Alacritty. For setup today, see the <a href=\"https://paneflow.dev/docs#windows\">Windows installation guide</a>.</p> </blockquote> <p><a href=\"https://github.com/arthjean/paneflow/releases/tag/v0.8.1\">Paneflow 0.8.1</a> made <code>libghostty-vt</code> the default terminal engine in the official Windows x64 build. New sessions used Ghostty when <code>terminal.backend</code> was omitted or set to <code>auto</code>.</p> <p>The migration followed <a href=\"https://paneflow.dev/blog/libghostty-linux\">Linux support in Paneflow…</a></p>"
+    },
+    {
+      "link": "https://paneflow.dev/blog/libghostty-linux",
+      "title": "libghostty-vt on Linux: replacing Alacritty in Paneflow 0.8.0",
+      "description": "Historical announcement (Paneflow 0.8.0). This article describes Paneflow 0.8.0. Its instructions and media belong to that period. Paneflow 0.19.1 uses Ghostty on all shipped platforms, with no Alacritty fallback; the old terminal.backend options below are not current troubleshooting advice. See current Linux installation . Paneflow 0.8.0 now uses libghostty-vt for every new terminal session in standard Linux builds. With terminal.backend left on auto , Linux x86_64 and ARM64 builds select Ghost",
+      "date": "2026-07-18",
+      "topics": [
+        "command-line"
+      ],
+      "description_html": "<blockquote> <p><strong>Historical announcement (Paneflow 0.8.0).</strong> This article describes Paneflow 0.8.0. Its instructions and media belong to that period. Paneflow 0.19.1 uses Ghostty on all shipped platforms, with no Alacritty fallback; the old <code>terminal.backend</code> options below are not current troubleshooting advice. See <a href=\"https://paneflow.dev/docs#linux\">current Linux installation</a>.</p> </blockquote> <p><a href=\"https://github.com/arthjean/paneflow/releases/tag/v0.8.0\">Paneflow 0.8.0</a> now uses <code>libghostty-vt</code> for every new terminal session in standard Linux builds. With <code>terminal.backend</code> left on <code>auto</code>, Linux x86_64 and ARM64 builds select Ghostty…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://cfallin.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://cfallin.org/blog/2026/04/09/aegraph/",
+      "title": "The acyclic e-graph: Cranelift's mid-end optimizer",
+      "description": "Today, I'll be writing about the aegraph , or acyclic egraph , the data structure at the heart of Cranelift's mid-end optimizer. I introduced this approach in 2022 and, after a somewhat circuitous path involving one full rewrite, a number of interesting realizations and \"patches\" to the initial idea, various discussions with the wider e-graph community (including a talk ( slides ) at the EGRAPHS workshop at PLDI 2023 and a recent talk and discussions at the e-graphs Dagstuhl seminar ), and a who",
+      "date": "2026-04-09",
+      "topics": [
+        "graphs"
+      ],
+      "description_html": "<p>Today, I'll be writing about the <em>aegraph</em>, or <em>acyclic egraph</em>, the data structure at the heart of Cranelift's mid-end optimizer. I <a href=\"https://github.com/bytecodealliance/rfcs/blob/main/accepted/cranelift-egraph.md\">introduced this approach in 2022</a> and, after a somewhat circuitous path involving one full rewrite, a number of interesting realizations and \"patches\" to the initial idea, various discussions with the wider e-graph community (including a <a href=\"https://vimeo.com/843540328\">talk</a> (<a href=\"https://cfallin.org/pubs/egraphs2023_aegraphs_slides.pdf\">slides</a>) at the <a href=\"https://pldi23.sigplan.org/home/egraphs-2023\">EGRAPHS workshop at PLDI 2023</a> and a recent talk and discussions at the <a href=\"https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/26022\">e-graphs Dagstuhl seminar</a>), and a <a href=\"https://github.com/bytecodealliance/wasmtime/commits/main/cranelift/codegen/src/opts\">whole bu…</a></p>"
+    },
+    {
+      "link": "https://cfallin.org/blog/2025/11/06/exceptions/",
+      "title": "Exceptions in Cranelift and Wasmtime",
+      "description": "Note: this post is also cross-posted to the Bytecode Alliance blog here . This is a blog post outlining the odyssey I recently took to implement the Wasm exception-handling proposal in Wasmtime , the open-source WebAssembly engine for which I'm a core team member/maintainer, and its Cranelift compiler backend. When first discussing this work, I made an off-the-cuff estimate in the Wasmtime biweekly project meeting that it would be \"maybe two weeks on the compiler side and a week in Wasmtime\". Re",
+      "date": "2025-11-06",
+      "topics": [
+        "webassembly"
+      ],
+      "description_html": "<p><em>Note: this post is also cross-posted to the <a href=\"https://bytecodealliance.org/articles/\">Bytecode Alliance blog</a> <a href=\"https://bytecodealliance.org/articles/wasmtime-exceptions\">here</a>.</em></p> <p>This is a blog post outlining the odyssey I recently took to implement the <a href=\"https://github.com/webassembly/exception-handling\">Wasm exception-handling proposal</a> in <a href=\"https://wasmtime.dev/\">Wasmtime</a>, the open-source <a href=\"https://webassembly.org/\">WebAssembly</a> engine for which I'm a core team member/maintainer, and its <a href=\"https://cranelift.dev/\">Cranelift</a> compiler backend.</p> <p>When first discussing this work, I made an off-the-cuff estimate in the Wasmtime biweekly project meeting that it would be \"maybe two weeks on the compiler side and a week in Wasmtime\". Read…</p>"
+    },
+    {
+      "link": "https://cfallin.org/blog/2024/08/28/weval/",
+      "title": "Compilation of JavaScript to Wasm, Part 3: Partial Evaluation",
+      "description": "This is the final post of a three-part series covering my work on \"fast JS on Wasm\"; the first post covered PBL, a portable interpreter that supports inline caches, the second post covered ahead-of-time compilation in general terms, and this post discusses how we actually build the ahead-of-time compiler backends. Please read the first two posts for useful context! In the last post, we covered how one might perform ahead-of-time compilation of JavaScript to low-level code -- WebAssembly bytecode",
+      "date": "2024-08-28",
+      "topics": [
+        "javascript",
+        "compilers",
+        "webassembly"
+      ],
+      "description_html": "<p><em>This is the final post of a three-part series covering my work on \"fast JS on Wasm\"; the <a href=\"https://cfallin.org/blog/2023/10/11/spidermonkey-pbl/\">first post</a> covered PBL, a portable interpreter that supports inline caches, the <a href=\"https://cfallin.org/blog/2024/08/27/aot-js/\">second post</a> covered ahead-of-time compilation in general terms, and this post discusses how we actually build the ahead-of-time compiler backends. Please read the first two posts for useful context!</em></p> <p>In the last post, we covered how one might perform ahead-of-time compilation of JavaScript to low-level code -- WebAssembly bytecode…</p>"
+    }
+  ]
+}

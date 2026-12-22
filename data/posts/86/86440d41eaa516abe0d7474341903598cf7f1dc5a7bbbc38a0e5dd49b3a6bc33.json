@@ -1,0 +1,40 @@
+{
+  "url": "https://mattfrear.com/feed/",
+  "posts": [
+    {
+      "link": "https://mattfrear.com/2026/05/07/vstest3-fails-with-filenotfoundexception-could-not-load-file-or-assembly-system-collections-immutable-version8-0-0-0/",
+      "title": "VSTest@3 fails with FileNotFoundException: Could not load file or assembly ‘System.Collections.Immutable, Version=8.0.0.0",
+      "description": "This was a headscratcher which neither AI or Google knew about or could fix for me. At work we have a large monolith with a combination of net48, netstandard and net8 projects. I’m upgrading the net8 ones to net10, as net8 is nearing its EOL. When I upgraded the first of our test projects to net10, I started getting the above error in our CI pipeline. First pro tip: if you can, reproduce the issue at the command line with vstest.console.exe , rather than trying to fix it by pushing changes and w",
+      "date": "2026-05-07",
+      "topics": [
+        "testing",
+        "dotnet",
+        "reverse-engineering"
+      ],
+      "description_html": "<p>This was a headscratcher which neither AI or Google knew about or could fix for me.</p> <p>At work we have a large monolith with a combination of net48, netstandard and net8 projects. I’m upgrading the net8 ones to net10, as net8 is nearing its EOL.</p> <p>When I upgraded the first of our test projects to net10, I started getting the above error in our CI pipeline.</p> <p>First pro tip: if you can, reproduce the issue at the command line with <a href=\"https://mattfrear.com/2018/08/09/where-to-download-vstest-console-exe/\">vstest.console.exe</a>, rather than trying to fix it by pushing changes and wa…</p>"
+    },
+    {
+      "link": "https://mattfrear.com/2025/08/05/remove-false-positive-health-check-failures-in-azure-apim/",
+      "title": "Remove false-positive health check Failures in Azure API Management",
+      "description": "A client of mine has the following configuration for many of their apps Azure API Management (Consumption plan) in front of an Azure Service Bus Topic and An Azure Function to process messages from the topic, with Azure Application Insights for monitoring everything and A static metric alert rule against the Application Insights instance, for Exceptions > 0 which Sends an email to an MS Teams email address which Posts an alert to MS Teams, whenever any exception occurs Every day at around the sa",
+      "date": "2025-08-04",
+      "topics": [
+        "azure",
+        "alerting"
+      ],
+      "description_html": "<p>A client of mine has the following configuration for many of their apps</p> <ul> <li>Azure API Management (Consumption plan) in front of an</li> <li>Azure Service Bus Topic and</li> <li>An Azure Function to process messages from the topic, with</li> <li>Azure Application Insights for monitoring everything and</li> <li>A static metric alert rule against the Application Insights instance, for Exceptions &gt; 0 which</li> <li>Sends an email to an MS Teams email address which</li> <li>Posts an alert to MS Teams, whenever any exception occurs</li> </ul> <p>Every day at around the sa…</p>"
+    },
+    {
+      "link": "https://mattfrear.com/2025/05/21/customize-blazor-wasm-sidebar-per-environment/",
+      "title": "Customize Blazor WASM sidebar per environment",
+      "description": "Our client wanted to have a slightly different color scheme for our internal application for each environment, i.e. dev, test and production. I implemented this by injecting an IConfiguration which I wrote about in 2024 . The component we need to change is in MainLayout.razor, the div with class=”sidebar”. I’m not sure how to change the css via code, or if it’s possible, so I used an inline style to the div. MainLayout.razor: @inherits LayoutComponentBase @inject IConfiguration Configuration <di",
+      "date": "2025-05-21",
+      "topics": [
+        "ui-components",
+        "colors",
+        "css"
+      ],
+      "description_html": "<p>Our client wanted to have a slightly different color scheme for our internal application for each environment, i.e. dev, test and production.</p> <p>I implemented this by injecting an IConfiguration which <a href=\"https://mattfrear.com/2024/03/15/blazor-wasm-configuration/\">I wrote about in 2024</a>.</p> <p>The component we need to change is in MainLayout.razor, the div with class=”sidebar”.<br> I’m not sure how to change the css via code, or if it’s possible, so I used an inline style to the div.</p> <p>MainLayout.razor:</p> <pre>@inherits LayoutComponentBase\n@inject IConfiguration Configuration\n&lt;div…</pre>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://aoli.al/index.xml",
+  "posts": [
+    {
+      "link": "https://aoli.al/blogs/linux-laptop/",
+      "title": "Using a Linux Laptop in 2026",
+      "description": "Using a Linux Laptop in 2026 After graduation, I joined a startup and was lucky enough to convince the company to let me use Linux instead of macOS for work. They bought me a Dell XPS 14, which was the only available option with an Intel Ultra X7 Panther Lake chip in stock. Since I already use NixOS on my personal desktop, I decided to install it on my laptop as well. I wanted to document my experience using a Linux laptop for daily work in 2026.",
+      "date": "2026-09-07",
+      "topics": [
+        "linux",
+        "laptops"
+      ],
+      "description_html": "<h1>Using a Linux Laptop in 2026</h1> <p>After graduation, I joined a startup and was lucky enough to convince the company to let me use Linux instead of macOS for work. They bought me a Dell XPS 14, which was the only available option with an Intel Ultra X7 Panther Lake chip in stock.</p> <p>Since I already use NixOS on my personal desktop, I decided to install it on my laptop as well. I wanted to document my experience using a Linux laptop for daily work in 2026.</p>"
+    },
+    {
+      "link": "https://aoli.al/blogs/diorama/",
+      "title": "Deterministic Simulation Testing for Distributed Systems: The Good, the Bad, and the Ugly",
+      "description": "Deterministic Simulation Testing for Distributed Systems: The Good, the Bad, and the Ugly During my PhD, I built Fray , a deterministic simulation testing framework for concurrent programs written in Java. Fray was quite successful and has found many bugs in mature concurrent programs. As an academic, a natural question for me was: can we use a similar idea to test distributed systems? This led to the last chapter of my PhD thesis: Diorama , a deterministic simulation testing framework for distr",
+      "date": "2026-05-31",
+      "topics": [
+        "testing",
+        "distributed-systems"
+      ],
+      "description_html": "<h1>Deterministic Simulation Testing for Distributed Systems: The Good, the Bad, and the Ugly</h1> <p>During my PhD, I built <a href=\"https://github.com/cmu-pasta/fray\">Fray</a>, a deterministic simulation testing framework for concurrent programs written in Java. Fray was quite successful and has found <a href=\"https://github.com/cmu-pasta/fray/blob/main/docs/bugs.md\">many bugs</a> in mature concurrent programs. As an academic, a natural question for me was: can we use a similar idea to test distributed systems? This led to the last chapter of my PhD thesis: <a href=\"https://github.com/cmu-pasta/diorama-core\">Diorama</a>, a deterministic simulation testing framework for distrib…</p>"
+    },
+    {
+      "link": "https://aoli.al/blogs/data-race/",
+      "title": "Can a Data Race Happen on a Single-Core Machine?",
+      "description": "Can a Data Race Happen on a Single-Core Machine? 1. The Question I woke up wondering: Can a data race happen on a single-core machine? . A data race occurs when a program contains two conflicting accesses (write/write or read/write) that are not ordered by a happens-before relationship. This is the definition from Java Language Specification . My first instinct was to ask Claude . The answer I received confidently showed a counter++ example and called it a “data race.”",
+      "date": "2025-09-18",
+      "topics": [
+        "concurrency"
+      ],
+      "description_html": "<h1>Can a Data Race Happen on a Single-Core Machine?</h1> <h2>1. The Question</h2> <p>I woke up wondering: <em>Can a data race happen on a single-core machine?</em>.</p> <p>A data race occurs when a program contains two conflicting accesses (write/write or read/write) that are not ordered by a happens-before relationship. This is the definition from <a href=\"https://docs.oracle.com/javase/specs/jls/se8/html/jls-17.html#jls-17.4.5\">Java Language Specification</a>.</p> <p>My first instinct was to <a href=\"https://claude.ai/share/94af4e63-963f-466f-bac1-b3ee8d5a4cd7\">ask Claude</a>. The answer I received confidently showed a <code>counter++</code> example and called it a “data race.”</p>"
+    }
+  ]
+}

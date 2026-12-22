@@ -1,0 +1,36 @@
+{
+  "url": "https://matthewbrown.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://matthewbrown.io/2026/12/13/http3-over-tailcat",
+      "title": "Building an agent harness with Tailcat, QUIC and HTTP/3",
+      "description": "I'm building an agent harness called Yak to experiment with selective compaction/retrieval, human handoff, event-driven execution and durability. I've borrowed ideas from Pi , Hermes , Paseo and Superlogical's Rex . I want to run the agent at home, talk to it from my phone and have it run commands on my laptop, without exposing an API to the internet. What connects to what? As far as the HTTP API is concerned, a computer the agent can run tools on is also a client. Say I have 2 TUIs open on my l",
+      "date": "2026-12-13",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I'm building an agent harness called Yak to experiment with selective compaction/retrieval, human handoff, event-driven execution and durability.</p> <p>I've borrowed ideas from <a href=\"https://github.com/earendil-works/pi\">Pi</a>, <a href=\"https://hermesagent.com/\">Hermes</a>, <a href=\"https://paseo.sh/\">Paseo</a> and <a href=\"https://www.superlogical.com/rex/\">Superlogical's Rex</a>.</p> <p>I want to run the agent at home, talk to it from my phone and have it run commands on my laptop, without exposing an API to the internet.</p> <h2>What connects to what?</h2> <p>As far as the HTTP API is concerned, a computer the agent can run tools on is also a client.</p> <p>Say I have 2 TUIs open on my lapt…</p>"
+    },
+    {
+      "link": "https://matthewbrown.io/2026/08/31/focaccia",
+      "title": "Focaccia notes",
+      "description": "Base recipe is Emma Fontanella's no-knead focaccia . Timings and materials subject to iterations: The dough 560g bread flour (good high protein stuff. I use caputo) 470g lukewarm water (84%) 11g salt (2%) 7g dried yeast, active or instant (1.25%) 1 tbsp olive oil, plus a lot more for the tray A very high hydration dough. Method Whisk the water, salt, oil and yeast together. Add the flour, mix with a spatula until there's no dry flour left. Cover, 30 min. Stretch and fold: pull one side up and ov",
+      "date": "2026-08-31",
+      "topics": [
+        "baking",
+        "recipes"
+      ],
+      "description_html": "<p>Base recipe is Emma Fontanella's <a href=\"https://www.emmafontanella.com/no-knead-focaccia\">no-knead focaccia</a>. Timings and materials subject to iterations:</p> <h2>The dough</h2> <ul> <li>560g bread flour (good high protein stuff. I use caputo)</li> <li>470g lukewarm water (84%)</li> <li>11g salt (2%)</li> <li>7g dried yeast, active or instant (1.25%)</li> <li>1 tbsp olive oil, plus a lot more for the tray</li> </ul> <p>A very high hydration dough.</p> <h2>Method</h2> <ol> <li>Whisk the water, salt, oil and yeast together. Add the flour, mix with a spatula until there's no dry flour left. Cover, 30 min.</li> <li>Stretch and fold: pull one side up and ove…</li></ol>"
+    },
+    {
+      "link": "https://matthewbrown.io/2026/02/03/fastapi-session-dependency-injection",
+      "title": "FastAPI database session dependency injection considered harmful",
+      "description": "The common FastAPI pattern of injecting a database session via Depends() creates a long-lived session that spans the entire request lifecycle. This causes subtle bugs. The pattern def get_db(): db = SessionLocal() try: yield db finally: db.close() @app.get(\"/users/{user_id}\") def get_user(user_id: int, db: Session = Depends(get_db)): return db.query(User).filter(User.id == user_id).first() The problems Stale reads. SQLAlchemy's identity map caches objects. If you read a user early in the request",
+      "date": "2026-02-03",
+      "topics": [
+        "dependency-injection"
+      ],
+      "description_html": "<p>The common FastAPI pattern of injecting a database session via <code>Depends()</code> creates a long-lived session that spans the entire request lifecycle. This causes subtle bugs.</p> <h2>The pattern</h2> <pre><code>def get_db():\n    db = SessionLocal()\n    try:\n        yield db\n    finally:\n        db.close()\n\n@app.get(\"/users/{user_id}\")\ndef get_user(user_id: int, db: Session = Depends(get_db)):\n    return db.query(User).filter(User.id == user_id).first()\n</code></pre> <h2>The problems</h2> <p><strong>Stale reads.</strong> SQLAlchemy's identity map caches objects. If you read a user early in the request…</p>"
+    }
+  ]
+}

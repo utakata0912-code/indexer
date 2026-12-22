@@ -1,0 +1,37 @@
+{
+  "url": "https://nikita-volkov.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://nikita-volkov.github.io/hasql-v2-the-native-era/",
+      "title": "Hasql v2: the Native Era Begins",
+      "description": "Hasql v2 is here! It can run natively in Haskell with no external dependencies or the same way it always has, using “libpq”. It’s the user’s choice now. No breaking changes in the API except for the choice of the adapter in the connection settings. With this release it enters a new era, where the native implementation matures incrementally without imposing risks on users and providing them the same old battle-tested path by default. The why and the prior “libpq” is an external C library that is",
+      "date": "2026-08-04",
+      "topics": [
+        "haskell",
+        "postgresql"
+      ],
+      "description_html": "<p>Hasql v2 is here! It can run natively in Haskell with no external dependencies or the same way it always has, using “libpq”. It’s the user’s choice now. No breaking changes in the API except for the choice of the adapter in the connection settings.</p> <p>With this release it enters a new era, where the native implementation matures incrementally without imposing risks on users and providing them the same old battle-tested path by default.</p> <h1>The why and the prior</h1> <p>“libpq” is an external C library that is…</p>"
+    },
+    {
+      "link": "https://nikita-volkov.github.io/pqi-making-libpq-a-choice/",
+      "title": "pqi: Making libpq a Choice, Not a Requirement",
+      "description": "For years, every serious Haskell PostgreSQL driver has been chained to the same C library - libpq - with no clean way out. I tried to cut it loose twice, and both times I failed at the finish line. They say the third time’s the charm. I hope it will be - not because I’ve tried harder, but because I’ve changed the goal. I’m Nikita Volkov, author of hasql . This is the story of that reframe, and of pqi , the library it produced. 2014: hasql, tied to C hasql came out in 2014. It was fast, type-safe",
+      "date": "2026-06-18",
+      "topics": [
+        "haskell",
+        "postgresql"
+      ],
+      "description_html": "<p>For years, every serious Haskell PostgreSQL driver has been chained to the same C library - <code>libpq</code> - with no clean way out. I tried to cut it loose twice, and both times I failed at the finish line. They say the third time’s the charm. I hope it will be - not because I’ve tried harder, but because I’ve changed the goal.</p> <p>I’m Nikita Volkov, author of <code>hasql</code>. This is the story of that reframe, and of <a href=\"https://github.com/nikita-volkov/pqi\"><code>pqi</code></a>, the library it produced.</p> <h3>2014: hasql, tied to C</h3> <p><code>hasql</code> came out in 2014. It was fast, type-safe,…</p>"
+    },
+    {
+      "link": "https://nikita-volkov.github.io/pgenie-in-production-part-1/",
+      "title": "My 14-Year Journey Away from ORMs - How I Built pGenie, the SQL-First Postgres Code Generator",
+      "description": "Hi, I’m Nikita Volkov - architect, consultant, and the author of hasql , one of the two main PostgreSQL drivers in Haskell used in major production projects like PostgREST and IHP. After 25 years in IT and more late-night schema-drift fires than I care to count, I open-sourced something I wish had existed a decade ago: pGenie . Following is the story of how I went from shipping a popular ORM in 2012… to throwing it all away… to realizing that the database itself should be the single source of tr",
+      "date": "2026-04-14",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": "<p>Hi, I’m Nikita Volkov - architect, consultant, and the author of <code>hasql</code>, one of the two main PostgreSQL drivers in Haskell used in major production projects like PostgREST and IHP. After 25 years in IT and more late-night schema-drift fires than I care to count, I open-sourced something I wish had existed a decade ago: <strong><a href=\"https://pgenie.io?utm_source=blog&amp;utm_campaign=series-part1\">pGenie</a></strong>.</p> <p>Following is the story of how I went from shipping a popular ORM in 2012… to throwing it all away… to realizing that the database itself should be the single source of trut…</p>"
+    }
+  ]
+}

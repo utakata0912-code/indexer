@@ -1,0 +1,38 @@
+{
+  "url": "https://chciken.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html",
+      "title": "TLMBoy: Optimizing a SystemC/TLM-based Game Boy Emulator",
+      "description": "Contents 1. Overview 2. Benchmarking 3. Profiling Tools 3.1 InSCight 3.2 perf 3.3 gperftools 4. Optimizing 4.1 Compiler Flags 4.2 Compilers 4.3 Code Changes 4.3.1 b_transport 4.3.2 Dynamic Quantum 4.3.3 Direct Memory Interface 4.3.4 NDEBUG 4.3.5 sc_time 5. Conclusion 1. Overview Back in 2020, I started writing my own open-source, SystemC/TLM-based Game Boy emulator, called TLMBoy . Over the years it progressively turned into something that runs fast and supports many fancy features. One thing th",
+      "date": "2026-06-23",
+      "topics": [
+        "emulators",
+        "benchmarks"
+      ],
+      "description_html": " <p>Contents</p> <ul> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#1-overview\">1. Overview</a></li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#2-benchmarking\">2. Benchmarking</a></li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#3-profiling-tools\">3. Profiling Tools</a> <ul> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#31-inscight\">3.1 InSCight</a></li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#32-perf\">3.2 perf</a></li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#33-gperftools\">3.3 gperftools</a></li> </ul> </li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#4-optimizing\">4. Optimizing</a> <ul> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#41-compiler-flags\">4.1 Compiler Flags</a></li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#42-compilers\">4.2 Compilers</a></li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#43-code-changes\">4.3 Code Changes</a> <ul> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#431-b_transport\">4.3.1 b_transport</a></li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#432-dynamic-quantum\">4.3.2 Dynamic Quantum</a></li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#433-direct-memory-interface\">4.3.3 Direct Memory Interface</a></li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#434-ndebug\">4.3.4 NDEBUG</a></li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#435-sc_time\">4.3.5 sc_time</a></li> </ul> </li> </ul> </li> <li><a href=\"https://www.chciken.com/tlmboy/2026/06/23/tlmboy-optimizing.html#5-conclusion\">5. Conclusion</a></li> </ul> <h2>1. Overview</h2> <p>Back in 2020, I started writing my own open-source, SystemC/TLM-based Game Boy emulator, called <a href=\"https://github.com/not-chciken/TLMBoy\">TLMBoy</a>. Over the years it progressively turned into something that runs fast and supports many fancy features. One thing tha…</p>"
+    },
+    {
+      "link": "https://www.chciken.com/game/boy/2026/03/21/rom-hacking-a-game-boy-game.html",
+      "title": "ROM Hacking a Game Boy Game",
+      "description": "This post covers the ROM hacking of Game Boy games. It is designed as a comprehensive, in-depth guide that covers everything from simple to advanced ROM hacks as well as the closely related reverse engineering. As a practical example, this guide is accompanied by the Game Boy game “Disney’s The Jungle Book” from 1994 - a game on which I spent more than 200 hours of reverse-engineering and ROM hacking. You are probably already familiar with the term “ROM hacking” (why else would you be here?), bu",
+      "date": "2026-03-21",
+      "topics": [
+        "hacking",
+        "reverse-engineering",
+        "game-development"
+      ],
+      "description_html": "<p>This post covers the ROM hacking of Game Boy games. It is designed as a comprehensive, in-depth guide that covers everything from simple to advanced ROM hacks as well as the closely related reverse engineering. As a practical example, this guide is accompanied by the Game Boy game “Disney’s The Jungle Book” from 1994 - a game on which I spent more than 200 hours of reverse-engineering and ROM hacking. You are probably already familiar with the term “ROM hacking” (why else would you be here?), bu…</p>"
+    },
+    {
+      "link": "https://www.chciken.com/tlmboy/2025/04/22/gameboy-apu-wave.html",
+      "title": "TLMBoy: The Audio Processing Unit (APU) - Wave Channel",
+      "description": "In this part of my Game Boy simulator post series, I will cover the details of the wave channel of the so-called Audio Processing Unit (APU). Unlike the other channels of the APU (noise and square), the wave channel allows you to customize the output sound. Well, it only provides 32 samples with a 4-bit resolution, which makes it rather suitable for custom wave forms than anything else. In theory, you can also constantly rewrite the 32 samples in order to play back any kind of recording. For ins",
+      "date": "2025-04-22",
+      "topics": [
+        "audio-equipment"
+      ],
+      "description_html": "<p>In this part of my Game Boy simulator post series, I will cover the details of the wave channel of the so-called Audio Processing Unit (APU). Unlike the other channels of the APU (noise and square), the wave channel allows you to customize the output sound. Well, it only provides 32 samples with a 4-bit resolution, which makes it rather suitable for custom wave forms than anything else. In theory, you can also constantly rewrite the 32 samples in order to play back any kind of recording. For ins…</p>"
+    }
+  ]
+}

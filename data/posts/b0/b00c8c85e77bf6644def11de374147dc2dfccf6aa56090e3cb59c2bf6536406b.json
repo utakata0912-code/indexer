@@ -1,0 +1,33 @@
+{
+  "url": "https://blog.thecodewhisperer.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.thecodewhisperer.com/permalink/a-tale-of-map-and-parseInt-in-three-acts",
+      "title": "A Tale of map and parseInt in Three Acts, or WAT You Will",
+      "description": "A Tale of map and parseInt in Three Acts Act 1: What?! import { describe, it, expect } from '@jest/globals'; describe(\"map parseInt over an array of strings\", () => { it(\"should parse both numbers, but doesn't seem to\", () => { expect([\"0\", \"0\"].map(parseInt)).toStrictEqual([0, 0]); }); }); The actual result is [0, NaN] . Huh. Act 2: Hmmm…. import { describe, it, expect } from '@jest/globals'; describe(\"map parseInt over an array of strings\", () => { it(\"should parse both numbers, but doesn't se",
+      "date": "2026-03-19",
+      "topics": [
+        "arrays"
+      ]
+    },
+    {
+      "link": "https://blog.thecodewhisperer.com/permalink/clarifying-the-rule-of-three-in-refactoring",
+      "title": "Clarifying the Rule of Three in Refactoring",
+      "description": "Do you know the Rule of Three in refactoring? (If not, then read the References section.) More than a quarter century after this heuristic received its name, it continues to confuse and divide programmers. Most notably, some programmers swear by it while others (and I count myself as one) take a more relaxed attitude towards it. This lies at the center of the ongoing debate between whether to favor removing duplication or to wait before extracting an abstraction, lest it become unhelpful. So wha",
+      "date": "2025-11-07",
+      "topics": [
+        "refactoring",
+        "abstraction"
+      ]
+    },
+    {
+      "link": "https://blog.thecodewhisperer.com/permalink/going-further-with-one-outcome-per-test",
+      "title": "Going Further with One Outcome Per Test",
+      "description": "Today I read Jason Gorman’s “TDD Under the Microscope: One Outcome Per Test” . I like this and I propose one step more: the emergence of two interesting outcomes itself signals a potentially-helpful abstraction. First, let me restate the principle in Jason’s article, which I tend to follow: When one action leads to two interesting outcomes, consider writing two tests with the same action. … but it gets even better when I go further. When one action leads to two interesting outcomes, I consider t",
+      "date": "2025-10-19",
+      "topics": [
+        "testing"
+      ]
+    }
+  ]
+}

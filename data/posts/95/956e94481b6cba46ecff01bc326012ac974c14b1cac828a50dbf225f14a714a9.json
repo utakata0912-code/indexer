@@ -1,0 +1,39 @@
+{
+  "url": "https://divested.dev/misc/rss.xml",
+  "posts": [
+    {
+      "link": "https://divested.dev/pages/blog-2026-12-06-new_keys",
+      "title": "Blog: New signing keys",
+      "description": "-----BEGIN PGP SIGNED MESSAGE----- Hash: SHA512 Due to recent advancements, I've generated new keys for release & git signing. RPM and WRT are now their own separate keys and are RSA-8192, from 4096. Git signing is now P-521, from ed25519. These will be replaced again once we get better options like mldsa87-p384. Attached are all three of those public keys. This whole document is signed against the existing Divested 2020 release key. These changes are also signed against the existing git signing",
+      "date": "2026-12-06",
+      "topics": [
+        "public-key-crypto",
+        "credentials",
+        "pgp"
+      ],
+      "description_html": "<pre>-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nDue to recent advancements, I've generated new keys for release &amp; git signing.\n\nRPM and WRT are now their own separate keys and are RSA-8192, from 4096.\nGit signing is now P-521, from ed25519.\n\nThese will be replaced again once we get better options like mldsa87-p384.\n\nAttached are all three of those public keys.\n\nThis whole document is signed against the existing Divested 2020 release key.\n\nThese changes are also signed against the existing git signing…</pre>"
+    },
+    {
+      "link": "https://divested.dev/pages/blog-2026-08-27-stripped_machines",
+      "title": "Blog: Stripping libvirt machines for security",
+      "description": "Preface Virtual machines can be great boundaries for security, but libvirt's default QEMU/KVM machines include the entire kitchen sink which is often unnecessary. Below I'll provide diff-style snippets showing how to remove various bits to reduce the guest-to-host attack surface. Out of Scope This will solely be covering domain modifications. You are strongly encouraged to perform other necessary steps such as: general hardening. ensuring host firmware (eg. UEFI, microcode) is up to date. enabli",
+      "date": "2026-08-27",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": " <h3><a href=\"https://divested.dev/pages/blog-2026-08-27-stripped_machines#preface\">Preface</a></h3> <p>Virtual machines can be great boundaries for security, but libvirt's default QEMU/KVM machines include the entire kitchen sink which is often unnecessary. Below I'll provide diff-style snippets showing how to remove various bits to reduce the guest-to-host attack surface.</p> <h3><a href=\"https://divested.dev/pages/blog-2026-08-27-stripped_machines#oos\">Out of Scope</a></h3> <p>This will solely be covering domain modifications. You are strongly encouraged to perform other necessary steps such as:</p> <ul> <li>general hardening.</li> <li>ensuring host firmware (eg. UEFI, microcode) is up to date.</li> <li>enabli…</li></ul>"
+    },
+    {
+      "link": "https://divested.dev/pages/blog-2026-08-08-sb",
+      "title": "Blog: Availability of Safe Browsing",
+      "description": "Preface Google Safe Browsing is a (controversial) mechanism used by web browsers to block known bad content in near real-time. However availability can be limited due to missing or bad API keys. Documented below is status as of August 2026. Testing Status of Safe Browsing can be checked in Chromium via chrome://safe-browsing and in Firefox via about:url-classifier . It can then be verified using the test pages located here . Control To start, here are the official packages (tested under fresh Fe",
+      "date": "2026-08-08",
+      "topics": [
+        "browsers",
+        "the-web",
+        "chrome"
+      ],
+      "description_html": " <h3><a href=\"https://divested.dev/pages/blog-2026-08-08-sb#preface\">Preface</a></h3> <p>Google Safe Browsing is a (controversial) mechanism used by web browsers to block known bad content in near real-time. However availability can be limited due to missing or bad API keys. Documented below is status as of August 2026.</p> <h3><a href=\"https://divested.dev/pages/blog-2026-08-08-sb#testing\">Testing</a></h3> <p>Status of Safe Browsing can be checked in Chromium via <code>chrome://safe-browsing</code> and in Firefox via <code>about:url-classifier</code>. It can then be verified using the test pages <a href=\"https://testsafebrowsing.appspot.com\">located here</a>.</p> <h3><a href=\"https://divested.dev/pages/blog-2026-08-08-sb#tableControl\">Control</a></h3> <p>To start, here are the official packages (tested under fresh Fedo…</p>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://ericrayanderson.github.io/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://ericrayanderson.github.io/blog/posts/2026-11-olympics-before-after/",
+      "title": "Restyling a real Shiny app with shinyglass",
+      "description": "Theme packages usually get shown on apps built to show them off. I wanted to see how shinyglass did on an app someone else wrote, so one of its hosted demos is the Olympic medals app from dreamRs . dreamRs publishes a set of example Shiny apps under GPL-3, and this one is small and well put together: two filters, a settings menu, a ggplot bar chart, a reactable table and a download link, all inside one bslib card. This post goes through what changed between their version and the live shinyglass",
+      "date": "2026-11-30",
+      "topics": [
+        "apps"
+      ],
+      "description_html": " <p>Theme packages usually get shown on apps built to show them off. I wanted to see how shinyglass did on an app someone else wrote, so one of its hosted demos is the <a href=\"https://github.com/dreamRs/shinyapps/tree/main/olympic-medals\">Olympic medals app</a> from <a href=\"https://www.dreamrs.fr/\">dreamRs</a>. dreamRs publishes a set of example Shiny apps under GPL-3, and this one is small and well put together: two filters, a settings menu, a ggplot bar chart, a reactable table and a download link, all inside one bslib card.</p> <p>This post goes through what changed between their version and the <a href=\"https://ericrayanderson.shinyapps.io/glass-olympics/\">live shinyglass v…</a></p>"
+    },
+    {
+      "link": "https://ericrayanderson.github.io/blog/posts/2026-11-shinyglass-glass/",
+      "title": "How shinyglass gets the glass look in Shiny",
+      "description": "shinyglass is an R package that gives Shiny apps a look close to Apple’s Liquid Glass design. Version 0.6.0 went to CRAN this month. A few people have asked how it works, so this post walks through the parts that make it look like glass and what they cost in the browser. A bslib dashboard with the shinyglass theme in light mode. Using it Install it from CRAN: install.packages ( \"shinyglass\" ) On a bslib page, pass glass_theme() as theme and call observe_glass() in the server: library (shiny) lib",
+      "date": "2026-11-20",
+      "topics": [
+        "liquid-glass"
+      ],
+      "description_html": " <p>shinyglass is an R package that gives Shiny apps a look close to Apple’s Liquid Glass design. Version 0.6.0 went to CRAN this month. A few people have asked how it works, so this post walks through the parts that make it look like glass and what they cost in the browser.</p> <p><img src=\"https://ericrayanderson.github.io/blog/posts/2026-11-shinyglass-glass/bslib-dashboard.png\" alt=\"A bslib dashboard with the shinyglass theme in light mode: glass sidebar, value boxes, a plot card, and a data table\"></p> A bslib dashboard with the shinyglass theme in light mode. <h2>Using it</h2> <p>Install it from CRAN:</p> <pre><code>install.packages(\"shinyglass\")</code></pre> <p>On a bslib page, pass <code>glass_theme()</code> as <code>theme</code> and call <code>observe_glass()</code> in the server:</p> <pre><code>library(shiny)\nlibrary…</code></pre>"
+    }
+  ]
+}

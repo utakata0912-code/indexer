@@ -1,0 +1,37 @@
+{
+  "url": "https://nickdrozd.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "description": "Lo, we have a new champion for the Beeping Busy Beaver game ! A 3-state 3-color Turing machine program that, when started on the blank tape, quasihalts after pentationally many steps ! ０ １ ２ Ａ １ＲＢ ２ＬＢ ２ＬＡ Ｂ １ＬＡ ０ＲＣ ０ＬＢ Ｃ ２ＲＣ ２ＲＢ ０ＬＣ I actually found this program a few weeks ago, on November 15 . I meant to post about it sooner, but there have been a lot of distractions. Math as a field has been solved, plus GTA VI was released. You know how it is. So, what does this TM do? It “quasihalts”? What",
+      "date": "2026-12-08",
+      "topics": [
+        "turing"
+      ],
+      "description_html": "<p>Lo, we have a <strong>new champion</strong> for the <strong>Beeping Busy Beaver game</strong>! A <strong>3-state 3-color Turing machine program</strong> that, when started on the blank tape, <strong>quasihalts</strong> after <strong>pentationally many steps</strong>!</p> <table> <thead> <tr> <th> </th> <th>０</th> <th>１</th> <th>２</th> </tr> </thead> <tbody> <tr> <td><strong>Ａ</strong></td> <td>１ＲＢ</td> <td>２ＬＢ</td> <td>２ＬＡ</td> </tr> <tr> <td><strong>Ｂ</strong></td> <td>１ＬＡ</td> <td>０ＲＣ</td> <td>０ＬＢ</td> </tr> <tr> <td><strong>Ｃ</strong></td> <td>２ＲＣ</td> <td>２ＲＢ</td> <td>０ＬＣ</td> </tr> </tbody> </table> <p>I actually found this program a few weeks ago, on <a href=\"https://discord.com/channels/960643023006490684/1385498968011575366/1571714096502673453\">November 15</a>. I meant to post about it sooner, but there have been a lot of distractions. Math as a field has been solved, plus GTA VI was released. You know how it is.</p> <p><em>So, what does this TM do? It “quasihalts”? What eve…</em></p>"
+    },
+    {
+      "link": "https://nickdrozd.github.io/2026/10/20/blanking-beavers-results-and-open-problems.html",
+      "title": "Blanking Beavers: Results and Open Problems",
+      "description": "SCENARIO: The year is 1950, and a brand new Turing machine, the first of its kind, has been installed at a research facility. Lots of people want to use it, but the machine has just one tape. A program’s execution can be affected in undesirable ways by data left over on the tape from a previous program run, and so as a matter of etiquette the convention is adopted among the machine’s users that the tape is to be wiped clean after each use . Rather than cleaning the tape manually after program ex",
+      "date": "2026-10-20",
+      "topics": [
+        "tapes",
+        "turing"
+      ],
+      "description_html": "<p><strong>SCENARIO:</strong> The year is 1950, and a brand new Turing machine, the first of its kind, has been installed at a research facility. Lots of people want to use it, but the machine has just one tape. A program’s execution can be affected in undesirable ways by data left over on the tape from a previous program run, and so as a matter of <strong>etiquette</strong> the convention is adopted among the machine’s users that <strong>the tape is to be wiped clean after each use</strong>. Rather than cleaning the tape manually after program exe…</p>"
+    },
+    {
+      "link": "https://nickdrozd.github.io/2026/09/01/tetrational-self-cleaning-turing-machine.html",
+      "title": "A Tetrational Self-Cleaning Turing Machine",
+      "description": "Here’s a fun one. I found a 3-state 3-color Turing machine program that, when started on the blank tape, runs for more than 10 ↑↑ 6 steps before wiping the tape clean. Behold: 1 How many steps exactly does it run? Well, that is not so easy to say. What happens is that eventually it reaches this machine configuration: B2 | ..0 [2] 2^R 0.. That is, the machine is in state B , the only marks on the tape are a solid 2 -block of length 1 + R , and the machine is scanning the leftmost 2 of that block.",
+      "date": "2026-09-01",
+      "topics": [
+        "turing",
+        "state-management"
+      ],
+      "description_html": "<p>Here’s a fun one. I found a <strong>3-state 3-color Turing machine program</strong> that, when started on the blank tape, runs for more than <strong>10 ↑↑ 6 steps</strong> before wiping the tape clean. Behold:<a href=\"https://nickdrozd.github.io/2026/09/01/tetrational-self-cleaning-turing-machine.html#fn.1\">1</a></p> <p><img src=\"https://nickdrozd.github.io/assets/tetrational-self-cleaning-turing-machine/parson-weems-turing-machine.png\" alt=\"img\"></p> <p><strong>How many steps exactly does it run?</strong> Well, that is not so easy to say. What happens is that eventually it reaches this machine configuration:</p> <pre><code>B2 | ..0 [2] 2^R 0..</code></pre> <p>That is, the machine is in state <code>B</code>, the only marks on the tape are a solid <code>2</code>-block of length <em>1 + R</em>, and the machine is scanning the leftmost <code>2</code> of that block. The…</p>"
+    }
+  ]
+}

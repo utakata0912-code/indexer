@@ -1,0 +1,38 @@
+{
+  "url": "https://b.j4.lc/feed/",
+  "posts": [
+    {
+      "link": "https://blog.jae.fi/2026/12/19/building-jekyll-on-forgejo-actions/",
+      "title": "Building Jekyll on Forgejo Actions",
+      "description": "This week, I decided to run an experiment: to try Forgejo again and see how the software evolved since the last time I touched it. One thing I decided to test was how easy it would be to make CI/CD to build my own website, built using Jekyll. Overall, it was pretty easy, and the full code goes as follows: on : push : jobs : build-website : runs-on : debian steps : - name : \"Checkout repository\" uses : actions/checkout@v7 with : lfs : \"true\" - name : \"Install Ruby and Bundler\" uses : github.com/r",
+      "date": "2026-12-19",
+      "topics": [
+        "jekyll",
+        "forgejo"
+      ],
+      "description_html": " <p>This week, I decided to run an experiment: to try Forgejo again and see how the software evolved since the last time I touched it. One thing I decided to test was how easy it would be to make CI/CD to build my own website, built using Jekyll.</p> <p>Overall, it was pretty easy, and the full code goes as follows:</p> <pre><code>on:\n  push:\n\njobs:\n  build-website:\n    runs-on: debian\n\n    steps:\n      - name: \"Checkout repository\"\n        uses: actions/checkout@v7\n        with:\n          lfs: \"true\"\n\n      - name: \"Install Ruby and Bundler\"\n        uses: github.com/ruby/setup-ru…</code></pre>"
+    },
+    {
+      "link": "https://blog.jae.fi/2026/12/04/review-of-the-kobo-libra-colour/",
+      "title": "Review of the Kobo Libra Colour",
+      "description": "As I’ve written on this blog before, I’m quite fond of e-ink readers. Previously, I used a PocketBook Touch Lux 5, bought secondhand locally. I recently decided to finally replace it for a few reasons, the main one being the shoddy micro-USB port on it. CC BY-NC-SA 4.0 Jae 2026 Available at 256,99€ (Verkkokauppa.com as of 2026-12-04), the Libra Colour features a 7″ 1264×1680 colour screen, 32GiB of storage and a backlight with adjustable tint. According to the manufacturer’s own documentation, i",
+      "date": "2026-12-04",
+      "topics": [
+        "ink",
+        "shopping",
+        "e-readers"
+      ],
+      "description_html": " <p>As I’ve written on this blog before, I’m quite fond of e-ink readers. Previously, I used a PocketBook Touch Lux 5, bought secondhand locally. I recently decided to finally replace it for a few reasons, the main one being the shoddy micro-USB port on it.</p> <img src=\"https://b.j4.lc/wp-content/uploads/2026/12/20261204_0002-1024x684.jpg\" alt=\"Picture of a Kobo e-ink reader lying on a mousepad on a desk. There is a list of books on the screen which also displays in colour.\">CC BY-NC-SA 4.0 Jae 2026 <p>Available at 256,99€ (Verkkokauppa.com as of 2026-12-04), the Libra Colour features a 7″ 1264×1680 colour screen, 32GiB of storage and a backlight with adjustable tint. According to the manufacturer’s own documentation, i…</p>"
+    },
+    {
+      "link": "https://blog.jae.fi/2026/11/10/pavlok-vs-pebble-the-review/",
+      "title": "Pavlok Vs Pebble: the review",
+      "description": "Welcome back to my blog after those few months of inactivity. I have something special today: a review. I’ve been spending the past few months testing two smartwatches, the Pavlok Shock Clock MAX, and the Core Devices Pebble Time 2. Given those watches are fairly similar on the surface, I thought to combine the two reviews into one with some comparison at the end. Pavlok The Pavlok Shock Clock MAX is a device released in August 2023, by, you guessed it, Pavlok. While it appears like a normal sma",
+      "date": "2026-11-10",
+      "topics": [
+        "watches"
+      ],
+      "description_html": " <p>Welcome back to my blog after those few months of inactivity. I have something special today: a review.</p> <p>I’ve been spending the past few months testing two smartwatches, the Pavlok Shock Clock MAX, and the Core Devices Pebble Time 2.</p> <p>Given those watches are fairly similar on the surface, I thought to combine the two reviews into one with some comparison at the end.</p> <h2>Pavlok</h2> <p>The Pavlok Shock Clock MAX is a device released in August 2023, by, you guessed it, Pavlok. While it appears like a normal sma…</p>"
+    }
+  ]
+}

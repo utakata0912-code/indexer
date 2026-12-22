@@ -1,0 +1,37 @@
+{
+  "url": "https://slatecave.net/atom.xml",
+  "posts": [
+    {
+      "link": "https://slatecave.net/blog/search-engine-creator-meetup-2nd-winter-edition-at-40c3/",
+      "title": "Invitation to the Search Engine Creator Meetup at 40c3",
+      "description": "Invitation A Meeting of creatures who have already tinkered with search engines, for getting to know each other and exchanging knowledge. It will take place at 40c3 in Hamburg . Because we didn't even get past the introduction round last year please contact Slatian in advance via E-Mail, Fedi, Matrix or starting with Day 1 via DECT and leave the following information: Who you are Do you want to show a Project of yours? Something you actively want to talk about Anything else you are interested in",
+      "date": "2026-11-26",
+      "topics": [
+        "meetup"
+      ],
+      "description_html": "<h2>Invitation</h2> <p>A Meeting of creatures who have already tinkered with search engines, for getting to know each other and exchanging knowledge.</p> <p>It will take place at <a href=\"https://events.ccc.de/congress/2026/hub/\">40c3 in Hamburg</a>.</p> <p>Because we didn't even get past the introduction round last year please contact Slatian in advance via E-Mail, Fedi, Matrix or starting with Day 1 via DECT and leave the following information:</p> <ul> <li>Who you are</li> <li>Do you want to show a Project of yours?</li> <li>Something you actively want to talk about</li> <li>Anything else you are interested in…</li></ul>"
+    },
+    {
+      "link": "https://slatecave.net/blog/redenormalization/",
+      "title": "Redenormalisation: Building a search index, the other way",
+      "description": "What? This post is about how the unobtanium search engine handles normalising words so you don't have to worry about weather a document contains the phrase \"cat\", \"cats\" or \"cat's\" (English is pretty tame here, other languages aren't) and simply can search for \"cat\" content and find all three using a keyword based search index. This blogpost oversimplifies: Building a search index involves a lot of complexity, to outline this one concpet the rest of the index building is oversimplified here. Tur",
+      "date": "2026-08-08",
+      "topics": [
+        "search"
+      ],
+      "description_html": "<h2>What?</h2> <p>This post is about how the <a href=\"https://codeberg.org/unobtanium\">unobtanium search engine</a> handles normalising words so you don't have to worry about weather a document contains the phrase \"cat\", \"cats\" or \"cat's\" (English is pretty tame here, other languages aren't) and simply can search for \"cat\" content and find all three using a keyword based search index.</p> <p><b>This blogpost oversimplifies:</b> Building a search index involves a lot of complexity, to outline this one concpet the rest of the index building is oversimplified here.</p> <h2>Tur…</h2>"
+    },
+    {
+      "link": "https://slatecave.net/notebook/sqlite-strict-guide/",
+      "title": "The SQLite strict Guide",
+      "description": "SQLite is permissive by default SQLite is famous for working with the absolute minimum of data specification. While this may help with prototyping it is really bad at catching mistakes early because a lot of unintended things are permitted. A table definition can be as simple as: create table notes (id, note); This creates a table notes with the columns id and note . What is permitted inside these columns? Everything! Setting note and id both to NULL ? Yes Having ten notes with the same id ? Yes",
+      "date": "2026-07-05",
+      "topics": [
+        "sqlite",
+        "database-tables",
+        "databases"
+      ],
+      "description_html": "<h2>SQLite is permissive by default</h2> <p>SQLite is famous for working with the absolute minimum of data specification. While this may help with prototyping it is really bad at catching mistakes early because a lot of unintended things are permitted.</p> <p>A table definition can be as simple as:</p> <pre><code>create table notes(id, note);</code></pre> <p>This creates a table <code>notes</code> with the columns <code>id</code> and <code>note</code>. What is permitted inside these columns? Everything!</p> <ul> <li>Setting <code>note</code> and <code>id</code> both to <code>NULL</code>? Yes</li> <li>Having ten notes with the same <code>id</code>? Yes</li> <li>Mix…</li></ul>"
+    }
+  ]
+}

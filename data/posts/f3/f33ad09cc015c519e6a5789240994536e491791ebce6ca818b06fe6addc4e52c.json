@@ -1,0 +1,33 @@
+{
+  "url": "https://romainpellerin.eu/feeds/atom.xml",
+  "posts": [
+    {
+      "link": "https://romainpellerin.eu/tips-for-imagemagick.html",
+      "title": "Tips for ImageMagick",
+      "description": "Spliting a photo in two halves magick input.jpg -crop 50 %x100% +repage -strip output_%d.jpg `-strip : Cleans out all metadata, including the cached preview thumbnail. Tip: iterate over multiple images mkdir -p output for f in *.jpg ; do exiftool -all = --icc_profile:all $f -o \" ${ f %.* } _sdr.jpg\" # convert \"${f%.*}_sdr.jpg\" ... \"output/${f%.*}output.jpg\" echo \" $f done\" rm -f \" ${ f %.* } _sdr.jpg\" sleep 1 done Add grain and a analog-like effect convert input.jpg \\ -colorspace sRGB -auto-leve",
+      "date": "2026-10-29",
+      "topics": [
+        "image-processing"
+      ]
+    },
+    {
+      "link": "https://romainpellerin.eu/tuto-davinci-resolve-effects.html",
+      "title": "Tuto Davinci Resolve: Effects",
+      "description": "Vertical stacks (videos on top of each other) Anchoring an image to a moving object (+ making the flat image 3D) Use \"Image Plane 3D\" in combination with \"Renderer 3D\" to make an image appear in 3 dimensions. To anchor it to a moving object, use the classic \"Tracker\" node in Fusion. The \"tracker\" node in Fusion. \"MediaIn2\" is the PNG contains the ride stats.",
+      "date": "2026-10-22",
+      "topics": [
+        "3d-graphics"
+      ]
+    },
+    {
+      "link": "https://romainpellerin.eu/berlin-marathon-2026-race-report.html",
+      "title": "Berlin Marathon 2026: Race Report",
+      "description": "We did it again, baby! Training block It had been a while since I last had such a great training block. I must say, this was a near-perfect marathon training block. During those 3 months, I suffered absolutely no injuries. I ran between 5 and 7 times per week most weeks, some days running twice. The biggest challenge was actually being on holiday abroad for 2.5 weeks, during weeks W-5, W-4, and W-3 — the three most intense weeks before the 3-week taper. I had to rearrange my schedule and make ro",
+      "date": "2026-10-06",
+      "topics": [
+        "running",
+        "marathons"
+      ]
+    }
+  ]
+}

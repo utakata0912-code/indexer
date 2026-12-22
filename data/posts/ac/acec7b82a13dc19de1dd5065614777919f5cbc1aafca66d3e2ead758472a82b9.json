@@ -1,0 +1,38 @@
+{
+  "url": "https://pablotron.org/index.xml",
+  "posts": [
+    {
+      "link": "https://pablotron.org/2026/12/05/pqc-age-and-advantages/",
+      "title": "PQC Age and Advantages",
+      "description": "On Thursday I posted this comment to an Ars Technica article . The comment talks about the age of recent post-quantum algorithms and their advantages compared to traditional algorithms. I am re-posting my comment here because folks seemed to appreciate the information. So if AI cryptanalysis is in large part responsible for this, why should new PQC algos that relatively few humans or AIs have poked at, necessarily be more secure? New is relative; cryptographers have been studying these post-quan",
+      "date": "2026-12-05",
+      "topics": [
+        "quantum",
+        "post-quantum"
+      ],
+      "description_html": "<p>On Thursday I posted <a href=\"https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/?comments=1&amp;post=44780749\">this comment</a> to an <a href=\"https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/?comments-page=2#comments\">Ars Technica article</a>. The comment talks about the age of recent post-quantum algorithms and their advantages compared to traditional algorithms.</p> <p>I am re-posting my comment here because folks seemed to appreciate the information.</p> <blockquote> <p>So if AI cryptanalysis is in large part responsible for this, why should new PQC algos that relatively few humans or AIs have poked at, necessarily be more secure?</p> </blockquote> <p>New is relative; cryptographers have been studying these post-quant…</p>"
+    },
+    {
+      "link": "https://pablotron.org/2026/11/27/storm-readiness/",
+      "title": "Storm Readiness",
+      "description": "Yesterday a rotten storm came through the DC area. Power was out for several hours. Fortunately we were prepared: Prepared!",
+      "date": "2026-11-27",
+      "topics": [
+        "storms",
+        "hardware-repair"
+      ],
+      "description_html": "<p>Yesterday a <a href=\"https://www.npr.org/2026/11/26/nx-s1-6054079/storms-expected-on-both-coasts-as-millions-travel-for-thanksgiving\">rotten storm</a> came through the DC area. Power was out for several hours.</p> <p>Fortunately we were prepared:</p> <p><a href=\"https://pablotron.org/files/posts/storm-readiness/headlamps.jpg\"> </a></p><a href=\"https://pablotron.org/files/posts/storm-readiness/headlamps.jpg\"> <img src=\"https://pablotron.org/files/posts/storm-readiness/headlamps-1024.jpg\" alt=\"Prepared!\"> <p>Prepared!</p> </a><a href=\"https://pablotron.org/files/posts/storm-readiness/headlamps.jpg\"> </a><p></p> "
+    },
+    {
+      "link": "https://pablotron.org/2026/11/10/shush-ssh/",
+      "title": "Shush SSH",
+      "description": "The recent *sshole vulnerability has sparked conversation about limiting SSH access. My recommendation for public-facing systems is: Disable root logins, password authentication, and keyboard-interactive authentication. Only accept public key authentication. Block port 22 on external interfaces. Only allow incoming SSH through Wireguard . #1 and #2 protect against password scans , but they leave SSH visible to scanners and don’t protect against SSH daemon vulnerabilities (for example, RegreSSHio",
+      "date": "2026-11-11",
+      "topics": [
+        "ssh",
+        "security"
+      ],
+      "description_html": "<p>The recent <a href=\"https://sshhole.com/\">*sshole</a> vulnerability has sparked conversation about limiting <a href=\"https://en.wikipedia.org/wiki/Secure_Shell\">SSH</a> access.</p> <p>My recommendation for public-facing systems is:</p> <ol> <li>Disable root logins, password authentication, and keyboard-interactive authentication.</li> <li>Only accept public key authentication.</li> <li>Block port 22 on external interfaces. Only allow incoming <a href=\"https://en.wikipedia.org/wiki/Secure_Shell\">SSH</a> through <a href=\"https://wireguard.com/\">Wireguard</a>.</li> </ol> <p>#1 and #2 protect against <a href=\"https://en.wikipedia.org/wiki/Password_cracking\">password scans</a>, but they leave <a href=\"https://en.wikipedia.org/wiki/Secure_Shell\">SSH</a> visible to scanners and don’t protect against <a href=\"https://en.wikipedia.org/wiki/Secure_Shell\">SSH</a> daemon vulnerabilities (for example, <a href=\"https://en.wikipedia.org/wiki/RegreSSHion\">RegreSSHion</a>)…</p>"
+    }
+  ]
+}

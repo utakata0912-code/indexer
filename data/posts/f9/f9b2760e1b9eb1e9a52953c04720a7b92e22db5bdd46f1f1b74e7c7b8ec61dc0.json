@@ -1,0 +1,34 @@
+{
+  "url": "https://arch1t3cht.org/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://arch1t3cht.org/blog/unsigned/",
+      "title": "Why Unsigned Integers in C/C++ are Evil",
+      "description": "In C and C++, unsigned should not be used to indicate that a variable will never be negative. This is in no way any sort of new revolutionary insight. This guideline is included in several big style guides and best practice documents, such as the C++ Core Guidelines and Google's C++ style guide . See below for a longer list of sources. However, the various arguments for this are spread across a couple of different sites. Moreover, I haven't yet found an article that gives concrete advice on what",
+      "date": "2026-10-10",
+      "topics": [
+        "numbers",
+        "c++"
+      ],
+      "description_html": "<p>In C and C++, <code>unsigned</code> should <em>not</em> be used to indicate that a variable will never be negative.</p> <p>This is in no way any sort of new revolutionary insight. This guideline is included in several big style guides and best practice documents, such as the <a href=\"https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#res-nonnegative\">C++ Core Guidelines</a> and <a href=\"https://google.github.io/styleguide/cppguide.html#Integer_Types\">Google's C++ style guide</a>. See <a href=\"https://arch1t3cht.org/blog/unsigned/#sources-and-prior-discussion\">below</a> for a longer list of sources.</p> <p>However, the various arguments for this are spread across a couple of different sites. Moreover, I haven't yet found an article that gives concrete advice on what…</p>"
+    },
+    {
+      "link": "https://arch1t3cht.org/blog/langton/",
+      "title": "Proofs can be Ants, too",
+      "description": "I normally avoid writing about subjects that everybody and their dog already has An Opinion on, but I do think I have something meaningful to share this time. At least, I have not yet seen it in any of the Big Discussions or opinion pieces. There's this excerpt from The Science of Discworld by Terry Pratchett, Ian Stewart, and Jack Cohen that has stuck with me ever since I first read it: There is a big gap between writing down a Theory of Everything and understanding its consequences. There are",
+      "date": "2026-10-10",
+      "topics": [],
+      "description_html": "<p>I normally avoid writing about subjects that everybody and their dog already has An Opinion on, but I do think I have something meaningful to share this time. At least, I have not yet seen it in any of the Big Discussions or opinion pieces.</p> <p>There's this excerpt from <em>The Science of Discworld</em> by Terry Pratchett, Ian Stewart, and Jack Cohen that has stuck with me ever since I first read it:</p> <blockquote> <p>There is a big gap between writing down a Theory of Everything and understanding its consequences. There are…</p></blockquote>"
+    },
+    {
+      "link": "https://arch1t3cht.org/blog/jjjj/",
+      "title": "jjjj",
+      "description": "I saw a blog post about a jujutsu wrapper called jjj (for jujutsu jump ) today, and I figured that we couldn't just stop there. After all, what if you want to run jjj on multiple revisions at once? Introducing jjjj ( jujutsu jump jobs ): #!/bin/bash cmd = \" ${1 :- show} \" selected = $( jj log -r 'all()' --color = always \\ | fzf \\ --min-height = 15 \\ --cycle \\ --ansi \\ --multi \\ --prompt \"jj $cmd > \" ) || exit 0 revs = $( echo \" $selected \" | awk ' { for ( i = 1 ; i <= NF ; i++ ) if ( length ( $i",
+      "date": "2026-04-28",
+      "topics": [
+        "jj-vcs"
+      ],
+      "description_html": "<p>I saw a blog post about a <a href=\"https://www.jj-vcs.dev/\">jujutsu</a> wrapper called <a href=\"https://oppi.li/posts/jjj/\"><code>jjj</code></a> (for <em>jujutsu jump</em>) today, and I figured that we couldn't just stop there. After all, what if you want to run <code>jjj</code> on multiple revisions at once?</p> <p>Introducing <code>jjjj</code> (<em>jujutsu jump jobs</em>):</p> <pre><code>#!/bin/bash\n\ncmd=\"${1:-show}\"\n\nselected=$(\n  jj log -r 'all()' --color=always \\\n    | fzf \\\n        --min-height=15 \\\n        --cycle \\\n        --ansi \\\n        --multi \\\n        --prompt \"jj $cmd&gt; \"\n) || exit 0\n\nrevs=$(echo \"$selected\" | awk '{for(i=1;i&lt;=NF;i++) if(length($i)&gt;=7){print $i; next}}') #' have anoth…</code></pre>"
+    }
+  ]
+}

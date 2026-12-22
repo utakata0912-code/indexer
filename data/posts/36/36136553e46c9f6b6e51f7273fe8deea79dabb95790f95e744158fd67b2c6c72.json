@@ -1,0 +1,36 @@
+{
+  "url": "https://railsdesigner.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://railsdesigner.com/a-reusable-confirm-password-dialog-for-rails/?ref=rss",
+      "title": "A reusable confirm-password dialog for Rails",
+      "description": "A common user update form (for email and password) often looks like this: <%= form_with model : @ user do | form | %> <%= form.email_field :email_address % > <%= form . password_field : password_confirmation %> <%= form.password_field :password % > <%= form . submit %> <% end % > For this to work, Rails has: password_challenge . With has_secure_password , give it the current password and Rails checks it only when you ask. But rendering a second password field and hoping the user understands, is",
+      "date": "2026-12-17",
+      "topics": [
+        "passwords",
+        "ruby-on-rails"
+      ],
+      "description_html": "<p>A common user update form (for email and password) often looks like this:</p> <pre><code>&lt;%= form_with model: @user do |form| %&gt;\n  &lt;%= form.email_field :email_address %&gt;\n  &lt;%= form.password_field :password_confirmation %&gt;\n  &lt;%= form.password_field :password %&gt;\n\n  &lt;%= form.submit %&gt;\n&lt;% end %&gt;\n</code></pre> <p>For this to work, Rails has: <code>password_challenge</code>. With <code>has_secure_password</code>, give it the current password and Rails checks it only when you ask. But rendering a second password field and hoping the user understands, is poor UX in my…</p>"
+    },
+    {
+      "link": "https://railsdesigner.com/month-calendar-with-html-and-css/?ref=rss",
+      "title": "Month calendar with HTML and CSS",
+      "description": "Need a calendar in your app? You (or your LLM friend) will likely reach for a gem . But all a calendar is, is a list of days and some date math with some CSS on top of it. This calendar runs in production on Spinal CMS . The version here is the simplified month view. I removed the extra features, such as event types (notice the holidays?), a configurable start of the week and drag and drop. As always, the code can be found on GitHub . The markup is a list Start with a <ol> of days (I try to use",
+      "date": "2026-12-10",
+      "topics": [
+        "calendars"
+      ],
+      "description_html": "<p>Need a calendar in your app? You (or your LLM friend) will likely <a href=\"https://www.ruby-toolbox.com/categories/calendars\">reach for a gem</a>. But all a calendar is, is a list of days and some date math with some CSS on top of it.</p> <p><img src=\"https://railsdesigner.com/images/posts/calendar.jpg\" alt=\"A calendar view (from Spinal CMS) showing the October 2026 calendar for Rails Designer\"></p> <p>This calendar runs in production on <a href=\"https://spinalcms.com/\">Spinal CMS</a>. The version here is the simplified month view. I removed the extra features, such as event types (notice the holidays?), a configurable start of the week and drag and drop. As always, <a href=\"https://github.com/rails-designer-repos/calendar\">the code can be found on GitHub</a>.</p> <h2> <a href=\"https://railsdesigner.com/month-calendar-with-html-and-css/?ref=rss#the-markup-is-a-list\"></a>The markup is a list</h2> <p>Start with a <code>&lt;ol&gt;</code> of days (I try to use sem…</p>"
+    },
+    {
+      "link": "https://railsdesigner.com/a-form-builder-to-style-every-rails-form/?ref=rss",
+      "title": "A form builder to style every Rails form",
+      "description": "Every Rails app I have started the last few years, includes the same custom form builder. I have copied this one file from app to app, it is not pretty but it keeps every input style in one place and it turns four lines of markup into one (think of it as simpler simple_form —if you know, you know—except you own the code, which I like in this case). Add is as the default First, look at what the form looks like when I write it. Here is a part of the settings page in the demo app . <%= form_with mo",
+      "date": "2026-12-03",
+      "topics": [
+        "ruby-on-rails"
+      ],
+      "description_html": "<p>Every Rails app I have started the last few years, includes the same custom form builder. I have copied this one file from app to app, it is not pretty but it keeps every input style in one place and it turns four lines of markup into one (think of it as simpler <code>simple_form</code>—if you know, you know—except you own the code, which I like in this case).</p> <p><img src=\"https://railsdesigner.com/images/posts/image-1.png\" alt=\"image.png\"></p> <h2> <a href=\"https://railsdesigner.com/a-form-builder-to-style-every-rails-form/?ref=rss#add-is-as-the-default\"></a>Add is as the default</h2> <p>First, look at what the form looks like when I write it. Here is a part of the settings page in <a href=\"https://github.com/rails-designer-repos/form-builder\">the demo app</a>.</p> <pre><code>&lt;%= form_with mode…</code></pre>"
+    }
+  ]
+}

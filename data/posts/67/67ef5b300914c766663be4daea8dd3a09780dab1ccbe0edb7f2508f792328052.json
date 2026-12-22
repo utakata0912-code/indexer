@@ -1,0 +1,39 @@
+{
+  "url": "https://thomas-witt.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.thomas-witt.com/blog/aws-sdk-http-async/",
+      "title": "From a Stalled Map to an Async AWS SDK: Why I Built aws-sdk-http-async, and Why You Probably Don’t Need It",
+      "description": "Update, December 2026: the explanation I gave in the first version of this post (January 2026) was wrong. The AWS SDK’s Net::HTTP transport does not serialize fibers. What I can reproduce is a bug in Ruby, and it has a one-line fix. I have rewritten the post to tell the whole story. If you are in a hurry: try Socket.tcp_fast_fallback = false before you install my gem. I maintain a side project called Airfield Directory , a Rails app backed by DynamoDB for general aviation pilots. Because DynamoD",
+      "date": "2026-12-01",
+      "topics": [
+        "aws",
+        "fibers"
+      ],
+      "description_html": "<p><strong>Update, December 2026:</strong> the explanation I gave in the first version of this post (January 2026) was wrong. The AWS SDK’s Net::HTTP transport does not serialize fibers. What I can reproduce is a bug in Ruby, and it has a one-line fix. I have rewritten the post to tell the whole story. If you are in a hurry: try <code>Socket.tcp_fast_fallback = false</code> before you install my gem.</p> <p>I maintain a side project called <a href=\"https://airfield.directory\">Airfield Directory</a>, a Rails app backed by <a href=\"https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/\">DynamoDB</a> for general aviation pilots.</p> <p>Because DynamoDB…</p>"
+    },
+    {
+      "link": "https://www.thomas-witt.com/blog/blog-subagent-model-pin/",
+      "title": "How I stopped my Claude Code subagents from secretly running on Fable instead of Sonnet",
+      "description": "I run Claude Code with a big session model, Fable or Opus 5, plus a small zoo of subagents doing the boring parts. Gateway agents, formatters, checkers. The kind of mechanical stuff you pin to a small model once, in the agent’s frontmatter, and then never think about again. At some point the token consumption stopped matching my gut feeling of what I’d actually been doing that week. Nothing was broken. Nothing errored. Everything worked. It just cost more than it should have. So I decided to tak",
+      "date": "2026-08-15",
+      "topics": [
+        "claude-code",
+        "llms",
+        "ai-coding"
+      ],
+      "description_html": "<p>I run Claude Code with a big session model, Fable or Opus 5, plus a small zoo of subagents doing the boring parts. Gateway agents, formatters, checkers. The kind of mechanical stuff you pin to a small model once, in the agent’s frontmatter, and then never think about again.</p> <p>At some point the token consumption stopped matching my gut feeling of what I’d actually been doing that week. Nothing was broken. Nothing errored. Everything worked. It just cost more than it should have.</p> <p>So I decided to tak…</p>"
+    },
+    {
+      "link": "https://www.thomas-witt.com/blog/help-my-dentist-started-coding/",
+      "title": "Help, my dentist started coding!",
+      "description": "There is a recurring pattern in enterprise software history: technologies that initially promised dramatic productivity gains by hiding complexity eventually created large applications that became difficult or impossible to maintain. So when my dentist celebrates on LinkedIn that Fable 5 got re-enabled and can’t wait to burn tokens again, I have to ask myself: is this a warning of how much broken software we will have to debug over the next decade? History is repeating itself here. There is an o",
+      "date": "2026-08-15",
+      "topics": [
+        "llms",
+        "software"
+      ],
+      "description_html": "<p>There is a recurring pattern in enterprise software history: technologies that initially promised dramatic productivity gains by hiding complexity eventually created large applications that became difficult or impossible to maintain.</p> <p>So when my dentist celebrates on LinkedIn that Fable 5 got re-enabled and can’t wait to burn tokens again, I have to ask myself: is this a warning of how much broken software we will have to debug over the next decade? History is repeating itself here.</p> <p>There is an o…</p>"
+    }
+  ]
+}

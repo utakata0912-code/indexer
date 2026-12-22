@@ -1,0 +1,38 @@
+{
+  "url": "https://jameshaydon.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://jameshaydon.github.io/fault-isolation/",
+      "title": "Proving fault isolation at scale",
+      "description": "This post explores a strategy for proving a fault isolation property using AI agents. Given a specification, coding agents can already tackle substantial proofs to ensure program correctness. For example, AxiomMath proved that (for the configurations they modelled) OpenSSL's TLS 1.3 client behaved according to its specification. Without a specification, there are still useful properties to prove. &Truth's work on C libraries starts with memory safety and the absence of undefined behaviour, prope",
+      "date": "2026-12-11",
+      "topics": [
+        "formal-verification",
+        "ai-security"
+      ],
+      "description_html": "<p>This post explores a strategy for proving a fault isolation property using AI agents.</p> <p>Given a specification, coding agents can already tackle substantial proofs to ensure program correctness. For example, <a href=\"https://axiommath.ai/research/verifying-openssl/\">AxiomMath proved</a> that (for the configurations they modelled) OpenSSL's TLS 1.3 client behaved according to its specification. Without a specification, there are still useful properties to prove. <a href=\"https://atlas.andtruth.com/\">&amp;Truth's work on C libraries</a> starts with memory safety and the absence of undefined behaviour, prope…</p>"
+    },
+    {
+      "link": "https://jameshaydon.github.io/algebra-llms-lean-flight-plan/",
+      "title": "Using algebra and LLMs to verify a flight-plan bug fix in Lean",
+      "description": "Formal verification has, until now, been a very laborious process. Therefore it is only considered for critical software, where bugs can cost lives or a lot of money. But LLM coding agents may be tipping the scales; formally verifying code might become viable for a much larger class of software. To test this, I picked a real bug, the 2023 UK air traffic control meltdown , and tried to prove a fix correct in Lean . tl;dr: LLMs are not great at specs, excellent at grinding routine proofs, and the",
+      "date": "2026-05-19",
+      "topics": [
+        "lean-prover",
+        "ai-coding",
+        "llms"
+      ],
+      "description_html": "<p>Formal verification has, until now, been a very laborious process. Therefore it is only considered for critical software, where bugs can cost lives or a lot of money. But LLM coding agents may be tipping the scales; formally verifying code might become viable for a much larger class of software. To test this, I picked a real bug, the <a href=\"https://jameshaydon.github.io/nats-fail\">2023 UK air traffic control meltdown</a>, and tried to prove a fix correct in <a href=\"https://lean-lang.org/\">Lean</a>.</p> <p>tl;dr: LLMs are not great at specs, excellent at grinding routine proofs, and the wh…</p>"
+    },
+    {
+      "link": "https://jameshaydon.github.io/passport/",
+      "title": "Solving `Passport Application` with Haskell",
+      "description": "(Comments on HackerNews , Reddit and Lobste.rs ) There's a trend at the moment of solving online games with programming , let's do one from the UK called Passport Application , which is developed by \"His Majesty's Passport Office\" or HMPO. It's a cultural phenomenon in the UK: despite being quite expensive (about £100 just to start) for the standard online version (a masterpiece of minimalist design, entirely text-based), most British play the game, and do so every 10 years or so. It's an advent",
+      "date": "2025-06-27",
+      "topics": [
+        "passports"
+      ],
+      "description_html": "<p>(Comments on <a href=\"https://news.ycombinator.com/item?id=44408872\">HackerNews</a>, <a href=\"https://www.reddit.com/r/haskell/comments/1lmzvus/solving_uk_passport_application_with_haskell/\">Reddit</a> and <a href=\"https://lobste.rs/s/wfz7qh/solving_uk_passport_application_with\">Lobste.rs</a>)</p> <p>There's a trend at the moment of <a href=\"https://news.ycombinator.com/item?id=44363696\">solving</a> online <a href=\"https://news.ycombinator.com/item?id=44273489\">games</a> with <a href=\"https://news.ycombinator.com/item?id=44259476\">programming</a>, let's do one from the UK called <em>Passport Application</em>, which is developed by <a href=\"https://www.gov.uk/government/organisations/hm-passport-office\">\"His Majesty's Passport Office\"</a> or HMPO. It's a cultural phenomenon in the UK: despite being quite expensive (about £100 just to start) for the standard online version (a masterpiece of minimalist design, entirely text-based), most British play the game, and do so every 10 years or so.</p> <p>It's an adventure…</p>"
+    }
+  ]
+}

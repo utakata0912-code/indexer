@@ -1,0 +1,37 @@
+{
+  "url": "https://jimbobbennett.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://jimbobbennett.dev/blogs/personal-agents/",
+      "title": "I don't want to use personal agents",
+      "description": "We are currently in the quarter of the personal agents. I can’t say year of, because everything is moving too damn fast! By personal agents I mean the dots, grokbots, duets, muses, and all the other AI tools that are being pitched as the solution to all your problems. Just throw your agent at it, and it’ll get done! Well I’m sorry of this comes across as the grumpy old curmudgeon, but I literally have no interest in using these, ever. What do these agents do These agents are designed to automate",
+      "date": "2026-12-11",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>We are currently in the quarter of the personal agents. I can’t say year of, because everything is moving too damn fast! By personal agents I mean the dots, grokbots, duets, muses, and all the other AI tools that are being pitched as the solution to all your problems. Just throw your agent at it, and it’ll get done!</p> <p>Well I’m sorry of this comes across as the grumpy old curmudgeon, but I literally have no interest in using these, ever.</p> <h2>What do these agents do</h2> <p>These agents are designed to automate…</p>"
+    },
+    {
+      "link": "https://jimbobbennett.dev/blogs/is-a-large-context-window-useful/",
+      "title": "Is a large context window actually useful, or just \"one louder\"?",
+      "description": "Recently Subquadratic released their Savant model , with two main features. The big one is a 4M token context window. To counteract the speed decrease associated with more tokens, they say that for this model “both selection and attention scale linearly with sequence length” so the time to first token increases linearly rather than quadratically. 4M tokens is 4x what most frontier models are doing now, and combined with linear-scaling attention means it should be fast and cheap at these larger c",
+      "date": "2026-12-10",
+      "topics": [
+        "context-windows",
+        "llm-tokens"
+      ],
+      "description_html": "<p>Recently <a href=\"https://subq.ai/introducing-subq-savant\">Subquadratic released their Savant model</a>, with two main features. The big one is a 4M token context window. To counteract the speed decrease associated with more tokens, they say that for this model “both selection and attention scale linearly with sequence length” so the time to first token increases linearly rather than quadratically.</p> <p>4M tokens is 4x what most frontier models are doing now, and combined with linear-scaling attention means it should be fast and cheap at these larger co…</p>"
+    },
+    {
+      "link": "https://jimbobbennett.dev/blogs/is-your-agent-using-your-skills/",
+      "title": "Is your coding agent actually using your skills?",
+      "description": "I’ve spent a lot of this year writing skills for coding agents, mostly the Arize skills that teach Claude Code, Codex and friends how to work with Arize AX. And for a long time my testing process was, if I’m honest, vibes. I’d ask the agent to do something, it would do it, I’d nod sagely and move on. Then I started reading the traces, and found out that some of the time the agent had done the job without ever opening my skill. It just winged it. Sometimes it got the right answer anyway, which is",
+      "date": "2026-12-03",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>I’ve spent a lot of this year writing skills for coding agents, mostly the <a href=\"https://arize.com/docs/ax/skills/install\">Arize skills</a> that teach Claude Code, Codex and friends how to work with Arize AX. And for a long time my testing process was, if I’m honest, vibes. I’d ask the agent to do something, it would do it, I’d nod sagely and move on.</p> <p>Then I started reading the traces, and found out that some of the time the agent had done the job without ever opening my skill. It just winged it. Sometimes it got the right answer anyway, which is…</p>"
+    }
+  ]
+}

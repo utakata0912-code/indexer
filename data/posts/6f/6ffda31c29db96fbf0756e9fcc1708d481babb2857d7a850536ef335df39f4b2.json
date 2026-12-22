@@ -1,0 +1,34 @@
+{
+  "url": "https://bylizhao.github.io/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "A fast hashtable for low latency trading systems",
+      "description": "First of all, this post is not about designing a general purpose hashtable. The hashtable design we will present in the following part of this post is purely business driven. It is suitable only for the niche area of low-latency trading. More explicitly, the hashtable is one used for Order Book in low latency trading systems. From an algorithmic perspective, the idea is trivial, though I think a better word is “simple”. A simple design, that exactly solves the problem at hand, no more no less, i",
+      "date": "2026-03-07",
+      "topics": [
+        "hashing"
+      ]
+    },
+    {
+      "link": null,
+      "title": "std::deque, almost always the wrong choice",
+      "description": "This post argues that std::deque and std::queue (an adapter class of the former) are almost always the wrong choice in C++ programming. How does std::deque work? From the perspective of data structure, a std::deque is basically an array of pointers to a set of fixed-sized chunks of memory. The chunk size is a hard-coded compile-time constant and is implementation defined. Take GCC’s standard library implementation libstdc++ as an example, for type of small sizes, a chunk size of 512 bytes is use",
+      "date": "2026-02-07",
+      "topics": [
+        "c++",
+        "queues",
+        "memory-management"
+      ]
+    },
+    {
+      "link": null,
+      "title": "The Befriend-Your-Neighbors design pattern, a recipe for huge classes",
+      "description": "Though generally big classes should be avoided in programming, they are necessary sometimes. C# has this nice feature called “partial classes”, which allow you to split the definition of a large class into separate small pieces, possibly located in different files. When the compiler sees the class definition, it will pull in all pieces together and combine them into a single class definition. That is a neat feature of practical usage. You need it when you need it. Rust has a different approach t",
+      "date": "2026-01-03",
+      "topics": [
+        "rust"
+      ]
+    }
+  ]
+}

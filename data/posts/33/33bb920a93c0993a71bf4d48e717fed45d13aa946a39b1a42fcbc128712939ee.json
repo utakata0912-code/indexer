@@ -1,0 +1,38 @@
+{
+  "url": "https://willdrevo.com/index.xml",
+  "posts": [
+    {
+      "link": "https://willdrevo.com/2026/03/04/ai-training-run-diagnostic-metrics-what-i-track-for-when-things-break-down/",
+      "title": "Training run diagnostic metrics: what I track for when things break down",
+      "description": "The journey from our loss calculation, to our gradient $G$, to updating our parameters, $P$. And yes, I didn't use $\\theta$ for parameters. Fight me. Also, not to scale. This post talks a little about the metrics I track to characterize quickly what is going right or wrong with my runs, to save myself precious time and GPU 💸. To be clear, when I say “break down” I don’t mean the run crashed. That’s a differnt sort of debugging. This is for when the model trains, but it’s not going the way you wa",
+      "date": "2026-03-04",
+      "topics": [
+        "metrics"
+      ],
+      "description_html": " <img src=\"https://willdrevo.com/static/img/wandb_metrics/learning_diagram.png\" alt=\"\"> The journey from our loss calculation, to our gradient $G$, to updating our parameters, $P$. <br>And yes, I didn't use $\\theta$ for parameters. Fight me. Also, not to scale. <p>This post talks a little about the metrics I track to characterize quickly what is going right or wrong with my runs, to save myself precious time and GPU 💸.</p> <p>To be clear, when I say “break down” I don’t mean the run crashed. That’s a differnt sort of debugging. This is for when the model trains, but it’s not going the way you wa…</p>"
+    },
+    {
+      "link": "https://willdrevo.com/2026/02/16/making-your-own-realtime-audio-ai-training-environment/",
+      "title": "Making your own realtime audio AI training environment",
+      "description": "VJLab audio AI models driving visuals in a live, realtime setting This post is pretty specific, but I haven’t seen anyone else really write about it. So I hope this is helpful to the 20 people in the world that need it (ha!). At VJLab , we train realtime (causal) audio models that understand and listen to music like a human does for use by visual artists in live concert settings. This means our models have to be very fast, robust to noise, and accurate. I’ll share some best practices we’ve found",
+      "date": "2026-02-16",
+      "topics": [
+        "ai-music",
+        "real-time",
+        "audio"
+      ],
+      "description_html": " <img src=\"https://willdrevo.com/static/img/vjlab/cogs.jpg\" alt=\"live concert setting\"> VJLab audio AI models driving visuals in a live, realtime setting <p>This post is pretty specific, but I haven’t seen anyone else really write about it. So I hope this is helpful to the 20 people in the world that need it (ha!).</p> <p>At <a href=\"https://vjlab.ai/\">VJLab</a>, we train realtime (causal) audio models that understand and listen to music like a human does for use by visual artists in live concert settings.</p> <p>This means our models have to be very fast, robust to noise, and accurate.</p> <p>I’ll share some best practices we’ve found…</p>"
+    },
+    {
+      "link": "https://willdrevo.com/2025/09/09/introducing-a-musical-mel-transform-in-pytorch/",
+      "title": "Introducing: a Musical Mel Transform",
+      "description": "I’m open sourcing a useful tool in our realtime audio AI toolbox here at VJLab , a Musical mel transform . It’s written in PyTorch and can be ONNX-compatibile with a convolutional FFT (with use_conv_fft=True ). If you’ve ever wanted audio features that directly represent semitones (or quarter tones!) this is the package for you. Why have a mel transform centered on musical notes? In general, the mel transform has the following benefits: Better featurization for perceptually relevant frequencies",
+      "date": "2025-09-10",
+      "topics": [
+        "audio",
+        "music"
+      ],
+      "description_html": " <img src=\"https://willdrevo.com/static/img/musical_mel/lowest_filters.png\" alt=\"\"> <p>I’m open sourcing a useful tool in our realtime audio AI toolbox here at <a href=\"https://vjlab.ai/\">VJLab</a>, a <a href=\"https://github.com/worldveil/musical_mel_transform_torch\">Musical mel transform</a>.</p> <p>It’s written in PyTorch and can be ONNX-compatibile with a convolutional FFT (with <code>use_conv_fft=True</code>).</p> <p>If you’ve ever wanted audio features that directly represent semitones (or quarter tones!) this is the package for you.</p> <a href=\"https://github.com/worldveil/musical_mel_transform_torch\"><img src=\"https://gh-card.dev/repos/worldveil/musical_mel_transform_torch.svg\"></a> <h3>Why have a mel transform centered on musical notes?</h3> <p>In general, the mel transform has the following benefits:</p> <ul> <li>Better featurization for perceptually relevant frequencies for…</li></ul>"
+    }
+  ]
+}

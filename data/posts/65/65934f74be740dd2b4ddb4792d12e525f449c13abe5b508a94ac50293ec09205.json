@@ -1,0 +1,26 @@
+{
+  "url": "https://jasonkena.github.io/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://jasonkena.github.io/blog/posts/does_self_distillation_improve_reasoning/",
+      "title": "A critical look at self-distillation for reasoning",
+      "description": "This blog post summarizes our paper which will appear at the Transitioning from Pre-Training to Post-Training workshop at NeurIPS 2026. This is joint work with Ashutosh Sharma, Avinash Balakrishnan, and Rameswar Panda at the MIT-IBM Computing Research Lab ; along with Polina Golland and Yoon Kim at MIT CSAIL . This post focuses on the main results; the paper covers detailed ablations and results across Qwen3 (1.7B–14B) and Olmo-3-7B-Instruct along with our experimental setup; we also provide cod",
+      "date": "2026-10-14",
+      "topics": [
+        "machine-learning"
+      ],
+      "description_html": " <p><img src=\"https://latex.codecogs.com/png.latex?%0A%5Cnewcommand%7B%5CKL%7D%5B2%5D%7BD_%7B%5Cmathrm%7BKL%7D%7D%5C!%5Cleft(#1%20%5C,%5C%7C%5C,%20#2%5Cright)%7D%0A%5Cnewcommand%7B%5CD%7D%5B2%5D%7BD%5C!%5Cleft(#1%20%5C,%5C%7C%5C,%20#2%5Cright)%7D%0A%5Cnewcommand%7B%5Csg%7D%5B1%5D%7B%5Coperatorname%7Bsg%7D%5Cleft(#1%5Cright)%7D%0A%5Cnewcommand%7B%5Cargmax%7D%7B%5Coperatorname*%7Barg%5C,max%7D%7D%0A\"></p> <p>This blog post summarizes our paper which will appear at the <a href=\"https://pretrain2posttrain.github.io/\">Transitioning from Pre-Training to Post-Training</a> workshop at NeurIPS 2026. This is joint work with Ashutosh Sharma, Avinash Balakrishnan, and Rameswar Panda at the <a href=\"https://mitibm.mit.edu/\">MIT-IBM Computing Research Lab</a>; along with Polina Golland and Yoon Kim at <a href=\"https://www.csail.mit.edu/\">MIT CSAIL</a>.</p> <p>This post focuses on the main results; the paper covers detailed ablations and results across Qwen3 (1.7B–14B) and Olmo-3-7B-Instruct along with our experimental setup; we also provide code…</p>"
+    },
+    {
+      "link": "https://jasonkena.github.io/blog/posts/good_teachers_dont_cheat/",
+      "title": "Good teachers don’t cheat",
+      "description": "TL;DR: Policy gradient RL, self-distillation techniques like SDFT , and Pedagogical RL can all be viewed as optimizing the same objective , just with slightly different optimization procedures. The privileged information that some of these methods feed in context is simply a tool to make the optimization of easier. The punchline is that, at optimality, the teacher’s use of has to vanish: good teachers don’t cheat. Background Suppose we have a base policy and we are interested in learning the pol",
+      "date": "2026-06-03",
+      "topics": [
+        "teaching",
+        "reinforcement-learning"
+      ],
+      "description_html": " <p><img src=\"https://latex.codecogs.com/png.latex?%0A%5Cnewcommand%7B%5CKL%7D%5B2%5D%7BD_%7B%5Cmathrm%7BKL%7D%7D%5C!%5Cleft(#1%20%5C,%5C%7C%5C,%20#2%5Cright)%7D%0A%5Cnewcommand%7B%5Cargmax%7D%7B%5Coperatorname*%7Barg%5C,max%7D%7D%0A\"></p> <p><strong>TL;DR:</strong> Policy gradient RL, self-distillation techniques like <a href=\"https://arxiv.org/abs/2601.19897\">SDFT</a>, and <a href=\"https://noahziems.com/pedagogical-rl\">Pedagogical RL</a> can all be viewed as optimizing the <em>same</em> objective <img src=\"https://latex.codecogs.com/png.latex?%5Cmathbb%7BE%7D_%5Cpi%5BR%5D%20-%20%5Cbeta%5CKL%7B%5Cpi%7D%7B%5Cpi_0%7D\">, just with slightly different optimization procedures. The privileged information <img src=\"https://latex.codecogs.com/png.latex?z\"> that some of these methods feed in context is simply a tool to make the optimization of easier. The punchline is that, at optimality, the teacher’s use of has to vanish: <strong>good teachers don’t cheat.</strong></p> <h2>Background</h2> <p>Suppose we have a base policy and we are interested in learning the poli…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://p4m.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://p4m.dev/posts/41/",
+      "title": "Git Internals Part 3: SSH",
+      "description": "In the previous post , we went over some of the file operations when pushing / pulling from a remote, which was located on the same machine. I ended the post with showing how I fundamentally misunderstood SSH. To re-iterate my confusion: I thought there was \"a server listening on the SSH port\" awaiting instructions. There is no git server. My mental model didn't even make sense, because I can both login into the server via SSH, while also pushing to git on the same port. So I clearly have no ide",
+      "date": "2026-12-19",
+      "topics": [
+        "git",
+        "ssh",
+        "credentials"
+      ],
+      "description_html": " <p> In the <a href=\"https://p4m.dev/posts/40\">previous post</a>, we went over some of the file operations when pushing / pulling from a remote, which was located on the same machine. I ended the post with showing how I fundamentally misunderstood SSH. To re-iterate my confusion: </p><ul><li> I thought there was \"a server listening on the SSH port\" awaiting instructions.<ul><li> There is no git server.</li><li> My mental model didn't even make sense, because I can both login into the server via SSH, while also pushing to git on the same port.</li> </ul> </li><li> So I clearly have no idea…</li></ul>"
+    },
+    {
+      "link": "https://p4m.dev/posts/40/",
+      "title": "Git Internals Part 2: Getting Updates To/From Remotes",
+      "description": "In the previous post we covered how git stores files and commits in a repository. This is Part 2, where we look at how git updates a remote repository. The terminology here gets confusing way too quickly (for me), so I'll try to stick with: remote : The code repository at some remote place, like GitHub or Gitea. client : The code repository at a user's machine. Remotes And Bare Repositories Git is a distributed version control system. By default, if you run git clone [...] , it copies the entire",
+      "date": "2026-12-16",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p> In the <a href=\"https://p4m.dev/posts/39/\">previous post</a> we covered how git stores files and commits in a repository. This is Part 2, where we look at how git updates a remote repository. </p> <p> The terminology here gets confusing way too quickly (for me), so I'll try to stick with: </p><ul><li> <code>remote</code>: The code repository at some remote place, like GitHub or Gitea.</li><li> <code>client</code>: The code repository at a user's machine. </li> </ul> <p></p> <h1> Remotes And Bare Repositories</h1> <p> Git is a <b>distributed</b> version control system. By default, if you run <code>git clone [...]</code>, it copies the entire re…</p>"
+    },
+    {
+      "link": "https://p4m.dev/posts/39/",
+      "title": "A Look At Git Internals",
+      "description": "This post is for people who are interested in how commits and files are stored in git, and how you can look at the internal files yourself. A small note up-front: Check the date of this post when trying to replicate the commands I am going to list. On my machine, I am using git version 2.56.1 . In my ongoing adventure to understand the tools I use, my latest experiments were about Version Control Systems (VCS), specifically git . It's one of these where: I use git a lot almost everyone uses git,",
+      "date": "2026-12-05",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p> This post is for people who are interested in how commits and files are stored in git, and how you can look at the internal files yourself. A small note up-front: Check the date of this post when trying to replicate the commands I am going to list. On my machine, I am using <code>git version 2.56.1</code>. </p> <p> In my ongoing adventure to understand the tools I use, my latest experiments were about Version Control Systems (VCS), specifically <code>git</code>. It's one of these where: </p><ul><li> I use git a lot</li><li> almost everyone uses git, a…</li></ul>"
+    }
+  ]
+}

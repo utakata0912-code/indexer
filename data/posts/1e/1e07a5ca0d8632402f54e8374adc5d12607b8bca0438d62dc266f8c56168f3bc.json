@@ -1,0 +1,37 @@
+{
+  "url": "https://etherealwake.com/index.xml",
+  "posts": [
+    {
+      "link": "https://etherealwake.com/2021/09/crt-startup/",
+      "title": "C/C++ Runtime Startup",
+      "description": "When writing a freestanding application, it’s generally necessary for the firmware engineer to handle runtime initialization. Even when a library like newlib includes a rudimentary implementation of crt0.o , initialization is a very application-specific process owing to the need to initialize hardware, memory, and other loading tasks. In this essay, we examine the current and historical implementation of executable initialization, finishing with a minimal implementation usable with firmware appl",
+      "date": "2026-04-11",
+      "topics": [
+        "c++",
+        "executables"
+      ],
+      "description_html": "<p>When writing a freestanding application, it’s generally necessary for the firmware engineer to handle runtime initialization. Even when a library like newlib includes a rudimentary implementation of <code>crt0.o</code>, initialization is a very application-specific process owing to the need to initialize hardware, memory, and other loading tasks.</p> <p>In this essay, we examine the current and historical implementation of executable initialization, finishing with a minimal implementation usable with firmware appli…</p>"
+    },
+    {
+      "link": "https://etherealwake.com/2026/04/ballistic-drag/",
+      "title": "Ballistics and the Drag Formula",
+      "description": "I’ve recently taken an interest in firearms and one of the things I’ve been trying to understand and model the behavior of a bullet in flight. Unfortunately, a lot of the tutorials out there are a mess with confused notation, sloppy units, and missing factors of π. This makes it difficult to write a simulation that is consistent with other models, let alone accurate. Here, I touch on the basic formula required for a model good up to intermediate distances (e.g. 500 yards). Introduction to Ballis",
+      "date": "2026-04-11",
+      "topics": [
+        "equations",
+        "weapons"
+      ],
+      "description_html": "<p>I’ve recently taken an interest in firearms and one of the things I’ve been trying to understand and model the behavior of a bullet in flight. Unfortunately, a lot of the tutorials out there are a mess with confused notation, sloppy units, and missing factors of π. This makes it difficult to write a simulation that is consistent with other models, let alone accurate. Here, I touch on the basic formula required for a model good up to intermediate distances (e.g. 500 yards).</p> <h2>Introduction to Ballis…</h2>"
+    },
+    {
+      "link": "https://etherealwake.com/2025/02/ethernet-rmii/",
+      "title": "Ethernet: Reduced Media Independent Interface (RMII)",
+      "description": "One of the early complaints about MII was that it used too many pins. For a switch ASIC and external PHYs, it would require sixteen pins and two clock domains per port. For an eight port switch, that’s 128 pins and sixteen clock domains before power and other considerations. As silicon became cheaper, packaging started to be the dominant cost for low-end integrated circuits. In order to keep costs down, they needed a way to reduce the number of pins. A group of silicon makers came together and f",
+      "date": "2025-09-19",
+      "topics": [
+        "ethernet"
+      ],
+      "description_html": "<p>One of the early complaints about MII was that it used too many pins. For a switch ASIC and external PHYs, it would require sixteen pins and two clock domains per port. For an eight port switch, that’s 128 pins and sixteen clock domains before power and other considerations. As silicon became cheaper, <em>packaging</em> started to be the dominant cost for low-end integrated circuits. In order to keep costs down, they needed a way to reduce the number of pins.</p> <p>A group of silicon makers came together and f…</p>"
+    }
+  ]
+}

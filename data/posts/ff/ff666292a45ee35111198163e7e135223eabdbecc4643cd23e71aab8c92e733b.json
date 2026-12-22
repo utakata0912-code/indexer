@@ -1,0 +1,25 @@
+{
+  "url": "https://www.murathepeyiler.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.murathepeyiler.com/what-the-heck-is-std-meta-info/",
+      "title": "What the heck is std::meta::info?",
+      "description": "In my last post, we met the reflection operator. But we left the question about std::meta::info hanging. Now it's time to find an answer. To kick things off, I would like to recall the definition of std::meta::info from P2996R13,Section 4.3 . namespace std { namespace meta { using info = decltype(^^::); } } I know, you were expecting something fancier... But don't you think that smaller code blocks are more complicated than they look? Let me elaborate. The first two lines just define the place w",
+      "date": "2026-06-02",
+      "topics": [
+        "c++",
+        "programming-languages"
+      ]
+    },
+    {
+      "link": "https://www.murathepeyiler.com/what-the-heck-is-reflection/",
+      "title": "What the heck is Reflection?",
+      "description": "With C++26, reflection has been introduced into our lives. Although it isn't fully supported by mainline compilers yet, we'll start hearing about it — and using it — soon. Almost all of us, at some point, have written code to turn enums into strings so we can log them. The usual options? A giant switch-case , or some kind of lookup table. Both work, but both are fragile. Every time you add a new enumerator, you also have to remember to update the stringification logic. Forget once? We've all bee",
+      "date": "2026-05-11",
+      "topics": [
+        "enums",
+        "c++"
+      ]
+    }
+  ]
+}

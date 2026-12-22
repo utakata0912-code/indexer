@@ -1,0 +1,33 @@
+{
+  "url": "https://openagps.net/atom.xml",
+  "posts": [
+    {
+      "link": "https://openagps.net/blog/update-5/",
+      "title": "Initial NLnet funding Phase is Over",
+      "description": "Hi everyone! Another update from us: Since the last blog post a lot of things have happened. Sorry for the silence here, however, there was a lot of activity on GitLab : Thomas Kosel from Fre(i)e Software GmbH joined the team, bringing a considerable amount of Rust expertise to the table: Thomas started implementing a SUPL server (yes, we returned back to asn.1, so our SUPL implementation will be compatible with existing SUPL services) from scratch As asn.1 implementation, we are using rasn now",
+      "date": "2026-11-07",
+      "topics": [
+        "gitlab"
+      ]
+    },
+    {
+      "link": "https://openagps.net/blog/update-6/",
+      "title": "OpenAGPS - The New Kid on the Block",
+      "description": "The Situation Today The domain of assisted geo location services has been left to a few big tech providers. When using GPS on mobile devices, most of us send info on our approximate device location (based on cell tower IDs seen by our devices around us and the cell towers' signal strengths) mostly to Google's SUPL service in order to facilitate a faster GNSS/GPS lock on the satellites flying above us. Without assistance, retrieving a GNSS/GPS lock on sufficient satellites includes \"finding\" thos",
+      "date": "2026-11-07",
+      "topics": [
+        "geolocation",
+        "gps"
+      ]
+    },
+    {
+      "link": "https://openagps.net/blog/update-4/",
+      "title": "The first major roadblocks",
+      "description": "Hi everyone! Another update from us: As you may know, the goal of this project is to implement a SUPL-compatiable AGPS assistance server. Now, there are some unexpected technical challenges here that I felt were enough to announce here given that they are basically blocking a lot of testing and development: SUPL uses ASN.1. This is okay, there are open-source ASN.1 toolchains, but the one we were using (python-asn1tools) seemingly does not properly decode some messages from modern devices. This",
+      "date": "2025-08-19",
+      "topics": [
+        "agi"
+      ]
+    }
+  ]
+}

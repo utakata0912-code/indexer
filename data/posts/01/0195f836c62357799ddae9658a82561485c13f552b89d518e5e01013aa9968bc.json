@@ -1,0 +1,39 @@
+{
+  "url": "https://www.robins.in/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://www.robins.in/2026/07/seaweedfs-distributed-storage-with.html",
+      "title": "SeaweedFS: Distributed Storage with Commodity Equipment",
+      "description": "Maintaining a home lab with a diverse fleet of servers is a constant balancing act, but the real challenge is finding a way to pool mismatched, leftover drives across separate machines without turning storage administration into a second full-time job. Over time, my server farm accumulated an assortment of mismatched disks—a fast NVMe SSD on one machine, a spinning mechanical HDD on another, and a tight OS drive elsewhere. Rather than letting this spare capacity go to waste or buying an expensiv",
+      "date": "2026-07-03",
+      "topics": [
+        "data-storage",
+        "hard-drives",
+        "nas"
+      ],
+      "description_html": "<p>Maintaining a home lab with a diverse fleet of servers is a constant balancing act, but the real challenge is finding a way to pool mismatched, leftover drives across separate machines without turning storage administration into a second full-time job. Over time, my server farm accumulated an assortment of mismatched disks—a fast NVMe SSD on one machine, a spinning mechanical HDD on another, and a tight OS drive elsewhere. Rather than letting this spare capacity go to waste or buying an expensiv…</p>"
+    },
+    {
+      "link": "https://www.robins.in/2026/06/ai-ping-pong-with-polly-and-omnigent.html",
+      "title": "AI Ping-Pong with Polly (and Omnigent)",
+      "description": "Sometimes the most entertaining way to test a new orchestration tool isn't to run a standard benchmark, but to lock two state-of-the-art AI models in a virtual room and make them debate historical facts. This week, I got to do exactly that using an interesting new tool called polly within the omniagent ecosystem. The idea was simple: set up a relay where Claude and Gemini (specifically the Antigravity agent) pass a task back and forth, validating and revalidating each other's work. However, gett",
+      "date": "2026-06-23",
+      "topics": [
+        "game-ai",
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>Sometimes the most entertaining way to test a new orchestration tool isn't to run a standard benchmark, but to lock two state-of-the-art AI models in a virtual room and make them debate historical facts. This week, I got to do exactly that using an interesting new tool called <code>polly</code> within the <code>omniagent</code> ecosystem.</p> <p>The idea was simple: set up a relay where Claude and Gemini (specifically the Antigravity agent) pass a task back and forth, validating and revalidating each other's work.</p> <p>However, gett…</p>"
+    },
+    {
+      "link": "https://www.robins.in/2026/06/index-bloat-problem-vacuum-leaves-behind.html",
+      "title": "Index Bloat - The Problem VACUUM Leaves Behind",
+      "description": "This is an opening post (of a series) about my attempt at automatic B-tree index compaction integrated into autovacuum. Index bloat is one of the most common performance problems in production PostgreSQL deployments — and one of the most misunderstood. People assume that a fully vacuumed table has a healthy index - which isn't true. There is a significant gap between an index that has been cleaned and one that has been compacted , and although Postgres is closing that gap (v13 enabled index dedu",
+      "date": "2026-06-19",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": " <p><em>This is an opening post (of a series) about my attempt at automatic B-tree index compaction integrated into autovacuum.</em></p> <p>Index bloat is one of the most common performance problems in production PostgreSQL deployments — and one of the most misunderstood. People assume that a fully vacuumed table has a healthy index - which isn't true. There is a significant gap between an index that has been <em>cleaned</em> and one that has been <em>compacted</em>, and although Postgres is closing that gap (v13 enabled index dedup…</p>"
+    }
+  ]
+}

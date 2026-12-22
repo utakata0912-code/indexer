@@ -1,0 +1,37 @@
+{
+  "url": "https://glacion.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://glacion.com/2026/11/09/Playwright.html",
+      "title": "Driving Google Chrome via Playwright MCP From WSL",
+      "description": "Here’s how to make Playwright MCP drive the Chrome profile you’re already signed into on Windows, from WSL, through the extension relay. Prerequisites Playwright extension installed in the Chrome profile that chrome.exe opens by default. The token from the extension’s status page. Mirrored networking. The relay binds a random port on loopback inside WSL and puts that address in the connect URL it opens, the extension resolves that 127.0.0.1 against Windows’ loopback. Under NAT the VM has its own",
+      "date": "2026-11-09",
+      "topics": [
+        "wsl",
+        "chrome"
+      ],
+      "description_html": "<p>Here’s how to make Playwright MCP drive the Chrome profile you’re already signed into on Windows, from WSL, through the extension relay.</p> <h2>Prerequisites</h2> <ul> <li><a href=\"https://chromewebstore.google.com/detail/playwright-extension/mmlmfjhmonkocbjadbfplnigmagldckm\">Playwright extension</a> installed in the Chrome profile that <code>chrome.exe</code> opens by default.</li> <li>The token from the extension’s status page.</li> <li>Mirrored networking. The relay binds a random port on loopback inside WSL and puts that address in the connect URL it opens, the extension resolves that <code>127.0.0.1</code> against Windows’ loopback. Under NAT the VM has its own…</li></ul>"
+    },
+    {
+      "link": "https://glacion.com/2021/02/01/Fedora.html",
+      "title": "From Zero to Fedora Workstation",
+      "description": "Here’s a set of instructions to install fedora on a system the arch way™ with or without dualbooting with windows. Boot fedora live from a USB Get root with sudo -s WARNING: If your system is UEFI, you already have a windows installation, and you don’t have an ESP, STOP RIGHT NOW , you’ve installed windows in CSM mode, and you will break your windows installation. Either work out how to deal with MBR on your own, or backup your important data, disable CSM from your firmware settings, delete ever",
+      "date": "2021-02-01",
+      "topics": [
+        "fedora",
+        "booting"
+      ],
+      "description_html": "<p>Here’s a set of instructions to install fedora on a system the arch way™ with or without dualbooting with windows.</p> <ul> <li>Boot fedora live from a USB</li> <li>Get root with <code>sudo -s</code></li> </ul> <p><strong>WARNING:</strong> If your system is UEFI, you already have a windows installation, and you don’t have an ESP, <strong>STOP RIGHT NOW</strong>, you’ve installed windows in CSM mode, and you will break your windows installation. Either work out how to deal with MBR on your own, or backup your important data, disable CSM from your firmware settings, delete every…</p>"
+    },
+    {
+      "link": "https://glacion.com/2020/02/11/Docker.html",
+      "title": "Deploying a Docker Registry and Cache on Local Network",
+      "description": "Prerequisites Local network A machine that can run docker and docker-compose In this guide I will be using a ubuntu 18.04 virtual machine on Virtualbox connected to the local network via bridged adapter. Preperation Server installation Retrieve ubuntu server 18.04 image from here . Create a new virtual machine in Virtualbox, set network adapter attached to bridged adapter. Install ubuntu server on this virtual machine. Networking Install avahi-daemon via apt , this ensures that your virtual mach",
+      "date": "2020-02-11",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<h2>Prerequisites</h2> <ul> <li>Local network</li> <li>A machine that can run <code>docker</code> and <code>docker-compose</code></li> </ul> <p>In this guide I will be using a ubuntu 18.04 virtual machine on Virtualbox connected to the local network via bridged adapter.</p> <h2>Preperation</h2> <h3>Server installation</h3> <ul> <li>Retrieve ubuntu server 18.04 image from <a href=\"https://ubuntu.com/download/server\">here</a>.</li> <li>Create a new virtual machine in Virtualbox, set network adapter attached to bridged adapter.</li> <li>Install ubuntu server on this virtual machine.</li> </ul> <h3>Networking</h3> <p>Install <code>avahi-daemon</code> via <code>apt</code>, this ensures that your virtual machin…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "http://www.compdigitec.com/labs/feed/",
+  "posts": [
+    {
+      "link": "http://www.compdigitec.com/labs/2026/10/06/pure-terminal-ammonite-replacement-for-scala-3-9/",
+      "title": "Pure Terminal Ammonite Replacement for Scala 3.9",
+      "description": "Ammonite is gone in Scala 3.9 This architecture delegates live values to a global object scope before passing thread control over to the official native compiler shell runner. 1. Define a global “mailbox” object anywhere in the project: package com.example object TerminalDebugBridge: var foo: Any = null var bar: Any = null 2. Update the drop-to-repl invocation: // Replicating Ammonite's drop-in functionality natively if (true) { // 1. Manually map the variables into the global container scope co",
+      "date": "2026-10-07",
+      "topics": [
+        "variable-scope"
+      ],
+      "description_html": "<p><a href=\"https://scala-lang.org/news/3.9/\">Ammonite is gone in Scala 3.9</a> <img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f641.png\" alt=\"🙁\"> This architecture delegates live values to a global object scope before passing thread control over to the official native compiler shell runner.</p> <h2>1. Define a global “mailbox” object anywhere in the project:</h2> <pre>package com.example\nobject TerminalDebugBridge:\n  var foo: Any = null\n  var bar: Any = null\n</pre> <h2>2. Update the drop-to-repl invocation:</h2> <pre>// Replicating Ammonite's drop-in functionality natively\nif (true) {\n  // 1. Manually map the variables into the global container scope\n  co…</pre>"
+    },
+    {
+      "link": "http://www.compdigitec.com/labs/2024/11/01/vcd-dumping-in-chisel-6-5-svsim/",
+      "title": "VCD dumping in Chisel 6.5 / svsim",
+      "description": "Since Chisel 5, chiseltest (formerly known as chisel-testers2) is no longer supported and has been replaced with svsim in the default chisel-template . Unfortunately, the new system doesn’t provide an easy way to dump VCDs from tests. On vanilla Chisel 6.5 this ended up requiring two separate hacks against EphemeralSimulator : https://github.com/edwardcwang/decoupled-serializer/blob/master/src/main/scala/VCDHackedEphemeralSimulator.scala#L44 Inserting traceStyle = Some(verilator.Backend.Compilat",
+      "date": "2024-11-01",
+      "topics": [
+        "vmware"
+      ],
+      "description_html": "<p>Since Chisel 5, <a href=\"https://github.com/chipsalliance/chisel/blob/v7.0.0-M2/docs/src/appendix/migrating-from-chiseltest.md\">chiseltest (formerly known as chisel-testers2) is no longer supported and has been replaced with svsim in the default chisel-template</a>. Unfortunately, the new system doesn’t provide an easy way to dump VCDs from tests.</p> <p>On vanilla Chisel 6.5 this ended up requiring two separate hacks against <code>EphemeralSimulator</code>:</p> <ol> <li><a href=\"https://github.com/edwardcwang/decoupled-serializer/blob/master/src/main/scala/VCDHackedEphemeralSimulator.scala#L44\">https://github.com/edwardcwang/decoupled-serializer/blob/master/src/main/scala/VCDHackedEphemeralSimulator.scala#L44</a><br>Inserting <code>traceStyle = Some(verilator.Backend.Compilation…</code></li></ol>"
+    },
+    {
+      "link": "http://www.compdigitec.com/labs/2024/06/23/dying-ssd-with-media-and-data-integrity-errors/",
+      "title": "Dying SSD with “Media and Data Integrity Errors”",
+      "description": "Dying SSD which caused system freezes, fsck issues, etc. $ sudo smartctl -x /dev/sda smartctl 7.4 2023-08-01 r5530 [x86_64-linux-6.8.0-35-generic] (local build) Copyright (C) 2002-23, Bruce Allen, Christian Franke, www.smartmontools.org === START OF INFORMATION SECTION === Model Number: TEAM TM8FP6001T Serial Number: 112212210360617 Firmware Version: VC0S036I PCI Vendor/Subsystem ID: 0x10ec IEEE OUI Identifier: 0x00e04c Controller ID: 1 NVMe Version: 1.4 Number of Namespaces: 1 Namespace 1 Size/",
+      "date": "2024-06-23",
+      "topics": [
+        "ssds"
+      ],
+      "description_html": "<p>Dying SSD which caused system freezes, fsck issues, etc.</p> <pre><code>$ sudo smartctl -x /dev/sda\nsmartctl 7.4 2023-08-01 r5530 [x86_64-linux-6.8.0-35-generic] (local build)\nCopyright (C) 2002-23, Bruce Allen, Christian Franke, www.smartmontools.org\n\n=== START OF INFORMATION SECTION ===\nModel Number:                       TEAM TM8FP6001T\nSerial Number:                      112212210360617\nFirmware Version:                   VC0S036I\nPCI Vendor/Subsystem ID:            0x10ec\nIEEE OUI Identifier:                0x00e04c\nController ID:                      1\nNVMe Version:                       1.4\nNumber of Namespaces:               1\nNamespace 1 Size/…</code></pre>"
+    }
+  ]
+}

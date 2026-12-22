@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.elastocloud.org/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://blog.elastocloud.org/2017/06/rapido-quick-kernel-testing-from-source.html",
+      "title": "Rapido: Quick Kernel Testing From Source (Video)",
+      "description": "I presented a short talk at the 2017 openSUSE Conference on Linux kernel testing using Rapido . There were many other interesting talks during the conference, all of which can be viewed on the oSC 2017 media site . A video of my presentation is embedded below. Many thanks to the organisers and sponsors for putting on a great event.",
+      "date": "2026-06-16",
+      "topics": [
+        "linux-kernel"
+      ],
+      "description_html": " <a href=\"https://events.opensuse.org/system/conferences/logos/000/000/040/original/osc17final.png\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjgAcgKn-K1_EgZ9Aukb5YW7sBn2Dl3gnu6Lg6GiWRl3FlJdN7cS7wIO71ZryuR-nfIJTs3-dphy9MSxpg5xszv1s0KYB4sweSYqOijNQDL0blqWY_ON3CfIsfCEPuc3R3JN5cSILg3Sp7xlyBvLYvZ9_PsjOKlSyBj46CcjuEbOc37oo27tz5Gab_n2tf/s1600/osc17final.png\"></a> I presented a short talk at the <a href=\"https://events.opensuse.org/conference/oSC17\">2017 openSUSE Conference</a> on Linux kernel testing using <a href=\"https://github.com/rapido-linux/rapido\">Rapido</a>.<br> <br> There were many other interesting talks during the conference, all of which can be viewed on the oSC 2017 <a href=\"https://media.ccc.de/b/conferences/osc17\">media site</a>.<br> A video of my presentation is embedded below. Many thanks to the organisers and <a href=\"https://events.opensuse.org/conference/oSC17#sponsors\">sponsors</a> for putting on a great event."
+    },
+    {
+      "link": "https://blog.elastocloud.org/2025/06/simple-hashing-with-afalg.html",
+      "title": "Simple Hashing with AF_ALG",
+      "description": "My previous post demonstrated how the Linux kernel's AF_ALG socket type can be used with io_uring for fast hashing. I wasn't very happy with the complexity of the io_uring based implementation, so set out to write something much simpler with plain syscalls. What came out was just over 100 lines of boring, uncomplicated C. Better still, use of splice() for copy-offload sees it perform very similar to the io_uring based implementation on my systems. I've published the BSD-3-Clause licensed source",
+      "date": "2026-05-01",
+      "topics": [
+        "hashing",
+        "binaries"
+      ],
+      "description_html": "<p>My <a href=\"https://blog.elastocloud.org/2024/10/speedreaders-digest-hashing-data-on.html\">previous post</a> demonstrated how the <a href=\"https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/crypto/userspace-if.rst?h=v6.15#n98\">Linux kernel's AF_ALG</a> socket type can be used with io_uring for fast hashing.</p> <p>I wasn't very happy with the complexity of the io_uring based implementation, so set out to write something much simpler with plain syscalls. What came out was just over 100 lines of boring, uncomplicated C. Better still, use of splice() for copy-offload sees it perform very similar to the io_uring based implementation on my systems.</p> <p>I've published the BSD-3-Clause licensed source…</p>"
+    },
+    {
+      "link": "https://blog.elastocloud.org/2014/06/using-azure-file-service-on-linux.html",
+      "title": "Using the Azure File Service on Linux",
+      "description": "Update 2025-11-13: This post is ancient, so should not be used as a reference. The Microsoft Azure File Service is a new SMB shared-storage service offered on the Microsoft Azure public cloud. The service allows for the instant provisioning of file shares for private access by cloud provisioned VMs using the SMB 2.1 protocol, and additionally supports public access via a new REST interface . Update 2015-05-25, edit 2025: File shares can now also not be provisioned from Linux using Elasto . Linux",
+      "date": "2025-11-13",
+      "topics": [
+        "samba",
+        "azure",
+        "files"
+      ],
+      "description_html": "<i>Update 2025-11-13: This post is ancient, so should <b>not</b> be used as a reference.</i><br> The <a href=\"http://blogs.msdn.com/b/windowsazurestorage/archive/2014/05/12/introducing-microsoft-azure-file-service.aspx\">Microsoft Azure File Service</a> is a new SMB shared-storage service offered on the Microsoft Azure public cloud.<br> <br> The service allows for the instant provisioning of file shares for private access by cloud provisioned VMs using the SMB 2.1 protocol, and additionally supports public access via a new <a href=\"http://msdn.microsoft.com/en-us/library/azure/dn167006.aspx\">REST interface</a>.<br> <br> <i>Update 2015-05-25, edit 2025: File shares can now also <b>not</b> be provisioned from Linux using <a href=\"http://blog.elastocloud.org/2015/05/azure-file-service-io-with-elasto-on.html\">Elasto</a>.</i><br> <br> <a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzJsv256j7ZPchac9B4Ny2uBBXehCjRGsRJgHx3I8cT3PNlfwCn8kgjuWFluvG6D3S84Ay6hKQt87YNhlQ3SaoUvoTMEzIzsC7W4OjFOI9PhI5Od48dZdVwWBYj3UQv11rHCNwgz-YMgzm/s1600/azure_file_service.png\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzJsv256j7ZPchac9B4Ny2uBBXehCjRGsRJgHx3I8cT3PNlfwCn8kgjuWFluvG6D3S84Ay6hKQt87YNhlQ3SaoUvoTMEzIzsC7W4OjFOI9PhI5Od48dZdVwWBYj3UQv11rHCNwgz-YMgzm/s1600/azure_file_service.png\"></a> <br> <br> Linux V…"
+    }
+  ]
+}

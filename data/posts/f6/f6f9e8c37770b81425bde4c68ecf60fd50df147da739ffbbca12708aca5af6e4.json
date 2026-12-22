@@ -1,0 +1,37 @@
+{
+  "url": "https://ryangjchandler.co.uk/feed",
+  "posts": [
+    {
+      "link": "https://ryangjchandler.co.uk/posts/publishing-rust-crates-with-trusted-publishing",
+      "title": "Publishing Rust crates with trusted publishing",
+      "description": "I recently published my first crate for Laravel Rust, laravel-jsonapi-rust , which adds JSON:API resources to Laravel Rust applications. I wanted releases to happen from GitHub Actions whenever I push a tag, rather than running cargo publish from my laptop. The usual way to do that is to create a crates.io API token and store it as a repository secret. It works, but that token lives forever and can publish new versions of your crate. If it ever leaks, someone else can ship code under your name.",
+      "date": "2026-12-07",
+      "topics": [
+        "github-actions",
+        "rust"
+      ],
+      "description_html": "<p>I recently published my first crate for Laravel Rust, <a href=\"https://github.com/ryangjchandler/laravel-jsonapi-rust\">laravel-jsonapi-rust</a>, which adds JSON:API resources to Laravel Rust applications. I wanted releases to happen from GitHub Actions whenever I push a tag, rather than running <code>cargo publish</code> from my laptop.</p> <p>The usual way to do that is to create a crates.io API token and store it as a repository secret. It works, but that token lives forever and can publish new versions of your crate. If it ever leaks, someone else can ship code under your name.</p> <p>c…</p>"
+    },
+    {
+      "link": "https://ryangjchandler.co.uk/posts/the-skills-that-didnt-go-anywhere",
+      "title": "The skills that didn't go anywhere",
+      "description": "A while back I wrote about AI anxiety , and I ended it with a line I still believe: your value isn't in writing every line of code, it's in knowing which lines should exist at all. It's the kind of thing that's easy to agree with but much harder to actually feel on a Tuesday afternoon, when you've spent the day describing problems and reading diffs and you're not sure you've built anything. So this is the follow-up. What does that value actually look like when the code isn't coming from you? The",
+      "date": "2026-08-14",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>A while back <a href=\"https://ryangjchandler.co.uk/posts/overcoming-ai-anxiety\">I wrote about AI anxiety</a>, and I ended it with a line I still believe: your value isn't in writing every line of code, it's in knowing which lines should exist at all.</p> <p>It's the kind of thing that's easy to agree with but much harder to actually feel on a Tuesday afternoon, when you've spent the day describing problems and reading diffs and you're not sure you've built anything. So this is the follow-up. What does that value actually look like when the code isn't coming from you?</p> <p>The…</p>"
+    },
+    {
+      "link": "https://ryangjchandler.co.uk/posts/writing-code-that-feels-native-to-laravel",
+      "title": "Writing code that feels native to Laravel",
+      "description": "Once you become familiar with Laravel, certain patterns start to stand out. Classes get resolved out of the container through facades, you can swap out instances inside of tests, entry points are predictable, configuration lives in familiar places. Laravel does this on purpose, it's all about convention. Consistency is probably the framework's strongest selling point. When a new feature gets introduced to the framework it tends to feel natural because it follows the same patterns. You don't nece",
+      "date": "2026-04-10",
+      "topics": [
+        "laravel",
+        "testing"
+      ],
+      "description_html": "<p>Once you become familiar with Laravel, certain patterns start to stand out. Classes get resolved out of the container through facades, you can swap out instances inside of tests, entry points are predictable, configuration lives in familiar places.</p> <p>Laravel does this on purpose, it's all about convention. Consistency is probably the framework's strongest selling point.</p> <p>When a new feature gets introduced to the framework it tends to feel natural because it follows the same patterns. You don't nece…</p>"
+    }
+  ]
+}

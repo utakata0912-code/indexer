@@ -1,0 +1,34 @@
+{
+  "url": "https://hmac.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://hmac.dev/posts/2026-11-12-security.html",
+      "title": "Protecting our fridges",
+      "description": "Protecting our fridges Recent hacks on supermarket fridges and bomb hoaxes on flights have raised the topic of cyber security in public discourse. In the tech industry we’ve been painfully aware of the how insecure everything is, as we’ve seen a wave of vulnerabilities in every foundational software component on the planet. The source of this is of course recent LLMs, which are remarkably good at discovering vulnerabilities. Reactions to this from some people have been, to my mind, a bit weird.",
+      "date": "2026-11-12",
+      "topics": [
+        "security",
+        "security-vulnerabilities"
+      ]
+    },
+    {
+      "link": "https://hmac.dev/posts/2026-10-30-tagged-pointers.html",
+      "title": "Things you can do with pointers",
+      "description": "Some things you can do with pointers Pointers are big! You can fit a lot in 8 bytes. Here are some cool things people have done with them. Store numbers Numbers can be stored in many different ways, because there are many kinds of numbers. JS has two numeric types: Number and BigInt . Number is a double-precision floating point type, so in principal it only requires 8 bytes of space, but most JS engines will allocate numbers on the heap along with metadata that allows them to look up methods and",
+      "date": "2026-10-30",
+      "topics": [
+        "javascript"
+      ]
+    },
+    {
+      "link": "https://hmac.dev/posts/2026-09-06-cloning-vecs.html",
+      "title": "Cloning Vecs",
+      "description": "Cloning Vecs The other day I hit a confusing case with repeat_n that took me a while to figure out. I needed to allocate 64 Vec s which would each hold a lot of data, so I used Vec::with_capacity to create them with a large capacity up front and avoid the cost of growing. Instead of writing that out 64 times I used repeat_n : std::iter:: repeat_n( Vec :: with_capacity( 4096 ) , 64 ) . collect() But this doesn’t actually give 64 vectors each with a capacity of 4096, as you might expect. fn main()",
+      "date": "2026-09-06",
+      "topics": [
+        "c++",
+        "low-level-programming"
+      ]
+    }
+  ]
+}

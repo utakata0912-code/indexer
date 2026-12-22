@@ -1,0 +1,36 @@
+{
+  "url": "https://vladfilippov.com/feed/",
+  "posts": [
+    {
+      "link": "https://vladfilippov.com/playwright-ai-2-0/",
+      "title": "playwright-ai 2.0",
+      "description": "I open-sourced playwright-ai back in 2023 as an experiment: point a CLI at a URL and have an LLM write Playwright tests for it. It worked, but the models it talked to are long gone. Claude 2 and the text completions API are retired, and the OpenAI side relied on an unofficial package. So I rewrote it. Version 2.0 is on npm now: npm install -g playwright-ai What’s new Current models. Claude goes through the Messages API and defaults to Claude Opus 5.5. OpenAI uses the official SDK with GPT-5.5. A",
+      "date": "2026-10-31",
+      "topics": [
+        "openai",
+        "ai-and-books"
+      ],
+      "description_html": " <p>I open-sourced <a href=\"https://github.com/vladikoff/playwright-ai\">playwright-ai</a> back in 2023 as an experiment: point a CLI at a URL and have an LLM write Playwright tests for it. It worked, but the models it talked to are long gone. Claude 2 and the text completions API are retired, and the OpenAI side relied on an unofficial package.</p> <p>So I rewrote it. Version 2.0 is on npm now:</p> <pre><code>npm install -g playwright-ai\n</code></pre> <h2>What’s new</h2> <ul> <li><strong>Current models.</strong> Claude goes through the Messages API and defaults to Claude Opus 5.5. OpenAI uses the official SDK with GPT-5.5. A…</li></ul>"
+    },
+    {
+      "link": "https://vladfilippov.com/python-dependencies-with-uv/",
+      "title": "Python dependencies with uv",
+      "description": "Modern Python dependency management has a clear best-in-class answer for new projects: uv . It’s fast, it handles your entire toolchain, and it produces reproducible environments that behave identically across every developer’s machine, every CI run, and every deployment. I’ve been looking for something to solve the Python dependency problem for many years and I’m very happy to see uv succeed. In this post, I’ve documented the day-to-day workflow for a uv-based project, as well as common operati",
+      "date": "2026-03-25",
+      "topics": [
+        "python"
+      ],
+      "description_html": " <img src=\"https://vladfilippov.com/wp-content/uploads/2026/03/py-uv.jpg\" alt=\"Python and uv\"> <p>Modern Python dependency management has a clear best-in-class answer for new projects: <strong><a href=\"https://docs.astral.sh/uv/\">uv</a></strong>. It’s fast, it handles your entire toolchain, and it produces <strong>reproducible</strong> environments that behave identically across every developer’s machine, every CI run, and every deployment.</p> <p>I’ve been looking for something to solve the Python dependency problem for many years and I’m very happy to see <strong>uv</strong> succeed. In this post, I’ve documented the day-to-day workflow for a uv-based project, as well as common operatio…</p>"
+    },
+    {
+      "link": "https://vladfilippov.com/playwright-ai/",
+      "title": "playwright-ai CLI tool",
+      "description": "Recently open-sourced the playwright-ai project – a tool to generate LLM-based Playwright functional tests. Try it out via the docs at: https://github.com/vladikoff/playwright-ai Still early, but it is useful for web projects that have zero functional tests! It has some fun stuff like support for OpenAI and Anthropic models in the CLI and self-healing tests through re-prompting. Hopefully more features soon… Supported models: Anthropic’s Claude – configure API key with an ANTHROPIC_API_KEY . Ope",
+      "date": "2023-12-08",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": " <p>Recently open-sourced the playwright-ai project – a tool to generate LLM-based Playwright functional tests. Try it out via the docs at: <a href=\"https://github.com/vladikoff/playwright-ai\">https://github.com/vladikoff/playwright-ai</a></p> <p>Still early, but it is useful for web projects that have zero functional tests! It has some fun stuff like support for OpenAI and Anthropic models in the CLI and self-healing tests through re-prompting. Hopefully more features soon…</p> <p>Supported models:</p> <ul> <li>Anthropic’s Claude – configure API key with an <code>ANTHROPIC_API_KEY</code>.</li> <li>Open…</li></ul>"
+    }
+  ]
+}

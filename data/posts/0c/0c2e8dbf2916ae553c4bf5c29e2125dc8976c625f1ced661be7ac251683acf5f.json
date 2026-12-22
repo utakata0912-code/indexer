@@ -1,0 +1,36 @@
+{
+  "url": "https://gau-nernst.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://gau-nernst.github.io/b200-qr/",
+      "title": "World's fastest (panel) QR factorization on B200",
+      "description": "GPU MODE recently hosted a series of leaderboards for linear algebra kernels . I participated in the first one, QR decomposition, and claimed the 2nd place. I think it’s a breath of fresh air, a departure from the usual LLM-oriented kernels most people program for nowadays. As usual, my submission is open-sourced at gau-nernst/gpu-mode-kernels . The final submission is codex/submission.py . Table of Contents Introduction to QR decomposition QR32: Single-warp, register-resident kernel QR176: Sing",
+      "date": "2026-09-27",
+      "topics": [
+        "gpu",
+        "performance"
+      ],
+      "description_html": "<p>GPU MODE recently hosted a series of leaderboards for <a href=\"https://www.gpumode.com/news/linear-algebra-kernels-age-of-research\">linear algebra kernels</a>. I participated in the first one, QR decomposition, and claimed the 2nd place. I think it’s a breath of fresh air, a departure from the usual LLM-oriented kernels most people program for nowadays.</p> <p>As usual, my submission is open-sourced at <a href=\"https://github.com/gau-nernst/gpu-mode-kernels/tree/fb291890/linalg/qr_v2\">gau-nernst/gpu-mode-kernels</a>. The final submission is <code>codex/submission.py</code>.</p> <h2>Table of Contents</h2> <ol> <li><a href=\"https://gau-nernst.github.io/b200-qr/#introduction-to-qr-decomposition\">Introduction to QR decomposition</a></li> <li><a href=\"https://gau-nernst.github.io/b200-qr/#qr32-single-warp-register-resident-kernel\">QR32: Single-warp, register-resident kernel</a></li> <li><a href=\"https://gau-nernst.github.io/b200-qr/#qr176-single-cta-cooperative-warps\">QR176: Single-…</a></li></ol>"
+    },
+    {
+      "link": "https://gau-nernst.github.io/cutedsl-tma/",
+      "title": "Using TMA in CuteDSL",
+      "description": "Some time ago, I explored using CuteDSL to write some kernels for vLLM to enjoy the JIT benefits (ability to specialize on more parameters, don’t need to recompile vLLM from source during development, etc…). I have always known that we can write CUDA C++ way (SIMT style) in CuteDSL: there are cute.arch.thread_idx() / cute.arch.block_idx() (equivalent of threadIdx / blockIdx in CUDA C++), PTX (or its NVVM equivalent) can be used freely in device code. However, Tensor Memory Accelerator (TMA) is a",
+      "date": "2026-05-24",
+      "topics": [
+        "cuda"
+      ],
+      "description_html": "<p>Some time ago, I explored using CuteDSL to write some kernels for vLLM to enjoy the JIT benefits (ability to specialize on more parameters, don’t need to recompile vLLM from source during development, etc…). I have always known that we can write CUDA C++ way (SIMT style) in CuteDSL: there are <code>cute.arch.thread_idx()</code>/<code>cute.arch.block_idx()</code> (equivalent of <code>threadIdx</code>/<code>blockIdx</code> in CUDA C++), PTX (or its NVVM equivalent) can be used freely in device code. However, Tensor Memory Accelerator (TMA) is a spe…</p>"
+    },
+    {
+      "link": "https://gau-nernst.github.io/tcgen05/",
+      "title": "tcgen05 for dummies",
+      "description": "tcgen05 is the set of PTX instructions to program Tensor Cores on the latest NVIDIA Blackwell GPUs ( sm100 , not to be confused with consumer Blackwell sm120 ). At the time of writing, I couldn’t find a Blackwell tutorial in plain CUDA C++ with PTX, even though such exist for Ampere ( alexarmbr’s and spatters’ ) and Hopper ( Pranjal’s ). So let’s write one, documenting my process of learning tcgen05 and reaching 98% of CuBLAS speed (on M=N=K=4096 problem shape)!",
+      "date": "2025-12-21",
+      "topics": [
+        "cuda"
+      ],
+      "description_html": "<p><a href=\"https://docs.nvidia.com/cuda/parallel-thread-execution/#tensorcore-5th-generation-instructions\">tcgen05</a> is the set of PTX instructions to program Tensor Cores on the latest NVIDIA Blackwell GPUs (<code>sm100</code>, not to be confused with consumer Blackwell <code>sm120</code>). At the time of writing, I couldn’t find a Blackwell tutorial in plain CUDA C++ with PTX, even though such exist for Ampere (<a href=\"https://alexarmbr.github.io/2024/08/10/How-To-Write-A-Fast-Matrix-Multiplication-From-Scratch-With-Tensor-Cores.html\">alexarmbr’s</a> and <a href=\"https://www.spatters.ca/mma-matmul\">spatters’</a>) and Hopper (<a href=\"https://cudaforfun.substack.com/p/outperforming-cublas-on-h100-a-worklog\">Pranjal’s</a>). So let’s write one, documenting my process of learning <code>tcgen05</code> and reaching <strong>98%</strong> of CuBLAS speed (on <code>M=N=K=4096</code> problem shape)!</p>"
+    }
+  ]
+}

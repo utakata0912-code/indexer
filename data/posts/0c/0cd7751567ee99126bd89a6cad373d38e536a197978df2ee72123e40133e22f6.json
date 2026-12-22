@@ -1,0 +1,36 @@
+{
+  "url": "https://bynkiidotcom.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://bynkiidotcom.wordpress.com/2026/06/12/using-xaml-in-powershell-and-net-apps-in-powershell-modules/",
+      "title": "Using XAML in PowerShell and .NET apps in PowerShell Modules",
+      "description": "Recently, in my “real” job, I wanted to improve on the process of adding applications into SCCM/Software Center. While the SCCM wizard’s not bad, it’s kind of tedious, and you can’t save any of the settings for an app easily. That was something I wanted to do, because SCCM has a solid, well-documented (APPLE PAY ATTENTION) PowerShell automation implementation. So I realized that if I could save the specific application settings for an application package in a Json file, then updates/new version",
+      "date": "2026-06-13",
+      "topics": [
+        "powershell",
+        "json"
+      ],
+      "description_html": " <p>Recently, in my “real” job, I wanted to improve on the process of adding applications into SCCM/Software Center. While the SCCM wizard’s not bad, it’s kind of tedious, and you can’t save any of the settings for an app easily. That was something I wanted to do, because SCCM has a solid, well-documented (APPLE PAY ATTENTION) PowerShell automation implementation. So I realized that if I could save the specific application settings for an application package in a Json file, then updates/new version…</p>"
+    },
+    {
+      "link": "https://bynkiidotcom.wordpress.com/2026/01/13/powershell-7-6-0-preview-6-macos-install-bug/",
+      "title": "PowerShell 7.6.0 Preview 6 macOS install bug",
+      "description": "(This may also exist on Linux and Windows, but I can’t verify that) There’s currently (as of the date of this post) a bug with the .pkg installer for PowerShell 7.6.0 Preview 6: it doesn’t update the installed preview version, instead it overwrites the installed non-preview/stable version. Obviously, this is less than desirable, but it’s been reported to the team, so hopefully it will be fixed soon. But if you installed Preview 6, and you’re wondering why your system thinks you’re still on Previ",
+      "date": "2026-01-13",
+      "topics": [
+        "powershell"
+      ],
+      "description_html": " <p>(This may also exist on Linux and Windows, but I can’t verify that)</p> <p>There’s currently (as of the date of this post) a bug with the .pkg installer for PowerShell 7.6.0 Preview 6: it doesn’t update the installed preview version, instead it overwrites the installed non-preview/stable version. </p> <p>Obviously, this is less than desirable, but it’s been reported to the team, so hopefully it will be fixed soon. But if you installed Preview 6, and you’re wondering why your system thinks you’re still on Previ…</p>"
+    },
+    {
+      "link": "https://bynkiidotcom.wordpress.com/2026/01/13/powershell-function-return-foolishness/",
+      "title": "PowerShell function return foolishness",
+      "description": "While working on an update to Set-PowerShellSig, I noticed something weird. Well, not just weird, but bad. Say you explicitly create an arraylist or generic list in a function, we’ll call it myDumbReturn and you add things to it. Now, you want to return this arraylist or generic list so you say: return $myArrayList You’d expect that if you had a statement like $myReturn = myDumbReturn, that $myReturn would in fact be an arraylist or a generic list. You’d expect that, but you’d be wrong. What you",
+      "date": "2026-01-13",
+      "topics": [
+        "powershell"
+      ],
+      "description_html": " <p>While working on an update to Set-PowerShellSig, I noticed something weird. Well, not just weird, but bad. Say you explicitly create an arraylist or generic list in a function, we’ll call it myDumbReturn and you add things to it. Now, you want to return this arraylist or generic list so you say:</p> <pre><code>return $myArrayList</code></pre> <p>You’d expect that if you had a statement like $myReturn = myDumbReturn, that $myReturn would in fact be an arraylist or a generic list.</p> <p>You’d expect that, but you’d be wrong. What you…</p>"
+    }
+  ]
+}

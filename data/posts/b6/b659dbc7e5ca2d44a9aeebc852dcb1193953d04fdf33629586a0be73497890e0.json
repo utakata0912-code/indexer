@@ -1,0 +1,37 @@
+{
+  "url": "https://serverless.industries/feed/frontpage.xml",
+  "posts": [
+    {
+      "link": "https://serverless.industries/2026/10/26/gitlab-pages-behind-traefik.en.html",
+      "title": "GitLab Pages behind Traefik",
+      "description": "My GitLab server is running on a virtual machine behind a Traefik reverse proxy. This saves me money, since I don’t have to rent additional IP addresses, but it also means that GitLab pages does not work properly. It requires it’s own dedicated IP for custom domain hosting. To make the handling of the routes a little bit more git-like, I created a repo, placed a YAML file containing the Traefik routes for GitLab pages into it and used Traefiks HTTP Provider to poll the YAML through a very simple",
+      "date": "2026-10-25",
+      "topics": [
+        "gitlab"
+      ],
+      "description_html": "<p>My GitLab server is running on a virtual machine behind a Traefik reverse proxy. This saves me money, since I don’t have to rent additional IP addresses, but it also means that GitLab pages does not work properly. It requires it’s own dedicated IP for custom domain hosting.</p> <p>To make the handling of the routes a little bit more git-like, I created a repo, placed a YAML file containing the Traefik routes for GitLab pages into it and used Traefiks <a href=\"https://doc.traefik.io/traefik/reference/install-configuration/providers/others/http/\">HTTP Provider</a> to poll the YAML through a very simple…</p>"
+    },
+    {
+      "link": "https://serverless.industries/2026/06/01/new-gnupg-keys.en.html",
+      "title": "New GnuPG Keys",
+      "description": "After thirteen years it was time for a new GnuPG key. Personal: -----BEGIN PGP SIGNED MESSAGE----- Hash: SHA512 Mein neuer GnuPG Key hat die Signatur: 138871232303BDC2B30EE0C26821845ADD5188D4 -----BEGIN PGP SIGNATURE----- iQEzBAEBCgAdFiEE/Dxjb0jjCiIdmGGbhxjiY1AI+XUFAmod4esACgkQhxjiY1AI +XXYwQf+PjQoV66NxzAtnBt/8NPGD+9/UxE2BllnTqD/prDmV6ZlQnEfNfFj+YgA jGWRzsV1i67GiEO8Se3p0g0UJWE6CyioWFfCbu3uKFZ1Wz2lJjXosP1yde8ZrOZ7 Iq135kAdcO0uEkRt/Ic+FW2EpkuCK/YjrD4C1zID5U8L/iEgMylphIkZslPwKU3c HeBaY3SpMG593IEeAg",
+      "date": "2026-05-31",
+      "topics": [
+        "pgp"
+      ],
+      "description_html": "<p>After thirteen years it was time for a new GnuPG key.</p> <p>Personal:</p> <pre><code>-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nMein neuer GnuPG Key hat die Signatur:\n138871232303BDC2B30EE0C26821845ADD5188D4\n-----BEGIN PGP SIGNATURE-----\n\niQEzBAEBCgAdFiEE/Dxjb0jjCiIdmGGbhxjiY1AI+XUFAmod4esACgkQhxjiY1AI\n+XXYwQf+PjQoV66NxzAtnBt/8NPGD+9/UxE2BllnTqD/prDmV6ZlQnEfNfFj+YgA\njGWRzsV1i67GiEO8Se3p0g0UJWE6CyioWFfCbu3uKFZ1Wz2lJjXosP1yde8ZrOZ7\nIq135kAdcO0uEkRt/Ic+FW2EpkuCK/YjrD4C1zID5U8L/iEgMylphIkZslPwKU3c\nHeBaY3SpMG593IEeAg…</code></pre>"
+    },
+    {
+      "link": "https://serverless.industries/2026/02/11/yotld-build-makemkv.en.html",
+      "title": "YotLD: MakeMKV on Linux",
+      "description": "MakeMKV is a great tool to bring BluRay movies you own into JellyFin . For some reason, it is required to build the Linux version of MakeMKV. There is no prebuild package available from the original developers. I try to not mess up my Linux filesystem if possible, so I created a Dockerfile to build MakeMKV with podman. tl;dr: The code can be found on my codeberg . MakeMKV comes with two packages: Closed source makemkv-bin package Open source makemkv-oss package Of course there are more dependenc",
+      "date": "2026-02-10",
+      "topics": [
+        "build-systems",
+        "docker",
+        "software-libraries"
+      ],
+      "description_html": "<p><a href=\"https://www.makemkv.com/\">MakeMKV</a> is a great tool to bring BluRay movies you own into <a href=\"https://jellyfin.org/\">JellyFin</a>. For some reason, it is required <a href=\"https://forum.makemkv.com/forum/viewtopic.php?f=3&amp;t=224&amp;sid=03206c5b0b00457a75567ead92a1c98e\">to build the Linux version</a> of MakeMKV. There is no prebuild package available from the original developers.</p> <p>I try to not mess up my Linux filesystem if possible, so I created a Dockerfile to build MakeMKV with podman.</p> <p><strong>tl;dr:</strong> The code can be found <a href=\"https://codeberg.org/pery/laptop\">on my codeberg</a>.</p> <p>MakeMKV comes with two packages:</p> <ul> <li>Closed source <code>makemkv-bin</code> package</li> <li>Open source <code>makemkv-oss</code> package</li> </ul> <p>Of course there are more dependencie…</p>"
+    }
+  ]
+}

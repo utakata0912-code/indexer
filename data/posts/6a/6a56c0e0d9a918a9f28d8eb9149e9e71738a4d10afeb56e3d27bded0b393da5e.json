@@ -1,0 +1,38 @@
+{
+  "url": "https://rtfm.co.ua/en/feed/",
+  "posts": [
+    {
+      "link": "https://rtfm.co.ua/en/aws-bedrock-overview-caveats-and-hermes-agent/",
+      "title": "AWS: Bedrock – overview, caveats, and Hermes Agent",
+      "description": "I wrote about AWS Bedrock a while ago – see AWS: Amazon Q – an introduction, features and first impressions , but that was back in 2023, after the first re:Invent where it was showcased. Bedrock has changed a lot over these three years (for the better, although there are still some “caveats”) and has grown into a big service of its own – so it’s about time I wrote a separate post about it. On top of that, at the latest re:Invent they introduced some more changes which, although temporary, have m",
+      "date": "2026-12-11",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<p><img src=\"https://rtfm.co.ua/wp-content/uploads/2023/12/aws-logo-square-1.png\" alt=\"\">I wrote about AWS Bedrock a while ago – see <a href=\"https://rtfm.co.ua/en/aws-amazon-q-an-overview-features-and-first-impressions/\">AWS: Amazon Q – an introduction, features and first impressions</a>, but that was back in 2023, after the first re:Invent where it was showcased.</p> <p>Bedrock has changed a lot over these three years (for the better, although there are still some “caveats”) and has grown into a big service of its own – so it’s about time I wrote a separate post about it.</p> <p>On top of that, at the latest re:Invent they introduced some more changes which, although temporary, have ma…</p>"
+    },
+    {
+      "link": "https://rtfm.co.ua/en/ai-opencode-and-shadow-access-to-my-work-aws-account/",
+      "title": "AI: OpenCode and “shadow access” to my work AWS account",
+      "description": "I’m currently using Kimi Code together with Orca to orchestrate AI Coding Agents. I’ll write about this kind of orchestration separately sometime, but today – a “wonderful” example of why you shouldn’t give agents autonomy (the setup is exactly that – Kimi Code with Kimi 3.1 acts as my orchestrator, because “that’s just how things evolved” for the current task). In a nutshell, here’s what happened: OpenCode connected to my work AWS account on its own and started using AWS Bedrock from that accou",
+      "date": "2026-12-10",
+      "topics": [
+        "aws",
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p><img src=\"https://rtfm.co.ua/wp-content/uploads/2024/03/ai_logo_small-1.png\" alt=\"\">I’m currently using Kimi Code together with Orca to orchestrate AI Coding Agents. I’ll write about this kind of orchestration separately sometime, but today – a “wonderful” example of why you shouldn’t give agents autonomy (the setup is exactly that – Kimi Code with Kimi 3.1 acts as my orchestrator, because “that’s just how things evolved” for the current task).</p> <p>In a nutshell, here’s what happened: OpenCode connected to my work AWS account on its own and started using AWS Bedrock from that accou…</p>"
+    },
+    {
+      "link": "https://rtfm.co.ua/en/hermes-agent-running-with-docker-compose-on-ubuntu/",
+      "title": "Hermes Agent: Running with Docker Compose on Ubuntu",
+      "description": "In the previous post, FreeBSD: virtualization with bhyve – creating an Ubuntu VM , I wrote about creating an Ubuntu VM on FreeBSD – now it’s time to actually run the agents on this machine. The general idea is to have several separate Hermes Agent instances, each with its own containers and data. Let’s run them with Docker Compose. Preface: general setup Here I’ll write down a few details about how I set things up on my end – both as documentation, since the RTFM blog is also my own documentatio",
+      "date": "2026-12-05",
+      "topics": [
+        "docker",
+        "ai-agents"
+      ],
+      "description_html": "<p><img src=\"https://rtfm.co.ua/wp-content/uploads/2026/05/hermes-agent-130.png\" alt=\"\">In the previous post, <a href=\"https://rtfm.co.ua/en/freebsd-virtualization-with-bhyve-creating-an-ubuntu-vm/\">FreeBSD: virtualization with bhyve – creating an Ubuntu VM</a>, I wrote about creating an Ubuntu VM on FreeBSD – now it’s time to actually run the agents on this machine.</p> <p>The general idea is to have several separate Hermes Agent instances, each with its own containers and data.</p> <p>Let’s run them with Docker Compose.</p> <h1>Preface: general setup</h1> <p>Here I’ll write down a few details about how I set things up on my end – both as documentation, since the RTFM blog is also my own documentation…</p>"
+    }
+  ]
+}

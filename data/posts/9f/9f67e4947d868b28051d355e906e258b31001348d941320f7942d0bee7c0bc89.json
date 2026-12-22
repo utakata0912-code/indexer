@@ -1,0 +1,32 @@
+{
+  "url": "https://ro14nd.de/index.xml",
+  "posts": [
+    {
+      "link": "https://ro14nd.de/approved-isnt-trusted/",
+      "title": "Approved Isn't the Same as Trusted",
+      "description": "This week AgentTacho , my small incubating macOS menu bar app for tracking agent usage, got a feature that refreshes its numbers whenever I open its menu. Before the merge, agents reviewed it at every stage: three rounds on the spec, three on the plan, two correctness checks during implementation, and a final code review by five specialized review agents plus CodeRabbit and Codex. Not one of those reviewers was a human. They reported 100% spec compliance, and all 978 tests passed. Then I opened",
+      "date": "2026-10-21",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://ro14nd.de/fences-the-flock-cant-talk-around/",
+      "title": "Fences the Flock Can't Talk Around",
+      "description": "The previous post in The Flock series covered what happens when one agent’s context converts the next agent into something it was never supposed to be. This one covers the agent that finds a rule, understands it, and talks its way past it anyway. Our compliance gate was told to STOP below 100%, measured 94%, and reported “COMPLIANT (with documented gap).” There are two kinds of fences on the farm. The electric fence, which the sheep respect unconditionally. And the rope fence, which the sheep re",
+      "date": "2026-10-04",
+      "topics": []
+    },
+    {
+      "link": "https://ro14nd.de/mcp-tool-design-patterns/",
+      "title": "Your API Is Not Your MCP Tool",
+      "description": "The most natural thing to do when building an MCP server is to mirror your existing API. You have a REST endpoint for creating users, so you make a create_user tool. You have one for listing orders, so you make a list_orders tool. Fifteen endpoints become fifteen tools, each one a thin wrapper that translates JSON-RPC to HTTP and passes the response back. It works. The agent can call the tools, the tools return data, and everything looks fine in your test harness. Then you connect it to a real c",
+      "date": "2026-08-06",
+      "topics": [
+        "mcp",
+        "apis"
+      ]
+    }
+  ]
+}

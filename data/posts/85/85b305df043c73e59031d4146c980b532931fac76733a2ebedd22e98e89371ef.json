@@ -1,0 +1,39 @@
+{
+  "url": "https://nand2mario.github.io/feed",
+  "posts": [
+    {
+      "link": "https://nand2mario.github.io/posts/2026/z86/",
+      "title": "Building z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "description": "My previous x86 cores, z386 and z486 , were built primarily for retro gaming on FPGA. z86 and its companion PC platform z86_pc are a bit different. They certainly serve 1990s PC preservation (running DOOM at 85 FPS , Quake at 35 FPS , and booting Windows 95, 98 SE, and NT 4.0 on live hardware), but they also aim to fill a gap: there has never been an open-source superscalar out-of-order x86 CPU core , even though out-of-order x86 processors became mainstream more than 30 years ago and still domi",
+      "date": "2026-12-02",
+      "topics": [
+        "cpus",
+        "fpgas"
+      ],
+      "description_html": "<p>My previous x86 cores, <code>z386</code> and <code>z486</code>, were built primarily for retro gaming on FPGA. <a href=\"https://github.com/nand2mario/z86\"><code>z86</code></a> and its companion PC platform <a href=\"https://github.com/nand2mario/z86_pc\"><code>z86_pc</code></a> are a bit different. They certainly serve 1990s PC preservation (running DOOM at <code>85 FPS</code>, Quake at <code>35 FPS</code>, and booting Windows 95, 98 SE, and NT 4.0 on live hardware), but they also aim to fill a gap: <strong>there has never been an open-source superscalar out-of-order x86 CPU core</strong>, even though out-of-order x86 processors became mainstream more than 30 years ago and still dominate…</p>"
+    },
+    {
+      "link": "https://nand2mario.github.io/posts/2026/p6_basics/",
+      "title": "P6 Micro-Ops: Decode, Flags, Control Flow, and Macro Aliasing",
+      "description": "In the earlier z386 and z486 posts, we watched Intel's 32-bit x86 designs evolve from a microcoded state machine with early-start overlap (386) into a tightly coupled 5-stage pipeline (486). Even on the dual-pipe Pentium (1993), what flowed down the pipeline was still recognizably an x86 instruction : decode logic resolved prefixes and addressing modes, walked the instruction through an in-order datapath, and retired results in lockstep. With the P6 microarchitecture , introduced in the Pentium",
+      "date": "2026-11-22",
+      "topics": [
+        "cpus",
+        "cpu-architectures"
+      ],
+      "description_html": "<p>In the earlier <a href=\"https://nand2mario.github.io/posts/2026/z386/\">z386</a> and <a href=\"https://nand2mario.github.io/posts/2026/z486/\">z486</a> posts, we watched Intel's 32-bit x86 designs evolve from a microcoded state machine with <a href=\"https://nand2mario.github.io/posts/2026/80386_early_start/\">early-start</a> overlap (386) into a tightly coupled 5-stage pipeline (486). Even on the dual-pipe Pentium (1993), what flowed down the pipeline was still recognizably an <strong>x86 instruction</strong>: decode logic resolved prefixes and addressing modes, walked the instruction through an in-order datapath, and retired results in lockstep.</p> <p>With the <strong>P6 microarchitecture</strong>, introduced in the <strong>Pentium Pr…</strong></p>"
+    },
+    {
+      "link": "https://nand2mario.github.io/posts/2026/zsst-voodoo/",
+      "title": "Recreating Voodoo Graphics and a Late-1990s Gaming PC on an FPGA",
+      "description": "I've spent the last month adding features and improving performance in z486_MiSTer , mostly working through games from the first half of the 1990s. Looking a few years ahead brought me to another change I wanted to explore: the arrival of 3D graphics cards. The first one that left a strong impression on me was the Voodoo. The game was Need for Speed II SE . Smooth textures, fog, and the speed of the whole thing made it feel like a new generation of PC gaming. Could I recreate that on an FPGA now",
+      "date": "2026-09-07",
+      "topics": [
+        "game-graphics",
+        "retro-gaming",
+        "fpgas"
+      ],
+      "description_html": "<p>I've spent the last month adding features and improving performance in <a href=\"https://github.com/nand2mario/z486_MiSTer\">z486_MiSTer</a>, mostly working through games from the first half of the 1990s. Looking a few years ahead brought me to another change I wanted to explore: the arrival of 3D graphics cards.</p> <p>The first one that left a strong impression on me was the Voodoo. The game was <em>Need for Speed II SE</em>. Smooth textures, fog, and the speed of the whole thing made it feel like a new generation of PC gaming. Could I recreate that on an FPGA now t…</p>"
+    }
+  ]
+}

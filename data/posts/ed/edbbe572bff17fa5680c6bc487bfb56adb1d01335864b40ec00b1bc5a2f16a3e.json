@@ -1,0 +1,35 @@
+{
+  "url": "https://mreduar.dev/blog/feed.atom",
+  "posts": [
+    {
+      "link": "https://mreduar.dev/blog/screening-outgoing-email-for-phishing-with-jev",
+      "title": "Screening Every Outgoing Email for Phishing With Jev",
+      "description": "Someone used ManyRequests to send phishing emails. They did not break anything. They signed up, paid for the Pro plan, opened the client invitation template, and rewrote it into a phishing email. Then they started inviting people as clients. Those invitations went out from our infrastructure, with our authenticated domain, through a perfectly healthy email provider. SPF passed. DKIM passed. DMARC passed. The email was, technically, flawless. That is the problem. Everything we had was built to ma",
+      "date": "2026-09-23",
+      "topics": [
+        "phishing",
+        "email"
+      ]
+    },
+    {
+      "link": "https://mreduar.dev/blog/you-dont-need-a-software-engineer",
+      "title": "You Don't Need a Software Engineer",
+      "description": "Someone asked me the other day whether you can build an app without hiring a software engineer. Yes. Absolutely. AI can do it. You can do it yourself this weekend. You just have to handle a few small things first. Start With the Easy Part You simply define the functional requirements. Then the non functional ones, which is where you decide how fast is fast enough and how broken is too broken. Then you pick a language. Then a framework. Then you design the system architecture, because the framewo",
+      "date": "2026-08-04",
+      "topics": [
+        "software-engineering",
+        "using-ai"
+      ]
+    },
+    {
+      "link": "https://mreduar.dev/blog/the-bottleneck-moved",
+      "title": "The Bottleneck Moved",
+      "description": "For years, the hardest part of being a developer was typing. You'd stare at a blank file, load the problem into your head, and grind out a solution one line at a time. That labor was the product. It was also the constraint. How much you shipped came down to how fast you could think in syntax. That constraint is gone. Generating code is now the easy half of the job. Models produce it in seconds, at a volume no team could match. Five years ago I would have killed for a tool that turns a paragraph",
+      "date": "2026-04-19",
+      "topics": [
+        "programming",
+        "bottlenecks"
+      ]
+    }
+  ]
+}

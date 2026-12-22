@@ -1,0 +1,40 @@
+{
+  "url": "https://javaagile.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://javaagile.blogspot.com/2026/12/whats-in-oidc-token.html",
+      "title": "What's in a OIDC token?",
+      "description": "There are three parts to an OIDC token. The first is the header: $ echo $OIDC_TOKEN | cut -d. -f1 | tr '_-' '/+' | base64 -d | jq { \"alg\": \"RS256\", \"typ\": \"JWT\", \"kid\": \"Mc-k19vG2y3QOpmLNahUq_wMqtDeHWIIwLJF12rervE\" } alg - identifies which algorithm is used to calculate the signature for the header and payload so it can be compared with the JWT's own signature. kid - the Key ID. It can allow clients to cache and the server to rotate keys. The second, the payload: $ echo $OIDC_TOKEN | cut -d. -f2",
+      "date": "2026-12-16",
+      "topics": [
+        "llm-tokens",
+        "jwt"
+      ],
+      "description_html": "There are three parts to an OIDC token. The first is the header:<br>$ echo $OIDC_TOKEN | cut -d. <b>-f1</b> | tr '_-' '/+' | base64 -d | jq{ \"alg\": \"RS256\", \"typ\": \"JWT\", \"kid\": \"Mc-k19vG2y3QOpmLNahUq_wMqtDeHWIIwLJF12rervE\"}<br><b>alg</b> - identifies which algorithm is used to calculate the signature for the header and payload so it can be compared with the JWT's own signature.<b>kid</b> - the Key ID. It can allow clients to cache and the server to rotate keys.<br>The second, the payload:<br>$ echo $OIDC_TOKEN | cut -d. -f2 | tr '…"
+    },
+    {
+      "link": "https://javaagile.blogspot.com/2026/12/blazing-pixels.html",
+      "title": "Blazing Pixels",
+      "description": "In our K8s architecture, oauth2-proxy fronts all traffic to Apache Guacamole which streams pixels of a Jupyter notebook to a user's browser. These are some notes I made to grok what's going on: oauth2-proxy Note that it is oauth2-proxy that is the gateway to the outside world. $ kubectl get ingress NAME CLASS HOSTS ADDRESS PORTS AGE jupyter-ingress alb OUR_WEBSITE .click k8s-default-jupyteri-... ... $ kubectl describe ingress jupyter-ingress ... Rules: Host Path Backends ---- ---- -------- OUR_W",
+      "date": "2026-12-02",
+      "topics": [
+        "kubernetes",
+        "oauth",
+        "proxies"
+      ],
+      "description_html": "In our K8s architecture, oauth2-proxy fronts all traffic to Apache Guacamole which streams pixels of a Jupyter notebook to a user's browser. <br>These are some notes I made to grok what's going on:<br><u>oauth2-proxy</u><br>Note that it is oauth2-proxy that is the gateway to the outside world.<br><i>$ kubectl get ingress</i>NAME CLASS HOSTS ADDRESS PORTS AGE<b>jupyter-ingress</b> alb OUR_WEBSITE.click k8s-default-jupyteri-......<i><br></i><i>$ kubectl describe ingress jupyter-ingress</i>...Rules: Host Path Backends ---- ---- -------- OUR_WEBSITE.cli…"
+    },
+    {
+      "link": "https://javaagile.blogspot.com/2026/11/small-agentic-glossary.html",
+      "title": "Small Agentic Glossary",
+      "description": "Techniques RAGAS RAG Assessment where RAG is Retrieval-Augmented Generation Chunking Breaking down documents into lexical or semantically coherent sections so we don't waste the context window. Bad chunking strategies can seriously degrade RAG performance. Distilled models Where a large model 'teaches' a much smaller one so it can learn as much of its teachers weight distribution as it can. The smaller model may start with random weights or a large model with (say) half its layers removed. Ablit",
+      "date": "2026-11-29",
+      "topics": [
+        "natural-language-processing",
+        "dictionaries",
+        "llms"
+      ],
+      "description_html": "<br><b><u>Techniques</u></b><br><u>RAGAS</u>RAG Assessment where <b>RAG</b> is Retrieval-Augmented Generation<br><u>Chunking</u>Breaking down documents into lexical or semantically coherent sections so we don't waste the context window. Bad chunking strategies can seriously degrade RAG performance.<br><u>Distilled models</u>Where a large model 'teaches' a much smaller one so it can learn as much of its teachers weight distribution as it can. The smaller model may start with random weights or a large model with (say) half its layers removed.<br><u>Abliteration</u>…"
+    }
+  ]
+}

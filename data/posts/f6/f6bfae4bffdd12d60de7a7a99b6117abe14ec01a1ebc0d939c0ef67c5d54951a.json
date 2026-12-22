@@ -1,0 +1,38 @@
+{
+  "url": "https://nukethebees.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://nukethebees.com/heterogeneous-collections-using-compact-handles/",
+      "title": "Heterogeneous collections using compact handles",
+      "description": "With this enum, and this index, I’ll organise your data, and I’ll optimise it for free! — Q<uint> You’ve got a closed set of heterogeneous types that operate in the same context. What do you use? Polymorphic inheritance or sum types , right? Shared contexts don’t require shared memory layouts. Separate arrays and handles are often a better choice. In pseudocode: struct Entities { cats: Cat[]; dogs: Dog[]; bees: Bee[]; } enum Kind : u8 { Cat, Dog, Bee, } bitfield Handle { kind: Kind, 8; // High b",
+      "date": "2026-12-03",
+      "topics": [
+        "type-systems",
+        "collecting",
+        "structs"
+      ],
+      "description_html": "<blockquote> <p>With this enum, and this index, I’ll organise your data, and I’ll optimise it for free!</p> <p>— <code>Q&lt;uint&gt;</code></p> </blockquote> <p>You’ve got a closed set of heterogeneous types that operate in the same context. What do you use? <a href=\"https://en.wikipedia.org/wiki/Subtyping\">Polymorphic inheritance</a> or <a href=\"https://en.wikipedia.org/wiki/Algebraic_data_type\">sum types</a>, right?</p> <p>Shared contexts don’t require shared memory layouts. Separate arrays and <a href=\"https://floooh.github.io/2018/06/17/handles-vs-pointers.html\">handles</a> are often a better choice.</p> <p>In pseudocode:</p> <pre><code>struct Entities {\n    cats: Cat[];\n    dogs: Dog[];\n    bees: Bee[];\n}\n\nenum Kind : u8 {\n    Cat,\n    Dog,\n    Bee,\n}\n\nbitfield Handle {\n    kind:  Kind, 8;  // High bi…</code></pre>"
+    },
+    {
+      "link": "https://nukethebees.com/clang-miss-scalar-mul-opt/",
+      "title": "Clang 23 misses a simple loop optimisation",
+      "description": "Clang 23 misses a seemingly simple optimisation opportunity 1 . This is a reminder not to rely on the Sufficiently Smart Compiler . For performance-critical code, check your assembly. Compiler Explorer In the code below, scale_sum implements ∑ i = 0 n − 1 b a i and scale_sum_2 implements b ( ∑ i = 0 n − 1 a i ) where b = scale and a[i] = foos[i] . auto scale_sum ( unsigned const scale , unsigned const * const foos , unsigned const n ) noexcept -> unsigned { unsigned sum { 0 }; for ( unsigned i {",
+      "date": "2026-12-03",
+      "topics": [
+        "clang-llvm",
+        "compilers"
+      ],
+      "description_html": "<p>Clang 23 misses a seemingly simple optimisation opportunity<a href=\"https://nukethebees.com/clang-miss-scalar-mul-opt/#fn:1\">1</a>. This is a reminder not to rely on the <a href=\"https://wiki.c2.com/?SufficientlySmartCompiler\">Sufficiently Smart Compiler</a>. For performance-critical code, check your assembly.</p> <p><a href=\"https://godbolt.org/z/9EP1zoWdG\">Compiler Explorer</a></p> <p>In the code below, <code>scale_sum</code> implements</p> <p>and <code>scale_sum_2</code> implements</p> <p>where <code>b = scale</code> and <code>a[i] = foos[i]</code>.</p> <pre><code>auto scale_sum(unsigned const scale,\n               unsigned const * const foos,\n               unsigned const n) noexcept -&gt; unsigned {\n    unsigned sum{0};\n    for (unsigned i{0}; i &lt; n; ++i) {\n        sum += scale * foos[i];\n    }\n    return sum;\n}…</code></pre>"
+    },
+    {
+      "link": "https://nukethebees.com/driving-unreal-with-cmake/",
+      "title": "Driving Unreal with CMake",
+      "description": "The Unreal Build Tool (UBT) can be driven from the command line, but once you start scripting your builds, tests, and other tools, you’ll rapidly be building an ad-hoc build system. I already have a build system. Unfortunately, it’s CMake . “I love cmake. It’s a brilliant tool… The whole process was a joy.” — mrlonglong , Hacker News “CMake’s only good quality is that it’s better than the alternatives.” — wrosecrans, /r/cpp “I’d rather get shot than go back to cmake or Auto tools.” — volta83 , H",
+      "date": "2026-09-16",
+      "topics": [
+        "build-systems"
+      ],
+      "description_html": "<p>The <a href=\"https://dev.epicgames.com/documentation/unreal-engine/unreal-build-tool-in-unreal-engine\">Unreal Build Tool (UBT)</a> can be driven from the command line, but once you start scripting your builds, tests, and other tools, you’ll rapidly be building an ad-hoc build system.</p> <p>I already have a build system.</p> <p>Unfortunately, it’s <a href=\"https://cmake.org/\">CMake</a>.</p> <blockquote> <p>“I love cmake. It’s a brilliant tool… The whole process was a joy.”</p> <p>— <a href=\"https://news.ycombinator.com/item?id=43694549\"><strong>mrlonglong</strong>, Hacker News</a></p> </blockquote> <blockquote> <p>“CMake’s only good quality is that it’s better than the alternatives.”</p> <p>— <a href=\"https://www.reddit.com/r/cpp/comments/qum4sq/whats_the_hate_for_cmake_all_about_is_cmake/\">wrosecrans, /r/cpp</a></p> </blockquote> <blockquote> <p>“I’d rather get shot than go back to cmake or Auto tools.”</p> <p>— <a href=\"https://news.ycombinator.com/item?id=27790912\"><strong>volta83</strong>, Hack…</a></p></blockquote>"
+    }
+  ]
+}

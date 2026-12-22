@@ -1,0 +1,37 @@
+{
+  "url": "https://nickchandler.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://nickchandler.dev/articles/2026/08/25/can-a-version-control-system-help-in-project-planning/",
+      "title": "Can a Version Control System Help in Project Planning?",
+      "description": "I’ve written before about how my team at work has adopted a variant of the Mikado Method for software project planning. We started this in 2023 and have evolved the process a bit since then. Most notably, we’ve adopted a more strict process of prototyping during the planning phase. Where we originally only did a bit of spiking up front, we learned that our designs were better if the lead engineer actually built a “walking skeleton.” This code doesn’t have much error checking, there are no tests,",
+      "date": "2026-08-25",
+      "topics": [
+        "version-control",
+        "planning"
+      ],
+      "description_html": "<p>I’ve <a href=\"https://nickchandler.dev/articles/2024/09/21/faster-software-development-with-the-mikado-method/\">written before</a> about how my team at work has adopted a variant of the <a href=\"https://www.manning.com/books/the-mikado-method\">Mikado Method</a> for software project planning. We started this in 2023 and have evolved the process a bit since then. Most notably, we’ve adopted a more strict process of prototyping during the planning phase. Where we originally only did a bit of spiking up front, we learned that our designs were better if the lead engineer actually built a “walking skeleton.” This code doesn’t have much error checking, there are no tests,…</p>"
+    },
+    {
+      "link": "https://nickchandler.dev/articles/2026/04/03/taking-interruptions-in-stride-debugging-an-xv6-lost-wakeup/",
+      "title": "Taking Interruptions in Stride: Debugging an xv6 Lost Wakeup",
+      "description": "A few months ago, I decided to add a stride scheduler to the xv6 operating system, to get a better understanding of OS schedulers. I wrote a blog post about the experience, including my code and how it performed. Toward the end of the post, I mentioned some odd behavior when running my scheduler on a single-core VM. In particular, at bootup the OS would hang when starting the initial process. I was able to determine that the process had gone to sleep, but wakeups were failing because when they f",
+      "date": "2026-04-03",
+      "topics": [
+        "suspend-and-wake"
+      ],
+      "description_html": "<p>A few months ago, I decided to add a stride scheduler to the <a href=\"https://www.github.com/mit-pdos/xv6-riscv\">xv6</a> operating system, to get a better understanding of OS schedulers. I wrote a <a href=\"https://nickchandler.dev/articles/2025/10/03/lab-report-adding-stride-scheduling-to-xv6/\">blog post</a> about the experience, including my code and how it performed. Toward the end of the post, I mentioned some <a href=\"https://nickchandler.dev/articles/2025/10/03/lab-report-adding-stride-scheduling-to-xv6/#unexplained-init-process-lockup\">odd behavior</a> when running my scheduler on a single-core VM. In particular, at bootup the OS would hang when starting the initial process. I was able to determine that the process had gone to sleep, but wakeups were failing because when they f…</p>"
+    },
+    {
+      "link": "https://nickchandler.dev/articles/2026/02/20/anatomy-of-a-filesystem-xv6/",
+      "title": "Anatomy of a Filesystem: xv6",
+      "description": "A long time ago (in IT years), I started my professional career as a network engineer. I spent the next ~10 years troubleshooting, designing, and implementing networks for lots and lots of companies before I began to transition into DevOps and then software engineering. I was really drawn to networking early on because it just “clicked” with me, for one reason or another. One of the things that helped me early on is that network protocol definitions (RFCs, usually) have a long history of includi",
+      "date": "2026-02-21",
+      "topics": [
+        "filesystems",
+        "protocols"
+      ],
+      "description_html": "<p>A long time ago (in IT years), I started my professional career as a network engineer. I spent the next ~10 years troubleshooting, designing, and implementing networks for lots and lots of companies before I began to transition into DevOps and then software engineering.</p> <p>I was really drawn to networking early on because it just “clicked” with me, for one reason or another. One of the things that helped me early on is that network protocol definitions (RFCs, usually) have a long history of includi…</p>"
+    }
+  ]
+}

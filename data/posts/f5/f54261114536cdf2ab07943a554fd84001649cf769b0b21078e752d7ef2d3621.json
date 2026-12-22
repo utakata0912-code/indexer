@@ -1,0 +1,39 @@
+{
+  "url": "https://quanttype.net/index.xml",
+  "posts": [
+    {
+      "link": "https://quanttype.net/p/what-is-a-data-lake/",
+      "title": "What is a data lake?",
+      "description": "A while ago I built a data lake at work and I’ve been excitedly telling all my friends about it. Most of them have been too polite to ask what it means. Here’s my take. What and why? A data lake is a modern take on the data warehouse . The purpose is data analysis or business intelligence. It is there for the analytics queries and for gaining business insights, not to act as the backend for your web application. It’s where you collect data for all your organizations’s data sources so that you ca",
+      "date": "2026-12-18",
+      "topics": [
+        "data-platforms",
+        "data-science",
+        "data"
+      ],
+      "description_html": " <img src=\"https://quanttype.net/images/satama.jpg\"> <p>A while ago I built a data lake at work and I’ve been excitedly telling all my friends about it. Most of them have been too polite to ask what it means. Here’s my take.</p> <p><strong>What and why?</strong> <em>A data lake is a modern take on the <a href=\"https://en.wikipedia.org/wiki/Data_warehouse\">data warehouse</a>.</em></p> <ul> <li>The purpose is data analysis or business intelligence. It is there for the analytics queries and for gaining business insights, not to act as the backend for your web application.</li> <li>It’s where you collect data for all your organizations’s data sources so that you can…</li></ul>"
+    },
+    {
+      "link": "https://quanttype.net/p/code-review-autumn-2026/",
+      "title": "Code review, autumn 2026",
+      "description": "By autumn, I mean northern-hemisphere autumn, when this was written. At work, we’re talking about code review. Coding agents make it easy to produce so much code 1 that it’s difficult for the reviewers to keep up. Review agents 2 are now starting to produce reviews that are at least half-decent. This leads to questions: what are we trying to achieve with code review? It’s a great question but it leads to you to top-down approach to designing your software development process. In this post, I’m g",
+      "date": "2026-10-08",
+      "topics": [
+        "code-review",
+        "ai-coding",
+        "programming"
+      ],
+      "description_html": " <img src=\"https://quanttype.net/images/lokki.jpg\"> <p><em>By autumn, I mean northern-hemisphere autumn, when this was written.</em></p> <p>At work, we’re talking about code review. Coding agents make it easy to produce so much code<a href=\"https://quanttype.net/p/code-review-autumn-2026/#fn:1\">1</a> that it’s difficult for the reviewers to keep up. Review agents<a href=\"https://quanttype.net/p/code-review-autumn-2026/#fn:2\">2</a> are now starting to produce reviews that are at least half-decent. This leads to questions: what are we trying to achieve with code review?</p> <p>It’s a great question but it leads to you to top-down approach to designing your software development process. In this post, I’m goi…</p>"
+    },
+    {
+      "link": "https://quanttype.net/p/perfect-dockerfile-for-rust-backends/",
+      "title": "Perfect Dockerfile for Rust backends",
+      "description": "Do you have a backend service implemented in Rust that you’re going to deploy in a Docker container? Not sure how to write the Dockerfile? Start by copy-pasting the one below. # Customization point: set the name of the binary built by Cargo. ARG BINARY_NAME = app FROM rust:1-trixie AS chef RUN --mount = type = cache,target = /usr/local/cargo/registry \\ --mount = type = cache,target = /usr/local/cargo/git/db \\ cargo install --locked cargo-chef WORKDIR /build FROM chef AS planner COPY . . RUN carg",
+      "date": "2026-04-24",
+      "topics": [
+        "docker"
+      ],
+      "description_html": " <img src=\"https://quanttype.net/images/kallio5.jpg\"> <p>Do you have a backend service implemented in Rust that you’re going to deploy in a Docker container? Not sure how to write the Dockerfile? Start by copy-pasting the one below.</p> <pre><code># Customization point: set the name of the binary built by Cargo.\nARG BINARY_NAME=app\n\nFROM rust:1-trixie AS chef\nRUN --mount=type=cache,target=/usr/local/cargo/registry \\\n    --mount=type=cache,target=/usr/local/cargo/git/db \\\n    cargo install --locked cargo-chef\nWORKDIR /build\n\nFROM chef AS planner\nCOPY . .\nRUN cargo chef prepare…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://marc-abramowitz.com/feed/",
+  "posts": [
+    {
+      "link": "https://marc-abramowitz.com/archives/2026/08/08/a-one-liner-to-install-my-ios-app-on-my-iphone-no-xcode-gui/",
+      "title": "A one-liner to install my iOS app on my iPhone, no Xcode GUI",
+      "description": "I’ve been building Lexitaire mostly from the command line these days — Xcode stays open for breakpoints and previews, but building, running, and installing don’t need it. The one piece I hadn’t automated yet was getting a build onto my actual phone, so I wrote tools/install-to-iphone.sh : #!/usr/bin/env bash set -euo pipefail cd \"$(dirname \"$0\")/..\" device_id=\"<your-device-id>\" # find with: xcodebuild -showdestinations ... bundle_id=\"<your-bundle-id>\" derived_data=\"/tmp/lexitaire-device-build\" x",
+      "date": "2026-08-08",
+      "topics": [
+        "xcode",
+        "ios"
+      ],
+      "description_html": " <p>I’ve been building <a href=\"https://apps.apple.com/app/id290594543\">Lexitaire</a> mostly from the command line these days — Xcode stays open for breakpoints and previews, but building, running, and installing don’t need it. The one piece I hadn’t automated yet was getting a build onto my actual phone, so I wrote <code>tools/install-to-iphone.sh</code>:</p> <pre><code>#!/usr/bin/env bash\nset -euo pipefail\ncd \"$(dirname \"$0\")/..\"\n\ndevice_id=\"&lt;your-device-id&gt;\"   # find with: xcodebuild -showdestinations ...\nbundle_id=\"&lt;your-bundle-id&gt;\"\nderived_data=\"/tmp/lexitaire-device-build\"\n\nxc…</code></pre>"
+    },
+    {
+      "link": "https://marc-abramowitz.com/archives/2026/08/04/flushing-the-dns-cache-on-macos/",
+      "title": "Flushing the DNS cache on macOS",
+      "description": "Every so often macOS holds onto a DNS answer longer than it should — you’ve just repointed a domain, switched VPNs, or fixed a broken record, and your Mac is still confidently resolving the old one. The fix is a one-liner: sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder It’s really two separate flushes chained together, because macOS caches DNS answers in two different places depending on the OS version: dscacheutil -flushcache clears the Directory Service cache — the layer that ba",
+      "date": "2026-08-04",
+      "topics": [
+        "dns"
+      ],
+      "description_html": " <p>Every so often macOS holds onto a DNS answer longer than it should — you’ve just repointed a domain, switched VPNs, or fixed a broken record, and your Mac is still confidently resolving the old one. The fix is a one-liner:</p> <pre><code>sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder</code></pre> <p>It’s really two separate flushes chained together, because macOS caches DNS answers in two different places depending on the OS version:</p> <ul> <li><code>dscacheutil -flushcache</code> clears the Directory Service cache — the layer that ba…</li></ul>"
+    },
+    {
+      "link": "https://marc-abramowitz.com/archives/2025/07/22/easy-way-to-convert-quotes-in-python-code-ru/",
+      "title": "Unify спас меня от ада ручной расстановки кавычек",
+      "description": "Бывало ли у вас такое, что причуда в стиле кода медленно сводит с ума? На работе наша команда следует стилю кода Black — с одним исключением: одинарные кавычки вместо двойных. Кажется безобидным, правда? Оказывается, это крошечное отклонение порождает удивительное количество трений. Усталость от «поиска и замены» Конечно, я мог бы вручную искать и заменять кавычки. Но делать это раз за разом в разных файлах утомительно. Тогда я попробовал использовать Cursor, но это принесло целый новый набор пр",
+      "date": "2025-07-22",
+      "topics": [],
+      "description_html": " <p>Бывало ли у вас такое, что причуда в стиле кода медленно сводит с ума? На работе наша команда следует стилю кода <a href=\"https://black.readthedocs.io/en/stable/the_black_code_style/current_style.html\">Black</a> — с одним исключением: одинарные кавычки вместо двойных. Кажется безобидным, правда?</p> <p>Оказывается, это крошечное отклонение порождает удивительное количество трений.</p> <h1>Усталость от «поиска и замены»</h1> <p>Конечно, я <em>мог бы</em> вручную искать и заменять кавычки. Но делать это раз за разом в разных файлах утомительно. Тогда я попробовал использовать Cursor, но это принесло целый новый набор пр…</p>"
+    }
+  ]
+}

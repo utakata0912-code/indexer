@@ -1,0 +1,39 @@
+{
+  "url": "https://iahmed.me/index.xml",
+  "posts": [
+    {
+      "link": "https://iahmed.me/post/nlogn/",
+      "title": "How Can Anything Beat n log n?",
+      "description": "Piercing the black box to break through the $n \\log n$ barrier. Recently, headlines have kept making the rounds about sub-$n \\log n$ algorithms—first Duan et al. breaking Dijkstra’s $O(m + n \\log n)$ sorting barrier for directed shortest paths, and then a preprint claiming sub-$n \\log n$ integer multiplication . My first reaction was skepticism. If a problem cares about ordering $n$ items, don’t you need $\\log n$ steps to uniquely place each item, repeated $n$ times? That gives $n \\log n$. How c",
+      "date": "2026-11-23",
+      "topics": [
+        "n8n",
+        "algorithm-problems",
+        "math"
+      ],
+      "description_html": "<img src=\"https://iahmed.me/post/nlogn/thumbnail.jpg\" alt=\"Cave painting of a fencer piercing a black box filled with numbers\"> <p>Piercing the black box to break through the $n \\log n$ barrier.</p> <p>Recently, headlines have kept making the rounds about sub-$n \\log n$ algorithms—first <a href=\"https://arxiv.org/abs/2504.17033\">Duan et al. breaking Dijkstra’s $O(m + n \\log n)$ sorting barrier</a> for directed shortest paths, and then a <a href=\"https://github.com/openai/math/blob/main/preprints/Integer-multiplication-below-n-log-n-September-23-2026/paper.pdf\">preprint claiming sub-$n \\log n$ integer multiplication</a>.</p> <p>My first reaction was skepticism. If a problem cares about ordering $n$ items, don’t you need $\\log n$ steps to uniquely place each item, repeated $n$ times? That gives $n \\log n$. How co…</p>"
+    },
+    {
+      "link": "https://iahmed.me/post/neural-operators/",
+      "title": "Neural Operators",
+      "description": "Joseph Fourier A screenshot from the FNO paper. This post is based on a tweet thread I’d written earlier, Fourier Neural Operators. I steel myself whenever jumping into the frequency domain 🫨. Little late, but finally got around to studying them! Based on this very clearly written paper by @zongyili_nyu . I recommend you read it yourself! 🧵1/8 👇 https://t.co/ONekJAlow6 pic.twitter.com/tw2Hqp1JXD — Ibrahim (@hazrmard) August 4, 2026 Fourier Neural Operators Let’s start with Fourier Neural Operato",
+      "date": "2026-09-20",
+      "topics": [
+        "fourier-transforms",
+        "frequency",
+        "machine-learning"
+      ],
+      "description_html": "<img src=\"https://iahmed.me/post/neural-operators/thumbnail.jpg\" alt=\"Joseph Fourier\"> <p>Joseph Fourier</p> <img src=\"https://iahmed.me/post/neural-operators/fno_schematic.png\" alt=\"A screenshot from the FNO paper.\"> <p>A screenshot from the FNO paper.</p> <p>This post is based on a tweet thread I’d written earlier,</p> <blockquote><p>Fourier Neural Operators. I steel myself whenever jumping into the frequency domain 🫨. Little late, but finally got around to studying them! Based on this very clearly written paper by <a href=\"https://x.com/zongyili_nyu?ref_src=twsrc%5Etfw\">@zongyili_nyu</a>. I recommend you read it yourself! 🧵1/8 👇<a href=\"https://t.co/ONekJAlow6\">https://t.co/ONekJAlow6</a> <a href=\"https://t.co/tw2Hqp1JXD\">pic.twitter.com/tw2Hqp1JXD</a></p>— Ibrahim (@hazrmard) <a href=\"https://x.com/hazrmard/status/2084430815447126469?ref_src=twsrc%5Etfw\">August 4, 2026</a></blockquote> <h2>Fourier Neural Operators</h2> <p>Let’s start with Fourier Neural Operators…</p>"
+    },
+    {
+      "link": "https://iahmed.me/note/llms/local/",
+      "title": "Locally running languagem models",
+      "description": "Using llama.cpp 1 llama-server -hf MODEL_NAME Observed speeds on M5 pro ( brew install llama.cpp ): HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive:Q6_K: 35 tok/s unsloth/gemma-4-26B-A4B-it-GGUF: 57 tok/s Observed speeds on RTX 4080 ( winget instal ggml.llamacpp ): HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive:Q6_K: 80 tok/s Pointers: --reasoning-budget 0 to disable thinking -ngl 999 to offload all layes to GPU. Using huggingface transformers",
+      "date": "2026-04-05",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<h2>Using llama.cpp</h2> <table><tbody><tr><td> <pre><code>1\n</code></pre></td> <td> <pre><code>llama-server -hf MODEL_NAME\n</code></pre></td></tr></tbody></table> <p>Observed speeds on M5 pro (<code>brew install llama.cpp</code>):</p> <ul> <li>HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive:Q6_K: 35 tok/s</li> <li>unsloth/gemma-4-26B-A4B-it-GGUF: 57 tok/s</li> </ul> <p>Observed speeds on RTX 4080 (<code>winget instal ggml.llamacpp</code>):</p> <ul> <li>HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive:Q6_K: 80 tok/s</li> </ul> <p>Pointers:</p> <ul> <li><code>--reasoning-budget 0</code> to disable thinking</li> <li><code>-ngl 999</code> to offload all layes to GPU.</li> </ul> <h2>Using huggingface transformers</h2>"
+    }
+  ]
+}

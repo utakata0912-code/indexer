@@ -1,0 +1,33 @@
+{
+  "url": "https://rajveerbachkaniwala.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://rajveerbachkaniwala.com/blog/2026/09/19/jev-is-to-tool-use-what-rag-is-to-context/",
+      "title": "Jev is to tool use what RAG is to context",
+      "description": "TypeSafe’s Jev is a model that doesn’t write text. You give it a state and a list of options, and it picks one with a calibrated probability. The more I looked at it, the more it reminded me of RAG. RAG fixes the input With RAG, the developer decides what the model reads before the model sees the question. You pick where the context comes from and how it gets fetched. That could be a vector index, a database query, an API call, or any other tool. The model then does its work on whatever arrives.",
+      "date": "2026-09-19",
+      "topics": [
+        "jev",
+        "llms"
+      ]
+    },
+    {
+      "link": "https://rajveerbachkaniwala.com/blog/2026/05/24/on-the-difficulty-of-pasting-a-picture/",
+      "title": "Why Ctrl+V won’t paste images in Claude Code on WSL, with a fix",
+      "description": "Copy an image in Windows. Open Claude Code inside a WSL terminal launched from Windows Terminal. Press Ctrl+V. Nothing happens. Three small things between the Windows clipboard and Claude Code’s chat input are broken. Each one is harmless on its own. Together they make image paste fail completely. Here’s what they are and the workaround I built until the upstream fixes catch up. What’s actually broken 1. The Windows-to-Linux clipboard sync only knows about an ancient image format WSL has a built",
+      "date": "2026-05-24",
+      "topics": [
+        "copy-paste",
+        "claude-code",
+        "wsl"
+      ]
+    },
+    {
+      "link": "https://rajveerbachkaniwala.com/blog/2026/05/19/stream2llm-overlap-context-streaming-prefill-reduced-ttft/",
+      "title": "Stream2LLM: Overlap Context Streaming and Prefill for Reduced Time-to-First-Token",
+      "description": "A user asks a question. Behind the scenes, a web crawler fetches pages to build context over about 10 seconds, with each page arriving roughly 700 milliseconds apart. Without streaming, the user stares at a blank screen the entire time – because the model cannot start until every page has arrived. With streaming, the model starts reading the first page while the rest are still being fetched. The first word appears in under a second. Context streaming overlaps retrieval with prefill, reducing TTF",
+      "date": "2026-05-19",
+      "topics": []
+    }
+  ]
+}

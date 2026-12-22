@@ -1,0 +1,35 @@
+{
+  "url": "https://www.hintdesk.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.hintdesk.com/2026/01/30/how-to-assign-ipv6-to-oracle-compute-instance/",
+      "title": "How to assign an IPv6 Address to an Oracle compute instance?",
+      "description": "This guide provides step-by-step instructions for assigning an IPv6 address to an active Oracle Cloud Compute Instance. Follow the procedures below to ensure proper configuration and connectivity. Procedure Select the Target Instance Navigate to the list of compute instances and select the instance to which you wish to assign an IPv6 address. Access the Virtual Cloud Network (VCN) In the Details tab, locate Instance Details and click on the associated Virtual Cloud Network. Add an IPv6 Prefix to",
+      "date": "2026-01-30",
+      "topics": [
+        "ipv6"
+      ],
+      "description_html": "<p>This guide provides step-by-step instructions for assigning an IPv6 address to an active Oracle Cloud Compute Instance. Follow the procedures below to ensure proper configuration and connectivity.</p> <h2>Procedure</h2> <ol> <li><strong>Select the Target Instance</strong> <ul> <li>Navigate to the list of compute instances and select the instance to which you wish to assign an IPv6 address.</li> </ul> <img src=\"https://www.hintdesk.com/assets/img/2026/01/30_001.png\" alt=\"Select instance\"> </li> <li><strong>Access the Virtual Cloud Network (VCN)</strong> <ul> <li>In the <strong>Details</strong> tab, locate <strong>Instance Details</strong> and click on the associated Virtual Cloud Network.</li> </ul> <img src=\"https://www.hintdesk.com/assets/img/2026/01/30_002.png\" alt=\"Select virtual cloud network\"> </li> <li><strong>Add an IPv6 Prefix to…</strong></li></ol>"
+    },
+    {
+      "link": "https://www.hintdesk.com/2025/01/14/mongodb/",
+      "title": "MongoDB",
+      "description": "In this post, I would like to document some useful information about using MongoDB. How to connect to MongoDB in Kubernetes First you need a port-forwarding kubectl port-forward --kubeconfig = your_kube_config.yaml -n your_namespace service/your_mongo_service 27017:27017 In MongoDB Compass, enable the “Direct Connection” option and enter the required authentication details. To run a script against the database, open the MongoDB shell and run the following: db.getMongo () .getDBNames () .forEach",
+      "date": "2025-01-14",
+      "topics": [
+        "mongodb"
+      ],
+      "description_html": "<p>In this post, I would like to document some useful information about using MongoDB.</p> <h2>How to connect to MongoDB in Kubernetes</h2> <ul> <li>First you need a port-forwarding <pre><code>kubectl port-forward --kubeconfig=your_kube_config.yaml -n your_namespace service/your_mongo_service 27017:27017\n</code></pre> </li> <li>In MongoDB Compass, enable the “Direct Connection” option and enter the required authentication details.</li> </ul> <img src=\"https://www.hintdesk.com/assets/img/2025/01/14_001.png\" alt=\"Direct Connection\"> <ul> <li>To run a script against the database, open the MongoDB shell and run the following:</li> </ul> <img src=\"https://www.hintdesk.com/assets/img/2025/01/14_002.png\" alt=\"Open MongoDb Shell\"> <pre><code>db.getMongo().getDBNames().forEach(dbName…</code></pre>"
+    },
+    {
+      "link": "https://www.hintdesk.com/2022/07/27/some-useful-kubernetes-and-helm-commands/",
+      "title": "Some useful Kubernetes and Helm commands",
+      "description": "Intro In this post I would like to list some useful commands for using Kubernetes. Kubernetes Ref: kubectl Cheat Sheet Get cluster info kubectl cluster-info List all pods kubectl get po List all deployments kubectl get deploy Get port of a pod kubectl get pod --namespace default $ POD_NAME -o jsonpath = \"{.spec.containers[0].ports[0].containerPort} Port forwarding kubectl --namespace default port-forward $ POD_NAME 8080: $CONTAINER_PORT Helm List all installtions helm list Make an installation h",
+      "date": "2022-07-27",
+      "topics": [
+        "kubernetes"
+      ],
+      "description_html": "<h2>Intro</h2> <p>In this post I would like to list some useful commands for using Kubernetes.</p> <h2>Kubernetes</h2> <p>Ref: <a href=\"https://kubernetes.io/docs/reference/kubectl/cheatsheet/\">kubectl Cheat Sheet</a></p> <ul> <li>Get cluster info</li> </ul> <pre><code>kubectl cluster-info\n</code></pre> <ul> <li>List all pods</li> </ul> <pre><code>kubectl get po\n</code></pre> <ul> <li>List all deployments</li> </ul> <pre><code>kubectl get deploy\n</code></pre> <ul> <li>Get port of a pod</li> </ul> <pre><code>kubectl get pod --namespace default $POD_NAME -o jsonpath=\"{.spec.containers[0].ports[0].containerPort}\n</code></pre> <ul> <li>Port forwarding</li> </ul> <pre><code>kubectl --namespace default port-forward $POD_NAME 8080:$CONTAINER_PORT\n</code></pre> <h2>Helm</h2> <ul> <li>List all installtions</li> </ul> <pre><code>helm list\n</code></pre> <ul> <li>Make an installation</li> </ul> <pre><code>helm i…</code></pre>"
+    }
+  ]
+}

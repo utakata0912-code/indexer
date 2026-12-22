@@ -1,0 +1,37 @@
+{
+  "url": "https://sefiks.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://sefiks.com/2026/12/10/face-recognition-for-ai-assistants-with-deepface-mcp-server/",
+      "title": "Face Recognition for AI Assistants with DeepFace MCP Server",
+      "description": "In the previous post , we gave Claude face recognition with the DeepFace command line interface. That works well in Claude Code, but it has two limits. Every command is a new Python process that loads the models from scratch, so a long session pays the cold start over and over. And clients without a terminal, such as Claude Desktop, can’t run commands at all. One plug, every assistant: the DeepFace MCP server connecting face recognition to any MCP client. Both limits have the same answer: a long",
+      "date": "2026-12-11",
+      "topics": [
+        "hugging-face",
+        "mcp"
+      ],
+      "description_html": " <p>In the previous <a href=\"https://sefiks.com/2026/12/10/face-recognition-for-ai-agents-with-deepface-cli/\">post</a>, we gave Claude face recognition with the <a href=\"https://github.com/serengil/deepface\">DeepFace</a> command line interface. That works well in Claude Code, but it has two limits. Every command is a new Python process that loads the models from scratch, so a long session pays the cold start over and over. And clients without a terminal, such as Claude Desktop, can’t run commands at all.</p> <a href=\"https://i0.wp.com/sefiks.com/wp-content/uploads/2026/12/deepface-mcp-2.jpeg?ssl=1\"><img src=\"https://i0.wp.com/sefiks.com/wp-content/uploads/2026/12/deepface-mcp-2.jpeg?fit=1024%2C576&amp;ssl=1\" alt=\"\"></a>One plug, every assistant: the DeepFace MCP server connecting face recognition to any MCP client. <p>Both limits have the same answer: a long-…</p>"
+    },
+    {
+      "link": "https://sefiks.com/2026/12/10/face-recognition-for-ai-agents-with-deepface-cli/",
+      "title": "Face Recognition for AI Agents with DeepFace CLI",
+      "description": "AI agents like Claude Code are good at reading code, running commands and chaining tools together, but they can’t see faces. Ask Claude whether two photos show the same person, and it has to guess from the pixels, the way a person would. Face recognition, on the other hand, is a solved problem in DeepFace : one line of Python verifies a face pair, analyzes age, gender and emotion, or searches a face in a folder of photos. So the question is how to connect the two. The agent asks, DeepFace answer",
+      "date": "2026-12-10",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": " <p>AI agents like Claude Code are good at reading code, running commands and chaining tools together, but they can’t see faces. Ask Claude whether two photos show the same person, and it has to guess from the pixels, the way a person would. Face recognition, on the other hand, is a solved problem in <a href=\"https://github.com/serengil/deepface\">DeepFace</a>: one line of Python verifies a face pair, analyzes age, gender and emotion, or searches a face in a folder of photos. So the question is how to connect the two.</p> <a href=\"https://i0.wp.com/sefiks.com/wp-content/uploads/2026/12/deepface-cli.jpeg?ssl=1\"><img src=\"https://i0.wp.com/sefiks.com/wp-content/uploads/2026/12/deepface-cli.jpeg?fit=1024%2C576&amp;ssl=1\" alt=\"\"></a>The agent asks, DeepFace answers…"
+    },
+    {
+      "link": "https://sefiks.com/2026/11/22/comparing-somewhat-homomorphic-encryption-algorithms-bgn-freeman-bv-and-ghv/",
+      "title": "Comparing Somewhat Homomorphic Encryption Algorithms: BGN, Freeman, BV and GHV",
+      "description": "A while ago, I wrote a step by step post about Boneh-Goh-Nissim , the classic somewhat homomorphic encryption scheme. It lets you add ciphertexts as many times as you like, and multiply two ciphertexts exactly once. Since then, LightPHE has gained three more schemes with the very same promise: Freeman-Boneh-Goh-Nissim, Brakerski-Vaikuntanathan and Gentry-Halevi-Vaikuntanathan . Four algorithms, one capability. So which one should you use? Artistic calendar display with highlighted red typography",
+      "date": "2026-11-22",
+      "topics": [
+        "cryptography",
+        "algorithms"
+      ],
+      "description_html": " <p>A while ago, I wrote a step by step post about <a href=\"https://sefiks.com/2026/04/02/a-step-by-step-somewhat-homomorphic-encryption-example-with-boneh-goh-nissim-in-python/\">Boneh-Goh-Nissim</a>, the classic somewhat homomorphic encryption scheme. It lets you add ciphertexts as many times as you like, and multiply two ciphertexts exactly once. Since then, <a href=\"https://github.com/serengil/LightPHE\">LightPHE</a> has gained three more schemes with the very same promise: <em>Freeman-Boneh-Goh-Nissim, Brakerski-Vaikuntanathan and Gentry-Halevi-Vaikuntanathan</em>. Four algorithms, one capability. So which one should you use?</p> <a href=\"https://i0.wp.com/sefiks.com/wp-content/uploads/2026/11/creative-poster-with-various-numbers-on-wall-on-street-3964389.jpg?ssl=1\"><img src=\"https://i0.wp.com/sefiks.com/wp-content/uploads/2026/11/creative-poster-with-various-numbers-on-wall-on-street-3964389.jpg?fit=933%2C625&amp;ssl=1\" alt=\"\"></a>Artistic calendar display with highlighted red typography a…"
+    }
+  ]
+}

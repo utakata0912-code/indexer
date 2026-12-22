@@ -1,0 +1,37 @@
+{
+  "url": "https://sdufresne.info/rss.xml",
+  "posts": [
+    {
+      "link": "https://sdufresne.info/blog/2026-01-09-access-github-actions-artifacts-across-runs/",
+      "title": "Access GitHub Actions Artifacts across runs",
+      "description": "GitHub actions allows you to store artifacts to retrieve later. One confusing aspect is that it's only really designed to work inside the same workflow run. Let's say when submitting a pull request, you wanted to compare test coverage between that PR and main . You could do (shortened for readability): jobs: test-pr: steps: - uses: actions/checkout@v5 # setup etc - name: Test run: pnpm test --coverage - name: Store coverage uses: actions/upload-artifact@v6 with: name: coverage-pr path: coverage/",
+      "date": "2026-01-09",
+      "topics": [
+        "github-actions",
+        "testing"
+      ],
+      "description_html": "<p>GitHub actions allows you to store artifacts to retrieve later. One confusing aspect is that it's only really designed to work inside the same workflow run.</p> <p>Let's say when submitting a pull request, you wanted to compare test coverage between that PR and <code>main</code>. You could do (shortened for readability):</p> <pre><code>jobs:\n  test-pr:\n    steps:\n    - uses: actions/checkout@v5\n    # setup etc\n    - name: Test\n      run: pnpm test --coverage\n    - name: Store coverage\n      uses: actions/upload-artifact@v6\n      with:\n        name: coverage-pr\n        path: coverage/…</code></pre>"
+    },
+    {
+      "link": "https://sdufresne.info/blog/2025-12-07-write-things-down/",
+      "title": "Write Things Down",
+      "description": "Recently I was involved in a trial[^1] of a form of collaborative feature definition that was, in a word, bad. It involved Miro (if you're not familiar, think post-it notes), working from a single sentence (post-it) that loosely described a feature, with the hopeful end result being a ticket a developer could work on. Nothing was allowed into a real ticket until it made it through this process. All work on this process was done live on a call, with the entire team present. Miro / post-its are a",
+      "date": "2025-12-07",
+      "topics": [
+        "teams",
+        "collaboration"
+      ],
+      "description_html": "<p>Recently I was involved in a trial[^1] of a form of collaborative feature definition that was, in a word, bad. It involved Miro (if you're not familiar, think post-it notes), working from a single sentence (post-it) that loosely described a feature, with the hopeful end result being a ticket a developer could work on. Nothing was allowed into a real ticket until it made it through this process. All work on this process was done live on a call, with the entire team present.</p> <p>Miro / post-its are a…</p>"
+    },
+    {
+      "link": "https://sdufresne.info/blog/2025-12-01-github-pages-hidden-files-and-also-astro/",
+      "title": "GitHub Pages, hidden files, and also Astro",
+      "description": "Recently GitHub Pages made what feels like a somewhat questionable decision to silently ignore hidden files when using the upload-pages-artifact action to publish to GitHub Pages. In turn, this broke Astro 's recommended way to publish to GitHub pages , as it uses upload-pages-artifact internally. While ignoring hidden files initially seems like a good idea, for websites this breaks .well-known , a standardized location for dozens of service resouces . To work around this for Astro specifically,",
+      "date": "2025-12-01",
+      "topics": [
+        "github"
+      ],
+      "description_html": "<p>Recently GitHub Pages made what feels like <a href=\"https://github.com/actions/upload-pages-artifact/pull/102\">a somewhat questionable decision</a> to silently ignore hidden files when using the <code>upload-pages-artifact</code> action to publish to GitHub Pages.</p> <p>In turn, this broke <a href=\"https://astro.build/\">Astro</a>'s <a href=\"https://docs.astro.build/en/guides/deploy/github/\">recommended way to publish to GitHub pages</a>, as it uses <code>upload-pages-artifact</code> internally.</p> <p>While ignoring hidden files initially seems like a good idea, for websites this breaks <code>.well-known</code>, a standardized location for <a href=\"https://en.wikipedia.org/wiki/Well-known_URI#List_of_well-known_URIs\">dozens of service resouces</a>.</p> <p>To work around this for Astro specifically, mak…</p>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://sandfox.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://sandfox.me/misc/toml-yaml.html",
+      "title": "TOML vs YAML",
+      "description": "So... Let's compare. Read more… (3 min remaining to read)",
+      "date": "2026-09-02",
+      "topics": [
+        "yaml"
+      ]
+    },
+    {
+      "link": "https://sandfox.me/php/pie-in-docker.html",
+      "title": "Using PIE in Docker",
+      "description": "As you may know, PECL is now soft-deprecated and PIE is the recommended way to install exenetsions . The current PHP docker images do not package PIE executable. Luckily there is an instruction in the doc that says this: COPY --from = ghcr.io/php/pie:bin /pie /usr/bin/pie RUN pie install asgrim/example-pie-extension It works but this solution is bad. It will import a 6MB PIE executable as a dead weight. Trying to find a solution to this solution, I stumbled on this blog post: rabbithole.wwwdotor",
+      "date": "2026-01-05",
+      "topics": [
+        "pies",
+        "docker"
+      ]
+    },
+    {
+      "link": "https://sandfox.me/php/do-not-use-exception.html",
+      "title": "Do Not Use Exception Class Directly",
+      "description": "Note This post is slightly outdated and needs to be revised to align with PHP's internal policies. https://github.com/php/policies/blob/main/coding-standards-and-naming.rst#throwables While they are aimed at extensions, userspace libraries should benefit from them too. It is a bad practice to use the Exception class directly in PHP. That means 2 points: Do not throw Exception directly Do not catch Exception directly Subclassing Exception is not a direct use in this context. Do not throw Exceptio",
+      "date": "2025-10-09",
+      "topics": [
+        "php",
+        "error-handling"
+      ]
+    }
+  ]
+}

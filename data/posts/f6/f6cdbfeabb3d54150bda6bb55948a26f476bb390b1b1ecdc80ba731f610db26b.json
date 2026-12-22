@@ -1,0 +1,33 @@
+{
+  "url": "https://enterpriseadmins.org/blog/feed/",
+  "posts": [
+    {
+      "link": "https://enterpriseadmins.org/blog/virtualization/does-vlcms-power-off-remediation-option-gracefully-shut-down-vms/",
+      "title": "Does vLCM’s “Power Off” Remediation Option Gracefully Shut Down VMs?",
+      "description": "A customer recently asked me a question about vSphere Lifecycle Manager (vLCM) image updates on a standalone ESXi host. It’s a good one, and the documentation didn’t completely answer it. The Question Their manual patching workflow looked like this: Right-click each VM > Power > Shut Down Guest OS Wait for all VMs to finish shutting down Remediate the host Power the VMs back on They wanted to know whether vLCM could handle this for them. In the image remediation settings, the VM power state opti",
+      "date": "2026-10-14",
+      "topics": [
+        "virtualization"
+      ]
+    },
+    {
+      "link": "https://enterpriseadmins.org/blog/scripting/migrating-salt-minions-to-a-new-master/",
+      "title": "Migrating Salt Minions to a New Master",
+      "description": "This is a follow-up to a previous post , where I stood up a new single-node VMware Salt deployment to replace my old Aria Automation Config setup. This post covers the actual cutover: moving every existing minion in the homelab from the old master ( cm-config-01 ) to the new one ( cm-vcfsalt-01 ). The Salt minion can be manually installed on a system or included as part of the VMware Tools install. When deployed through VMware Tools, settings are typically configured by advanced settings on the",
+      "date": "2026-09-24",
+      "topics": [
+        "virtualization",
+        "gaming"
+      ]
+    },
+    {
+      "link": "https://enterpriseadmins.org/blog/virtualization/replacing-aria-automation-config-with-vmware-salt-single-node-in-my-homelab/",
+      "title": "Replacing Aria Automation Config with VMware Salt (Single-Node) in My Homelab",
+      "description": "A couple of years ago I ran SaltStack Config (later rebranded Aria Automation Config) in my homelab for automated Linux patching. For various reasons, I stopped maintaining it and reverted to rather infrequent, manual patching. Recently I decided it was time to get back into automated patching. My old Salt deployment had been neglected for some time so instead of just restarting it, I decided to setup VMware Salt (the productized version included in the Advanced Cyber Compliance addon), from scr",
+      "date": "2026-09-24",
+      "topics": [
+        "virtualization"
+      ]
+    }
+  ]
+}

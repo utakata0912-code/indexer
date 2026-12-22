@@ -1,0 +1,33 @@
+{
+  "url": "https://offby1.website/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://offby1.website/posts/making-git-hooks-visible-in-fish-shell.html",
+      "title": "Making git hooks visible in fish shell",
+      "description": "I saw Ned Batchelder's post about a zsh function to show git hooks in the current repository , which was in turn inspired by a post by Frank Wiles, detailing a hack that nearly got him, reliant on sketchy git hooks in a shared folder. I use fish shell , though, not zsh, so here's my version of the same script. I put this in ~/.config/fish/functions/_show_git_hooks.fish : function _show_git_hooks --on-variable PWD set -l git_dir ( git rev-parse --git-dir 2>/dev/null ) if ! test -d \" $git_dir /hoo",
+      "date": "2026-10-11",
+      "topics": [
+        "git"
+      ]
+    },
+    {
+      "link": "https://offby1.website/posts/how-i-jujutsu-bookmark-advance.html",
+      "title": "How I Jujutsu Bookmark Advance",
+      "description": "jj bookmark advance is a relatively new feature 1 of Jujutsu that replaced the nearly ubiquitous jj tug alias that moved bookmarks to the \"tip\" of their respective commit DAGs. The way it works is by moving the matched bookmarks to the revset specified in revsets.bookmark-advance-to , which by default is @ -- ie, the current active commit. I find that to be unhelpful because I've often got unpushable commits in my history, so mine is a bit more involved: [revsets] bookmark-advance-to = \"closest_",
+      "date": "2026-08-06",
+      "topics": [
+        "git",
+        "jj-vcs"
+      ]
+    },
+    {
+      "link": "https://offby1.website/posts/traefik-and-local-serving-with-tls.html",
+      "title": "Traefik and local serving with TLS",
+      "description": "I have developed a patten for local web development that I really like that gives me a few features that you can probably get with some full stack toolchain, but I’ve cobbled together out of a collection of open source components instead. It gives me TLS termination, nice domain names, and 100% local networking. I alluded to it indirectly in my last post about RFC 6761 domain names but I thought it worth expanding here. First, there are two software components that are relevant: traefik and mkce",
+      "date": "2026-05-19",
+      "topics": [
+        "tls"
+      ]
+    }
+  ]
+}

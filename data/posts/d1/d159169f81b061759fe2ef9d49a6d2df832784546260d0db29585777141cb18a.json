@@ -1,0 +1,36 @@
+{
+  "url": "https://www.morling.dev/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/",
+      "title": "Vector Columns, Faster Nested Reads: Hardwood 1.1.0.CR2 Is Out",
+      "description": "Table of Contents Vector Columns Declaring Columns by Their Logical Type Performance Also in This Release What’s Next The second release candidate of Hardwood 1.1 is out! With this release, the public API of Hardwood 1.1 is in its final shape. On top of that, CR2 adds support for vector columns such as embeddings, simplifies how writer schemas are declared, makes reads of nested and wide schemas substantially faster, and fixes a number of bugs. As always, you can retrieve the Hardwood library JA",
+      "date": "2026-12-16",
+      "topics": [
+        "database-tables",
+        "data-modeling"
+      ],
+      "description_html": " Table of Contents <ul> <li><a href=\"https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/#_vector_columns\">Vector Columns</a></li> <li><a href=\"https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/#_declaring_columns_by_their_logical_type\">Declaring Columns by Their Logical Type</a></li> <li><a href=\"https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/#_performance\">Performance</a></li> <li><a href=\"https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/#_also_in_this_release\">Also in This Release</a></li> <li><a href=\"https://www.morling.dev/blog/vector-columns-faster-nested-reads-hardwood-1-1-0-cr2/#_whats_next\">What’s Next</a></li> </ul> <p>The second release candidate of Hardwood 1.1 is out! With this release, the public API of Hardwood 1.1 is in its final shape. On top of that, CR2 adds support for vector columns such as embeddings, simplifies how writer schemas are declared, makes reads of nested and wide schemas substantially faster, and fixes a number of bugs.</p> <p>As always, you can retrieve the Hardwood library JA…</p>"
+    },
+    {
+      "link": "https://www.morling.dev/blog/s3-writes-parallel-encoding-alp-hardwood-1-1-0-cr1/",
+      "title": "Writing to S3, Parallel Writes, ALP: Hardwood 1.1.0.CR1 Is Out",
+      "description": "Table of Contents Writing to S3 and Parallel Writes Further Writer Additions New Format Features Performance Improvements Also in This Release Wrapping Up When the first preview of Hardwood’s writer shipped with 1.1.0.Beta1, it came with two notable gaps: it was single-threaded, and it couldn’t write to S3. Both are closed now, and I’m happy to announce the first release candidate for Hardwood 1.1! Besides rounding out the writer, this release brings support for the latest Parquet file format ad",
+      "date": "2026-11-24",
+      "topics": [
+        "storage-writes"
+      ],
+      "description_html": " Table of Contents <ul> <li><a href=\"https://www.morling.dev/blog/s3-writes-parallel-encoding-alp-hardwood-1-1-0-cr1/#_writing_to_s3_and_parallel_writes\">Writing to S3 and Parallel Writes</a></li> <li><a href=\"https://www.morling.dev/blog/s3-writes-parallel-encoding-alp-hardwood-1-1-0-cr1/#_further_writer_additions\">Further Writer Additions</a></li> <li><a href=\"https://www.morling.dev/blog/s3-writes-parallel-encoding-alp-hardwood-1-1-0-cr1/#_new_format_features\">New Format Features</a></li> <li><a href=\"https://www.morling.dev/blog/s3-writes-parallel-encoding-alp-hardwood-1-1-0-cr1/#_performance_improvements\">Performance Improvements</a></li> <li><a href=\"https://www.morling.dev/blog/s3-writes-parallel-encoding-alp-hardwood-1-1-0-cr1/#_also_in_this_release\">Also in This Release</a></li> <li><a href=\"https://www.morling.dev/blog/s3-writes-parallel-encoding-alp-hardwood-1-1-0-cr1/#_wrapping_up\">Wrapping Up</a></li> </ul> <p>When the first preview of Hardwood’s writer shipped with 1.1.0.Beta1, it came with two notable gaps: it was single-threaded, and it couldn’t write to S3. Both are closed now, and I’m happy to announce the first release candidate for Hardwood 1.1!</p> <p>Besides rounding out the writer, this release brings support for the latest Parquet file format ad…</p>"
+    },
+    {
+      "link": "https://www.morling.dev/blog/row-group-control-faster-s3-reads-footer-caching-hardwood-1-1-0-beta2/",
+      "title": "Row-Group Control, Faster S3 Reads, Footer Caching: Hardwood 1.1.0.Beta2 Is Out",
+      "description": "Table of Contents Writer Improvements Performance Improvements Footer Caching and Reuse Id-Based Access to Dictionary-Encoded Columns Also in This Release I’m happy to announce the release of Hardwood 1.1.0.Beta2! The latest version of the Hardwood open-source library for reading and writing Apache Parquet files brings new features for the writer, significantly improves performance for many different workloads, provides a new API for caching and reusing Parquet file footers, id-based dictionary",
+      "date": "2026-10-12",
+      "topics": [
+        "parquet"
+      ],
+      "description_html": " Table of Contents <ul> <li><a href=\"https://www.morling.dev/blog/row-group-control-faster-s3-reads-footer-caching-hardwood-1-1-0-beta2/#_writer_improvements\">Writer Improvements</a></li> <li><a href=\"https://www.morling.dev/blog/row-group-control-faster-s3-reads-footer-caching-hardwood-1-1-0-beta2/#_performance_improvements\">Performance Improvements</a></li> <li><a href=\"https://www.morling.dev/blog/row-group-control-faster-s3-reads-footer-caching-hardwood-1-1-0-beta2/#_footer_caching_and_reuse\">Footer Caching and Reuse</a></li> <li><a href=\"https://www.morling.dev/blog/row-group-control-faster-s3-reads-footer-caching-hardwood-1-1-0-beta2/#_id_based_access_to_dictionary_encoded_columns\">Id-Based Access to Dictionary-Encoded Columns</a></li> <li><a href=\"https://www.morling.dev/blog/row-group-control-faster-s3-reads-footer-caching-hardwood-1-1-0-beta2/#_also_in_this_release\">Also in This Release</a></li> </ul> <p>I’m happy to announce the release of Hardwood 1.1.0.Beta2! The latest version of the Hardwood open-source library for reading and writing Apache Parquet files brings new features for the writer, significantly improves performance for many different workloads, provides a new API for caching and reusing Parquet file footers, id-based dictionary…</p>"
+    }
+  ]
+}

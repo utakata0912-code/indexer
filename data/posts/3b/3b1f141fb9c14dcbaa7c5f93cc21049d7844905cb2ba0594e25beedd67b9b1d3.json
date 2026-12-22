@@ -1,0 +1,34 @@
+{
+  "url": "https://0xdf.gitlab.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://0xdf.gitlab.io/2026/12/19/htb-enigma.html",
+      "title": "HTB: Enigma",
+      "description": "Enigma starts with an open NFS share holding an onboarding document with webmail credentials for a new employee. That password is shared with another employee, whose mailbox has admin credentials for an instance of OpenSTAManager. I’ll show two ways to get execution through it, a command injection in how it handles filenames inside an uploaded zip archive, and a malicious module upload. From there I’ll find a hash in the database and crack it to pivot to the next user. For root, I’ll abuse a com",
+      "date": "2026-12-19",
+      "topics": [
+        "passwords",
+        "security"
+      ],
+      "description_html": "Enigma starts with an open NFS share holding an onboarding document with webmail credentials for a new employee. That password is shared with another employee, whose mailbox has admin credentials for an instance of OpenSTAManager. I’ll show two ways to get execution through it, a command injection in how it handles filenames inside an uploaded zip archive, and a malicious module upload. From there I’ll find a hash in the database and crack it to pivot to the next user. For root, I’ll abuse a com…"
+    },
+    {
+      "link": "https://0xdf.gitlab.io/2026/12/12/htb-connected.html",
+      "title": "HTB: Connected",
+      "description": "Connected is a Linux box running FreePBX. I’ll exploit an unauthenticated SQL injection that allows stacked queries to write a job into the FreePBX cron table, which drops a webshell and gets me a foothold. FreePBX uses incron to trigger root-level scripts when the web user writes to certain files, and I’ll abuse that three ways. First I’ll use a command injection in the name of the trigger file, then a writable config file that’s sourced by a restart script, and finally a writable hook script w",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": "Connected is a Linux box running FreePBX. I’ll exploit an unauthenticated SQL injection that allows stacked queries to write a job into the FreePBX cron table, which drops a webshell and gets me a foothold. FreePBX uses incron to trigger root-level scripts when the web user writes to certain files, and I’ll abuse that three ways. First I’ll use a command injection in the name of the trigger file, then a writable config file that’s sourced by a restart script, and finally a writable hook script w…"
+    },
+    {
+      "link": "https://0xdf.gitlab.io/2026/12/05/htb-bedside.html",
+      "title": "HTB: Bedside",
+      "description": "Bedside is a medical clinic bringing AI into healthcare, with a research portal that accepts image and PDF uploads. The uploaded PDFs are processed by pdfminer.six, and I’ll exploit a deserialization vulnerability in how it loads font mappings to get execution in a container. That container shares the host’s network, which gives me access to an esm.sh development server that’s blocked from the outside. I’ll abuse a directory traversal in it to read an SSH key from the host. For root, I’ll abuse",
+      "date": "2026-12-05",
+      "topics": [
+        "healthcare"
+      ],
+      "description_html": "Bedside is a medical clinic bringing AI into healthcare, with a research portal that accepts image and PDF uploads. The uploaded PDFs are processed by pdfminer.six, and I’ll exploit a deserialization vulnerability in how it loads font mappings to get execution in a container. That container shares the host’s network, which gives me access to an esm.sh development server that’s blocked from the outside. I’ll abuse a directory traversal in it to read an SSH key from the host. For root, I’ll abuse…"
+    }
+  ]
+}

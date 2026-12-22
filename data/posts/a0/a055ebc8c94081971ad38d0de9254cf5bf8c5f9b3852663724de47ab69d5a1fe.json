@@ -1,0 +1,39 @@
+{
+  "url": "https://virtuallyfun.com/feed/",
+  "posts": [
+    {
+      "link": "https://virtuallyfun.com/2026/12/17/solaris-7-8-9-and-10-on-qemu-with-64-bit-ultrasparc-sun-ultra-5/",
+      "title": "Solaris 7, 8, 9 and 10 on QEMU with 64-bit UltraSPARC (Sun Ultra 5)",
+      "description": "(This is a guest post by Tenox) Solaris on QEMU is nothing new, as long as it is 32-bit. The SPARCstation 5 (sun4m) has run it for years, and recently I did SunOS 4.1.4 with hi-res graphics on it. QEMU also has an Ultra 5 (sun4u), the 64-bit UltraSPARC machine. NetBSD and OpenBSD ran on it, but Solaris panicked early in boot. Until now! Solaris 7, 8, 9 and 10! With the 64-bit kernel, on an emulated Sun Ultra 5. The OpenBIOS fixes are by Hans Christian Winther-Sørensen, and I added a few more tha",
+      "date": "2026-12-17",
+      "topics": [
+        "virtualization",
+        "cpu-architectures"
+      ],
+      "description_html": " <p><em>(This is a guest post by Tenox)</em></p> <p>Solaris on QEMU is nothing new, as long as it is 32-bit. The SPARCstation 5 (sun4m) has run it for years, and recently I did <a href=\"https://virtuallyfun.com/2026/11/18/sunos-4-1-4-on-qemu-w-hi-res-graphics-and-apps/\">SunOS 4.1.4 with hi-res graphics</a> on it. QEMU also has an Ultra 5 (sun4u), the 64-bit UltraSPARC machine. <a href=\"https://virtuallyfun.com/2015/01/14/netbsd-6-1-5-sparc64-on-qemu/\">NetBSD</a> and <a href=\"https://virtuallyfun.com/2015/01/14/openbsd-5-6-sparc64-on-qemu/\">OpenBSD</a> ran on it, but Solaris panicked early in boot. Until now!</p> <ul> <li><strong>Solaris 7, 8, 9 and 10!</strong> With the 64-bit kernel, on an emulated Sun Ultra 5. The OpenBIOS fixes are by Hans Christian Winther-Sørensen, and I added a few more tha…</li></ul>"
+    },
+    {
+      "link": "https://virtuallyfun.com/2026/12/15/hp-ux-9-10-on-qemu-emulated-hp-9000-370-68k-w-apps/",
+      "title": "HP-UX 9.10 on QEMU emulated HP 9000/370 68k w/Apps!",
+      "description": "(This is a guest post by Tenox) HP-UX on PA-RISC runs great in QEMU, I covered 9.x and 10.20 recently. But HP-UX also ran on Motorola 68k, on the HP 9000 Series 300 and 400. Until now it ran on MAME, and only on versions 0.228 or 0.229, as later ones have a bus error bug in hp9k3xx. The pre-installed disk came from pawlick3r on archive.org , and was also posted on our Discord. Now it runs on LEMU , my QEMU fork for legacy systems! The HP 9000/300 is ported from MAME’s hp9k_3xx driver and its DIO",
+      "date": "2026-12-15",
+      "topics": [
+        "virtualization",
+        "hardware-troubleshooting",
+        "pc-hardware"
+      ],
+      "description_html": " <p><em>(This is a guest post by Tenox)</em></p> <p>HP-UX on PA-RISC runs great in QEMU, I covered <a href=\"https://virtuallyfun.com/2026/11/13/hp-ux-9-x-and-10-20-on-qemu-w-apps/\">9.x and 10.20</a> recently. But HP-UX also ran on Motorola 68k, on the HP 9000 Series 300 and 400. Until now it ran on MAME, and only on versions 0.228 or 0.229, as later ones have a bus error bug in hp9k3xx. The pre-installed disk came from pawlick3r on <a href=\"https://archive.org/details/HPUX9MAME\">archive.org</a>, and was also posted on our Discord.</p> <p>Now it runs on <a href=\"https://github.com/tenox7/lemu\">LEMU</a>, my QEMU fork for legacy systems! The HP 9000/300 is ported from MAME’s hp9k_3xx driver and its DIO c…</p>"
+    },
+    {
+      "link": "https://virtuallyfun.com/2026/12/14/a-ux-3-1-1-on-qemu-in-portrait-and-high-resolution/",
+      "title": "A/UX 3.1.1 on QEMU in Portrait and High Resolution!",
+      "description": "(This is a guest post by Tenox) A/UX on QEMU’s Quadra 800 is not news. Neozeed ran it back in 2021 , thanks to Laurent Vivier’s and Mark Cave-Ayland’s Quadra 800 work, which is now in upstream QEMU. However the screen was stuck at 640×480, 800×600 or the 21″ 1152×870 with 256 colors. Then I saw this photo of A/UX 3.0.1 on a Quadra 700 with a tall Apple Portrait Display and I had to have it! Portrait Display! LEMU, my QEMU fork for legacy systems, now emulates the Apple Portrait Display: an uprig",
+      "date": "2026-12-14",
+      "topics": [
+        "virtualization",
+        "screen-resolution"
+      ],
+      "description_html": " <p><em>(This is a guest post by Tenox)</em></p> <p>A/UX on QEMU’s Quadra 800 is not news. <a href=\"https://virtuallyfun.com/2021/09/02/qemus-macintosh-quadra-in-alpha-usability-runs-a-ux/\">Neozeed ran it back in 2021</a>, thanks to Laurent Vivier’s and Mark Cave-Ayland’s Quadra 800 work, which is now in upstream QEMU. However the screen was stuck at 640×480, 800×600 or the 21″ 1152×870 with 256 colors. Then I saw <a href=\"https://media.redd.it/v1/035CMq4A7FMzXBOQmzkJLz.jpg\">this photo of A/UX 3.0.1 on a Quadra 700 with a tall Apple Portrait Display</a> and I had to have it!</p> <p><strong>Portrait Display!</strong> LEMU, my QEMU fork for legacy systems, now emulates the Apple Portrait Display: an uprigh…</p>"
+    }
+  ]
+}

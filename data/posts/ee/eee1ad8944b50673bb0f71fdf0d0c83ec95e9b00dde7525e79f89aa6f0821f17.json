@@ -1,0 +1,37 @@
+{
+  "url": "https://llogiq.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://llogiq.github.io/2026/03/20/case.html",
+      "title": "Matching Puzzle Pieces and Disappointing Benchmarks",
+      "description": "I recently had a piece of code that used .to_lowercase() to sort some text. Which takes a bit of memory. On the plus side, the code used .sort_by_cached_key , which is pretty cool. But I wondered whether doing the .to_lowercase() log(n) times instead of n times would be slower than allocating a String for each entry, given that for many strings, even the first few charactes would be different. First, case insensitively comparing two &str s in Rust is possible, if a bit convoluted. The solution h",
+      "date": "2026-03-20",
+      "topics": [
+        "sorting",
+        "rust"
+      ],
+      "description_html": "<p>I recently had a piece of code that used <code>.to_lowercase()</code> to sort some text. Which takes a bit of memory. On the plus side, the code used <code>.sort_by_cached_key</code>, which is pretty cool. But I wondered whether doing the <code>.to_lowercase()</code> log(n) times instead of n times would be slower than allocating a <code>String</code> for each entry, given that for many strings, even the first few charactes would be different.</p> <p>First, case insensitively comparing two <code>&amp;str</code>s in Rust is possible, if a bit convoluted. The solution her…</p>"
+    },
+    {
+      "link": "https://llogiq.github.io/2026/03/05/auto.html",
+      "title": "Write small Rust scripts",
+      "description": "Recently I was working on a Rust PR to reduce unreachable_code lint churn after todo!() calls , that basically removes lint messages from unreachable_code after todo!() and instead adds a todo_macro_uses lint which can be turned off while the code is still being worked on. However, once that change was done, I ran into a number of failing tests, because while they had a #![allow(unused)] or some such, this didn’t cover the todo_macro_uses lint. Brief digression: rustc itself is tested by a tool",
+      "date": "2026-03-05",
+      "topics": [
+        "rust",
+        "linting"
+      ],
+      "description_html": "<p>Recently I was working on a <a href=\"https://github.com/rust-lang/rust/pull/149543\">Rust PR to reduce <code>unreachable_code</code> lint churn after <code>todo!()</code> calls</a>, that basically removes lint messages from <code>unreachable_code</code> after <code>todo!()</code> and instead adds a <code>todo_macro_uses</code> lint which can be turned off while the code is still being worked on. However, once that change was done, I ran into a number of failing tests, because while they had a <code>#![allow(unused)]</code> or some such, this didn’t cover the <code>todo_macro_uses</code> lint.</p> <p>Brief digression: rustc itself is tested by a tool c…</p>"
+    },
+    {
+      "link": "https://llogiq.github.io/2025/05/18/ten.html",
+      "title": "Rust A Decade Later",
+      "description": "Hi folks, I’m back from RustWeek, and the ten-year celebration also almost marks ten years of me coding in Rust. Cue the (self-)congratulation and the feel-good things. This is hopefully one of those. I want to raise one single point that most of the other posts seem to be missing: We’re not done yet. Yes, we can have nice things (and comparing with other languages, we very much do have nice things). But we shouldn’t content ourselves with what we have. We can have even nicer things. What’s more",
+      "date": "2025-05-18",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Hi folks, I’m back from RustWeek, and the ten-year celebration also almost marks ten years of me coding in Rust. Cue the (self-)congratulation and the feel-good things. This is hopefully one of those.</p> <p>I want to raise one single point that most of the other posts seem to be missing: We’re not done yet. Yes, we can have nice things (and comparing with other languages, we very much <em>do</em> have nice things). But we shouldn’t content ourselves with what we have.</p> <p>We can have even nicer things.</p> <p>What’s more…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "http://feeds.feedburner.com/BannaliaTrivialNotesOnThemesDiverse",
+  "posts": [
+    {
+      "link": "http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html",
+      "title": "Inside Boost.PolyCollection",
+      "description": "Introduction What’s a polymorphic collection Abstracting dynamic polymorphism Deeper into poly_collection<Model> Segment backend implementations Why split_segment Why not split_hub_segment value_type implementations boost::function_[unordered_]collection<Signature> boost::variant_[unordered_]collection_of<Ts...> value_holder Type-erased segment iteration Conclusions Introduction Boost.PolyCollection was released in Boost 1.65 (2017). Starting in Boost 1.93 (scheduled for Dec 2026), the library i",
+      "date": "2026-09-15",
+      "topics": [
+        "c++",
+        "collecting"
+      ],
+      "description_html": "<h1></h1> <ul> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#introduction\">Introduction</a></li> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#whats-a-polymorphic-collection\">What’s a polymorphic collection</a></li> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#abstracting-dynamic-polymorphism\">Abstracting dynamic polymorphism</a></li> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#deeper-into-poly_collectionmodel\">Deeper into <code>poly_collection&lt;Model&gt;</code></a></li> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#segment-backend-implementations\">Segment backend implementations</a> <ul> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#why-split_segment\">Why <code>split_segment</code></a></li> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#why-not-split_hub_segment\">Why not <code>split_hub_segment</code></a></li> </ul></li> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#value_type-implementations\"><code>value_type</code> implementations</a> <ul> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#boostfunction_unordered_collectionsignature\"><code>boost::function_[unordered_]collection&lt;Signature&gt;</code></a></li> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#boostvariant_unordered_collection_ofts\"><code>boost::variant_[unordered_]collection_of&lt;Ts...&gt;</code></a></li> </ul></li> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#value_holder\"><code>value_holder</code></a></li> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#type-erased-segment-iteration\">Type-erased segment iteration</a></li> <li><a href=\"http://bannalia.blogspot.com/2026/09/inside-boostpolycollection.html#conclusions\">Conclusions</a></li> </ul> <b>Introduction</b> <p><a href=\"https://www.boost.org/doc/libs/develop/doc/html/poly_collection.html\">Boost.PolyCollection</a> was released in Boost 1.65 (2017). Starting in Boost 1.93 (scheduled for Dec 2026), the library i…</p>"
+    },
+    {
+      "link": "http://bannalia.blogspot.com/2025/12/boostmultiindex-refactored.html",
+      "title": "Boost.MultiIndex refactored",
+      "description": "Boost.MultiIndex was launched as part of Boost 1.32 in November 2004. The library is still actively maintained and in use by some notable projects such as BitcoinCore , CERN ATLAS , ClickHouse , Folly and Redpanda , to name a few. Back in 2004, variadic templates and typelists were emulated in C++03 with the help of libraries like Boost.Preprocessor and Boost.MPL . These libraries were ground breaking at the time but they have been largely obsoleted by language features available since C++11. Gi",
+      "date": "2025-12-22",
+      "topics": [
+        "c++",
+        "software-libraries"
+      ],
+      "description_html": "<p><a href=\"https://github.com/boostorg/multi_index\">Boost.MultiIndex</a> was launched as part of Boost 1.32 in November 2004. The library is still actively maintained and in use by some notable projects such as <a href=\"https://github.com/bitcoin/bitcoin\">BitcoinCore</a>, <a href=\"https://gitlab.cern.ch/atlas-tdaq-software\">CERN ATLAS</a>, <a href=\"https://github.com/ClickHouse/ClickHouse\">ClickHouse</a>, <a href=\"https://github.com/facebook/folly\">Folly</a> and <a href=\"https://github.com/redpanda-data/redpanda\">Redpanda</a>, to name a few.</p><p>Back in 2004, variadic templates and typelists were emulated in C++03 with the help of libraries like <a href=\"https://github.com/boostorg/preprocessor\">Boost.Preprocessor</a> and <a href=\"https://github.com/boostorg/mpl\">Boost.MPL</a>. These libraries were ground breaking at the time but they have been largely obsoleted by language features available since C++11. Given th…</p>"
+    },
+    {
+      "link": "http://bannalia.blogspot.com/2025/11/comparing-run-time-performance-of-fil-c.html",
+      "title": "Comparing the run-time performance of Fil-C and ASAN",
+      "description": "After the publication of the experiments with Boost.Unordered on Fil-C , some readers asked for a comparison of run-time performances between Fil-C and Clang's AddressSanitizer (ASAN). Warning Please do not construe this article as implying that Fil-C and ASAN are competing technologies within the same application space. Whereas ASAN is designed to detect bugs resulting in memory access violations, Fil-C sports a stricter notion of memory safety including UB situations where a pointer is directe",
+      "date": "2025-11-16",
+      "topics": [
+        "pointers",
+        "clang-llvm"
+      ],
+      "description_html": "<p>After the publication of the <a href=\"https://bannalia.blogspot.com/2025/11/some-experiments-with-boostunordered-on.html\">experiments with Boost.Unordered on Fil-C</a>, some readers asked for a comparison of run-time performances between <a href=\"https://fil-c.org/\">Fil-C</a> and <a href=\"https://clang.llvm.org/docs/AddressSanitizer.html\">Clang's AddressSanitizer</a> (ASAN).</p><p><a><b>Warning</b></a></p><p>Please do not construe this article as implying that Fil-C and ASAN are competing technologies within the same application space. Whereas ASAN is designed to detect bugs resulting in memory access violations, Fil-C sports a stricter notion of memory safety including UB situations where a pointer is directed t…</p>"
+    }
+  ]
+}

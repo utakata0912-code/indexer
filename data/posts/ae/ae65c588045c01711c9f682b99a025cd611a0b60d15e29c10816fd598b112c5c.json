@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.sentry.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.sentry.io/debugging-ai-agent-conversations/",
+      "title": "Debugging our AI agents from the conversation to the stack trace",
+      "description": "I work on query tools that are called by Seer Agent and Autofix to look things up whenever the agent needs an answer. When it comes to debugging their behavior, my workflow is simple: I ask the agent a question, see which tools it called and what answer it gave, then investigate why it did something unexpected. Before we could see agent conversations in Sentry, this meant reading through a raw JSON dump in a separate LLM tracing tool. All of the information I needed, including user exchanges wit",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I work on query tools that are called by <a href=\"https://docs.sentry.io/product/ai-in-sentry/seer/#seer-agent\">Seer Agent</a> and <a href=\"https://docs.sentry.io/product/ai-in-sentry/seer/autofix/\">Autofix</a> to look things up whenever the agent needs an answer. When it comes to debugging their behavior, my workflow is simple: I ask the agent a question, see which tools it called and what answer it gave, then investigate why it did something unexpected.</p> <p>Before we could see agent conversations in Sentry, this meant reading through a raw JSON dump in a separate LLM tracing tool. All of the information I needed, including user exchanges wit…</p>"
+    },
+    {
+      "link": "https://blog.sentry.io/using-application-metrics-to-understand-product-adoption/",
+      "title": "Using Application Metrics to understand product adoption",
+      "description": "TL;DR: Sentry's Application Metrics can carry high-cardinality attributes like user IDs and replay IDs, so you can break a metric down by person or by visit. That lets you see how a change affects what users do, not only how fast your code runs. Create one gauge metric for each funnel you want to track, with the step number as its value. The highest value each person sent is how far they got, and you can pull up the Session Replay for anyone who stopped at a particular step. It's pretty simple t",
+      "date": "2026-12-14",
+      "topics": [
+        "metrics",
+        "profiling"
+      ],
+      "description_html": "<blockquote> <p><strong>TL;DR:</strong> Sentry's Application Metrics can carry high-cardinality attributes like user IDs and replay IDs, so you can break a metric down by person or by visit. That lets you see how a change affects what users do, not only how fast your code runs. Create one gauge metric for each funnel you want to track, with the step number as its value. The highest value each person sent is how far they got, and you can pull up the Session Replay for anyone who stopped at a particular step.</p> </blockquote> <p>It's pretty simple t…</p>"
+    },
+    {
+      "link": "https://blog.sentry.io/nextjs-use-cache/",
+      "title": "Does your Next.js app really 'use cache'?",
+      "description": "Your product page is slow, so you do the first thing that comes to mind: cache something. Conveniently, Next.js has a directive for that. Put 'use cache' at the top of a function, and its result gets reused. We tried it on a function that queries a database, started the app with next start , and loaded the page twice. The second request never touched the database. Great, ship it. On Vercel, the same function ran on every request with zero cache hits. As most \"works on my machine\" stories go, thi",
+      "date": "2026-12-10",
+      "topics": [
+        "caching",
+        "nextjs",
+        "web-performance"
+      ],
+      "description_html": "<p>Your product page is slow, so you do the first thing that comes to mind: cache something. Conveniently, Next.js has a directive for that. Put <code>'use cache'</code> at the top of a function, and its result gets reused.</p> <p>We tried it on a function that queries a database, started the app with <code>next start</code>, and loaded the page twice. The second request never touched the database. Great, ship it.</p> <p>On Vercel, the same function ran on every request with zero cache hits. As most \"works on my machine\" stories go, this…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://geyer.dev/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://geyer.dev/blog/garden-in-review-2025",
+      "title": "My Garden In Review 2025",
+      "description": "<style> figure.two-col { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1rem; figcaption { grid-column: 1/-1; } } [aria-describedby=\"already-had-footnote\"]::after { content: \"*\"; } #already-had-footnote::before { content: \"*\"; } </style> 2025 is over, we're deep in the winter, and I'm missing my garden. What better time to review what happened this year and reminesce about back when things weren't gray, cold, and dead? Native Plants I'm very passionate about native plants and insects",
+      "date": "2025-12-30",
+      "topics": [
+        "gardening"
+      ],
+      "description_html": "<p>&lt;style&gt; figure.two-col { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1rem;</p> <pre><code>figcaption {\n  grid-column: 1/-1;\n}\n</code></pre> <p>}</p> <p>[aria-describedby=\"already-had-footnote\"]::after { content: \"*\"; }</p> <p>#already-had-footnote::before { content: \"*\"; } &lt;/style&gt;</p> <p>2025 is over, we're deep in the winter, and I'm missing my garden. What better time to review what happened this year and reminesce about back when things weren't gray, cold, and dead?</p> <h2>Native Plants</h2> <p>I'm very passionate about native plants and insects…</p>"
+    },
+    {
+      "link": "https://geyer.dev/blog/micro-optimizing-boolean-to-int",
+      "title": "Micro-optimizing boolean-to-int conversions for... fun?",
+      "description": "Who doesn't love a little micro-optimization? I love messing around with in my side projects to push the performance as far as I can. I'm currently working on an RSS feed reader which uses IndexedDB , and as it turns out IDB doesn't allow boolean values to be indexed. This meant that I had to start representing a boolean value as the numbers 0 or 1 , and this raised an important question: what is the absolutely blazing-est fast-est-est way to coerce a boolean value into an integer in JavaScript?",
+      "date": "2025-03-17",
+      "topics": [
+        "binary-bits",
+        "optimization"
+      ],
+      "description_html": "<p>Who doesn't love a little micro-optimization? I love messing around with in my side projects to push the performance as far as I can. I'm currently working on an RSS feed reader which uses <code>IndexedDB</code>, and as it turns out IDB doesn't allow boolean values to be indexed.</p> <p>This meant that I had to start representing a boolean value as the numbers <code>0</code> or <code>1</code>, and this raised an important question: what is the absolutely blazing-est fast-est-est way to coerce a boolean value into an integer in JavaScript?</p> <h2>T…</h2>"
+    },
+    {
+      "link": "https://geyer.dev/blog/windows-flag-emojis",
+      "title": "The dumb reason why flag emojis aren't working on your site in Chrome on Windows",
+      "description": "So, you thought you'd be fancy and use cute little flag emojis in your UI as extra decoration to go along with country/language options. It's perfect; it provides an extra visual cue to help users quickly find the country they're looking for, and it just looks nice. You can even dynamically derive country flag emojis from region codes with a simple code snippet, super cool! // The offset to shift the ASCII code of each character in an ISO country code string by // to derive the equivalent flag e",
+      "date": "2025-01-29",
+      "topics": [
+        "emoji",
+        "unicode"
+      ],
+      "description_html": "<p>So, you thought you'd be fancy and use cute little flag emojis in your UI as extra decoration to go along with country/language options. It's perfect; it provides an extra visual cue to help users quickly find the country they're looking for, and it just looks nice.</p> <p>You can even dynamically derive country flag emojis from region codes with a simple code snippet, super cool!</p> <pre><code>// The offset to shift the ASCII code of each character in an ISO country code string by\n// to derive the equivalent flag e…</code></pre>"
+    }
+  ]
+}

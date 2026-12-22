@@ -1,0 +1,33 @@
+{
+  "url": "https://www.mindfruit.co.uk/index.xml",
+  "posts": [
+    {
+      "link": "https://www.mindfruit.co.uk/posts/2026/11/a-code-comment-prototype/",
+      "title": "Literate Programming Revisited",
+      "description": "What if we agreed that it was OK to have really long end-of-line comments? What if to each of our beloved editors we add a plugin to separate code from comments and displayed them in a synchronised, side-by-side view? This isn’t an editor, it’s just a demo of how it could look.",
+      "date": "2026-11-25",
+      "topics": []
+    },
+    {
+      "link": "https://www.mindfruit.co.uk/posts/2025/10/magic-buffers-and-io-uring-write-fixed/",
+      "title": "Magic Buffers and io_uring Registered Buffers",
+      "description": "There’s a really cool little mmap gadget that maps the same underlying memory region into two contiguous virtual memory address ranges. When you write past the end of the first mapped region, the remaining bytes end up in the second mapped region ( and at the start of the first one). Fabien Giesen calls this a “ Magic Ring Buffer ”, which is good enough for me. I wondered whether the virtual memory contortions would survive contact with IO Uring’s registered buffers. It turns out (spoiler alert)",
+      "date": "2025-10-17",
+      "topics": [
+        "computer-memory",
+        "buffers"
+      ]
+    },
+    {
+      "link": "https://www.mindfruit.co.uk/posts/2025/10/shared-memory-tickerplant-log-files/",
+      "title": "Shared Memory Tickerplant Log Files",
+      "description": "I posted recently about making kdb+ go faster . I forgot to mention shunning TCP and using shared memory as the transport layer. This has been around for ages and is the technology which underpins low-latency approaches like Pete Lawrey’s Chronicle Queue . You have choices about whether to make the file durable or in-memory only. We could simply use a shared library to write from kdb to such a thing, and enable simple interoperability with clients written in other languages. However, using a for",
+      "date": "2025-10-07",
+      "topics": [
+        "logging",
+        "files",
+        "databases"
+      ]
+    }
+  ]
+}

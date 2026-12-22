@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.dawnofthe.dad/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.dawnofthe.dad/posts/tessera/",
+      "title": "Tessera: The Solver",
+      "description": "Tessera is a daily shape-packing puzzle. Each board starts with a small grid, blocks off cutouts around the edges plus one to three fixed squares inside, and hands you a tray of 3- to 5-square pieces (polyominoes) to rotate, flip, and fit into every open square with no gaps. Because the largest board is 7x7, all 49 squares fit inside a single 64-bit integer ( uint64 ) - one bit per square. That lets the Go solver reuse the same bitmask machinery to solve boards, grade daily puzzles, and power li",
+      "date": "2026-12-08",
+      "topics": [
+        "geometry",
+        "puzzles"
+      ],
+      "description_html": " <img src=\"https://blog.dawnofthe.dad/tessera-solver-header.svg\"> <p><a href=\"https://dawnofthe.dad/tessera\">Tessera</a> is a daily shape-packing puzzle. Each board starts with a small grid, blocks off cutouts around the edges plus one to three fixed squares inside, and hands you a tray of 3- to 5-square pieces (polyominoes) to rotate, flip, and fit into every open square with no gaps.</p> <p>Because the largest board is 7x7, all 49 squares fit inside a single 64-bit integer (<code>uint64</code>) - one bit per square. That lets the Go solver reuse the same <a href=\"https://blog.dawnofthe.dad/posts/bitmask-propagation/\">bitmask machinery</a> to solve boards, grade daily puzzles, and power live…</p>"
+    },
+    {
+      "link": "https://blog.dawnofthe.dad/posts/all-different-variants-revisited/",
+      "title": "All-Different Variants, Revisited",
+      "description": "A while back, I compared five implementations of the all-different constraint on generalized NxN Sudokus: Binary, Basic, Sparse, Pigeonhole, and Bipartite. The takeaway back then was a fairly tidy trade-off. Sparse and Basic were fastest on 16x16 grids, Binary dragged under the weight of too many small constraints, Pigeonhole held up reasonably well as grids grew, and Bipartite pulled away on 25x25 and 36x36 with steady, predictable runtimes. Since then, the solver went through a heavy optimizat",
+      "date": "2026-12-05",
+      "topics": [
+        "algorithm-problems"
+      ],
+      "description_html": " <img src=\"https://blog.dawnofthe.dad/all-different-revisited-header.svg\"> <p>A while back, I <a href=\"https://blog.dawnofthe.dad/posts/all-different-variants/\">compared five implementations of the <em>all-different</em> constraint</a> on generalized NxN Sudokus: Binary, Basic, Sparse, Pigeonhole, and Bipartite. The takeaway back then was a fairly tidy trade-off. Sparse and Basic were fastest on 16x16 grids, Binary dragged under the weight of too many small constraints, Pigeonhole held up reasonably well as grids grew, and Bipartite pulled away on 25x25 and 36x36 with steady, predictable runtimes.</p> <p>Since then, the solver went through a <a href=\"https://blog.dawnofthe.dad/posts/faster-search/\">heavy optimizat…</a></p>"
+    },
+    {
+      "link": "https://blog.dawnofthe.dad/posts/solitude-oracle-and-strategist/",
+      "title": "Solitude, Part 3: The Oracle",
+      "description": "In Part 1 and Part 2 , we built the island generator, live hints, and 2.5D canvas for Solitude . Rather than a public leaderboard, finishing Day 28 compares your score against two AI bots on the exact same island and weather schedule (with full move-by-move replays): Master Strategist plays under the same fog of war and short weather forecast as a human. Island Oracle sees the entire 21x19 map and all 28 days of weather from Day 1. At first glance, Oracle sounds like the easy half of that pair:",
+      "date": "2026-12-04",
+      "topics": [
+        "islands"
+      ],
+      "description_html": " <img src=\"https://blog.dawnofthe.dad/solitude-oracle-header.svg\"> <p>In <a href=\"https://blog.dawnofthe.dad/posts/solitude-island-and-charter-solver/\">Part 1</a> and <a href=\"https://blog.dawnofthe.dad/posts/solitude-diorama-and-ux/\">Part 2</a>, we built the island generator, live hints, and 2.5D canvas for <a href=\"https://dawnofthe.dad/solitude\">Solitude</a>. Rather than a public leaderboard, finishing Day 28 compares your score against two AI bots on the exact same island and weather schedule (with full move-by-move replays):</p> <ul> <li><strong>Master Strategist</strong> plays under the same fog of war and short weather forecast as a human.</li> <li><strong>Island Oracle</strong> sees the entire 21x19 map and all 28 days of weather from Day 1.</li> </ul> <p>At first glance, Oracle sounds like the easy half of that pair: a…</p>"
+    }
+  ]
+}

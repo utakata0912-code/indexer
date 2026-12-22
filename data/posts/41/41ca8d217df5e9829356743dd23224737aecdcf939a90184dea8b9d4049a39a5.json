@@ -1,0 +1,38 @@
+{
+  "url": "https://nac-l.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html",
+      "title": "Deobfuscating Luraph: Lifting Lua to LLVM, Then Letting AI Try",
+      "description": "Intro The Lua Lifter — luau-rewrite Using AI to deobfuscate it AI Rewriting AI-assisted deobfuscation Recovering luaobfuscator Recovering Luraph #1 Recovering Luraph #2 Actually removing the VM VM-free isn’t readable So does v2 actually work? Still not done What I learned about using AI for this Closing Intro A while back, I was playing World of Warcraft with a friend. We used Hekili , a Lua addon that recommends which ability to use next. Recommending a spell and automatically casting it are tw",
+      "date": "2026-10-12",
+      "topics": [
+        "lua",
+        "using-ai"
+      ],
+      "description_html": "<ul> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#intro\">Intro</a></li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#the-lua-lifter--luau-rewrite\">The Lua Lifter — luau-rewrite</a></li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#using-ai-to-deobfuscate-it\">Using AI to deobfuscate it</a> <ul> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#ai-rewriting\">AI Rewriting</a></li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#ai-assisted-deobfuscation\">AI-assisted deobfuscation</a></li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#recovering-luaobfuscator\">Recovering luaobfuscator</a></li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#recovering-luraph-1\">Recovering Luraph #1</a></li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#recovering-luraph-2\">Recovering Luraph #2</a> <ul> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#actually-removing-the-vm\">Actually removing the VM</a></li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#vm-free-isnt-readable\">VM-free isn’t readable</a></li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#so-does-v2-actually-work\">So does v2 actually work?</a></li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#still-not-done\">Still not done</a></li> </ul> </li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#what-i-learned-about-using-ai-for-this\">What I learned about using AI for this</a></li> </ul> </li> <li><a href=\"https://nac-l.github.io/2026/10/12/deobfuscating-luraph.html#closing\">Closing</a></li> </ul> <h1>Intro</h1> <p>A while back, I was playing World of Warcraft with a friend. We used <a href=\"https://github.com/Hekili/hekili\">Hekili</a>, a Lua addon that recommends which ability to use next. Recommending a spell and automatically casting it are two…</p>"
+    },
+    {
+      "link": "https://nac-l.github.io/2026/05/09/static-devirtualization-of-themida.html",
+      "title": "Static Devirtualization of Themida",
+      "description": "I co-authored a new article with IDontCode on the Aftermath Labs blog: Static Devirtualization of Themida The article demonstrates devirtualization of CodeVirtualizer/Themida protected code. The techniques apply to pretty much every virtual machine based obfuscator (VMProtect, VxLang, EagleVM, …), requiring only minor modifications for each. It covers: Guided symbolic evaluation: lifting native instructions into an IR and concretizing control flow as optimizations resolve unknown branch destinat",
+      "date": "2026-05-09",
+      "topics": [
+        "malware",
+        "compilers"
+      ],
+      "description_html": "<p>I co-authored a new article with <a href=\"https://aftermathlabs.net/authors/idontcode/\">IDontCode</a> on the Aftermath Labs blog:</p> <h3><a href=\"https://aftermathlabs.net/blog/09/05/2026/\">Static Devirtualization of Themida</a></h3> <p>The article demonstrates devirtualization of CodeVirtualizer/Themida protected code. The techniques apply to pretty much every virtual machine based obfuscator (VMProtect, VxLang, EagleVM, …), requiring only minor modifications for each.</p> <p>It covers:</p> <ul> <li><strong>Guided symbolic evaluation:</strong> lifting native instructions into an IR and concretizing control flow as optimizations resolve unknown branch destinat…</li></ul>"
+    },
+    {
+      "link": "https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html",
+      "title": "When Dragons Fight Back: Logic Assisted Reversal Program (L.A.R.P.) and Super Learning Optimized Program (S.L.O.P.)",
+      "description": "Table Of Contents Table Of Contents Intro Awakening the Dragon The three headed dragon 🐉🐉🐉 Forging the Dragon Slaying Sword Logic Assisted Reversal Program (L.A.R.P.) SAT Solver Lifter Super Learning Optimized Program (S.L.O.P.) When Dragons Fight Back The End Special Thanks Intro ⚡ Today, we delve in the realm of amazing devirtualization of Virtual Machines and Artificial Intelligence. 🔍 We will be focusing on a comprehensive framework called “VMDragonSlayer”, an advanced open-source tool desig",
+      "date": "2025-10-14",
+      "topics": [
+        "game-ai",
+        "dragons"
+      ],
+      "description_html": "<h1>Table Of Contents</h1> <ul> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#table-of-contents\">Table Of Contents</a></li> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#intro\">Intro</a></li> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#awakening-the-dragon\">Awakening the Dragon</a></li> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#the-three-headed-dragon-\">The three headed dragon 🐉🐉🐉</a></li> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#forging-the-dragon-slaying-sword\">Forging the Dragon Slaying Sword</a> <ul> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#logic-assisted-reversal-program-larp\">Logic Assisted Reversal Program (L.A.R.P.)</a> <ul> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#sat-solver\">SAT Solver</a></li> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#lifter\">Lifter</a></li> </ul> </li> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#super-learning-optimized-program-slop\">Super Learning Optimized Program (S.L.O.P.)</a></li> </ul> </li> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#when-dragons-fight-back\">When Dragons Fight Back</a></li> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#the-end\">The End</a></li> <li><a href=\"https://nac-l.github.io/2025/10/14/When-Dragons-Fight-Back.html#special-thanks\">Special Thanks</a></li> </ul> <h1>Intro</h1> <p>⚡ Today, we delve in the realm of amazing devirtualization of Virtual Machines and Artificial Intelligence.</p> <p>🔍 We will be focusing on a comprehensive framework called “VMDragonSlayer”, an advanced open-source tool desig…</p>"
+    }
+  ]
+}

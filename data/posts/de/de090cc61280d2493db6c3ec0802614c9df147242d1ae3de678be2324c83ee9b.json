@@ -1,0 +1,36 @@
+{
+  "url": "https://shlee.fedipress.au/feed/atom/",
+  "posts": [
+    {
+      "link": "https://shlee.fedipress.au/2026/mastodon-anti-spam-search-toots-for-strings-ruby-script/",
+      "title": "Mastodon: Anti-spam “search toots for strings” ruby script",
+      "description": "pattern = 'google\\.[a-z.]+/share\\.google\\?' scope = :local # :local or :remote (anything else for both). since = 90.days.ago # set to nil to search all time (slow on a big instance) statuses = Status.unscoped .joins(:account) .where(deleted_at: nil) .where('statuses.text ~* ?', pattern) statuses = statuses.where('statuses.created_at > ?', since) if since statuses = statuses.where(accounts: { domain: nil }) if scope == :local statuses = statuses.where.not(accounts: { domain: nil }) if scope == :r",
+      "date": "2026-12-01",
+      "topics": [
+        "ruby-on-rails"
+      ],
+      "description_html": " <pre><code>pattern = 'google\\.[a-z.]+/share\\.google\\?'\nscope = :local          # :local or :remote (anything else for both).\nsince = 90.days.ago    # set to nil to search all time (slow on a big instance)\n\nstatuses = Status.unscoped\n                 .joins(:account)\n                 .where(deleted_at: nil)\n                 .where('statuses.text ~* ?', pattern)\n\nstatuses = statuses.where('statuses.created_at &gt; ?', since) if since\n\nstatuses = statuses.where(accounts: { domain: nil })     if scope == :local\nstatuses = statuses.where.not(accounts: { domain: nil }) if scope == :r…</code></pre>"
+    },
+    {
+      "link": "https://shlee.fedipress.au/2026/proxmox-secureboot-common-mistakes/",
+      "title": "Proxmox Secureboot: Common mistakes",
+      "description": "Linux UEFI with secureboot won’t boot You have likely clicked the `pre-enrolled-keys` on the EFI disk. FIX 1. Shut the VM down. 2. Hardware → select the EFI Disk → Remove. 3. Add → EFI Disk again, storage of your choice, and untick \"Pre-Enroll keys\". 4. Start it again.",
+      "date": "2026-12-01",
+      "topics": [
+        "uefi",
+        "proxmox"
+      ],
+      "description_html": " <h1>Linux UEFI with secureboot won’t boot</h1> <p>You have likely clicked the `pre-enrolled-keys` on the EFI disk.</p> <p>FIX</p> <pre><code>1. Shut the VM down.\n2. Hardware → select the EFI Disk → Remove.\n3. Add → EFI Disk again, storage of your choice, and untick \"Pre-Enroll keys\".\n4. Start it again.</code></pre> <p></p> "
+    },
+    {
+      "link": "https://shlee.fedipress.au/2026/proxmox-9-making-a-template-vm-using-the-ubuntu-cloudimage/",
+      "title": "Proxmox 9: Making a template VM using the Ubuntu cloudimage.",
+      "description": "This is the standard boring part of creating the template VM. wget https://cloud-images.ubuntu.com/resolute/current/resolute-server-cloudimg-amd64.img qm create 997 \\ --name ubuntu-26-04-cloudimage \\ --machine q35 \\ --bios ovmf \\ --memory 2048 \\ --balloon 2048 \\ --cores 4 \\ --cpu x86-64-v3,flags=+aes \\ --net0 virtio,bridge=vmbr0,firewall=true,queues=4 \\ --scsihw virtio-scsi-single \\ --agent enabled=1 \\ --serial0 socket \\ --vga serial0 \\ --ostype l26 \\ --ide2 local-btrfs:cloudinit \\ --tpmstate0 l",
+      "date": "2026-09-30",
+      "topics": [
+        "proxmox"
+      ],
+      "description_html": " <p>This is the standard boring part of creating the template VM.</p> <pre><code>wget https://cloud-images.ubuntu.com/resolute/current/resolute-server-cloudimg-amd64.img\n\nqm create 997 \\\n  --name ubuntu-26-04-cloudimage \\\n  --machine q35 \\\n  --bios ovmf \\\n  --memory 2048 \\\n  --balloon 2048 \\\n  --cores 4 \\\n  --cpu x86-64-v3,flags=+aes \\\n  --net0 virtio,bridge=vmbr0,firewall=true,queues=4 \\\n  --scsihw virtio-scsi-single \\\n  --agent enabled=1 \\\n  --serial0 socket \\\n  --vga serial0 \\\n  --ostype l26 \\\n  --ide2 local-btrfs:cloudinit \\\n  --tpmstate0 l…</code></pre>"
+    }
+  ]
+}

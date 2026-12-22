@@ -1,0 +1,37 @@
+{
+  "url": "https://www.daniellittle.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://daniellittle.dev/embedded-bff",
+      "title": "The Embedded BFF: Keep Your Tokens Out of the Browser",
+      "description": "I’ve been building Praisable , but I noticed I was being logged out every day. Nothing was broken. It was a standard React single-page app using MSAL.js, an authorization code flow with PKCE, and tokens in the browser. That design is widely used, well documented, and, as it turns out, no longer what the OAuth standards recommend for most browser apps. In this post I want to share a better alternative: the Backend-for-Frontend (BFF) pattern with SameSite cookies. It’s more secure, it’s simpler fo",
+      "date": "2026-12-13",
+      "topics": [
+        "auth-tokens",
+        "react",
+        "oauth"
+      ],
+      "description_html": "<p>I’ve been building <a href=\"https://praisable.dev\">Praisable</a>, but I noticed I was being logged out every day. Nothing was broken. It was a standard React single-page app using MSAL.js, an authorization code flow with PKCE, and tokens in the browser. That design is widely used, well documented, and, as it turns out, no longer what the OAuth standards recommend for most browser apps.</p> <p>In this post I want to share a better alternative: the Backend-for-Frontend (BFF) pattern with <code>SameSite</code> cookies. It’s more secure, it’s simpler for…</p>"
+    },
+    {
+      "link": "https://daniellittle.dev/dont-ignore-your-functions",
+      "title": "Don't Ignore Your Functions",
+      "description": "Ignoring return values can often be dangerous in subtle ways but you may be so used to doing it that you don’t even notice anymore. It’s likely that at some point you have run into an issue caused by forgetting to use the return value of a function. It’s even more likely you throw away the return values of functions without thinking too much about it. Most of the time there’s no real impact of doing so, and if there is it’s certainly not immediate. But if you find yourself doing this often it is",
+      "date": "2020-10-05",
+      "topics": [
+        "functions"
+      ],
+      "description_html": "<p>Ignoring return values can often be dangerous in subtle ways but you may be so used to doing it that you don’t even notice anymore. It’s likely that at some point you have run into an issue caused by forgetting to use the return value of a function. It’s even more likely you throw away the return values of functions without thinking too much about it. Most of the time there’s no real impact of doing so, and if there is it’s certainly not immediate. But if you find yourself doing this often it is…</p>"
+    },
+    {
+      "link": "https://daniellittle.dev/type-safe-hypermedia-controls",
+      "title": "Type-Safe Hypermedia Controls",
+      "description": "Hypermedia Controls in REST provide links and actions with each response pointing to related resources. This concept is a powerful tool that enables the server to remain in control of links and access. If you’re not sure what I mean by this, take a moment to read my previous article on my approach regarding Practical Hypermedia Controls . Enter Typescript. Adding types to JavaScript allows us to write safer code, so naturally I wanted to figure out how to make a Hypermedia Controls type-safe. Ty",
+      "date": "2020-07-12",
+      "topics": [
+        "javascript"
+      ],
+      "description_html": "<p>Hypermedia Controls in REST provide links and actions with each response pointing to related resources. This concept is a powerful tool that enables the server to remain in control of links and access. If you’re not sure what I mean by this, take a moment to read my previous article on my approach regarding <a href=\"https://daniellittle.dev/practical-hypermedia-controls\">Practical Hypermedia Controls</a>.</p> <p>Enter Typescript. Adding types to JavaScript allows us to write safer code, so naturally I wanted to figure out how to make a Hypermedia Controls type-safe. Typ…</p>"
+    }
+  ]
+}

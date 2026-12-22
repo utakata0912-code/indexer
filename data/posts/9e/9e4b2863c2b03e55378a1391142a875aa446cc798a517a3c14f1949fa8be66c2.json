@@ -1,0 +1,35 @@
+{
+  "url": "https://updown.io/blog.rss",
+  "posts": [
+    {
+      "link": "https://updown.io/blog/introducing-internet-rip",
+      "title": "Introducing internet.rip: a status page for the whole internet",
+      "description": "Introducing internet.rip: a status page for the whole internet When one of your checks goes down, the first question is usually \"is it my server, or is it the internet? \" 🤔 Answering that is not always easy and sometimes involves opening a dozen tabs: status pages, Twitter (sorry, X), outage trackers, Hacker News, looking glass, reddit… So I wanted to build a single page that gives a quick overview: internet.rip (×_×) The goal The goal is a simple, high-level status page for the internet itself,",
+      "date": "2026-12-15",
+      "topics": [
+        "internet",
+        "the-web"
+      ]
+    },
+    {
+      "link": "https://updown.io/blog/ruby-4-0-upgrade-faster-but-more-memory-growth",
+      "title": "Ruby 4.0 upgrade: faster, but more memory growth",
+      "description": "Upgrading to Ruby 4.0 (from 3.3) made the updown.io Sidekiq workers 15% faster in my benchmark (yay 🎉) but one day after deploying it, my servers started running low on memory. Here's how I tracked it down to a change in the Ruby 4.0 garbage collector, and the \"fix\". In 2024 I upgraded from Ruby 3.1 to 3.3 (after some weird results ) and the results in production were great. Two years later, it was time for the next big jump. 1. The upgrade The upgrade itself was pretty smooth (still with jemall",
+      "date": "2026-11-21",
+      "topics": [
+        "ruby"
+      ]
+    },
+    {
+      "link": "https://updown.io/blog/asynchronous-render-but-faster-and-without-xhr-ajax-turbo",
+      "title": "Asynchronous render, but faster, and without XHR/AJAX/Turbo",
+      "description": "I've been using a simple trick on updown.io since May 2015 to make pages feel faster without doing much work. And I extracted it as a gem so you can too. It's called render-later and I thought it deserved a quick write-up (better late than never). The problem You know that annoying moment when you're building a dashboard and there's one metric that takes 200ms to compute? Maybe it's a database aggregation, an API call to some external service, or just a heavy calculation. The rest of your page i",
+      "date": "2026-03-18",
+      "topics": [
+        "web-performance",
+        "rendering",
+        "async-programming"
+      ]
+    }
+  ]
+}

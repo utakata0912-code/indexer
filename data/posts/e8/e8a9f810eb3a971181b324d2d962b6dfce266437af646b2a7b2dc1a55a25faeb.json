@@ -1,0 +1,38 @@
+{
+  "url": "https://rjp.io/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://rjp.io/blog/2026-07-19-how-much-do-registers-matter",
+      "title": "How much do register counts matter?",
+      "description": "The other day I started thinking about registers for some reason (I need more exciting hobbies). How important are register counts to the performance of a machine? What would happen if you took architectural registers away from a modern PC? Various papers have looked into this in the past, but new processors have far more physical registers and deep rename buffers so I was curious how relevant it was today. I had Claude prepare a write-up to see what the current state is. It uses gcc's -ffixed-<",
+      "date": "2026-07-19",
+      "topics": [
+        "performance",
+        "cpus"
+      ],
+      "description_html": "<p>The other day I started thinking about registers for some reason (I need more exciting hobbies). How important are register counts to the performance of a machine? What would happen if you took architectural registers away from a modern PC? Various papers have looked into this in the past, but new processors have far more physical registers and deep rename buffers so I was curious how relevant it was today.</p> <p>I had Claude prepare a write-up to see what the current state is. It uses gcc's <code>-ffixed-&lt;…</code></p>"
+    },
+    {
+      "link": "https://rjp.io/blog/2026-07-19-register-deprivation",
+      "title": "Register deprivation: spills and runtime under forced register scarcity",
+      "description": "Intel Xeon E-2236 @ 3.40GHz · gcc 15.2.0 · 2026-07-13 We compiled nine small kernels while progressively reserving registers with gcc -ffixed-<reg> , then measured spills and runtime on one machine. Reserving registers reliably increases spills, but the static spill count is a weak predictor of the runtime cost, and one kernel gains 23 spills with no slowdown at all. Code is at https://github.com/rjpower/spillbench ; the numbers behind every figure below are in results.json . TL;DR Removing regi",
+      "date": "2026-07-19",
+      "topics": [
+        "cpus",
+        "memory-management",
+        "performance"
+      ],
+      "description_html": "<p>Intel Xeon E-2236 @ 3.40GHz · gcc 15.2.0 · 2026-07-13</p> <p>We compiled nine small kernels while progressively reserving registers with <code>gcc -ffixed-&lt;reg&gt;</code>, then measured spills and runtime on one machine. Reserving registers reliably increases spills, but the static spill count is a weak predictor of the runtime cost, and one kernel gains 23 spills with no slowdown at all.</p> <p>Code is at <a href=\"https://github.com/rjpower/spillbench\">https://github.com/rjpower/spillbench</a>; the numbers behind every figure below are in <a href=\"https://rjp.io/blog-assets/spillbench/results.json\"><code>results.json</code></a>.</p> <h2>TL;DR</h2> <ul> <li>Removing registe…</li></ul>"
+    },
+    {
+      "link": "https://rjp.io/blog/2026-07-10-the-unreasonable-effectiveness-of-an-agent-in-a-directory",
+      "title": "The Unreasonable Effectiveness of an Agent in a Directory",
+      "description": "Like many others, I've played around with the \"remote\" functionality of various agents. For the most part, I found the utility somewhat uninspiring versus, say, a tmux session. In practice, for work , I just found I often wanted to be at my computer anyway. Then I decided the other day that I might want to have an editor for this blog, but I kept forgetting to add it, so I just added a Claude remote session for my site root at some point so I could get to it later. That's when I realized that ha",
+      "date": "2026-07-10",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Like many others, I've played around with the \"remote\" functionality of various agents. For the most part, I found the utility somewhat uninspiring versus, say, a tmux session. In practice, for <em>work</em>, I just found I often wanted to be at my computer anyway.</p> <p>Then I decided the other day that I might want to have an editor for this blog, but I kept forgetting to add it, so I just added a Claude remote session for my site root at some point so I could get to it later.</p> <p>That's when I realized that hav…</p>"
+    }
+  ]
+}

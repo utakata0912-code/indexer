@@ -1,0 +1,32 @@
+{
+  "url": "https://ben.cates.fm/rss/",
+  "posts": [
+    {
+      "link": "https://ben.cates.fm/i-let-ai-set-up-a-server-it-was-mining-monero-within-hours/",
+      "title": "I let Codex set up a throwaway server. Within 48 hours it was mining Monero.",
+      "description": "TLDR I stood up a disposable server for an experiment, gave Codex SSH, and mostly ignored it. At some point Codex started Postgres in Docker with --network host and the very strong admin credentials of postgres/postgres. The host had no firewall. Within about 90 minutes scanners had found port 5432, and a few hours later someone had tried the incredibly difficult postgres/postgres combo, got the database superuser, and almost certainly turned that into shell with COPY ... FROM PROGRAM. They set",
+      "date": "2026-08-31",
+      "topics": [
+        "postgresql"
+      ]
+    },
+    {
+      "link": "https://ben.cates.fm/your-customers-probably-dont-care-about-ai/",
+      "title": "Your customers probably don't care about AI",
+      "description": "The other day I went to the gym for the first time in a really, really, really long time. (This is the part where I tell myself I'm getting back in shape. We'll see.) We were talking with the guy who works there about his crappy gym management system and you know what didn't come up? AI! He could not care less about AI. He doesn't think about it. He doesn't follow what shipped this week. He just cared that the system he was using was crappy. I live in a bubble where everyone is talking about the",
+      "date": "2026-06-03",
+      "topics": [
+        "ai-business"
+      ]
+    },
+    {
+      "link": "https://ben.cates.fm/boring-ops-01/",
+      "title": "Everyone builds now. what about my mom?",
+      "description": "My mom's name is Jane. She is in her mid 70s, used to be a nurse in a children's ER, and today she is the best grandma in the world, one of the best people I know and one of my best friends. She is also pretty good with technology. I don't mean she is about to switch to Ubuntu. But she can set up a Zoom, send emails, use a password manager, set up MFA, share Dropbox folders, send photos around, and do all the normal stuff people actually need a computer for. What she does not know is what Git is",
+      "date": "2026-05-19",
+      "topics": [
+        "computers"
+      ]
+    }
+  ]
+}

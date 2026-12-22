@@ -1,0 +1,38 @@
+{
+  "url": "https://briankhuu.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://briankhuu.com/blog/2026/04/05/proxmox-installation-flash-disk-issue-on-proxmox-ve-9-1-1/",
+      "title": "Proxmox Installation Flash Disk Issue On proxmox-ve_9.1-1",
+      "description": "Was trying Proxmox VE 9.1 ISO Installer on an old HP minipc and had issue of the iso not being found while booting to it. Initially tried ventoy, but it didn't work. Next was following the instruction Prepare Installation Media which recommends using dd like below (Tip: use lsblk to locate /dev/* block mount point): dd bs = 1M conv = fdatasync if = ./proxmox-ve_*.iso of = /dev/XYZ dd bs = 1M conv = fdatasync if = ./proxmox-ve_*.iso of = /dev/sdb Using this method I got a flash drive that has thi",
+      "date": "2026-04-05",
+      "topics": [
+        "proxmox",
+        "iso-images"
+      ],
+      "description_html": "<p>Was trying Proxmox VE 9.1 ISO Installer on an old HP minipc and had issue of the iso not being found while booting to it.</p> <p>Initially tried ventoy, but it didn't work.</p> <p>Next was following the instruction <a href=\"https://pve.proxmox.com/wiki/Prepare_Installation_Media\">Prepare Installation Media</a> which recommends using dd like below (Tip: use lsblk to locate <code>/dev/*</code> block mount point):</p> <pre><code>dd bs=1M conv=fdatasync if=./proxmox-ve_*.iso of=/dev/XYZ<br>dd bs=1M conv=fdatasync if=./proxmox-ve_*.iso of=/dev/sdb</code></pre> <p>Using this method I got a flash drive that has this output while tr…</p>"
+    },
+    {
+      "link": "https://briankhuu.com/blog/2026/01/02/concept-open-source-app-for-decentralised-reputation-boycott-recommendation-tracking-of-companies-and-products/",
+      "title": "concept: plural, voluntary, decentralized social credit system to rank parties, companies and products",
+      "description": "Proposal for an open, decentralized social credit system for publishing and consuming reputation, boycott, and recommendation data about organizations, political groups, companies, and products. Anyone can publish a static reputation file; anyone can build a client. Users choose which sources they trust, with no central server, no mandatory account, and no enforced ideology. There is already boycott apps and voting recommendation website, in addition to even more centralised or state wide concep",
+      "date": "2026-01-02",
+      "topics": [
+        "security",
+        "social-media"
+      ],
+      "description_html": "<p>Proposal for an open, decentralized social credit system for publishing and consuming reputation, boycott, and recommendation data about organizations, political groups, companies, and products.</p> <p>Anyone can publish a static reputation file; anyone can build a client.</p> <p>Users choose which sources they trust, with no central server, no mandatory account, and no enforced ideology.</p> <p>There is already boycott apps and voting recommendation website, in addition to even more centralised or state wide concep…</p>"
+    },
+    {
+      "link": "https://briankhuu.com/blog/2026/01/02/concept-mdns-local-search-engine/",
+      "title": "concept: mdns local search engine",
+      "description": "What if we can add additional metadata and records into mdns standard to make it easier to have a local 'webapp' or search engine. This is an open idea, so feel free to develop it. I would like mdns to have the capability for me to create a local web search engine that can do two things targeted for human use: Directory listing of all *.local web server Search capability of searching individual local web servers What I'm envisioning is that we have two different standards here. So let's split th",
+      "date": "2026-01-02",
+      "topics": [
+        "dns",
+        "search"
+      ],
+      "description_html": "<p>What if we can add additional metadata and records into mdns standard to make it easier to have a local 'webapp' or search engine.</p> <p>This is an open idea, so feel free to develop it.</p> <p>I would like mdns to have the capability for me to create a local web search engine that can do two things targeted for human use:</p> <ul> <li> <p>Directory listing of all <code>*.local</code> web server</p> </li> <li> <p>Search capability of searching individual local web servers</p> </li> </ul> <p>What I'm envisioning is that we have two different standards here. So let's split th…</p>"
+    }
+  ]
+}

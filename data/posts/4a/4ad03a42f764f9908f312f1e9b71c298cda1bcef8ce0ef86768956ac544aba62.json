@@ -1,0 +1,33 @@
+{
+  "url": "https://amohan.dev/feed",
+  "posts": [
+    {
+      "link": "https://amohan.dev/blog/2026/libero-warp-mjx-rdna4/",
+      "title": "I ran 130 robot manipulation tasks in parallel on a $700 GPU",
+      "description": "TL;DR: I ported all 130 LIBERO robot manipulation tasks to MuJoCo Warp and ran them on one RX 9070 XT ($700, 16 GB). Physics hits 17,137 env-steps/s at 2,048 worlds, against 38 env-steps/s on CPU. A BC transformer scores 42.5% on Warp against 50% on CPU. Code: poad42/libero_mjx . LIBERO is the benchmark I keep coming back to. It’s 130 robot manipulation tasks across five suites (spatial, object, goal, scene10, and scene90), each with human demonstrations and a language goal, and it’s the standar",
+      "date": "2026-10-06",
+      "topics": [
+        "gpu",
+        "benchmarks"
+      ]
+    },
+    {
+      "link": "https://amohan.dev/blog/2026/opening-the-black-box-a-year-building-an-open-compiler-for-the-rk3588-npu/",
+      "title": "Opening the black box: a year building an open compiler for the RK3588 NPU",
+      "description": "Last year I wrote about hacking the RK3588 NPU to run a vision transformer. The chip’s own SDK refused to run the model, so I reverse-engineered the hardware limits and rewrote the graph by hand to make the closed toolchain cooperate. It worked. It was also fragile, because the toolchain stayed a black box. This year I went further. Instead of fighting the black box, I opened it. I reverse-engineered the register commands the NPU actually executes, then built a compiler and runtime that talk to",
+      "date": "2026-08-18",
+      "topics": [
+        "bugs"
+      ]
+    },
+    {
+      "link": "https://amohan.dev/blog/2026/opennpu-v1-0-open-compiler-runtime-rk3588-npu/",
+      "title": "OpenNPU v1.0: an open compiler and runtime for the RK3588 NPU",
+      "description": "OpenNPU is an open-source compiler and runtime for the Rockchip RK3588’s Neural Processing Unit. It compiles models from ONNX, PyTorch, or JAX down to the NPU’s register commands and runs them through the public DRM ioctl interface. There is no closed toolkit and no librknnrt in the running path. The code is MIT licensed at github.com/poad42/opennpu_rk3588 . This is the technical background. It covers the hardware contract, the wire format, the compiler pipeline, and the runtime. The hardware co",
+      "date": "2026-08-18",
+      "topics": [
+        "software"
+      ]
+    }
+  ]
+}

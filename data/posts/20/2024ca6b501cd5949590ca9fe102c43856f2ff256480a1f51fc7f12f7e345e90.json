@@ -1,0 +1,36 @@
+{
+  "url": "https://dev.arie.bovenberg.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://dev.arie.bovenberg.net/blog/pendulum-cursed-plus-operator/",
+      "title": "Why Pendulum had to write the most cursed `+` operator in all of Python",
+      "description": "Pendulum is a popular Python library for working with datetimes. Until version 3.3, its + operator was unusual, even for a datetime library: when you added a timedelta to a Pendulum DateTime , it consulted the call stack to decide which answer to give you. What? And why? The hack itself is gone now, but the design behind it still has impact on your code. Update (13 October 2026): Pendulum 3.3 has removed the call-stack check, using the fix described below . The rest of this post describes 3.2.0,",
+      "date": "2026-10-06",
+      "topics": [
+        "python",
+        "pendulums"
+      ],
+      "description_html": "<p><a href=\"https://pypi.org/project/pendulum/\">Pendulum</a> is a popular Python library for working with datetimes. Until version 3.3, its <code>+</code> operator was unusual, even for a datetime library: when you added a <code>timedelta</code> to a Pendulum <code>DateTime</code>, it consulted the <em>call stack</em> to decide which answer to give you. What? And why? The hack itself is gone now, but the design behind it still has impact on your code.</p> <p><em>Update (13 October 2026): Pendulum 3.3 has removed the call-stack check, using the fix described <a href=\"https://dev.arie.bovenberg.net/blog/pendulum-cursed-plus-operator/#did-pendulum-have-to\">below</a>. The rest of this post describes 3.2.0, a…</em></p>"
+    },
+    {
+      "link": "https://dev.arie.bovenberg.net/blog/still-use-init-py/",
+      "title": "`__init__.py` files are optional. Here’s why you should still use them",
+      "description": "If you’ve ever googled the question “Why do Python packages have empty __init__.py files?”, you could get the idea that Python packages wouldn’t work without them. This is a common misconception—they’ve been optional since Python 3.3! Why then, do most Python projects still have them? What are these files again? __init__.py files are often used to mark directories as Python packages. For example, a file structure like this: my_package/ __init__.py some_module.py will allow you to run: import my_",
+      "date": "2024-10-07",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>If you’ve ever googled the question “Why do Python packages have empty <code>__init__.py</code> files?”, you could get the idea that Python packages wouldn’t work without them. This is a common misconception—they’ve been optional since Python 3.3! Why then, do most Python projects still have them?</p> <h2>What are these files again?</h2> <p><code>__init__.py</code> files are often used to mark directories as Python packages. For example, a file structure like this:</p> <pre><code>my_package/\n    __init__.py\n    some_module.py\n</code></pre> <p>will allow you to run:</p> <pre><code>import my_…</code></pre>"
+    },
+    {
+      "link": "https://dev.arie.bovenberg.net/blog/python-datetime-pitfalls/",
+      "title": "Ten Python datetime pitfalls, and what libraries are (not) doing about it",
+      "description": "It’s no secret that the Python datetime library has its quirks. Not only are there probably more than you think; third-party libraries don’t address most of them! I created a new library to explore what a better datetime library could look like. Update (October 2026): this post is from early 2024, and a lot has happened since. For the current state of things, see the pitfalls of datetime in whenever’s documentation, which I keep up to date—along with detailed comparisons with Arrow and Pendulum",
+      "date": "2024-01-20",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>It’s no secret that the Python datetime library has its quirks. Not only are there probably more than you think; third-party libraries don’t address most of them! I created a <a href=\"https://github.com/ariebovenberg/whenever\">new library</a> to explore what a better datetime library could look like.</p> <p><em>Update (October 2026): this post is from early 2024, and a lot has happened since. For the current state of things, see <a href=\"https://whenever.readthedocs.io/en/latest/stdlib-pitfalls/index.html\">the pitfalls of <code>datetime</code></a> in whenever’s documentation, which I keep up to date—along with detailed comparisons with <a href=\"https://whenever.readthedocs.io/en/latest/why-not-arrow.html\">Arrow</a> and <a href=\"https://whenever.readthedocs.io/en/latest/why-not-pendulum.html\">Pendulum</a>.…</em></p>"
+    }
+  ]
+}

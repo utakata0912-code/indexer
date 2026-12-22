@@ -1,0 +1,36 @@
+{
+  "url": "https://asymmetric.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://asymmetric.github.io/2026/10/07/fixpoint/",
+      "title": "Fixpoint in NixOS",
+      "description": "It took me a while to finally get how fixpoint works in NixOS 1 . I’ve worked in a couple functional languages before Nix (Elixir, some Erlang), but the concept of fixpoint has never come up. Maybe it’s more common in Haskell-land? Not sure. In any case, in NixOS the concept comes up with regards to the module system, and it can be a bit inscrutable. You can totally /use/ the modulue system without ever fully understanding what a fixpoint is, and how it applies to the module system specifically",
+      "date": "2026-10-07",
+      "topics": [
+        "nix"
+      ],
+      "description_html": "<p>It took me a while to finally get how fixpoint works in NixOS<a href=\"https://asymmetric.github.io/2026/10/07/fixpoint/#fn:1\">1</a>. I’ve worked in a couple functional languages before Nix (Elixir, some Erlang), but the concept of fixpoint has never come up. Maybe it’s more common in Haskell-land? Not sure.</p> <p>In any case, in NixOS the concept comes up with regards to the module system, and it can be a bit inscrutable. You can totally /use/ the modulue system without ever fully understanding what a fixpoint is, and how it applies to the module system specifically –…</p>"
+    },
+    {
+      "link": "https://asymmetric.github.io/2021/05/31/remote-nix-builder/",
+      "title": "Evaluating the security implications of a company-wide Nix remote builder",
+      "description": "I am trying to test nix’s security properties in this scenario: A company with a remote Nix builder N users have ssh write access to the remote builder A user’s local machine is compromised, with the attacker having root access The attacker cannot SSH to the remote builder without user interaction (e.g. because of a YubiKey-backed SSH key) The builder is also used as a binary cache Question : can the attacker distribute tampered store paths to the rest of the company? To test this scenario, I’m",
+      "date": "2021-05-31",
+      "topics": [
+        "ssh",
+        "nix"
+      ],
+      "description_html": "<p>I am trying to test nix’s security properties in this scenario:</p> <ul> <li>A company with a remote Nix builder</li> <li><code>N</code> users have ssh write access to the remote builder</li> <li>A user’s local machine is compromised, with the attacker having root access</li> <li>The attacker cannot SSH to the remote builder without user interaction (e.g. because of a YubiKey-backed SSH key)</li> <li>The builder is also used as a binary cache</li> <li><strong>Question</strong>: can the attacker distribute tampered store paths to the rest of the company?</li> </ul> <p>To test this scenario, I’m t…</p>"
+    },
+    {
+      "link": "https://asymmetric.github.io/2019/12/21/nixos-rebuild/",
+      "title": "What happens when you run nixos-rebuild",
+      "description": "nixos-rebuild is the command you run to bring your system’s configuration in line with /etc/nixos/configuration.nix . What happens behind the scenes is the following: Your system configuration is evaluated This typically means evaluating /etc/nixos/configuration.nix in the context of a set of packages. The set of packages is the one pointed to by the NIX_PATH variable – specifically, the part after nixpkgs= : ❯ echo $NIX_PATH /home/asymmetric/.nix-defexpr/channels nixpkgs = /nix/var/nix/profiles",
+      "date": "2019-12-21",
+      "topics": [
+        "nix"
+      ],
+      "description_html": "<p><a href=\"https://github.com/NixOS/nixpkgs/blob/216f0e6ee4a65219f37caed95afda1a2c66188dc/nixos/modules/installer/tools/nixos-rebuild.sh\">nixos-rebuild</a> is the command you run to bring your system’s configuration in line with <code>/etc/nixos/configuration.nix</code>.</p> <p>What happens behind the scenes is the following:</p> <h1>Your system configuration is evaluated</h1> <p>This typically means evaluating <code>/etc/nixos/configuration.nix</code> in the context of a set of packages. The set of packages is the one pointed to by the <code>NIX_PATH</code> variable – specifically, the part after <code>nixpkgs=</code>:</p> <pre><code>❯ echo $NIX_PATH\n/home/asymmetric/.nix-defexpr/channels nixpkgs=/nix/var/nix/profiles/per…</code></pre>"
+    }
+  ]
+}

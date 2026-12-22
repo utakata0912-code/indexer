@@ -1,0 +1,38 @@
+{
+  "url": "https://sazak.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://sazak.io/talks/echo-episode-207-exploring-ebpf-summit-hackathon-winner-xgotop-2026-04-24",
+      "title": "eCHO Episode 207: Exploring eBPF Summit Hackathon Winner xgotop",
+      "description": "I joined Isovalent's eCHO Livestream to walk through xgotop, a Go runtime tracing tool I developed to observe goroutine lifecycles and memory allocations in near real time. I won the eBPF Summit '25 Hackathon with this project. I wrote about the design and development of xgotop, and how it uses eBPF uprobes to look inside the Go runtime, in Tracing Goroutines in Realtime with eBPF .",
+      "date": "2026-04-24",
+      "topics": [
+        "syscall-tracing",
+        "ebpf"
+      ],
+      "description_html": "<p>I joined Isovalent's eCHO Livestream to walk through xgotop, a Go runtime tracing tool I developed to observe goroutine lifecycles and memory allocations in near real time. I won the eBPF Summit '25 Hackathon with this project.</p> <p>I wrote about the design and development of xgotop, and how it uses eBPF uprobes to look inside the Go runtime, in <a href=\"https://sazak.io/articles/tracing-goroutines-in-realtime-with-ebpf-2026-03-31\">Tracing Goroutines in Realtime with eBPF</a>.</p> "
+    },
+    {
+      "link": "https://sazak.io/articles/tracing-goroutines-in-realtime-with-ebpf-2026-03-31",
+      "title": "Tracing Goroutines in Realtime with eBPF",
+      "description": "You've probably heard about eBPF before, it's getting more popular everyday with the extended observability and low-level control coverages it gets in Linux kernel. But did you know that eBPF can also look inside the Go runtime? Keep reading and I'll show you how we can use eBPF uprobes to trace goroutine lifecycle events and memory allocations as they happen, giving us a real-time view of what Go's scheduler is doing under the hood. Here's my latest side project, also a winner of the : xgotop .",
+      "date": "2026-03-31",
+      "topics": [
+        "ebpf",
+        "profiling"
+      ],
+      "description_html": "<p>You've probably heard about <a href=\"https://sazak.io/articles/an-applied-introduction-to-ebpf-with-go-2024-06-06\">eBPF</a> before, it's getting more popular everyday with the extended observability and low-level control coverages it gets in Linux kernel.</p> <p>But did you know that eBPF can also <strong>look inside</strong> the Go runtime?</p> <p>Keep reading and I'll show you how we can use eBPF uprobes to trace goroutine lifecycle events and memory allocations as they happen, giving us a real-time view of what Go's scheduler is doing under the hood.</p> <p>Here's my latest side project, also a winner of the : <code>xgotop</code>.…</p>"
+    },
+    {
+      "link": "https://sazak.io/articles/visual-guide-to-go-maps-hash-tables-2025-10-26",
+      "title": "Visual Guide to Go Maps: Hash Tables",
+      "description": "In the previous article , we explored how slices work under the hood. Today, we'll dive into another fundamental Go data structure: maps . We'll see how Go implements maps as hash tables, how they handle collisions, and how they grow dynamically. This will be a two part series. This first part will cover the old map implementation which was in use until Go 1.24. The second part will cover the new map implementation using swiss tables. The mini note below covers the basics of hash tables and how",
+      "date": "2025-10-26",
+      "topics": [
+        "golang",
+        "hashing"
+      ],
+      "description_html": "<p>In the <a href=\"https://sazak.io/articles/visual-guide-to-slices-in-go-2024-03-25\">previous article</a>, we explored how slices work under the hood. Today, we'll dive into another fundamental Go data structure: <strong>maps</strong>. We'll see how Go implements maps as hash tables, how they handle collisions, and how they grow dynamically.</p> <blockquote><p> This will be a two part series. This first part will cover the old <code>map</code> implementation which was in use until Go 1.24. The second part will cover the new <code>map</code> implementation using swiss tables. </p> </blockquote> <p>The mini note below covers the basics of hash tables and how th…</p>"
+    }
+  ]
+}

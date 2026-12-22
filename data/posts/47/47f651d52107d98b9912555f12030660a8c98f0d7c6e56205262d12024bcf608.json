@@ -1,0 +1,38 @@
+{
+  "url": "https://www.nite07.com/en/index.xml",
+  "posts": [
+    {
+      "link": "https://www.nite07.com/en/posts/tailscale-direct-connection/",
+      "title": "Troubleshooting Tailscale IPv6 direct connections",
+      "description": "Two machines keep landing on peer-relay or DERP no matter how often you ping them. Latency starts at 289ms. The link itself is fine and nothing dropped offline, the connection just never goes direct. Before touching NAT or hole-punch settings, check what the far side actually reported. Most of the time its tailscaled never sent a public address to the coordination server, so this machine has nothing to aim at. 1. See which path the ping takes tailscale ping 100.64.0.5 The output is one of these:",
+      "date": "2026-12-11",
+      "topics": [
+        "network-troubleshooting",
+        "tailscale"
+      ],
+      "description_html": "<p>Two machines keep landing on <code>peer-relay</code> or <code>DERP</code> no matter how often you ping them. Latency starts at 289ms. The link itself is fine and nothing dropped offline, the connection just never goes direct.</p> <p>Before touching NAT or hole-punch settings, check what the far side actually reported. Most of the time its tailscaled never sent a public address to the coordination server, so this machine has nothing to aim at.</p> <h2>1. See which path the ping takes <a href=\"https://www.nite07.com/en/posts/tailscale-direct-connection/#1-see-which-path-the-ping-takes\"></a> </h2><pre><code>tailscale ping 100.64.0.5</code></pre><p>The output is one of these:</p> <pre><code>…</code></pre>"
+    },
+    {
+      "link": "https://www.nite07.com/en/posts/kaspersky-trial-code/",
+      "title": "Recycling Kaspersky Standard with the trial code inside the installer",
+      "description": "Kaspersky home products store trial activation codes as plaintext in cbi.dll , inside the install directory. The first activation requires clearing ProductStatus during installation so that setup runs in trial mode. A regular install leaves the value at release , and entering the built-in code there fails with “The activation code does not apply to this application.” If the ordinary 30-day trial was activated, uninstall without keeping the license and start again. A test code grants up to 90 day",
+      "date": "2026-12-11",
+      "topics": [
+        "malware",
+        "licensing"
+      ],
+      "description_html": "<p>Kaspersky home products store trial activation codes as plaintext in <code>cbi.dll</code>, inside the install directory. The first activation requires clearing <code>ProductStatus</code> during installation so that setup runs in trial mode. A regular install leaves the value at <code>release</code>, and entering the built-in code there fails with “The activation code does not apply to this application.” If the ordinary 30-day trial was activated, uninstall without keeping the license and start again.</p> <p>A test code grants up to 90 days,…</p>"
+    },
+    {
+      "link": "https://www.nite07.com/en/posts/gitea-runner-rootless-podman/",
+      "title": "Run a Gitea DinD Runner with rootless Podman",
+      "description": "Gitea Runner can use the host’s rootless Podman to create job containers. Sharing that same Podman socket with jobs also lets workflows manage the user’s other containers, and a job can create a container with a bind mount to read host files that user can access. This socket is a poor fit to share when Gitea and its database run under the same account. gitea/runner:latest-dind runs its own Docker daemon inside the runner container. Rootless Podman manages the outer container; the internal Docker",
+      "date": "2026-11-19",
+      "topics": [
+        "containers",
+        "docker"
+      ],
+      "description_html": "<p>Gitea Runner can use the host’s rootless Podman to create job containers. Sharing that same Podman socket with jobs also lets workflows manage the user’s other containers, and a job can create a container with a bind mount to read host files that user can access. This socket is a poor fit to share when Gitea and its database run under the same account.</p> <p><code>gitea/runner:latest-dind</code> runs its own Docker daemon inside the runner container. Rootless Podman manages the outer container; the internal Docker…</p>"
+    }
+  ]
+}

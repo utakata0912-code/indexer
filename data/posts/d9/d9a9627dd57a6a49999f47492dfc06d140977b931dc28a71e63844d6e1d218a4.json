@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.anishansari.com.np/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.anishansari.com.np/system-design-drill-day-24-shopping-carts-guest-merges-and-price-changes",
+      "title": "System Design Drill Day 24: Shopping Carts, Guest Merges and Price Changes",
+      "description": "A shopping cart looks like the easiest feature in an online store. It's a list of products with quantities and a plus and minus button. Then a shopper fills a cart on their laptop without logging in. They log in on the same laptop and the cart they built on their phone last week is also there. And a seller raised the price of one of those items an hour ago. Now you have to decide where cart data lives and how a guest cart joins an account. The hard part is checkout, which has to make sure nobody",
+      "date": "2026-12-20",
+      "topics": [
+        "retail"
+      ],
+      "description_html": "<p>A shopping cart looks like the easiest feature in an online store. It's a list of products with quantities and a plus and minus button. Then a shopper fills a cart on their laptop without logging in. They log in on the same laptop and the cart they built on their phone last week is also there. And a seller raised the price of one of those items an hour ago.</p> <p>Now you have to decide where cart data lives and how a guest cart joins an account. The hard part is checkout, which has to make sure nobody…</p>"
+    },
+    {
+      "link": "https://blog.anishansari.com.np/system-design-drill-day-23-job-schedulers-for-delayed-and-recurring-tasks",
+      "title": "System Design Drill Day 23: Job Schedulers for Delayed and Recurring Tasks",
+      "description": "Every backend has work that has to happen later. An unpaid order gets cancelled after 30 minutes. A cart reminder goes out an hour after someone walks away. A seller's sale starts Saturday at 12:00, and the seller payout report runs every night at 2 AM. On one server, cron handles all of this and nobody thinks about it. Add a second app server and the nightly report runs twice. That's the point where timed work stops being boring, and it's what this post is about. Core concepts I find it helps t",
+      "date": "2026-12-19",
+      "topics": [
+        "scheduling",
+        "time-management"
+      ],
+      "description_html": "<p>Every backend has work that has to happen later. An unpaid order gets cancelled after 30 minutes. A cart reminder goes out an hour after someone walks away. A seller's sale starts Saturday at 12:00, and the seller payout report runs every night at 2 AM.</p> <p>On one server, cron handles all of this and nobody thinks about it. Add a second app server and the nightly report runs twice. That's the point where timed work stops being boring, and it's what this post is about.</p> <h2>Core concepts</h2> <p>I find it helps t…</p>"
+    },
+    {
+      "link": "https://blog.anishansari.com.np/system-design-drill-day-22-news-feeds-fan-out-and-the-celebrity-problem",
+      "title": "System Design Drill Day 22: News Feeds, Fan-Out and the Celebrity Problem",
+      "description": "Say a shopper follows 30 sellers on a marketplace. The first tab of the app shows new listings and price drops from those 30, newest first. One of them is a phone brand with 800,000 followers. The other 29 are small shops with a few hundred followers each. That tab is a news feed. Twitter and Instagram had to solve the same thing. There are two basic ways to build one, and each breaks in its own way. Most real systems end up with a mix of both. Core concepts The obvious version is just a query.",
+      "date": "2026-12-13",
+      "topics": [
+        "instagram"
+      ],
+      "description_html": "<p>Say a shopper follows 30 sellers on a marketplace. The first tab of the app shows new listings and price drops from those 30, newest first. One of them is a phone brand with 800,000 followers. The other 29 are small shops with a few hundred followers each.</p> <p>That tab is a news feed. Twitter and Instagram had to solve the same thing. There are two basic ways to build one, and each breaks in its own way. Most real systems end up with a mix of both.</p> <h2>Core concepts</h2> <p>The obvious version is just a query.…</p>"
+    }
+  ]
+}

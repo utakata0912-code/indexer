@@ -1,0 +1,37 @@
+{
+  "url": "https://airplanes3d.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://airplanes3d.wordpress.com/2026/06/29/modeling-a-forged-part/",
+      "title": "Modeling a Forged Part",
+      "description": "There are dozens forged or cast parts, like the one below, in an aircraft. Forming their shapes with polygon meshes and Bevel modifiers is difficult, because of their complex, rounded edges. Usually it takes many hours, in the worst cases – it is impossible. (For example: in 2018 I could not model in Blender this propeller governor in “one piece”). Figure 128-1 An example of a forged part In this post I am proposing a new workflow for recreating these machine parts in Blender. It is based on a c",
+      "date": "2026-06-29",
+      "topics": [
+        "fabrication"
+      ],
+      "description_html": " <p>There are dozens forged or cast parts, like the one below, in an aircraft. Forming their shapes with polygon meshes and <em>Bevel</em> modifiers is difficult, because of their complex, rounded edges. Usually it takes many hours, in the worst cases – it is impossible. (For example: in 2018 I could not model in Blender <a href=\"https://airplanes3d.wordpress.com/2018/07/20/recreating-the-wright-r-1820-60-cyclone/#caption-attachment-2379\">this propeller governor</a> in “one piece”).</p> <a href=\"https://airplanes3d.wordpress.com/wp-content/uploads/2026/06/0128-01.jpg\"><img src=\"https://airplanes3d.wordpress.com/wp-content/uploads/2026/06/0128-01.jpg?w=700\" alt=\"\"></a>Figure ‎128-1 An example of a forged part <p>In this post I am proposing a new workflow for recreating these machine parts in Blender. It is based on a…</p>"
+    },
+    {
+      "link": "https://airplanes3d.wordpress.com/2026/06/22/baking-reference-image-for-textures/",
+      "title": "Baking Reference Image for Textures",
+      "description": "In the previous post we projected scale plans onto 3D model surface: Figure 127-1 Reference drawing, mapped onto model surface In this post we will use so-called “texture baking” method to unwrap this image into the UV space. This way we create an accurate reference image for various textures: Figure 127-2 Reference drawing, unwrapped into the UV space (This is the continuation of the tutorial from the previous post.) The scale plans are projected onto this model by the special material assigned",
+      "date": "2026-06-22",
+      "topics": [
+        "baking",
+        "3d-vision"
+      ],
+      "description_html": " <p>In the <a href=\"https://airplanes3d.wordpress.com/2026/06/10/projecting-reference-images-onto-model-surfaces/\">previous post</a> we projected scale plans onto 3D model surface:</p> <a href=\"https://airplanes3d.wordpress.com/wp-content/uploads/2025/02/0127-01.png\"><img src=\"https://airplanes3d.wordpress.com/wp-content/uploads/2025/02/0127-01.png?w=700\" alt=\"\"></a>Figure ‎127-1 Reference drawing, mapped onto model surface <p>In this post we will use so-called “texture baking” method to unwrap this image into the UV space. This way we create an accurate reference image for various textures:</p> <a href=\"https://airplanes3d.wordpress.com/wp-content/uploads/2025/02/0127-02.png\"><img src=\"https://airplanes3d.wordpress.com/wp-content/uploads/2025/02/0127-02.png?w=700\" alt=\"\"></a>Figure ‎127-2 Reference drawing, unwrapped into the UV space <p>(This is the continuation of the tutorial from the previous post.)</p> <p>The scale plans are projected onto this model by the special material assign…</p>"
+    },
+    {
+      "link": "https://airplanes3d.wordpress.com/2026/06/10/projecting-reference-images-onto-model-surfaces/",
+      "title": "Projecting Reference Images onto Model Surfaces",
+      "description": "To work with textures, you need to unwrap your model surfaces in the UV space: Figure 126-1 Model state after UV-unwrapping However, when it is done, you face another problem: how to obtain an accurate reference drawing of the aircraft skin, mapped onto these unwrapped mesh surfaces? I mean an image like Figure 126‑2b): Figure 126-2 How to transform scale plans into a texture reference image? We need such a reference to draw the bump maps and reflectivity maps. It must be accurate, otherwise we",
+      "date": "2026-06-10",
+      "topics": [
+        "3d-vision",
+        "image-processing"
+      ],
+      "description_html": " <p>To work with textures, you need to unwrap your model surfaces in the UV space:</p> <a href=\"https://airplanes3d.wordpress.com/wp-content/uploads/2025/02/0126-01.png\"><img src=\"https://airplanes3d.wordpress.com/wp-content/uploads/2025/02/0126-01.png?w=700\" alt=\"\"></a>Figure ‎126-1 Model state after UV-unwrapping <p>However, when it is done, you face another problem: how to obtain an accurate reference drawing of the aircraft skin, mapped onto these unwrapped mesh surfaces? I mean an image like Figure ‎126‑2b):</p> <a href=\"https://airplanes3d.wordpress.com/wp-content/uploads/2025/02/0126-02.png\"><img src=\"https://airplanes3d.wordpress.com/wp-content/uploads/2025/02/0126-02.png?w=700\" alt=\"\"></a>Figure ‎126-2 How to transform scale plans into a texture reference image? <p>We need such a reference to draw the bump maps and reflectivity maps. It must be accurate, otherwise…</p>"
+    }
+  ]
+}

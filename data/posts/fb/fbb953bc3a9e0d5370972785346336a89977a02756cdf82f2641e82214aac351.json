@@ -1,0 +1,37 @@
+{
+  "url": "https://jeremydmiller.com/feed/",
+  "posts": [
+    {
+      "link": "https://jeremydmiller.com/2026/12/16/testing-scheduled-message-delivery-with-wolverine-7/",
+      "title": "Testing Scheduled Message Delivery with Wolverine 7",
+      "description": "This post is part of a series on the Critter Stack 2027 releases. The announcement post has the full list. As part of our work in Wolverine 7.0 to improve long running workflow support, we were building samples that used a polling workflow like “ask a slow export job whether it’s done every few minutes, and give up after a deadline.” The code for the saga in question itself was easy, but testing the polling was a little clumsy. Our existing PlayScheduledMessagesAsync() API on a tracked session (",
+      "date": "2026-12-16",
+      "topics": [
+        "messaging",
+        "scheduling"
+      ],
+      "description_html": " <a href=\"https://jeremydmiller.com/wp-content/uploads/2025/09/wolverine_banner.webp\"><img src=\"https://jeremydmiller.com/wp-content/uploads/2025/09/wolverine_banner.webp\" alt=\"\"></a> <p><em>This post is part of a series on the Critter Stack 2027 releases. The</em> <a href=\"https://jasperfx.net/news/critter-stack-on-net-11-is-here.html\"><strong><em>announcement post</em></strong></a> <em>has the full list.</em></p> <p>As part of our work in Wolverine 7.0 to improve long running workflow support, we were building samples that used a polling workflow like “ask a slow export job whether it’s done every few minutes, and give up after a deadline.” The code for the saga in question itself was easy, but testing the polling was a little clumsy. Our existing <code>PlayScheduledMessagesAsync() API</code> on a <a href=\"https://wolverinefx.io/guide/testing.html#integration-testing-with-tracked-sessions\">tracked session</a> (…</p>"
+    },
+    {
+      "link": "https://jeremydmiller.com/2026/12/15/c-union-types-in-marten-linq/",
+      "title": "C# Union Types in Marten LINQ",
+      "description": "For F# folks, we’ve supported your discriminated unions for quite some time and will improve our support for that as needed as well, so don’t feel left out by this post! C# 15 on .NET 11 finally gives us union types, many people are probably going to be excited to use them, and Marten 10 can store and query them out of the gate: public record Card ( string Last4 ); public record Cash ( decimal Amount ); // Both cases are JSON objects, so System.Text.Json needs a classifier to read the union back",
+      "date": "2026-12-16",
+      "topics": [
+        "labor-unions",
+        "type-systems"
+      ],
+      "description_html": " <a href=\"https://jeremydmiller.com/wp-content/uploads/2020/12/banner.png\"><img src=\"https://jeremydmiller.com/wp-content/uploads/2020/12/banner.png?w=1024\" alt=\"\"></a> <p><em>For F# folks, we’ve supported your discriminated unions for quite some time and will improve our support for that as needed as well, so don’t feel left out by this post!</em></p> <p>C# 15 on .NET 11 finally gives us union types, many people are probably going to be excited to use them, and Marten 10 can store and query them out of the gate:</p> <pre><code>public record Card(string Last4);public record Cash(decimal Amount);// Both cases are JSON objects, so System.Text.Json needs a classifier to read the union back[JsonUni…</code></pre>"
+    },
+    {
+      "link": "https://jeremydmiller.com/2026/12/14/workload-profiles-with-wolverine/",
+      "title": "Workload Profiles with Wolverine",
+      "description": "JasperFx Software is ready and able to help your shop scale Critter Stack applications and we’d love to talk to you about what kind of services we can provide. Here’s a cool new feature in our big Wolverine 7.0 release last week that was probably long overdue. Let’s say your system has a busy HTTP API and a lot of background messaging, and you’d like to scale the two separately. You want a pool of nodes that only serve HTTP requests, another pool that chews through your queues, and a couple of n",
+      "date": "2026-12-14",
+      "topics": [
+        "scalability"
+      ],
+      "description_html": " <a href=\"https://jeremydmiller.com/wp-content/uploads/2022/12/wolverine_banner.png\"><img src=\"https://jeremydmiller.com/wp-content/uploads/2022/12/wolverine_banner.png?w=1024\" alt=\"\"></a> <p><em><a href=\"https://jasperfx.net\">JasperFx Software</a> is ready and able to help your shop scale Critter Stack applications and <a href=\"https://jasperfx.net/contact/\">we’d love to talk to you</a> about what kind of services we can provide.</em></p> <p>Here’s a cool new feature in <a href=\"https://jeremydmiller.com/2026/12/13/new-critter-stack-releases-for-2027/\">our big Wolverine 7.0 release</a> last week that was probably long overdue. </p> <p>Let’s say your system has a busy HTTP API and a lot of background messaging, and you’d like to scale the two separately. You want a pool of nodes that only serve HTTP requests, another pool that chews through your queues, and a couple of n…</p>"
+    }
+  ]
+}

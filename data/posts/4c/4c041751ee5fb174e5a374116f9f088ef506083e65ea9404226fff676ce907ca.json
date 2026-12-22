@@ -1,0 +1,39 @@
+{
+  "url": "https://abhi.rodeo/feed.atom",
+  "posts": [
+    {
+      "link": "http://localhost:4321/posts/programming/tools/git/a-thousand-dollar-mistake/",
+      "title": "A thousand dollar mistake",
+      "description": "@Abhi Agarwal [redacted] monorepo is storing ~$1,000/month of Git LFS objects, is that expected? Fun message to get at 3PM on a friday. I store seed data in a DuckDB file locally in said monorepo, enabling local development for times-series data. This file is about a gigabyte. My first thought getting this message was, there is no way in hell a GIGABYTE costs a band a month . It doesn’t. I was then informed that retrieval of said object is billed and charged. Ah. My checkout job has been taking",
+      "date": "2026-04-04",
+      "topics": [
+        "file-sizes"
+      ],
+      "description_html": "<blockquote> <p>@Abhi Agarwal [redacted] monorepo is storing ~$1,000/month of Git LFS objects, is that expected?</p> </blockquote> <p>Fun message to get at 3PM on a friday.</p> <p>I store seed data in a DuckDB file locally in said monorepo, enabling local development for times-series data. This file is about a gigabyte. My first thought getting this message was, <em>there is no way in hell a GIGABYTE costs a band a month</em>.</p> <p>It doesn’t. I was then informed that <em>retrieval</em> of said object is billed and charged.</p> <p>Ah. My checkout job has been taking 5…</p>"
+    },
+    {
+      "link": "http://localhost:4321/posts/programming/vibe-coding/vibe-coding-a-better-dark-mode/",
+      "title": "Vibe coding a better dark mode for this blog",
+      "description": "I’m aesthetically challenged. Take a look at the git history of the global.css file to watch my desperate attempts to tweak every color. While I think I nailed the light mode theme, the dark mode leaves much to desired. I’m someone who dual wields light and dark mode with the diurnal cycle, much to the chagrin and disgust of my colleagues. The light mode CSS was designed to mimic a minimalist old-timey newspaper, with splashes of pink and lavender providing a pop of a je ne sais quoi . I “create",
+      "date": "2025-12-24",
+      "topics": [
+        "dark-mode",
+        "colors",
+        "color-contrast"
+      ],
+      "description_html": "<p>I’m aesthetically challenged. Take a look at the <a href=\"https://github.com/abhiaagarwal/abhiaagarwal/commits/main/src/global.css\">git history</a> of the <code>global.css</code> file to watch my desperate attempts to tweak every color. While I <em>think</em> I nailed the light mode theme, the dark mode leaves much to desired.</p> <p><img alt=\"\" src=\"http://localhost:4321/_astro/dark_mode_original.CeisB1r5_Z1qUoYE.webp\"></p> <p>I’m someone who dual wields light and dark mode with the diurnal cycle, much to the chagrin and disgust of my colleagues. The light mode CSS was designed to mimic a minimalist old-timey newspaper, with splashes of pink and lavender providing a pop of a <em>je ne sais quoi</em>. I “created…</p>"
+    },
+    {
+      "link": "http://localhost:4321/posts/programming/languages/javascript/frontend/prefetching-on-hover/",
+      "title": "Prefetching on hover in pure Javascript",
+      "description": "If you visit the /about page of my blog, there’s an easter egg. That easter egg features a few images, but the browser only fetches the images on viewport, which can cause a flash of content. Traditionally, the best way to solve this problem is to signal to the browser to load some assets with a <link rel=\"prefetch\"> in the <head> . However, I don’t necessarily want to prefetch these images immediately as it is not necessarily a guarantee that the user will click the button leading them to an im",
+      "date": "2025-06-01",
+      "topics": [
+        "images",
+        "hover-states",
+        "javascript"
+      ],
+      "description_html": "<p>If you visit the /about page of my blog, there’s an easter egg. That easter egg features a few images, but the browser only fetches the images on viewport, which can cause a flash of content. Traditionally, the best way to solve this problem is to signal to the browser to load some assets with a <code>&lt;link rel=\"prefetch\"&gt;</code> in the <code>&lt;head&gt;</code>. However, I don’t necessarily want to prefetch these images immediately as it is not necessarily a guarantee that the user will click the button leading them to an ima…</p>"
+    }
+  ]
+}

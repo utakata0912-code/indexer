@@ -1,0 +1,35 @@
+{
+  "url": "https://softwareefficiency.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://softwareefficiency.wordpress.com/2026/09/29/everyone-can-be-a-librarian-if-you-have-4-books/",
+      "title": "Everyone can be a librarian if you have 4 books",
+      "description": "Making software has always been tricky. You start out easy. No need for a system. This is hardly new. Many books have been written about this. Clean architecture, MVC, … all of them attempt to bring order in pure chaos. I always compared this to just throwing books on a pile, versus having a system. Not every architecture works for your problem. If you have barely any domain logic, then it doesn’t make sense to center around a domain model. But throwing code on a pile is not a system. Any system",
+      "date": "2026-09-29",
+      "topics": [
+        "libraries"
+      ],
+      "description_html": " <p>Making software has always been tricky. You start out easy. No need for a system. This is hardly new.</p> <p>Many books have been written about this. Clean architecture, MVC, … all of them attempt to bring order in pure chaos. I always compared this to just throwing books on a pile, versus having a system. </p> <p>Not every architecture works for your problem. If you have barely any domain logic, then it doesn’t make sense to center around a domain model. But throwing code on a pile is not a system. </p> <p>Any system…</p>"
+    },
+    {
+      "link": "https://softwareefficiency.wordpress.com/2026/04/26/is-it-worth-parallelizing-your-gitlab-github-pipeline/",
+      "title": "Is it worth parallelizing your gitlab/github pipeline?",
+      "description": "A typical pipeline looks a little like this but waiting is hard and you want to parallelize the job into smaller steps. It will probably look like this When is it worth switching to a parallel pipeline? Algebraically we would write this as follows: where b is the full build time b’ is the incremental build time w c is the time to write the cache w r is the time to read the cache t i is the time it takes to run test phase i Then given t m is the test phase that takes longest. Simple elimination y",
+      "date": "2026-04-26",
+      "topics": [
+        "gitlab"
+      ],
+      "description_html": " <p>A typical pipeline looks a little like this </p> <a href=\"https://softwareefficiency.wordpress.com/wp-content/uploads/2026/04/image.png\"><img src=\"https://softwareefficiency.wordpress.com/wp-content/uploads/2026/04/image.png?w=1024\" alt=\"\"></a> <p>but waiting is hard and you want to parallelize the job into smaller steps.</p> <p>It will probably look like this</p> <a href=\"https://softwareefficiency.wordpress.com/wp-content/uploads/2026/04/image-1.png\"><img src=\"https://softwareefficiency.wordpress.com/wp-content/uploads/2026/04/image-1.png?w=1024\" alt=\"\"></a> <p>When is it worth switching to a parallel pipeline?</p> <p>Algebraically we would write this as follows:</p> <a href=\"https://softwareefficiency.wordpress.com/wp-content/uploads/2026/04/image-3.png\"><img src=\"https://softwareefficiency.wordpress.com/wp-content/uploads/2026/04/image-3.png?w=761\" alt=\"\"></a> <p>where </p> <ul> <li>b is the full build time</li> <li>b’ is the incremental build time </li> <li>wc is the time to write the cache</li> <li>wr is the time to read the cache</li> <li>ti is the time it takes to run test phase i</li> </ul> <p>Then given tm is the test phase that takes longest.</p> <a href=\"https://softwareefficiency.wordpress.com/wp-content/uploads/2026/04/image-4.png\"></a> <p>Simple elimination yield…</p>"
+    },
+    {
+      "link": "https://softwareefficiency.wordpress.com/2026/02/20/cost-driven-test-addition/",
+      "title": "Shape your test pyramid with restricted pipelines",
+      "description": "The testing pyramid tries to push people into reducing the amount of end to end tests. Reality however paints a different picture. Often a test strategy just happens and before you know it you are waiting 3 days for the tests to run. (Based on a true story) But how can you ensure that software development doesn’t just become context switching as you wait 15 minutes for the tests to run? This post is not about how to make your tests faster, there are plenty of posts that talk about this. The ques",
+      "date": "2026-02-20",
+      "topics": [
+        "testing"
+      ],
+      "description_html": " <p>The testing pyramid tries to push people into reducing the amount of end to end tests. Reality however paints a different picture. </p> <p>Often a test strategy just happens and before you know it you are waiting 3 days for the tests to run. (Based on a true story) But how can you ensure that software development doesn’t just become context switching as you wait 15 minutes for the tests to run? </p> <p>This post is not about how to make your tests faster, there are plenty of posts that talk about this. The ques…</p>"
+    }
+  ]
+}

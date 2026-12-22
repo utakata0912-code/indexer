@@ -1,0 +1,37 @@
+{
+  "url": "https://codeconfessions.substack.com/feed",
+  "posts": [
+    {
+      "link": "https://blog.codingconfessions.com/p/how-and-why-fork-uses-copy-on-write",
+      "title": "How and Why fork() Uses Copy-on-Write",
+      "description": "In the last video , we learned about copy-on-write (CoW) and understood its mechanics by digging inside the mmap pathway in the kernel. This is a continuation of that where we look at the fork() system call and how it uses copy-on-write behind the scenes. Following is a timestamped list of chapters in the video to help you navigate quickly. Also, I recommend watching the video at a higher speed to get a better experience. (00:00) Introduction : Copy-on-write with fork() and the Instagram example",
+      "date": "2026-10-02",
+      "topics": [
+        "forking",
+        "storage-writes"
+      ],
+      "description_html": "<p>In the <a href=\"https://blog.codingconfessions.com/p/how-copy-on-write-works-with-memory\">last video</a>, we learned about copy-on-write (CoW) and understood its mechanics by digging inside the <a href=\"https://man7.org/linux/man-pages/man2/mmap.2.html\">mmap</a> pathway in the kernel. This is a continuation of that where we look at the <a href=\"https://man7.org/linux/man-pages/man2/fork.2.html\">fork()</a> system call and how it uses copy-on-write behind the scenes. </p><p>Following is a timestamped list of chapters in the video to help you navigate quickly. Also, I recommend watching the video at a higher speed to get a better experience.</p><ul><li><p>(00:00) <strong>Introduction</strong>: Copy-on-write with <code>fork()</code> and the Instagram example.</p></li><li><p>(0…</p></li></ul>"
+    },
+    {
+      "link": "https://blog.codingconfessions.com/p/how-copy-on-write-works-with-memory",
+      "title": "How Copy-on-Write Works with Memory-Mapped Files",
+      "description": "In the last video , we discussed demand paging. Now, let’s move towards an even more interesting topic: copy-on-write (CoW). Just like demand paging, CoW is the kernel’s internal mechanism with implications for the performance of user-space systems. It enables multiple processes to share data in RAM between them in read-only mode. The interesting bit is that the processes themselves are not aware of this sharing, as far as they are concerned they are executing as if they are the only ones workin",
+      "date": "2026-09-27",
+      "topics": [
+        "storage-writes"
+      ],
+      "description_html": "<p>In the <a href=\"https://blog.codingconfessions.com/p/demand-paging-in-action\">last video</a>, we discussed demand paging. Now, let’s move towards an even more interesting topic: copy-on-write (CoW). Just like demand paging, CoW is the kernel’s internal mechanism with implications for the performance of user-space systems. It enables multiple processes to share data in RAM between them in read-only mode. The interesting bit is that the processes themselves are not aware of this sharing, as far as they are concerned they are executing as if they are the only ones working…</p>"
+    },
+    {
+      "link": "https://blog.codingconfessions.com/p/demand-paging-in-action",
+      "title": "Demand Paging in Action: mmap, Page Faults, and RSS",
+      "description": "In the previous video in our virtual memory series, we discussed demand paging. But that was mostly theoretical, explaining how demand paging works inside the Linux kernel and the mechanisms through which it handles page faults. In this follow-up video, we make it more concrete by learning to inspect the virtual memory of a running process to see demand paging in action. If you watch this video, you will learn a few cool things: What is demand paging (the compressed version; watch the previous v",
+      "date": "2026-08-29",
+      "topics": [
+        "computer-memory",
+        "memory-management"
+      ],
+      "description_html": "<p>In the <a href=\"https://blog.codingconfessions.com/p/demand-paging-what-happens-when-linux\">previous video</a> in our virtual memory series, we discussed demand paging. But that was mostly theoretical, explaining how demand paging works inside the Linux kernel and the mechanisms through which it handles page faults. In this follow-up video, we make it more concrete by learning to inspect the virtual memory of a running process to see demand paging in action. </p><p>If you watch this video, you will learn a few cool things:</p><ul><li><p>What is demand paging (the compressed version; watch the previous vi…</p></li></ul>"
+    }
+  ]
+}

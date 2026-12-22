@@ -1,0 +1,38 @@
+{
+  "url": "https://q-funk.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://q-funk.blogspot.com/2026/12/transitioning-openssh-to-pqc.html",
+      "title": "Transitioning OpenSSH to PQC",
+      "description": "One issue I am following with great interest is security advisories on deprecated cryptology, with a particular focus on OpenSSH configuration. I'm been using ssh-audit to keep track of recommended practices, albeit with mixed results. While its author has good intentions, some of the recommendations ssh-audit produces are over the top zealous, plus its proposed configuration options are based on a whitelist, which is not portable on a network running various OpenSSH versions on legacy hardware.",
+      "date": "2026-12-11",
+      "topics": [
+        "ssh"
+      ],
+      "description_html": "<p>One issue I am following with great interest is security advisories on deprecated cryptology, with a particular focus on <b>OpenSSH</b> configuration. I'm been using <b>ssh-audit</b> to keep track of recommended practices, albeit with mixed results. While its author has good intentions, some of the recommendations ssh-audit produces are over the top zealous, plus its proposed configuration options are based on a whitelist, which is not portable on a network running various OpenSSH versions on legacy hardware.</p>…"
+    },
+    {
+      "link": "https://q-funk.blogspot.com/2025/01/on-future-of-i386-on-debian.html",
+      "title": "On the future of i386 on Debian",
+      "description": "Before we proceed, let's emphasize a few things: My Testing hardware is i386 simply because I have plenty of leftovers from older days. These are hosts that I can afford to see randomly break due to transitions. Meanwhile, my desktop has been a 64-bit for over 10 years. My laptop for a bit less. Basically, my daily activities don't depend on 32-bit hardware remaining supported. I fully agree that there is no sense in making a fresh install on 32-bit hardware nowadays. I therefore support Debian",
+      "date": "2025-01-02",
+      "topics": [
+        "cpu-architectures",
+        "debian"
+      ],
+      "description_html": "<p>Before we proceed, let's emphasize a few things:</p> <ul> <li>My Testing hardware is i386 simply because I have plenty of leftovers from older days. These are hosts that I can afford to see randomly break due to transitions.</li> <li>Meanwhile, my desktop has been a 64-bit for over 10 years. My laptop for a bit less. Basically, my daily activities don't depend on 32-bit hardware remaining supported.</li> <li>I fully agree that there is no sense in making a fresh install on 32-bit hardware nowadays. I therefore support Debian…</li></ul>"
+    },
+    {
+      "link": "https://q-funk.blogspot.com/2024/07/dhcpcd-replacing-dhclient-for-trixie-or.html",
+      "title": "dhcpcd replacing dhclient for Trixie... or perhaps networkd?",
+      "description": "My work on overhauling dhcpcd as the prime replacement for ISC's discontinued DHCP client is done. The package has achieved stability, both upstream and at Debian. The only remaining points are bug #1038882 to swap the Priorities of isc-dhcp-client and dhcpcd-base in the repository's override, and swaping ifupdown 's search order to put dhcpcd first. Meanwhile, ifupdown 's de-facto maintainer prompted me to sollicit opinions on which of the 4 ifupdown implementations should ship with a minimal i",
+      "date": "2024-07-22",
+      "topics": [
+        "debian",
+        "network-configuration",
+        "linux-networking"
+      ],
+      "description_html": "<p>My work on overhauling <b>dhcpcd</b> as the prime replacement for ISC's discontinued DHCP client is done. The package has achieved stability, both upstream and at Debian. The only remaining points are bug #1038882 to swap the Priorities of isc-dhcp-client and dhcpcd-base in the repository's override, and swaping <b>ifupdown</b>'s search order to put dhcpcd first.</p> <p>Meanwhile, <b>ifupdown</b>'s de-facto maintainer prompted me to sollicit opinions on which of the 4 ifupdown implementations should ship with a minimal ins…</p>"
+    }
+  ]
+}

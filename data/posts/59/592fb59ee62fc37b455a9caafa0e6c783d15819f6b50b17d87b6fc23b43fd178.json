@@ -1,0 +1,39 @@
+{
+  "url": "https://www.walley.org.uk/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.walley.org.uk/articles/bumps-charts-f1",
+      "title": "Bumps charts at 300 km/h",
+      "description": "Almost two thirds of the movement on a Formula 1 lap chart isn't overtaking. Across this season's 20 races there were 1,030 passes on track, and 1,865 places changed by pit stops and safety cars. On the chart they all look the same. I've been drawing bumps charts, the rowing version of the same idea, for well over a decade. I built Cambridge Bumps around them. I'm about to start a new job in F1, so I wanted to see what carries over. Bumps charts only move when someone is caught In a bumps race,",
+      "date": "2026-11-18",
+      "topics": [
+        "charts"
+      ],
+      "description_html": "<p>Almost two thirds of the movement on a Formula 1 lap chart isn't overtaking. Across this season's 20 races there were 1,030 passes on track, and 1,865 places changed by pit stops and safety cars. On the chart they all look the same.</p> <p>I've been drawing bumps charts, the rowing version of the same idea, for well over a decade. I built <a href=\"https://www.cambridgebumps.com/\">Cambridge Bumps</a> around them. I'm about to start a new job in F1, so I wanted to see what carries over.</p> <h2>Bumps charts only move when someone is caught</h2> <p>In a bumps race,…</p>"
+    },
+    {
+      "link": "https://www.walley.org.uk/articles/typescript-monorepos",
+      "title": "TypeScript monorepos without the drama (pnpm + Vite)",
+      "description": "TL;DR Workspaces link packages locally and give you one dependency graph. They don't build or type-check anything by themselves. Three axes to decide up front : Local-only vs published packages (what's purely internal vs what goes to a registry) Direct-export ( src/ ) vs pre-built ( dist/ ) libraries Tooling : Vite for apps, Rollup/Vite library mode for libs For the fastest inner loop: local-only + direct-export + Vite For anything published: separate build + type declarations Axis 1 - Local-onl",
+      "date": "2025-10-03",
+      "topics": [
+        "typescript",
+        "dependency-management",
+        "packaging"
+      ],
+      "description_html": "<h2>TL;DR</h2> <ul> <li><strong>Workspaces</strong> link packages locally and give you one dependency graph. They don't build or type-check anything by themselves.</li> <li><strong>Three axes to decide up front</strong>: <ol> <li><strong>Local-only</strong> vs <strong>published</strong> packages (what's purely internal vs what goes to a registry)</li> <li><strong>Direct-export (<code>src/</code>)</strong> vs <strong>pre-built (<code>dist/</code>)</strong> libraries</li> <li><strong>Tooling</strong>: Vite for apps, Rollup/Vite library mode for libs</li> </ol> </li> <li>For the fastest inner loop: <strong>local-only</strong> + <strong>direct-export</strong> + <strong>Vite</strong></li> <li>For anything published: <strong>separate build</strong> + <strong>type declarations</strong></li> </ul> <h2>Axis 1 - Local-only vs p…</h2>"
+    },
+    {
+      "link": "https://www.walley.org.uk/articles/web-workers",
+      "title": "Web Workers Beyond Applications",
+      "description": "JavaScript is single-threaded and blocking. Nothing else can happen while JavaScript is running. This is a problem because the main thread isn't just responsible for your app's logic. It also has to handle layout, painting, and responding to user interactions. If you block the main thread for more than a few tens of milliseconds your users will notice. To maintain smooth scrolling you'd better not take more than 16ms, and users get agitated if responding to a button click takes more than 100ms.",
+      "date": "2025-09-12",
+      "topics": [
+        "javascript",
+        "web-development",
+        "scrolling"
+      ],
+      "description_html": "<p>JavaScript is single-threaded and blocking. Nothing else can happen while JavaScript is running. This is a problem because the main thread isn't just responsible for your app's logic. It also has to handle layout, painting, and responding to user interactions. If you block the main thread for more than a few tens of milliseconds your users <em>will</em> notice. To maintain smooth scrolling you'd better not take more than 16ms, and users get agitated if responding to a button click takes more than 100ms.</p> <p>…</p>"
+    }
+  ]
+}

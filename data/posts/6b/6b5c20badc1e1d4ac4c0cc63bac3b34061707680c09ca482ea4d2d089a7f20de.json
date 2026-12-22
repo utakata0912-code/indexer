@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.howardjohn.info/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.howardjohn.info/posts/keyless-llm-gateway/",
+      "title": "Keyless LLM access with Agentgateway",
+      "description": "How to authenticate to LLMs without any API keys",
+      "date": "2026-12-02",
+      "topics": [
+        "ai-agents",
+        "llms"
+      ],
+      "description_html": "How to authenticate to LLMs without any API keys"
+    },
+    {
+      "link": "https://blog.howardjohn.info/posts/overhyped-ai-gateway-1-semantic-caching/",
+      "title": "Overhyped AI Gateway Features Part 1: Semantic Caching",
+      "description": "This is part one of a series. Overhyped AI Gateway Features Part 1: Semantic Caching (this post) Overhyped AI Gateway Features Part 2: Prompt Compression (coming soon!) Overhyped AI Gateway Features Part 3: coming soon! Over the past few years of working on an AI/LLM Gateway , I've seen a lot of features go through the hype cycle, treated as magic silver-bullets to cut costs or improve performance, pared with benchmarks that are either outright fabricated, hallucinated, or excessively cherry-pic",
+      "date": "2026-11-24",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<blockquote> <p>This is part one of a series.</p> <ol> <li><strong>Overhyped AI Gateway Features Part 1: Semantic Caching</strong> (this post)</li> <li>Overhyped AI Gateway Features Part 2: Prompt Compression (coming soon!)</li> <li>Overhyped AI Gateway Features Part 3: coming soon!</li> </ol> </blockquote> <p>Over the past few years of working on an <a href=\"https://agentgateway.dev/\">AI/LLM Gateway</a>, I've seen a lot of features go through the hype cycle, treated as magic silver-bullets to cut costs or improve performance, pared with benchmarks that are either outright fabricated, hallucinated, or excessively cherry-pick…</p>"
+    },
+    {
+      "link": "https://blog.howardjohn.info/posts/pool-cost/",
+      "title": "The hidden cost of sync.Pool",
+      "description": "In my last post, The hidden cost of mpsc channels , I discussed a common pitfall with Rust mpsc channels using more memory than intuitive (and subsequently got roasted by people pretending they read the footnotes of the documentation of every transitive dependency they use 🙂). I recently stumbled upon a similar surprising cause of memory utilization in Go, this time in sync.Pool . sync.Pool 's \"purpose is to cache allocated but unused items for later reuse, relieving pressure on the garbage coll",
+      "date": "2026-09-18",
+      "topics": [
+        "computer-memory",
+        "memory-management",
+        "concurrency"
+      ],
+      "description_html": "<p>In my last post, <a href=\"https://blog.howardjohn.info/posts/mpsc-cost/\">The hidden cost of mpsc channels</a>, I discussed a common pitfall with Rust <code>mpsc</code> channels using more memory than intuitive (and subsequently got <a href=\"https://www.reddit.com/r/rust/comments/1tb6r1r/comment/olf7zry/?utm_source=share&amp;utm_medium=web3x&amp;utm_name=web3xcss&amp;utm_term=1&amp;utm_content=share_button\">roasted by people</a> pretending they read the footnotes of the documentation of every transitive dependency they use 🙂).</p> <p>I recently stumbled upon a similar surprising cause of memory utilization in Go, this time in <a href=\"https://pkg.go.dev/sync#Pool\"><code>sync.Pool</code></a>.</p> <p><code>sync.Pool</code>'s \"purpose is to cache allocated but unused items for later reuse, relieving pressure on the garbage collect…</p>"
+    }
+  ]
+}

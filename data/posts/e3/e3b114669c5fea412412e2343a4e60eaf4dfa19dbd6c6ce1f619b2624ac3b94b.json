@@ -1,0 +1,40 @@
+{
+  "url": "https://devquasar.com/feed/",
+  "posts": [
+    {
+      "link": "https://devquasar.com/ai/inference/one-ring-to-rule-them-all/",
+      "title": "One ring to rule them all",
+      "description": "In I got DeepSeek-V4.1-Flash-1214, a frontier-level open model with a 1-million-token context, running on four NVIDIA DGX Sparks. It was usable at ~18 tokens per second for one user. I also found what held it back, and it wasn’t the GPUs or the network’s bandwidth. It was latency: the four Sparks ran tensor-parallel over plain 10 GbE, and every one of the ~550 tiny network messages per token took a detour through the CPU and the kernel. The fix is RDMA between all four Sparks. The textbook way t",
+      "date": "2026-12-17",
+      "topics": [
+        "llm-tokens",
+        "open-source-ai"
+      ],
+      "description_html": " <img src=\"https://devquasar.com/wp-content/uploads/2026/12/Gemini_Generated_Image_b4182e47cef80f01-1024x576.png\" alt=\"\"> <p>In I got DeepSeek-V4.1-Flash-1214, a frontier-level open model with a 1-million-token context, running on four NVIDIA DGX Sparks. It was usable at ~18 tokens per second for one user. I also found what held it back, and it wasn’t the GPUs or the network’s bandwidth. It was latency: the four Sparks ran tensor-parallel over plain 10 GbE, and every one of the ~550 tiny network messages per token took a detour through the CPU and the kernel.</p> <p>The fix is RDMA between all four Sparks. The textbook way t…</p>"
+    },
+    {
+      "link": "https://devquasar.com/ai/inference/usable-frontier-level-intelligence-at-home/",
+      "title": "[usable] frontier level intelligence at home",
+      "description": "A year ago, “frontier-level model” and “at home” didn’t belong in the same sentence. This week I have one answering questions on my desk: DeepSeek-V4.1-Flash-1214, with its full 1-million-token context, served on four NVIDIA DGX Sparks. The only running cost is the electricity. And it’s usable: about 18 tokens per second for one user, 27 on code, and 81 tokens per second in total across 16 parallel requests. That’s enough for a coding agent or a chat assistant. This post covers how I got there a",
+      "date": "2026-12-16",
+      "topics": [
+        "open-source-ai",
+        "llms",
+        "llm-tokens"
+      ],
+      "description_html": " <p>A year ago, “frontier-level model” and “at home” didn’t belong in the same sentence. This week I have one answering questions on my desk: DeepSeek-V4.1-Flash-1214, with its full 1-million-token context, served on four NVIDIA DGX Sparks. The only running cost is the electricity.</p> <img src=\"https://devquasar.com/wp-content/uploads/2026/12/Gemini_Generated_Image_4905c7c3f400a703-1024x576.png\" alt=\"\"> <p>And it’s usable: about 18 tokens per second for one user, 27 on code, and 81 tokens per second in total across 16 parallel requests. That’s enough for a coding agent or a chat assistant. </p> <p>This post covers how I got there a…</p>"
+    },
+    {
+      "link": "https://devquasar.com/uncategorized/inference-mini-monster-rk1828/",
+      "title": "Inference Mini Monster – RK1828",
+      "description": "We all know the traditional GPUs in their PCIe or server grade form factors; CPU inference is also a common way to use LLMs but maybe this lesser knows form-factor is new to some. In this mini series I’d like to share some first hand experience and opinion on some of the m.2 low power AI accelerators. Let’s kick tis off with a beast the Rockchip RK1828. RK1828 Not a GPU: a co-processor with its own computer inside The easiest mistake is to think of it as a “GPU on M.2”. It isn’t. The RK1828 is a",
+      "date": "2026-11-14",
+      "topics": [
+        "gpu",
+        "pc-hardware",
+        "ai"
+      ],
+      "description_html": " <p>We all know the traditional GPUs in their PCIe or server grade form factors; CPU inference is also a common way to use LLMs but maybe this lesser knows form-factor is new to some. <br>In this mini series I’d like to share some first hand experience and opinion on some of the m.2 low power AI accelerators. <br>Let’s kick tis off with a beast the Rockchip RK1828.</p> <h2>RK1828</h2> <img src=\"https://devquasar.com/wp-content/uploads/2026/11/IMG_2039-1-1024x768.jpg\" alt=\"\"> <h3>Not a GPU: a co-processor with its own computer inside</h3> <p>The easiest mistake is to think of it as a “GPU on M.2”. It isn’t. The RK1828 is a…</p>"
+    }
+  ]
+}

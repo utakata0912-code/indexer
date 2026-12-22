@@ -1,0 +1,34 @@
+{
+  "url": "https://jfumero.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://jfumero.dev/posts/2026/06/11/hat-tensors",
+      "title": "Exploiting GPU Tensor Cores from Java using Babylon",
+      "description": "I’ve just published a new technical article proposing an extension to OpenJDK Project Babylon and HAT. The post explores how to unlock GPU Tensor Cores directly from Java for supported hardware, while ensuring cross-platform portability by mapping tensors to loop-tiles for parallel processing on devices without explicit tensor instructions. I also walk through the API choices, as well as compiler and runtime integration, showing how we go from high-level Java straight to emitting explicit NVIDIA",
+      "date": "2026-06-10",
+      "topics": [
+        "gpu",
+        "java"
+      ]
+    },
+    {
+      "link": "https://jfumero.dev/posts/2026/05/15/openjdk-build-docker",
+      "title": "Building the Latest OpenJDK from Source with Docker",
+      "description": "The following Dockerfile builds the latest JDK 27 from source using OpenJDK 26 as base JDK. FROM ubuntu:26.04 RUN apt-get update -q && apt install -qy \\ build-essential git cmake vim maven curl bash unzip zip wget WORKDIR /opt/openjdk/ ## Use JDK 26 as base RUN wget https://download.java.net/java/GA/jdk26.0.1/458fda22e4c54d5ba572ab8d2b22eb83/8/GPL/openjdk-26.0.1_linux-x64_bin.tar.gz RUN tar xvzf openjdk-26.0.1_linux-x64_bin.tar.gz ENV PATH=$JAVA_HOME/bin:$PATH ENV JAVA_HOME=/opt/openjdk/jdk-26.0",
+      "date": "2026-05-18",
+      "topics": [
+        "java",
+        "docker"
+      ]
+    },
+    {
+      "link": "https://jfumero.dev/posts/2026/05/15/openjdk-compilation-ccache",
+      "title": "How to fix ccache error when building OpenJDK from source",
+      "description": "When compiling OpenJDK from source and have ccache enabled, we might get the following error: configure: Using default toolchain gcc ( GNU Compiler Collection ) checking for gcc... /usr/lib64/ccache/gcc checking resolved symbolic links for CC... /usr/bin/ccache configure: Please use --enable-ccache instead of providing a wrapped compiler. configure: error: /usr/lib64/ccache/gcc is a symbolic link to ccache. This is not supported. configure exiting with result code 1 This usually happens when the",
+      "date": "2026-05-14",
+      "topics": [
+        "software-libraries"
+      ]
+    }
+  ]
+}

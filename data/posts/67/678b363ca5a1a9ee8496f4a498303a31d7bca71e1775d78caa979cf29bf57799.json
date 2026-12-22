@@ -1,0 +1,39 @@
+{
+  "url": "https://knutaf.com/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://knutaf.com/blog/posts/20261115-wunge-and-the-debugger/",
+      "title": "Wunge and the Debugger",
+      "description": "At this point I am basically feature complete with wunge , my binary data multitool. The last feature I added, which I am writing about now, is rendering in the debugger, specifically in the Windows debugging engine using WinDbg syntax. Here's how you would use this kind of feature normally, without wunge. Say you made a C++ program with a struct definition like this: struct MyFancyType { int a; int b; int c; }; Then you compile it as mytool.exe and run it under the debugger. Let's say you found",
+      "date": "2026-11-15",
+      "topics": [
+        "debugging"
+      ],
+      "description_html": "<p>At this point I am basically feature complete with <a href=\"https://codeberg.org/knutaf/wunge\">wunge</a>, my binary data multitool. The last feature I added, which I am writing about now, is rendering in the debugger, specifically in the Windows debugging engine using <a href=\"https://aka.ms/windbg\">WinDbg</a> syntax.</p> <p>Here's how you would use this kind of feature normally, without wunge. Say you made a C++ program with a struct definition like this:</p> <pre><code>struct MyFancyType {\n    int a;\n    int b;\n    int c;\n};</code></pre> <p>Then you compile it as mytool.exe and run it under the debugger. Let's say you found…</p>"
+    },
+    {
+      "link": "https://knutaf.com/blog/posts/20260803-improving-wunge-evaluation-errors/",
+      "title": "Improving Wunge Evaluation Errors",
+      "description": "In the last post I went over improving parsing errors in wunge, my binary data multitool. The other type of error a user can encounter is an evaluation error . This is when an expression is syntactically correct but can't be evaluated because it doesn't make sense. Here's an example of that: >wunge rand_incl(4, 13 + 5 days) Error resolving expression: can't translate time diff to i64 What the user is trying to do is somewhat nonsensical: give me a random number between 4 and, uh, 13 + 5 days. 13",
+      "date": "2026-08-03",
+      "topics": [
+        "errors",
+        "error-handling",
+        "random-numbers"
+      ],
+      "description_html": "<p>In the <a href=\"https://knutaf.com/blog/posts/20260731-improving-wunge-parsing-errors/\">last post</a> I went over improving parsing errors in wunge, my binary data multitool. The other type of error a user can encounter is an <em>evaluation error</em>. This is when an expression is syntactically correct but can't be evaluated because it doesn't make sense. Here's an example of that:</p> <pre><code>&gt;wunge rand_incl(4, 13 + 5 days)\nError resolving expression: can't translate time diff to i64</code></pre> <p>What the user is trying to do is somewhat nonsensical: give me a random number between 4 and, uh, 13 + 5 days. 13 <em>…</em></p>"
+    },
+    {
+      "link": "https://knutaf.com/blog/posts/20260731-improving-wunge-parsing-errors/",
+      "title": "Improving Wunge Parsing Errors",
+      "description": "I recently released my binary data multitool program called wunge . At its core, it's an expression evaluator, so it does lexing, parsing, and evaluation. This is such well-worn ground that I based this program off of a toy C compiler I made by following a book called Writing a C Compiler , by Nora Sandler. I want to focus on one specific aspect I wanted to improve over the earlier code from my toy C compiler: error reporting. After all, I actually want people to use this thing, so it calls for",
+      "date": "2026-07-31",
+      "topics": [
+        "parsing",
+        "error-handling",
+        "c-programming"
+      ],
+      "description_html": "<p>I recently released my binary data multitool program called <a href=\"https://codeberg.org/knutaf/wunge\">wunge</a>. At its core, it's an expression evaluator, so it does lexing, parsing, and evaluation. This is such well-worn ground that I based this program off of <a href=\"https://codeberg.org/knutaf/lrncc\">a toy C compiler I made</a> by following a book called <a href=\"https://norasandler.com/book/\"><em>Writing a C Compiler</em></a>, by Nora Sandler.</p> <p>I want to focus on one specific aspect I wanted to improve over the earlier code from my toy C compiler: error reporting. After all, I actually want people to <em>use</em> this thing, so it calls for a…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.ediri.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.ediri.io/kubernetes-gpu-sharing-nvidia-mig-dra-on-amazon-eks",
+      "title": "Kubernetes GPU Sharing: NVIDIA MIG + DRA on Amazon EKS",
+      "description": "GPU scheduling in Kubernetes has always felt like buying a mansion when you need a studio apartment. A small inference workload that needs 2GB of GPU memory gets scheduled on an entire 80GB A100, and there's nothing you can do about it. The device plugin model that Kubernetes introduced back in version 1.8 treats GPUs as indivisible units: one pod, one GPU, no exceptions. For years, platform teams have watched expensive hardware sit idle while data scientists wait in queue for their turn. NVIDIA",
+      "date": "2026-02-01",
+      "topics": [
+        "gpu",
+        "nvidia",
+        "kubernetes"
+      ]
+    },
+    {
+      "link": "https://blog.ediri.io/argo-cd-enable-helm-support-in-kustomize",
+      "title": "Argo CD: Enable Helm Support in Kustomize",
+      "description": "TL;DR: The code https://github.com/dirien/quick-bites Nothing is more controversial in the Kubernetes community than whether to use Helm or Kustomize . I always advocate the philosophy of using the right tool for the right job . It avoids the problem of everything looks like a nail when you have a hammer . Yet, sometimes you need to combine similar tools to get the best results. Helm and Kustomize are two tools, when combined smartly, they can boost productivity and flexibility. But, before we j",
+      "date": "2024-11-24",
+      "topics": [
+        "kubernetes"
+      ]
+    },
+    {
+      "link": "https://blog.ediri.io/advanced-secret-management-on-kubernetes-with-pulumi-external-secrets-operator",
+      "title": "Advanced Secret Management on Kubernetes with Pulumi: External Secrets Operator",
+      "description": "TL;DR Le code https://github.com/dirien/quick-bites Introduction This article is part three of my series on secret management on Kubernetes with the help of Pulumi . In my first article, we talked about the Sealed Secrets controller. The second article, we talked about the Secrets Store CSI Driver and how it compares to the Sealed Secrets controller. If you haven't read those articles yet, I recommend you do so before continuing with this one: https://blog.ediri.io/advanced-secret-management-on-",
+      "date": "2024-10-06",
+      "topics": [
+        "secrets-management",
+        "kubernetes"
+      ]
+    }
+  ]
+}

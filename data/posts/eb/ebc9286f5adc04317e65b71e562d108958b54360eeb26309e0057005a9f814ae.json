@@ -1,0 +1,39 @@
+{
+  "url": "https://arialdomartini.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "http://arialdomartini.github.io/union",
+      "title": "C# Union Types Are Funny",
+      "description": "Can you predict the outcome of these simple unit tests? Say you have: record Case1 ; record Case2 ; union MyUnion ( Case1 , Case2 ); Test 1 MyUnion value = new Case1 (); Assert . True ( value . GetType () == typeof ( MyUnion )); Green Red Won't compile... Correct! Wrong! Sure enough, value is of type MyUnion . Test 2 With the previous code, the IDE suggests using the is operator: Why not? Let’s follow the suggestion. MyUnion value = new Case1 (); Assert . True ( value is MyUnion ); // using the",
+      "date": "2026-11-30",
+      "topics": [
+        "equality",
+        "labor-unions",
+        "testing"
+      ],
+      "description_html": "<p>Can you predict the outcome of these simple unit tests?</p> <p>Say you have:</p> <pre><code>record Case1;\nrecord Case2;\n\nunion MyUnion(Case1, Case2);</code></pre> <h2>Test 1</h2> <pre><code>MyUnion value = new Case1();\n\nAssert.True(value.GetType() == typeof(MyUnion));\n</code></pre> Green Red Won't compile... <p>Correct!</p> <p>Wrong!</p> <p>Sure enough, <code>value</code> is of type <code>MyUnion</code>.</p> <h2>Test 2</h2> <p>With the previous code, the IDE suggests using the <code>is</code> operator:</p> <p><img src=\"http://arialdomartini.github.io/static/img/union-csharp/is-operator.png\" alt=\"IDE suggests using the is\noperator\"></p> <p>Why not? Let’s follow the suggestion.</p> <pre><code>MyUnion value = new Case1();\n\nAssert.True(value is MyUnion); // using the is operator\n</code></pre> Green Red Wo…"
+    },
+    {
+      "link": "http://arialdomartini.github.io/pre-emptive-commit-comments",
+      "title": "Pre-emptive Commit Messages",
+      "description": "Write commit messages before coding. Describe how the software behaves, not what you have done. Behaviours, Not Tests Daniel Terhorst-North changed my life. I always recommend his Introducing BDD . It explains how Behaviour-Driven Development started from the intuition that TDD is not merely about testing. The word “ test ” itself points developers in the wrong direction, he says, toward verification, toward the past. He prefers using “ behaviour ”. It’s a dramatic change of perspective. For Dan",
+      "date": "2026-02-20",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<ol> <li>Write commit messages before coding.</li> <li>Describe how the software behaves, not what you have done.</li> </ol> <h2>Behaviours, Not Tests</h2> <p>Daniel Terhorst-North changed my life.</p> <p>I always recommend his <a href=\"https://dannorth.net/blog/introducing-bdd/\">Introducing BDD</a>. It explains how Behaviour-Driven Development started from the intuition that TDD is not merely about testing. The word “<em>test</em>” itself points developers in the wrong direction, he says, toward verification, toward the past. He prefers using “<em>behaviour</em>”.</p> <p>It’s a dramatic change of perspective. For Daniel t…</p>"
+    },
+    {
+      "link": "http://arialdomartini.github.io/monadic-parser-combinators",
+      "title": "Monadic Parser Combinators in F#",
+      "description": "You want to invent a new language, and you want to do this in F#, don’t you? And, of course, you want to base its parser on Monadic Parser Combinators. You’ve always wanted, just admit it. The compiler of your beautiful new language — with which you want to bring the use of goto and null back to life — will have several components: A Lexer, for splitting the source code into tokens. A Parser, to analyze the token sequence and to convert it into a syntax tree, and to check the grammatical structu",
+      "date": "2025-04-13",
+      "topics": [
+        "programming-languages",
+        "parsing",
+        "monads"
+      ],
+      "description_html": "<p>You want to invent a new language, and you want to do this in F#, don’t you? And, of course, you want to base its parser on Monadic Parser Combinators. You’ve always wanted, just admit it.</p> <p>The compiler of your beautiful new language — with which you want to bring the use of <code>goto</code> and <code>null</code> back to life — will have several components:</p> <ul> <li>A Lexer, for splitting the source code into tokens.</li> <li>A Parser, to analyze the token sequence and to convert it into a syntax tree, and to check the grammatical structu…</li></ul>"
+    }
+  ]
+}

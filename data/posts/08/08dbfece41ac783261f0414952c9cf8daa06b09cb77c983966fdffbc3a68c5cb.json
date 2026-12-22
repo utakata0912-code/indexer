@@ -1,0 +1,35 @@
+{
+  "url": "https://emre570.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://emre570.bearblog.dev/transformer-architecture-building-blocks-explained/",
+      "title": "Transformer Architecture: Building Blocks Explained",
+      "description": "Hey there! In this post, I’m going to walk you through the building blocks of the Transformer architecture. But don’t worry—this isn’t going to be one of those dry academic reads. Think of it more like we're sitting down for a coffee and chatting about how all of this works. The goal? No more “What the heck is this, bro?” moments. Everything will be clear, with examples and just enough math to make it stick. This article is based on Umar Jamil's video Coding a Transformer from scratch on PyTorch",
+      "date": "2026-07-13",
+      "topics": [
+        "transformers"
+      ],
+      "description_html": "<p>Hey there! In this post, I’m going to walk you through the building blocks of the Transformer architecture. But don’t worry—this isn’t going to be one of those dry academic reads. Think of it more like we're sitting down for a coffee and chatting about how all of this works. The goal? No more “What the heck is this, bro?” moments. Everything will be clear, with examples and just enough math to make it stick.</p> <p>This article is based on Umar Jamil's video <a href=\"https://www.youtube.com/watch?v=ISNdQcPhsts\">Coding a Transformer from scratch on PyTorch</a>…</p>"
+    },
+    {
+      "link": "https://emre570.bearblog.dev/megakernel-decode/",
+      "title": "Writing A Megakernel For LLM Decode - A Worklog",
+      "description": "This is the story of a megakernel: the 28-layer text decoder of Qwen3-ASR-0.6B, plus its lm_head, running as a single persistent CUDA kernel on an RTX 5080. The baseline fires about 466 kernel launches per generated token. This fires one. Every op in it is hand-written - the GEMVs, the norms, the rope, the KV-cache write, the attention, the sampling argmax - and every op was validated against vLLM's own modules before I trusted it. The end-to-end test is not a tolerance check: the megakernel pic",
+      "date": "2026-07-02",
+      "topics": [],
+      "description_html": "<p>This is the story of a megakernel: the 28-layer text decoder of Qwen3-ASR-0.6B, plus its lm_head, running as a single persistent CUDA kernel on an RTX 5080. The baseline fires about 466 kernel launches per generated token. This fires one.</p> <p>Every op in it is hand-written - the GEMVs, the norms, the rope, the KV-cache write, the attention, the sampling argmax - and every op was validated against vLLM's own modules before I trusted it. The end-to-end test is not a tolerance check: the megakernel pic…</p>"
+    },
+    {
+      "link": "https://emre570.bearblog.dev/blackwell-fp4/",
+      "title": "Unleashing Blackwell's 4-bit: a surgical look at MXFP4 and NVFP4",
+      "description": "If you do kernel-level inference optimization, you eventually hit the cold truth: the enemy is not compute, it is VRAM bandwidth. FP32 numbers are huge in memory. The fix is to squeeze them into 4-bit boxes. The internet is full of repos that do this. They say \"find amax, divide by this, shift the bits, here is your FP4,\" and move on. I copied those formulas into my own code at first - and could not have told you what a single line of it did. You can stitch API calls together as a programmer. Bu",
+      "date": "2026-05-19",
+      "topics": [
+        "low-level-programming",
+        "binary-bits",
+        "performance"
+      ],
+      "description_html": "<p>If you do kernel-level inference optimization, you eventually hit the cold truth: the enemy is not compute, it is VRAM bandwidth. FP32 numbers are huge in memory. The fix is to squeeze them into 4-bit boxes.</p> <p>The internet is full of repos that do this. They say \"find amax, divide by this, shift the bits, here is your FP4,\" and move on. I copied those formulas into my own code at first - and could not have told you what a single line of it did. You can stitch API calls together as a programmer. Bu…</p>"
+    }
+  ]
+}

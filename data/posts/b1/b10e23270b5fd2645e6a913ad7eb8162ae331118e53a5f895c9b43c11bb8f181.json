@@ -1,0 +1,34 @@
+{
+  "url": "https://artificialworlds.net/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://artificialworlds.net/blog/2026/12/11/major-ai-lab-announces-cancellation-of-christmas/",
+      "title": "Major AI lab announces cancellation of Christmas",
+      "description": "With only a couple of weeks remaining until the big day, it looks like families everywhere are going to have to make some last-minute adjustments to their plans for Christmas: a major AI lab has announced it discovered critical vulnerabilities in the most fundamental building blocks of Christmas lore, meaning that Christmas is effectively cancelled. \"This is going to hit the poorest children the hardest,\" said Rosey F, a worker at London's Warm Cosy House charity, as she tossed hundreds of toys",
+      "date": "2026-12-11",
+      "topics": [],
+      "description_html": "<p>With only a couple of weeks remaining until the big day, it looks like families everywhere are going to have to make some last-minute adjustments to their plans for Christmas: a major AI lab has announced it discovered critical vulnerabilities in the most fundamental building blocks of Christmas lore, meaning that Christmas is effectively cancelled.</p> <p>\"This is going to hit the poorest children the hardest,\" said Rosey F, a worker at London's Warm Cosy House charity, as she tossed hundreds of toys…</p>"
+    },
+    {
+      "link": "https://artificialworlds.net/blog/2026/12/06/rust-wasm-crashes-on-key/",
+      "title": "Rust WASM crashed when calling key on a KeyboardEvent",
+      "description": "My Rust+WASM game was working great on Firefox, but I was experiencing a very odd crash in Chromium. Whenever I picked a username and password from a dropdown on the login screen, I saw a panic like this: pfc_client.js:986 Uncaught TypeError: Cannot read properties of undefined (reading 'length') at passStringToWasm0 (pfc_client.js:986:19) at __wbg_key_76125a528069feff (pfc_client.js:439:26) at pfc_client.wasm.<web_sys[84a075a550f39ec3]::features::gen_KeyboardEvent::KeyboardEvent>::key::__wbg_ke",
+      "date": "2026-12-06",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>My Rust+WASM game was working great on Firefox, but I was experiencing a very odd crash in Chromium. Whenever I picked a username and password from a dropdown on the login screen, I saw a panic like this:</p> <pre><code>pfc_client.js:986 Uncaught TypeError: Cannot read properties of undefined (reading 'length')\n    at passStringToWasm0 (pfc_client.js:986:19)\n    at __wbg_key_76125a528069feff (pfc_client.js:439:26)\n    at pfc_client.wasm.&lt;web_sys[84a075a550f39ec3]::features::gen_KeyboardEvent::KeyboardEvent&gt;::key::__wbg_ke…</code></pre>"
+    },
+    {
+      "link": "https://artificialworlds.net/blog/2026/11/30/adjusting-keys-in-debian-lightdm/",
+      "title": "Adjusting the keys in my Debian desktop with LightDM",
+      "description": "I love my little GPD Pocket 3 . I have managed to become reasonably comfortable with a US keyboard layout since that makes most of the keys do what they say on them. But I just can't have the @ key on the 2. I need my double-quote there - my poor old brain won't allow anything else. So I use xmodmap to swap the behaviour of the two relevant keys using a file called .Xmodmap in my home directory: keycode 11 = 2 quotedbl 2 quotedbl keycode 48 = apostrophe at apostrophe at (You can discover the rig",
+      "date": "2026-11-30",
+      "topics": [
+        "keybindings",
+        "keyboards"
+      ],
+      "description_html": "<p>I love my little <a href=\"https://gpdstore.net/en-gb/gpd-pocket-3/\">GPD Pocket 3</a>. I have managed to become reasonably comfortable with a US keyboard layout since that makes most of the keys do what they say on them.</p> <p>But I just can't have the @ key on the 2. I need my double-quote there - my poor old brain won't allow anything else.</p> <p>So I use xmodmap to swap the behaviour of the two relevant keys using a file called <code>.Xmodmap</code> in my home directory:</p> <pre><code>keycode 11 = 2 quotedbl 2 quotedbl\nkeycode 48 = apostrophe at apostrophe at\n</code></pre> <p>(You can discover the righ…</p>"
+    }
+  ]
+}

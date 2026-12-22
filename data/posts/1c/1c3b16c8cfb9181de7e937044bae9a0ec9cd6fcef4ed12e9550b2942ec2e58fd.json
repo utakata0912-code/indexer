@@ -1,0 +1,35 @@
+{
+  "url": "https://munique.net/rss/",
+  "posts": [
+    {
+      "link": "https://munique.net/more-than-25-frames-per-second/",
+      "title": "More than 25 frames per second",
+      "description": "The MU Online client was never made to run fast. It was made for 25 frames per second, and that wasn't about the monitor: 25 fps was the unit of time of the whole game. Every animation step, every movement, every rotation and every effect assumed that one frame is one fixed slice of time. The constant is still in the code: constexpr double REFERENCE_FPS = 25.0; If you just remove the frame limit, the game doesn't get smoother - it gets faster. Characters run too fast, animations race, effects ar",
+      "date": "2026-10-22",
+      "topics": [
+        "frame-rate"
+      ],
+      "description_html": "<img src=\"https://munique.net/content/images/2026/10/75e1bbd7-1c0b-4540-8071-51798bf0a566.jpg\" alt=\"More than 25 frames per second\"><p>The MU Online client was never made to run fast. It was made for 25 frames per second, and that wasn't about the monitor: 25 fps was the unit of time of the whole game. Every animation step, every movement, every rotation and every effect assumed that one frame is one fixed slice of time. The constant is still in the code:</p> <pre><code>constexpr double REFERENCE_FPS = 25.0;\n</code></pre> <p>If you just remove the frame limit, the game doesn't get smoother - it gets faster. Characters run too fast, animations race, effects ar…</p>"
+    },
+    {
+      "link": "https://munique.net/measure-first/",
+      "title": "Measure first",
+      "description": "The plan had five items, ordered by expected benefit. The biggest cost wasn't on it. The plan OpenMU did a lot of work at startup which could just as well be done at build time. It compiled proxies for its plugin points with Roslyn, scanned every assembly for plugins, let Entity Framework Core build its models, and loaded the configuration with a JSON converter that discovered every type by reflection. So I wrote an epic: replace runtime code generation and reflection with build-time generators.",
+      "date": "2026-10-20",
+      "topics": [
+        "openapi"
+      ],
+      "description_html": "<img src=\"https://images.unsplash.com/photo-1563103311-860aee557af8?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fG1lYXN1cmUlMjB0aW1lfGVufDB8fHx8MTc5MjUwNzExN3ww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=2000\" alt=\"Measure first\"><p>The plan had five items, ordered by expected benefit. The biggest cost wasn't on it.</p> <h2>The plan</h2> <p>OpenMU did a lot of work at startup which could just as well be done at build time. It compiled proxies for its plugin points with Roslyn, scanned every assembly for plugins, let Entity Framework Core build its models, and loaded the configuration with a JSON converter that discovered every type by reflection. So I wrote an epic: replace runtime code generation and reflection with build-time generators.…</p>"
+    },
+    {
+      "link": "https://munique.net/the-attribute-system-five-years-later/",
+      "title": "The Attribute System, five years later",
+      "description": "In April 2020 I claimed on this blog that OpenMU expresses the game's mechanics as data instead of as code, and I called that post the power of the attribute system . It's an easy claim to make while a system is young and the database holds three item options and a handful of relationships. Since then the complete Season 6 skill set has gone through it, including all six master skill trees. That's enough contact with the actual game to see whether the promise survived it. A short refresher For t",
+      "date": "2026-09-02",
+      "topics": [
+        "openapi"
+      ],
+      "description_html": "<p>In April 2020 I claimed on this blog that OpenMU expresses the game's mechanics as data instead of as code, and I called that post <a href=\"https://munique.net/power-of-the-attribute-system/\">the power of the attribute system</a>. It's an easy claim to make while a system is young and the database holds three item options and a handful of relationships.</p> <p>Since then the complete Season 6 skill set has gone through it, including all six master skill trees. That's enough contact with the actual game to see whether the promise survived it.</p> <h2>A short refresher</h2> <p>For th…</p>"
+    }
+  ]
+}

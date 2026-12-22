@@ -1,0 +1,35 @@
+{
+  "url": "https://milksad.info/feed.xml",
+  "posts": [
+    {
+      "link": "https://milksad.info/posts/research-update-22/",
+      "title": "Update #22 - Ill Bloom - Part 3",
+      "description": "Research into the Ill Bloom wallets: statistics, graphs. Table of Contents Ill Bloom Wallet Analysis Context Statistics Graphs Ill Bloom Wallet Analysis Context Ill Bloom is a wallet generation vulnerability that Coinspect Security discovered and that I helped research, see previous posts no. 20 and no. 21 . In this post, I’ll focus on some statistics and graphs for the affected wallets. More technical details on the PRNG brute-force aspects will follow in a later article. Statistics Range BIP39",
+      "date": "2026-08-22",
+      "topics": [],
+      "description_html": "<p>Research into the <code>Ill Bloom</code> wallets: statistics, graphs.</p> <h2>Table of Contents</h2> <ul> <li><a href=\"https://milksad.info/posts/research-update-22/#ill-bloom-wallet-analysis\">Ill Bloom Wallet Analysis</a> <ul> <li><a href=\"https://milksad.info/posts/research-update-22/#context\">Context</a></li> <li><a href=\"https://milksad.info/posts/research-update-22/#statistics\">Statistics</a></li> <li><a href=\"https://milksad.info/posts/research-update-22/#graphs\">Graphs</a></li> </ul> </li> </ul> <p><br></p> <h2>Ill Bloom Wallet Analysis</h2> <h3>Context</h3> <p>Ill Bloom is a wallet generation vulnerability that <a href=\"https://www.coinspect.com\">Coinspect Security</a> discovered and that I helped research, see previous posts <a href=\"https://milksad.info/posts/research-update-20/\">no. 20</a> and <a href=\"https://milksad.info/posts/research-update-21/\">no. 21</a>.</p> <p>In this post, I’ll focus on some statistics and graphs for the affected wallets. More technical details on the PRNG brute-force aspects will follow in a later article.</p> <h3>Statistics</h3> <table> <thead> <tr> <th>Range</th> <th>BIP39…</th></tr></thead></table>"
+    },
+    {
+      "link": "https://milksad.info/posts/research-update-21/",
+      "title": "Update #21 - Ill Bloom Details Public (Part 2)",
+      "description": "Disclosure of technical details for the wallet vulnerability. Wallet Flaw Details Coinspect Security has now released details behind the Ill Bloom vulnerability , which I’ve independently helped research. See post no. 20 for previous context. Summarized briefly, the underlying flaw comes from the popular crypto-js JavaScript library, which started using a very insecure custom random number generator function based on Math.random() in 2014. Cryptocurrency wallet software which used affected versi",
+      "date": "2026-08-06",
+      "topics": [
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p>Disclosure of technical details for the wallet vulnerability.</p> <h2>Wallet Flaw Details</h2> <p><a href=\"https://www.coinspect.com\">Coinspect Security</a> has now released details behind the <a href=\"https://illbloom.org/\">Ill Bloom vulnerability</a>, which I’ve independently helped research. See <a href=\"https://milksad.info/posts/research-update-20/\">post no. 20</a> for previous context.</p> <p>Summarized briefly, the underlying flaw comes from the popular <code>crypto-js</code> JavaScript library, which <a href=\"https://github.com/brix/crypto-js/commit/ff1f0032ff58aedfcc44eb6aa7b2c78207a98009\">started using</a> a very insecure custom random number generator function based on <code>Math.random()</code> in 2014. Cryptocurrency wallet software which used affected versio…</p>"
+    },
+    {
+      "link": "https://milksad.info/posts/research-update-20/",
+      "title": "Update #20 - Ill Bloom Vulnerability (Part 1)",
+      "description": "Short announcement for a new externally discovered wallet entropy vulnerability. New Wallet Flaw The infosec audit company Coinspect Security discovered a new cryptocurrency wallet entropy flaw after attackers recently started exploiting it on-chain to steal funds. The researchers gave it the vulnerability name Ill Bloom . Twitter announcement - see account for more information First overview post with initial statistics and analysis Vulnerability page with lookup service for affected wallet add",
+      "date": "2026-07-06",
+      "topics": [
+        "security-vulnerabilities",
+        "cryptocurrency",
+        "data-breaches"
+      ],
+      "description_html": "<p>Short announcement for a new externally discovered wallet entropy vulnerability.</p> <h2>New Wallet Flaw</h2> <p>The infosec audit company <a href=\"https://www.coinspect.com\">Coinspect Security</a> discovered a new cryptocurrency wallet entropy flaw after attackers recently started exploiting it on-chain to steal funds. The researchers gave it the vulnerability name <code>Ill Bloom</code>.</p> <ul> <li><a href=\"https://x.com/coinspect/status/2073935687770890458\">Twitter announcement</a> - see account for more information</li> <li><a href=\"https://illbloom.org/articles/chain-analysis/\">First overview post</a> with initial statistics and analysis</li> <li><a href=\"https://illbloom.org/\">Vulnerability page</a> with lookup service for affected wallet addr…</li></ul>"
+    }
+  ]
+}

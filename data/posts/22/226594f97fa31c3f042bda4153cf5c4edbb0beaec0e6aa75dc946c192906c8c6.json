@@ -1,0 +1,38 @@
+{
+  "url": "https://tokleine.de/feed/",
+  "posts": [
+    {
+      "link": "https://tokleine.de/search-is-dead-long-live-agentic-search/",
+      "title": "Search is dead, long live agentic search",
+      "description": "tl;dr Agents search differently than humans do: in parallel, with far more expressive queries, and patiently. But they are also naive — they (mostly) believe everything they read. That turns retrieval into a context hygiene problem, and it breaks the relevance metrics of traditional search systems. How agents search I attended Berlin Buzzwords this year, and if there was one buzzword, it was \"agentic search\". Since I've worked on search myself, here is a short write-up of what stuck with me. The",
+      "date": "2026-08-31",
+      "topics": [
+        "search",
+        "ai-agents"
+      ],
+      "description_html": "<h2>tl;dr</h2><p>Agents search differently than humans do: in parallel, with far more expressive queries, and patiently. But they are also naive — they (mostly) believe everything they read. That turns retrieval into a context hygiene problem, and it breaks the relevance metrics of traditional search systems.</p> <h2>How agents search</h2><p>I attended Berlin Buzzwords this year, and if there was one buzzword, it was \"agentic search\". Since I've worked on search myself, here is a short write-up of what stuck with me.</p> <p>The c…</p>"
+    },
+    {
+      "link": "https://tokleine.de/configuring-docker-sbx-some-more/",
+      "title": "Configuring Docker sbx some more",
+      "description": "I gave this as an internal talk last week, so here's the short written version. It's a follow-up to the last post on wiring up sbx with Azure AI Foundry — less \"why did I get a 401\", more \"where does configuration actually live\". Maybe this post should have come first... tl;dr Docker sbx uses templates (Dockerfiles - where you install SDKs and other \"heavy\" stuff) with kits (a dir with a spec.yaml file - where you set env vars and such) to build your sandbox. By combining these two (you can even",
+      "date": "2026-08-11",
+      "topics": [
+        "docker",
+        "azure"
+      ],
+      "description_html": "<p>I gave this as an internal talk last week, so here's the short written version. It's a follow-up to <a href=\"https://tokleine.de/lessons-from-wiring-up-docker-sbx-for-a-net-team-with-claude-code-and-azure-ai-foundry/\">the last post on wiring up sbx with Azure AI Foundry</a> — less \"why did I get a 401\", more \"where does configuration actually live\". Maybe this post should have come first...</p> <h2>tl;dr</h2><p>Docker sbx uses <em>templates</em> (Dockerfiles - where you install SDKs and other \"heavy\" stuff) with <em>kits</em> (a dir with a <code>spec.yaml</code> file - where you set env vars and such) to build your sandbox. By combining these two (you can even…</p>"
+    },
+    {
+      "link": "https://tokleine.de/lessons-from-wiring-up-docker-sbx-for-a-net-team-with-claude-code-and-azure-ai-foundry/",
+      "title": "Lessons from wiring up Docker sbx for a .NET team with Claude Code and Azure AI Foundry",
+      "description": "We wanted Claude Code to run unattended - knwon as yolo-mode - but safely. Docker sbx does exactly that, but getting it to talk to our infrastructure took me some time to wrap my head around. Our stack: docker sbx v0.31.1 .NET 10 Windows host machine private Azure DevOps Artifacts feed Azure AI Foundry for Claude model hosting First, what sbx actually is sbx doesn't run agents in containers — it runs them in isolated microVMs , each with its own Docker daemon, filesystem, and network. That's a s",
+      "date": "2026-06-03",
+      "topics": [
+        "docker",
+        "containers"
+      ],
+      "description_html": "<p>We wanted <a href=\"https://docs.docker.com/ai/sandboxes/agents/claude-code/\">Claude Code</a> to run unattended - knwon as yolo-mode - but safely. <a href=\"https://docs.docker.com/ai/sandboxes/\">Docker sbx</a> does exactly that, but getting it to talk to <em>our</em> infrastructure took me some time to wrap my head around.</p> <p>Our stack:</p> <ul> <li>docker sbx v0.31.1</li> <li>.NET 10</li> <li>Windows host machine</li> <li>private Azure DevOps Artifacts feed</li> <li>Azure AI Foundry for Claude model hosting</li> </ul> <h2>First, what sbx actually is</h2><p>sbx doesn't run agents in containers — it runs them in <a href=\"https://docs.docker.com/ai/sandboxes/architecture/\">isolated microVMs</a>, each with its own Docker daemon, filesystem, and network. That's a str…</p>"
+    }
+  ]
+}

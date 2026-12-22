@@ -1,0 +1,38 @@
+{
+  "url": "https://ryanguill.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://ryanguill.com/duckdb/parquet/sql/2026/11/20/serving-live-pages-from-parquet-with-duckdb.html",
+      "title": "Serving live pages from Parquet files with DuckDB",
+      "description": "If you have spent most of your career building OLTP applications like I have, you have a well-worn model for how an app gets its data. There is a database server, rows go in and out, and when something gets slow you add an index. Files in S3 are for exports, and analytical data lives in a warehouse you query from a notebook, not from a page someone is waiting on. This post is for you if that sounds familiar and you haven’t tried a columnar format like Parquet. We recently shipped an internal, re",
+      "date": "2026-11-20",
+      "topics": [
+        "parquet",
+        "s3-storage",
+        "databases"
+      ],
+      "description_html": "<p>If you have spent most of your career building OLTP applications like I have, you have a well-worn model for how an app gets its data. There is a database server, rows go in and out, and when something gets slow you add an index. Files in S3 are for exports, and analytical data lives in a warehouse you query from a notebook, not from a page someone is waiting on.</p> <p>This post is for you if that sounds familiar and you haven’t tried a columnar format like Parquet. We recently shipped an internal, re…</p>"
+    },
+    {
+      "link": "https://ryanguill.com/software-engineering/ai/2026/03/02/my-new-reality-of-software-engineering.html",
+      "title": "My New Reality of Software Engineering",
+      "description": "My New Reality of Software Engineering Software engineering as a profession is going through an unprecedented phase shift, not just another tool cycle. In the past month I have written almost no code by hand and still shipped more than ever, because agents now handle large parts of the implementation loop under my direction. That sentence would have sounded like breathless hype even a year ago. It does not now. The models and the tools have crossed a threshold where they are good enough, fast en",
+      "date": "2026-03-02",
+      "topics": [
+        "software-industry",
+        "ai-coding"
+      ],
+      "description_html": "<h1>My New Reality of Software Engineering</h1> <p>Software engineering as a profession is going through an unprecedented phase shift, not just another tool cycle. In the past month I have written almost no code by hand and still shipped more than ever, because agents now handle large parts of the implementation loop under my direction. That sentence would have sounded like breathless hype even a year ago. It does not now. The models and the tools have crossed a threshold where they are good enough, fast en…</p>"
+    },
+    {
+      "link": "https://ryanguill.com/postgresql/sql/json/2025/06/24/bulk-insert-using-json.html",
+      "title": "Bulk insert into postgres using a single parameter",
+      "description": "motivation At my job recently we had a need to bulk insert lots of records quickly and efficiently, but we had some limitations we needed to work around. We have been using Prisma for a while, which has a createMany function to insert multiple rows, but something we have changed or upgraded recently (we aren’t sure what exactly) was causing it to actually insert rows one at a time instead. This isn’t too big of a deal if you are only inserting a few rows at a time, but we needed to insert hundre",
+      "date": "2025-06-24",
+      "topics": [
+        "data-processing"
+      ],
+      "description_html": "<h1>motivation</h1> <p>At my job recently we had a need to bulk insert lots of records quickly and efficiently, but we had some limitations we needed to work around. We have been using Prisma for a while, which has a <code>createMany</code> function to insert multiple rows, but something we have changed or upgraded recently (we aren’t sure what exactly) was causing it to actually insert rows one at a time instead. This isn’t too big of a deal if you are only inserting a few rows at a time, but we needed to insert hundre…</p>"
+    }
+  ]
+}

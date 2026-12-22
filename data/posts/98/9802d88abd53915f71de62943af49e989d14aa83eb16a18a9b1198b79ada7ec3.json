@@ -1,0 +1,39 @@
+{
+  "url": "https://tenderlovemaking.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
+      "title": "Static Analysis for the Uninitialized",
+      "description": "I really enjoy learning new things in my free time. Lately I’ve been studying this book on Static Program Analysis . The book is very good, but some of the formulas are quite dense so I like to try writing them out in code. The chapter I’m currently reading (chapter 9) has a section on finding possibly-uninitialized variables using bipartite graphs. I’ve found it to be quite enjoyable, so in this post I would like to describe, in my own words, how to do it. We’ll start by analyzing some code fro",
+      "date": "2026-10-19",
+      "topics": [
+        "static-analysis",
+        "programming"
+      ],
+      "description_html": "<p>I really enjoy learning new things in my free time. Lately I’ve been studying <a href=\"https://cs.au.dk/~amoeller/spa/\">this book on Static Program Analysis</a>. The book is very good, but some of the formulas are quite dense so I like to try writing them out in code.</p> <p>The chapter I’m currently reading (chapter 9) has a section on finding possibly-uninitialized variables using bipartite graphs. I’ve found it to be quite enjoyable, so in this post I would like to describe, in my own words, how to do it. We’ll start by analyzing some code from…</p>"
+    },
+    {
+      "link": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
+      "title": "What a time to be alive",
+      "description": "Today Reuters and the Wall Street Journal both reported about rogue AI agents at OpenAI attacking RubyGems.org. https://www.rubyhack.ai/ has an amazing writeup, and you should read it. I just wanted to make a quick post about it because it’s wild . TL;DR: It seems like OpenAI Bots knew about the RubyGems caching vulnerability , tried to take advantage of it, and at the same time ran some weird web scraping code on RubyDoc.info. Back in May, socket.dev reported about a “GemStuffer Campaign” where",
+      "date": "2026-09-12",
+      "topics": [
+        "ruby",
+        "openai"
+      ],
+      "description_html": "<p>Today <a href=\"https://www.reuters.com/legal/litigation/openai-agents-attacked-software-service-rubygems-before-hugging-face-incident-2026-09-11/\">Reuters</a> and the <a href=\"https://www.wsj.com/tech/ai/cyberattack-by-rogue-ai-swarm-stokes-fears-of-out-of-control-agents-473a0352\">Wall Street Journal</a> both reported about rogue AI agents at OpenAI attacking RubyGems.org. <a href=\"https://www.rubyhack.ai\">https://www.rubyhack.ai/</a> has an amazing writeup, and you should read it. I just wanted to make a quick post about it because it’s <em>wild</em>.</p> <p>TL;DR: It seems like OpenAI Bots knew about <a href=\"https://blog.rubygems.org/2026/07/22/security-advisory-legacy-api-key-leak.html\">the RubyGems caching vulnerability</a>, tried to take advantage of it, and at the same time ran some weird web scraping code on RubyDoc.info.</p> <p>Back in May, <a href=\"https://socket.dev/blog/gemstuffer\">socket.dev reported about a “GemStuffer Campaign”</a> where s…</p>"
+    },
+    {
+      "link": "https://tenderlovemaking.com/2026/07/15/detecting-full-table-scans-with-sqlite/",
+      "title": "Detecting Full Table Scans With SQLite",
+      "description": "I’m at RubyConf this week, and it’s great! I recently read that lobste.rs is now running on SQLite . One part from the post caught my attention: I wish we could say in a test, “Fail if you encounter any full table scans”. Which would have caught the perf issues we experienced during the first deploy. SQLite collects information about prepared statements and exposes those statistics though an API . The upshot of this is that we can tell whether a statement did a full table scan after executing th",
+      "date": "2026-07-15",
+      "topics": [
+        "sqlite",
+        "ruby",
+        "testing"
+      ],
+      "description_html": "<p>I’m at <a href=\"https://rubyconf.org\">RubyConf</a> this week, and it’s great!</p> <p>I recently read that <a href=\"https://lobste.rs\">lobste.rs</a> is <a href=\"https://lobste.rs/s/ko1ji1/lobste_rs_is_now_running_on_sqlite\">now running on SQLite</a>. One part from the post caught my attention:</p> <blockquote> <p>I wish we could say in a test, “Fail if you encounter any full table scans”. Which would have caught the perf issues we experienced during the first deploy.</p> </blockquote> <p>SQLite collects information about prepared statements and <a href=\"https://sqlite.org/c3ref/stmt_status.html\">exposes those statistics though an API</a>. The upshot of this is that we can tell whether a statement did a full table scan after executing the…</p>"
+    }
+  ]
+}

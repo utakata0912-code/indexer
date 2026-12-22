@@ -1,0 +1,36 @@
+{
+  "url": "https://rickwinfrey.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://rickwinfrey.com/writings/small-models-for-text-classification",
+      "title": "Small Models for On-Device Text Classification",
+      "description": "Imagine you’ve built a text classification system. It takes short incident descriptions like “EE hurt back lifting patient” and “forklift struck shelving unit in warehouse” and classifies them into one of fifteen safety categories. You’ve been using Claude or GPT to do this, and it works well: 85-90% accuracy, with the model reasoning through each classification. But every prediction requires an API call, costs money, and needs an internet connection. What if you could ship a model small enough",
+      "date": "2026-03-18",
+      "topics": [
+        "smartphones"
+      ],
+      "description_html": " <p>Imagine you’ve built a text classification system. It takes short incident descriptions like “EE hurt back lifting patient” and “forklift struck shelving unit in warehouse” and classifies them into one of fifteen safety categories. You’ve been using Claude or GPT to do this, and it works well: 85-90% accuracy, with the model reasoning through each classification. But every prediction requires an API call, costs money, and needs an internet connection. What if you could ship a model small enough…</p>"
+    },
+    {
+      "link": "https://rickwinfrey.com/writings/content-defined-chunking-part-5",
+      "title": "CDC at Scale on a Budget",
+      "description": "Part 5 of 5 in a series on Content-Defined Chunking. Previous: Part 4: CDC in the Cloud Part 4 showed that containers are a prerequisite for CDC on cloud object storage, collapsing per-operation costs by orders of magnitude. But the major providers still charge for every PUT, GET, and byte of egress. Can we do better? A newer generation of S3-compatible services has emerged with pricing models that eliminate or sharply reduce these costs, and caching can cut read expenses further still. This pos",
+      "date": "2026-02-26",
+      "topics": [
+        "data-storage",
+        "s3-storage"
+      ],
+      "description_html": " Part 5 of 5 in a series on Content-Defined Chunking. Previous: <a href=\"https://rickwinfrey.com/writings/content-defined-chunking-part-4\">Part 4: CDC in the Cloud</a> <p><a href=\"https://rickwinfrey.com/writings/content-defined-chunking-part-4\">Part 4</a> showed that containers are a prerequisite for CDC on cloud object storage, collapsing per-operation costs by orders of magnitude. But the major providers still charge for every PUT, GET, and byte of egress. Can we do better? A newer generation of S3-compatible services has emerged with pricing models that eliminate or sharply reduce these costs, and caching can cut read expenses further still. This pos…</p>"
+    },
+    {
+      "link": "https://rickwinfrey.com/writings/content-defined-chunking-part-4",
+      "title": "CDC in the Cloud",
+      "description": "Part 4 of 5 in a series on Content-Defined Chunking. Previous: Part 3: Deduplication in Action · Next: Part 5: CDC at Scale on a Budget In Part 3 , we built a deduplication pipeline, explored its cost tradeoffs, and saw where CDC is deployed today. The deduplication ratios looked great, but we left a critical question unanswered: what happens when you actually store those billions of variable-size chunks on cloud object storage? Cloud providers charge per API operation, and the answer can be sho",
+      "date": "2026-02-23",
+      "topics": [
+        "data-storage"
+      ],
+      "description_html": " Part 4 of 5 in a series on Content-Defined Chunking. Previous: <a href=\"https://rickwinfrey.com/writings/content-defined-chunking-part-3\">Part 3: Deduplication in Action</a> · Next: <a href=\"https://rickwinfrey.com/writings/content-defined-chunking-part-5\">Part 5: CDC at Scale on a Budget</a> <p>In <a href=\"https://rickwinfrey.com/writings/content-defined-chunking-part-3\">Part 3</a>, we built a deduplication pipeline, explored its cost tradeoffs, and saw where CDC is deployed today. The deduplication ratios looked great, but we left a critical question unanswered: what happens when you actually store those billions of variable-size chunks on cloud object storage? Cloud providers charge per API operation, and the answer can be shoc…</p>"
+    }
+  ]
+}

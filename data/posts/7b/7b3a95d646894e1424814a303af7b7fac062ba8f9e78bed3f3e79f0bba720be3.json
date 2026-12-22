@@ -1,0 +1,34 @@
+{
+  "url": "https://euroquis.nl/feed.xml",
+  "posts": [
+    {
+      "link": "https://euroquis.nl/blabla/2026/02/03/gpg.html",
+      "title": "GPG Update 2026",
+      "description": "A recent toot of mine got the response “friends don’t let friends use GPG” which, I suppose, is true enough. It certainly isn’t the attestation-friendly thing to use, and the opsec failures that are so easy with GPG-encrypted mail make it a hazard there. But for some things it’s all we’ve got, and I do like to sign Calamares releases and incidental FreeBSD things. And I am nominally the maintainer of the security/gnupg port on FreeBSD. So gpg.fail notwithstanding, here’s notes on my 2026 GPG key",
+      "date": "2026-02-02",
+      "topics": [
+        "pgp"
+      ]
+    },
+    {
+      "link": "https://euroquis.nl/freebsd/2026/01/29/disk.html",
+      "title": "Ooo, what does this disk do?",
+      "description": "I have a pile of hard drives. 3.5” Spinning rust. There’s like a dozen of them, some labeled cryptically ( EBN D2 ), some infuriatingly ( 1 ) and some not-at-all. Probably most of them work. But how to effectively figure out what is on them? FreeBSD to the rescue. Hotplug Just Works All the drives are SATA. I do have an IDE drive, I use it for opening beer bottles. And an ST-225 for old-time’s sake. But SATA it is, and there’s spare SATA data- and power-cables dangling out the side of my PC. Thi",
+      "date": "2026-01-28",
+      "topics": [
+        "hard-drives",
+        "disk-drives"
+      ]
+    },
+    {
+      "link": "https://euroquis.nl/kde/2026/01/24/memory.html",
+      "title": "In praise of memory-leak-detection",
+      "description": "Nicolas Fella wrote a bit about enabling memory leak detection in KDE CI , and I thought I’d add some comments from a different software engineering environment (e.g. my work-work). Guidelines for Memory Management At work-work, we have a slightly peculiar software environment: Bleeding edge C++ use – C++23 if possible, 26 features being experimented-with – and a strong reliance on C++ language and library features. Use C++ containers, std::string (with an *implicit “here be UTF-8-encoded string",
+      "date": "2026-01-23",
+      "topics": [
+        "c++",
+        "memory-management"
+      ]
+    }
+  ]
+}

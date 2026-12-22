@@ -1,0 +1,37 @@
+{
+  "url": "https://00formicapunk00.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://00formicapunk00.wordpress.com/2026/09/05/isolated-vscode-vscodium-development-environment-in-a-virtual-machine/",
+      "title": "Isolated VSCode/VSCodium development environment in a Virtual Machine",
+      "description": "Following the previous steps , we are now interested in getting a graphical environment with a VSCodium, the opensource rebuild of the VSCode IDE. Configuring the display and development environment From the previous steps we had a virtual machine where we can login with a debian user, and we can start configuring a graphical desktop environment. Install Gnome Flashback. Gnome Flashback is a 2D version of the Gnome Desktop, it has a kind of year 2009 feeling but works well enough. We need a 2D d",
+      "date": "2026-09-05",
+      "topics": [
+        "visual-studio-code",
+        "desktops"
+      ]
+    },
+    {
+      "link": "https://00formicapunk00.wordpress.com/2026/08/22/create-a-development-vm-using-debian-cloud-images/",
+      "title": "Create a development VM using Debian cloud images",
+      "description": "Following on the rationale of the previous post , here is how I create a development VM based on ready to use disk images made by the debian cloud team. I could as well install the VM myself using an ISO, but why download a collection of packages in a ISO only to copy them right onto a disk image ? From the list of images available at https://cloud.debian.org/images/cloud/ we will start with the generic qcow2 disk image, it has cloud-init, which allows initial automatic configuration, and snapsh",
+      "date": "2026-08-22",
+      "topics": [
+        "virtualization",
+        "container-images",
+        "debian"
+      ]
+    },
+    {
+      "link": "https://00formicapunk00.wordpress.com/2026/08/21/moving-software-development-to-separate-vm-to-reduce-credential-scavenging/",
+      "title": "Moving software development to separate VM to reduce credential scavenging",
+      "description": "Rationale: I was remembered via https://unit42.paloaltonetworks.com/chaindrop-npm-worm-analysis/ (linked from https://anarc.at/blog/2026-08-18-people-vs-ai-overlords/ ) of the risk of downloading untrusted packages in a dev environment. If you read the blog post above you will see that it is way to easy do have a random npm, or even python package in a dev environment scavenge your long running credentials from your workstation, either on disk, or reading from memory ! I will thus move to the fo",
+      "date": "2026-08-21",
+      "topics": [
+        "virtualization",
+        "supply-chain-security",
+        "python"
+      ]
+    }
+  ]
+}

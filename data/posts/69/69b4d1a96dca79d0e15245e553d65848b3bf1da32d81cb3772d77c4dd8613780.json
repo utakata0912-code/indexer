@@ -1,0 +1,40 @@
+{
+  "url": "https://philipm.at/atom.xml",
+  "posts": [
+    {
+      "link": "https://philipm.at/2026/buffett-thanks-tim-cook.html",
+      "title": "Buffet thanks Tim Cook",
+      "description": "Warren Buffet, speaking at the 2025 Berkshire Hathaway shareholder convention , following a 9-year, 680% increase in Berkshire’s Apple investment: I’m somewhat embarrassed to say that Tim Cook has made Berkshire a lot more money than I’ve ever made Berkshire Hathaway. Such a humble legend.",
+      "date": "2026-12-10",
+      "topics": [
+        "cooking",
+        "warren-buffett"
+      ],
+      "description_html": "<p>Warren Buffet, <a href=\"https://youtu.be/Uj2_olhS0cs?si=0QkZeZDZvFAxN4vA&amp;t=35\">speaking at the 2025 Berkshire Hathaway shareholder convention</a>, following a 9-year, 680% increase in Berkshire’s Apple investment:</p> <blockquote> <p>I’m somewhat embarrassed to say that Tim Cook has made Berkshire a lot more money than I’ve ever made Berkshire Hathaway.</p> </blockquote> <p>Such a humble legend.</p> "
+    },
+    {
+      "link": "https://philipm.at/2026/enable-bash-xtrace-for-single-function.html",
+      "title": "TIL: bash command tracing at function level",
+      "description": "some-function () { { local - ; set -x ; } 2>/dev/null some-command \" $@ \" } { local -; set -x; } 2>/dev/null enables set -x (command tracing/xtrace) for just this function, without leaking that setting to the caller. As a result, some-command \"$@\" runs with full -x tracing visible (since the redirect only applies to the group, not to the rest of the function), and the moment the function returns, xtrace (and any other option) reverts to whatever the caller had. The debug tracing is scoped to jus",
+      "date": "2026-08-19",
+      "topics": [
+        "bash",
+        "functions",
+        "variable-scope"
+      ],
+      "description_html": "<pre><code>some-function () {\n  { local -; set -x; } 2&gt;/dev/null\n   some-command \"$@\"\n}\n</code></pre> <p><code>{ local -; set -x; } 2&gt;/dev/null</code> enables <code>set -x</code> (command tracing/xtrace) for just this function, without leaking that setting to the caller.</p> <p>As a result, <code>some-command \"$@\"</code> runs with full <code>-x</code> tracing visible (since the redirect only applies to the group, not to the rest of the function), and the moment the function returns, xtrace (and any other option) reverts to whatever the caller had. The debug tracing is scoped to just th…</p>"
+    },
+    {
+      "link": "https://philipm.at/2026/linux-mint-video-hangs-hda-corb-fix.html",
+      "title": "TIL: Fixing no video playing in Firefox on Linux Mint -- broken ring buffer",
+      "description": "The problem: On Linux Mint 22.3 with a Radeon RX 5700 XT (Navi 10) connected via DisplayPort, YouTube videos (and video playback generally) in both Firefox and Chrome would hang indefinitely with a spinning loading cursor — no frame ever rendered, no audio. Interestingly, downloading the same video and playing it locally worked fine, which pointed away from a codec/decode issue and toward something browser-specific. The diagnosis: Hardware video decode (VA-API) checked out fine via vainfo — VP9,",
+      "date": "2026-07-05",
+      "topics": [
+        "web-video",
+        "videos",
+        "hardware-troubleshooting"
+      ],
+      "description_html": "<p><strong>The problem:</strong> On Linux Mint 22.3 with a Radeon RX 5700 XT (Navi 10) connected via DisplayPort, YouTube videos (and video playback generally) in both Firefox and Chrome would hang indefinitely with a spinning loading cursor — no frame ever rendered, no audio. Interestingly, downloading the same video and playing it locally worked fine, which pointed away from a codec/decode issue and toward something browser-specific.</p> <p><strong>The diagnosis:</strong> Hardware video decode (VA-API) checked out fine via <code>vainfo</code> — VP9,…</p>"
+    }
+  ]
+}

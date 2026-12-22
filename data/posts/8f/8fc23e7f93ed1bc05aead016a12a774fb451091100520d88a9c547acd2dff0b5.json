@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/whatwg/dom/commits/main.atom",
+  "posts": [
+    {
+      "link": "https://github.com/whatwg/dom/commit/ba5309d37abe7f9e12838eb2239830ac40b57f9b",
+      "title": "Run the returned event timing end steps after dispatch",
+      "description": "Run the returned event timing end steps after dispatch Context: https://github.com/w3c/long-animation-frames/pull/50",
+      "date": "2026-12-19",
+      "topics": [
+        "callbacks"
+      ],
+      "description_html": " <pre>Run the returned event timing end steps after dispatch\n\nContext: https://github.com/w3c/long-animation-frames/pull/50</pre> "
+    },
+    {
+      "link": "https://github.com/whatwg/dom/commit/dcd2afda27250eb3e76b1c1b0a80d4ab4625bf56",
+      "title": "Editorial: remove isSubtreeRoot from removing steps",
+      "description": "Editorial: remove isSubtreeRoot from removing steps #1450 added isSubtreeRoot to both the removing steps and the moving steps to keep them parallel, and #1519 replaced it with subtreeRoot in the moving steps. The removing steps don't need either: they run after the removed node is taken out of its parent's children, so it is the only node they are given, other than shadow roots, whose parent is null.",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": " <pre>Editorial: remove isSubtreeRoot from removing steps\n\n#1450 added isSubtreeRoot to both the removing steps and the moving steps to keep them parallel, and #1519 replaced it with subtreeRoot in the moving steps. The removing steps don't need either: they run after the removed node is taken out of its parent's children, so it is the only node they are given, other than shadow roots, whose parent is null.</pre> "
+    },
+    {
+      "link": "https://github.com/whatwg/dom/commit/626e1cbfd963399ea579e3de3b297a5effaed252",
+      "title": "Pass the root of the moved subtree to the moving steps",
+      "description": "Pass the root of the moved subtree to the moving steps For: - https://github.com/whatwg/html/pull/13242 - https://github.com/whatwg/html/pull/13446",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": " <pre>Pass the root of the moved subtree to the moving steps\n\nFor:\n- https://github.com/whatwg/html/pull/13242\n- https://github.com/whatwg/html/pull/13446</pre> "
+    }
+  ]
+}

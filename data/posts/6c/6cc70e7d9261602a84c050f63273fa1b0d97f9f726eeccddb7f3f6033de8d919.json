@@ -1,0 +1,38 @@
+{
+  "url": "https://krzysztofslusarski.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://krzysztofslusarski.github.io/2026/09/05/simd.html",
+      "title": "[Java][JVM][JIT] JDK 26 and SIMD operations",
+      "description": "[Java][JVM][JIT] JDK 26 and SIMD operations SIMD - single instruction, multiple data If you’re already familiar with SIMD , feel free to skip to the next chapter. I believe everyone has a good feeling for how traditional (scalar) processing works. The CPU simply executes one operation on one set of data, like a + b . But what can we do to speed it up when we want to do the same operation on multiple data sets? We can rely on CPU pipelining, out-of-order execution and superscalarity, but we can g",
+      "date": "2026-09-05",
+      "topics": [
+        "concurrency",
+        "performance"
+      ],
+      "description_html": "<h1>[Java][JVM][JIT] JDK 26 and SIMD operations</h1> <h2>SIMD - single instruction, multiple data</h2> <p>If you’re already familiar with <strong>SIMD</strong>, feel free to skip to the next chapter.</p> <p>I believe everyone has a good feeling for how traditional (scalar) processing works. The CPU simply executes one operation on one set of data, like <code>a + b</code>. But what can we do to speed it up when we want to do the same operation on multiple data sets? We can rely on CPU pipelining, out-of-order execution and superscalarity, but we can go…</p>"
+    },
+    {
+      "link": "https://krzysztofslusarski.github.io/2026/08/19/g1barrier.html",
+      "title": "[Java][JVM][Tuning][Profiling][G1][JIT] Why is Arrays.fill 265 times slower on G1GC?",
+      "description": "[Java][JVM][Tuning][Profiling][G1][JIT] Why is Arrays.fill 265 times slower on G1GC? Big fat warning This article shows some JVM tuning using JVM flags. You should never use any JVM flags without knowing what consequences they may produce . Most of the flags used here are diagnostic ones, used to understand what is going on. Only one of them is worth considering on production, and I write about it at the very end. The benchmark It started with a benchmark that I expected to be boring. Fill two a",
+      "date": "2026-08-19",
+      "topics": [
+        "performance",
+        "benchmarks",
+        "java"
+      ],
+      "description_html": "<h1>[Java][JVM][Tuning][Profiling][G1][JIT] Why is <code>Arrays.fill</code> 265 times slower on G1GC?</h1> <h2>Big fat warning</h2> <p>This article shows some JVM tuning using JVM flags. <strong>You should never use any JVM flags without knowing what consequences they may produce</strong>. Most of the flags used here are diagnostic ones, used to understand what is going on. Only one of them is worth considering on production, and I write about it at the very end.</p> <h2>The benchmark</h2> <p>It started with a benchmark that I expected to be boring. Fill two ar…</p>"
+    },
+    {
+      "link": "https://krzysztofslusarski.github.io/2026/07/27/spans.html",
+      "title": "[Java][Profiling] Async-profiler + OpenTelemetry spans",
+      "description": "[Java][Profiling] Async-profiler + OpenTelemetry spans Spans in tracing The word span doesn’t come from the profiling world, it comes from the distributed tracing one. Before we start playing with the async-profiler, let’s agree on what a span is there, since the profiler borrows both the name and the idea. The most popular tracing standard nowadays is OpenTelemetry , so let’s use it as an example. Imagine a very simple e-commerce system. A user clicks “buy” and the request travels through a few",
+      "date": "2026-07-27",
+      "topics": [
+        "profiling"
+      ],
+      "description_html": "<h1>[Java][Profiling] Async-profiler + OpenTelemetry spans</h1> <h2>Spans in tracing</h2> <p>The word <strong>span</strong> doesn’t come from the profiling world, it comes from the <strong>distributed tracing</strong> one. Before we start playing with the async-profiler, let’s agree on what a span is there, since the profiler borrows both the name and the idea. The most popular tracing standard nowadays is <a href=\"https://opentelemetry.io/docs/concepts/signals/traces/\">OpenTelemetry</a>, so let’s use it as an example.</p> <p>Imagine a very simple e-commerce system. A user clicks <em>“buy”</em> and the request travels through a few…</p>"
+    }
+  ]
+}

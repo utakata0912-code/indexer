@@ -1,0 +1,38 @@
+{
+  "url": "https://thenumb.at/index.xml",
+  "posts": [
+    {
+      "link": "https://thenumb.at/Syl-Intro/",
+      "title": "Compile-Time Dependent Types",
+      "description": "It seems inevitable that compile-time dependent types will come to systems programming. C++ has templates and constexpr . Rust has const generics. Zig has comptime . Even C has _Generic . However, these features tend to be highly restricted, lack a proper type system, or both. I’m working on Syl , a language which aims to encode compile-time computation in a modal type system. Syl is primarily inspired by András Kovács’ work on two-level type theory , as well as plans for OxCaml .",
+      "date": "2026-10-25",
+      "topics": [
+        "type-systems",
+        "compilers",
+        "c++"
+      ],
+      "description_html": "<p>It seems inevitable that compile-time dependent types will come to systems programming.<br> C++ has templates and <code>constexpr</code>. Rust has const generics. Zig has <code>comptime</code>. Even C has <code>_Generic</code>. However, these features tend to be highly restricted, lack a proper type system, or both.</p> <p>I’m working on <a href=\"https://syl.dev/\">Syl</a>, a language which aims to encode compile-time computation in a modal type system. Syl is primarily inspired by András Kovács’ work on <a href=\"https://andraskovacs.github.io/pdfs/2ltt.pdf\">two-level</a> <a href=\"https://andraskovacs.github.io/pdfs/2ltt_icfp24.pdf\">type theory</a>, as well as plans for <a href=\"https://oxcaml.org/\">OxCaml</a>.</p>"
+    },
+    {
+      "link": "https://thenumb.at/QMC/",
+      "title": "Monte Carlo Crash Course",
+      "description": "Continuous Probability Exponentially Better Integration Sampling Case Study: Rendering Quasi-Monte Carlo Coming Soon… Quasi-Monte Carlo We’ve learned how to define and apply Monte Carlo integration—fundamentally, it’s the only tool we need. In the remaining chapters, we’ll explore ways to reduce variance and successfully sample difficult distributions. Variance & Correlation Stratified Sampling Adaptive Sampling Latin Hypercube Quasi-Monte Carlo Low-Discrepancy Sequences Variance & Correlation I",
+      "date": "2025-08-02",
+      "topics": [
+        "statistics"
+      ],
+      "description_html": "<ul> <li><a href=\"https://thenumb.at/Probability\">Continuous Probability</a></li> <li><a href=\"https://thenumb.at/Monte-Carlo\">Exponentially Better Integration</a></li> <li><a href=\"https://thenumb.at/Sampling\">Sampling</a></li> <li><a href=\"https://thenumb.at/Rendering\">Case Study: Rendering</a></li> <li><strong><a href=\"https://thenumb.at/QMC\">Quasi-Monte Carlo</a></strong></li> <li><em>Coming Soon…</em></li> </ul> <h1>Quasi-Monte Carlo</h1> <p>We’ve learned how to define and apply Monte Carlo integration—fundamentally, it’s the only tool we need. In the remaining chapters, we’ll explore ways to reduce variance and successfully sample difficult distributions.</p> <ul> <li><a href=\"https://thenumb.at/QMC/#variance--correlation\">Variance &amp; Correlation</a></li> <li><a href=\"https://thenumb.at/QMC/#stratified-sampling\">Stratified Sampling</a></li> <li><a href=\"https://thenumb.at/QMC/#adaptive-sampling\">Adaptive Sampling</a></li> <li><a href=\"https://thenumb.at/QMC/#latin-hypercube\">Latin Hypercube</a></li> <li><a href=\"https://thenumb.at/QMC/#quasi-monte-carlo-1\">Quasi-Monte Carlo</a></li> <li><a href=\"https://thenumb.at/QMC/#low-discrepancy-sequences\">Low-Discrepancy Sequences</a></li> </ul> <h2>Variance &amp; Correlation</h2> <p>I…</p>"
+    },
+    {
+      "link": "https://thenumb.at/Rendering/",
+      "title": "Monte Carlo Crash Course",
+      "description": "Continuous Probability Exponentially Better Integration Sampling Case Study: Rendering Quasi-Monte Carlo Coming Soon… Case Study: Rendering So far, we’ve explored Monte Carlo methods using simple examples, like sampling the unit disk and sphere. Now, we’ll apply Monte Carlo to a more realistic task: simulating light traveling through a scene, or rendering . Direct Lighting Indirect Lighting Specular Reflection Challenges Direct Lighting To keep our focus on Monte Carlo methods, we’ll use a simpl",
+      "date": "2025-04-19",
+      "topics": [
+        "simulations",
+        "optics"
+      ],
+      "description_html": "<ul> <li><a href=\"https://thenumb.at/Probability\">Continuous Probability</a></li> <li><a href=\"https://thenumb.at/Monte-Carlo\">Exponentially Better Integration</a></li> <li><a href=\"https://thenumb.at/Sampling\">Sampling</a></li> <li><strong><a href=\"https://thenumb.at/Rendering\">Case Study: Rendering</a></strong></li> <li><a href=\"https://thenumb.at/QMC\">Quasi-Monte Carlo</a></li> <li><em>Coming Soon…</em></li> </ul> <h1>Case Study: Rendering</h1> <p>So far, we’ve explored Monte Carlo methods using simple examples, like sampling the unit disk and sphere. Now, we’ll apply Monte Carlo to a more realistic task: simulating light traveling through a scene, or <a href=\"https://github.com/TheNumbat/Diopter?tab=readme-ov-file#renders\"><em>rendering</em></a>.</p> <ul> <li><a href=\"https://thenumb.at/Rendering/#direct-lighting\">Direct Lighting</a></li> <li><a href=\"https://thenumb.at/Rendering/#indirect-lighting\">Indirect Lighting</a></li> <li><a href=\"https://thenumb.at/Rendering/#specular-reflection\">Specular Reflection</a></li> <li><a href=\"https://thenumb.at/Rendering/#challenges\">Challenges</a></li> </ul> <h2>Direct Lighting</h2> <p>To keep our focus on Monte Carlo methods, we’ll use a simpli…</p>"
+    }
+  ]
+}

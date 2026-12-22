@@ -1,0 +1,26 @@
+{
+  "url": "https://blog.agrawal-d.com/rss/",
+  "posts": [
+    {
+      "link": "https://blog.agrawal-d.com/azure-vm-ports/",
+      "title": "Configuring port rules for an Azure VM",
+      "description": "If you search on the internet how to allow someone to connect to your VM, you'll likely find instructions to allow-list ports using the ufw tool. This has confused me in the past, so I'm sharing this post to help fellow developers. Running ufw commands inside a default Ubuntu virtual machine on Microsoft Azure often has no effect on external port reachability . On Ubuntu images from the Azure Marketplace, UFW is inactive by default. Even when UFW is enabled, external traffic reaching the VM pass",
+      "date": "2026-12-07",
+      "topics": [
+        "azure",
+        "network-ports"
+      ],
+      "description_html": "<p>If you search on the internet how to allow someone to connect to your VM, you'll likely find instructions to allow-list ports using the <code>ufw</code> tool. This has confused me in the past, so I'm sharing this post to help fellow developers.</p><p>Running <code>ufw</code> commands inside a default Ubuntu virtual machine on Microsoft Azure often has <strong>no effect on external port reachability</strong>. On Ubuntu images from the Azure Marketplace, UFW is inactive by default. Even when UFW is enabled, external traffic reaching the VM passes…</p>"
+    },
+    {
+      "link": "https://blog.agrawal-d.com/simple-vim-config/",
+      "title": "A simple vim config",
+      "description": "This is the vim configuration I use whenever I setup a fresh Linux configuration. To use it create or replace the contents of ~/.vimrc with the contents of the code block below. \" Core defaults set nocompatible filetype plugin indent on syntax enable \" UI and navigation set number set cursorline set scrolloff=8 set sidescrolloff=8 set signcolumn=yes set laststatus=2 set wildmenu set wildmode=longest:full,full set splitbelow set splitright \" Search set ignorecase set smartcase set incsearch set h",
+      "date": "2026-12-07",
+      "topics": [
+        "vim"
+      ],
+      "description_html": "<p>This is the vim configuration I use whenever I setup a fresh Linux configuration. To use it create or replace the contents of <code>~/.vimrc</code> with the contents of the code block below.</p><pre><code>\" Core defaults\nset nocompatible\nfiletype plugin indent on\nsyntax enable\n\n\" UI and navigation\nset number\nset cursorline\nset scrolloff=8\nset sidescrolloff=8\nset signcolumn=yes\nset laststatus=2\nset wildmenu\nset wildmode=longest:full,full\nset splitbelow\nset splitright\n\n\" Search\nset ignorecase\nset smartcase\nset incsearch\nset hl…</code></pre>"
+    }
+  ]
+}

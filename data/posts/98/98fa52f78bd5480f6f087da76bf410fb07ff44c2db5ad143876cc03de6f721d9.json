@@ -1,0 +1,36 @@
+{
+  "url": "https://justhaifei1.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://justhaifei1.blogspot.com/2026/12/previous-now-patched-pdf-zero-day.html",
+      "title": "A previous (now-patched) PDF zero-day exploit found on EXPMON Public",
+      "description": "Due to other projects I have been working on, I haven't really checked the EXPMON Public server (https://pub.expmon.com) for months—not since the major discovery of the PDF zero-day (CVE-2026-34621) attack in April. However, when I recently got some free time and reviewed the submissions on the server, I quickly identified a real, previously unknown PDF zero-day exploit targeting Adobe Reader users. This is the submission: https://pub.expmon.com/analysis/336883/ The sample SHA-256 is 9ae1cef1e88",
+      "date": "2026-12-16",
+      "topics": [
+        "linux-kernel",
+        "pdfs"
+      ],
+      "description_html": "<p>Due to other projects I have been working on, I haven't really checked the EXPMON Public server (https://pub.expmon.com) for months—not since the major discovery of the <a href=\"https://justhaifei1.blogspot.com/2026/04/expmon-detected-sophisticated-zero-day-adobe-reader.html\">PDF zero-day (CVE-2026-34621) attack</a> in April. However, when I recently got some free time and reviewed the submissions on the server, I quickly identified a real, previously unknown PDF zero-day exploit targeting Adobe Reader users.</p>This is the submission:<br><a href=\"https://pub.expmon.com/analysis/336883/\">https://pub.expmon.com/analysis/336883/</a><br><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhj-T2UmenikXnDTar7C_rGbZs6nArrQjDVZMUhZQ1LvQuzg3EmPHEz7OoIAhXa2DpIIc3T7P1ZM95QeMZpkXYwNZe5C9Vq4mxtCCbTzT9RtpPYzszXIN6WCxjDBba6IS5KcP7QovHgOtmQyG6dUAbjDDeEnIEdW2eytQDN1gPu9WoItU9eDLv8aIJ-Z4A/s1147/expmon_blog_1x.png\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhj-T2UmenikXnDTar7C_rGbZs6nArrQjDVZMUhZQ1LvQuzg3EmPHEz7OoIAhXa2DpIIc3T7P1ZM95QeMZpkXYwNZe5C9Vq4mxtCCbTzT9RtpPYzszXIN6WCxjDBba6IS5KcP7QovHgOtmQyG6dUAbjDDeEnIEdW2eytQDN1gPu9WoItU9eDLv8aIJ-Z4A/w400-h254/expmon_blog_1x.png\"></a><br><br>The sample SHA-256 is <i>9ae1cef1e881aa…</i>"
+    },
+    {
+      "link": "https://justhaifei1.blogspot.com/2026/04/expmon-detected-sophisticated-zero-day-adobe-reader.html",
+      "title": "EXPMON detected sophisticated zero-day fingerprinting attack targeting Adobe Reader users",
+      "description": "Executive Summary The EXPMON system detected a highly-sophisticated PDF exploit targeting Adobe Reader users. Based on our analysis, the sample acts as an initial exploit with the capability to collect and leak various types of information, potentially followed by remote code execution (RCE) and sandbox escape (SBX) exploits. It abuses zero-day/unpatched vulnerability in Adobe Reader that allows it to execute privileged Acrobat APIs, and it is confirmed to work on the latest version of Adobe Rea",
+      "date": "2026-04-12",
+      "topics": [
+        "security"
+      ],
+      "description_html": "<p></p><br><br><p>Executive Summary</p><ul><li><p>The EXPMON system detected a highly-sophisticated PDF exploit targeting Adobe Reader users.</p></li><li><p>Based on our analysis, the sample acts as an initial exploit with the capability to collect and leak various types of information, potentially followed by remote code execution (RCE) and sandbox escape (SBX) exploits. It abuses zero-day/unpatched vulnerability in Adobe Reader that allows it to execute privileged Acrobat APIs, and it is confirmed to work on the latest version of Adobe Reade…</p></li></ul>"
+    },
+    {
+      "link": "https://justhaifei1.blogspot.com/2026/01/major-update-of-expmon-system.html",
+      "title": "A major update of the EXPMON system: focusing on modern software exploits",
+      "description": "After a year-long focus on another project - an innovative initiative aimed at discovering bugs in rich, UI-heavy closed-source software like Microsoft Office applications through large-scale, code-coverage-based fuzzing (resulting in 26 valid CVEs in Office ) - I’ve finally had the chance to update the EXPMON Public system. The updated version is now open to everyone at the same URL: https://pub.expmon.com Or, if you're first to this place and want to know more about the EXPMON approach and met",
+      "date": "2026-01-11",
+      "topics": [
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p>After a year-long focus on another project - an innovative initiative aimed at discovering bugs in rich, UI-heavy closed-source software like Microsoft Office applications through large-scale, code-coverage-based fuzzing (resulting in <a href=\"https://www.linkedin.com/posts/haifeili_security-update-guide-microsoft-security-activity-7404243820302770176-QR1V\">26 valid CVEs in Office</a>) - I’ve finally had the chance to update the EXPMON Public system.</p>The updated version is now open to everyone at the same URL:<a href=\"https://pub.expmon.com\">https://pub.expmon.com</a><br>Or, if you're first to this place and want to know more about the EXPMON approach and methodo…"
+    }
+  ]
+}

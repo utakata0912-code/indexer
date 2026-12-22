@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.zwindler.fr/en/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.zwindler.fr/en/2026/12/15/vulnerability-factory-v2-acp/",
+      "title": "The vulnerability factory, v2: ACP, OpenCode Go, and the end of vendor lock-in",
+      "description": "TL;DR Follow-up to the findings factory : the business flow (planning, audit, admission, repro, counter-review, human gate) hasn’t changed. What changed is the whole layer that runs it. The workers are no longer Devin sessions that a hook keeps relaunching: a single generic worker drives the agents through ACP (Agent Client Protocol). Devin, Mistral Vibe and OpenCode (and others) speak the same protocol; switching providers for a lane is one line of config. I took advantage of promotions to try",
+      "date": "2026-12-15",
+      "topics": [
+        "security-vulnerabilities"
+      ],
+      "description_html": "<img src=\"https://blog.zwindler.fr/2026/12/usine_findings_acp_v2.webp\" alt=\"Featured image of post The vulnerability factory, v2: ACP, OpenCode Go, and the end of vendor lock-in\"><h2>TL;DR </h2><ul> <li>Follow-up to <a href=\"https://blog.zwindler.fr/en/2026/11/12/agentic-findings-factory/\">the findings factory</a>: the business flow (planning, audit, admission, repro, counter-review, human gate) hasn’t changed. What changed is the whole layer that runs it.</li> <li>The workers are no longer Devin sessions that a hook keeps relaunching: a single generic worker drives the agents through <strong>ACP</strong> (Agent Client Protocol). Devin, Mistral Vibe and OpenCode (and others) speak the same protocol; switching providers for a lane is one line of config.</li> <li>I took advantage of promotions to try s…</li></ul>"
+    },
+    {
+      "link": "https://blog.zwindler.fr/en/2026/12/04/101-ways-to-deploy-kubernetes-140-solutions-and-star-counts-that-update-themselves/",
+      "title": "101 ways to deploy Kubernetes: 140 solutions and star counts that update themselves",
+      "description": "Intro Quick update on another one of my many side projects: “101 ways to deploy Kubernetes”. At the end of March, I had 125 solutions (in French)… today: 140 ! 101-ways-to-deploy-kubernetes Note: if you haven’t followed the previous episodes: 93 ways to deploy Kubernetes - the original Google Sheet 101 ways to deploy Kubernetes (v2) - move to GitHub A brand new UI to explore 118+ solutions - the Astro + Tailwind app 125 solutions, community PRs and a UI that keeps improving (in French) 15 new so",
+      "date": "2026-12-04",
+      "topics": [
+        "kubernetes"
+      ],
+      "description_html": "<img src=\"https://blog.zwindler.fr/2026/12/tabernetes.webp\" alt=\"Featured image of post 101 ways to deploy Kubernetes: 140 solutions and star counts that update themselves\"><h2>Intro </h2><p>Quick update on another one of my many side projects: “101 ways to deploy Kubernetes”. At the end of March, I had <a href=\"https://blog.zwindler.fr/2026/03/29/101-facons-de-deployer-kubernetes-v3-nouvelles-solutions-et-optimisations/\">125 solutions</a> (in French)… today: <strong>140</strong>!</p> <ul> <li><a href=\"https://zwindler.github.io/101-ways-to-deploy-kubernetes/\">101-ways-to-deploy-kubernetes</a></li> </ul> <p>Note: if you haven’t followed the previous episodes:</p> <ul> <li><a href=\"https://blog.zwindler.fr/en/2025/11/02/93-ways-to-deploy-kubernetes-ive-cataloged-almost-all-existing-methods/\">93 ways to deploy Kubernetes</a> - the original Google Sheet</li> <li><a href=\"https://blog.zwindler.fr/en/2026/01/04/101-ways-to-deploy-kubernetes-v2/\">101 ways to deploy Kubernetes (v2)</a> - move to GitHub</li> <li><a href=\"https://blog.zwindler.fr/en/2026/02/09/101-ways-to-deploy-kubernetes-a-brand-new-ui-to-explore-118-solutions/\">A brand new UI to explore 118+ solutions</a> - the Astro + Tailwind app</li> <li><a href=\"https://blog.zwindler.fr/2026/03/29/101-facons-de-deployer-kubernetes-v3-nouvelles-solutions-et-optimisations/\">125 solutions, community PRs and a UI that keeps improving</a> (in French)</li> </ul> <h2>15 new sol…</h2>"
+    },
+    {
+      "link": "https://blog.zwindler.fr/en/2026/11/12/agentic-findings-factory/",
+      "title": "The vulnerability factory: R0 plans, R1 audits, R2 counter-reviews",
+      "description": "TL;DR Follow-up to my September article : I concluded that finding vulns had become trivial and that the bottleneck was me, the human in the loop. Since then, I’ve industrialized the triage part: my audit repo has become a findings factory , with agents in distinct roles (planning, auditing, counter-review) and a database that remembers every lead, including the ones we discarded. The numbers that justify the factory: my reports were almost never rejected because the bug didn’t exist. They faile",
+      "date": "2026-11-12",
+      "topics": [
+        "security-vulnerabilities",
+        "audits"
+      ],
+      "description_html": "<img src=\"https://blog.zwindler.fr/2026/11/20250611_191900.webp\" alt=\"Featured image of post The vulnerability factory: R0 plans, R1 audits, R2 counter-reviews\"><h2>TL;DR </h2><ul> <li>Follow-up to <a href=\"https://blog.zwindler.fr/en/2026/09/23/finding-vulnerabilities-oss-not-security-specialist/\">my September article</a>: I concluded that finding vulns had become trivial and that the bottleneck was me, the human in the loop. Since then, I’ve industrialized the triage part: my audit repo has become a <strong>findings factory</strong>, with agents in distinct roles (planning, auditing, counter-review) and a database that remembers every lead, including the ones we discarded.</li> <li>The numbers that justify the factory: my reports were almost never rejected because the bug didn’t exist. They failed…</li></ul>"
+    }
+  ]
+}

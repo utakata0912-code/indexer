@@ -1,0 +1,35 @@
+{
+  "url": "https://dfamonteiro.com/index.xml",
+  "posts": [
+    {
+      "link": "https://dfamonteiro.com/posts/artificial-intelligence/",
+      "title": "Reflections on the future of software engineering",
+      "description": "I keep having the same discussions about AI and LLMs with my work colleagues, and to be frank, I’m getting a bit tired of rehashing the same talking points every 2-3 weeks over lunch. Therefore, I decided to write down my thoughts and opinions on what is set to be the defining technology of the decade and how it will redefine software engineering. An undeniable future is coming Link to heading As I write these words, the news that the Riemann hypothesis has been proved by Claude 1 is still fresh",
+      "date": "2026-12-10",
+      "topics": [
+        "software-industry",
+        "llms"
+      ],
+      "description_html": "<p>I keep having the same discussions about AI and LLMs with my work colleagues, and to be frank, I’m getting a bit tired of rehashing the same talking points every 2-3 weeks over lunch. Therefore, I decided to write down my thoughts and opinions on what is set to be the defining technology of the decade and how it will redefine software engineering.</p> <h2> An undeniable future is coming <a href=\"https://dfamonteiro.com/posts/artificial-intelligence/#an-undeniable-future-is-coming\"> <i></i> Link to heading </a> </h2> <p>As I write these words, the news that <a href=\"https://leanprover-community.github.io/blog/posts/riemann-hypothesis/\">the Riemann hypothesis has been proved by Claude</a><a href=\"https://dfamonteiro.com/posts/artificial-intelligence/#fn:1\">1</a> is still fresh…</p>"
+    },
+    {
+      "link": "https://dfamonteiro.com/posts/one-observability-metric/",
+      "title": "One observability metric to rule them all",
+      "description": "I was talking with some colleagues regarding their load-testing efforts, when an interesting question came up during the conversation: How do we determine which services deserve the most optimization engineering effort? 1 To solve this riddle, we need a source of performance data: server logs, traces, etc - thankfully, the product I work on has OpenTelemetry support and therefore we have reams of observability data stored in ClickHouse, so it’s really a matter of crafting the right query. But wh",
+      "date": "2026-10-04",
+      "topics": [
+        "observability",
+        "profiling"
+      ],
+      "description_html": "<p>I was talking with some colleagues regarding their <a href=\"https://dfamonteiro.com/posts/production-load-generator/\">load-testing</a> efforts, when an interesting question came up during the conversation:</p> <blockquote> <p>How do we determine which services deserve the most optimization engineering effort?<a href=\"https://dfamonteiro.com/posts/one-observability-metric/#fn:1\">1</a></p></blockquote> <p>To solve this riddle, we need a source of performance data: server logs, traces, etc - thankfully, the product I work on has OpenTelemetry support and therefore we have reams of observability data stored in ClickHouse, so it’s really a matter of crafting the right query. But whi…</p>"
+    },
+    {
+      "link": "https://dfamonteiro.com/posts/production-load-generator/",
+      "title": "Introducing the Production Load Generator: test your MES by simulating the entire factory",
+      "description": "Do you happen to have a spare factory laying around? I assume not. Sadly, we also don’t have a spare factory at Critical Manufacturing , which poses some issues for us: how do we ensure that our MES 1 will work as expected at the factory, before actually deploying our MES in said factory ? This is not a problem solved by standard functional testing - functional tests do help by validating that features work as expected in a vacuum, but what will happen when the factory is producing at full capac",
+      "date": "2026-09-13",
+      "topics": [],
+      "description_html": "<p>Do you happen to have a spare factory laying around? I assume not.</p> <p>Sadly, we also don’t have a spare factory at <a href=\"https://www.criticalmanufacturing.com/\">Critical Manufacturing</a>, which poses some issues for us: how do we ensure that our MES<a href=\"https://dfamonteiro.com/posts/production-load-generator/#fn:1\">1</a> will work as expected at the factory, <em>before actually deploying our MES in said factory</em>? This is not a problem solved by standard functional testing - functional tests do help by validating that features work as expected in a vacuum, but what will happen when the factory is producing at full capacity…</p>"
+    }
+  ]
+}

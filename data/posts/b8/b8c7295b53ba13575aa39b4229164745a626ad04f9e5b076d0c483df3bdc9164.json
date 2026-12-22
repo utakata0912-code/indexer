@@ -1,0 +1,35 @@
+{
+  "url": "https://vxlabs.com/index.xml",
+  "posts": [
+    {
+      "link": "https://vxlabs.com/archive/",
+      "title": "Archive",
+      "description": "This page contains a list of all of the blog posts on this site, grouped by year. Besides the list below, another way to get an overview would be to take a look at the tags page , where you can see a list of all of the topics I might have written about over the years. 2026 30 May – SSH authorized_keys command restriction to isolate container access to host functions 2024 23 Nov – Speed up Obsidian Quartz page loads",
+      "date": "2026-05-30",
+      "topics": [],
+      "description_html": "<p>This page contains a list of all of the blog posts on this site, grouped by year.</p> <p>Besides the list below, another way to get an overview would be to take a look at the <a href=\"https://vxlabs.com/tags\">tags page</a>, where you can see a list of all of the topics I might have written about over the years.</p> <h2>2026</h2> <p>30 May – <a href=\"https://vxlabs.com/2026/05/30/ssh-command-restriction-container-to-host/\">SSH authorized_keys command restriction to isolate container access to host functions</a></p> <h2>2024</h2> <p>23 Nov – <a href=\"https://vxlabs.com/2024/11/23/speed-up-obsidian-quartz-page-loads/\">Speed up Obsidian Quartz page loads</a></p>"
+    },
+    {
+      "link": "https://vxlabs.com/2026/05/30/ssh-command-restriction-container-to-host/",
+      "title": "SSH authorized_keys command restriction to isolate container access to host functions",
+      "description": "Preview This post documents how you can use a lesser known authorized_keys config to give AI agents (or anything else) programmatically designed and limited access to any resources and tools on a different system, for example the system hosting the agent container. See the ssh-restricted-dispatcher github repo for code to set this up yourself. Background I have been experimenting with different AI agent setups on a hobby Linux server at home.",
+      "date": "2026-05-30",
+      "topics": [
+        "ssh",
+        "ai-security",
+        "ai-agents"
+      ],
+      "description_html": "<h2>Preview</h2> <p>This post documents how you can use a lesser known <code>authorized_keys</code> config to give AI agents (or anything else) programmatically designed and limited access to any resources and tools on a different system, for example the system hosting the agent container.</p> <p>See <a href=\"https://github.com/cpbotha/ssh-restricted-dispatcher\">the ssh-restricted-dispatcher github repo</a> for code to set this up yourself.</p> <h2>Background</h2> <p>I have been experimenting with different AI agent setups on a hobby Linux server at home.</p>"
+    },
+    {
+      "link": "https://vxlabs.com/2024/11/23/speed-up-obsidian-quartz-page-loads/",
+      "title": "Speed up Obsidian Quartz page loads",
+      "description": "I recently setup Quartz to publish a subset of my “howto” notes to the TiL section of my website . Today I had some time to dive (delve…. haha) into why the page loads did not feel as fast as I am used to from my other static sites. PageSpeed Insights PageSpeed Insights reported that mobile page speed performance was 34 and desktop better but not great at 81: Let’s take a look inside the bundle First thing I checked was the browser’s dev tools. Here we can see that the HTML page itself is far to",
+      "date": "2024-11-23",
+      "topics": [
+        "web-performance"
+      ],
+      "description_html": "<p>I recently setup <a href=\"https://charlbotha.com/til/Setup-Quartz-to-publish-single-Obsidian-folder\">Quartz to publish a subset of my “howto” notes to the TiL section of my website</a>.</p> <p>Today I had some time to dive (delve…. haha) into why the page loads did not feel as fast as I am used to from my other static sites.</p> <h2>PageSpeed Insights</h2> <p><a href=\"https://pagespeed.web.dev/\">PageSpeed Insights</a> reported that mobile page speed performance was 34 and desktop better but not great at 81:</p> <a href=\"https://vxlabs.com/2024/11/23/speed-up-obsidian-quartz-page-loads/pagespeed_mobile_before.webp\"> <img src=\"https://vxlabs.com/2024/11/23/speed-up-obsidian-quartz-page-loads/pagespeed_mobile_before_hu_1708e42b7b3d6305.webp\"> </a> <h2>Let’s take a look inside the bundle</h2> <p>First thing I checked was the browser’s dev tools. Here we can see that the HTML page itself is far too…</p>"
+    }
+  ]
+}

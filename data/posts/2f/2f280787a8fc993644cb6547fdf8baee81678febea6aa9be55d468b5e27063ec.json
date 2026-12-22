@@ -1,0 +1,36 @@
+{
+  "url": "https://vannevel.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://vannevel.net/posts/2026-03-15---A-Retrospection-On-An-AI-Task/",
+      "title": "A retrospection on an AI task",
+      "description": "Over the course of the last 11 years I’ve worked on C#-focused static analysis tools, most recently SharpSource . The concept is straightforward: the C# compiler provides an SDK to hook into the build system and that can be used to then analyse the source code and, optionally, provide code fix suggestions. Export your analysers as either a VSIX project (to become a Visual Studio extension) or a NuGet package (to include it in a specific project) and now your custom analysis happens at compile ti",
+      "date": "2026-03-15",
+      "topics": [
+        "static-analysis",
+        "dotnet"
+      ]
+    },
+    {
+      "link": "https://vannevel.net/posts/2025-07-27---Switching-Browsers/",
+      "title": "Switching Browsers: Taking back control",
+      "description": "Chrome’s recent update to block extensions that use ManifestV2 spurred me to move over to Firefox. My current setup is relatively complex in the sense that I have seven different Chrome profiles that my household switches between, one of which is my work account. I’ve decided to start using Firefox for all my personal browsing but I’m not quite yet ready to switch my work flow to it as well. The tricky aspect comes into my dual use: I use my desktop for both personal and work-related things, mea",
+      "date": "2025-07-27",
+      "topics": [
+        "browsers",
+        "chrome",
+        "firefox"
+      ]
+    },
+    {
+      "link": "https://vannevel.net/posts/2023-10-30---Exploring-Object-Layouts/",
+      "title": "Exploring Object Layouts",
+      "description": "Background The yearly “Performance improvements in .NET” blog post is always a treasure trove of low-level knowledge on performance. This latest edition had several examples of significant improvements as a result of allocating smaller objects, rather than allocating less frequently. Of course no allocations are even better but at the same time allocations are part of life so they are unavoidable to some degree. Take PR #81251 for example: by replacing a couple of fields with a well-known value",
+      "date": "2023-10-30",
+      "topics": [
+        "performance",
+        "benchmarks"
+      ]
+    }
+  ]
+}

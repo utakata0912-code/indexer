@@ -1,0 +1,32 @@
+{
+  "url": "https://ivanludvig.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://ivanludvig.dev/tech/neural-ca-webgpu",
+      "title": "Neural Cellular Automata with WebGPU",
+      "description": "demo A WebGPU demo of Growing Neural Cellular Automata (Mordvintsev et al., 2020). Each cell in a 40x40 grid runs a shared pretrained neural network in a compute shader to update its state. The CA grows from a single seed cell and self-repairs when damaged. Cell State and Perception Each cell has a 16-channel state vector: RGBA + 12 hidden channels. The simulation seeds a single center cell (RGB=0, alpha and hidden channels = 1) and lets the network grow outward from there. Each cell builds a 48",
+      "date": "2026-06-10",
+      "topics": [
+        "automata",
+        "machine-learning"
+      ]
+    },
+    {
+      "link": "https://ivanludvig.dev/travel/2026/warsaw",
+      "title": "Warsaw",
+      "description": null,
+      "date": "2026-05-11",
+      "topics": []
+    },
+    {
+      "link": "https://ivanludvig.dev/tech/google-random-v2",
+      "title": "Hacking Google Random Number Generator (Part 2)",
+      "description": "Confused? See Part 1 . Remember that time when I cracked the Google random number generator? Rumour has it that it stopped working: I’ve been told that the code is slow, the numbers are wrong, it ruined someone’s well-rehearsed party trick in front of their crush, bankrupted a small business selling “intricate magic boxes”, caused a train delay and consequently a minor, albeit heated, diplomatic incident, among other things. Recap The original method recovered the 128-bit xorshift state from con",
+      "date": "2026-04-20",
+      "topics": [
+        "random-numbers",
+        "code"
+      ]
+    }
+  ]
+}

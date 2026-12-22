@@ -1,0 +1,36 @@
+{
+  "url": "https://adincebic.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://adincebic.com/2026/12/20/stop-running-bazel-clean-when.html",
+      "title": "Stop Running bazel clean when benchmarking Analysis",
+      "description": "These days, I find myself squeezing every last drop of performance out of my builds. Typically, once I’ve squeezed all I can out of the execution phase, the next step is to focus on Bazel’s analysis phase, since analysis results can’t be cached using Bazel’s standard remote cache. To measure analysis performance from scratch, I used to run bazel clean quite often to discard the analysis state. Turns out there’s a flag for that. –nokeep_state_after_build The flag is fairly self-explanatory: it te",
+      "date": "2026-12-20",
+      "topics": [
+        "bazel"
+      ],
+      "description_html": "<p>These days, I find myself squeezing every last drop of performance out of my builds. Typically, once I’ve squeezed all I can out of the execution phase, the next step is to focus on Bazel’s analysis phase, since analysis results can’t be cached using Bazel’s standard remote cache.</p> <p>To measure analysis performance from scratch, I used to run <code>bazel clean</code> quite often to discard the analysis state. Turns out there’s a flag for that.</p> <h2>–nokeep_state_after_build</h2> <p>The flag is fairly self-explanatory: it te…</p>"
+    },
+    {
+      "link": "https://adincebic.com/2026/12/13/trimming-unused-starlark-flags-in.html",
+      "title": "Trimming unused Starlark flags in Bazel",
+      "description": "It always pains me to see the all-too-familiar Bazel warning about discarding the analysis cache, especially when you know that nothing that actually affects the given target has changed. WARNING: Build option --//flags:feature has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed). It seems that this Bazel 11 commit finally addresses this problem by introducing --trim_configured_targets . –trim_configured_targets This basical",
+      "date": "2026-12-13",
+      "topics": [
+        "bazel"
+      ],
+      "description_html": "<p>It always pains me to see the all-too-familiar Bazel warning about discarding the analysis cache, especially when you know that nothing that actually affects the given target has changed.</p> <pre><code>WARNING: Build option --//flags:feature has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).\n</code></pre><p>It seems that this Bazel 11 <a href=\"https://github.com/bazelbuild/bazel/commit/cb2df05f6599b5e56c235fa1ed2b740063f40260\">commit</a> finally addresses this problem by introducing <code>--trim_configured_targets</code>.</p> <h2>–trim_configured_targets</h2> <p>This basicall…</p>"
+    },
+    {
+      "link": "https://adincebic.com/2026/12/06/better-bazel-error-messages-with.html",
+      "title": "Better Bazel Error Messages with the Label Object",
+      "description": "Developers unfamiliar with Bazel who are forced to use it often complain that its error messages are difficult to understand. This might be less of an issue now that AI agents can interpret errors on our behalf, but I still believe in the importance of understanding the underlying problem. As rule authors, we can also do a better job of guiding users toward a solution rather than simply telling them that something went wrong. Using the Label object In Starlark, a Label object can be constructed",
+      "date": "2026-12-06",
+      "topics": [
+        "error-handling",
+        "bazel"
+      ],
+      "description_html": "<p>Developers unfamiliar with Bazel who are forced to use it often complain that its error messages are difficult to understand. This might be less of an issue now that AI agents can interpret errors on our behalf, but I still believe in the importance of understanding the underlying problem.</p> <p>As rule authors, we can also do a better job of guiding users toward a solution rather than simply telling them that something went wrong.</p> <h2>Using the Label object</h2> <p>In Starlark, a <a href=\"https://bazel.build/rules/lib/builtins/Label\"><code>Label</code></a> object can be constructed…</p>"
+    }
+  ]
+}

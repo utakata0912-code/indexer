@@ -1,0 +1,32 @@
+{
+  "url": "https://dilluti0n.com/p/feed.xml",
+  "posts": [
+    {
+      "link": "https://dilluti0n.com/p/selfhost-mail-without-ports/",
+      "title": "Self-hosting mail without opening a single port",
+      "description": "Self-hosting mail without opening a single port Last modification on 2026-08-26 I had been using Fastmail , but 8,400 KRW/month (~6 USD) felt unsustainable for email, so I decided to self-host it on my home server, alpha (AMD Athlon 3000G, 8GB RAM). My requirements were (a) no exposed ports except WireGuard, (b) full IMAP/SMTP access from anywhere, (c) bypass Gmail's spam filter, and (d) no recurring costs like VPS rentals. Inbound setup with CF email routing, http2lmtp, and dovecot To receive m",
+      "date": "2026-08-26",
+      "topics": [
+        "email"
+      ]
+    },
+    {
+      "link": "https://dilluti0n.com/p/schnorr-signature-and-dlp/",
+      "title": "An introduction to Schnorr signatures and the discrete logarithm problem",
+      "description": "An introduction to Schnorr signatures and the discrete logarithm problem Last modification on 2026-08-08 Taproot , a Bitcoin protocol upgrade that includes support for Schnorr signatures, was proposed to the Bitcoin Development Mailing List in January 2020 and activated through a soft fork in November 2021. It made Schnorr signatures available for Taproot outputs, while earlier output types continued to use ECDSA. The linearity of Schnorr signatures also enables efficient key-aggregation protoco",
+      "date": "2026-08-08",
+      "topics": [
+        "elliptic-curves"
+      ]
+    },
+    {
+      "link": "https://dilluti0n.com/p/gnupg-tpm2daemon-rsa4096-bug/",
+      "title": "Reporting a tpm2daemon RSA-4096 regression in GnuPG 2.5.17 to gnupg-devel",
+      "description": "Reporting a tpm2daemon RSA-4096 regression in GnuPG 2.5.17 to gnupg-devel Last modification on 2026-08-06 2026-02-11 · English version 2026-08-06 , with the outcome added I keep my passwords in pass(1) , and one day some entries decrypted fine while others did not. gpg: public key decryption failed: Provided object is too large gpg: decryption failed: Provided object is too large My first guess was file corruption, so I checked the blob hashes: $ git fsck --full --strict Checking ref database: 1",
+      "date": "2026-08-06",
+      "topics": [
+        "pgp"
+      ]
+    }
+  ]
+}

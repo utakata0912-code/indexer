@@ -1,0 +1,35 @@
+{
+  "url": "https://andycroll.com/index.xml",
+  "posts": [
+    {
+      "link": "https://andycroll.com/uses/hardware/#insta360-link-2-pro",
+      "title": "New in Hardware: Insta360 Link 2 Pro",
+      "description": "The answer to which webcam works really well with a Mac. No terrible, required software to install, so it doesn’t ruin the predictability of your video sources on macOS. Recommended by Jamie Lawrence .",
+      "date": "2026-11-19",
+      "topics": [
+        "cameras",
+        "mac"
+      ],
+      "description_html": "<p><em>The</em> answer to which webcam works really well with a Mac. No terrible, required software to install, so it doesn’t ruin the predictability of your video sources on macOS.</p> <p>Recommended by <a href=\"https://jamie.ideasasylum.com/uses\">Jamie Lawrence</a>.</p> "
+    },
+    {
+      "link": "https://andycroll.com/other/homebridge-and-pi-hole-on-a-raspberry-pi-4/",
+      "title": "Homebridge and Pi-hole on a Raspberry Pi 4",
+      "description": "I had a Raspberry Pi 4B I thought might be dead. It wasn’t. I’m having a bunch of building work done and of course, the thermostats do not work with Apple HomeKit. So the Pi now runs Homebridge , which puts our underfloor heating thermostats (and also now Samsung TVs ) in Apple Home. For good measure it also runs Pi-hole , which blocks ads and trackers for every device in the house. Gear required A Raspberry Pi 4B + USB-C power + micro-HDMI A (new) microSD card Raspberry Pi Imager on my Mac An A",
+      "date": "2026-10-31",
+      "topics": [],
+      "description_html": "<p>I had a Raspberry Pi 4B I thought might be dead. It wasn’t. I’m having a bunch of building work done and of course, the thermostats do not work with Apple HomeKit.</p> <p>So the Pi now runs <a href=\"https://homebridge.io\">Homebridge</a>, which puts our underfloor heating thermostats (and also now <a href=\"https://github.com/tavicu/homebridge-samsung-tizen\">Samsung TVs</a>) in Apple Home. For good measure it also runs <a href=\"https://pi-hole.net\">Pi-hole</a>, which blocks ads and trackers for every device in the house.</p> <h2>Gear required</h2> <ul> <li>A Raspberry Pi 4B + USB-C power + micro-HDMI</li> <li>A (new) microSD card</li> <li><a href=\"https://www.raspberrypi.com/software/\">Raspberry Pi Imager</a> on my Mac</li> <li>An <a href=\"https://argon40.com\">Argo…</a></li></ul>"
+    },
+    {
+      "link": "https://andycroll.com/ruby/escape-like-wildcards-with-sanitize-sql-like/",
+      "title": "Escape LIKE Wildcards with sanitize_sql_like",
+      "description": "When you add a search box backed by a LIKE or ILIKE query, user input can change the pattern. A search for 100% returns every row containing 100 . A bare % returns the whole table. Active Record’s sanitize_sql_like fixes this. Instead of… …dropping the user’s term straight into the pattern: class Article < ApplicationRecord scope :containing_text , -> ( query ) { where ( \"articles.title ILIKE :q\" , q: \"% #{ query } %\" ) } end Article . containing_text ( \"100%\" ) # also matches \"100 days of Rails",
+      "date": "2026-10-12",
+      "topics": [
+        "ruby-on-rails",
+        "search"
+      ],
+      "description_html": "<p>When you add a search box backed by a <code>LIKE</code> or <code>ILIKE</code> query, user input can change the pattern. A search for <code>100%</code> returns every row containing <code>100</code>. A bare <code>%</code> returns the whole table. Active Record’s <a href=\"https://api.rubyonrails.org/classes/ActiveRecord/Sanitization/ClassMethods.html#method-i-sanitize_sql_like\"><code>sanitize_sql_like</code></a> fixes this.</p> <h2>Instead of…</h2> <p>…dropping the user’s term straight into the pattern:</p> <pre><code>class Article &lt; ApplicationRecord\n  scope :containing_text, -&gt;(query) {\n    where(\"articles.title ILIKE :q\", q: \"%#{query}%\")\n  }\nend\n</code></pre> <pre><code>Article.containing_text(\"100%\")        # also matches \"100 days of Rails\"\nArticle.containi…</code></pre>"
+    }
+  ]
+}

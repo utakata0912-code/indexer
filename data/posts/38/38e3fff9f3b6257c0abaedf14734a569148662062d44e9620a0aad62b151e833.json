@@ -1,0 +1,35 @@
+{
+  "url": "https://0day.click/index.xml",
+  "posts": [
+    {
+      "link": "https://0day.click/recipe/2026-05-12-cc-rce/",
+      "title": "Claude Code RCE: Exploiting Deeplink Handlers via Settings Injection",
+      "description": "Of course I took a peek at the Claude Code source 🙈. What I found was a very entertaining vulnerability which is now fixed since Claude Code version 2.1.118. Just wading through the massive codebase manually wasn’t really a feasible approach. So took an army of AI Agents to…. no wait actually I did not do that, the following was all manual work. :P I started by looking at different configuration options and tried to see what’s actually “useful” from an attacker’s perspective. On the way, in main",
+      "date": "2026-05-12",
+      "topics": [
+        "linux-kernel",
+        "claude-code",
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p>Of course I took a peek at the Claude Code source 🙈.</p> <p>What I found was a very entertaining vulnerability which is now fixed since Claude Code version 2.1.118.</p> <p>Just wading through the massive codebase manually wasn’t really a feasible approach. So took an army of AI Agents to…. no wait actually I did not do that, the following was all manual work. :P</p> <p>I started by looking at different configuration options and tried to see what’s actually “useful” from an attacker’s perspective. On the way, in <code>main…</code></p>"
+    },
+    {
+      "link": "https://0day.click/recipe/pash/",
+      "title": "RCE via LDAP truncation on hg.mozilla.org",
+      "description": "Given my interest in SCM and CI systems I was a little keen to see how this is done at Mozilla as part of their bug bounty program . Thanks to freddy I was granted Level 1 access to Mozilla’s SCM at hg.mozilla.org in late 2022. As Mozilla is a pretty transparent company I found the version-control-tools repository which contains the code and configuration behind hg.mozilla.org . I spent a couple of hours to a very few days looking at this code, setting up a simplified test system, and popping sh",
+      "date": "2023-06-03",
+      "topics": [],
+      "description_html": "<p>Given my interest in SCM and CI systems I was a little keen to see how this is done at Mozilla as part of their <a href=\"https://hackerone.com/mozilla_critical_services\">bug bounty program</a>. Thanks to <a href=\"https://social.security.plumbing/@freddy\">freddy</a> I was granted <a href=\"https://www.mozilla.org/en-US/about/governance/policies/commit/access-policy/\">Level 1 access</a> to Mozilla’s SCM at <code>hg.mozilla.org</code> in late 2022. As Mozilla is a pretty transparent company I found the <a href=\"https://hg.mozilla.org/hgcustom/version-control-tools/\">version-control-tools</a> repository which contains the code and configuration behind <code>hg.mozilla.org</code>.</p> <p>I spent a couple of hours to a very few days looking at this code, setting up a simplified test system, and popping shel…</p>"
+    },
+    {
+      "link": "https://0day.click/recipe/discourse-sns-rce/",
+      "title": "Discourse SNS webhook RCE",
+      "description": "I was staring at this part of the code for way too long already: module Jobs class ConfirmSnsSubscription < :: Jobs :: Base sidekiq_options retry : false def execute (args) return unless raw = args [ :raw ]. presence return unless json = args [ :json ]. presence return unless subscribe_url = json [ \"SubscribeURL\" ]. presence require \"aws-sdk-sns\" return unless Aws :: SNS :: MessageVerifier . new . authentic?(raw) # confirm subscription by visiting the URL open(subscribe_url) end end end The abov",
+      "date": "2021-10-23",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<p>I was staring at <a href=\"https://github.com/discourse/discourse/blob/1472e47aae5bfdfb6fd9abfe89beb186c751f514/app/jobs/regular/confirm_sns_subscription.rb#L17\">this part</a> of the code for way too long already:</p> <pre><code>module Jobs\n\n class ConfirmSnsSubscription &lt; ::Jobs::Base\n sidekiq_options retry: false\n\n def execute(args)\n return unless raw = args[:raw].presence\n return unless json = args[:json].presence\n return unless subscribe_url = json[\"SubscribeURL\"].presence\n\n require \"aws-sdk-sns\"\n return unless Aws::SNS::MessageVerifier.new.authentic?(raw)\n\n # confirm subscription by visiting the URL\n open(subscribe_url)\n end\n\n end\n\nend\n</code></pre><p>The above code is an excerpt from…</p>"
+    }
+  ]
+}

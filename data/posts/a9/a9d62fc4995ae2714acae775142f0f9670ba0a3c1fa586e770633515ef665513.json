@@ -1,0 +1,33 @@
+{
+  "url": "https://www.tylerromero.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://tylerromero.com/posts/2026-10-off-policy-rl/",
+      "title": "Off-Policy RL for LLMs, Explained Visually",
+      "description": "Part 1 derived the policy gradient for language models. ⊕ A cartoon of on-policy training. The sampler is the trainer, so training heads straight for high reward. It ended by describing the on-policy assumption , which says that the model generating the completions is the exact one we differentiate during training. That assumption rarely holds in practice. This post covers what happens when training goes off-policy, and the two main ways to correct for it: importance sampling and score centering",
+      "date": "2026-10-25",
+      "topics": [
+        "llms",
+        "reinforcement-learning"
+      ]
+    },
+    {
+      "link": "https://tylerromero.com/posts/2026-09-policy-gradient/",
+      "title": "Policy Gradient for LLMs, Explained Visually",
+      "description": "Most RL algorithms used to train language models, from PPO to GRPO, are elaborations of one idea: the policy gradient. This post derives it from scratch for an LLM solving a problem with a checkable answer. It follows one prompt, “What is 17 × 24?”, from next-token probabilities to the gradient that makes correct answers more likely. Language models as policies Given a prompt x x x , a language model generates a completion y = ( y 1 , … , y T ) y = (y_1, \\dots, y_T) y = ( y 1 , … , y T ) one tok",
+      "date": "2026-09-27",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "link": "https://tylerromero.com/posts/nanogpt-speedrun-worklog/",
+      "title": "NanoGPT Speedrun Worklog",
+      "description": "I saw some really awesome GPT-2 speedrun results from people like Keller Jordan , Fern , Braden Koszarsky , and others. I got a little inspired and decided to see how fast I could train GPT-2 on my own hardware. Technically, the NanoGPT speedrun is to train a neural network to 3.28 validation loss on FineWeb as fast as possible on an 8xH100 node. Keller Jordan maintains a leaderboard here . When I started this experiment on January 16, 2025, the record was 3.14 minutes (!). I had access to 2× RT",
+      "date": "2025-03-08",
+      "topics": [
+        "llms"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.healthchecks.io/feed/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.healthchecks.io/2026/10/status-updates-october-2026/",
+      "title": "Status Updates, October 2026",
+      "description": "Long time no post! Here are some updates of what’s been going on. Database Backups I switched from logical database backups using pg_dump to physical backups using pg_basebackup . Sometime in July I was starting to get monitoring notifications about delays in the alert sending process. I was getting them once per day, at the same time as when the database backup runs. It was not hard to connect the dots. I investigated the problem and found a query that was getting progressively slower if execut",
+      "date": "2026-10-13",
+      "topics": [
+        "backups",
+        "postgresql"
+      ]
+    },
+    {
+      "link": "https://blog.healthchecks.io/2026/06/about-the-sms-pumping-attack-on-may-26-27/",
+      "title": "About the SMS Pumping Attack on May 26-27",
+      "description": "On May 27, I woke up to an email that said “Your Twilio account is suspended and will continue to be charged”. Top of the morning! I then found out that for the past ~12 hours, somebody had been mass-creating accounts on Healthchecks.io and sending 5 SMS messages (the allowed limit for free accounts) from each. By the time I found out, they had sent ~8000 messages to random Moroccan phone numbers and added ~$1800 to our Twilio bill. The Twilio account is configured to automatically add funds fro",
+      "date": "2026-06-10",
+      "topics": [
+        "phone-numbers"
+      ]
+    },
+    {
+      "link": "https://blog.healthchecks.io/2026/04/healthchecks-io-now-uses-self-hosted-object-storage/",
+      "title": "Healthchecks.io Now Uses Self-hosted Object Storage",
+      "description": "Healthchecks.io ping endpoints accept HTTP HEAD, GET, and POST request methods. When using HTTP POST, clients can include an arbitrary payload in the request body. Healthchecks.io stores the first 100kB of the request body. If the request body is tiny, Healthchecks.io stores it in the PostgreSQL database. Otherwise, it stores it in S3-compatible object storage. We recently migrated from a managed to a self-hosted object storage. Our S3 API is now served by Versity S3 Gateway and backed by a plai",
+      "date": "2026-04-17",
+      "topics": [
+        "health-tracking",
+        "apis",
+        "data-storage"
+      ]
+    }
+  ]
+}

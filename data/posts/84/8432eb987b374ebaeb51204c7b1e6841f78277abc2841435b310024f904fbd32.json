@@ -1,0 +1,34 @@
+{
+  "url": "https://cladam.github.io/feed",
+  "posts": [
+    {
+      "link": null,
+      "title": "hedit: the editor I wanted, built in my own language",
+      "description": "I have been building hica through examples, tests, and increasingly larger programs. At some point that stopped being enough. though. I wanted a program I would use daily and often – an editor! That became hedit , a terminal editor written in hica . It started as a test of user-defined algebraic effects. Then I kept adding things: familiar keyboard navigation, split panes, mouse support, multiple cursors, syntax highlighting, a visual undo tree, crash recovery, and a command palette. Why an edit",
+      "date": "2026-09-26",
+      "topics": [],
+      "description_html": "<p>I have been building hica through examples, tests, and increasingly larger programs. At some point that stopped being enough. though. I wanted a program I would use daily and often – an editor!</p> <p>That became <a href=\"https://github.com/cladam/hedit\">hedit</a>, a terminal editor written in <a href=\"https://www.hica.dev\">hica</a>. It started as a test of user-defined algebraic effects. Then I kept adding things: familiar keyboard navigation, split panes, mouse support, multiple cursors, syntax highlighting, a visual undo tree, crash recovery, and a command palette.</p> <p> <img src=\"https://raw.githubusercontent.com/cladam/hedit/main/assets/hedit3-1.png\" alt=\"hedit editing source code in a terminal\"> </p> <h3>Why an editor…</h3>"
+    },
+    {
+      "link": null,
+      "title": "hica analyse: Measuring Functional Debt",
+      "description": "I ran hica analyse across my codebase last week. The report flagged twelve functions, including four I would have sworn were clean. Then came the overall score: Total FP Quality Index: 77/100 A score of 77 is good, but it is not 100. Seeing that number made me think: where did the missing 23 points go? Standard linters operate on source text or surface syntax. A quick grep can spot a stray for loop, but it cannot tell you that a function returns maybe<maybe<T>> . That double wrapper forces calle",
+      "date": "2026-08-05",
+      "topics": [
+        "linting"
+      ],
+      "description_html": "<p>I ran <code>hica analyse</code> across my codebase last week. The report flagged twelve functions, including four I would have sworn were clean.</p> <p>Then came the overall score:</p> <pre><code>Total FP Quality Index: 77/100\n</code></pre> <p>A score of 77 is good, but it is not 100. Seeing that number made me think: where did the missing 23 points go?</p> <p>Standard linters operate on source text or surface syntax. A quick <code>grep</code> can spot a stray <code>for</code> loop, but it cannot tell you that a function returns <code>maybe&lt;maybe&lt;T&gt;&gt;</code>. That double wrapper forces caller…</p>"
+    },
+    {
+      "link": null,
+      "title": "The Double Trap",
+      "description": "In The Comprehension Crisis , I argued that AI can quietly erode one of our most valuable engineering assets: deep technical understanding. In The Pull Request Trap , I looked at how traditional delivery workflows create queues that slow down learning and feedback. These two ideas are closely related. Generative AI amplifies both problems simultaneously. I call this the double trap . AI has dramatically reduced the cost of producing software. Individual developers can now generate code, tests, d",
+      "date": "2026-07-29",
+      "topics": [
+        "ai",
+        "ai-coding"
+      ],
+      "description_html": "<p>In <em><a>The Comprehension Crisis</a></em>, I argued that AI can quietly erode one of our most valuable engineering assets: deep technical understanding. In <em><a>The Pull Request Trap</a></em>, I looked at how traditional delivery workflows create queues that slow down learning and feedback.</p> <p>These two ideas are closely related. Generative AI amplifies both problems simultaneously.</p> <p>I call this <strong>the double trap</strong>.</p> <p>AI has dramatically reduced the cost of producing software. Individual developers can now generate code, tests, docu…</p>"
+    }
+  ]
+}

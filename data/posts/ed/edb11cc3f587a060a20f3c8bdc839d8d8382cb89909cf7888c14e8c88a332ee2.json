@@ -1,0 +1,37 @@
+{
+  "url": "https://viig99.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://viig99.github.io/docs/posts/imba-chess/",
+      "title": "Building a Chess Bot with HSTU: From Lichess Pretraining to Value Search",
+      "description": "Build Log Snapshot # This is my running build log for imba-chess . I update it as things change, so it reads out of order in places. That is on purpose. Where it stands today: I trained a small HSTU sequence model to imitate high-Elo Lichess games (next-move prediction). It reaches hr@10 around 0.92 and top-1 around 0.43 on held-out games. On its own, that policy is weak at actual chess. Greedy play scores 0.21 against Stockfish limited to 1400 Elo. Good imitation, bad chess. Adding a WDL value",
+      "date": "2026-07-16",
+      "topics": [
+        "chess",
+        "game-ai",
+        "reinforcement-learning"
+      ],
+      "description_html": "<h2>Build Log Snapshot<a href=\"https://viig99.github.io/docs/posts/imba-chess/#build-log-snapshot\">#</a></h2> <p>This is my running build log for <a href=\"https://github.com/viig99/imba-chess\"><code>imba-chess</code></a>. I update it as things change, so it reads out of order in places. That is on purpose.</p> <p>Where it stands today:</p> <ul> <li>I trained a small HSTU sequence model to imitate high-Elo Lichess games (next-move prediction). It reaches <code>hr@10</code> around <code>0.92</code> and <code>top-1</code> around <code>0.43</code> on held-out games.</li> <li>On its own, that policy is weak at actual chess. Greedy play scores <code>0.21</code> against Stockfish limited to 1400 Elo. Good imitation, bad chess.</li> <li>Adding a WDL value he…</li></ul>"
+    },
+    {
+      "link": "https://viig99.github.io/docs/posts/hstu-for-yambda/",
+      "title": "FlexAttention HSTU at 500M Events: RQ Tokens, QR Embeddings, and 1D Biases",
+      "description": "Executive Summary # At Yambda scale (about 500M events and 9.4M items), models rarely break because one idea is bad. They break when many small, expensive defaults pile up. This post is the story of the choices that kept an HSTU-style recommender trainable: Jagged, block-masked attention with PyTorch FlexAttention Residual quantization (RQ) token prediction instead of a giant item-ID softmax Quotient-remainder (QR) embeddings for large sparse categorical spaces On-the-fly 1D attention bias terms",
+      "date": "2026-02-15",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<h2>Executive Summary<a href=\"https://viig99.github.io/docs/posts/hstu-for-yambda/#executive-summary\">#</a></h2> <p>At Yambda scale (about 500M events and 9.4M items), models rarely break because one idea is bad. They break when many small, expensive defaults pile up.</p> <p>This post is the story of the choices that kept an HSTU-style recommender trainable:</p> <ul> <li>Jagged, block-masked attention with <a href=\"https://pytorch.org/docs/stable/nn.attention.flex_attention.html\">PyTorch FlexAttention</a></li> <li>Residual quantization (RQ) token prediction instead of a giant item-ID softmax</li> <li>Quotient-remainder (QR) embeddings for large sparse categorical spaces</li> <li>On-the-fly 1D attention bias terms…</li></ul>"
+    },
+    {
+      "link": "https://viig99.github.io/docs/posts/indian_salary_distribution/",
+      "title": "Distribution for SDE Salaries in India",
+      "description": "Overview # I recently was having discussions with junior engineers about salary expectations for Software Development Engineers (SDEs) in India, especially how it changes with years of experience. Inspired by The Pragmatic Engineer and @deedydas’ tweet , I decided to examine a dataset of Indian salaries. My goal was to parse the data, clean it, cluster salary ranges by experience, and visualize how salaries distribute across different “tiers” of companies. Methodology # Data Collection",
+      "date": "2025-02-22",
+      "topics": [
+        "rupees"
+      ],
+      "description_html": "<h2><strong>Overview</strong><a href=\"https://viig99.github.io/docs/posts/indian_salary_distribution/#overview\">#</a></h2> <p>I recently was having discussions with junior engineers about salary expectations for Software Development Engineers (SDEs) in India, especially how it changes with years of experience. Inspired by <a href=\"https://newsletter.pragmaticengineer.com/p/trimodal-nature-of-tech-compensation\">The Pragmatic Engineer</a> and <a href=\"https://x.com/deedydas/status/1797078188390289892\">@deedydas’ tweet</a>, I decided to examine a dataset of Indian salaries.</p> <p>My goal was to parse the data, clean it, cluster salary ranges by experience, and visualize how salaries distribute across different “tiers” of companies.</p> <h2><strong>Methodology</strong><a href=\"https://viig99.github.io/docs/posts/indian_salary_distribution/#methodology\">#</a></h2> <ol> <li> <p><strong>Data Collection</strong></p></li></ol>"
+    }
+  ]
+}

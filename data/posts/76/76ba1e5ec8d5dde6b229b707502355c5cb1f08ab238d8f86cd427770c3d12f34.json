@@ -1,0 +1,37 @@
+{
+  "url": "https://jrs-s.net/feed/",
+  "posts": [
+    {
+      "link": "https://jrs-s.net/2026/10/15/xigmanas-using-the-wrong-ufsid/",
+      "title": "XigmaNAS using the wrong UFSID",
+      "description": "Well, this was an interesting one. A client’s production XigmaNAS VM, running on UFS2 (because it’s a VM, and ZFS is on the host beneath it) needed expansion today. Unfortunately, expanding the size of /dev/vtbd1p1 removed its UFSID label–and just trying to recreate the same UFSID using the glabel command results in the partition getting the glabel label/ufsidnumbers , rather than simply ufsidnumbers ! The fix–and the only fix, as far as I could discover–is to edit /conf/config.xml on the XigmaN",
+      "date": "2026-10-15",
+      "topics": [
+        "zfs",
+        "uuids"
+      ],
+      "description_html": " <p>Well, this was an interesting one. A client’s production XigmaNAS VM, running on UFS2 (because it’s a VM, and ZFS is on the host beneath it) needed expansion today.</p> <p>Unfortunately, expanding the size of <code>/dev/vtbd1p1</code> removed its UFSID label–and just trying to recreate the same UFSID using the <code>glabel</code> command results in the partition getting the glabel <code>label/ufsidnumbers</code>, rather than simply <code>ufsidnumbers</code>!</p> <p>The fix–and the only fix, as far as I could discover–is to edit <code>/conf/config.xml</code> on the XigmaNAS…</p>"
+    },
+    {
+      "link": "https://jrs-s.net/2026/08/28/mounting-a-ufs2-volume-on-ubuntu-from-raw/",
+      "title": "Mounting a UFS2 volume on Ubuntu from .raw",
+      "description": "If you need to mount a UFS2 volume directly on Ubuntu–for example, from a snapshot of a XigmaNAS VM using UFS storage beneath a ZFS pool on the VM host–there are a few extra hurdles along the way. First, you need to scan the .raw file for partitions (if any). Do this with the loopback setup utility, losetup: losetup -fP /path/to/.raw Losetup, unfortunately, doesn’t give you any helpful output–like, say, what loopback devicename it just created. In order to find out, try using lsblk piped through",
+      "date": "2026-08-28",
+      "topics": [
+        "hard-drives"
+      ],
+      "description_html": " <p>If you need to mount a UFS2 volume directly on Ubuntu–for example, from a snapshot of a XigmaNAS VM using UFS storage beneath a ZFS pool on the VM host–there are a few extra hurdles along the way.</p> <p>First, you need to scan the .raw file for partitions (if any). Do this with the loopback setup utility, losetup:</p> <p><code>losetup -fP /path/to/.raw</code></p> <p>Losetup, unfortunately, doesn’t give you any helpful output–like, say, <em>what</em> loopback devicename it just created. In order to find out, try using lsblk piped through…</p>"
+    },
+    {
+      "link": "https://jrs-s.net/2026/07/02/ubuntu-26-04-kvm-netplan-and-networkmanager/",
+      "title": "Ubuntu 26.04, KVM, netplan, and NetworkManager",
+      "description": "Ubuntu has been getting less usable year by year ever since moving to systemd init. This year, the new papercut is that NetworkManager will violently conflict with–and override –anything you set in /etc/netplan, unless you manually tell it to bugger off. This is a particular problem on systems that need network bridges (like KVM hosts), since NetworkManager will confidently blow away any consistent configuration you’ve done in /etc/netplan, in favor of the “duh, let’s DHCP every NIC we can find,",
+      "date": "2026-07-03",
+      "topics": [
+        "network-configuration",
+        "virtualization"
+      ],
+      "description_html": " <p>Ubuntu has been getting less usable year by year ever since moving to systemd init. This year, the new papercut is that NetworkManager will violently conflict with–and <strong>override</strong>–anything you set in /etc/netplan, unless you manually tell it to bugger off.</p> <p>This is a particular problem on systems that need network bridges (like KVM hosts), since NetworkManager will confidently blow away any consistent configuration you’ve done in /etc/netplan, in favor of the “duh, let’s DHCP every NIC we can find,…</p>"
+    }
+  ]
+}

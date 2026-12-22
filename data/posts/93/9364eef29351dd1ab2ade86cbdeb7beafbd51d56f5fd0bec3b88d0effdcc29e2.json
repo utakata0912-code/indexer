@@ -1,0 +1,35 @@
+{
+  "url": "https://dehora.net/journal?format=rss",
+  "posts": [
+    {
+      "link": "https://dehora.net/journal/2026/7/tail-scale",
+      "title": "Tail Scale",
+      "description": "\"Our p99 is fine\" and \"one user in six has a bad time\" are the same sentence. We rarely hear it that way, and in this post I wanted to go through why that can be. tail-scale is a small browser tool, a toy, for visualizing the tail-at-scale effect: the way a rare slow call stops being rare once a web page, a phone screen, or a service waits on enough of them. It's a single standalone HTML file running an in-browser Monte-Carlo simulation of serial and parallel fanout effects. You can download the",
+      "date": "2026-07-08",
+      "topics": [
+        "latency"
+      ]
+    },
+    {
+      "link": "https://dehora.net/journal/2026/policywerk-from-tables-to-imagination",
+      "title": "Policywerk: From Tables to Imagination",
+      "description": "Policywerk builds reinforcement learning from scratch in plain Python, standard library only, no NumPy, no PyTorch. The sole exception is matplotlib for visualization. Part 1 end ed with a table with 192 entries, one per state-action pair, updated by a single rule. That post covered four foundational algorithms from 1957 to 1989: Bellman's value iteration, Barto and Sutton's actor-critic, TD learning, and Q-learning. Each one solved a problem the previous could not, and each one ran on small dis",
+      "date": "2026-03-27",
+      "topics": [
+        "reinforcement-learning",
+        "machine-learning"
+      ]
+    },
+    {
+      "link": "https://dehora.net/journal/2026/policywerk-building-reinforcement-learning-from-first-principles",
+      "title": "Policywerk: Building Reinforcement Learning from First Principles",
+      "description": "Most reinforcement learning code starts after the interesting part. You import an environment, import an agent, call step() , and watch returns go up. Learning happened, but the mechanism stays behind glass, the same way you cannot see combustion by looking at a car. That hides one of the most interesting things about reinforcement learning: the system does not receive labeled correct actions, it only receives reward, and is not given the answer. Supervised learning gives you labels. Unsupervise",
+      "date": "2026-03-23",
+      "topics": [
+        "reinforcement-learning",
+        "learning",
+        "ai-agents"
+      ]
+    }
+  ]
+}

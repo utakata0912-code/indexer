@@ -1,0 +1,35 @@
+{
+  "url": "https://karansaini.com/feed",
+  "posts": [
+    {
+      "link": "https://karansaini.com/embridge/",
+      "title": "Unauthenticated file system enumeration in eMudhra emBridge",
+      "description": "Note (9 Dec 2026): This post assumes the attacker’s page is served from the target’s LAN, as in that case the browser will not show a Local Network Access (LNA) permission prompt. The same bug can also be triggered from a page on the public internet, as long as the target allows the LNA prompt. Introduction This short blog post describes a vulnerability in emBridge (eMudhra Ltd.) versions 5.9.1.x to 5.9.3.x for Windows, which lets any local process, or a web page served from the LAN, enumerate t",
+      "date": "2026-11-13",
+      "topics": [
+        "security",
+        "security-vulnerabilities"
+      ]
+    },
+    {
+      "link": "https://karansaini.com/mmi-android/",
+      "title": "1-click MMI execution in Android",
+      "description": "This article describes how vulnerable dialer applications can be exploited to achieve 1-click MMI execution in Android. Introduction I’ve known for some time that Android apps with the CALL_PHONE permission can dial USSD and MMI codes alongside regular phone numbers. For as long as I have known this, I have wanted to develop an attack to execute MMI codes from an application or a web page with little or no user interaction. Three years ago, I created a proof of concept that would silently forwar",
+      "date": "2026-10-09",
+      "topics": [
+        "android",
+        "phone-calls"
+      ]
+    },
+    {
+      "link": "https://karansaini.com/snes9x-oob-write/",
+      "title": "Out-of-bounds write vulnerability in Snes9x 1.63",
+      "description": "Introduction This short article details an out-of-bounds write vulnerability in snes9x-1.63-win32 . This is the first vulnerability that I’ve guided an LLM (Anthropic’s Claude Opus 4.6) into discovering. I was inspired to take a look at popular emulators after watching a YouTube video earlier this year about an arbitrary code execution vulnerability in Project64, a Nintendo 64 emulator. The Project64 vulnerability was discovered and disclosed by Denis Kopyrin (aglab2) in February 2024. Rationale",
+      "date": "2026-06-17",
+      "topics": [
+        "emulators",
+        "linux-kernel"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "url": "http://redplait.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://redplait.blogspot.com/2026/12/yields-in-sass-instructions.html",
+      "title": "yields in SASS instructions",
+      "description": "As I claimed here it seems that Yield flags has elusive pattern, but on other hand they inserted strictly deterministically - you can recompile the same cubin and check that Yields always take place for the same instructions So I added to my dg2.pl option -Y to produce CSV files with 9 params like instruction name, yield flag, stall count, read/write/wait barriers and so on. If you are AI addicted - before further reading you can play with couple of samples to check if your favorite AI for mega$",
+      "date": "2026-12-02",
+      "topics": [],
+      "description_html": "<p>As I claimed <a href=\"https://redplait.blogspot.com/2026/11/why-its-so-hard-to-make-sass-assembler.html#more\">here</a> it seems that <a href=\"https://redplait.blogspot.com/2026/11/why-its-so-hard-to-make-sass-assembler.html#more\">Yield</a> flags has elusive pattern, but on other hand they inserted strictly deterministically - you can recompile the same cubin and check that Yields always take place for the same instructions</p><p>So I added to my <a href=\"https://github.com/redplait/denvdis/blob/master/scripts/dg2.pl\">dg2.pl</a> option -Y to produce CSV files with 9 params like instruction name, yield flag, stall count, read/write/wait barriers and so on. If you are AI addicted - before further reading you can play with <a href=\"https://github.com/redplait/denvdis/blob/master/cicc13/yield/102.csv\">couple</a> of <a href=\"https://github.com/redplait/denvdis/blob/master/cicc13/yield/75.csv\">samples</a> to check if your favorite AI for mega$$…</p>"
+    },
+    {
+      "link": "http://redplait.blogspot.com/2026/11/why-its-so-hard-to-make-sass-assembler.html",
+      "title": "why it's so hard to make SASS assembler?",
+      "description": "Short answer: bcs paranoid nvidia don't disclose its ABI (and punishes you silently when you get them wrong) Indeed, their ISA is known but I know only couple of nominally functional assemblers for modern SM (given that their nvasm_internal used for many RT kernels remains private and not available) CuAssembler last update was 3 years ago new SM90+ are not supported many of listed below problems just not solved (although you can mitigate some) Unnamed asm from nvidia-sass-document Chinese comrad",
+      "date": "2026-11-21",
+      "topics": [],
+      "description_html": "<p>Short answer: bcs paranoid nvidia don't disclose its ABI (and punishes you silently when you get them wrong)</p><p>Indeed, their ISA is known but I know only couple of nominally functional assemblers for modern SM (given that their <i>nvasm_internal</i> used for many RT <a href=\"https://redplait.blogspot.com/2025/12/libcudaso-internals.html#more\">kernels</a> remains private and not available)</p><h4><a href=\"https://github.com/cloudcores/CuAssembler\">CuAssembler</a></h4><ul><li>last update was 3 years ago</li><li><a href=\"https://github.com/cloudcores/CuAssembler/tree/master/CuAsm/InsAsmRepos\">new</a> SM90+ are not supported</li><li>many of listed below problems just not solved (although you can <a href=\"https://github.com/cloudcores/CuAssembler/issues/27\">mitigate</a> some)</li></ul><h4>Unnamed asm from <a href=\"https://github.com/cicuvc/nvidia-sass-document/blob/notes/consolidate-phase0-3/assembler\">nvidia-sass-document</a></h4>Chinese comrade inven…"
+    },
+    {
+      "link": "http://redplait.blogspot.com/2026/11/notes-on-ptx-verification.html",
+      "title": "notes on PTX verification",
+      "description": "I recently read article called \"Formalizing PTX in Lean to Prove GPU Kernel Correctness\". All you need for hype - gpu, ptx, lean for the Navier-Stokes equations As is customary in such cases, there is no code, however paper contains remarkable phrase: The interpreter implements 81 instruction forms Just some numbers: ptxas from sdk 13.1 has has 270 unique instructions in 1420 forms, from sdk 13.4 - 291 instructions in 1669 forms. How do I know this? Well So they covered in best case 81 / 270 = 3",
+      "date": "2026-11-06",
+      "topics": [
+        "compilers"
+      ],
+      "description_html": "<p>I recently read <a href=\"https://sf-tensor.com/engineering/formalizing-ptx\">article</a> called \"Formalizing PTX in Lean to Prove GPU Kernel Correctness\". All you need for hype - gpu, ptx, lean for the Navier-Stokes equations</p><p>As is customary in such cases, there is no code, however <a href=\"https://sf-tensor.com/papers/formalizing-ptx.pdf\">paper</a> contains remarkable phrase:</p><blockquote><p>The interpreter implements 81 instruction forms</p></blockquote><p>Just some numbers: ptxas from sdk 13.1 has has 270 unique instructions in 1420 forms, from sdk 13.4 - 291 instructions in 1669 forms. How do I know this? <a href=\"https://redplait.blogspot.com/2026/11/ebnf-parser-of-ptx-from-sdk-134.html\">Well</a></p><p>So they covered in best case 81 / 270 = 30% o…</p>"
+    }
+  ]
+}

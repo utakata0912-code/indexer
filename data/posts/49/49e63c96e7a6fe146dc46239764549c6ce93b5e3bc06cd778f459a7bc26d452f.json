@@ -1,0 +1,37 @@
+{
+  "url": "https://zeybek.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://zeybek.dev/blog/hybrid-search-in-postgres-measured",
+      "title": "Hybrid search with pgvector got worse until I added BM25",
+      "description": "SciFact, a public retrieval benchmark, has a test claim that reads \"CCL19 is absent within dLNs.\" CCL19 is a chemokine and dLNs are draining lymph nodes, and one abstract in the corpus answers it. I embedded the claim with nomic-embed-text and asked pgvector for the 100 nearest abstracts. The right one wasn't among them. A BM25 index put it second, because CCL19 is a rare word and that abstract contains it. Queries like that are why hybrid search exists. You run the vector search and the keyword",
+      "date": "2026-10-03",
+      "topics": [
+        "search"
+      ],
+      "description_html": "<p>SciFact, a public retrieval benchmark, has a test claim that reads \"CCL19 is absent within dLNs.\" CCL19 is a chemokine and dLNs are draining lymph nodes, and one abstract in the corpus answers it. I embedded the claim with <code>nomic-embed-text</code> and asked pgvector for the 100 nearest abstracts. The right one wasn't among them. A BM25 index put it second, because CCL19 is a rare word and that abstract contains it.</p> <p>Queries like that are why hybrid search exists. You run the vector search and the keyword…</p>"
+    },
+    {
+      "link": "https://zeybek.dev/blog/typesafe-jev-in-production",
+      "title": "TypeSafe's Jev in production: thresholds and two bugs",
+      "description": "Until recently, if you said hello to the assistant on this site, it told you about setting temperature to zero for classification. You didn't get a greeting back, you got a tip about temperature, every time, for \"hello\" and \"thanks\" and \"good morning\". The reason is boring, and worth knowing. The assistant answers from a vector index. A greeting gets embedded like anything else, the index returns whichever document sits closest to it, and for a short friendly sentence with no subject that's the",
+      "date": "2026-09-21",
+      "topics": [
+        "jev",
+        "llms"
+      ],
+      "description_html": "<p>Until recently, if you said hello to the assistant on this site, it told you about setting temperature to zero for classification. You didn't get a greeting back, you got a tip about temperature, every time, for \"hello\" and \"thanks\" and \"good morning\".</p> <p>The reason is boring, and worth knowing. The assistant answers from a vector index. A greeting gets embedded like anything else, the index returns whichever document sits closest to it, and for a short friendly sentence with no subject that's the…</p>"
+    },
+    {
+      "link": "https://zeybek.dev/blog/how-i-turn-any-handful-of-colours-into-a-readable-theme",
+      "title": "How I turn any handful of colours into a readable theme",
+      "description": "Open the theme picker, choose Flatland from the base16 list, and the cards on the page lose their edges. Text and links are fine, but every border and raised surface has melted into the background. Flatland's base01 and base02 are both 1c1d19 , and its background is 1c1e20 . The contrast between them is 1.01 to 1, about what you'd get from two colours nobody can tell apart. Flatland was just the one I noticed. This site has 18 hand-made themes and 368 schemes from the tinted-theming catalogue. O",
+      "date": "2026-09-17",
+      "topics": [
+        "colors",
+        "themes"
+      ],
+      "description_html": "<p>Open the theme picker, choose Flatland from the base16 list, and the cards on the page lose their edges. Text and links are fine, but every border and raised surface has melted into the background. Flatland's <code>base01</code> and <code>base02</code> are both <code>1c1d19</code>, and its background is <code>1c1e20</code>. The contrast between them is 1.01 to 1, about what you'd get from two colours nobody can tell apart.</p> <p>Flatland was just the one I noticed. This site has 18 hand-made themes and 368 schemes from the tinted-theming catalogue. Onc…</p>"
+    }
+  ]
+}

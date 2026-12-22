@@ -1,0 +1,31 @@
+{
+  "url": "https://hannes.enjoys.it/blog/feed/",
+  "posts": [
+    {
+      "link": "https://hannes.enjoys.it/blog/2026/01/2025-music/",
+      "title": "2025: Music",
+      "description": "I love year-review posts with recommendations so here is some music that mattered to me in 2025. Some I a) listened a lot to in 2025, b) discovered in 2025, c) re-loved in 2025 or d) just want to make you try. Sometimes I picked single songs, do try other songs of the artists too. The list is randomized. Buster Shuffle – Together Ruby My Dear – Phlegm EP Jung Jaeil – Mayhem Full House Brew Crew – Bleed Chase & Status and Hedex – Liquor & Cigarettes Feat. ArrDee IGORRR – DOWNGRADE DESERT Be’lakor",
+      "date": "2026-01-10",
+      "topics": [
+        "music"
+      ]
+    },
+    {
+      "link": "https://hannes.enjoys.it/blog/2025/03/calculate-the-percentage-of-cells-per-value-category-in-a-raster-in-qgis/",
+      "title": "Calculate the percentage of cells per value category in a raster in QGIS",
+      "description": "Kristian Evers asked on the fediverse : I have a raster where each cell is categorized with a value of either 1, 2 or 3. In #QGIS , how would I determine the percentage of cells in each category? This piqued my curiosity so here you go! The Raster layer unique values report tool provides both a table containing value & count columns and a number of outputs, among other things TOTAL_PIXEL_COUNT and NODATA_PIXEL_COUNT . Unique values tables for a UInt16 raster The Field calculator can be used to c",
+      "date": "2025-03-31",
+      "topics": []
+    },
+    {
+      "link": "https://hannes.enjoys.it/blog/2024/08/converting-lots-of-audio-files-to-lower-quality-with-soundkonverter/",
+      "title": "Converting lots of audio files to lower quality with soundKonverter",
+      "description": "Notes for myself but maybe useful for *you* too? https://github.com/dfaust/soundkonverter Add your directory or directories, let it scan. For music select Opus with 48 kbps if that’s enough for your use case. Create the file list, then fix special characters with https://github.com/dfaust/soundkonverter/issues/96 : sed -i 's/file:\\/\\///; s/%20/ /g; s/%23/#/g' ~/.local/share/soundkonverter/filelist.xml For audiobooks use Opus with a low bitrate of 16 kbps and the Additional encoder argument -ac 1",
+      "date": "2024-08-25",
+      "topics": [
+        "audio",
+        "llms"
+      ]
+    }
+  ]
+}

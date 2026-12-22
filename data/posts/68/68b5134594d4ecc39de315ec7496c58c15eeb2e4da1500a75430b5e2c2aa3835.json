@@ -1,0 +1,37 @@
+{
+  "url": "https://lief.re/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://lief.re/blog/2026-07-13-lief-1-0-0/",
+      "title": "LIEF v1.0.0",
+      "description": "I’m really happy to announce the release of LIEF 1.0.0 . Compared to previous versions, this release represents an important milestones for this project: stability, usability, and security. LIEF started almost ten years ago. While the journey was driven by adding new features, it also involved correcting a handful of early design decisions that turned out to be wrong and have been corrected, release after release. I won’t pretend this version is bug-free or that it does not need further improvem",
+      "date": "2026-07-13",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "<p>I’m really happy to announce the release of <strong>LIEF 1.0.0</strong>. Compared to previous versions, this release represents an important milestones for this project: stability, usability, and security.</p> <p>LIEF started almost ten years ago. While the journey was driven by adding new features, it also involved correcting a handful of early design decisions that turned out to be wrong and have been corrected, release after release. I won’t pretend this version is bug-free or that it does not need further improveme…</p>"
+    },
+    {
+      "link": "https://lief.re/blog/2025-09-14-lief-0-17-0/",
+      "title": "LIEF v0.17.0",
+      "description": "This new version of LIEF introduces several improvements and features that expand the scope of LIEF’s use cases. Reverse Engineering Plugins Reverse engineering frameworks like Binary Ninja and Ghidra provide excellent support for analyzing instructions and functions. However, they might lack an in-depth analysis of all structures associated with executable formats. For example, the latest version of Ghidra ( 11.4.2 ) and Binary Ninja ( 5.1.8104 ) are not able to accurately process Windows ARM64",
+      "date": "2025-09-14",
+      "topics": [
+        "reverse-engineering",
+        "binaries"
+      ],
+      "description_html": "<p>This new version of LIEF introduces several improvements and features that expand the scope of LIEF’s use cases.</p> <h2>Reverse Engineering Plugins</h2> <p>Reverse engineering frameworks like Binary Ninja and Ghidra provide excellent support for analyzing instructions and functions. However, they might lack an in-depth analysis of all structures associated with executable formats.</p> <p>For example, the latest version of Ghidra (<code>11.4.2</code>) and Binary Ninja (<code>5.1.8104</code>) are not able to accurately process Windows ARM64EC b…</p>"
+    },
+    {
+      "link": "https://lief.re/blog/2025-07-13-patchelf/",
+      "title": "LIEF patchelf",
+      "description": "Introduction patchelf is a utility developed by the NixOS community to facilitate modifications of some parts of an ELF binary. The features offered by patchelf include, but are not limited to: 1 # Change the interpreter path 2 $ patchelf --set-interpreter /lib/my-ld-linux.so.2 my-program 3 4 # Add a new dependency 5 $ patchelf --add-needed libfoo.so.1 my-program 6 7 # Change RUN/RPATH values 8 $ patchelf --set-rpath /opt/my-libs/lib:/other-libs my-program In addition to its use in NixOS, many p",
+      "date": "2025-07-13",
+      "topics": [
+        "binaries",
+        "software-patches"
+      ],
+      "description_html": "<p><img src=\"https://lief.re/blog/2025-07-13-patchelf/featured.webp\" alt=\"Featuring Image\"> <br> <br></p> <h2>Introduction</h2> <p><a href=\"https://github.com/NixOS/patchelf\">patchelf</a> is a utility developed by the NixOS community to facilitate modifications of some parts of an ELF binary.</p> <p>The features offered by patchelf include, but are not limited to:</p> <pre><code>1# Change the interpreter path\n2$ patchelf --set-interpreter /lib/my-ld-linux.so.2 my-program\n3\n4# Add a new dependency\n5$ patchelf --add-needed libfoo.so.1 my-program\n6\n7# Change RUN/RPATH values\n8$ patchelf --set-rpath /opt/my-libs/lib:/other-libs my-program\n</code></pre><p>In addition to its use in NixOS, many project…</p>"
+    }
+  ]
+}

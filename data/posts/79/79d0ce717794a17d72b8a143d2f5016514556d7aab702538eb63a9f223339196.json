@@ -1,0 +1,39 @@
+{
+  "url": "https://zknill.io/posts/index.xml",
+  "posts": [
+    {
+      "link": "https://zknill.io/posts/ai-token-streaming-isnt-about-sse-vs-websockets/",
+      "title": "AI token streaming isn't about SSE vs WebSockets",
+      "description": "At Ably , we’ve solved production token streaming, so you don’t have to. And the hard-part isn’t SSE or WebSockets. Ask an agentic coding tool or chatbot “how to stream AI tokens to a client in production” and it’ll give you a section of the answer on SSE vs WebSockets. But that’s not the question, or really the answer. In a pure comparison of using SSE or WebSockets as the transport, SSE is the simpler choice, and is also the better choice for most usecases. The architecture you should build fo",
+      "date": "2026-05-21",
+      "topics": [
+        "webhooks-websockets"
+      ],
+      "description_html": "<p><em>At <a href=\"https://ably.com/ai-transport\">Ably</a>, we’ve solved production token streaming, so you don’t have to. And the hard-part isn’t SSE or WebSockets.</em></p> <p>Ask an agentic coding tool or chatbot “how to stream AI tokens to a client in production” and it’ll give you a section of the answer on SSE vs WebSockets. But that’s not the question, or really the answer.</p> <p>In a pure comparison of using SSE or WebSockets as the transport, SSE is the simpler choice, and is also the better choice for most usecases. The architecture you should build for…</p>"
+    },
+    {
+      "link": "https://zknill.io/posts/generations-of-ai-applications/",
+      "title": "Generations of AI applications: conversational, delegative, and collaborative",
+      "description": "Disclosure I work on AI token streaming at Ably . Mental model Walk into most product reviews, board decks, or “AI strategy” docs and the mental model on display is still the one from November 2022: a chat window, a back-and-forth, an LLM replying in prose. That model is two generations out of date, and teams building against it are solving the wrong problems. Conversational The conversational generation of AI applications came first. ChatGPT launched in November 2022, and through the first half",
+      "date": "2026-05-18",
+      "topics": [
+        "chatbots",
+        "llms",
+        "ai-business"
+      ],
+      "description_html": " Disclosure <em>I work on AI token streaming at Ably</em>. <h2>Mental model</h2> <p>Walk into most product reviews, board decks, or “AI strategy” docs and the mental model on display is still the one from November 2022: a chat window, a back-and-forth, an LLM replying in prose. That model is two generations out of date, and teams building against it are solving the wrong problems.</p> <h2>Conversational</h2> <p>The <strong>conversational</strong> generation of AI applications came first. ChatGPT launched in November 2022, and through the first half…</p>"
+    },
+    {
+      "link": "https://zknill.io/posts/llms-are-breaking-20-year-old-system-design/",
+      "title": "LLMs are breaking 20 year old system design",
+      "description": "The ‘cloud-native’ architecture of the last decade is built on a 20-year-old assumption: that state lives in the database, and compute is stateless. If you want to scale, you scale the database vertically (get a larger machine) [1] [1] or design the database schema around partition the data and you scale your application servers horizontally (add more boxes). Any request can hit any server, the loadbalancer doesn’t care, and the database is the single source of truth.",
+      "date": "2026-05-13",
+      "topics": [
+        "llms",
+        "cloud",
+        "scalability"
+      ],
+      "description_html": "<p>The ‘cloud-native’ architecture of the last decade is built on a 20-year-old assumption: that state lives in the database, and compute is stateless. If you want to scale, you scale the database vertically (get a larger machine) [1][1] or design the database schema around partition the data and you scale your application servers horizontally (add more boxes). Any request can hit any server, the loadbalancer doesn’t care, and the database is the single source of truth.</p>"
+    }
+  ]
+}

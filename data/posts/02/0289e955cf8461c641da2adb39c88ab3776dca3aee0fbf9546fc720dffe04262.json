@@ -1,0 +1,37 @@
+{
+  "url": "https://bleepitybloopity.com/index.xml",
+  "posts": [
+    {
+      "link": "https://bleepitybloopity.com/posts/dnsmasq-dnr/",
+      "title": "Configuring DNR on Dnsmasq Against its Will",
+      "description": "Contents DHCP and Router Advertisement Options for the Discovery of Network-designated Resolvers (DNR) Dnsmasq Config Generator Client Support MacOS Windows Android The Rest The Story continues I’ve got unbound providing DNS for my home network , it gives me ad-blocking and resolves my internal server names, all while providing encrypted DNS over the internet for me. Its been working great for a couple of years now. The annoying niggle at the time was configuring clients, which required putting",
+      "date": "2026-12-14",
+      "topics": [
+        "dns",
+        "network-configuration"
+      ],
+      "description_html": " Contents <ul> <li><a href=\"https://bleepitybloopity.com/posts/dnsmasq-dnr/#_dhcp_and_router_advertisement_options_for_the_discovery_of_network_designated_resolvers_dnr\">DHCP and Router Advertisement Options for the Discovery of Network-designated Resolvers (DNR)</a></li> <li><a href=\"https://bleepitybloopity.com/posts/dnsmasq-dnr/#_dnsmasq_config_generator\">Dnsmasq Config Generator</a></li> <li><a href=\"https://bleepitybloopity.com/posts/dnsmasq-dnr/#_client_support\">Client Support</a> <ul> <li><a href=\"https://bleepitybloopity.com/posts/dnsmasq-dnr/#_macos\">MacOS</a></li> <li><a href=\"https://bleepitybloopity.com/posts/dnsmasq-dnr/#_windows\">Windows</a></li> <li><a href=\"https://bleepitybloopity.com/posts/dnsmasq-dnr/#_android\">Android</a></li> <li><a href=\"https://bleepitybloopity.com/posts/dnsmasq-dnr/#_the_rest\">The Rest</a></li> </ul> </li> <li><a href=\"https://bleepitybloopity.com/posts/dnsmasq-dnr/#_the_story_continues\">The Story continues</a></li> </ul> <p>I’ve got <a href=\"https://bleepitybloopity.com/posts/pi-unbound/\">unbound providing DNS for my home network</a>, it gives me ad-blocking and resolves my internal server names, all while providing encrypted DNS over the internet for me. Its been working great for a couple of years now.</p> <p>The annoying niggle at the time was configuring clients, which required putting <code><a href=\"https://dns.myhouse.com/dns-query\">h…</a></code></p>"
+    },
+    {
+      "link": "https://bleepitybloopity.com/posts/mac-smb-icons/",
+      "title": "Custom Icons for your Server in MacOS",
+      "description": "You can use dns-sd to advertise your SMB server on the local network; dns-sd -R $( hostname ) _smb._tcp local 445 If you have macs as clients on the same network, your server will automatically show up in Network folder, and in the sidebar if you’ve told Finder to do so: [ 1 ] I understand that it’s meant to represent 'a computer', and that normally 'a computer' is mostly a screen to people. But it’s a bit weird when your file share is a headless server or NAS, with no screen at all.",
+      "date": "2026-09-28",
+      "topics": [
+        "samba"
+      ],
+      "description_html": " <p>You can use dns-sd to advertise your SMB server on the local network;</p> <pre><code>dns-sd -R $(hostname) _smb._tcp local 445</code></pre> <p>If you have macs as clients on the same network, your server will automatically show up in <code>Network</code> folder, and in the sidebar if you’ve told Finder to do so:[<a href=\"https://bleepitybloopity.com/posts/mac-smb-icons/#_footnotedef_1\">1</a>]</p> <img src=\"https://bleepitybloopity.com/img/FinderNetworkDefault.webp\" alt=\"Screenshot of MacOS Finder showing a SMB file server with a generic Mac display icon.\"> <p>I understand that it’s meant to represent 'a computer', and that normally 'a computer' is mostly a screen to people. But it’s a bit weird when your file share is a headless server or NAS, with no screen at all.</p> "
+    },
+    {
+      "link": "https://bleepitybloopity.com/posts/efergy-sdr/",
+      "title": "Efergy Engage Resurrection",
+      "description": "Contents The Efergy Engage Hub False Starts Fake Efergy Server Hacking the Receiver Hub Software Defined Radio OmniOS the pain Compiling Passing a USB device to a zone rtl_433 Bonus Round: Wait What is Power? The Efergy Engage Hub Yonks ago, I got a whole-house electricicy monitor for cheap thanks to my workplace. The data was recorded and accessible via a website, ( https://engage.efergy.com/dashboard ). It even had a nice and simple REST API. The idea of getting the data on the internet instea",
+      "date": "2026-05-04",
+      "topics": [
+        "radio",
+        "data"
+      ],
+      "description_html": " Contents <ul> <li><a href=\"https://bleepitybloopity.com/posts/efergy-sdr/#_the_efergy_engage_hub\">The Efergy Engage Hub</a></li> <li><a href=\"https://bleepitybloopity.com/posts/efergy-sdr/#_false_starts\">False Starts</a> <ul> <li><a href=\"https://bleepitybloopity.com/posts/efergy-sdr/#_fake_efergy_server\">Fake Efergy Server</a></li> <li><a href=\"https://bleepitybloopity.com/posts/efergy-sdr/#_hacking_the_receiver_hub\">Hacking the Receiver Hub</a></li> </ul> </li> <li><a href=\"https://bleepitybloopity.com/posts/efergy-sdr/#_software_defined_radio\">Software Defined Radio</a></li> <li><a href=\"https://bleepitybloopity.com/posts/efergy-sdr/#_omnios_the_pain\">OmniOS the pain</a> <ul> <li><a href=\"https://bleepitybloopity.com/posts/efergy-sdr/#_compiling\">Compiling</a></li> <li><a href=\"https://bleepitybloopity.com/posts/efergy-sdr/#_passing_a_usb_device_to_a_zone\">Passing a USB device to a zone</a></li> </ul> </li> <li><a href=\"https://bleepitybloopity.com/posts/efergy-sdr/#_rtl_433\">rtl_433</a></li> <li><a href=\"https://bleepitybloopity.com/posts/efergy-sdr/#_bonus_round_wait_what_is_power\">Bonus Round: Wait What is Power?</a></li> </ul> <h2>The Efergy Engage Hub</h2> <p>Yonks ago, I got a whole-house electricicy monitor for cheap thanks to my workplace. The data was recorded and accessible via a website, (<a href=\"https://engage.efergy.com/dashboard\">https://engage.efergy.com/dashboard</a>). It even had a nice and simple REST API. The idea of getting the data on the internet instead…</p>"
+    }
+  ]
+}

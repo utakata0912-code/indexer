@@ -1,0 +1,38 @@
+{
+  "url": "https://alexdremov.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://alexdremov.me/memorization-vs-generalization-llm-architectures/",
+      "title": "When Memorization Breaks Reasoning: Dense vs. MoE vs. Latent-Reasoning LLMs",
+      "description": "We usually treat memorization and reasoning as two separate problems. We use TriviaQA to benchmark factual recall and math like GSM8K to measure reasoning. Next, we assume that scaling up parameters buys you more of both. Does it, though? Measuring memorization and reasoning on different datasets can't tell you how they fight inside the same network on the same samples[note: given that you know how to measure those 🙂]. What happens when you turn up memorization pressure in the data? Do extra par",
+      "date": "2026-07-15",
+      "topics": [
+        "studying",
+        "memories"
+      ],
+      "description_html": "<p>We usually treat memorization and reasoning as two separate problems. We use TriviaQA to benchmark factual recall and math like GSM8K to measure reasoning. Next, we assume that scaling up parameters buys you more of both.</p><p>Does it, though?</p><p>Measuring memorization and reasoning on <em>different</em> datasets can't tell you how they fight inside the <em>same</em> network on the <em>same</em> samples[note: given that you know how to measure those 🙂]. What happens when you turn up memorization pressure in the data? Do extra param…</p>"
+    },
+    {
+      "link": "https://alexdremov.me/managing-thousands-of-dl-experiments-and-staying-sane/",
+      "title": "Managing Thousands of DL Experiments & Staying Sane",
+      "description": "Deep learning experiment management is organizing training runs — naming, grouping, reproducing, and comparing them. Not many AI researchers or engineers talk about what happens behind the scenes: how to launch (and re-launch) experiments, manage training logs, and assemble final results. This topic is highly opinionated, and everyone does things their own way. Still, if some of those tips may help you manage your research better, or make you think \"aha, this is neat,” my job is done. Codebase C",
+      "date": "2026-07-07",
+      "topics": [
+        "machine-learning",
+        "codebases"
+      ],
+      "description_html": "<p>Deep learning experiment management is organizing training runs — naming, grouping, reproducing, and comparing them. Not many AI researchers or engineers talk about what happens behind the scenes: how to launch (and re-launch) experiments, manage training logs, and assemble final results. This topic is highly opinionated, and everyone does things their own way. Still, if some of those tips may help you manage your research better, or make you think \"aha, this is neat,” my job is done.</p><h2>Codebase Ch…</h2>"
+    },
+    {
+      "link": "https://alexdremov.me/rethinking-quantization-aware-training-why-your-qat-length-is-probably-wrong/",
+      "title": "Rethinking Quantization-Aware Training: Why Your QAT Length is Probably Wrong",
+      "description": "Training quantized neural networks typically involves two phases: full-precision (FP) pretraining followed by quantization-aware training (QAT). The conventional approach allocates about 10% of the training budget to QAT. But recent research at Apple shows this ratio is far from optimal, especially at scale. In extreme cases, using the wrong QAT fraction can waste up to 50% of your compute budget. Moreover, what QAT bit-width should you pick given a fixed memory budget? Here's what we found afte",
+      "date": "2025-10-30",
+      "topics": [
+        "machine-learning",
+        "low-level-programming"
+      ],
+      "description_html": "<p>Training quantized neural networks typically involves two phases: full-precision (FP) pretraining followed by quantization-aware training (QAT). The conventional approach allocates about 10% of the training budget to QAT. But recent research at Apple shows this ratio is far from optimal, especially at scale.</p><p>In extreme cases, using the wrong QAT fraction can waste up to 50% of your compute budget. Moreover, what QAT bit-width should you pick given a fixed memory budget? Here's what we found after…</p>"
+    }
+  ]
+}

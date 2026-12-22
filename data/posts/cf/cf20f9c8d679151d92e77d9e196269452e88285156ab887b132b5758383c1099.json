@@ -1,0 +1,39 @@
+{
+  "url": "https://spun.io/feed/atom/",
+  "posts": [
+    {
+      "link": "https://spun.io/2026/04/26/ephemeral-claude-code-jails-on-freebsd/",
+      "title": "Ephemeral Claude Code jails on FreeBSD",
+      "description": "Build a “golden” FreeBSD jail with Claude Code pre-installed, snapshot it on ZFS, and zfs clone that snapshot to spin up working sandboxes in seconds. Each clone is independent — destroy and recreate freely without touching the base. Useful when you want: Multiple parallel claude instances with separate ~/.claude.json . Throwaway environments for experimental MCP servers, custom tooling, or anything you’re not sure about. Filesystem isolation from your home directory. A reproducible “claude envi",
+      "date": "2026-04-26",
+      "topics": [
+        "bsd",
+        "zfs"
+      ],
+      "description_html": " <p>Build a “golden” FreeBSD jail with Claude Code pre-installed, snapshot it on ZFS, and <code>zfs clone</code> that snapshot to spin up working sandboxes in seconds. Each clone is independent — destroy and recreate freely without touching the base. Useful when you want:</p> <ul> <li>Multiple parallel claude instances with separate <code>~/.claude.json</code>.</li> <li>Throwaway environments for experimental MCP servers, custom tooling, or anything you’re not sure about.</li> <li>Filesystem isolation from your home directory.</li> <li>A reproducible “claude envir…</li></ul>"
+    },
+    {
+      "link": "https://spun.io/2026/04/26/running-claude-code-on-freebsd-via-the-linuxulator/",
+      "title": "Running Claude Code on FreeBSD via the Linuxulator",
+      "description": "Claude Code ships as a Linux ELF binary (bun-based, statically linked against glibc). FreeBSD’s Linuxulator can run it directly — no Linux VM, no Docker, no jail strictly required. This post walks through the host-only setup. If you’d rather sandbox it in a jail, see the companion post on ephemeral Claude jails . Tested on FreeBSD 15.0-RELEASE amd64. Should work on 14.x without changes. TL;DR doas pkg install -y emulators/linux_base-rl9 doas sysrc linux_enable=YES doas service linux start curl -",
+      "date": "2026-04-26",
+      "topics": [
+        "bsd",
+        "claude-code",
+        "ai-coding"
+      ],
+      "description_html": " <p>Claude Code ships as a Linux ELF binary (bun-based, statically linked against glibc). FreeBSD’s Linuxulator can run it directly — no Linux VM, no Docker, no jail strictly required. This post walks through the host-only setup. If you’d rather sandbox it in a jail, see the companion post on <a href=\"https://spun.io/2026/04/26/ephemeral-claude-code-jails-on-freebsd/\">ephemeral Claude jails</a>.</p> <p>Tested on FreeBSD 15.0-RELEASE amd64. Should work on 14.x without changes.</p> <h2>TL;DR</h2> <pre><code>doas pkg install -y emulators/linux_base-rl9\ndoas sysrc linux_enable=YES\ndoas service linux start\n\ncurl -f…</code></pre>"
+    },
+    {
+      "link": "https://spun.io/2026/04/26/opencl-in-freebsd-jails-amd-gpu-passthrough/",
+      "title": "OpenCL in FreeBSD jails (AMD GPU passthrough)",
+      "description": "By default, FreeBSD jails can’t see /dev/dri/* — the kernel hides it via devfsrules_jail . To run OpenCL workloads inside a jail (hashcat, whisper.cpp, llama.cpp OpenCL backend, anything Mesa rusticl can drive), you need to: Have OpenCL working on the host first. Tell the jail’s devfs ruleset to unhide /dev/dri/ . Install the OpenCL userland inside the jail. This post covers the jail-specific bits. For host setup (drm-kmod, mesa, kld_list, video group), see the companion post on OpenCL with AMD",
+      "date": "2026-04-26",
+      "topics": [
+        "bsd",
+        "security-vulnerabilities"
+      ],
+      "description_html": " <p>By default, FreeBSD jails can’t see <code>/dev/dri/*</code> — the kernel hides it via <code>devfsrules_jail</code>. To run OpenCL workloads inside a jail (hashcat, whisper.cpp, llama.cpp OpenCL backend, anything Mesa rusticl can drive), you need to:</p> <ol> <li>Have OpenCL working on the host first.</li> <li>Tell the jail’s devfs ruleset to unhide <code>/dev/dri/</code>.</li> <li>Install the OpenCL userland inside the jail.</li> </ol> <p>This post covers the jail-specific bits. For host setup (drm-kmod, mesa, kld_list, video group), see the companion post on <strong><a href=\"https://spun.io/2026/04/26/opencl-with-amd-radeon-gpus-on-freebsd-mesa-rusticl/\">OpenCL with AMD Ra…</a></strong></p>"
+    }
+  ]
+}

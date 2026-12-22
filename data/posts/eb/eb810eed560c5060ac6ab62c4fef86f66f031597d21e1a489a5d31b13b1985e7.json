@@ -1,0 +1,34 @@
+{
+  "url": "https://blog.tohojo.dk/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.tohojo.dk/2026/02/the-inner-workings-of-tcp-zero-copy.html",
+      "title": "The inner workings of TCP zero-copy",
+      "description": "TCP zero-copy is a feature of the Linux kernel that makes it possible to send and receive data without incurring an extra copy between kernel memory and the memory buffer that holds the final data (in userspace, or even in the memory of a different device on the system). Copying data adds overhead, so avoiding it is appealing. The kernel features that enable this are quite new, and figuring out exactly how they work under the hood is not trivial. So in this post I’ll try to summarise what exactl",
+      "date": "2026-02-27",
+      "topics": [
+        "network-protocols",
+        "buffers"
+      ]
+    },
+    {
+      "link": "https://blog.tohojo.dk/2025/09/using-ebpf-to-add-arbitrary-delay-to-kernel-functions.html",
+      "title": "Using eBPF to add arbitrary delay to kernel functions",
+      "description": "It used to be the case that eBPF programs were very limited in what they could do in the kernel; no loops, only a very limited number of instructions, etc. Over time, the capabilities of eBPF have expanded quite dramatically. And even though the verifier makes sure eBPF programs will eventually exit, “eventually” does not necessarily mean “in a timely manner”. This has been relatively well-known in the eBPF community itself, even though this sometimes comes as a surprise to outside observers (as",
+      "date": "2025-09-19",
+      "topics": [
+        "ebpf"
+      ]
+    },
+    {
+      "link": "https://blog.tohojo.dk/2025/06/putting-the-cart-before-the-ai.html",
+      "title": "Putting the cart before the AI",
+      "description": "I guess it was inevitable that I would have to write something about AI here, although I’ve been putting it off for a while now. But seeing as the hype still does not seem like it is about to die down, I feel like I can put it off no longer. I am not sure if I have anything incredibly unique to add to this topic, but I nevertheless feel like I should put a stake in the ground. First of all, the field of AI has obviously been around for more than half a century, so it consists of a lot of differe",
+      "date": "2025-06-23",
+      "topics": [
+        "ai",
+        "ai-hype"
+      ]
+    }
+  ]
+}

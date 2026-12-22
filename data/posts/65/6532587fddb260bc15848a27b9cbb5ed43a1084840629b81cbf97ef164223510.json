@@ -1,0 +1,34 @@
+{
+  "url": "https://launchbylunch.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://launchbylunch.com/posts/2026/Jul/29/introducing-pg-java/",
+      "title": "Introducing pg-java, a new PostgreSQL driver for the JVM",
+      "description": "Background Why a new driver Things you won't find in other Java drivers Batch INSERT rewritten to array parameters A real pipelining API It won't hand your password to an unencrypted socket The public API surface is a file that the build enforces Small other stuff Performance About that \"written by AI\" part A long time coming Status and what's next Final Thoughts Background I've been working on pgjdbc , the PostgreSQL JDBC driver, for many years. It's a great driver, gets millions of monthly dow",
+      "date": "2026-07-29",
+      "topics": [
+        "postgresql",
+        "java"
+      ]
+    },
+    {
+      "link": "https://launchbylunch.com/posts/2024/Jan/16/postgres-password-encryption/",
+      "title": "Postgres password encryption without leaking credentials",
+      "description": "Background Password Encryption (i.e. \"hashing\") PostgreSQL Password Encryption - MD5 PostgreSQL Password Encryption - SCRAM-SHA-256 CREATE USER / ALTER USER Libraries C - libpq Java - PostgreSQL JDBC Driver (PGJDBC) node.js - pg-password-util python - psycopg's encrypt_password Password Generation Final Thoughts Background \"Dance like no one is watching. Encrypt like everyone is.\" -- Adrian Lamo The simplest way to create a user to access a PostgreSQL database is something like this: CREATE USER",
+      "date": "2024-01-16",
+      "topics": [
+        "passwords",
+        "postgresql"
+      ]
+    },
+    {
+      "link": "https://launchbylunch.com/posts/2018/Apr/23/ansi-schmansi-postgresconf-2018-slides/",
+      "title": "\"ANSI? Schmansi!\" at PostgresConf 2018",
+      "description": "I gave a talk last week at PostgresConf US 2018 titled \" ANSI, Schmansi! How I learned to stop worrying and love Postgres-isms \". The slides for the talk can be viewed online here: https://sehrope.github.io/postgres-conf-2018-ansi-schmansi/#/ This talk is about using the full potential of your choice of database with concrete examples of Postgres-specific features. The audience was wonderful and I look forward to more feedback on the topic. The slides were built with a customized reveal.js templ",
+      "date": "2018-04-23",
+      "topics": [
+        "postgresql"
+      ]
+    }
+  ]
+}

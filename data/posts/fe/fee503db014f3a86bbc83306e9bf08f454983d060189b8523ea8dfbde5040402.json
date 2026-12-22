@@ -1,0 +1,39 @@
+{
+  "url": "https://gigapotential.dev/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://gigapotential.dev/blog/minimal-vmm-in-rust-with-apple-hypervisor/",
+      "title": "A minimal VMM in Rust with Apple Hypervisor",
+      "description": "Virtual Machine Monitor Previously , we implemented a VMM with KVM for an x86_64 processor. This time we'll do the same thing — implement a VMM from scratch — but on Apple Silicon macOS using the Hypervisor framework. On the surface, KVM and Apple Hypervisor APIs look very similar: Create a VM Set up memory for it (similar to libc's mmap and munmap ) Create a vCPU and set up its registers In a loop, run the vCPU and handle any exit events Clean up by closing file descriptors (KVM) or calling des",
+      "date": "2026-04-22",
+      "topics": [
+        "virtualization",
+        "rust"
+      ],
+      "description_html": "<h1>Virtual Machine Monitor</h1> <p><a href=\"https://gigapotential.dev/blog/minimal-vmm-in-rust-with-kvm-hypervisor/\">Previously</a>, we implemented a VMM with KVM for an x86_64 processor. This time we'll do the same thing — implement a VMM from scratch — but on Apple Silicon macOS using the Hypervisor framework.</p> <p>On the surface, KVM and Apple Hypervisor APIs look very similar:</p> <ul> <li>Create a VM</li> <li>Set up memory for it (similar to libc's <code>mmap</code> and <code>munmap</code>)</li> <li>Create a vCPU and set up its registers</li> <li>In a loop, run the vCPU and handle any exit events</li> <li>Clean up by closing file descriptors (KVM) or calling destr…</li></ul>"
+    },
+    {
+      "link": "https://gigapotential.dev/blog/minimal-vmm-in-rust-with-kvm-hypervisor/",
+      "title": "A minimal VMM in Rust with KVM",
+      "description": "Virtual Machine Monitor If you've ever wondered how tools like Cloud Hypervisor or Firecracker work under the hood, building a minimal VMM is one of the best ways to learn. Let's write one from scratch. KVM (Kernel-based Virtual Machine) is a Linux kernel module that turns the host into a hypervisor. We will use the KVM API to build software that runs a Virtual Machine. The industry uses the name VMM or Virtual Machine Monitor for such software — like Cloud Hypervisor or Firecracker . System Cal",
+      "date": "2026-04-15",
+      "topics": [
+        "virtualization",
+        "rust"
+      ],
+      "description_html": "<h1>Virtual Machine Monitor</h1> <p>If you've ever wondered how tools like Cloud Hypervisor or Firecracker work under the hood, building a minimal VMM is one of the best ways to learn. Let's write one from scratch.</p> <p>KVM (Kernel-based Virtual Machine) is a Linux kernel module that turns the host into a hypervisor.</p> <p>We will use the KVM API to build software that runs a Virtual Machine. The industry uses the name VMM or Virtual Machine Monitor for such software — like <a href=\"https://github.com/cloud-hypervisor/cloud-hypervisor\">Cloud Hypervisor</a> or <a href=\"https://github.com/firecracker-microvm/firecracker\">Firecracker</a>.</p> <h2>System Call…</h2>"
+    },
+    {
+      "link": "https://gigapotential.dev/blog/song-search-in-rust-using-openai/",
+      "title": "Song search in Rust using OpenAI",
+      "description": "Intro Ever happens to you that you hear a good song in a TV show, in a Movie, in cafe etc. And wonder what song is it? In today's age it is possible to search it on ChatGPT or Shazam, however, in this article we'll explore Embeddings to search a song using few words from lyrics, artist, album or song title. We'll use Rust + OpenAI to do so. The complete code and data for this is available on song-search-rust-openai Github repo. Song lyrics data We'll use Song lyrics dataset from Kaggle . It cont",
+      "date": "2023-01-14",
+      "topics": [
+        "songs",
+        "music",
+        "playlists"
+      ],
+      "description_html": "<h1>Intro</h1> <p>Ever happens to you that you hear a good song in a TV show, in a Movie, in cafe etc. And wonder what song is it?</p> <p>In today's age it is possible to search it on ChatGPT or Shazam, however, in this article we'll explore Embeddings to search a song using few words from lyrics, artist, album or song title. We'll use Rust + OpenAI to do so.</p> <p>The complete code and data for this is available on <a href=\"https://github.com/64bit/song-search-rust-openai\">song-search-rust-openai</a> Github repo.</p> <h1>Song lyrics data</h1> <p>We'll use <a href=\"https://www.kaggle.com/datasets/deepshah16/song-lyrics-dataset\">Song lyrics dataset from Kaggle</a>. It conta…</p>"
+    }
+  ]
+}

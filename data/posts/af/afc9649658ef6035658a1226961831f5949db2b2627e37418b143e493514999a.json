@@ -1,0 +1,36 @@
+{
+  "url": "https://paperless.blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://paperless.blog/post-quantum-github-ssh-on-nixos",
+      "title": "Post-Quantum GitHub/GitLab SSH on NixOS",
+      "description": "tl;dr: NixOS configuration which passes the tests in Paul Bauer’s excellent Post-Quantum GitHub SSH for both GitHub and GitLab. How do I use this? The ultra-condensed version, once you’ve read and understood the article: Create an ecdsa-sha2-nistp384 key with ssh-keygen -t ecdsa -b 384 . Copy the NixOS system-wide SSH client configuration to your own. As a standalone Nix file: { config . programs . ssh . hosts = { \"github.com\" = { KexAlgorithms = \"mlkem768x25519-sha256,sntrup761x25519-sha512\" ;",
+      "date": "2026-12-05",
+      "topics": [
+        "ssh",
+        "nix"
+      ],
+      "description_html": "<p>tl;dr: <a href=\"https://gitlab.com/engmark/root/-/merge_requests/1475/diffs\">NixOS configuration</a> which passes the tests in Paul Bauer’s excellent <a href=\"https://bauer.codes/post/2026/12/post-quantum-github-ssh/\">Post-Quantum GitHub SSH</a> for both GitHub and GitLab.</p> <h2>How do I use this?</h2> <p>The ultra-condensed version, once you’ve read and understood the article:</p> <ol> <li>Create an ecdsa-sha2-nistp384 key with <code>ssh-keygen -t ecdsa -b 384</code>.</li> <li> <p>Copy the <a href=\"https://gitlab.com/engmark/root/-/merge_requests/1475/diffs?file_path=modules%2Fnixos%2Fssh-client.nix#256045caa2c0825f5acf2b21cc935625dc342aba\">NixOS system-wide SSH client configuration</a> to your own. As a standalone Nix file:</p> <pre><code>{\n  config.programs.ssh.hosts = {\n    \"github.com\" = {\n      KexAlgorithms = \"mlkem768x25519-sha256,sntrup761x25519-sha512\";\n      order =…</code></pre></li></ol>"
+    },
+    {
+      "link": "https://paperless.blog/comments-are-not-contracts",
+      "title": "Comments are not contracts",
+      "description": "In Design for Understandability , Jonathan Schuster argues that “[w]e can use ideas like design by contract, class invariants, modularity, and more to create systems that we can understand one piece at a time […]”. Fully agree. However, the author then suggests to implement this using plain text comments in code. That’s baffling: We have tools and languages to actually test, enforce or even prove such guarantees. Comments are not contracts. To follow up on the last point, the main example in the",
+      "date": "2026-11-20",
+      "topics": [
+        "contracts"
+      ],
+      "description_html": "<p>In <a href=\"https://jschuster.org/blog/2026/11/19/design-for-understandability/\">Design for Understandability</a>, Jonathan Schuster argues that “[w]e can use ideas like design by contract, class invariants, modularity, and more to create systems that we can understand one piece at a time […]”. Fully agree. However, the author then suggests to implement this using <em>plain text comments</em> in code. That’s baffling:</p> <ul> <li>We have tools and languages to actually test, enforce or even <em>prove</em> such guarantees.</li> <li><strong>Comments are not contracts.</strong></li> </ul> <p>To follow up on the last point, the main example in the…</p>"
+    },
+    {
+      "link": "https://paperless.blog/what-i-wish-i-d-known-before-installing-lineageos",
+      "title": "What I wish I’d known before installing LineageOS",
+      "description": "Moving to LineageOS was hopefully the last step before finally deleting my Google account. But the process involved much more than just installing an operating system. This article outlines these tasks, and tries to answer some questions you might have before attempting the installation. This is not intended as a replacement for the official documentation ; refer to it to perform the installation on your device. Assumptions Your operating system shouldn’t really matter. Linux, Mac, or Windows, a",
+      "date": "2026-10-14",
+      "topics": [
+        "software-installation"
+      ],
+      "description_html": "<p>Moving to LineageOS was hopefully the last step before finally deleting my Google account. But the process involved much more than just installing an operating system. This article outlines these tasks, and tries to answer some questions you might have before attempting the installation.</p> <p>This is <em>not</em> intended as a replacement for <a href=\"https://wiki.lineageos.org/\">the official documentation</a>; refer to it to perform the installation on your device.</p> <h2>Assumptions</h2> <p>Your operating system shouldn’t really matter. Linux, Mac, or Windows, al…</p>"
+    }
+  ]
+}

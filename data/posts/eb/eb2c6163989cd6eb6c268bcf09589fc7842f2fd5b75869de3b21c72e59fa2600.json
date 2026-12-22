@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.nodrama.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.nodrama.io/tunnel-home-wireguard/",
+      "title": "A tunnel home",
+      "description": "Intro I want to sit in a cafe, open the laptop, point OPENAI_BASE_URL at the box at home, and have the coding agent work exactly as it does at my desk. Nothing about the model, the harness, or the evals should notice it moved. That’s the whole goal. The reason it isn’t trivial is the promise the rest of the setup rests on – nothing leaves the local network (see the first post , wher eI put a coding agent on a spare box and the second where I gave the household a chat UI). The honest version of t",
+      "date": "2026-07-16",
+      "topics": [
+        "home-networking",
+        "ai-coding",
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://blog.nodrama.io/household-chat-and-rag-mcp/",
+      "title": "A self-hosted ChatGPT",
+      "description": "Intro Previously I described how I deployed a coding agent running entirely on the home LAN – a spare box, codenamed weebeastie , serving mid-range Qwen3-Coder-30B-A3B model over llama-server , reached from a laptop by Qwen-Code through an SSH tunnel. I wanted to make the same model usable by e.g. spouse, hence these two additions, both guaranteeing the same self-sovereign posture (loopback-bound, nothing leaves my LAN): A chat UI for everyone. Open WebUI in a container, so any phone, tablet or",
+      "date": "2026-07-12",
+      "topics": [
+        "chatgpt",
+        "chat",
+        "chatbots"
+      ]
+    },
+    {
+      "link": "https://blog.nodrama.io/local-coding-harness/",
+      "title": "A household coding agent",
+      "description": "Introduction Commercial coding assistants ship your keystrokes to someone else’s datacenter. That is a fine for most people; but if the whole point is self-sovereignty – keeping your code, your prompts, and your family’s chatbot traffic on hardware you physically own there are now alternatives. Vitalik’s Secure LLMs makes the case for a local-first inference, open weights, and sandboxing everything. Sebastian Raschka’s Using local coding agents showed it is now quite practical – a small mixture-",
+      "date": "2026-07-07",
+      "topics": [
+        "ai-coding"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://harpaz.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://harpaz.wordpress.com/2026/02/17/how-pytests-monkeypatch-works/",
+      "title": "How Pytest’s MonkeyPatch works",
+      "description": "MonkeyPatch is a fascinating tool provided by pytest, which is one a famous testing framework for Python. An example clarifying its usage is shown in the [ documentation ]: Given a file we wish to test: import requests def get_json ( url ) : r = requests . get ( url ) return r . json ( ) We can have the following test file: import requests import app # the file above class MockResponse : @ staticmethod def json ( ) : return { \"mock_key\" : \"mock_response\" } def test_get_json ( monkeypatch ) : def",
+      "date": "2026-02-17",
+      "topics": [
+        "python",
+        "mocks"
+      ],
+      "description_html": " <p><code>MonkeyPatch</code> is a fascinating tool provided by pytest, which is one a famous testing framework for Python.</p> <p>An example clarifying its usage is shown in the [<a href=\"https://docs.pytest.org/en/6.2.x/monkeypatch.html\">documentation</a>]:<br>Given a file we wish to test:</p> <pre><code>import requestsdef get_json(url):    r = requests.get(url)    return r.json()</code></pre> <p>We can have the following test file:</p> <pre><code>import requestsimport app  # the file aboveclass MockResponse:    @staticmethod    def json():        return {\"mock_key\": \"mock_response\"}def test_get_json(monkeypatch):    def mock_get(*args, **kwargs):        retu…</code></pre>"
+    },
+    {
+      "link": "https://harpaz.wordpress.com/2025/12/21/power-prime-numbers/",
+      "title": "Power-Prime Numbers",
+      "description": "Here’s a fun little idea: Prime numbers are numbers which factor only to 1 and to themselves, with respect to the operation of multiplication . What about the operation of power? What would power-prime numbers look like? As a rough definition, we can think of it this way: A multiplication-prime number is a number which is built only using itself. For example, , are primes, is not. Note that we do not care about the “lower tier” operation, which is addition. 3 may be composed of , but that doesn’",
+      "date": "2025-12-21",
+      "topics": [
+        "prime-numbers",
+        "numbers"
+      ],
+      "description_html": " <p>Here’s a fun little idea:<br>Prime numbers are numbers which factor only to 1 and to themselves, <em>with respect to the operation of multiplication</em>.<br>What about the operation of power?<br>What would power-prime numbers look like?</p> <p>As a rough definition, we can think of it this way:<br>A multiplication-prime number is a number which is built only using itself.<br>For example, <img src=\"https://s0.wp.com/latex.php?latex=2%3D1+%5Ctimes+2&amp;bg=f9f9f9&amp;fg=555555&amp;s=0&amp;c=20201002\" alt=\"2=1 \\times 2\"> , <img src=\"https://s0.wp.com/latex.php?latex=3%3D1+%5Ctimes+3&amp;bg=f9f9f9&amp;fg=555555&amp;s=0&amp;c=20201002\" alt=\"3=1 \\times 3\"> are primes, <img src=\"https://s0.wp.com/latex.php?latex=6%3D1+%5Ctimes+2+%5Ctimes+3&amp;bg=f9f9f9&amp;fg=555555&amp;s=0&amp;c=20201002\" alt=\"6=1 \\times 2 \\times 3\"> is not.<br>Note that we do not care about the “lower tier” operation, which is addition.<br>3 may be composed of , but that doesn’t stop 3…</p>"
+    },
+    {
+      "link": "https://harpaz.wordpress.com/2025/11/23/debugging-python-printing-the-python-call-stack/",
+      "title": "Debugging Python: Printing the Python Call Stack",
+      "description": "Welcome back to the “Debugging Python” series! [ The previous post ] in the series came about while I worked on the [ Python Internals: Guaranteed Destructors ] post. This one originates while working on [ Regex Internals – Part 3 – Exploring the Regex Engine State Machine ]. The Problem In [ Regex Internals – Part 2 ], we found out that re.match eventually calls sre_ucs1_match . Thus, a simple b sre_ucs1_match in gdb ./python should create a breakpoint at that function. And indeed it does. Howe",
+      "date": "2025-11-23",
+      "topics": [
+        "python",
+        "regex"
+      ],
+      "description_html": " <p>Welcome back to the “Debugging Python” series!</p> <p>[<a href=\"https://harpaz.wordpress.com/2025/08/09/python-internals-guaranteed-destructors-part-1-reference-counting/\">The previous post</a>] in the series came about while I worked on the [<a href=\"https://harpaz.wordpress.com/2025/08/09/python-internals-guaranteed-destructors-summary/\">Python Internals: Guaranteed Destructors</a>] post.<br>This one originates while working on [<a href=\"https://harpaz.wordpress.com/2025/11/23/regex-internals-part-3-exploring-the-regex-engine-state-machine/\">Regex Internals – Part 3 – Exploring the Regex Engine State Machine</a>].</p> <h2>The Problem</h2> <p>In [<a href=\"https://harpaz.wordpress.com/2025/11/23/regex-internals-part-2-discovering-the-regex-engine/\">Regex Internals – Part 2</a>], we found out that <code>re.match</code> eventually calls <code>sre_ucs1_match</code>.<br>Thus, a simple <code>b sre_ucs1_match</code> in <code>gdb ./python</code> should create a breakpoint at that function.<br>And indeed it does.</p> <p>However, every c…</p>"
+    }
+  ]
+}

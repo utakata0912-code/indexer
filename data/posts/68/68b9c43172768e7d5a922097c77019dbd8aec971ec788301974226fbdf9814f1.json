@@ -1,0 +1,37 @@
+{
+  "url": "https://phil.lavin.me.uk/feed/",
+  "posts": [
+    {
+      "link": "https://phil.lavin.me.uk/2026/09/analysis-of-poor-asterisk-srtp-performance-on-debian-linux/",
+      "title": "Analysis of poor Asterisk SRTP Performance on Debian Linux",
+      "description": "Intro Although I have experience running Asterisk at significant scale, the number of SRTP channels has always been relatively few. However, SRTP is an increasingly growing requirement for Enterprises and Voice Carriers alike… meaning SRTP usage, relative to unencrypted RTP, is growing. But what overhead does it create, on a modern CPU with AES-NI and SHA-NI? For a cypher such as AES_CM_128_HMAC_SHA1_80 experience from 15-odd years in “the industry” tells us that we’d usually assume around +15%",
+      "date": "2026-09-15",
+      "topics": [
+        "performance"
+      ],
+      "description_html": " <h2>Intro</h2> <p>Although I have experience running Asterisk at significant scale, the number of SRTP channels has always been relatively few. However, SRTP is an increasingly growing requirement for Enterprises and Voice Carriers alike… meaning SRTP usage, relative to unencrypted RTP, is growing.</p> <p>But what overhead does it create, on a modern CPU with AES-NI and SHA-NI? For a cypher such as <strong>AES_CM_128_HMAC_SHA1_80</strong> experience from 15-odd years in “the industry” tells us that we’d usually assume around +15%…</p>"
+    },
+    {
+      "link": "https://phil.lavin.me.uk/2025/01/installation-of-bt-openreachs-new-1-6gbps-fttp-service/",
+      "title": "Installation of BT OpenReach’s new 1.6Gbps FTTP Service",
+      "description": "Intro BT OpenReach have fairly recently launched a new FTTP service, which they are offering to ISPs who use the OpenReach FTTP network. This gives a theoretical maximum download speed of 1,600Mbps and an upload speed of 120Mbps. They’re rolling this out across their network and it is quickly becoming available to more customers. I recently upgraded my 900Mbps package to 1.6G and have, below, documented the minor intricacies of this. The Install The install requires a visit from OpenReach, and t",
+      "date": "2025-01-26",
+      "topics": [
+        "internet-speed",
+        "internet-providers"
+      ],
+      "description_html": " <h2>Intro</h2> <p>BT OpenReach have fairly recently launched a new FTTP service, which they are offering to ISPs who use the OpenReach FTTP network. This gives a theoretical maximum download speed of 1,600Mbps and an upload speed of 120Mbps. They’re rolling this out across their network and it is quickly becoming available to more customers.</p> <p>I recently upgraded my 900Mbps package to 1.6G and have, below, documented the minor intricacies of this.</p> <h2>The Install</h2> <p>The install requires a visit from OpenReach, and t…</p>"
+    },
+    {
+      "link": "https://phil.lavin.me.uk/2024/12/wifi-repeaters-vs-juniper-srx-dhcp/",
+      "title": "WiFi Repeaters vs Juniper SRX DHCP = :(",
+      "description": "What’s the beef? It so turns out that most basic WiFi repeaters (i.e. a unit that connects to one WiFi network and broadcasts a new WiFi signal with the same or different SSID) don’t work too well with JunOS. What you will see, after setting up a basic repeater, is that devices connected to it will be able to ping things on the local LAN but will not be able to ping the Juniper device or route traffic to the Internet via said Juniper device. This is because the way that basic WiFi repeaters work",
+      "date": "2024-12-01",
+      "topics": [
+        "wifi",
+        "home-networking"
+      ],
+      "description_html": " <h2>What’s the beef?</h2> <p>It so turns out that most basic WiFi repeaters (i.e. a unit that connects to one WiFi network and broadcasts a new WiFi signal with the same or different SSID) don’t work too well with JunOS.</p> <p>What you will see, after setting up a basic repeater, is that devices connected to it will be able to ping things on the local LAN but will not be able to ping the Juniper device or route traffic to the Internet via said Juniper device.</p> <p>This is because the way that basic WiFi repeaters work…</p>"
+    }
+  ]
+}

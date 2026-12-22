@@ -1,0 +1,35 @@
+{
+  "url": "https://rakuforprediction.wordpress.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://rakuforprediction.wordpress.com/2026/11/24/three-big-advancements-in-raku-numerics/",
+      "title": "Three Big Advancements in Raku Numerics",
+      "description": "Introduction This blog post describes three big advancements in Raku’s numerical algorithms packages: Extensible numerical integration with “Math::NIntegrate” ; Optimization support through COIN-OR and “Math::Optimization” ; and Quantile regression and regression workflows through “Math::QuantileRegression” and “Math::Regressionizer” . “Big advancements” is used here in a Raku-ecosystem functionalities sense. But more generally speaking, the advancement is the increasing availability of extensib",
+      "date": "2026-11-24",
+      "topics": [
+        "heroku",
+        "numerical-methods",
+        "computing"
+      ],
+      "description_html": " <h2><a></a>Introduction</h2> <p>This blog post describes three big advancements in Raku’s numerical algorithms packages:</p> <ol> <li><strong>Extensible numerical integration</strong> with <a href=\"https://raku.land/zef:antononcube/Math::NIntegrate\">“Math::NIntegrate”</a>;</li> <li><strong>Optimization support</strong> through <code>COIN-OR</code> and <a href=\"https://raku.land/zef:antononcube/Math::Optimization\">“Math::Optimization”</a>; and</li> <li><strong>Quantile regression and regression workflows</strong> through <a href=\"https://raku.land/zef:antononcube/Math::QuantileRegression\">“Math::QuantileRegression”</a> and <a href=\"https://raku.land/zef:antononcube/Math::Regressionizer\">“Math::Regressionizer”</a>.</li> </ol> <p>“Big advancements” is used here in a Raku-ecosystem functionalities sense. But more generally speaking, the advancement is the increasing availability of extensible…</p>"
+    },
+    {
+      "link": "https://rakuforprediction.wordpress.com/2026/11/21/using-apples-foundation-models-in-raku-sessions/",
+      "title": "Using Apple’s Foundation Models in Raku Sessions",
+      "description": "Quick Start Run fm serve (default http://127.0.0.1:1976 ). If already running from a previous session, shell/ qx calls work immediately; otherwise start it first. In your Raku file/notebook , load the required modules and set the base URL: use WWW::LLaMA; 'What is the speed of a rocket leaving the Moon?' ==> llama-playground(path => 'chat/completion', model => 'system', base-url => 'http://127.0.0.1:1976', format => 'values'); # The speed of a rocket leaving the Moon depends on the rocket's desi",
+      "date": "2026-11-24",
+      "topics": [],
+      "description_html": " <h2>Quick Start</h2> <ol> <li><strong>Run <code>fm serve</code></strong> (default <code>http://127.0.0.1:1976</code>). If already running from a previous session, shell/<code>qx</code> calls work immediately; otherwise start it first.</li> <li><strong>In your Raku file/notebook</strong>, load the required modules and set the base URL:</li> </ol> <pre><code>use WWW::LLaMA;  'What is the speed of a rocket leaving the Moon?' ==&gt;    llama-playground(path =&gt; 'chat/completion', model =&gt; 'system', base-url =&gt; 'http://127.0.0.1:1976', format =&gt; 'values');  </code></pre> <pre><code># The speed of a rocket leaving the Moon depends on the rocket's design…</code></pre>"
+    },
+    {
+      "link": "https://rakuforprediction.wordpress.com/2026/09/23/get-bulku-localization-of-raku-to-bulgarian/",
+      "title": "Get bulku (локализация на Раку на български език)",
+      "description": "I published yesterday the Raku package “L10N::BG” which is based on “L10N::RU” by Andrew Shitov . The package “L10N::BG” provides the interpreter bulku that “understands” Bulgarian Raku keywords. Also, it can be run in this way: bulku програма.raku (In case it is not clear: 'raku'.subst('ra','bul') .) Here is an example program (finding the 12th prime from a lazy list): use L10N::BG; моя @прост-списък = (^Inf).избери(*.е-просто); кажи @прост-списък[12]; # 41 There is a corresponding AI-agent ski",
+      "date": "2026-09-23",
+      "topics": [
+        "heroku"
+      ],
+      "description_html": " <p>I published yesterday the Raku package <a href=\"https://raku.land/zef:antononcube/L10N::BG\">“L10N::BG”</a> which is based on <a href=\"https://raku.land/zef:ash/L10N::RU\">“L10N::RU”</a> by <a href=\"https://andrewshitov.com\">Andrew Shitov</a>.</p> <p>The package “L10N::BG” provides the interpreter <code>bulku</code> that “understands” Bulgarian Raku keywords. Also, it can be run in this way:</p> <pre><code>bulku програма.raku</code></pre> <p>(In case it is not clear: <code>'raku'.subst('ra','bul')</code>.)</p> <p>Here is an example program (finding the 12th prime from a lazy list):</p> <pre><code>use L10N::BG;моя @прост-списък = (^Inf).избери(*.е-просто);кажи @прост-списък[12];# 41</code></pre> <p>There is a corresponding <a href=\"https://github.com/antononcube/Raku-Agent-Skills/tree/main/skills/raku-l10n-localizations\">AI-agent skill</a> th…</p>"
+    }
+  ]
+}

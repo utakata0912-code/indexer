@@ -1,0 +1,40 @@
+{
+  "url": "https://confer.to/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://confer.to/blog/2026/12/hybrid-noise/",
+      "title": "Hybrid post-quantum Noise",
+      "description": "Confer, like many others, makes use of the Noise Protocol Framework . However, Noise is not currently “post-quantum.” Given recent developments, it would be nice if it was. I think the story of Noise started with Trevor Perrin’s ideas for triple diffie-hellman . The usual way to authenticate a key exchange before was to sign it: However, a signed exchange can become just three DHs instead: This not only simplified implementation, but actually turned out to have properties more desirable than the",
+      "date": "2026-12-13",
+      "topics": [
+        "quantum",
+        "protocols"
+      ],
+      "description_html": "<p>Confer, like many others, makes use of the <a href=\"https://noiseprotocol.org/noise.html\">Noise Protocol Framework</a>. However, Noise is not currently “post-quantum.” Given recent developments, it would be nice if it was.</p> <p>I think the story of Noise started with Trevor Perrin’s ideas for <a href=\"https://signal.org/blog/simplifying-otr-deniability/\">triple diffie-hellman</a>. The usual way to authenticate a key exchange before was to sign it:</p> <p><img src=\"https://confer.to/blog/assets/images/posts/otr-current.png\" alt=\"A key exchange authenticated with signatures\"></p> <p>However, a signed exchange can become just three DHs instead:</p> <p><img src=\"https://confer.to/blog/assets/images/posts/otr-simplified.png\" alt=\"A key exchange authenticated with Diffie-Hellman alone\"></p> <p>This not only simplified implementation, but actually turned out to have properties more desirable than the c…</p>"
+    },
+    {
+      "link": "https://confer.to/blog/2026/09/confidential-workers-for-private-ai/",
+      "title": "Confidential workers for private AI",
+      "description": "An AI assistant can answer a question with text, but doing useful work often requires a computer. Filling out a PDF, building a spreadsheet, editing an image, or turning a pile of notes into a presentation all require tools, files, and somewhere to run code. The usual solution is to give the model a sandbox on the AI company’s infrastructure. Your attachments are copied into it, the model’s commands run inside it, and the files it creates are copied back out. The sandbox may protect the rest of",
+      "date": "2026-09-05",
+      "topics": [
+        "ai-security",
+        "chatbots",
+        "sandboxing"
+      ],
+      "description_html": "<p>An AI assistant can answer a question with text, but doing useful work often requires a computer. Filling out a PDF, building a spreadsheet, editing an image, or turning a pile of notes into a presentation all require tools, files, and somewhere to run code.</p> <p>The usual solution is to give the model a sandbox on the AI company’s infrastructure. Your attachments are copied into it, the model’s commands run inside it, and the files it creates are copied back out. The sandbox may protect the rest of…</p>"
+    },
+    {
+      "link": "https://confer.to/blog/2026/08/private-ai-document-search/",
+      "title": "How to search documents we can’t read",
+      "description": "Confer now has folder files! You can add PDFs, Word documents, presentations, spreadsheets, HTML, Markdown, or plain text to a folder, and those files become available to every conversation inside it. Add something once, then ask about it whenever it becomes relevant. An attachment stays with one conversation. A folder file is there for every conversation you start in that folder. A folder full of context Imagine a folder called Health. It might contain lab reports, visit summaries, imaging repo",
+      "date": "2026-08-01",
+      "topics": [
+        "folders",
+        "search",
+        "content-tools"
+      ],
+      "description_html": "<p>Confer now has folder files! You can add PDFs, Word documents, presentations, spreadsheets, HTML, Markdown, or plain text to a folder, and those files become available to every conversation inside it. Add something once, then ask about it whenever it becomes relevant.</p> <p>An attachment stays with one conversation. A folder file is there for every conversation you start in that folder.</p> <h2>A folder full of context</h2> <p>Imagine a folder called Health. It might contain lab reports, visit summaries, imaging repo…</p>"
+    }
+  ]
+}

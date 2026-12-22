@@ -1,0 +1,36 @@
+{
+  "url": "https://jakekara.com//feed.xml",
+  "posts": [
+    {
+      "link": "https://jakekara.com//blog/2026/05/04/expertise-byproduct",
+      "title": "Bad bossing and the expertise byproduct",
+      "description": "Imagine you own a restaurant and you replace your professional “dish pit man” with a robot trained to do one thing perfectly: wash dishes. Same throughput. No overtime. No sick days. No scheduling. A clear win. But then your Saturday night shift goes sideways and you don’t know why. Servers stack plates in a way that makes inefficient use of the dishwasher, causing downtime that adds up over the night. Cooks run out of pots and pans. Servers run out of plates. New detergent leaves spots on the g",
+      "date": "2026-05-04",
+      "topics": [
+        "dishwashing",
+        "work"
+      ]
+    },
+    {
+      "link": "https://jakekara.com//blog/2026/03/05/local-ollama-inference-on-framework-13-igpu",
+      "title": "Running local LLMs in Ollama through the iGPU on a Framework 13",
+      "description": "I recently got local LLM inference working on my Framework laptop 13’s iGPU. Here’s what worked. Background I bought a new mainboard for my Framework 13 and maxed it out with memory because it’s my daily driver. It has AMD’s Ryzen AI HX370 and 96GB of DDR5. I thought it would be good for local LLMs right out of the box, because it has AI in the name of the CPU, but it’s not. I couldn’t even get it to do much of anything. I also couldn’t find anyone who’d documented this for gfx1150, so here’s my",
+      "date": "2026-03-05",
+      "topics": [
+        "llms",
+        "gpu"
+      ]
+    },
+    {
+      "link": "https://jakekara.com//blog/2026/03/01/keybase-killing-flatpak",
+      "title": "Flatpak apps mysteriously failing to launch",
+      "description": "Finally figured out the mystery of intermittent apps failing to launch on my Fedora/KDE system. Every so often after a reboot, my browser and other apps, like Slack, seemed to stop launching. Usually rebooting seemed to fix the problem, so I never dug into it. The problem turned out to be /keybase — a FUSE (filesystem in userspace) mount left behind by Keybase. When the Keybase service crashes or exits uncleanly, the FUSE mount stays behind . Any process that tries to ls / — would hang indefinit",
+      "date": "2026-03-01",
+      "topics": [
+        "apps",
+        "security-vulnerabilities",
+        "troubleshooting"
+      ]
+    }
+  ]
+}

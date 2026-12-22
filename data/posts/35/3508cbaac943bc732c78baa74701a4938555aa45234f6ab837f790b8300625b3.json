@@ -1,0 +1,37 @@
+{
+  "url": "https://www.jvt.me/kind/articles/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.jvt.me/posts/2026/12/17/sshd-host-keys/?utm_medium=rss&utm_source=rss",
+      "title": "Upgrading/regenerating your OpenSSH host keys",
+      "description": "If you're currently one of the folks who are currently working through the steps to find any P-256, ED25519 and Curve25519 GPG or SSH keys , you may be wanting to upgrade your OpenSSH servers' host keys, which may also be using older algorithms. What am I currently using? # List the keys available on the server: $ ls /etc/ssh/ssh_host_* -rw------- 1 root root 1381 Mar 11 2022 /etc/ssh/ssh_host_dsa_key -rw-r--r-- 1 root root 607 Mar 11 2022 /etc/ssh/ssh_host_dsa_key.pub -rw------- 1 root root 513",
+      "date": "2026-12-17",
+      "topics": [
+        "ssh"
+      ],
+      "description_html": " <p>If you're currently one of the folks who are currently working through the steps to <a href=\"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\">find any P-256, ED25519 and Curve25519 GPG or SSH keys</a>, you may be wanting to upgrade your OpenSSH servers' host keys, which may also be using older algorithms.</p> <h2>What am I currently using?<a href=\"https://www.jvt.me/posts/2026/12/17/sshd-host-keys/?utm_medium=rss&amp;utm_source=rss#what-am-i-currently-using\">#</a></h2> <p>List the keys available on the server:</p> <pre><code>$ ls /etc/ssh/ssh_host_*\n-rw------- 1 root root 1381 Mar 11 2022 /etc/ssh/ssh_host_dsa_key\n-rw-r--r-- 1 root root 607 Mar 11 2022 /etc/ssh/ssh_host_dsa_key.pub\n-rw------- 1 root root 513 M…</code></pre>"
+    },
+    {
+      "link": "https://www.jvt.me/posts/2026/12/15/json-string-ruby/?utm_medium=rss&utm_source=rss",
+      "title": "Encoding/decoding text for a JSON string on the command-line (with Ruby)",
+      "description": "Every so often, I need to take a string like the following: > [!NOTE] > This is a notice, about something we're doing here. > > \"This is something quoted, which shouldn't be broken. > > Oh, and this is an `inline code snippet` . and convert it to a format that can be represented in a JSON string. Today, this was prompted while trying to add an announcement to folks' Mend-hosted Renovate PRs by amending the prHeader configuration for our users. After trying to get an incantation of jq working, I",
+      "date": "2026-12-15",
+      "topics": [
+        "syntax",
+        "json",
+        "ruby"
+      ],
+      "description_html": " <p>Every so often, I need to take a string like the following:</p> <pre><code>&gt; [!NOTE]\n&gt; This is a notice, about something we're doing here.\n&gt;\n&gt; \"This is something quoted, which shouldn't be broken.\n&gt;\n&gt; Oh, and this is an `inline code snippet`.</code></pre><p>and convert it to a format that can be represented in a JSON string.</p> <p>Today, this was prompted while trying to <a href=\"https://github.com/renovatebot/renovate/discussions/48599\">add an announcement</a> to folks' Mend-hosted Renovate PRs by amending the <a href=\"https://docs.renovatebot.com/configuration-options/#prheader\"><code>prHeader</code> configuration</a> for our users.</p> <p>After trying to get an incantation of <code>jq</code> working, I fe…</p>"
+    },
+    {
+      "link": "https://www.jvt.me/posts/2026/12/15/renovate-linkedin-version/?utm_medium=rss&utm_source=rss",
+      "title": "Using Renovate to update `LinkedIn-Version` headers",
+      "description": "🤖 This post includes some LLM-derived content 🤖 If you're working on integrating with LinkedIn's Marketing APIs - as I you may be if you're cross-posting your content to LinkedIn - you may find that you want to keep on top of updating the LinkedIn-Version header . While the API versions are generally supported for a full 12 months, if you're working on an API that's a little more \"build it once and leave it running for a while\", it might end up biting you when that API version is sunset and you",
+      "date": "2026-12-15",
+      "topics": [
+        "linkedin"
+      ],
+      "description_html": " 🤖 This post includes <a href=\"https://www.jvt.me/posts/2026/12/15/renovate-linkedin-version/#content-ai-models\">some LLM-derived content</a> 🤖 <br> <p>If you're working on integrating with LinkedIn's Marketing APIs - as I <a href=\"https://www.jvt.me/posts/2026/12/14/linkedin-syndication/\">you may be if you're cross-posting your content to LinkedIn</a> - you may find that you want to keep on top of updating <a href=\"https://learn.microsoft.com/en-us/linkedin/marketing/versioning?view=li-lms-2026-11\">the <code>LinkedIn-Version</code> header</a>.</p> <p>While the API versions are generally supported for a full 12 months, if you're working on an API that's a little more \"build it once and leave it running for a while\", it might end up biting you when that API version is sunset and you <a href=\"https://learn.microsoft.com/en-us/linkedin/marketing/error-responses?view=li-lms-2026-11#example-5-version-header-is-deprecated\">h…</a></p>"
+    }
+  ]
+}

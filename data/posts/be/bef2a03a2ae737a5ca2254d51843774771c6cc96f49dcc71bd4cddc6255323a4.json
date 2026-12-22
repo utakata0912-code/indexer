@@ -1,0 +1,36 @@
+{
+  "url": "https://topaz.thecloudtheory.com/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://topaz.thecloudtheory.com/blog/finops-ace-cost-estimates/",
+      "title": "FinOps for local Azure: cost estimates before you deploy",
+      "description": "Where does the actual SKU decision happen for a typical Azure deployment? Not in the FinOps dashboard. It happens the moment someone writes Standard_LRS or Premium_LRS in a Bicep file, weeks before any dashboard has data to show. By the time a budget alert fires, the decision that caused it was already made, reviewed, and merged. If cost is one of the deciding factors when architecting a solution, it needs to be transparent and validated throughout the whole design and implementation phase, not",
+      "date": "2026-09-15",
+      "topics": [
+        "azure",
+        "costs"
+      ],
+      "description_html": "<p>Where does the actual SKU decision happen for a typical Azure deployment? Not in the FinOps dashboard. It happens the moment someone writes <code>Standard_LRS</code> or <code>Premium_LRS</code> in a Bicep file, weeks before any dashboard has data to show. By the time a budget alert fires, the decision that caused it was already made, reviewed, and merged. If cost is one of the deciding factors when architecting a solution, it needs to be transparent and validated throughout the whole design and implementation phase, not…</p>"
+    },
+    {
+      "link": "https://topaz.thecloudtheory.com/blog/terraform-tests-worth-it/",
+      "title": "Why I stopped thinking Infrastructure-as-Code tests were a waste of time",
+      "description": "I've worked with multiple Infrastructure-as-Code (IaC) tools a lot for the last couple of years and if I were to choose one thing to be considered lacking, it would be a valid, bulletproof and proven testing framework or testing pattern. Personally, I find it a serious drawback when it comes to productionizing automated infrastructure scripts - I can write them and run them with ease, but if they're supposed to be part of SDLC (which I believe they should), they need to be maintainable end-to-en",
+      "date": "2026-09-01",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>I've worked with multiple Infrastructure-as-Code (IaC) tools a lot for the last couple of years and if I were to choose one thing to be considered lacking, it would be a valid, bulletproof and proven testing framework or testing pattern. Personally, I find it a serious drawback when it comes to productionizing automated infrastructure scripts - I can write them and run them with ease, but if they're supposed to be part of SDLC (which I believe they should), they need to be maintainable end-to-en…</p>"
+    },
+    {
+      "link": "https://topaz.thecloudtheory.com/blog/debugging-application-insights-locally/",
+      "title": "Debugging Application Insights without a cloud subscription",
+      "description": "Application Insights bugs tend to fall into one of two categories. Either the SDK sends something and you never see it in the portal - wrong connection string, wrong environment variable, telemetry initializer stripping the data - or it sends something you did not intend, and you only find out a week later when billing shows an unexpected spike. Both categories share one root cause: there is no fast, local feedback loop. The standard debugging advice is to enable DiagnosticsTelemetryModule , or",
+      "date": "2026-07-27",
+      "topics": [
+        "debugging"
+      ],
+      "description_html": "<p>Application Insights bugs tend to fall into one of two categories. Either the SDK sends something and you never see it in the portal - wrong connection string, wrong environment variable, telemetry initializer stripping the data - or it sends something you did not intend, and you only find out a week later when billing shows an unexpected spike. Both categories share one root cause: there is no fast, local feedback loop.</p> <p>The standard debugging advice is to <a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/app/asp-net-troubleshoot-no-data#self-diagnostics\">enable <code>DiagnosticsTelemetryModule</code></a>, or t…</p>"
+    }
+  ]
+}

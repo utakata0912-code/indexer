@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.kleine-koenig.org/ukl/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.kleine-koenig.org/ukl/pgp-keysigning-on-fosdem27.html",
+      "title": "PGP Keysigning on FOSDEM'27",
+      "description": "I'm going to FOSDEM'27 🥳. Assuming to meet Debian and Kernel folks there, this should be a good opportunity to do PGP keysigning. Of course this is open for everyone! If you also go there and you're interested in keysigning: Send me your certificate via email to fosdem27-keysigning@kleine-koenig.org before 2027-01-20 23:59 UTC. I'll collect the certs, create a paper list for a keysigning party and send it back to you before FOSDEM. Note I'll create a coordination website publically in the net co",
+      "date": "2026-12-17",
+      "topics": [
+        "tls",
+        "pgp"
+      ],
+      "description_html": "<p>I'm going to <a href=\"https://fosdem.org/2027/\">FOSDEM'27</a> 🥳. Assuming to meet Debian and Kernel folks there, this should be a good opportunity to do PGP keysigning. Of course this is open for everyone!</p> <p>If you also go there and you're interested in keysigning: Send me your certificate via email to fosdem27-keysigning@kleine-koenig.org before 2027-01-20 23:59 UTC. I'll collect the certs, create a paper list for a keysigning party and send it back to you before FOSDEM. Note I'll create a <a href=\"https://www.kleine-koenig.org/fosdem27-keysigning\">coordination website</a> publically in the net co…</p>"
+    },
+    {
+      "link": "https://blog.kleine-koenig.org/ukl/pgp-keysigning-on-linux-plumbers-and-opensource-summit-europe-2026.html",
+      "title": "PGP Keysigning on Linux Plumbers and OpenSource Summit Europe 2026",
+      "description": "I'm going to this year's LPC and Open Source Summit Europe 🥳. I will organize sessions on two days after the conference program to exchange PGP fingerprints for keysigning to improve the kernel's web-of-trust (but of course everyone is welcome). For details see my announcement on LKML . Note the registration deadline at 2026-09-27 08:00 UTC.",
+      "date": "2026-08-10",
+      "topics": [
+        "pgp"
+      ],
+      "description_html": "<p>I'm going to this year's <a href=\"https://lpc.events/\">LPC</a> and <a href=\"https://sessionize.com/open-source-summit-europe26\">Open Source Summit Europe</a> 🥳.</p> <p>I will organize sessions on two days after the conference program to exchange PGP fingerprints for keysigning to improve the kernel's web-of-trust (but of course everyone is welcome).</p> <p>For details see my <a href=\"https://lore.kernel.org/lkml/lpcosse2026-keysigning@baylibre.com/\">announcement on LKML</a>. Note the registration deadline at 2026-09-27 08:00 UTC.</p>"
+    },
+    {
+      "link": "https://blog.kleine-koenig.org/ukl/temperature-and-humitidy-sensor-on-openwrt.html",
+      "title": "Temperature and humitidy sensor on OpenWrt",
+      "description": "I have a SHT3x humidity and temperature sensor connected to the i2c bus of my Turris Omnia that runs OpenWrt . To make it produce nice graphs shown in the webif I installed the packages collectd-mod-sensors , luci-app-statistics and kmod-hwmon-sht3x . To make the sht3x driver bind to the device I added echo 'sht3x 0x44' > /sys/bus/i2c/devices/0-0070/channel-6/new_device to /etc/rc.local . After that I only had to enable the Sensors plugin below Statistics -> Setup -> General plugins and check 'M",
+      "date": "2025-06-24",
+      "topics": [
+        "openwrt",
+        "sensors"
+      ],
+      "description_html": "<p>I have a <a href=\"https://sensirion.com/media/documents/213E6A3B/63A5A569/Datasheet_SHT3x_DIS.pdf\">SHT3x humidity and temperature sensor</a> connected to the i2c bus of my <a href=\"https://www.turris.com/en/products/omnia/\">Turris Omnia</a> that runs <a href=\"https://www.openwrt.org/\">OpenWrt</a>.</p> <p>To make it produce nice graphs shown in the webif I installed the packages <code>collectd-mod-sensors</code>, <code>luci-app-statistics</code> and <code>kmod-hwmon-sht3x</code>.</p> <p>To make the sht3x driver bind to the device I added</p> <pre><code>echo 'sht3x 0x44' &gt; /sys/bus/i2c/devices/0-0070/channel-6/new_device\n</code></pre> <p>to <code>/etc/rc.local</code>. After that I only had to enable the <code>Sensors</code> plugin below <code>Statistics -&gt; Setup -&gt; General plugins</code> and check 'Monit…</p>"
+    }
+  ]
+}

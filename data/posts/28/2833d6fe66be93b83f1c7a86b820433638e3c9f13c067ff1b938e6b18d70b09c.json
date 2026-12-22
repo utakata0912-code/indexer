@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.bdim.moe/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.bdim.moe/posts/upf-smc-dsp-exercise-notes-e6---harmonic-model/",
+      "title": "UPF SMC DSP Exercise Notes: E6 - Harmonic Model",
+      "description": "E5 wrote a sound as many sinusoidal tracks, each with its own frequency and no relation to the others. This exercise adds one constraint: the frequencies of all the tracks are integer multiples of one frequency. That frequency is called the fundamental frequency, f0, and the model with this constraint is called the harmonic model. The exercise has four parts: tracking only the melody’s f0 in a cello recording where two strings sound at the same time, cutting the f0 of a saxophone phrase into ind",
+      "date": "2026-11-11",
+      "topics": [
+        "frequency",
+        "audio"
+      ],
+      "description_html": "<p>E5 wrote a sound as many sinusoidal tracks, each with its own frequency and no relation to the others. This exercise adds one constraint: the frequencies of all the tracks are integer multiples of one frequency. That frequency is called the fundamental frequency, f0, and the model with this constraint is called the harmonic model.</p> <p>The exercise has four parts: tracking only the melody’s f0 in a cello recording where two strings sound at the same time, cutting the f0 of a saxophone phrase into ind…</p>"
+    },
+    {
+      "link": "https://blog.bdim.moe/posts/mimo-was-too-slow-so-i-rebuilt-its-hdr-and-beauty-on-my-mac/",
+      "title": "Mimo Was Too Slow, So I Rebuilt Its HDR and Beauty on My Mac",
+      "description": "What happened? I always shoot my Osmo Action 6 in D-Log M. After a shoot, the routine goes like this: import the clips into DJI Mimo on my phone, apply “color restore”, turn on HDR (the export is HLG with Dolby Vision), add an official filter, and finally switch on the beauty filter. It looks great, but there’s one problem: exporting on the phone is painfully slow! Mimo has a Mac version too, but after poking around, it doesn’t seem to have the beauty filter. So I thought: isn’t this exactly wha",
+      "date": "2026-10-30",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<h2>What happened?</h2> <p>I always shoot my Osmo Action 6 in D-Log M. After a shoot, the routine goes like this: import the clips into DJI Mimo on my phone, apply “color restore”, turn on HDR (the export is HLG with Dolby Vision), add an official filter, and finally switch on the beauty filter.</p> <p>It looks great, but there’s one problem: <strong>exporting on the phone is painfully slow!</strong></p> <p>Mimo has a Mac version too, but after poking around, it doesn’t seem to have the beauty filter. So I thought: isn’t this exactly wha…</p>"
+    },
+    {
+      "link": "https://blog.bdim.moe/posts/upf-smc-dsp-exercise-notes-e5---sinusoidal-model/",
+      "title": "UPF SMC DSP Exercise Notes: E5 - Sinusoidal Model",
+      "description": "E4 cut a sound into frames, windowed each frame, took its DFT and lined the results up into a spectrogram. This exercise finds the peaks in the spectrum of each frame and connects the peaks of neighbouring frames into lines. Each line is a sinusoid whose frequency and amplitude change over time, and this representation is called the sinusoidal model. The exercise has four parts: getting the frequency estimate of a sinusoid to within 0.05 Hz, tracking two chirps 40 Hz apart, tracking a sinusoid 5",
+      "date": "2026-10-27",
+      "topics": [
+        "signal-processing",
+        "audio",
+        "frequency"
+      ],
+      "description_html": "<p>E4 cut a sound into frames, windowed each frame, took its DFT and lined the results up into a spectrogram. This exercise finds the peaks in the spectrum of each frame and connects the peaks of neighbouring frames into lines. Each line is a sinusoid whose frequency and amplitude change over time, and this representation is called the sinusoidal model.</p> <p>The exercise has four parts: getting the frequency estimate of a sinusoid to within 0.05 Hz, tracking two chirps 40 Hz apart, tracking a sinusoid 5…</p>"
+    }
+  ]
+}

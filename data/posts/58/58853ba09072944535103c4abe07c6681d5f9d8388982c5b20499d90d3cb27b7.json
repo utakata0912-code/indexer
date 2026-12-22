@@ -1,0 +1,38 @@
+{
+  "url": "https://agostbiro.net/index.xml",
+  "posts": [
+    {
+      "link": "https://agostbiro.net/posts/2026-10-anatomy-of-a-lean-proof/",
+      "title": "Anatomy of a Lean Proof for Software Engineers",
+      "description": "Intro I recently worked through a problem from a theory of computation textbook that asked me to prove a property of a language using finite automata. The informal proof is a simple constructive proof where you build an automaton and show that it recognizes the language. This is kind of similar to program verification, so I thought it’d be interesting to see what it takes to formalize the proof. Lean is a good choice for this, because its Mathlib has all the theorems for the problem.",
+      "date": "2026-10-01",
+      "topics": [
+        "automata",
+        "lean-prover",
+        "formal-verification"
+      ],
+      "description_html": "<h2>Intro</h2> <p>I recently worked through a problem from a theory of computation textbook that asked me to prove a property of a language using finite automata. The informal proof is a simple constructive proof where you build an automaton and show that it recognizes the language. This is kind of similar to program verification, so I thought it’d be interesting to see what it takes to formalize the proof. Lean is a good choice for this, because its <a href=\"https://lean-lang.org/use-cases/mathlib/\">Mathlib</a> has all the theorems for the problem.</p>"
+    },
+    {
+      "link": "https://agostbiro.net/posts/2023-06-paxos-from-first-principles/",
+      "title": "Paxos From First Principles",
+      "description": "Paxos is a fault-tolerant distributed consensus algorithm invented by Leslie Lamport. A fault-tolerant distributed consensus algorithms lets us for example run a database on multiple servers simultaneously to make the database resilient to hardware failures. Dr. Lamport initially tried to prove that a fault-tolerant distributed consensus algorithm cannot exist and in the process discovered a very elegant solution the problem. Such solutions can be difficult to understand if the reader is not wel",
+      "date": "2023-06-08",
+      "topics": [
+        "distributed-systems"
+      ],
+      "description_html": "<p>Paxos is a fault-tolerant distributed consensus algorithm invented by Leslie Lamport. A fault-tolerant distributed consensus algorithms lets us for example run a database on multiple servers simultaneously to make the database resilient to hardware failures.</p> <p><img src=\"https://agostbiro.net/posts/2023-06-paxos-from-first-principles/images/servers.png\" alt=\"5 servers with two arrows drawn between each pair of servers\"></p><p>Dr. Lamport <a href=\"https://youtu.be/RFkzp7WXAT4?t=109\">initially tried to prove</a> that a fault-tolerant distributed consensus algorithm cannot exist and in the process discovered a very elegant solution the problem. Such solutions can be difficult to understand if the reader is not wel…</p>"
+    },
+    {
+      "link": "https://agostbiro.net/posts/2022-04-icloud-keychain-security/",
+      "title": "iCloud Keychain Security",
+      "description": "Apple claims that iCloud Keychain items are end-to-end encrypted, but recoverable with an Apple ID and device passcode even if all devices are lost. The official Apple support documents don’t explain well how this is possible, so I’ve dug in to resolve this seeming contradiction. The short answer is that secrets stored in iCloud Keychain are end-to-end encrypted, albeit with a low entropy key derived from the user’s device passcode. Apple strengthens the device passcode by limiting the number of",
+      "date": "2022-04-24",
+      "topics": [
+        "icloud",
+        "secrets-management"
+      ],
+      "description_html": "<p>Apple <a href=\"https://support.apple.com/en-us/HT202303\">claims</a> that iCloud Keychain items are end-to-end encrypted, but recoverable with an Apple ID and device passcode even if all devices are lost. The official Apple support documents don’t explain well how this is possible, so I’ve dug in to resolve this seeming contradiction.</p> <p>The short answer is that secrets stored in iCloud Keychain are end-to-end encrypted, albeit with a low entropy key derived from the user’s device passcode. Apple strengthens the device passcode by limiting the number of…</p>"
+    }
+  ]
+}

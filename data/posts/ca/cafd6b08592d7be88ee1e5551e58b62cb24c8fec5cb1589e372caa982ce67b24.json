@@ -1,0 +1,37 @@
+{
+  "url": "https://www.yellowduck.be/posts/feed",
+  "posts": [
+    {
+      "link": "https://www.yellowduck.be/posts/the-genserver-is-a-cache-postgres-is-the-queue",
+      "title": "🔗 The GenServer is a cache, Postgres is the queue",
+      "description": "What should happen to work that is still waiting when an application deploys? Anton Shvein’s Camelot queue keeps the authoritative list of pending sessions in Postgres, while a GenServer holds a disposable in-memory index for fast dispatch. On boot, a reconciler rebuilds that index from durable session rows, so a restart does not erase queued work. The design accepts tasks instead of rejecting them at capacity, applying global and per-user limits to control when they run. That makes queue positi",
+      "date": "2026-12-19",
+      "topics": [
+        "queues",
+        "postgresql"
+      ],
+      "description_html": "<blockquote> <p>What should happen to work that is still waiting when an application deploys? Anton Shvein’s Camelot queue keeps the authoritative list of pending sessions in Postgres, while a GenServer holds a disposable in-memory index for fast dispatch. On boot, a reconciler rebuilds that index from durable session rows, so a restart does not erase queued work.</p> <p>The design accepts tasks instead of rejecting them at capacity, applying global and per-user limits to control when they run. That makes queue positi…</p></blockquote>"
+    },
+    {
+      "link": "https://www.yellowduck.be/posts/the-plugin-that-turns-your-claude-code-into-a-continuously-self-improving-monster",
+      "title": "🔗 The Plugin That Turns Your Claude Code into a Continuously Self-Improving Monster",
+      "description": "What if your Claude Code setup could learn from its own results instead of accumulating rules forever? Quartermaster first configures a project, proposing plugins, permissions, and rules based on the codebase and patterns from the developer’s other work. Every change requires approval. After setup, it tracks six session metrics locally and periodically analyzes a bounded summary—not raw transcripts—to suggest improvements. It can identify missing capabilities as well as recurring friction, then",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-coding",
+        "claude-code"
+      ],
+      "description_html": "<blockquote> <p>What if your Claude Code setup could learn from its own results instead of accumulating rules forever? Quartermaster first configures a project, proposing plugins, permissions, and rules based on the codebase and patterns from the developer’s other work. Every change requires approval.</p> <p>After setup, it tracks six session metrics locally and periodically analyzes a bounded summary—not raw transcripts—to suggest improvements. It can identify missing capabilities as well as recurring friction, then…</p></blockquote>"
+    },
+    {
+      "link": "https://www.yellowduck.be/posts/simple-feature-flags-in-elixir",
+      "title": "🔗 Simple feature flags in Elixir",
+      "description": "What if feature flags could be stable, predictable, and require no third-party service? Dan Schultzer shows how to build a lightweight flag system in Elixir using a user’s UUID and an MD5 hash to assign users deterministically to rollout cohorts. A ratio such as 0.25 puts roughly a quarter of users in the enabled group, while Ecto queries apply the same calculation in PostgreSQL so the database can filter users by flag. The article also covers gating application behavior, returning flags from an",
+      "date": "2026-12-19",
+      "topics": [
+        "feature-flags"
+      ],
+      "description_html": "<blockquote> <p>What if feature flags could be stable, predictable, and require no third-party service? Dan Schultzer shows how to build a lightweight flag system in Elixir using a user’s UUID and an MD5 hash to assign users deterministically to rollout cohorts. A ratio such as 0.25 puts roughly a quarter of users in the enabled group, while Ecto queries apply the same calculation in PostgreSQL so the database can filter users by flag.</p> <p>The article also covers gating application behavior, returning flags from an…</p></blockquote>"
+    }
+  ]
+}

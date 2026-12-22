@@ -1,0 +1,37 @@
+{
+  "url": "https://karla.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://karla.io/2026/09/23/inference-provider-fallbacks.html",
+      "title": "Staying up when inference providers go down",
+      "description": "At Lorikeet , we rely heavily on inference providers – OpenAI, Anthropic and open-weight model providers. They often offer lower reliability guarantees than we want, so our product needs to stay up when one goes down. For each prompt, we choose fallback providers based on intelligence, speed, region and cost. We might try OpenAI’s Sol 5.6, then Anthropic’s Opus 4.8, then Google’s Gemini 3.1, creating a fallback “ladder”. Initially, we used manual feature flags to fail away from a provider experi",
+      "date": "2026-09-23",
+      "topics": [
+        "reliability",
+        "gemini"
+      ],
+      "description_html": "<p>At <a href=\"https://www.linkedin.com/company/lorikeetcx\">Lorikeet</a>, we rely heavily on inference providers – OpenAI, Anthropic and open-weight model providers. They often offer lower reliability guarantees than we want, so our product needs to stay up when one goes down.</p> <p>For each prompt, we choose fallback providers based on intelligence, speed, region and cost. We might try OpenAI’s Sol 5.6, then Anthropic’s Opus 4.8, then Google’s Gemini 3.1, creating a fallback “ladder”.</p> <p>Initially, we used manual feature flags to fail away from a provider experie…</p>"
+    },
+    {
+      "link": "https://karla.io/2026/08/28/postgres-timestamp-typecast.html",
+      "title": "Speeding up Postgres queries 1000x with a single typecast",
+      "description": "People like to talk about how AI is making software engineers think less, but I’ve been finding exactly the opposite at Lorikeet . When I find an unusual problem, AI often teaches me something I would never have had time to learn otherwise. This week’s example: speeding up some Postgres queries by up to 1000x with a single typecast. We use Prisma, which by default turns JS DateTimes into Postgres timestamp fields, though they can be annotated to timestamptz instead. Despite the name, timestamptz",
+      "date": "2026-08-28",
+      "topics": [
+        "postgresql",
+        "database-performance"
+      ],
+      "description_html": "<p>People like to talk about how AI is making software engineers think less, but I’ve been finding exactly the opposite at <a href=\"https://www.linkedin.com/company/lorikeetcx\">Lorikeet</a>. When I find an unusual problem, AI often teaches me something I would never have had time to learn otherwise.</p> <p>This week’s example: speeding up some Postgres queries by up to 1000x with a single typecast.</p> <p>We use Prisma, which by default turns JS DateTimes into Postgres <code>timestamp</code> fields, though they can be annotated to <code>timestamptz</code> instead. Despite the name, <code>timestamptz</code>…</p>"
+    },
+    {
+      "link": "https://karla.io/2021/04/26/putting-it-all-together.html",
+      "title": "Equity taxes: Putting it all together",
+      "description": "Now that we’ve covered source taxation , US taxation , and Australian taxation , we can finally talk about all the exciting edge cases you hit when trying to file equity-related taxes after moving internationally. Some of these problems are from lack of clarity in one or the other of the domestic tax systems, but most come about from the quirks of how domestic tax systems interact with international tax law. These edge cases are necessarily quite tied to the countries in question – the US and Au",
+      "date": "2021-04-26",
+      "topics": [
+        "taxes"
+      ],
+      "description_html": "<p>Now that we’ve covered <a href=\"https://karla.io/2020/07/16/source-taxation.html\">source taxation</a>, <a href=\"https://karla.io/2020/08/31/us-taxes.html\">US taxation</a>, and <a href=\"https://karla.io/2020/12/12/au-taxes.html\">Australian taxation</a>, we can finally talk about all the exciting edge cases you hit when trying to file equity-related taxes after moving internationally. Some of these problems are from lack of clarity in one or the other of the domestic tax systems, but most come about from the quirks of how domestic tax systems interact with international tax law.</p> <p>These edge cases are necessarily quite tied to the countries in question – the US and Austr…</p>"
+    }
+  ]
+}

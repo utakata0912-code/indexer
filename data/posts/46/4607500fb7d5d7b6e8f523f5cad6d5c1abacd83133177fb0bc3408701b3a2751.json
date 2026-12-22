@@ -1,0 +1,37 @@
+{
+  "url": "https://backend.cafe/rss.xml",
+  "posts": [
+    {
+      "link": "https://backend.cafe/how-to-build-an-authenticated-session-with-fastify",
+      "title": "How to build an authenticated session with Fastify",
+      "description": "A login form looks like the simplest feature of a web application: two inputs, one button, done. Then you start asking questions. Where do I store the fact that the user is logged in? How does the server recognize them at the next request? What happens if someone steals the cookie? HTTP is stateless, so the server forgets you after every response. A session is the trick that makes it remember: the server keeps the user data, and the browser keeps a small cookie that points to it. Writing a sessi",
+      "date": "2026-12-13",
+      "topics": [
+        "authentication",
+        "cookies"
+      ],
+      "description_html": "<p>A login form looks like the simplest feature of a web application: two inputs, one button, done. Then you start asking questions. Where do I store the fact that the user is logged in? How does the server recognize them at the next request? What happens if someone steals the cookie?</p> <p>HTTP is stateless, so the server forgets you after every response. A <strong>session</strong> is the trick that makes it remember: the server keeps the user data, and the browser keeps a small cookie that points to it.</p> <p>Writing a sessi…</p>"
+    },
+    {
+      "link": "https://backend.cafe/how-to-use-winston-as-the-fastify-logger",
+      "title": "How to use winston as the Fastify logger",
+      "description": "Fastify ships with pino as its logger, and most of the time you never think about it: set logger: true and you get JSON lines with a request id, the URL, the status code and the response time. But what if your company already standardized on winston ? Maybe you have custom transports, a shared logging library, or a dashboard that expects winston's output shape. Throwing all of that away just to adopt a new framework is a hard sell. The good news is that Fastify accepts any logger you give it. Th",
+      "date": "2026-11-21",
+      "topics": [
+        "logging"
+      ],
+      "description_html": "<p>Fastify ships with <a href=\"https://github.com/pinojs/pino\"><code>pino</code></a> as its logger, and most of the time you never think about it: set <code>logger: true</code> and you get JSON lines with a request id, the URL, the status code and the response time.</p> <p>But what if your company already standardized on <a href=\"https://github.com/winstonjs/winston\"><code>winston</code></a>? Maybe you have custom transports, a shared logging library, or a dashboard that expects winston's output shape. Throwing all of that away just to adopt a new framework is a hard sell.</p> <p>The good news is that Fastify accepts any logger you give it. The…</p>"
+    },
+    {
+      "link": "https://backend.cafe/how-we-release-fastify-packages-without-npm-tokens",
+      "title": "How we release Fastify packages without npm tokens",
+      "description": "Automated releases from GitHub Actions have been around for years. You merge, a bot bumps the version, a token stored in the repository secrets publishes to npm, and you go grab a coffee. So when I tell you that the Fastify organization has just started releasing its packages from GitHub Actions, you may think we are a bit late to the party 😄 We are, and it was on purpose. In the previous article I explained why Fastify has always released its packages by hand, from a maintainer's laptop, with n",
+      "date": "2026-10-04",
+      "topics": [
+        "npm",
+        "github-actions"
+      ],
+      "description_html": "<p>Automated releases from GitHub Actions have been around for years. You merge, a bot bumps the version, a token stored in the repository secrets publishes to npm, and you go grab a coffee. So when I tell you that the Fastify organization has just started releasing its packages from GitHub Actions, you may think we are a bit late to the party 😄</p> <p>We are, and it was on purpose.</p> <p>In the <a href=\"https://backend.cafe/bonus-fastify-org-security.md\">previous article</a> I explained why Fastify has always released its packages by hand, from a maintainer's laptop, with n…</p>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://ray-on-emacs.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://ray-on-emacs.blogspot.com/2026/12/what-was-i-working-on.html",
+      "title": "What Was I Working On?",
+      "description": "In Org when you clock into a task, you can press C-c C-x C-j ( org-clock-goto ) to jump to that task. 0 But did you know that if you've clocked out, it will jump to the most recently clocked item? Furthemore, when used with a prefix argument ( C-u C-c C-x C-j ) it will display the tasks that you clocked into in a buffer called *Clock Task Select* , and it will prompt you to select one to jump to. This prompt is synchronous -- you must make a selection or cancel it. All of this presupposes that y",
+      "date": "2026-12-20",
+      "topics": [
+        "clocks",
+        "task-management"
+      ],
+      "description_html": " <p> In Org when you clock into a task, you can press <code>C-c C-x C-j</code> (<code>org-clock-goto</code>) to jump to that task.0 But did you know that if you've clocked out, it will jump to the most recently clocked item? </p> <p> Furthemore, when used with a prefix argument (<code>C-u C-c C-x C-j</code>) it will display the tasks that you clocked into in a buffer called <b>*Clock Task Select*</b>, and it will prompt you to select one to jump to. This prompt is synchronous -- you must make a selection or cancel it. </p> <p> All of this presupposes that you've…</p>"
+    },
+    {
+      "link": "https://ray-on-emacs.blogspot.com/2026/12/trying-org-social-again.html",
+      "title": "Trying org-social, Again",
+      "description": "I was looking at Pablo Murad's post about Org Social and was encouraged to try it again. This time I've installed package version 20261206.1643. Yesterday I used org-social-new-post to post instead of creating a post entry from scratch. It uploaded okay when I saved the file. According to the Quick Start Guide, I'm supposed to run M-x org-social-timeline , which \"... will open the Org Social interface without much content, since you're not following anyone yet.\" However, I encounter an error whi",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": " <h1></h1> <p> I was looking at <a href=\"https://pablomurad.com/org-social-a-social-network-in-one-text-file/\">Pablo Murad's post about Org Social</a> and was encouraged to try it again. This time I've installed package version 20261206.1643. </p> <p> Yesterday I used <code>org-social-new-post</code> to post instead of creating a post entry from scratch. It uploaded okay when I saved the file. </p> <p> According to the Quick Start Guide, I'm supposed to run <code>M-x</code> <code>org-social-timeline</code>, which \"... will open the Org Social interface without much content, since you're not following anyone yet.\" However, I encounter an error whil…</p>"
+    },
+    {
+      "link": "https://ray-on-emacs.blogspot.com/2026/12/use-append-next-kill-with-bbdb-snarf.html",
+      "title": "Use append-next-kill With bbdb-snarf-yank",
+      "description": "I can use bbdb-snarf to create a contact record from a region. I can also copy an address from another application and use bbdb-snarf-yank to create a record from the clipboard contents. But what if the address details are not contiguous? At first I would copy individual parts of the contact card, paste them (in the correct order) into a blank part of an Emacs buffer. Then I would select that content and run bbdb-snarf . I thought to myself, \"There's got to be an easier way!\" Within Emacs, anoth",
+      "date": "2026-12-06",
+      "topics": [
+        "copy-paste"
+      ],
+      "description_html": " <p> I can use <code>bbdb-snarf</code> to create a contact record from a region. I can also copy an address from another application and use <code>bbdb-snarf-yank</code> to create a record from the clipboard contents. </p> <p> But what if the address details are not contiguous? At first I would copy individual parts of the contact card, paste them (in the correct order) into a blank part of an Emacs buffer. Then I would select that content and run <code>bbdb-snarf</code>. </p> <p> I thought to myself, \"There's got to be an easier way!\" </p> <p> Within Emacs, anothe…</p>"
+    }
+  ]
+}

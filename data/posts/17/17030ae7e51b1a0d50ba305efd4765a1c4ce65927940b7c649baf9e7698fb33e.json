@@ -1,0 +1,36 @@
+{
+  "url": "https://grimridge.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://grimridge.net/blog/solving-compaction-with-lobotomy/",
+      "title": "Solving Compaction with Lobotomy",
+      "description": "are you lobotomymaxxing, anon? Download: Pi extension Last year, I was experimenting with letting a model lobotomize itself - a tool that let it delete whatever it wanted from its own output. The models I had access to then weren't good at tool calling. I couldn't get it to work consistently and reliably, so I gave up. Today, I work on a sizeable codebase, so the model has to read a bunch of huge files just to get a few lines of info. Sometimes, it runs commands that blow up with 1000s of lines",
+      "date": "2026-03-08",
+      "topics": [
+        "llms",
+        "deletion",
+        "file-sizes"
+      ]
+    },
+    {
+      "link": "https://grimridge.net/blog/llm-linux-kernel/",
+      "title": "Fixing Linux Kernel Bugs with LLMs",
+      "description": "My Kaby Lake-R laptop had an annoying problem. On Linux, in performance mode, the audio crackled. A lot. Here's the story of how I debugged the problem, and vibe coded a kernel patch to fix it. I had recently switched to Fedora from Arch, so it wasn't a distro misconfiguration. I tried changing PipeWire's (and pipewire-pulse's) sample rate and quantum values according to the Arch Wiki , that didn't work. Nothing out of the ordinary in pw-top or PipeWire logs. Tried intel_pstate=disable too, and",
+      "date": "2025-12-12",
+      "topics": [
+        "hardware-troubleshooting",
+        "audio-problems",
+        "llms"
+      ]
+    },
+    {
+      "link": "https://grimridge.net/blog/qaac-linux/",
+      "title": "qaac x64 in Linux",
+      "description": "Apple's AAC implementation is my most favourite codec. The official encoder is available only on macOS, but there's a Windows port, qaac (more of a wrapper, really). Andrew has a fantastic guide on how to set up qaac in Linux using Wine. However, it's the 32-bit version, and the iTunes version he uses is over 8 years old. The process is also not as straightforward as it could be. I've (almost) automated the process with a bash script. This guide assumes you're using Arch Linux. If you're on anot",
+      "date": "2025-09-04",
+      "topics": [
+        "cpu-architectures"
+      ]
+    }
+  ]
+}

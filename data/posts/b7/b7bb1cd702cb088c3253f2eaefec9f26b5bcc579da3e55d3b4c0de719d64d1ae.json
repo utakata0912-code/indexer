@@ -1,0 +1,37 @@
+{
+  "url": "https://fp32.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://fp32.org/register_renaming.html",
+      "title": "Your CPU Has More Registers Than You'd Think",
+      "description": "Let’s start with a question: How many registers does your CPU have? If you’re on a typical AArch64 machine, you’d start by listing the general purpose registers (x0-x31), the SIMD registers (Q0-Q31), zero register (xzr), the stack pointer (SP), program counter (PC) just to name a few. That adds to a total of 66 registers. However, if we were to zoom-in on a die shot for a CPU, we won’t be finding x0, x1 or any of the other registers. Instead, we’ll discover a large register file with hundreds of",
+      "date": "2026-04-23",
+      "topics": [
+        "cpus"
+      ],
+      "description_html": "<p>Let’s start with a question: How many registers does your CPU have?</p> <p>If you’re on a typical AArch64 machine, you’d start by listing the general purpose registers (x0-x31), the SIMD registers (Q0-Q31), zero register (xzr), the stack pointer (SP), program counter (PC) just to name a few. That adds to a total of 66 registers. However, if we were to zoom-in on a die shot for a CPU, we won’t be finding x0, x1 or any of the other registers. Instead, we’ll discover a large register file with hundreds of…</p>"
+    },
+    {
+      "link": "https://fp32.org/lockdown_was_the_best.html",
+      "title": "Lockdown Was the Best Thing to Happen to Me",
+      "description": "I joined university for an engineering degree in the August of 2019. Few months down when the first semester ended and preparation for second began, the news about Coronavirus breakout came out (precisely on 31st of December, 2019). I remember reading about it but not paying much attention initially. Fast-forward three months and it’s March. The virus is real and it’s spreading fast. My university announced an indefinite vacation. I was watching Linux content here and there (primarily the youtub",
+      "date": "2026-01-29",
+      "topics": [
+        "pandemics"
+      ],
+      "description_html": "<p>I joined university for an engineering degree in the August of 2019. Few months down when the first semester ended and preparation for second began, the news about Coronavirus breakout came out (precisely on 31st of December, 2019). I remember reading about it but not paying much attention initially.</p> <p>Fast-forward three months and it’s March. The virus is real and it’s spreading fast. My university announced an indefinite vacation. I was watching Linux content here and there (primarily the youtub…</p>"
+    },
+    {
+      "link": "https://fp32.org/newton_raphson_division.html",
+      "title": "Faster Division With Newton-Raphson Approximation",
+      "description": "Many devices, especially embedded (micro-controllers and the like) do not come with an FPU and the circuitry required for carrying out integer division. In such a case, one looks towards methods of approximating the results of division and storing them in Fixed Point format. C has standardized support for such an instance via its stdfix library. The ISO Document describes the data types and functions available in stdfix.h . This post describes the theory, provides a dependency-free C++ implement",
+      "date": "2025-10-12",
+      "topics": [
+        "numerical-methods",
+        "floating-point",
+        "algorithms"
+      ],
+      "description_html": "<p>Many devices, especially embedded (micro-controllers and the like) do not come with an <a href=\"https://en.wikipedia.org/wiki/Floating-point_unit\">FPU</a> and the circuitry required for carrying out integer division. In such a case, one looks towards methods of approximating the results of division and storing them in <a href=\"https://en.wikipedia.org/wiki/Fixed-point_arithmetic\">Fixed Point</a> format.</p> <p>C has standardized support for such an instance via its stdfix library. The <a href=\"https://standards.iso.org/ittf/PubliclyAvailableStandards/c051126_ISO_IEC_TR_18037_2008.zip\">ISO Document</a> describes the data types and functions available in <code>stdfix.h</code>.</p> <p>This post describes the theory, provides a dependency-free C++ implementa…</p>"
+    }
+  ]
+}

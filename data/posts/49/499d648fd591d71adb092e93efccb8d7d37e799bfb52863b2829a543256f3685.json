@@ -1,0 +1,38 @@
+{
+  "url": "https://slingingbits.com/rss/",
+  "posts": [
+    {
+      "link": "https://slingingbits.com/when-normal-becomes-the-extreme/",
+      "title": "When Normal Becomes the Extreme",
+      "description": "And now for something completely different. This is not my typical post. It has nothing to do with technology. It is something I have been thinking about for a while, and the more I think about it, the more I believe there is something here worth exploring. For most of human history, people have tried to make sense of suffering. Why does it happen? What are we supposed to do with it? Can it be avoided, endured, or somehow transcended? What feels different now is that we have become very good at",
+      "date": "2026-09-15",
+      "topics": [
+        "suffering"
+      ],
+      "description_html": "<img src=\"https://images.unsplash.com/photo-1620662831351-9f68f76d0b9a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fHRoaW5rfGVufDB8fHx8MTc4OTQ3OTcwOXww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=2000\" alt=\"When Normal Becomes the Extreme\"><p>And now for something completely different.</p><p>This is not my typical post. It has nothing to do with technology. It is something I have been thinking about for a while, and the more I think about it, the more I believe there is something here worth exploring.</p><p>For most of human history, people have tried to make sense of suffering. Why does it happen? What are we supposed to do with it? Can it be avoided, endured, or somehow transcended?</p><p>What feels different now is that we have become very good at pro…</p>"
+    },
+    {
+      "link": "https://slingingbits.com/incremental-context-testing-for-llms-a-simple-script-for-stress-testing-limits/",
+      "title": "Incremental Context Testing for LLMs: A Simple Script for Stress Testing Limits",
+      "description": "After benchmarking the R1 1776 model and seeing how post training influenced its performance (full post here ), I realized another gap. Models that can technically handle a huge context window often degrade long before you hit their max token limit. Plenty of benchmarks test for raw throughput or model quality at a static context size. But what about the slow, creeping degradation as you gradually increase context? Models rarely fall off a cliff. They fade. I wanted a lightweight way to test tha",
+      "date": "2025-04-08",
+      "topics": [
+        "testing",
+        "context-windows",
+        "llms"
+      ],
+      "description_html": "<img src=\"https://images.unsplash.com/photo-1600132806370-bf17e65e942f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTc3M3wwfDF8c2VhcmNofDZ8fHRlc3Rpbmd8ZW58MHx8fHwxNzYwMDE0OTQxfDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=2000\" alt=\"Incremental Context Testing for LLMs: A Simple Script for Stress Testing Limits\"><p>After benchmarking the <strong>R1 1776</strong> model and seeing how post training influenced its performance (full post <a href=\"https://web.archive.org/web/20250426181000/https://slingingbits.com/benchmarking-r1-1776-a-post-trained-deepseek-r1-671b-model/\">here</a>), I realized another gap.</p><p><strong>Models that can <em>technically</em> handle a huge context window often degrade long before you hit their max token limit.</strong></p><p>Plenty of benchmarks test for raw throughput or model quality at a static context size. But what about the slow, creeping degradation as you gradually increase context? Models rarely fall off a cliff. They fade.</p><p>I wanted a lightweight way to test that in…</p>"
+    },
+    {
+      "link": "https://slingingbits.com/benchmarking-r1-1776-a-post-trained-deepseek-r1-671b-model/",
+      "title": "Benchmarking R1 1776: A Post-Trained DeepSeek R1 671B Model",
+      "description": "Purpose This benchmark measures the real-world inference performance of Perplexity AI’s R1 1776 model , a post-trained version of DeepSeek R1 671B, designed to eliminate censorship and enhance unbiased information delivery under controlled conversational growth conditions. The focus is on gradual context expansion, realistic outputs, and streaming performance at different context sizes. The test was designed to simulate natural conversational use cases rather than synthetic token stuffing or art",
+      "date": "2025-04-04",
+      "topics": [
+        "open-source-ai",
+        "llms"
+      ],
+      "description_html": "<h3><strong>Purpose</strong></h3><img src=\"https://images.unsplash.com/photo-1445937888010-cc262f556033?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGJlbmNofGVufDB8fHx8MTc2MDAxNTI0NXww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=2000\" alt=\"Benchmarking R1 1776: A Post-Trained DeepSeek R1 671B Model\"><p>This benchmark measures the real-world inference performance of <strong>Perplexity AI’s R1 1776 model</strong>, a post-trained version of DeepSeek R1 671B, designed to eliminate censorship and enhance unbiased information delivery under controlled conversational growth conditions.</p><p><em>The focus is on gradual context expansion, realistic outputs, and streaming performance at different context sizes.</em></p><p>The test was designed to simulate natural conversational use cases rather than synthetic token stuffing or artific…</p>"
+    }
+  ]
+}

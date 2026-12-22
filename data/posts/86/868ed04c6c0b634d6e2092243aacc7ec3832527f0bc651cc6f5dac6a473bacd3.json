@@ -1,0 +1,32 @@
+{
+  "url": "https://blog.woojiahao.com/rss",
+  "posts": [
+    {
+      "link": "https://blog.woojiahao.com/post/burn-rate-detectors-math",
+      "title": "The Math Behind Burn Rate Detectors",
+      "description": "This article is my understanding of the Google SRE Workbook chapter on “Alerting on SLOs” . I highly recommend reading it to get more examples! SLOs and error budgets An SLO , or Service Level Objective, is an internal target for a service to meet over a period of time. Common SLOs are used for service availability and latency SLOs, such as having a 5 nines uptime (99.999% availability). When defining an SLO, you also (inherently) define an error budget : the number of errors that can occur with",
+      "date": "2026-09-04",
+      "topics": [
+        "error-handling",
+        "alerting"
+      ]
+    },
+    {
+      "link": "https://blog.woojiahao.com/post/unified-data-modelling-with-elixir",
+      "title": "Unified Data Modelling with Elixir",
+      "description": "The LTA public bus schedule API is an amazing public resource for anyone looking to integrate Singapore’s public transport data into their applications. However, a core limitation with the API is its relatively aggressive pagination (500 rows per response). It is understandable why it has to exist given that the API is free to use and has virtually no rate limits, but it was not feasible for the project I am working on (I’ll publish a short about it soon!) as I wanted to fetch all of the data at",
+      "date": "2026-06-12",
+      "topics": []
+    },
+    {
+      "link": "https://blog.woojiahao.com/post/docker-in-github-action-step",
+      "title": "Running Docker in GitHub Action steps",
+      "description": "Working on the packaging and publishing pipeline for the Git-Mastery app revealed many interesting problems in software packaging, particularly for Linux distributions like Debian and Arch Linux. In my last post , I shared about the packaging and publishing process for Debian, and how it is pretty non-trivial to get going, especially if you want to support multiple architectures and automate the pipeline using GitHub Actions . A silver lining? One benefit of packaging and publishing for Debian t",
+      "date": "2026-02-10",
+      "topics": [
+        "docker",
+        "github-actions"
+      ]
+    }
+  ]
+}

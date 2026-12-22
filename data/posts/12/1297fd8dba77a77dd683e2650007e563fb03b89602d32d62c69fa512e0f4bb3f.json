@@ -1,0 +1,30 @@
+{
+  "url": "https://xmpp-interop-testing.github.io/feed",
+  "posts": [
+    {
+      "link": "https://xmpp-interop-testing.github.io/2026/09/15/next-gen-connectivity.html",
+      "title": "Next-Gen Connectivity",
+      "description": "Earlier today, version 1.8.0 has been released. This release adds tests for exciting new XMPP functionality! Classic XMPP connection setup takes a lot of round-trips: authenticate, bind a resource, enable carbons, kick off stream management, sync the archive. Each one is its own request. Fine on wifi, annoying on a shaky mobile connection. XMPP offers various XEPs to fix that. SASL2 (XEP-0388) turns authentication into a single extensible envelope instead of a fixed sequence of steps, and everyt",
+      "date": "2026-09-15",
+      "topics": []
+    },
+    {
+      "link": "https://xmpp-interop-testing.github.io/2025/10/28/putting-nta7532-to-the-test.html",
+      "title": "Putting NTA 7532 to the Test (Literally)",
+      "description": "You might have seen the XMPP Standards Foundation’s open letter to NEN about NTA 7532 , the Dutch effort to standardise secure healthcare chat. It’s a good read, and, as it happens, right up our street. If you’re building a chat system that has to actually talk to someone else’s chat system (and keep doctors happy while doing it), you’ll know: writing a specification is only half the battle. The other half is making sure that everyone follow it, and that everyone follows it in the same way. That",
+      "date": "2025-10-28",
+      "topics": [
+        "healthcare"
+      ]
+    },
+    {
+      "link": "https://xmpp-interop-testing.github.io/2025/09/26/new-features-for-clearer-testing.html",
+      "title": "Two New Features for Clearer Testing",
+      "description": "We’ve just released version 1.7.1 of all of our test runners. This release adds two improvements to make interop testing both stricter and easier to set up! Impossible Tests Can Fail Runs Some tests can’t be executed if the server lacks required features. Previously, these “impossible” tests were skipped, which could make a run look fully successful when it wasn’t. Now you can configure the suite to treat impossible tests as failures, ensuring that a green run really means every configured test",
+      "date": "2025-09-26",
+      "topics": [
+        "testing"
+      ]
+    }
+  ]
+}

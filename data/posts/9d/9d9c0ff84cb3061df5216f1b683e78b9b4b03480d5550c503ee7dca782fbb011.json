@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.johnnyreilly.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://johnnyreilly.com/ts-loader-10",
+      "title": "ts-loader 10: built on the TypeScript 7.1 native API",
+      "description": "ts-loader 10 is out. TypeScript 7.1 landed on npm yesterday, and today ts-loader 10.0.0 has moved to latest . It compiles and type checks through TypeScript's new native API, and it is the version of ts-loader to use with TypeScript 7.1 and later. I wrote previously about the road to TypeScript 7.1 and the ts-loader v10 . That post has the long version of what changed and why. This one covers the release: how to upgrade, what you get for it, and what isn't there yet. Installing Here's how to ins",
+      "date": "2026-12-18",
+      "topics": [
+        "typescript"
+      ],
+      "description_html": "<p><code>ts-loader</code> 10 is out. <a href=\"https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/\">TypeScript 7.1</a> landed on npm yesterday, and today <a href=\"https://github.com/TypeStrong/ts-loader/releases/tag/v10.0.0\"><code>ts-loader</code> 10.0.0</a> has moved to <code>latest</code>. It compiles and type checks through TypeScript's new native API, and it is the version of <code>ts-loader</code> to use with TypeScript 7.1 and later.</p> <p><img alt=\"title image that reads &amp;quot;ts-loader 10: built on the TypeScript 7.1 native API&amp;quot;\" src=\"https://res.cloudinary.com/priou/image/fetch/f_auto,q_auto,w_auto,dpr_auto/https://johnnyreilly.com/assets/images/title-image-4d16cb9e16455396c5cca35225f563f2.svg\"></p> <p>I wrote previously about the road to <a href=\"https://johnnyreilly.com/typescript-7-1-ts-loader-beta\">TypeScript 7.1 and the <code>ts-loader</code> v10</a>. That post has the long version of what changed and why. This one covers the release: how to upgrade, what you get for it, and what isn't there yet.</p> <h2>Installing<a href=\"https://johnnyreilly.com/ts-loader-10#installing\">​</a></h2> <p>Here's how to inst…</p>"
+    },
+    {
+      "link": "https://johnnyreilly.com/typescript-7-1-ts-loader-beta",
+      "title": "TypeScript 7.1 and the ts-loader v10 beta",
+      "description": "The ts-loader v10 beta has shipped. It's a ground-up rewrite of ts-loader 's compilation engine, built on the new native API that ships with TypeScript 7.1 . This post covers how to install it, how to test it, and, importantly, what isn't in v10 and why. Updated 12th December 2026: 10.0.0-rc.2 ts-loader v10 has reached release candidate. 10.0.0-rc.1 moved to the TypeScript 7.1 release candidate (the 7.1 beta is no longer supported), and removed the getCustomTransformers , resolveModuleName and r",
+      "date": "2026-12-12",
+      "topics": [
+        "typescript",
+        "software-releases"
+      ],
+      "description_html": "<p>The <code>ts-loader</code> v10 beta has shipped. It's a ground-up rewrite of <code>ts-loader</code>'s compilation engine, built on the new native API that ships with <a href=\"https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/#typescript-7.1-api\">TypeScript 7.1</a>. This post covers how to install it, how to test it, and, importantly, what <em>isn't</em> in v10 and why.</p> <p><img alt=\"title image that reads &amp;quot;TypeScript 7.1 and the ts-loader v10 beta&amp;quot;\" src=\"https://res.cloudinary.com/priou/image/fetch/f_auto,q_auto,w_auto,dpr_auto/https://johnnyreilly.com/assets/images/title-image-4538e189cd4b20bb4c83c7aac0095e28.svg\"></p> <h2>Updated 12th December 2026: 10.0.0-rc.2<a href=\"https://johnnyreilly.com/typescript-7-1-ts-loader-beta#updated-12th-december-2026-1000-rc2\">​</a></h2> <p><code>ts-loader</code> v10 has reached release candidate. <a href=\"https://github.com/TypeStrong/ts-loader/releases/tag/v10.0.0-rc.1\">10.0.0-rc.1</a> moved to the <a href=\"https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/\">TypeScript 7.1 release candidate</a> (the 7.1 beta is no longer supported), and removed the <code>getCustomTransformers</code>, <code>resolveModuleName</code> and <code>res…</code></p>"
+    },
+    {
+      "link": "https://johnnyreilly.com/cross-operating-system-test-probes-with-github-actions",
+      "title": "Cross Operating System Test Probes with GitHub Actions",
+      "description": "\"It works on my machine\" is an old joke. \"It works on my Mac but fails on Windows CI\" is a less funny version of the same joke, and one I've been living with while porting ts-loader to TypeScript 7 . It gets less funny again when an AI agent is doing the porting, and the only way it can find out what went wrong on Windows is for me to copy and paste CI logs into the chat. This post is about a small GitHub Actions workflow that removed me from that loop: a \"test probe\" that runs a targeted subset",
+      "date": "2026-10-07",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>\"It works on my machine\" is an old joke. \"It works on my Mac but fails on Windows CI\" is a less funny version of the same joke, and one I've been living with while <a href=\"https://johnnyreilly.com/migrating-ts-loader-to-typescript-7-1-with-ai\">porting <code>ts-loader</code> to TypeScript 7</a>. It gets less funny again when an AI agent is doing the porting, and the only way it can find out what went wrong on Windows is for me to copy and paste CI logs into the chat.</p> <p>This post is about a small GitHub Actions workflow that removed me from that loop: a \"test probe\" that runs a targeted subset…</p>"
+    }
+  ]
+}

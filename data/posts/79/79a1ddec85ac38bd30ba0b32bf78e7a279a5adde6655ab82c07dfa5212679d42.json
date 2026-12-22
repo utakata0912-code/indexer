@@ -1,0 +1,41 @@
+{
+  "url": "https://hoanh.space/feed.xml",
+  "posts": [
+    {
+      "link": "https://hoanh.space/blog/attention-backward-5090-cuda/",
+      "title": "Writing Fast Attention Backward Kernel for 5090 in CUDA",
+      "description": "Overview In this post, I’ll iteratively optimize an implementation of the attention backward kernel written in CUDA for the 5090. My goal is to deepen my understanding of GPU performance and learn how to use it effectively, including shared-memory swizzling, register pressure, MMA, asynchronous data movement with TMA and mbarrier , and double buffering. One disclaimer: I did this outside of my work at NVIDIA, using only public information and materials. The code was done together with codex. At",
+      "date": "2026-08-23",
+      "topics": [
+        "cuda",
+        "gpu",
+        "nvidia"
+      ],
+      "description_html": "<h2>Overview</h2> <p>In this post, I’ll iteratively optimize an implementation of the attention backward kernel written in CUDA for the 5090. My goal is to deepen my understanding of GPU performance and learn how to use it effectively, including shared-memory swizzling, register pressure, MMA, asynchronous data movement with TMA and <code>mbarrier</code>, and double buffering. One disclaimer: I did this outside of my work at NVIDIA, using only public information and materials.The code was done together with codex. At th…</p>"
+    },
+    {
+      "link": "https://hoanh.space/blog/aalto-campus-gaussian-splatting/",
+      "title": "High-Fidelity, Compact, Real-Time Rendering of the Aalto Campus",
+      "description": "Overview Welcome to my 3D model of Aalto University, where I spent my master’s studies. but mostly hanging out and tinkering on different projects with my friends. :) This project is made possible by recent advances in Gaussian Splatting . The scene was captured with DJI Mini 5 Pro, aligned in COLMAP , trained in gsplat with MCMC , compressed by SOGS , and rendered in PlayCanvas . In this post, I’ll cover the main stages of the pipeline and walk through some of the practical implementation detai",
+      "date": "2026-02-23",
+      "topics": [
+        "rendering",
+        "3d-graphics",
+        "gaussians"
+      ],
+      "description_html": "<h2>Overview</h2> <p>Welcome to my 3D model of Aalto University, where I spent my master’s studies.but mostly hanging out and tinkering on different projects with my friends. :)</p> <p>This project is made possible by recent advances in <a href=\"https://arxiv.org/abs/2308.04079\">Gaussian Splatting</a>. The scene was captured with DJI Mini 5 Pro, aligned in <a href=\"https://colmap.github.io/\">COLMAP</a>, trained in <a href=\"https://github.com/nerfstudio-project/gsplat\">gsplat</a> with <a href=\"https://arxiv.org/abs/2404.09591\">MCMC</a>, compressed by <a href=\"https://fraunhoferhhi.github.io/Self-Organizing-Gaussians\">SOGS</a>, and rendered in <a href=\"https://playcanvas.com/\">PlayCanvas</a>.</p> <p>In this post, I’ll cover the main stages of the pipeline and walk through some of the practical implementation details. Th…</p>"
+    },
+    {
+      "link": "https://hoanh.space/blog/from-transformer-to-chatgpt/",
+      "title": "From Transformer to ChatGPT",
+      "description": "Attention is all you need Since their introduction in 2017, transformers ( Vaswani et al., 2017 ) have revolutionised NLP, and now applications over all domains in Deep Learning. Why this is significant: rather than relying on domain-specific architectures, we can now utilize a single architecture for every domain. On a high level, transformers represents an efficient, optimizable, general-purpose neural network. They are designed to encode and decode sequences of data, allowing individual token",
+      "date": "2023-11-19",
+      "topics": [
+        "natural-language-processing",
+        "transformers",
+        "attention"
+      ],
+      "description_html": "<h2>Attention is all you need</h2> <p>Since their introduction in 2017, transformers (<a href=\"https://arxiv.org/abs/1706.03762\">Vaswani et al., 2017</a>) have revolutionised NLP, and now applications over all domains in Deep Learning. Why this is significant: rather than relying on domain-specific architectures, we can now utilize a single architecture for every domain.</p> <p>On a high level, transformers represents an efficient, optimizable, general-purpose neural network. They are designed to encode and decode sequences of data, allowing individual tokens…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://drewsrobots.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://drewsrobots.blogspot.com/2026/10/a-few-additional-features-and-future-of.html",
+      "title": "A few additional features, and the future of this project.",
+      "description": "Since finishing the bitmap mode, I've been experimenting with a few other features for the project. These are mostly unfinished and still being tested, and I wouldn't count on them to work as is in the code. For reasons I'll explain later, I don't know at this point if these ever will be completed. The first feature I worked on implementing for a while is a affine transform background layer. This layer takes over the memory spaces normally used for the two background tile layers, and creates ins",
+      "date": "2026-10-27",
+      "topics": [],
+      "description_html": "<p> Since finishing the bitmap mode, I've been experimenting with a few other features for the project. These are mostly unfinished and still being tested, and I wouldn't count on them to work as is in the code. For reasons I'll explain later, I don't know at this point if these ever will be completed.</p><p> The first feature I worked on implementing for a while is a affine transform background layer. This layer takes over the memory spaces normally used for the two background tile layers, and creates ins…</p>"
+    },
+    {
+      "link": "https://drewsrobots.blogspot.com/2026/10/additional-feature-bitmap-mode.html",
+      "title": "Additional feature: Bitmap mode",
+      "description": "With the basic graphics and sound functionality done, and plenty of logic space left in the FPGA, I started to think about what else I could make this chip do. Having a bitmap mode would be nice, as there are many things this could be used for that can’t be easily done with tile and sprite graphics. Could I squeeze a bitmap mode into this project? The first problem is that there were only four line buffers available, and I really didn’t want to add a fifth. Instead, I gave the graphics mode regi",
+      "date": "2026-10-26",
+      "topics": [
+        "fpgas",
+        "game-graphics"
+      ],
+      "description_html": "<br><p> With the basic graphics and sound functionality done, and plenty of logic space left in the FPGA, I started to think about what else I could make this chip do. Having a bitmap mode would be nice, as there are many things this could be used for that can’t be easily done with tile and sprite graphics. Could I squeeze a bitmap mode into this project?</p><p> The first problem is that there were only four line buffers available, and I really didn’t want to add a fifth. Instead, I gave the graphics mode regi…</p>"
+    },
+    {
+      "link": "https://drewsrobots.blogspot.com/2026/10/a-sample-game-making-pac-man-from.html",
+      "title": "A sample game: making Pac-Man from scratch",
+      "description": "With working graphics, sound, and a fast Basic interpreter, I needed a real demonstration program to show what the system could do. I decided to re-create a version of Pac-Man, similar to the original arcade game but with a few tweaks and modifications. First, I set about re-creating the game map, using one of the tile engines. The original playfield graphics were easy to find online, already in the form of 8x8 tiles which my tile engine code could easily work with. My tile engine only needed a",
+      "date": "2026-10-21",
+      "topics": [
+        "gaming",
+        "arcade-games"
+      ],
+      "description_html": "<p> With working graphics, sound, and a fast Basic interpreter, I needed a real demonstration program to show what the system could do. I decided to re-create a version of Pac-Man, similar to the original arcade game but with a few tweaks and modifications.</p><p><br> First, I set about re-creating the game map, using one of the tile engines. The original playfield graphics were easy to find online, already in the form of 8x8 tiles which my tile engine code could easily work with. My tile engine only needed a…</p>"
+    }
+  ]
+}

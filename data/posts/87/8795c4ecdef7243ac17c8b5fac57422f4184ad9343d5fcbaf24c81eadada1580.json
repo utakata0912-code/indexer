@@ -1,0 +1,38 @@
+{
+  "url": "https://www.timdbg.com/index.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "An OS with no threads - The Actor Model",
+      "description": "If you read my last post , you know that I’m making my own OS, DbgOS . If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design and learn new things by making strange choices. This time I want to talk about the decisions around how the OS deals with concurrency. Long the bane of our existence, concurrency bugs are hard to find, hard to analyze, and very easy to make. Over the past 50+ years, we’ve invented many schemes to",
+      "date": "2026-12-03",
+      "topics": [
+        "concurrency",
+        "multi-threading",
+        "operating-systems"
+      ],
+      "description_html": "<p>If you read my <a>last post</a>, you know that I’m making my own OS, <strong>DbgOS</strong>. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design and learn new things by making strange choices. This time I want to talk about the decisions around how the OS deals with concurrency. Long the bane of our existence, concurrency bugs are hard to find, hard to analyze, and very easy to make. Over the past 50+ years, we’ve invented many schemes to c…</p>"
+    },
+    {
+      "link": null,
+      "title": "Making an OS From Scratch - Bootstrapping the dev loop",
+      "description": "I made an OS, and you should too I’ve always wanted to make my own OS, but it felt like an insurmountable project. I knew many of the pieces that would be needed, but not all of them. And to realistically make something usable or even useful in any small way seemed impossible. AI changes the equation. While it sucks most of the fun out of coding, it opens up the possibility of being the architect for a larger project without having to know every detail.",
+      "date": "2026-11-17",
+      "topics": [
+        "operating-systems",
+        "ai"
+      ],
+      "description_html": "<h1>I made an OS, and you should too</h1> <p>I’ve always wanted to make my own OS, but it felt like an insurmountable project. I knew many of the pieces that would be needed, but not all of them. And to realistically make something usable or even useful in any small way seemed impossible. AI changes the equation. While it sucks most of the fun out of coding, it opens up the possibility of being the architect for a larger project without having to know every detail.</p>"
+    },
+    {
+      "link": null,
+      "title": "Writing a Debugger From Scratch - DbgRs Part 8 - Source and Symbols",
+      "description": "(New to this series? Consider starting from part 1 ) At the end of the last post , DbgRs gained the ability to disassemble the code that it was debugging. While disassembly is critical for many debugging tasks, using source code to step through the code line by line is usually more convenient when it’s available. In this post we’ll start looking at how to use symbols (PDB files on Windows) so that we can display the source for the code that’s being debugged.",
+      "date": "2024-05-29",
+      "topics": [
+        "debugging"
+      ],
+      "description_html": "<p>(New to this series? Consider starting from <a>part 1</a>)</p> <p>At the end of the <a>last post</a>, DbgRs gained the ability to disassemble the code that it was debugging. While disassembly is critical for many debugging tasks, using source code to step through the code line by line is usually more convenient when it’s available. In this post we’ll start looking at how to use symbols (PDB files on Windows) so that we can display the source for the code that’s being debugged.</p>"
+    }
+  ]
+}

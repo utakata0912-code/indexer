@@ -1,0 +1,36 @@
+{
+  "url": "https://code.dblock.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://code.dblock.org/2026/12/13/sharing-a-database-between-github-actions-job-runs.html",
+      "title": "Sharing a Database (or Two) Between GitHub Actions Job Runs",
+      "description": "The usual answer for service sharing in GitHub Actions is a full blown VPN. For example, the Tailscale GitHub Action connects a runner to your tailnet, which takes a Tailscale account and credentials that usually live in the repository’s secrets, where pull requests from forks can’t get them. That’s a lot of setup for three jobs that want to share a database for a minute. Last week I wrote about work stealing on GitHub Actions without a database shipped in bored-ci , which keeps a queue of tests",
+      "date": "2026-12-13",
+      "topics": [
+        "github-actions"
+      ],
+      "description_html": "<p>The usual answer for service sharing in GitHub Actions is a full blown VPN. For example, the <a href=\"https://github.com/tailscale/github-action\">Tailscale GitHub Action</a> connects a runner to your tailnet, which takes a Tailscale account and credentials that usually live in the repository’s secrets, where pull requests from forks can’t get them. That’s a lot of setup for three jobs that want to share a database for a minute.</p> <p>Last week I wrote about <a href=\"https://code.dblock.org/2026/12/04/work-stealing-on-github-actions-without-a-database.html\">work stealing on GitHub Actions without a database</a> shipped in <a href=\"https://github.com/dblock/bored-ci\">bored-ci</a>, which keeps a queue of tests…</p>"
+    },
+    {
+      "link": "https://code.dblock.org/2026/12/12/eating-the-backlog-of-a-15-year-old-jenkins-plugin.html",
+      "title": "Eating the Backlog of a 15-Year-Old Jenkins Plugin",
+      "description": "In September 2011 I installed Jenkins for the very first time, and a couple of days later published my first plugin , AnsiColor , which colorizes ANSI output. The first commit is called “Initial layout inspired from TimeStamper” . Fifteen years later it has 555 commits from 35 contributors, 46,733 reported installations as of February 2026, and a backlog of bugs, mostly around interactions with the said TimeStamper. This is what it does. Inside an ansiColor block, the Jenkins console shows the c",
+      "date": "2026-12-12",
+      "topics": [
+        "git",
+        "commit-stats"
+      ],
+      "description_html": "<p>In September 2011 I installed <a href=\"https://www.jenkins.io/\">Jenkins</a> for the very first time, and a couple of days later <a href=\"https://code.dblock.org/2011/09/07/implementing-my-first-jenkins-plugin-ansicolor.html\">published my first plugin</a>, <a href=\"https://github.com/jenkinsci/ansicolor-plugin\">AnsiColor</a>, which colorizes ANSI output. The first commit is called <em>“Initial layout inspired from TimeStamper”</em>. Fifteen years later it has 555 commits from 35 contributors, <a href=\"https://plugins.jenkins.io/ansicolor/\">46,733 reported installations</a> as of February 2026, and a backlog of bugs, mostly around interactions with the said TimeStamper.</p> <p>This is what it does. Inside an <code>ansiColor</code> block, the Jenkins console shows the colo…</p>"
+    },
+    {
+      "link": "https://code.dblock.org/2026/12/06/run-the-tests-most-likely-to-fail.html",
+      "title": "Run the Tests Most Likely to Fail",
+      "description": "Most test suites run in random order, and waste a lot of time running tests that are never going to fail. Ruby and JavaScript have several easy strategies and a set of libraries to improve this. Stop at the first failure, with --fail-fast in RSpec, minitest-fail-fast for Minitest, or --bail in Vitest, Jest, and Mocha. Rerun the last failures, with --only-failures and --next-failure in RSpec, or --onlyFailures in Jest. Run only the tests a change affects, with a map of files to tests from Crystal",
+      "date": "2026-12-06",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>Most test suites run in random order, and waste a lot of time running tests that are never going to fail. Ruby and JavaScript have several easy strategies and a set of libraries to improve this.</p> <ul> <li>Stop at the first failure, with <code>--fail-fast</code> in RSpec, <a href=\"https://github.com/teoljungberg/minitest-fail-fast\">minitest-fail-fast</a> for Minitest, or <code>--bail</code> in Vitest, Jest, and Mocha.</li> <li>Rerun the last failures, with <code>--only-failures</code> and <code>--next-failure</code> in RSpec, or <code>--onlyFailures</code> in Jest.</li> <li>Run only the tests a change affects, with a map of files to tests from <a href=\"https://gitlab.com/gitlab-org/ruby/gems/crystalball\">Crystal…</a></li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://ko9.org/feed.rss",
+  "posts": [
+    {
+      "link": "https://ko9.org/posts/extracting-values-from-decimal/",
+      "title": "Extracting Values from Decimal",
+      "description": "Whenever I need to deal with Decimal values I’m surprised by how inconsistent and incomplete the API for this type still is. For instance, there’s no way to round a Decimal without using C functions, despite people requesting it for years . It’s also somehow impossible to convert a Decimal to a double or integer directly without going via NSDecimalNumber . So I thought it would be interesting to build these conversions myself. What is a Decimal? Decimal types are used to represent very large num",
+      "date": "2026-11-29",
+      "topics": [
+        "floating-point"
+      ],
+      "description_html": "<p>Whenever I need to deal with <code>Decimal</code> values I’m surprised by how inconsistent and incomplete the API for this type still is. For instance, there’s no way to round a <code>Decimal</code> without using C functions, despite <a href=\"https://forums.swift.org/t/decimal-has-no-rounded/14200\">people requesting it for years</a>. It’s also somehow impossible to convert a <code>Decimal</code> to a double or integer directly without going via <code>NSDecimalNumber</code>. So I thought it would be interesting to build these conversions myself.</p> <h2>What is a Decimal?</h2> <p>Decimal types are used to represent very large numbe…</p>"
+    },
+    {
+      "link": "https://ko9.org/posts/optimised-bitfield/",
+      "title": "Bit Fields and the Optimiser",
+      "description": "How could making Int fields optional double the size of your data model? How efficiently can a generic struct using protocols be optimised by the compiler? In this post I’ll look into the hidden cost of using Optional with scalars, create an arbitrarily sized bit field type to solve the issue, and examine how the Swift compiler optimises that type away to almost nothing. I was recently working on a problem where code-generated Swift structs could contain dozens of optional scalar properties: str",
+      "date": "2026-11-15",
+      "topics": [
+        "structs",
+        "swift"
+      ],
+      "description_html": "<p>How could making <code>Int</code> fields optional double the size of your data model? How efficiently can a generic struct using protocols be optimised by the compiler? In this post I’ll look into the hidden cost of using <code>Optional</code> with scalars, create an arbitrarily sized bit field type to solve the issue, and examine how the Swift compiler optimises that type away to almost nothing.</p> <p>I was recently working on a problem where code-generated Swift structs could contain dozens of optional scalar properties:</p> <pre><code>str…</code></pre>"
+    },
+    {
+      "link": "https://ko9.org/posts/new-site-generator/",
+      "title": "Creating a Static Site Generator",
+      "description": "For years I wanted the site generator for ko(9) to support live reloading so I could immediately see my edits rendered in the browser. I built a simple Swift web server for that purpose, but it wasn’t easy to hack it into the site generator I was using, Publish . I ended up writing an entirely new static site generator from scratch, keeping alive that great programming tradition of spending far more time fiddling with a blog than actually writing articles for it 😅 I was generally happy with Publ",
+      "date": "2026-10-18",
+      "topics": [
+        "static-site-generators",
+        "web-development"
+      ],
+      "description_html": "<p>For years I wanted the site generator for <strong>ko(9)</strong> to support live reloading so I could immediately see my edits rendered in the browser. I built a <a href=\"https://ko9.org/posts/simple-swift-web-server/\">simple Swift web server</a> for that purpose, but it wasn’t easy to hack it into the site generator I was using, <a href=\"https://github.com/JohnSundell/Publish\">Publish</a>. I ended up writing an entirely new static site generator from scratch, keeping alive that great programming tradition of spending far more time fiddling with a blog than actually writing articles for it 😅</p> <p>I was generally happy with Publi…</p>"
+    }
+  ]
+}

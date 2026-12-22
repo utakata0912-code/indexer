@@ -1,0 +1,38 @@
+{
+  "url": "https://willofdaedalus.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://willofdaedalus.bearblog.dev/usbtmc-and-oscilloscopes/",
+      "title": "Ghost in the Instrument: Debugging Firmware Incompatibilities Between USBTMC And Test Hardware",
+      "description": "I am currently building an internal C program designed to control test and measurement hardware over USB. So far so good until I hit an issue with our oscilloscope of choice, a Siglent SDS1202X-E digital oscilloscope. The bug followed an incredibly frustrating pattern: I run the binary and it successfully queries with SCPI *IDN? which the scope responds with its vendor string. I run the binary a second time and complete dead silence. I check dmesg , and the Linux kernel is screaming about de-syn",
+      "date": "2026-09-04",
+      "topics": [
+        "hardware-troubleshooting",
+        "firmware",
+        "bugs"
+      ],
+      "description_html": "<p>I am currently building an internal C program designed to control test and measurement hardware over USB. So far so good until I hit an issue with our oscilloscope of choice, a Siglent SDS1202X-E digital oscilloscope.</p> <p>The bug followed an incredibly frustrating pattern:</p> <ol> <li>I run the binary and it successfully queries with SCPI <code>*IDN?</code> which the scope responds with its vendor string.</li> <li>I run the binary a second time and complete dead silence.</li> <li>I check <code>dmesg</code>, and the Linux kernel is screaming about de-sync…</li></ol>"
+    },
+    {
+      "link": "https://willofdaedalus.bearblog.dev/turned-off-code-suggestions/",
+      "title": "why I turned off suggestions when writing software",
+      "description": "A few days ago, a friend joined me for a 1-on-1 programming session and some minutes into the session, she asked why I wasn’t getting code suggestions like she did in her editor. I explained why I keep that feature off, and knowing this question will come up again, I figured I’d write a short post about it. Before I get into the reasons, a little history and context. I’ve been programming for about ten years now, and one thing that has remained constant is my reliance on configuring code suggest",
+      "date": "2026-09-03",
+      "topics": [
+        "autocomplete"
+      ],
+      "description_html": "<p>A few days ago, a friend joined me for a 1-on-1 programming session and some minutes into the session, she asked why I wasn’t getting code suggestions like she did in her editor. I explained why I keep that feature off, and knowing this question will come up again, I figured I’d write a short post about it.</p> <p>Before I get into the reasons, a little history and context. I’ve been programming for about ten years now, and one thing that has remained constant is my reliance on configuring code suggest…</p>"
+    },
+    {
+      "link": "https://willofdaedalus.bearblog.dev/data-integrity-serial-comms/",
+      "title": "Keeping Bytes Honest: Data Integrity in Serial Communications",
+      "description": "Communication is a critical component of embedded systems, whether it occurs within a single system or between multiple systems. In embedded systems, communication typically falls into two categories: parallel interfaces, which transfer streams of data simultaneously over multiple channels and serial interfaces, which transmit data one bit at a time. This article will focus on serial communication and strategies for maintaining data integrity in environments where even a single dropped byte can",
+      "date": "2026-09-03",
+      "topics": [
+        "serialization",
+        "hardware"
+      ],
+      "description_html": "<p>Communication is a critical component of embedded systems, whether it occurs within a single system or between multiple systems. In embedded systems, communication typically falls into two categories: parallel interfaces, which transfer streams of data simultaneously over multiple channels and serial interfaces, which transmit data one bit at a time. This article will focus on serial communication and strategies for maintaining data integrity in environments where even a single dropped byte can…</p>"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://uds5501.github.io/mindpalace/feed.xml",
+  "posts": [
+    {
+      "link": "https://uds5501.github.io/mindpalace/2026/11/14/jepsen-consistency-models.html",
+      "title": "Remembering Jepsen Consistency Models",
+      "description": "PS - This adds no value over existing set of consistency models listed by Jepsen . This is more of a N2S to remind myself what they are (as I frequently get confused between them). I’ll build from the leaves of the said models. I’ll be using $_r$ for read transactions, $_w$ for write transactions. ANSI Phenomenons to remember Assume at $t=0, x=5$. Dirty Write (DW) : If $A_w$ is performing $x=10$, didn’t commit yet. At the same time $B_w$ comes in and does a $x=20$ and commits. Now, $A_w$ is abor",
+      "date": "2026-11-14",
+      "topics": []
+    },
+    {
+      "link": "https://uds5501.github.io/mindpalace/2025/08/30/demistifying-druid-ingestion-2.html",
+      "title": "Demystifying Druid - Streaming ingestion internals - Tasks & Runners",
+      "description": "Welcome back to the second part of the series on Druid ingestion internals. In my previous post Demystifying Druid - Streaming ingestion internals - Supervisors we went through the internals of a Supervisor . As discussed previously, the supervisor is just an orchestrator that manages the ingestion tasks that eventually read from the streams. In this one, I want to dive deeper into what these tasks look like and what makes them ingest rows after rows of data. Introduction In druid, you could ima",
+      "date": "2025-08-30",
+      "topics": [
+        "uuids"
+      ]
+    },
+    {
+      "link": "https://uds5501.github.io/mindpalace/2025/07/27/demistifying-druid-ingestion.html",
+      "title": "Demystifying Druid - Streaming ingestion internals - Supervisors",
+      "description": "Long time no see :) I believe this will be first post in almost 3 months. Quick personal update - I am now a Senior Software Engineer in RnD team at Imply Data , primarily working on improving OSS Druid. This blog post will be serving like my own lecture in a somewhat legible format (my obsidian is a mess) while I am trying to make sense of the code base. Introduction Alright, quick recap, Druid is a real-time analytics database, designed for fast aggregations and low-latency queries on large da",
+      "date": "2025-07-27",
+      "topics": [
+        "uuids"
+      ]
+    }
+  ]
+}

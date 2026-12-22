@@ -1,0 +1,39 @@
+{
+  "url": "https://holyblackcat.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://holyblackcat.github.io/blog/2026/09/05/escaping-createprocess-arguments.html",
+      "title": "Escaping CreateProcess() arguments on Windows",
+      "description": "TL;DR: On Windows, to start a process, you have to pass the executable and its arguments to WinAPI as a single string, escaped and quoted in a very particular way. I got nerd-sniped into researching this. Messing up the escaping can lead to vulnerabilities . This post explains how to do the escaping and quoting correctly. Skip to the escaping algorithm. Intro As you may know, unlike on POSIX (Linux, etc), on Windows the command line arguments ( argv ) are internally represented as a single long",
+      "date": "2026-09-05",
+      "topics": [
+        "reverse-engineering",
+        "executables"
+      ],
+      "description_html": "<h2>TL;DR:</h2> <p>On Windows, to start a process, you have to pass the executable and its arguments to WinAPI as a single string, escaped and quoted in a very particular way. I got <a href=\"https://xkcd.com/356/\">nerd-sniped</a> into researching this.</p> <p>Messing up the escaping can lead to <a href=\"https://flatt.tech/research/posts/batbadbut-you-cant-securely-execute-commands-on-windows/\">vulnerabilities</a>.</p> <p>This post explains how to do the escaping and quoting correctly. <a href=\"https://holyblackcat.github.io/blog/2026/09/05/escaping-createprocess-arguments.html#the-escaping-algorithm\">Skip to the escaping algorithm.</a></p> <h2>Intro</h2> <p>As you may know, unlike on POSIX (Linux, etc), on Windows the command line arguments (<code>argv</code>) are internally represented as a single long str…</p>"
+    },
+    {
+      "link": "https://holyblackcat.github.io/blog/2026/04/02/announcing-mrbind.html",
+      "title": "Announcing mrbind, an automatic C/C#/Python binding generator for C++",
+      "description": "Intro After about 1-1.5 years of solo full-time development, I’m proud to announce mrbind . Mrbind parses C++ headers using Clang libraries , and automatically generates bindings for them for other languages, currently C , C# , and Python . It’s currently used in production for MeshLib , which is a relatively large C++ library with 28k+ lines of headers that get parsed. Features The main features are: Parsing C++ headers directly. There are no interface files (compared to e.g. SWIG). Any annotat",
+      "date": "2026-04-02",
+      "topics": [
+        "c++",
+        "clang-llvm"
+      ],
+      "description_html": "<h2>Intro</h2> <p>After about 1-1.5 years of solo full-time development, I’m proud to announce <a href=\"https://github.com/MeshInspector/mrbind\"><strong>mrbind</strong></a>.</p> <p>Mrbind parses C++ headers using <a href=\"https://clang.llvm.org/docs/LibTooling.html\">Clang libraries</a>, and automatically generates bindings for them for other languages, currently <strong>C</strong>, <strong>C#</strong>, and <strong>Python</strong>.</p> <p>It’s currently used in production for <a href=\"https://github.com/MeshInspector/MeshLib\">MeshLib</a>, which is a relatively large C++ library with 28k+ lines of headers that get parsed.</p> <h2>Features</h2> <p>The main features are:</p> <ul> <li> <p>Parsing C++ headers directly. There are no interface files (compared to e.g. SWIG).</p> <p>Any annotations a…</p></li></ul>"
+    },
+    {
+      "link": "https://holyblackcat.github.io/blog/2026/03/09/compiling-modules.html",
+      "title": "The compilation procedure for C++20 modules",
+      "description": "Intro I finally got around to looking into C++20 modules, but I don’t just want to throw them into a black box (called CMake) which would handle them for me, I want to understand how the build process works. So I’ve looked into how different compilers handle modules, and documented it all here. This post could be useful to build system implementers, and to makefile enjoyers who want to avoid more complex build systems. An example makefile (of questionable readability) is provided, that handles m",
+      "date": "2026-03-09",
+      "topics": [
+        "build-systems",
+        "compilers",
+        "clang-llvm"
+      ],
+      "description_html": "<h2>Intro</h2> <p>I finally got around to looking into C++20 modules, but I don’t just want to throw them into a black box (called CMake) which would handle them for me, I want to understand how the build process works. So I’ve looked into how different compilers handle modules, and documented it all here.</p> <p>This post could be useful to build system implementers, and to makefile enjoyers who want to avoid more complex build systems.</p> <p><a href=\"https://github.com/HolyBlackCat/modules-makefile\">An example makefile</a> (of questionable readability) is provided, that handles m…</p>"
+    }
+  ]
+}

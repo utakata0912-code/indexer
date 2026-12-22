@@ -1,0 +1,37 @@
+{
+  "url": "https://adamsimpson.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://adamsimpson.net/writing/another-reason-to-love-nixos",
+      "title": "Another reason to love NixOS",
+      "description": "Clearly, I love Nix . So does Birkey Consulting : I love NixOS because it fits especially well with the way I work in the current LLM coding era. Tools are changing very quickly. Coding agents often need very specific versions of utilities, compilers and runtimes. They need to install something, use it, throw it away, try another version and keep going without turning my PC into a garbage dump of conflicting state. Nix fits that model naturally. If I tell a coding agent that I use Nix, it is usu",
+      "date": "2026-03-28",
+      "topics": [
+        "nix"
+      ],
+      "description_html": " <p>Clearly, I <a href=\"https://adamsimpson.net/writing/nixpkgs-is-a-treasure\">love Nix</a>.</p> <p><a href=\"https://www.birkey.co/2026-03-22-why-i-love-nixos.html\">So does Birkey Consulting</a>:</p> <blockquote> <p>I love NixOS because it fits especially well with the way I work in the current LLM coding era. Tools are changing very quickly. Coding agents often need very specific versions of utilities, compilers and runtimes. They need to install something, use it, throw it away, try another version and keep going without turning my PC into a garbage dump of conflicting state. Nix fits that model naturally. If I tell a coding agent that I use Nix, it is usual…</p></blockquote>"
+    },
+    {
+      "link": "https://adamsimpson.net/writing/my-typical-shell-nix-file",
+      "title": "My typical shell.nix file",
+      "description": "I use nix to manage packages on macOS and on Linux (nixOS). This is for my future self more than anything to document my \"ideal\" shell.nix file. 1 { pkgs ? import <nixpkgs> {} }: 2 3 pkgs . mkShell { 4 buildInputs = [ 5 pkgs . go 6 pkgs . gopls 7 pkgs . nodejs 8 ]; 9 10 hardeningDisable = [ \"fortify\" ]; 11 12 shellHook = '' 13 DIRECTORY_NAME=\"/tmp/$(basename \"$PWD\")\" 14 mkdir -p $DIRECTORY_NAME/go-cache $DIRECTORY_NAME/go $DIRECTORY_NAME/npm 15 export GOPATH=$DIRECTORY_NAME/go 16 export GOCACHE=",
+      "date": "2026-03-21",
+      "topics": [
+        "nix",
+        "unix-shell"
+      ],
+      "description_html": " <p>I use nix to manage packages on macOS and on Linux (nixOS). This is for my future self more than anything to document my \"ideal\" <code>shell.nix</code> file.</p> <pre><code> 1{ pkgs ? import &lt;nixpkgs&gt; {} }:\n 2\n 3pkgs.mkShell {\n 4  buildInputs = [\n 5    pkgs.go\n 6    pkgs.gopls\n 7    pkgs.nodejs\n 8  ];\n 9\n10  hardeningDisable = [ \"fortify\" ];\n11\n12  shellHook = ''\n13    DIRECTORY_NAME=\"/tmp/$(basename \"$PWD\")\"\n14    mkdir -p $DIRECTORY_NAME/go-cache $DIRECTORY_NAME/go $DIRECTORY_NAME/npm\n15    export GOPATH=$DIRECTORY_NAME/go\n16    export GOCACHE=$DIRECTORY…</code></pre>"
+    },
+    {
+      "link": "https://adamsimpson.net/writing/macbook-neo",
+      "title": "MacBook Neo",
+      "description": "The MacBook Neo feels like the 11\" Air. My top three favorite Macs: PowerBook G4 (12\") MacBook Neo MacBook Air (11\") Any iPad + a keyboard case makes zero sense compared to the Neo. All the iPad's capabilities (M-series CPU, OLED screen, premium everything) are wasted on iPadOS. iPad is also needlessly stuck with a single USB-C port. Is the Neo's second port good? No! But in a pinch it's better than no port. The A18 Pro is great, already compiled a few Xcode projects, listened to multiple source",
+      "date": "2026-03-19",
+      "topics": [
+        "macbooks",
+        "ipad"
+      ],
+      "description_html": " <p>The MacBook Neo feels like the 11\" Air.</p> My top three favorite Macs: <ol> <li>PowerBook G4 (12\")</li> <li>MacBook Neo</li> <li>MacBook Air (11\")</li> </ol> <p>Any iPad + a keyboard case makes zero sense compared to the Neo.</p> <p>All the iPad's capabilities (M-series CPU, OLED screen, premium everything) are wasted on iPadOS. iPad is also needlessly stuck with a single USB-C port. Is the Neo's second port good? No! But in a pinch it's better than no port.</p> <p>The A18 Pro is great, already compiled a few Xcode projects, listened to multiple source…</p>"
+    }
+  ]
+}

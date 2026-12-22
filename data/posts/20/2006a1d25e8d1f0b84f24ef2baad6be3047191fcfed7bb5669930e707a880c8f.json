@@ -1,0 +1,38 @@
+{
+  "url": "https://thomascountz.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://thomascountz.com/2026/02/22/one-off-scheduling-with-at",
+      "title": "Job Scheduling with at(1)",
+      "description": "I recently hacked together an ESP-01 and a cheap solar garden lantern 1 so that I can have warm flickering candlelight whenever the mood strikes. For example, by using at(1) , I can make teatime 2 just a little more magical: $ echo \"curl 'http://ember.local/on'\" | at teatime job 42 at Sun Feb 22 16:00:00 2026 at(1) is a Unix utility for scheduling one-off commands. In the example above, a request to turn on the lantern will be sent at 16:00 local time. You can verify it’s queued with atq , and v",
+      "date": "2026-02-22",
+      "topics": [
+        "scheduling",
+        "timers"
+      ],
+      "description_html": "<p>I recently hacked together an ESP-01 and a cheap solar garden lantern<a href=\"https://thomascountz.com/2026/02/22/one-off-scheduling-with-at#fn:lantern\">1</a> so that I can have warm flickering candlelight whenever the mood strikes. For example, by using <code>at(1)</code>, I can make teatime<a href=\"https://thomascountz.com/2026/02/22/one-off-scheduling-with-at#fn:teatime\">2</a> just a little more magical:</p> <pre><code>$ echo \"curl 'http://ember.local/on'\" | at teatime\njob 42 at Sun Feb 22 16:00:00 2026\n</code></pre> <p><a href=\"https://man7.org/linux/man-pages/man1/at.1p.html\"><code>at(1)</code></a> is a Unix utility for scheduling one-off commands. In the example above, a request to turn on the lantern will be sent at 16:00 local time.</p> <p>You can verify it’s queued with <code>atq</code>, and view…</p>"
+    },
+    {
+      "link": "https://thomascountz.com/2026/01/26/good-citizen-syndrome",
+      "title": "Good Citizen Syndrome",
+      "description": "Good Citizen Syndrome is what happens when engineering leaders—often unwittingly—confuse good reliable engineers with good reliability engineering. Skilled engineers who care about reliability constantly step in to fill gaps in process and standards. They’re Good Citizens . While this can be a sign of a mature organization, latent conditions persist when leadership mistakes this vigilance for sustainable systemic health. In his book about organizational culture, Karl Weick calls reliability a “d",
+      "date": "2026-01-26",
+      "topics": [
+        "reliability",
+        "organizational-failure"
+      ],
+      "description_html": "<p><strong>Good Citizen Syndrome is what happens when engineering leaders—often unwittingly—confuse good reliable engineers with good reliability engineering.</strong></p> <p>Skilled engineers who care about reliability constantly step in to fill gaps in process and standards. They’re <em>Good Citizens</em>. While this <em>can</em> be a sign of a mature organization, latent conditions persist when leadership mistakes this vigilance for sustainable systemic health.</p> <p>In his book about organizational culture, Karl Weick calls reliability a “dy…</p>"
+    },
+    {
+      "link": "https://thomascountz.com/2025/07/21/streaming-vs-background-jobs",
+      "title": "Event Streaming vs Background Jobs",
+      "description": "I was recently asked the question: “Can we just use ActiveJob instead of Kafka?” I think there may have been a misunderstanding of the differences between event streaming platforms (like Apache Kafka) and background job systems (like ActiveJob). At their core, they both solve problems related to scaling and asynchronous processing. But, we can think of one as managing a log of events , and the other as managing a to-do list . Log of Events Streaming platforms like Kafka are designed for decoupli",
+      "date": "2025-07-21",
+      "topics": [
+        "event-driven-architecture",
+        "kafka"
+      ],
+      "description_html": "<p>I was recently asked the question:</p> <p>“Can we just use ActiveJob instead of Kafka?”</p> <p>I think there may have been a misunderstanding of the differences between event streaming platforms (like Apache Kafka) and background job systems (like ActiveJob).</p> <p>At their core, they both solve problems related to scaling and asynchronous processing. But, we can think of one as managing a <strong>log of events</strong>, and the other as managing a <strong>to-do list</strong>.</p> <h2>Log of Events</h2> <p>Streaming platforms like Kafka are designed for decoupling…</p>"
+    }
+  ]
+}

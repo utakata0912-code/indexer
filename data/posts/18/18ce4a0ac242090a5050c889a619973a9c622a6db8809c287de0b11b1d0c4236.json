@@ -1,0 +1,38 @@
+{
+  "url": "https://mattbrictson.com/blog.atom",
+  "posts": [
+    {
+      "link": "https://mattbrictson.com/blog/postgres-17-homebrew",
+      "title": "Upgrading to PostgreSQL 17 with Homebrew",
+      "description": "Postgres 17 has arrived! For those using Homebrew on macOS, this article offers a quick walkthrough of how to upgrade from 16 to 17, migrating over all existing data. Install PostgreSQL 17 Homebrew distributes Postgres as explicitly version-numbered packages. This allows you to have more than one version installed at a time, which is key for migrating data. First, install the new version (17). brew install postgresql@17 Don’t uninstall the old version (16) yet; you’ll need it for migrating data.",
+      "date": "2026-12-18",
+      "topics": [
+        "postgresql",
+        "homebrew"
+      ],
+      "description_html": "<p>Postgres 17 has arrived! For those using Homebrew on macOS, this article offers a quick walkthrough of how to upgrade from 16 to 17, migrating over all existing data.</p><h2>Install PostgreSQL 17</h2> <p>Homebrew distributes Postgres as explicitly version-numbered packages. This allows you to have more than one version installed at a time, which is key for migrating data.</p> <p>First, install the new version (17).</p> <pre><code>brew install postgresql@17\n</code></pre> <p>Don’t uninstall the old version (16) yet; you’ll need it for migrating data.…</p>"
+    },
+    {
+      "link": "https://mattbrictson.com/blog/better-bin-dev-script",
+      "title": "Building a better bin/dev script",
+      "description": "Rails 7.2 uses the foreman gem for process management, which has serious limitations when it comes to interactive debugging. The run-pty Node package is an excellent alternative. Rails needs multiple processes Modern Rails apps often need to run multiple processes for local development. These processes include frontend watchers such as: yarn build --watch # prescribed by jsbundling-rails npx tailwindcss --watch # for just-in-time Tailwind compilation bin/vite dev # Vite Ruby's hot-reloading dev",
+      "date": "2026-12-18",
+      "topics": [
+        "ruby-on-rails",
+        "ruby"
+      ],
+      "description_html": "<p>Rails 7.2 uses the foreman gem for process management, which has serious limitations when it comes to interactive debugging. The <code>run-pty</code> Node package is an excellent alternative.</p><h2>Rails needs multiple processes</h2> <p>Modern Rails apps often need to run multiple processes for local development. These processes include frontend watchers such as:</p> <pre><code>yarn build --watch      # prescribed by jsbundling-rails\nnpx tailwindcss --watch # for just-in-time Tailwind compilation\nbin/vite dev            # Vite Ruby's hot-reloading dev s…</code></pre>"
+    },
+    {
+      "link": "https://mattbrictson.com/blog/turbo-modal",
+      "title": "Build a modal form with Rails, Turbo, and the dialog element",
+      "description": "I’ll explain the differences and benefits of Turbo Streams vs Turbo Frames in this HTML-first, test-driven tutorial. Only one line of JavaScript needed! Let’s test-drive I find that writing a simple test up front is a useful way to think through the user experience and document a to-do list for the implementation. Let’s write a quick system test to describe the behavior we want to see. require \"application_system_test_case\" class UsersTest < ApplicationSystemTestCase test \"create valid user via",
+      "date": "2026-12-18",
+      "topics": [
+        "modal-dialogs",
+        "testing"
+      ],
+      "description_html": "<p>I’ll explain the differences and benefits of Turbo Streams vs Turbo Frames in this HTML-first, test-driven tutorial. Only one line of JavaScript needed!</p><h2>Let’s test-drive</h2> <p>I find that writing a simple test up front is a useful way to think through the user experience and document a to-do list for the implementation. Let’s write a quick system test to describe the behavior we want to see.</p> <pre><code>require \"application_system_test_case\"\n\nclass UsersTest &lt; ApplicationSystemTestCase\n  test \"create valid user via m…</code></pre>"
+    }
+  ]
+}

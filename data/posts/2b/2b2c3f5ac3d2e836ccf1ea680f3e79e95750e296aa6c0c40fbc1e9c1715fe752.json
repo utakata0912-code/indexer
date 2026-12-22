@@ -1,0 +1,35 @@
+{
+  "url": "https://bernsteinbear.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss",
+      "title": "Looking at IR is good, actually",
+      "description": "Originally published on Rails At Scale . Pencils up! We were looking at some squirrelly code in our moribund Ruby monolith when we noticed a PR that added some code that looked like this: def do_a_thing ( x ) if true . equal? ( x ) do_something else do_something_else_idk end end Now, true.equal?(x) is not normally considered idiomatic Ruby code. People typically do if x , or if true == x if they really care that the thing is true and not some other truthy object. This kicked off a discussion on",
+      "date": "2026-12-11",
+      "topics": [
+        "ruby"
+      ],
+      "description_html": "<p><em>Originally published on <a href=\"https://railsatscale.com/2026-12-11-looking-at-ir-is-good-actually/\">Rails At Scale</a>.</em></p> <p>Pencils up!</p> <p>We were looking at some squirrelly code in our moribund Ruby monolith when we noticed a PR that added some code that looked like this:</p> <pre><code>def do_a_thing(x)\n  if true.equal?(x)\n    do_something\n  else\n    do_something_else_idk\n  end\nend\n</code></pre> <p>Now, <code>true.equal?(x)</code> is not normally considered idiomatic Ruby code. People typically do <code>if x</code>, or <code>if true == x</code> if they really care that the thing is <code>true</code> and not some other truthy object.</p> <p>This kicked off a discussion on the Ruby a…</p>"
+    },
+    {
+      "link": "https://bernsteinbear.com/blog/lsra-datalog/?utm_source=rss",
+      "title": "Linear scan register allocation in Datalog",
+      "description": "Note: This was supposed to be published basically immediately after PLDI 2026 but I got hung up on posting it because I am not a Datalog native like Yannis is and I like understanding everything I post. But I guess that’s what expert co-authors are for, right? It’s a little rough but it’s been so long that the editing is holding up the posting. Happy reading. Last year I wrote my first register allocator : a small linear scan implementation in Ruby on SSA. Immediately after publishing the post,",
+      "date": "2026-11-21",
+      "topics": [
+        "memory-management"
+      ],
+      "description_html": "<p><em>Note: This was supposed to be published basically immediately after PLDI 2026 but I got hung up on posting it because I am not a Datalog native like Yannis is and I like understanding everything I post. But I guess that’s what expert co-authors are for, right? It’s a little rough but it’s been so long that the editing is holding up the posting. Happy reading.</em></p> <p>Last year I wrote <a href=\"https://bernsteinbear.com/blog/linear-scan\">my first register allocator</a>: a small linear scan implementation in Ruby on SSA. Immediately after publishing the post, I…</p>"
+    },
+    {
+      "link": "https://bernsteinbear.com/blog/inside-pypy-first-contact-with-rpython/?utm_source=rss",
+      "title": "Inside PyPy: first contact with RPython",
+      "description": "I get restless now and then and I want to implement a programming language. Then after mustering the resolve, I stew, for there is no good implementation language. 1 What am I to do, build my own programming language so that I can then use it to implement the first language? So I go back to modifying an existing implementation instead. There do exist established general-purpose tools for building fast programming language implementations: RPython, which has PyPy (Python) as its primary success s",
+      "date": "2026-11-19",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>I get restless now and then and I want to implement a programming language. Then after mustering the resolve, I stew, for there is no good implementation language.<a href=\"https://bernsteinbear.com/blog/inside-pypy-first-contact-with-rpython/?utm_source=rss#fn:come-at-me\">1</a> What am I to do, build my own programming language so that I can then use it to implement the first language? So I go back to modifying an existing implementation instead.</p> <p>There do exist established general-purpose tools for building fast programming language implementations:</p> <ul> <li>RPython, which has PyPy (Python) as its primary success st…</li></ul>"
+    }
+  ]
+}

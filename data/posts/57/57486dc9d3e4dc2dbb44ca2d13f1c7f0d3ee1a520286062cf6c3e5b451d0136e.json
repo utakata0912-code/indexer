@@ -1,0 +1,34 @@
+{
+  "url": "https://muxup.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://muxup.com/2026q2/minipost-at-agent",
+      "title": "Minipost: at-agent",
+      "description": "Motivation Like most people, I've been playing with agents to see where they're helpful, where they're not, and what kind of workflows are a good match for me. One area I've found friction is in iterating on a piece of code - written by me or otherwise. I can describe the relevant section and my question/request in command line chat, but it would be better to do so directly inline and have the LLM pick it up. at-agent is a super minimal approach for picking out such directives from your worktree",
+      "date": "2026-05-31",
+      "topics": [
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://muxup.com/shandbox",
+      "title": "shandbox",
+      "description": "shandbox is a simple Linux sandboxing script that serves my needs well. Perhaps it works for you too? No dependencies between a shell and util-linux ( unshare and nsenter ). In short, it aims to provide fairly good isolation for personal files (i.e. your $HOME ) while being very convenient for day to day use. It's designed to be run as an unprivileged user - as long as you can make new namespaces you should be good to go. By default /home/youruser/sandbox shows up as /home/sandbox within the san",
+      "date": "2026-05-26",
+      "topics": [
+        "sandboxing"
+      ]
+    },
+    {
+      "link": "https://muxup.com/building-32-bit-risc-v-sysroots-and-images-with-yocto",
+      "title": "Building 32-bit RISC-V sysroots and images with Yocto",
+      "description": "Thanks to the Debian 64-bit RISC-V port it's really easy to build a sysroot appropriate for cross-compiling Clang/LLVM and its separate test suite . Either use my rootless-deboostrap-wrapper script or the command I documented in LLVM's cross-compilation instructions , being sure to see the note on working around a Ninja dependency issue . For a bootable QEMU image, Debian-based recipes are similarly straightforward . But we don't have the luxury of a precompiled distribution for 32-bit RISC-V an",
+      "date": "2026-05-18",
+      "topics": [
+        "risc-v",
+        "clang-llvm",
+        "virtualization"
+      ]
+    }
+  ]
+}

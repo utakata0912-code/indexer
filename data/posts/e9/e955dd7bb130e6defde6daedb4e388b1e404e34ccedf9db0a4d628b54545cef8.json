@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.bencope.land/rss/",
+  "posts": [
+    {
+      "link": "https://blog.bencope.land/where-the-compiler-stops/",
+      "title": "Where the Compiler Stops",
+      "description": "Google recently published a piece titled \" Why Go is an ideal language for AI-assisted software engineering. \" I recommend giving it a read. It makes a compelling, practical point that anyone building production systems with LLMs eventually collides with: when machines write code, the primary bottleneck shifts from writability to verification. Python is unmatched for human prototyping, but in an automated generation loop, dynamic typing and implicit runtime state are liabilities. Go solves this",
+      "date": "2026-08-16",
+      "topics": [
+        "compilers",
+        "ai-coding",
+        "golang"
+      ],
+      "description_html": "<p>Google recently published a piece titled \"<a href=\"https://developers.googleblog.com/why-go-is-an-ideal-language-for-ai-assisted-software-engineering/?ref=blog.bencope.land\">Why Go is an ideal language for AI-assisted software engineering.</a>\" I recommend giving it a read. It makes a compelling, practical point that anyone building production systems with LLMs eventually collides with: when machines write code, the primary bottleneck shifts from writability to verification.</p><p>Python is unmatched for human prototyping, but in an automated generation loop, dynamic typing and implicit runtime state are liabilities. Go solves this by…</p>"
+    },
+    {
+      "link": "https://blog.bencope.land/ai-constraint-and-application-2/",
+      "title": "AI, Constraint, and Application",
+      "description": "I've been blogging recently about the principles and philosophy behind our agentic AI system called MOTHER. The whole thing started from a handful of design constraints necessary for our agentic system to be an organic piece of our wider architecture: purely serverless with no long-running processes, event-driven and reactive, immutable and event-sourced as an audit trail in an industry where compliance and correctness matter. These constraints rose naturally from our existing system and our dom",
+      "date": "2026-04-21",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I've been blogging recently about the principles and philosophy behind our agentic AI system called MOTHER. The whole thing started from a handful of design constraints necessary for our agentic system to be an organic piece of our wider architecture: purely serverless with no long-running processes, event-driven and reactive, immutable and event-sourced as an audit trail in an industry where compliance and correctness matter. These constraints rose naturally from our existing system and our dom…</p>"
+    },
+    {
+      "link": "https://blog.bencope.land/mother-metaprogramming-and-the-meta-language/",
+      "title": "MOTHER, Metaprogramming, and the Meta Language",
+      "description": "I've written about MOTHER's philosophy and its mechanics . This post is about what I realized after I had some time to step back and reflect on the system once it was in place. MOTHER is a metaprogramming system. Literally. It synthesizes programs and executes them immediately within the same runtime. The LLM receives a natural language objective and produces an execution graph composed of typed steps expressed as F# discriminated unions. These unions form a small domain-specific language (DSL)",
+      "date": "2026-03-12",
+      "topics": [
+        "programming-languages",
+        "ai-coding"
+      ],
+      "description_html": "<p>I've written about MOTHER's <a href=\"https://blog.bencope.land/agentic-ai-built-on-functional-and-reactive-principles/\">philosophy</a> and its <a href=\"https://blog.bencope.land/anatomy-of-a-reactive-agentic-ai-system-the-life-of-a-request-in-mother/\">mechanics</a>. This post is about what I realized after I had some time to step back and reflect on the system once it was in place.</p><p>MOTHER is a metaprogramming system. Literally. It synthesizes programs and executes them immediately within the same runtime.</p><p>The LLM receives a natural language objective and produces an execution graph composed of typed steps expressed as F# discriminated unions. These unions form a small domain-specific language (DSL) des…</p>"
+    }
+  ]
+}

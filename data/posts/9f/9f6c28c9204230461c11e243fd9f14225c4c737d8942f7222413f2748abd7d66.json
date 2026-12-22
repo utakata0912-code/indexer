@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.theincredibleholk.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://theincredibleholk.org/blog/2026/12/03/new-life-for-old-earbuds/",
+      "title": "New Life for Old Earbuds",
+      "description": "Way back when it was courageous to remove 3.5mm jacks from phones I got myself a pair of earbuds I liked a lot. They were the Libratone Q Adapt in-ear earbuds. They worked really well for me. I prefer earbuds to the bulkier over-the-ear headphones. They used a USB-C connector so they worked with modern phones and I didn't have to deal with Bluetooth pairing or charging batteries. Best of all, even in such a small package they had active noise cancellation which was especially great when listenin",
+      "date": "2026-12-03",
+      "topics": [
+        "headphones"
+      ],
+      "description_html": "<p>Way back when it was courageous to remove 3.5mm jacks from phones I got myself a pair of earbuds I liked a lot. They were the Libratone Q Adapt in-ear earbuds. They worked really well for me. I prefer earbuds to the bulkier over-the-ear headphones. They used a USB-C connector so they worked with modern phones and I didn't have to deal with Bluetooth pairing or charging batteries. Best of all, even in such a small package they had active noise cancellation which was especially great when listenin…</p>"
+    },
+    {
+      "link": "https://theincredibleholk.org/blog/2026/08/15/my-prompt-from-1997/",
+      "title": "My Prompt from 1997",
+      "description": "I'm feeling pretty vindicated on behalf of my fourteen-year-old self. Back in 1997, I was nerdy kid who loved computer games, programming, etc. To me the pinnacle of programming was to be a game programmer. I read books like The Black Art of 3D Game Programming and hung out on newsgroups like rec.games.programmer . 1 One day I came across a post entitled \" The BEST Programming Language .\" It posed the question: Did you ever get sick and tired of all [...] the unneeded jargon and constant repetit",
+      "date": "2026-08-15",
+      "topics": [
+        "programming-languages",
+        "retro-gaming",
+        "programming"
+      ],
+      "description_html": "<p>I'm feeling pretty vindicated on behalf of my fourteen-year-old self. Back in 1997, I was nerdy kid who loved computer games, programming, etc. To me the pinnacle of programming was to be a game programmer. I read books like <a href=\"https://archive.org/details/BlackArt3DEBook\">The Black Art of 3D Game Programming</a> and hung out on newsgroups like <code>rec.games.programmer</code>.<a href=\"https://theincredibleholk.org/blog/2026/08/15/my-prompt-from-1997/#usenet\">1</a> One day I came across a post entitled \"<a href=\"https://groups.google.com/g/rec.games.programmer/c/nmNUw0ZnC-0/m/BUBeHQeodewJ\">The BEST Programming Language</a> <a href=\"https://web.archive.org/web/20260815205752/https://groups.google.com/g/rec.games.programmer/c/nmNUw0ZnC-0/m/BUBeHQeodewJ\"></a>.\" It posed the question:</p> <blockquote> <p>Did you ever get sick and tired of all [...] the unneeded jargon and constant repetitous…</p></blockquote>"
+    },
+    {
+      "link": "https://theincredibleholk.org/blog/2024/08/26/anonymous-impls/",
+      "title": "Anonymous Impls",
+      "description": "I often find myself writing a function that internally defines a struct just so I can implement a trait on it and return that type as an impl Trait . To see what I mean, let's look at a concrete example. We'll write a function that takes an iterator that yields, for example, 1, 2, 3, 4 and returns a new iterator that yields (1, 2), (3, 4). /// Assumes the input iterator yields an even number of elements. fn adjacent_pairs <I: Iterator>(xs: I) -> impl Iterator<Item = I:: Item> { struct Pairs<I: I",
+      "date": "2024-08-26",
+      "topics": [
+        "structs"
+      ],
+      "description_html": "<p>I often find myself writing a function that internally defines a struct just so I can implement a trait on it and return that type as an <code>impl Trait</code>. To see what I mean, let's look at a concrete example. We'll write a function that takes an iterator that yields, for example, 1, 2, 3, 4 and returns a new iterator that yields (1, 2), (3, 4).</p> <pre>/// Assumes the input iterator yields an even number of elements.\nfn adjacent_pairs&lt;I: Iterator&gt;(xs: I) -&gt; impl Iterator&lt;Item = I::Item&gt; {\n    struct Pairs&lt;I: Iter…</pre>"
+    }
+  ]
+}

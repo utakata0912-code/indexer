@@ -1,0 +1,32 @@
+{
+  "url": "https://www.sfrt.io/rss/",
+  "posts": [
+    {
+      "link": "https://www.sfrt.io/74-dlthub-jobs-moved-to-snowflake-10-stayed-where-they-were/",
+      "title": "74 dltHub jobs moved to dltHub on Snowflake. 10 stayed where they were.",
+      "description": "TL/DR: Out of my 84 dltHub jobs, I moved 74 onto Snowflake container services (SPCS). The remaining 10 stay on dltHub for a specific reason each. SPCS wins when the job sits next to Snowflake, while dltHub wins when the job runs very often or has nothing to do with Snowflake at all. dltHub recently went onto the Snowflake Marketplace. That means, the dltHub harness can now build pipelines on SPCS containers: dltHub on Snowpark: new data without a new approval path dltHub now runs inside your Sno",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<img src=\"https://storage.ghost.io/c/7d/94/7d942fe1-7868-4a1a-b2c9-4eb415b1a546/content/images/2026/12/dlthub_spcs_crossroads.png\" alt=\"74 dltHub jobs moved to dltHub on Snowflake. 10 stayed where they were.\"><p>TL/DR: Out of my 84 dltHub jobs, I moved 74 onto Snowflake container services (SPCS). The remaining 10 stay on dltHub for a specific reason each. SPCS wins when the job sits next to Snowflake, while dltHub wins when the job runs very often or has nothing to do with Snowflake at all.</p><p>dltHub recently went onto the Snowflake Marketplace. That means, the dltHub harness can now build pipelines on SPCS containers:</p><a href=\"https://dlthub.com/blog/dlthub-on-snowpark-container-services?ref=sfrt.io\">dltHub on Snowpark: new data without a new approval pathdltHub now runs inside your Snowfl…</a>"
+    },
+    {
+      "link": "https://www.sfrt.io/my-pipeline-inspector-got-hands-retrying-and-fixing-failed-dlthub-jobs-with-a-cortex-agent/",
+      "title": "My pipeline inspector got hands: retrying and fixing failed dltHub jobs with a Cortex agent",
+      "description": "TL/DR: the Cortex agent I built for failed dltHub jobs has grown hands. When something gets flaky it fires a single retry. When the bug sits in code or config or the pipeline simply needs s slight adjustment for whatever reason, it edits the repo, deploys the updated pipeline, and re-runs the job. And undoes the whole thing if that run fails 😅 In a previous post I approached self-healing pipelines by creating a job inspector for dlt pipelines: when a dltHub job fails, the job.fail trigger spawns",
+      "date": "2026-11-06",
+      "topics": [
+        "pipelines",
+        "retries"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/7d/94/7d942fe1-7868-4a1a-b2c9-4eb415b1a546/content/images/2026/11/nightly_agent.png\" alt=\"My pipeline inspector got hands: retrying and fixing failed dltHub jobs with a Cortex agent\"><p>TL/DR: the Cortex agent I built for failed dltHub jobs has grown hands. When something gets flaky it fires a single retry. When the bug sits in code or config or the pipeline simply needs s slight adjustment for whatever reason, it edits the repo, deploys the updated pipeline, and re-runs the job. And undoes the whole thing if that run fails 😅</p><p>In a previous post I approached self-healing pipelines by creating a job inspector for dlt pipelines: when a dltHub job fails, the <code>job.fail</code> trigger spawns…</p>"
+    },
+    {
+      "link": "https://www.sfrt.io/snowflakes-ai_parse_document-got-an-agentic-mode/",
+      "title": "Snowflake's AI_PARSE_DOCUMENT got an agentic mode",
+      "description": "TL/DR: Snowflake's AI_PARSE_DOCUMENT now has an AGENTIC mode. It classifies the charts, diagrams, tables and infographics inside a document, writes a summary of each, and hands that back alongside extracted text. I ran it over my SharePoint library that feeds one of my Cortex Search services. Measured cost: 8.18 credits per 1,000 pages (OCR at 0.68). Slide decks were the only place it earned the difference, my PDFs had nothing worth describing 😅 I learned two things not mentioned in the docs: im",
+      "date": "2026-11-04",
+      "topics": [],
+      "description_html": "<img src=\"https://storage.ghost.io/c/7d/94/7d942fe1-7868-4a1a-b2c9-4eb415b1a546/content/images/2026/11/book_charts.png\" alt=\"Snowflake's AI_PARSE_DOCUMENT got an agentic mode\"><p>TL/DR: Snowflake's <code>AI_PARSE_DOCUMENT</code> now has an <code>AGENTIC</code> mode. It classifies the charts, diagrams, tables and infographics inside a document, writes a summary of each, and hands that back alongside extracted text. I ran it over my SharePoint library that feeds one of my Cortex Search services. Measured cost: 8.18 credits per 1,000 pages (OCR at 0.68). Slide decks were the only place it earned the difference, my PDFs had nothing worth describing 😅 </p><p>I learned two things not mentioned in the docs: im…</p>"
+    }
+  ]
+}

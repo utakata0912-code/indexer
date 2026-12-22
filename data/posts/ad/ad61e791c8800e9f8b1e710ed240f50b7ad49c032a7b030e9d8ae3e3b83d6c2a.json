@@ -1,0 +1,35 @@
+{
+  "url": "https://shiny.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://shiny.bearblog.dev/substance-painter-same-fill-per-uv-island/",
+      "title": "Substance Painter: Same-fill per UV Island",
+      "description": "I often want to fill every UV island('s bounding rectangle) with the same fill, repeated on each island independently, and stretched from square to island-shape as much as needed. An example would be applying a linear gradient to hair cards: white at the top and black at the bottom of every island. So far as I know Substance painter lacks the means to do this itself, but the combination of Substance + Blender can do it. Create an additional UV layout in Blender where every hair card fills the en",
+      "date": "2026-12-06",
+      "topics": [
+        "crafts"
+      ],
+      "description_html": "<p>I often want to fill every UV island('s bounding rectangle) with the same fill, repeated on each island independently, and stretched from square to island-shape as much as needed.</p> <p>An example would be applying a linear gradient to hair cards: white at the top and black at the bottom of every island.</p> <p>So far as I know Substance painter lacks the means to do this itself, but the combination of Substance + Blender can do it.</p> <ol> <li>Create an additional UV layout in Blender where every hair card fills the en…</li></ol>"
+    },
+    {
+      "link": "https://shiny.bearblog.dev/mesh-border-distance/",
+      "title": "Mesh Border Distance Masking",
+      "description": "Sometimes I want to mask faces along the boundary of a mesh: faces around openings, for example. The mask could be used for generating UV islands, exported as a texture or something else. As always, open the images in a new tab to view full size. Finding Edges The boundary of the mesh is anywhere there's an edge that only has a face on one side of it, so let's start there. We'll find the edges, edge vertices, and then the distance from any vertex to the nearest edge vertex (distance measured in",
+      "date": "2026-08-01",
+      "topics": [
+        "distances"
+      ],
+      "description_html": "<p>Sometimes I want to mask faces along the boundary of a mesh: faces around openings, for example. The mask could be used for generating UV islands, exported as a texture or something else.</p> <p>As always, open the images in a new tab to view full size.</p> <p><img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/shiny/mesh-border-distance-example.webp\" alt=\"mesh-border-distance-example\"></p> <p><img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/shiny/mesh-border-distance-modifier2.webp\" alt=\"mesh-border-distance-modifier\"></p> <h2>Finding Edges</h2><p>The boundary of the mesh is anywhere there's an edge that only has a face on one side of it, so let's start there.</p> <p>We'll find the edges, edge vertices, and then the distance from any vertex to the nearest edge vertex (distance measured in u…</p>"
+    },
+    {
+      "link": "https://shiny.bearblog.dev/cats-apply-rest-pose-behavior/",
+      "title": "CATS Apply Rest Pose Behavior",
+      "description": "TL;DR CATS' Apply Rest Pose only applies to meshes parented to the armature, rather than any mesh with an Armature Deform modifier. If you Apply Rest Pose and your meshes all jump back to their old position, this could be why. CATS does not apply the changes to any mesh using the armature via Armature Deform modifiers. The meshes need to be children of the armature.",
+      "date": "2025-07-23",
+      "topics": [
+        "cats"
+      ],
+      "description_html": "<p>TL;DR CATS' <em>Apply Rest Pose</em> only applies to meshes parented to the armature, rather than any mesh with an <em>Armature Deform</em> modifier.</p> <p>If you <em>Apply Rest Pose</em> and your meshes all jump back to their old position, this could be why. CATS does not apply the changes to any mesh using the armature via <em>Armature Deform</em> modifiers. The meshes need to be children of the armature.</p> "
+    }
+  ]
+}

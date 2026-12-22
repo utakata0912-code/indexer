@@ -1,0 +1,36 @@
+{
+  "url": "https://hondu.co/feed.xml",
+  "posts": [
+    {
+      "link": "http://hondu.co/blog/building-systems-software",
+      "title": "Building (systems) software with Nix",
+      "description": "Something I found incredibly frustrating when I started programming was that I could not spend more time building projects and instead had to fight with errors that seemed like a distraction. These major time sinks didn’t seem more than an inconvenience that were preventing me from making progress and focus on the fun stuff . Even worse, pretty often what used to work would stop to and it would not be clear why. At the time, I didn’t have the knowledge to even hypothesise what might have happene",
+      "date": "2026-07-26",
+      "topics": [
+        "nix",
+        "programming",
+        "software-engineering"
+      ]
+    },
+    {
+      "link": "http://hondu.co/blog/profiling-with-signals",
+      "title": "Profiling with signals",
+      "description": "Sampling profilers periodically fetch the stacktrace of the application under observation. Historically, this has been from within the process, in-band, using signals. In fact, there’s a signal dedicated for this sole purpose, SIGPROF . We can register a signal handler for it that would retrieve the current stack. This stack could then be added to some data structure and eventually, the generated profile can be written somewhere, such as on disk. Advantages of signal-based profiling Assuming tha",
+      "date": "2023-05-14",
+      "topics": [
+        "profiling"
+      ]
+    },
+    {
+      "link": "http://hondu.co/blog/efficiently-writing-binary-data-golang",
+      "title": "Efficiently writing binary data in Go",
+      "description": "Or, speeding up writing binary data in Go by 14x. Code here . On many ocassions, we need to serialise some data structure. For example, when sending information over the network, caching the result of an expensive operation, or when we want compatibility with other runtimes. There are many libraries at our disposal written in C or exposing a C-compliant ABI, such as what we can do in C++, Rust, and many other languages. C is the lingua franca of programming This observation and many other insigh",
+      "date": "2023-03-07",
+      "topics": [
+        "golang",
+        "low-level-programming",
+        "performance"
+      ]
+    }
+  ]
+}

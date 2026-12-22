@@ -1,0 +1,37 @@
+{
+  "url": "https://wsmoak.net/feed.xml",
+  "posts": [
+    {
+      "link": "http://wsmoak.github.io/2026/11/29/claude-code-langfuse-plugin-egress-proxy.html",
+      "title": "The Langfuse Plugin for Claude Code, Side by Side with OTel, and Behind an Egress Proxy",
+      "description": "In the last post I got Claude Code’s own OpenTelemetry traces into a self-hosted Langfuse, with a small collector config to put prompts and tool output where Langfuse shows them. The one thing missing was Claude’s replies. Langfuse’s plugin rebuilds turns from the session transcript instead, so I installed it next to the OTel setup, sent both into the same project, and compared them. Then I worked out how to roll the plugin out in a shared dev image where Langfuse sits behind an egress proxy. In",
+      "date": "2026-11-29",
+      "topics": [
+        "ai-coding",
+        "claude"
+      ],
+      "description_html": "<p>In the <a href=\"http://wsmoak.github.io/2026/11/29/claude-code-otel-traces-langfuse.html\">last post</a> I got Claude Code’s own OpenTelemetry traces into a self-hosted Langfuse, with a small collector config to put prompts and tool output where Langfuse shows them. The one thing missing was Claude’s replies. Langfuse’s <a href=\"https://langfuse.com/integrations/developer-tools/claude-code\">plugin</a> rebuilds turns from the session transcript instead, so I installed it next to the OTel setup, sent both into the same project, and compared them. Then I worked out how to roll the plugin out in a shared dev image where Langfuse sits behind an egress proxy.</p> <h2>In…</h2>"
+    },
+    {
+      "link": "http://wsmoak.github.io/2026/11/29/claude-code-otel-traces-langfuse.html",
+      "title": "Claude Code OpenTelemetry Traces in Self-Hosted Langfuse",
+      "description": "I wanted to see my Claude Code sessions in Langfuse : every turn, every model call, every tool call, with tokens and cost. Langfuse’s documented answer is a plugin that runs as a Stop hook. After each response it reads the session transcript and ships the turn. That works, but I wanted Claude Code’s own OpenTelemetry export to do the job. It mostly works. Here’s the setup, what arrives, the OpenTelemetry Collector config that fills in most of the blanks, and a logs-to-traces bridge in the same c",
+      "date": "2026-11-29",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>I wanted to see my Claude Code sessions in <a href=\"https://langfuse.com\">Langfuse</a>: every turn, every model call, every tool call, with tokens and cost. Langfuse’s documented answer is a <a href=\"https://langfuse.com/integrations/developer-tools/claude-code\">plugin</a> that runs as a Stop hook. After each response it reads the session transcript and ships the turn. That works, but I wanted Claude Code’s own OpenTelemetry export to do the job.</p> <p>It mostly works. Here’s the setup, what arrives, the OpenTelemetry Collector config that fills in most of the blanks, and a logs-to-traces bridge in the same co…</p>"
+    },
+    {
+      "link": "http://wsmoak.github.io/2026/11/28/repowise-on-devsy.html",
+      "title": "Repowise on a Real Codebase: Exploring Devsy",
+      "description": "In the first post I set up Repowise on a four-file Python project. It worked, but there wasn’t much for it to find. This time I pointed it at Devsy: about 2,800 code files and 430,000 lines, with a Go CLI and agent, a TypeScript/Svelte desktop app, and a docs site. I didn’t have a change in mind, so this post is exploration: what Repowise sets up for Claude Code, what its MCP tools say about Devsy, and where I checked its answers and found them right or wrong. What init sets up for Claude Code r",
+      "date": "2026-11-28",
+      "topics": [
+        "ai-coding",
+        "claude-code"
+      ],
+      "description_html": "<p>In the <a href=\"http://wsmoak.github.io/2026/11/24/repowise-local-code-health.html\">first post</a> I set up <a href=\"https://github.com/repowise-dev/repowise\">Repowise</a> on a four-file Python project. It worked, but there wasn’t much for it to find. This time I pointed it at Devsy: about 2,800 code files and 430,000 lines, with a Go CLI and agent, a TypeScript/Svelte desktop app, and a docs site.</p> <p>I didn’t have a change in mind, so this post is exploration: what Repowise sets up for Claude Code, what its MCP tools say about Devsy, and where I checked its answers and found them right or wrong.</p> <h2>What <code>init</code> sets up for Claude Code</h2> <p><code>r…</code></p>"
+    }
+  ]
+}

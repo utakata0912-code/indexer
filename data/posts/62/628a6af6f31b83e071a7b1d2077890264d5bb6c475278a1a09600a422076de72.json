@@ -1,0 +1,35 @@
+{
+  "url": "https://www.travelneil.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://www.travelneil.com/talking-to-the-winapi-in-rust.html",
+      "title": "Talking to Win32 in Rust",
+      "description": "I've done some dabbling in the Rust programming language in the past, so when a friend asked me if knew a way to force a VLC to the foreground in Windows with Rust, my answer was \"yeah, probably\". Of course, I got curious, so I wasn't willing to just let it lie--I started digging into it, and tried to figure it out for myself. Planning 🔗 Doing anything involving windows in Windows inevitably requires talking to the Win32 API, which means either programming in C/C++, or using a bindings library t",
+      "date": "2026-08-22",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>I've <a href=\"https://github.com/pingzing/articulator\">done</a> <a href=\"https://github.com/pingzing/voicepipe\">some</a> <a href=\"https://github.com/pingzing/oxide-skies/tree/master/src\">dabbling</a> in <a href=\"https://www.rust-lang.org/en-US/\">the Rust programming language</a> in the past, so when a friend asked me if knew a way to force a VLC to the foreground in Windows with Rust, my answer was \"yeah, probably\".</p> <p>Of course, I got curious, so I wasn't willing to just let it lie--I started digging into it, and tried to figure it out for myself.</p> <h2>Planning<a href=\"https://www.travelneil.com/talking-to-the-winapi-in-rust.html#planning\">🔗</a></h2> <p>Doing anything involving windows in Windows inevitably requires talking to the Win32 API, which means either programming in C/C++, or using a bindings library to…</p>"
+    },
+    {
+      "link": "https://www.travelneil.com/sharing-code-with-a-pcl-in-monogame.html",
+      "title": "Sharing Code with a PCL in MonoGame",
+      "description": "I've dabbled briefly with making games in the past. I've tried Unity , LÖVE , XNA and it's more modern successor MonoGame . I rarely get very far, but it's always a fun little exercise. This time around, I'm trying to make a more determined stab at it with MonoGame. So far, I've made it further than I ever have before--I actually have working collision! For this little experiment, I decided to give MonoGame another try because I'm a big ol' C# fanboy, and Lua made me angry. One thing that bit me",
+      "date": "2026-08-22",
+      "topics": [
+        "retro-gaming"
+      ],
+      "description_html": "<p>I've dabbled briefly with making games in the past. I've tried <a href=\"https://unity3d.com/\">Unity</a>, <a href=\"https://love2d.org/\">LÖVE</a>, XNA and it's more modern successor <a href=\"http://www.monogame.net/\">MonoGame</a>. I rarely get very far, but it's always a fun little exercise. This time around, I'm trying to make a more determined stab at it with MonoGame. So far, I've made it further than I ever have before--I actually have working collision!</p> <p><img alt=\"Animated game collision example\" src=\"https://www.travelneil.com/images/early-collision-test-02.gif\"></p> <p>For this little experiment, I decided to give <a href=\"http://www.monogame.net/\">MonoGame</a> another try because I'm a big ol' C# fanboy, and Lua made me angry. One thing that bit me pr…</p>"
+    },
+    {
+      "link": "https://www.travelneil.com/wndproc-in-uwp.html",
+      "title": "Accessing the WndProc in a UWP Application",
+      "description": "I was putting together a Raspberry Pi-powered bus schedule board running Windows 10 IoT the other day, when I realized that if I didn't want the thing blinding me while I tried to sleep, I needed some way to control the screen's brightness. Eventually, I found the required Windows registry keys to configure the display timeout. Unfortunately, turning the display off just made it go black–it didn't actually turn off the backlight. Some more investigation eventually yielded a method to control thi",
+      "date": "2026-08-22",
+      "topics": [
+        "brightness"
+      ],
+      "description_html": "<p>I was putting together a <a href=\"https://github.com/pingzing/TrippitKiosk\">Raspberry Pi-powered bus schedule board</a> running Windows 10 IoT the other day, when I realized that if I didn't want the thing blinding me while I tried to sleep, I needed some way to control the screen's brightness. Eventually, I found the required Windows registry keys to configure the display timeout. Unfortunately, turning the display off just made it go black–it didn't actually turn off the backlight. Some more investigation eventually yielded a method to control thi…</p>"
+    }
+  ]
+}

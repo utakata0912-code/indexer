@@ -1,0 +1,40 @@
+{
+  "url": "https://blog.iluxav.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.iluxav.com/ply-lightweight-container-runtime-linux",
+      "title": "I wanted a simpler way to run apps on a VPS, so I built ply",
+      "description": "In August, I sat down to put a small app on a $6 droplet. A Next.js frontend, a Redis, that's it. Three hours later the app was running, and I realized almost none of those three hours had anything to do with the app. Docker had to be installed and kept running. There was a Dockerfile I'd copied from another project and didn't fully trust. A compose file. Then I wanted deploys that didn't involve me SSHing in, so I looked at the usual tools for that, and the first one I checked wanted 2 CPUs and",
+      "date": "2026-09-07",
+      "topics": [
+        "docker",
+        "deployment",
+        "containers"
+      ],
+      "description_html": "<p>In August, I sat down to put a small app on a $6 droplet. A Next.js frontend, a Redis, that's it. Three hours later the app was running, and I realized almost none of those three hours had anything to do with the app. Docker had to be installed and kept running. There was a Dockerfile I'd copied from another project and didn't fully trust. A compose file. Then I wanted deploys that didn't involve me SSHing in, so I looked at the usual tools for that, and the first one I checked wanted 2 CPUs and…</p>"
+    },
+    {
+      "link": "https://blog.iluxav.com/do-we-really-need-mcp",
+      "title": "Do we really need MCP?",
+      "description": "Before anything else, one clarification, because without it this whole post turns into a strawman: I'm talking only about MCP servers that run locally , on the same machine as the agent. The npx whatever-mcp kind that talks to your database, your files, your infrastructure. Remote MCP servers in the cloud, the kind that give a browser agent OAuth access to some SaaS, solve a different problem, and I have no argument with them. If that's your use case, this post is not about you. Ok. So here is w",
+      "date": "2026-08-03",
+      "topics": [
+        "mcp",
+        "ai-agents"
+      ],
+      "description_html": "<p>Before anything else, one clarification, because without it this whole post turns into a strawman: I'm talking only about MCP servers that run <strong>locally</strong>, on the same machine as the agent. The <code>npx whatever-mcp</code> kind that talks to your database, your files, your infrastructure. Remote MCP servers in the cloud, the kind that give a browser agent OAuth access to some SaaS, solve a different problem, and I have no argument with them. If that's your use case, this post is not about you.</p> <p>Ok. So here is wh…</p>"
+    },
+    {
+      "link": "https://blog.iluxav.com/the-attack-was-authorized-the-missing-security-boundary-for-ai-agents",
+      "title": "The Attack Was Authorized: The Missing Security Boundary for AI Agents",
+      "description": "The Attack Was Authorized: The Missing Security Boundary for AI Agents Give an AI agent access to GitHub—or to any API or MCP server authenticated with a bearer credential—and the agent receives authority to act in your name. The credential may not sit inside the model's context. A well-designed system might keep it in the agent runtime, a tool, or a credential broker. But the downstream API sees the same thing: a valid caller making an allowed request. It cannot see whether you intended that pa",
+      "date": "2026-07-23",
+      "topics": [
+        "ai-security",
+        "authentication",
+        "ai-agents"
+      ],
+      "description_html": "<h1>The Attack Was Authorized: The Missing Security Boundary for AI Agents</h1> <p>Give an AI agent access to GitHub—or to any API or MCP server authenticated with a bearer credential—and the agent receives authority to act in your name.</p> <p>The credential may not sit inside the model's context. A well-designed system might keep it in the agent runtime, a tool, or a credential broker. But the downstream API sees the same thing: a valid caller making an allowed request. It cannot see whether you intended that pa…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://ivdl.co.za/index.xml",
+  "posts": [
+    {
+      "link": "http://ivdl.co.za/posts/2026-09-12-rosetta/",
+      "title": "Manually installing Rosetta on Mac OS",
+      "description": "Installation To install Rosetta on Mac OS, run the following in the terminal: softwareupdate --install-rosetta Type ‘A’ at the prompt, and press enter. Stardew Valley This is also the fix for running Stardew Valley on Mac OS. If you see the error on startup saying “OS Error: 0”, then this is the fix you’re looking for. Just install Rosetta and run the game. No need to reboot.",
+      "date": "2026-09-12",
+      "topics": [
+        "mac",
+        "software-installation",
+        "gaming"
+      ],
+      "description_html": "<h2> Installation </h2> <p>To install Rosetta on Mac OS, run the following in the terminal:</p> <pre><code>softwareupdate --install-rosetta\n</code></pre><p>Type ‘A’ at the prompt, and press enter.</p> <h2> Stardew Valley </h2> <p>This is also the fix for running Stardew Valley on Mac OS. If you see the error on startup saying “OS Error: 0”, then this is the fix you’re looking for. Just install Rosetta and run the game. No need to reboot.</p>"
+    },
+    {
+      "link": "http://ivdl.co.za/posts/2026-08-05-setting-up-wake-on-lan/",
+      "title": "Setting up Wake-on-LAN on Ubuntu 26.04",
+      "description": "This post assumes that: The target host is running Ubuntu 26.04 The source host is running MacOS with Homebrew installed Preparing the target host Find the interface (usually ethernet) you want to wake on. This is usually something like eth0 or enp8s0 . Also find the IP and MAC address. Create a SystemD unit to enable Wake-on-LAN (WoL) on boot: sudo vim /etc/systemd/system/wol.service Make sure to replace <interface> with the name of the interface you found above:",
+      "date": "2026-08-05",
+      "topics": [
+        "suspend-and-wake",
+        "network-configuration"
+      ],
+      "description_html": "<p>This post assumes that:</p> <ul> <li>The target host is running Ubuntu 26.04</li> <li>The source host is running MacOS with Homebrew installed</li> </ul> <h2> Preparing the target host </h2> <p>Find the interface (usually ethernet) you want to wake on. This is usually something like <code>eth0</code> or <code>enp8s0</code>. Also find the IP and MAC address.</p> <p>Create a SystemD unit to enable Wake-on-LAN (WoL) on boot:</p> <pre><code>sudo vim /etc/systemd/system/wol.service\n</code></pre><p>Make sure to replace <code>&lt;interface&gt;</code> with the name of the interface you found above:</p>"
+    },
+    {
+      "link": "http://ivdl.co.za/about/",
+      "title": "About",
+      "description": "I am a Senior PostgreSQL Engineer at Adyen. Prior to this, I was employed as a Senior Mission Critical engineer and Tech Lead at Conclusion Mission Critical, with a focus on highly resilient PostgreSQL clusters. I have a background in computer science, high performance computing and machine learning. This has guided my career interests towards profiling and tuning, and fault tolerant architecture. Connect with me on LinkedIn and consider followng my blog if you’re interested in PostgreSQL/Linux",
+      "date": "2026-07-11",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": "<p><img src=\"http://ivdl.co.za/wp-content/uploads/2026/07/profile-small.jpg\"></p> <p>I am a Senior PostgreSQL Engineer at Adyen. Prior to this, I was employed as a Senior Mission Critical engineer and Tech Lead at Conclusion Mission Critical, with a focus on highly resilient PostgreSQL clusters.</p> <p>I have a background in computer science, high performance computing and machine learning. This has guided my career interests towards profiling and tuning, and fault tolerant architecture.</p> <p>Connect with me on <a href=\"https://www.linkedin.com/in/ivdl/\">LinkedIn</a> and consider followng my <a href=\"https://ian.systems\">blog</a> if you’re interested in PostgreSQL/Linux…</p>"
+    }
+  ]
+}

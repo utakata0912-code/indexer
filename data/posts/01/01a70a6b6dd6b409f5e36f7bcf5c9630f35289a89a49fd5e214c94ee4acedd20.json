@@ -1,0 +1,37 @@
+{
+  "url": "https://organicdarius.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://organicdarius.com/blog/building-my-first-browser-extension/",
+      "title": "Building my first browser extension",
+      "description": "Sometimes a website is almost right, but not quite to your liking. Maybe an element is out of place, the colors feel wrong, or the font just doesn’t work for you. I run into that a lot. If you want to make a site feel more personal, a browser extension can be a solution. There are already such tools, but I was always curious about how to implement one. More for the joy of tinkering, but also seeing the steps it takes to get your extension listed. And maybe to keep control of my own code and keep",
+      "date": "2026-05-11",
+      "topics": [
+        "css",
+        "browsers"
+      ],
+      "description_html": "<p>Sometimes a website is almost right, but not quite to your liking. Maybe an element is out of place, the colors feel wrong, or the font just doesn’t work for you. I run into that a lot.</p> <p>If you want to make a site feel more personal, a browser extension can be a solution. There are already such tools, but I was always curious about how to implement one. <br> More for the joy of tinkering, but also seeing the steps it takes to get your extension listed. And maybe to keep control of my own code and keep…</p>"
+    },
+    {
+      "link": "https://organicdarius.com/blog/sse-clerk-and-rotating-tokens-a-debugging-story/",
+      "title": "SSE, Clerk, and rotating tokens: A debugging story",
+      "description": "This is the story of a subtle workflow error that polluted our logs and kept triggering pointless alerts. It lingered in the background long enough. I decided to track it down and fix it for good. Enough is enough. In my client’s system, we rely on Server-Sent Events (SSE) to stream web notifications to active users on our client apps. Something along this flow triggered 401 Unauthorized errors constantly. The SSE workflow Client app - opens a connection (type text/event-stream ) to receive thes",
+      "date": "2026-02-17",
+      "topics": [
+        "authentication"
+      ],
+      "description_html": "<p>This is the story of a subtle workflow error that polluted our logs and kept triggering pointless alerts. It lingered in the background long enough. I decided to track it down and fix it for good. Enough is enough.</p> <p>In my client’s system, we rely on <a href=\"https://en.wikipedia.org/wiki/Server-sent_events\">Server-Sent Events</a> (SSE) to stream web notifications to active users on our client apps. Something along this flow triggered 401 Unauthorized errors constantly.</p> <h2>The SSE workflow</h2> <ol> <li>Client app - opens a connection (type <code>text/event-stream</code>) to receive these…</li></ol>"
+    },
+    {
+      "link": "https://organicdarius.com/blog/loading-related-db-entities-in-ef-core/",
+      "title": "Loading related DB entities in EF Core",
+      "description": "For my latest client, I’ve been working with C# and ASP.NET Core, using Entity Framework (EF) Core as the ORM. This gave me the chance to explore how relationships between entities are modeled and and how EF Core loads related data. Choosing the right data loading strategy directly impacts the database queries, resource consumption, response times, and even code clarity. These are the main strategies: Eager - related entities are loaded together with the parent ones Explicit - related entities a",
+      "date": "2026-01-30",
+      "topics": [
+        "entity-framework",
+        "database-performance"
+      ],
+      "description_html": "<p>For my latest client, I’ve been working with C# and ASP.NET Core, using Entity Framework (EF) Core as the ORM. This gave me the chance to explore how relationships between entities are modeled and and how EF Core loads related data.</p> <p>Choosing the right data loading strategy directly impacts the database queries, resource consumption, response times, and even code clarity. <br> These are the main strategies:</p> <ul> <li>Eager - related entities are loaded together with the parent ones</li> <li>Explicit - related entities a…</li></ul>"
+    }
+  ]
+}

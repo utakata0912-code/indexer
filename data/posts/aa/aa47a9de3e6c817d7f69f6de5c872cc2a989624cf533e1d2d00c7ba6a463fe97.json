@@ -1,0 +1,36 @@
+{
+  "url": "https://yuri.is/atom.xml",
+  "posts": [
+    {
+      "link": "https://yuri.is/writing/re-silk/",
+      "title": "Re: Silk",
+      "description": "Of all my side projects, Silk is still my favorite. I may have more to say on this soon.",
+      "date": "2026-10-20",
+      "topics": [
+        "textiles"
+      ],
+      "description_html": "<p>Of all my side projects, <a href=\"https://weavesilk.com\">Silk</a> is still my favorite. I may have more to say on this soon.</p> <p><img src=\"https://yuri.is/writing/re-silk/silk.webp\" alt=\"\"></p> "
+    },
+    {
+      "link": "https://yuri.is/writing/llm-intermezzo/",
+      "title": "LLM Experiments #4: Intermezzo",
+      "description": "Note: Experimenting with quick writeups as I play around with LLMs and my homegrown agentic workflow system. Previously. Scattered notes this time. Agent swarms for bug hunting Inspired by Mythos, I wanted to see what I could find with a small army of sub-agents hunting for bugs in Julia. It helped to have done this before since I could direct the agents to known-sus parts of the codebase, and instruct them on tactics. With the lower-level work automated I was able to put more of my efforts into",
+      "date": "2026-05-19",
+      "topics": [
+        "ai-agents",
+        "swarms"
+      ],
+      "description_html": "<p><em>Note:</em> Experimenting with quick writeups as I play around with LLMs and my homegrown agentic workflow system. <a href=\"https://yuri.is/writing/llm-noodling/\">Previously.</a> Scattered notes this time.</p> <h2>Agent swarms for bug hunting</h2> <p>Inspired by Mythos, I wanted to see what I could find with a small army of sub-agents hunting for bugs in Julia. It helped to have done this <a href=\"https://yuri.is/not-julia/\">before</a> since I could direct the agents to known-sus parts of the codebase, and instruct them on tactics.</p> <p>With the lower-level work automated I was able to put more of my efforts into…</p>"
+    },
+    {
+      "link": "https://yuri.is/writing/llm-noodling/",
+      "title": "LLM Experiments #3: Noodling",
+      "description": "Note: Experimenting with quick writeups as I play around with LLMs and my homegrown agentic workflow system. Previously. Nothing much to write about today, but here are some things I’ve explored since my last post. Gemma 4 has goblin tokens Gemma 4 tokens can be seen in tokenizer.json here . I took a look, and it turns out that Gemma has a “ Yuri“ token: \"▁Yuri\": 142143 , as well as a few goblin-related tokens: \"▁goblin\": 218798 , \"▁Goblin\": 171680 , \"oblins\": 236144 (the underscore-looking char",
+      "date": "2026-05-11",
+      "topics": [
+        "llm-tokens"
+      ],
+      "description_html": "<p><em>Note:</em> Experimenting with quick writeups as I play around with LLMs and my homegrown agentic workflow system. <a href=\"https://yuri.is/writing/eval-planning/\">Previously.</a></p> <p>Nothing much to write about today, but here are some things I’ve explored since my last post.</p> <h2>Gemma 4 has goblin tokens</h2> <p>Gemma 4 tokens can be seen in tokenizer.json <a href=\"https://huggingface.co/google/gemma-4-E4B/tree/main\">here</a>. I took a look, and it turns out that Gemma has a “ Yuri“ token: <code>\"▁Yuri\": 142143</code>, as well as a few goblin-related tokens: <code>\"▁goblin\": 218798</code>,<code>\"▁Goblin\": 171680</code>, <code>\"oblins\": 236144</code> (the underscore-looking character…</p>"
+    }
+  ]
+}

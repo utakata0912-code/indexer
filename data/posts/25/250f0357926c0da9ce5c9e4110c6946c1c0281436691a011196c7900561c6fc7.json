@@ -1,0 +1,33 @@
+{
+  "url": "https://github.com/whatwg/fetch/commits/main.atom",
+  "posts": [
+    {
+      "link": "https://github.com/whatwg/fetch/commit/b800734ae77db6f801756e8af058a435623f1f43",
+      "title": "Create a response for each HTTP response in HTTP-network fetch",
+      "description": "Create a response for each HTTP response in HTTP-network fetch This also fixes the timing of the WebDriver BiDI callback.",
+      "date": "2026-12-19",
+      "topics": [
+        "apis"
+      ],
+      "description_html": " <pre>Create a response for each HTTP response in HTTP-network fetch\n\nThis also fixes the timing of the WebDriver BiDI callback.</pre> "
+    },
+    {
+      "link": "https://github.com/whatwg/fetch/commit/4655e3be9ac682509c6da6ad585467a6659e7421",
+      "title": "Use the request's client and fetch controller for CORS-preflight fetches",
+      "description": "Use the request's client and fetch controller for CORS-preflight fetches Without a client or reserved client, determining the network partition key for a CORS-preflight request returned null, letting CORS-preflight requests from different top-level sites share connections. It also made the User-Agent and offline steps dereference a null client. CORS-preflight fetch also used a new fetch controller, so aborting or terminating the fetch did not cancel an ongoing CORS-preflight fetch. It now takes",
+      "date": "2026-12-19",
+      "topics": [
+        "apis"
+      ],
+      "description_html": " <pre>Use the request's client and fetch controller for CORS-preflight fetches\n\nWithout a client or reserved client, determining the network partition key for a CORS-preflight request returned null, letting CORS-preflight requests from different top-level sites share connections. It also made the User-Agent and offline steps dereference a null client.\n\nCORS-preflight fetch also used a new fetch controller, so aborting or terminating the fetch did not cancel an ongoing CORS-preflight fetch. It now takes…</pre>"
+    },
+    {
+      "link": "https://github.com/whatwg/fetch/commit/ade3dbb666e5e0f613c60396bdc8db7e160f6265",
+      "title": "Fix cancellation in a fetchLater() example",
+      "description": "Fix cancellation in a fetchLater() example",
+      "date": "2026-12-17",
+      "topics": [],
+      "description_html": " <pre>Fix cancellation in a fetchLater() example</pre> "
+    }
+  ]
+}

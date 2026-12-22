@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.infected.systems/posts/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.infected.systems/posts/2026-12-02-i-deleted-all-my-ssh-keys-again/",
+      "title": "I deleted all my SSH keys... again",
+      "description": "In some rather unfortunate timing, I chose last month to migrate all of my SSH keys to use ones stored in YubiKeys, TPMs, or Apple’s Secure Enclave. These are all non-quantum-safe ed25519 keys. Today’s NSA post-quantum advisory Today the NSA released an advisory recommending an immediate transition to post-quantum cryptography. There are some interesting parts to this advisory that stand out from previous generic PQC recommendations. Firstly, the NSA are referencing specific disclosures directly",
+      "date": "2026-12-03",
+      "topics": [
+        "ssh",
+        "post-quantum",
+        "cryptography"
+      ],
+      "description_html": "<p>In some rather unfortunate timing, I <a href=\"https://blog.infected.systems/posts/2026-11-03-i-deleted-all-my-ssh-keys/\">chose last month</a> to migrate all of my SSH keys to use ones stored in YubiKeys, TPMs, or Apple’s Secure Enclave.</p> <p>These are all non-quantum-safe <code>ed25519</code> keys.</p> <h2>Today’s NSA post-quantum advisory</h2> <p>Today the NSA <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">released an advisory</a> recommending an <em>immediate</em> transition to post-quantum cryptography.</p> <p>There are some interesting parts to this advisory that stand out from previous generic PQC recommendations.</p> <p>Firstly, the NSA are referencing <em>specific</em> disclosures directly…</p>"
+    },
+    {
+      "link": "https://blog.infected.systems/posts/2026-12-01-no-nat-november-2/",
+      "title": "No NAT November 2: Year of the IPv6-only network",
+      "description": "It’s been two years today since my original No NAT November post, where tried to live with IPv4 disabled on my home network for a month. In the post I concluded that sadly there was probably still too many services on the internet which are IPv4-only holdouts for an IPv6-only network to make sense for most people. And that there was still an annoying amount of software out there that made the assumption that IPv4 connectivity was available. I also mentioned the option of implementing NAT64 as a",
+      "date": "2026-11-30",
+      "topics": [
+        "ipv6",
+        "networking"
+      ],
+      "description_html": "<p>It’s been two years today since my original <a href=\"https://blog.infected.systems/posts/2024-12-01-no-nat-november\">No NAT November</a> post, where tried to live with IPv4 disabled on my home network for a month.</p> <p>In the post I concluded that sadly there was probably still too many services on the internet which are IPv4-only holdouts for an IPv6-only network to make sense for most people. And that there was still an annoying amount of software out there that made the assumption that IPv4 connectivity was available.</p> <p>I also mentioned the option of implementing NAT64 as a…</p>"
+    },
+    {
+      "link": "https://blog.infected.systems/posts/2026-11-03-i-deleted-all-my-ssh-keys/",
+      "title": "I deleted all my SSH keys",
+      "description": "Update (Dec 2026): Due to recent disclosures regarding the security of classic (not post-quantum) keys, you may wish to read this follow-up post before following any of the instructions below. I’ve been using ed25519-sk keys with YubiKeys since practically the moment they were available. But because of some specific use-cases (and because, frankly, YubiKeys are expensive) I’ve had a few traditional on-disk keys hanging around for a while just waiting for me to finally decide to get rid of them.",
+      "date": "2026-11-04",
+      "topics": [
+        "ssh",
+        "public-key-crypto"
+      ],
+      "description_html": " <p><strong>Update (Dec 2026):</strong> Due to recent disclosures regarding the security of classic (not post-quantum) keys, you may wish to read <a href=\"https://blog.infected.systems/posts/2026-12-02-i-deleted-all-my-ssh-keys-again/\">this follow-up post</a> before following any of the instructions below.</p> <p>I’ve been using <code>ed25519-sk</code> keys with YubiKeys since practically the moment they were available. But because of some specific use-cases (and because, frankly, YubiKeys are expensive) I’ve had a few traditional on-disk keys hanging around for a while just waiting for me to finally decide to get rid of them.</p> <p>…</p>"
+    }
+  ]
+}

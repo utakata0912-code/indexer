@@ -1,0 +1,38 @@
+{
+  "url": "https://peter.upfold.org.uk/feed/",
+  "posts": [
+    {
+      "link": "https://peter.upfold.org.uk/blog/2026/11/29/macos-shakes-the-window-when-signing-in-to-platform-sso-with-intune-and-per-user-mfa/",
+      "title": "macOS shakes the window when signing in to Platform SSO with Intune and per-user MFA",
+      "description": "We were experiencing an issue with some users who were signing in to macOS using Platform SSO and Intune. For these users, we could enrol the device OK, but subsequently, macOS would pop up a Platform SSO dialogue like this inviting the user to enter their SSO password: Platform SSO dialogue box Not licensed with the rest of the blog post. Source: https://piesik.me/2024/03/25/macos-intune-with-platform-sso/ Whatever we typed in here would not function — macOS simply would shake the window as if",
+      "date": "2026-11-29",
+      "topics": [
+        "authentication",
+        "single-sign-on"
+      ],
+      "description_html": "<p>We were experiencing an issue with some users who were signing in to macOS using Platform SSO and Intune. For these users, we could enrol the device OK, but subsequently, macOS would pop up a Platform SSO dialogue like this inviting the user to enter their SSO password:</p> <a href=\"https://peter.upfold.org.uk/blog/wp-content/uploads/2026/11/platformsso.png\"><img src=\"https://peter.upfold.org.uk/blog/wp-content/uploads/2026/11/platformsso.png\" alt=\"Platform SSO dialogue box:\n&quot;Please sign in to your MVPLab Account&quot;\"></a><p>Platform SSO dialogue box<br>Not licensed with the rest of the blog post. Source: https://piesik.me/2024/03/25/macos-intune-with-platform-sso/</p> <p>Whatever we typed in here would not function — <strong>macOS simply would shake the window as if t…</strong></p>"
+    },
+    {
+      "link": "https://peter.upfold.org.uk/blog/2026/10/17/whatsapp-desktop-not-launching-when-blocking-non-admin-appx-installs/",
+      "title": "WhatsApp Desktop not launching when blocking non-admin AppX installs",
+      "description": "Symptoms We had a number of users unable to open WhatsApp Desktop on Windows. The app would install fine from Company Portal, but simply not spawn a window when launched. The client environment is subject to App Control for Business, restricting execution unless apps are installed through Intune Company Portal (and thus get tagged as having been installed by the Managed Installer). We also had the “BlockNonAdminUserInstall” setting switched on, as part of the CIS (L1) Section 15 – 104 – Windows",
+      "date": "2026-10-17",
+      "topics": [
+        "whatsapp",
+        "apps",
+        "microsoft-accounts"
+      ],
+      "description_html": "<h2>Symptoms</h2> <p>We had a number of users unable to open WhatsApp Desktop on Windows. The app would install fine from Company Portal, but simply not spawn a window when launched.</p> <p>The client environment is subject to App Control for Business, restricting execution unless apps are installed through Intune Company Portal (and thus get tagged as having been installed by the Managed Installer).</p> <p>We also had the “BlockNonAdminUserInstall” setting switched on, as part of the CIS (L1) Section 15 – 104 – Windows…</p>"
+    },
+    {
+      "link": "https://peter.upfold.org.uk/blog/2026/07/20/decrypting-gpg-encrypted-libreoffice-documents-without-a-graphical-pinentry/",
+      "title": "Decrypting GPG-encrypted LibreOffice documents without a graphical pinentry",
+      "description": "I was struggling recently with decrypting LibreOffice documents that had been encrypted using LibreOffice’s Encrypt with GPG key option. I generally use GPG on the command line, have a minimal set of packages installed on my host system, and don’t really enjoy a command line activity suddenly popping up an unexpected graphical window, so I explicitly set pinentry-tty as my pinentry-program in gpg-agent.conf . This keeps in all in the terminal and beautifully lightweight: pinentry-program /usr/bi",
+      "date": "2026-07-20",
+      "topics": [
+        "pgp"
+      ],
+      "description_html": "<p>I was struggling recently with decrypting LibreOffice documents that had been encrypted using LibreOffice’s <strong>Encrypt with GPG key</strong> option.</p> <p><a href=\"https://peter.upfold.org.uk/blog/wp-content/uploads/2026/07/2026-07-20-b0a6-Selection_001.png\"><img src=\"https://peter.upfold.org.uk/blog/wp-content/uploads/2026/07/2026-07-20-b0a6-Selection_001.png\" alt=\"Snippet of save dialogue box showing ticked option &quot;Encrypt with GPG key option&quot; in LibreOffice\"></a></p> <p>I generally use GPG on the command line, have a minimal set of packages installed on my host system, and don’t really enjoy a command line activity suddenly popping up an unexpected graphical window, so I explicitly set <strong>pinentry-tty</strong> as my <em>pinentry-program</em> in <em>gpg-agent.conf</em>. This keeps in all in the terminal and beautifully lightweight:</p> <p><code>pinentry-program /usr/bin…</code></p>"
+    }
+  ]
+}

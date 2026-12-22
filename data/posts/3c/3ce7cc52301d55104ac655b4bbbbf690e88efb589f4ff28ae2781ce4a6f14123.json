@@ -1,0 +1,39 @@
+{
+  "url": "https://dor.ky/posts/feed.xml",
+  "posts": [
+    {
+      "link": "https://dor.ky/post/remove-yourself-from-adobe-commerce-cloud-project",
+      "title": "Removing Yourself From an Adobe Commerce Cloud Project",
+      "description": "When you leave a client or hand a project over, the tidy thing to do is take your own account off their Adobe Commerce Cloud project. The Cloud Console won’t let you. You can remove other users there, but not yourself. The API has no such rule, so the magento-cloud CLI can do it in one line: magento-cloud user:delete you@example.com -p abcdefghijklm --yes you@example.com : the email address of your Adobe Commerce Cloud account. -p abcdefghijklm : the project ID. It is in the project’s URL in the",
+      "date": "2026-12-17",
+      "topics": [
+        "cloud"
+      ],
+      "description_html": "<p>When you leave a client or hand a project over, the tidy thing to do is take your own account off their Adobe Commerce Cloud project. The Cloud Console won’t let you. You can remove other users there, but not yourself.</p> <p>The API has no such rule, so the <code>magento-cloud</code> CLI can do it in one line:</p> <pre>magento-cloud user:delete you@example.com -p abcdefghijklm --yes\n</pre> <ul> <li><strong><code>you@example.com</code>:</strong> the email address of your Adobe Commerce Cloud account.</li> <li><strong><code>-p abcdefghijklm</code>:</strong> the project ID. It is in the project’s URL in the C…</li></ul>"
+    },
+    {
+      "link": "https://dor.ky/post/adobe-gates-magento-cloud-patches-behind-ee-entitlement",
+      "title": "Adobe Gates magento-cloud-patches Behind an EE Entitlement",
+      "description": "It is now official. Adobe’s release notes for magento/magento-cloud-patches say you need an Adobe Commerce EE entitlement to download the package, so you cannot use it to patch Magento Open Source any more. Anyone who tried to pull a recent release with an Open Source key has known that for about a month. The documentation has now caught up. That note sits at the top of the cloud-patches release notes on Experience League, last updated on 13 October 2026, the same day 1.1.22 shipped the October",
+      "date": "2026-10-14",
+      "topics": [
+        "software-releases",
+        "cloud",
+        "software-patches"
+      ],
+      "description_html": "<p>It is now official. Adobe’s release notes for <code>magento/magento-cloud-patches</code> say you need an Adobe Commerce EE entitlement to download the package, so you cannot use it to patch Magento Open Source any more. Anyone who tried to pull a recent release with an Open Source key has known that for about a month. The documentation has now caught up.</p> <p><img src=\"https://dor.ky/assets/images/posts/magento-cloud-patches-ee-entitlement.png\" alt=\"Adobe’s cloud-patches release notes: starting with version 1.1.15 the package is distributed exclusively through repo.magento.com and you must have the Adobe Commerce EE entitlement to download it\"></p> <p>That note sits at the top of the <a href=\"https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches\">cloud-patches release notes</a> on Experience League, last updated on 13 October 2026, the same day 1.1.22 shipped the October…</p>"
+    },
+    {
+      "link": "https://dor.ky/post/adobe-october-2026-cloud-patch-magento-248p5-missing-security-fix",
+      "title": "Adobe's October 2026 Cloud Patch for Magento 2.4.8-p5 Is Missing a Security Fix",
+      "description": "The copy of the October 2026 security patch that ships inside magento/magento-cloud-patches 1.1.22 for Magento 2.4.8-p5 was not the same patch Adobe first published in its own patch registry. It left out one file: the change to vendor/magento/framework/Validator/EmailAddress.php . Every other release line in the same package has it. Adobe has since moved that change into a separate patch, 248p5-2026-10-002-CE . If you are on 2.4.8-p5 and you rely on cloud-patches for your security fixes, either",
+      "date": "2026-10-14",
+      "topics": [
+        "email",
+        "software-patches",
+        "adobe"
+      ],
+      "description_html": "<p>The copy of the October 2026 security patch that ships inside <code>magento/magento-cloud-patches</code> 1.1.22 for Magento 2.4.8-p5 was not the same patch Adobe first published in its own patch registry. It left out one file: the change to <code>vendor/magento/framework/Validator/EmailAddress.php</code>. Every other release line in the same package has it. Adobe has since moved that change into a separate patch, <code>248p5-2026-10-002-CE</code>.</p> <p>If you are on 2.4.8-p5 and you rely on cloud-patches for your security fixes, either be…</p>"
+    }
+  ]
+}

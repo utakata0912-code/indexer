@@ -1,0 +1,34 @@
+{
+  "url": "https://ricar.do/atom.xml",
+  "posts": [
+    {
+      "link": "https://ricar.do/2026/11/26/cloth-sim.html",
+      "title": "Cloth simulation with XPBD",
+      "description": "I’ve been writing a small native 3D engine called drie for the past couple weeks. It uses sokol_gfx for rendering, and I recently decided to take a stab at implementing a cloth simulation system. It’s an XPBD (extended position-based dynamics) solver; the version you see here runs in compute shaders, but was originally running in the CPU — surprisingly the performance gap was not that large, but doing in the GPU makes it less susceptible to stutter. Features deterministic solver (helpful for rep",
+      "date": "2026-11-26",
+      "topics": [
+        "graphics-programming",
+        "performance"
+      ],
+      "description_html": "<p>I’ve been writing a small native 3D engine called <a href=\"https://github.com/ricardobeat/drie\">drie</a> for the past couple weeks. It uses <a href=\"https://github.com/floooh/sokol\">sokol_gfx</a> for rendering, and I recently decided to take a stab at implementing a cloth simulation system.</p> <p>It’s an <a href=\"https://matthias-research.github.io/pages/publications/XPBD.pdf\">XPBD</a> (extended position-based dynamics) solver; the version you see here runs in compute shaders, but was originally running in the CPU — surprisingly the performance gap was not that large, but doing in the GPU makes it less susceptible to stutter.</p> <h2>Features</h2> <ul> <li>deterministic solver (helpful for rep…</li></ul>"
+    },
+    {
+      "link": "https://ricar.do/2013/06/07/react-tutorial-rewritten-in-plain-javascript.html",
+      "title": "React Tutorial rewritten in plain javascript",
+      "description": "Last week Facebook & Instagram launched the React framework and an accompanying tutorial . Developer Vlad Yazhbin decided to rewrite that using AngularJS . The end result is pretty neat, but if you’re like me you will not actually appreciate the HTML speaking for itself and doing all the hard work. So let’s see what that looks like in plain javascript. Here is the template: < div class = \"comment-box\" > < h1 > Comments </ h1 > < div class = \"comment-list\" > < div class = \"comment\" > < h2 class =",
+      "date": "2013-06-07",
+      "topics": [
+        "react"
+      ],
+      "description_html": "<p>Last week Facebook &amp; Instagram launched the <a href=\"https://ricar.do/2013/06/07/react-tutorial-rewritten-in-plain-javascript.html\">React</a> framework and an accompanying <a href=\"http://facebook.github.io/react/docs/tutorial.html\">tutorial</a>.</p> <p>Developer Vlad Yazhbin decided to <a href=\"https://medium.com/make-your-own-apps/e71bcedc36b\">rewrite that using AngularJS</a>. The end result is pretty neat, but if you’re like me you will not actually appreciate the HTML speaking for itself and doing all the hard work. So let’s see what that looks like in plain javascript. Here is the template:</p> <pre><code>&lt;div class=\"comment-box\"&gt;\n &lt;h1&gt;Comments&lt;/h1&gt;\n &lt;div class=\"comment-list\"&gt;\n &lt;div class=\"comment\"&gt;\n &lt;h2 class=\"comment-author\"&gt;\n {{au…</code></pre>"
+    },
+    {
+      "link": "https://ricar.do/2013/01/05/debug-aplicacao-coffeescript-pt.html",
+      "title": "Debug de uma aplicação em CoffeeScript",
+      "description": "O tópico de debug surge com frequência em discussões sobre CoffeeScript. Neste post vou dar um exemplo real de erros utilizando CoffeeScript e a dificuldade (dica: nenhuma) em rastrear a origem. Este é um projeto de front-end em CoffeeScript, não é dos mais extensos (~1200 linhas) mas suficiente como exemplo. A aplicação está separada em uma dúzia de arquivos: Estes são compilados via Cakefile utilizando flour : task 'build:dev' , -> flour.minifiers.js = null bundle [ 'scripts/util.coffee' 'scri",
+      "date": "2013-01-05",
+      "topics": [],
+      "description_html": "<p>O tópico de debug surge com frequência em discussões sobre CoffeeScript. Neste post vou dar um exemplo real de erros utilizando CoffeeScript e a dificuldade (dica: nenhuma) em rastrear a origem.</p> <p>Este é um projeto de front-end em CoffeeScript, não é dos mais extensos (~1200 linhas) mas suficiente como exemplo. A aplicação está separada em uma dúzia de arquivos:</p> <p><img src=\"https://ricar.do/images/debug-projeto.png\" alt=\"Estrutura de arquivos coffeescript\"></p> <p>Estes são compilados via <code>Cakefile</code> utilizando <a href=\"http://ricardobeat.github.com/cake-flour\">flour</a>:</p> <pre><code>task 'build:dev', -&gt;\n flour.minifiers.js = null\n bundle [\n 'scripts/util.coffee'\n 'script…</code></pre>"
+    }
+  ]
+}

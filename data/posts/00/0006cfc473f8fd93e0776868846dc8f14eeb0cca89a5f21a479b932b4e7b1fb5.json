@@ -1,0 +1,37 @@
+{
+  "url": "https://www.fitzsim.org/blog/?feed=rss2",
+  "posts": [
+    {
+      "link": "https://www.fitzsim.org/blog/?p=840",
+      "title": "Glove82",
+      "description": "I have been using the Glove80 keyboard for a few years now, and it suits me very well. I have some quibbles about the software 1 and hardware. This blog post is about fixing the hardware. The keyboard has function keys F1 through F10. This design decision — detailed at Why are there no F11 and F12 keys? — was to reduce the height of the keyboard for portability. Personally, I wouldn’t mind an extra 12mm in keyboard height; I would prefer to have the extra keys. I wondered if I could add them. Th",
+      "date": "2026-08-31",
+      "topics": [
+        "keyboards",
+        "keybindings"
+      ],
+      "description_html": " <p>I have been using the Glove80 keyboard for a few years now, and it suits me very well.</p> <p>I have some quibbles about the software<a href=\"https://www.fitzsim.org/blog/?p=840#footnote1\">1</a> and hardware. This blog post is about fixing the hardware.</p> <p>The keyboard has function keys F1 through F10. This design decision — detailed at <a href=\"https://www.moergo.com/pages/faqs\">Why are there no F11 and F12 keys?</a> — was to reduce the height of the keyboard for portability. Personally, I wouldn’t mind an extra 12mm in keyboard height; I would prefer to have the extra keys. I wondered if I could add them.</p> <p>The…</p>"
+    },
+    {
+      "link": "https://www.fitzsim.org/blog/?p=797",
+      "title": "gfx1201 on POWER9",
+      "description": "AI GoF disclaimer: I don’t expect this blog post to contribute to frontier AI gain-of-function research or I would refrain from publishing it. Please consider supporting Doom Debates to improve the quality of discourse around the risks of frontier AI research, and MIRI to try to mitigate the risks . I have been wanting to experiment with open weights language models on the Talos II . I have a gfx803 card that I always wanted to use for compute, but it is now out-of-support for ROCm . I have made",
+      "date": "2026-01-18",
+      "topics": [
+        "pc-hardware",
+        "open-source-ai"
+      ],
+      "description_html": " <p><em>AI GoF disclaimer: I don’t expect this blog post to contribute to frontier AI gain-of-function research or I would refrain from publishing it. Please consider supporting <a href=\"https://doomdebates.com/\">Doom Debates</a> to improve the quality of discourse around the risks of frontier AI research, and <a href=\"https://intelligence.org/\">MIRI</a> to try to <a href=\"https://ifanyonebuildsit.com/treaty\">mitigate the risks</a>.</em></p> <p>I have been wanting to experiment with open weights language models on the <a href=\"https://www.fitzsim.org/blog/?p=350\"><em>Talos II</em></a>.</p> <p>I have a <code>gfx803</code> card that I always wanted to use for compute, but it is now out-of-support for <em>ROCm</em>. I have made pr…</p>"
+    },
+    {
+      "link": "https://www.fitzsim.org/blog/?p=767",
+      "title": "Lisp ELF toolkit",
+      "description": "I recently needed to generate an ELF binary with both RPATH and RUNPATH entries. I could not figure out how to produce this using linker command line arguments. I was considering attempting a linker script, but first I switched to my Lisp REPL buffer 1 and found that (ql:quickload \"elf\") loaded a promising-looking Common Lisp ELF library . I created a stub library with RPATH using gcc and an empty C file, then loaded it with (elf:read-elf) . With the SLIME inspector ( M-x slime-inspect ) I could",
+      "date": "2025-04-18",
+      "topics": [
+        "software-libraries"
+      ],
+      "description_html": " <p>I recently needed to generate an <code>ELF</code> binary with both <code>RPATH</code> and <code>RUNPATH</code> entries. I could not figure out how to produce this using linker command line arguments.</p> <p>I was considering attempting a linker script, but first I switched to my <code>Lisp</code> <code>REPL</code> buffer 1 and found that <code>(ql:quickload \"elf\")</code> loaded a promising-looking <a href=\"https://github.com/eschulte/elf.git\"><code>Common Lisp ELF</code> library</a>.</p> <p>I created a stub library with <code>RPATH</code> using <code>gcc</code> and an empty <code>C</code> file, then loaded it with <code>(elf:read-elf)</code>.</p> <p>With the <code>SLIME</code> inspector (<code>M-x slime-inspect</code>) I could tra…</p>"
+    }
+  ]
+}

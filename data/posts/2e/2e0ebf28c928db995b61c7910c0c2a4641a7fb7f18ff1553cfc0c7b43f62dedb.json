@@ -1,0 +1,33 @@
+{
+  "url": "https://networkshard.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://networkshard.com/blog/one-app-ninety-one-tenants/",
+      "title": "One APK, 91 Gyms' Keys, and a Backend That Never Asked Who I Was",
+      "description": "I downloaded one gym's Android app. By the time I finished reading its asset folder, I was sitting on the config for ninety other gyms — every one a separate business, a separate paying customer of the same platform, all crammed into the same 68 MB binary. 🫠 That was surprise number one. Number two was worse and it lived on the server: the backend would hand you an admin session, or a named member's record, if you asked nicely. And \"asking nicely\" meant a URL with a number in it. Everything iden",
+      "date": "2026-08-31",
+      "topics": [
+        "apps"
+      ]
+    },
+    {
+      "link": "https://networkshard.com/blog/netmirror-smuggled-video/",
+      "title": "How a Pirate \"Free Netflix\" App Smuggles Video Inside .jpg Files",
+      "description": "This is the story of how I tore apart a streaming APK my sister installed, convinced it was malware. It wasn't — but the way it hides video is genuinely clever. Let's get to it. 🫰 the shell: one webview and a codename I decompiled the APK ( app.netmirror.nmv2 ) with jadx and hermes-dec . The native layer is 100% stock React Native — no custom module, no addJavascriptInterface , nothing spicy. The whole app is one <WebView> : MainActivity → React root \"netmirror_beta\" → one WebView And every requ",
+      "date": "2026-08-17",
+      "topics": [
+        "web-video",
+        "videos"
+      ]
+    },
+    {
+      "link": "https://networkshard.com/blog/deploy-your-own-ssh-honeypot/",
+      "title": "Deploy Your Own SSH Honeypot in 10 Minutes with ShardLure",
+      "description": "I've written about what walks into a honeypot , how it settles into routines , and how I made the dashboard stop lying about it . The most common reply has been some flavour of: \"okay, how do I run one myself?\" This is that guide. By the end you'll have a real SSH honeypot collecting live attacker telemetry, with a dashboard that spins a globe of red arcs at you, on a VPS you control. It takes about ten minutes, most of which is the installer building Cowrie while you drink coffee. The tool is S",
+      "date": "2026-06-05",
+      "topics": [
+        "ssh"
+      ]
+    }
+  ]
+}

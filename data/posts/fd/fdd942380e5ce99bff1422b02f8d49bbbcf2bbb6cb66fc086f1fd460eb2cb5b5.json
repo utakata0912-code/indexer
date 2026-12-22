@@ -1,0 +1,37 @@
+{
+  "url": "https://tuios.dev/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://tuios.dev/blog/a-highlighter-that-reads-one-line-at-a-time",
+      "title": "A highlighter that reads one line at a time",
+      "description": "tuios colours code in a lot of places now: the diff view, the review view, quick look, and code blocks in the agents view. For all of that I used chroma , which is a great library and pretty much the default answer in Go. It also turned out to be one of the heavier things in the binary, and one of the slower things on screen. So I wrote a new one. It's called glint, it lives at tuios.dev/glint , and since this week it's what tuios uses everywhere. You can play with it right in your browser on it",
+      "date": "2026-12-16",
+      "topics": [
+        "colors",
+        "software-tools"
+      ],
+      "description_html": "<p>tuios colours code in a lot of places now: the diff view, the review view, quick look, and code blocks in the agents view. For all of that I used <a href=\"https://github.com/alecthomas/chroma\">chroma</a>, which is a great library and pretty much the default answer in Go. It also turned out to be one of the heavier things in the binary, and one of the slower things on screen.</p> <p>So I wrote a new one. It's called glint, it lives at <code>tuios.dev/glint</code>, and since this week it's what tuios uses everywhere. You can play with it right in your browser on <a href=\"https://tuios.dev/docs/libraries/glint#try-it\">its…</a></p>"
+    },
+    {
+      "link": "https://tuios.dev/blog/pills-and-pictures-in-the-agents-view",
+      "title": "Pills and pictures in the agents view",
+      "description": "I read a lot of agent replies. Most of them end the same way: a paragraph that says the work is done, then a line further down that says one test still fails, then a note that a step could not be undone. The important part is there. It is just not where my eyes go first. So the agents view now draws two new things in a reply. A short label in double square brackets, such as [[Done]] or [[Needs you]] , shows as a coloured pill. A fenced mermaid or tml block shows as a picture. The reply is plain",
+      "date": "2026-11-19",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I read a lot of agent replies. Most of them end the same way: a paragraph that says the work is done, then a line further down that says one test still fails, then a note that a step could not be undone. The important part is there. It is just not where my eyes go first.</p> <p>So the agents view now draws two new things in a reply. A short label in double square brackets, such as <code>[[Done]]</code> or <code>[[Needs you]]</code>, shows as a coloured pill. A fenced <code>mermaid</code> or <code>tml</code> block shows as a picture.</p> <p><img src=\"https://tuios.dev/shots/blog-reply-markers.webp\" alt=\"The agents view on the api agent. Its last reply starts with a bold Result label and a green Done pill. A list below has a check, a cross and an arrow, each with a pill: Passed in green, Needs you in yellow and Irreversible in solid red. The reply ends with Next and a yellow Unverified pill.\"></p> <p><em>The reply is plain M…</em></p>"
+    },
+    {
+      "link": "https://tuios.dev/blog/quick-look-reads-markdown",
+      "title": "Quick look reads Markdown",
+      "description": "Quick look is the preview that opens over the panes when you press space on a file in the rail, or click one. For code it was always good. For Markdown it was not. I opened the tuios README in it one day, and it was a mess: raw HTML tags, a row of badge URLs, and a centred heading that came out as a code block because of its indent. A README is often the first file I open in a new project, so I fixed that. Quick look now reads a Markdown file the way its author meant it to look. A README written",
+      "date": "2026-11-19",
+      "topics": [
+        "markdown",
+        "bugs"
+      ],
+      "description_html": "<p>Quick look is the preview that opens over the panes when you press <code>space</code> on a file in the rail, or click one. For code it was always good. For Markdown it was not. I opened the tuios README in it one day, and it was a mess: raw HTML tags, a row of badge URLs, and a centred heading that came out as a code block because of its indent.</p> <p>A README is often the first file I open in a new project, so I fixed that. Quick look now reads a Markdown file the way its author meant it to look.</p> <p><img src=\"https://tuios.dev/shots/blog-quicklook-readme.webp\" alt=\"Quick look over the panes shows README.md of the notes project. The centred HTML heading is bold in the accent, the two badges are one line of link words, a NOTE alert has its own colour, the mascot picture is drawn, and a closed Build from source block waits for enter.\"></p> <p><em>A README written…</em></p>"
+    }
+  ]
+}

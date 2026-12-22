@@ -1,0 +1,37 @@
+{
+  "url": "https://ronaldsvilcins.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://ronaldsvilcins.com/2026/12/18/custom-controls-forced-colors/",
+      "title": "Making Custom Controls Work in Forced Colors Mode",
+      "description": "Forced colors mode can replace your chosen colours and remove effects such as shadows. A control that depends on a background fill or subtle shadow may lose the thing that makes it look clickable. Windows contrast themes are a useful place to test this. A dark browser theme alone does not exercise the same behaviour. Give controls an actual border <button class=\"action\" type=\"button\">Save settings</button> <label> <input type=\"checkbox\" name=\"updates\"> Send me updates </label> .action { padding:",
+      "date": "2026-12-18",
+      "topics": [
+        "colors",
+        "color-contrast",
+        "dark-mode"
+      ],
+      "description_html": "<p>Forced colors mode can replace your chosen colours and remove effects such as shadows. A control that depends on a background fill or subtle shadow may lose the thing that makes it look clickable.</p> <p>Windows contrast themes are a useful place to test this. A dark browser theme alone does not exercise the same behaviour.</p> <h2>Give controls an actual border</h2> <pre><code>&lt;button class=\"action\" type=\"button\"&gt;Save settings&lt;/button&gt;\n&lt;label&gt;\n&lt;input type=\"checkbox\" name=\"updates\"&gt;\nSend me updates\n&lt;/label&gt;\n</code></pre> <pre><code>.action {\npadding:…</code></pre>"
+    },
+    {
+      "link": "https://ronaldsvilcins.com/2026/12/16/css-isolation-component-stacking/",
+      "title": "Keep z-index inside a component with isolation: isolate",
+      "description": "isolation: isolate creates a stacking context without requiring a transform, reduced opacity, or an arbitrary positioned z-index . It is useful when a component contains its own decorative layers. A local stacking context gives those layers a boundary. They still need sensible ordering inside it. Put the decoration behind the content <article class=\"panel\"> <h2>Latest photographs</h2> <p>A few images from the last collection.</p> </article> .panel { position: relative; isolation: isolate; paddin",
+      "date": "2026-12-16",
+      "topics": [
+        "css"
+      ],
+      "description_html": "<p><code>isolation: isolate</code> creates a stacking context without requiring a transform, reduced opacity, or an arbitrary positioned <code>z-index</code>. It is useful when a component contains its own decorative layers.</p> <p>A local stacking context gives those layers a boundary. They still need sensible ordering inside it.</p> <h2>Put the decoration behind the content</h2> <pre><code>&lt;article class=\"panel\"&gt;\n&lt;h2&gt;Latest photographs&lt;/h2&gt;\n&lt;p&gt;A few images from the last collection.&lt;/p&gt;\n&lt;/article&gt;\n</code></pre> <pre><code>.panel {\nposition: relative;\nisolation: isolate;\npadding…</code></pre>"
+    },
+    {
+      "link": "https://ronaldsvilcins.com/2026/12/12/css-linear-bounce-animation/",
+      "title": "CSS linear() for a Small Bounce Animation",
+      "description": "CSS linear() can describe an easing curve with several progress stops. Despite the name, the result does not have to look like constant-speed motion. The browser joins the stops with straight segments. Add values above the final progress and you can get a small overshoot without a JavaScript animation library. Describe progress, not positions <button class=\"bounce\" type=\"button\">Try the motion</button> .bounce { transform: translateY(0); transition: transform 320ms ease-out; } .bounce:is(:hover,",
+      "date": "2026-12-12",
+      "topics": [
+        "animation"
+      ],
+      "description_html": "<p>CSS <code>linear()</code> can describe an easing curve with several progress stops. Despite the name, the result does not have to look like constant-speed motion.</p> <p>The browser joins the stops with straight segments. Add values above the final progress and you can get a small overshoot without a JavaScript animation library.</p> <h2>Describe progress, not positions</h2> <pre><code>&lt;button class=\"bounce\" type=\"button\"&gt;Try the motion&lt;/button&gt;\n</code></pre> <pre><code>.bounce {\ntransform: translateY(0);\ntransition: transform 320ms ease-out;\n}\n.bounce:is(:hover,…</code></pre>"
+    }
+  ]
+}

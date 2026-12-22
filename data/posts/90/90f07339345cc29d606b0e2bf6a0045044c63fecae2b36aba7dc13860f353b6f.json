@@ -1,0 +1,39 @@
+{
+  "url": "https://matteocroce.it/index.xml",
+  "posts": [
+    {
+      "link": "https://matteocroce.it/blog/ssh-low-qos/",
+      "title": "Low Quality of Service: How My Router Broke Git",
+      "description": "QoS stands for Quality of Service. Improvement is not implied. TL;DR : SSH hangs on non-interactive commands ( git pull , scp , ssh host cmd ) while interactive shells work? Your router is probably including the DSCP byte in its flow-hashing table. OpenSSH changes DSCP mid-connection for non-interactive sessions, and buggy routers lose the flow. Fix: add IPQoS af21 to your SSH config. Symptoms I’ve been a happy OpenWrt user for 20 years, but due to a hardware failure I had to temporarily switch",
+      "date": "2026-04-15",
+      "topics": [
+        "ssh",
+        "git",
+        "openwrt"
+      ],
+      "description_html": "<p>QoS stands for Quality of Service. Improvement is not implied.</p> <blockquote> <p><strong>TL;DR</strong>: SSH hangs on non-interactive commands (<code>git pull</code>, <code>scp</code>, <code>ssh host cmd</code>) while interactive shells work? Your router is probably including the DSCP byte in its flow-hashing table. OpenSSH changes DSCP mid-connection for non-interactive sessions, and buggy routers lose the flow. Fix: add <code>IPQoS af21</code> to your SSH config.</p> </blockquote> <h2>Symptoms</h2> <p>I’ve been a happy OpenWrt user for 20 years, but due to a hardware failure I had to temporarily switch back…</p>"
+    },
+    {
+      "link": "https://matteocroce.it/blog/wireless-paper-scanner/",
+      "title": "Wireless Paper Scanner",
+      "description": "I’ve been an OpenWrt user since 2003, and when I had a DSL line I was using a TP-Link TD-W8970 . That cheap device had a Lantiq modem which was fully supported by open-source drivers, a decent Wi-Fi radio, and nice features for the price. One of the features I liked the most about that router was its USB ports. As soon as I had it working I moved my USB printer from the computer to the router, so I could print from any device without powering on my computer. At some point I thought: why not do t",
+      "date": "2026-01-27",
+      "topics": [
+        "routers",
+        "printers",
+        "wifi"
+      ],
+      "description_html": "<p>I’ve been an OpenWrt user since 2003, and when I had a DSL line I was using a <a href=\"https://openwrt.org/toh/tp-link/td-w8970_v1\">TP-Link TD-W8970</a>. That cheap device had a Lantiq modem which was fully supported by open-source drivers, a decent Wi-Fi radio, and nice features for the price.</p> <p>One of the features I liked the most about that router was its USB ports.<br> As soon as I had it working I moved my USB printer from the computer to the router, so I could print from any device without powering on my computer.<br> At some point I thought: why not do th…</p>"
+    },
+    {
+      "link": "https://matteocroce.it/blog/c-cleanups/",
+      "title": "C Cleanups",
+      "description": "TL;DR : GCC and Clang support __attribute__((cleanup(fn))) , which calls fn(&var) automatically when var goes out of scope — effectively RAII for C. No more goto out -ladder error cleanup, no more forgotten free / close . Used heavily in systemd and (since 2023) the Linux kernel. When I started contributing to systemd, I discovered a new C feature I wouldn’t want to live without anymore: cleanup attributes. This feature revolutionizes resource management, eliminating the verbose error handling b",
+      "date": "2025-06-21",
+      "topics": [
+        "clang-llvm"
+      ],
+      "description_html": "<blockquote> <p><strong>TL;DR</strong>: GCC and Clang support <code>__attribute__((cleanup(fn)))</code>, which calls <code>fn(&amp;var)</code> automatically when <code>var</code> goes out of scope — effectively RAII for C. No more <code>goto out</code>-ladder error cleanup, no more forgotten <code>free</code>/<code>close</code>. Used heavily in systemd and (since 2023) the Linux kernel.</p> </blockquote> <p>When I started contributing to systemd, I discovered a new C feature I wouldn’t want to live without anymore: cleanup attributes.<br> This feature revolutionizes resource management, eliminating the verbose error handling boilerp…</p>"
+    }
+  ]
+}

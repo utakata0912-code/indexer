@@ -1,0 +1,35 @@
+{
+  "url": "https://www.berthon.eu/feed/",
+  "posts": [
+    {
+      "link": "https://www.berthon.eu/2026/openporte-1-30-4-ready-for-wordpress-7-2/",
+      "title": "OpenPorte 1.30.4: ready for WordPress 7.2",
+      "description": "OpenPorte 1.30.4 is out. OpenPorte is compatible with WordPress 7.2, and now officially tested up to it. The regression WordPress 7.2 changed how its HTML filter, wp_kses() , treats a <noscript> tag: it now drops the tag and everything after it . That is deliberate in core, but OpenPorte’s widget carried a <noscript> for its “This form requires JavaScript!” message. On 7.2, that message and the widget’s closing tag vanished on every form. Most forms shrugged it off. The WooCommerce classic check",
+      "date": "2026-12-10",
+      "topics": [
+        "software-releases",
+        "html",
+        "javascript"
+      ],
+      "description_html": " <p>OpenPorte 1.30.4 is out. OpenPorte is compatible with WordPress 7.2, and now officially tested up to it.</p> <h2>The regression</h2> <p><a href=\"https://make.wordpress.org/core/2026/10/07/progress-report-wp_kses/\">WordPress 7.2 changed</a> how its HTML filter, <code>wp_kses()</code>, treats a <code>&lt;noscript&gt;</code> tag: it now drops the tag and <strong>everything after it</strong>. That is deliberate in core, but OpenPorte’s widget carried a <code>&lt;noscript&gt;</code> for its “This form requires JavaScript!” message. On 7.2, that message and the widget’s closing tag vanished on every form.</p> <p>Most forms shrugged it off. The WooCommerce classic checkou…</p>"
+    },
+    {
+      "link": "https://www.berthon.eu/2026/openporte-1-30-3-a-security-release-please-update/",
+      "title": "OpenPorte 1.30.3: a security release, please update",
+      "description": "OpenPorte 1.30.3 is out, and it is a security release. If your WordPress site runs OpenPorte together with Contact Form 7 or HTML Forms, please update now. What was wrong To place the OpenPorte widget inside Contact Form 7 and HTML Forms forms, the plugin expanded every shortcode in the form just before it was displayed. The trouble is what that form contains by then: the values a visitor typed into its fields, or put in the page’s URL. A visitor could therefore make your site run any shortcode",
+      "date": "2026-11-13",
+      "topics": [],
+      "description_html": " <p>OpenPorte 1.30.3 is out, and it is a security release. If your WordPress site runs OpenPorte together with Contact Form 7 or HTML Forms, please update now.</p> <h2>What was wrong</h2> <p>To place the OpenPorte widget inside Contact Form 7 and HTML Forms forms, the plugin expanded every shortcode in the form just before it was displayed. The trouble is what that form contains by then: the values a visitor typed into its fields, or put in the page’s URL. A visitor could therefore make your site run any shortcode…</p>"
+    },
+    {
+      "link": "https://www.berthon.eu/2026/openporte-1-30-0-closing-the-revolving-porte/",
+      "title": "OpenPorte 1.30.0: closing the revolving porte",
+      "description": "OpenPorte 1.30.0 is out on GitHub and WordPress.org . This is a security release, so please update: it fixes two published security advisories, GHSA-vwx9-x8p5-xvmp and GHSA-8g7w-538v-w54x , both rated medium, plus three smaller hardening fixes. It all started with the release of Qwen3.8, an open-weight large language model, and I wanted to test its actual capabilities on my codebase. So I gave it a task to perform a security review of the code (at the time v1.29.1). It was able to detect minor s",
+      "date": "2026-10-29",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": " <p>OpenPorte 1.30.0 is out on <a href=\"https://github.com/openporte/openporte/releases/tag/v1.30.0\">GitHub</a> and <a href=\"https://wordpress.org/plugins/openporte/\">WordPress.org</a>. This is a security release, so please update: it fixes two published security advisories, <a href=\"https://github.com/openporte/openporte/security/advisories/GHSA-vwx9-x8p5-xvmp\">GHSA-vwx9-x8p5-xvmp</a> and <a href=\"https://github.com/openporte/openporte/security/advisories/GHSA-8g7w-538v-w54x\">GHSA-8g7w-538v-w54x</a>, both rated medium, plus three smaller hardening fixes.</p> <p>It all started with the release of Qwen3.8, an open-weight large language model, and I wanted to test its actual capabilities on my codebase. So I gave it a task to perform a security review of the code (at the time v1.29.1). It was able to detect minor sec…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://pankajtw.github.io/feed",
+  "posts": [
+    {
+      "link": "https://pankajtw.github.io/projects/2026/02/12/UPI-Spend-Tracker.html",
+      "title": "Project: UPI Daily Spend Tracker",
+      "description": "UPI Daily Spend Tracker: Turning Daily Bank Alerts into Real-Time Analytics A real-life problem, solved with data engineering, APIs, Python, ClickHouse, and Grafana. Why I Built This Project Like most people in India, a large part of my daily spending happens via UPI — small but frequent transactions across multiple merchants, apps, and bank accounts. While banks and UPI apps show recent transactions, I felt a few gaps in my day-to-day life: No single place to see daily spend trends No easy way",
+      "date": "2026-02-12",
+      "topics": [
+        "financial-data",
+        "analytics"
+      ]
+    },
+    {
+      "link": "https://pankajtw.github.io/mysql/performance%20tuning/rca/2025/11/03/Prod-Issue-Due-To-Open-files-limit.html",
+      "title": "Fixing Prod Query Slowdowns Caused by MySQL open_files_limit",
+      "description": "🧩 The Problem: Queries Stuck in “Opening/Closing Tables” During peak traffic hours on our production MySQL primary ( prod-shard3-db01 ), we started observing a sudden spike in query latency across multiple application services. SHOW PROCESSLIST revealed that most active queries were in the states: |Opening tables | SELECT ... FROM tbl_abc ...... | |Opening tables | SELECT ... FROM tbl_lmn ...... | |Closing tables | SELECT ... FROM tbl_xyz ...... | and they were staying there unusually long — in",
+      "date": "2025-11-03",
+      "topics": [
+        "database-performance",
+        "performance"
+      ]
+    },
+    {
+      "link": "https://pankajtw.github.io/mysql/percona/monitoring/linux/2025/10/10/pt-heartbeat-log-rotation-disk-space-bloat.html",
+      "title": "How pt-heartbeat Log Rotation Caused Disk Space Bloat on Our MySQL Nodes",
+      "description": "We recently faced a subtle but critical disk space bloat issue on one of our MySQL production nodes, and the root cause turned out to be how Percona’s pt-heartbeat handles logging during log rotation. This blog details the original setup, what went wrong, and the fix that worked for us. Original Setup: pt-heartbeat as a Systemd Service We had pt-heartbeat running as a systemd service on both primary and replica MySQL servers to monitor replication lag. On the primary , it runs in update mode: /u",
+      "date": "2025-10-10",
+      "topics": [
+        "logging",
+        "systemd"
+      ]
+    }
+  ]
+}

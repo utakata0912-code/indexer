@@ -1,0 +1,37 @@
+{
+  "url": "https://www.mrkwatkins.co.uk/rss/",
+  "posts": [
+    {
+      "link": "https://www.mrkwatkins.co.uk/perfecting-an-ai-agent-for-deathchase/",
+      "title": "Perfecting an AI Agent for Deathchase",
+      "description": "Continuing on from the last post and the post before I have been teaching AIs to play ZX Spectrum games. The focus has been on Deathchase , a racing/shooter game, and I have made good progress. As mentioned in the last post I'd decided to move away from Ray due to hitting too many bugs. Since that post someone from Anyscale, the company behind Ray, got in touch asking to have a chat and discuss how I use their framework. I agreed and mentioned the bugs I'd hit. The meeting never happened; they c",
+      "date": "2026-06-15",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Continuing on from the <a href=\"https://www.mrkwatkins.co.uk/perfecting-an-ai-agent-for-deathchase/more-on-teaching-an-ai-to-play-zx-spectrum-games\">last post</a> and the <a href=\"https://www.mrkwatkins.co.uk/perfecting-an-ai-agent-for-deathchase/teaching-an-ai-to-play-zx-spectrum-games\">post before</a> I have been teaching AIs to play ZX Spectrum games. The focus has been on <a href=\"https://en.wikipedia.org/wiki/Deathchase?ref=mrkwatkins.co.uk\">Deathchase</a>, a racing/shooter game, and I have made good progress.</p> <p>As mentioned in the last post I'd decided to move away from <a href=\"https://docs.ray.io/en/latest/rllib/index.html?ref=mrkwatkins.co.uk\">Ray</a> due to hitting too many bugs. Since that post someone from Anyscale, the company behind Ray, got in touch asking to have a chat and discuss how I use their framework. I agreed and mentioned the bugs I'd hit. The meeting never happened; they ca…</p>"
+    },
+    {
+      "link": "https://www.mrkwatkins.co.uk/more-on-teaching-an-ai-to-play-zx-spectrum-games/",
+      "title": "More on Teaching an AI to Play ZX Spectrum Games",
+      "description": "My last post covered my first steps in teaching an AI to play ZX Spectrum games. I've made quite a bit of progress since then so thought I'd share. Game Configuration To train an AI you need to control the game in question; reset it to start training, extract the score, etc. Previously I was doing this in C# code, I've now changed things so everything needed to train a game can be specified in YAML. This will allow other people to write their own YAML files and train their favourite games. There",
+      "date": "2025-10-05",
+      "topics": [
+        "game-ai",
+        "using-ai"
+      ],
+      "description_html": "<p>My <a href=\"https://www.mrkwatkins.co.uk/teaching-an-ai-to-play-zx-spectrum-games\">last post</a> covered my first steps in teaching an AI to play ZX Spectrum games. I've made quite a bit of progress since then so thought I'd share.</p> <h2>Game Configuration</h2> <p>To train an AI you need to control the game in question; reset it to start training, extract the score, etc. Previously I was doing this in C# code, I've now changed things so everything needed to train a game can be specified in YAML. This will allow other people to write their own YAML files and train their favourite games. There…</p>"
+    },
+    {
+      "link": "https://www.mrkwatkins.co.uk/teaching-an-ai-to-play-zx-spectrum-games/",
+      "title": "Teaching an AI to Play ZX Spectrum Games",
+      "description": "So this all started by doing a lot of yak shaving : For my Oakley compiler I realised I needed a way to build Z80 assembly code programmatically in C#, a project I called OakAsm. I decided that it would be good to share the code for an abstract syntax tree of Z80 assembly with the main Oakley compiler, so I span off the MrKWatkins.Ast project. At this point I made the mistake of thinking \"well now I have the core of an assembler I could easily add a parser on top and make it compile .asm files\",",
+      "date": "2025-03-02",
+      "topics": [
+        "assembly-language",
+        "compilers"
+      ],
+      "description_html": "<p>So this all started by doing a lot of <a href=\"https://projects.csail.mit.edu/gsb/old-archive/gsb-archive/gsb2000-02-11.html?ref=mrkwatkins.co.uk\">yak shaving</a>:</p> <ul> <li>For my <a href=\"https://www.mrkwatkins.co.uk/tag/oakley/\">Oakley compiler</a> I realised I needed a way to build Z80 assembly code programmatically in C#, a project I called OakAsm.</li> <li>I decided that it would be good to share the code for an abstract syntax tree of Z80 assembly with the main Oakley compiler, so I span off the <a href=\"https://github.com/MrKWatkins/Ast?ref=mrkwatkins.co.uk\">MrKWatkins.Ast</a> project.</li> <li>At this point I made the mistake of thinking \"well now I have the core of an assembler I could easily add a parser on top and make it compile .asm files\",…</li></ul>"
+    }
+  ]
+}

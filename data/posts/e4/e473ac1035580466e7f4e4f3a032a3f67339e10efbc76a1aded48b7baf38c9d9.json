@@ -1,0 +1,16 @@
+{
+  "url": "https://prince776.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://prince776.dev/blog/proving-mercurial-cores-offline/",
+      "title": "Proving Mercurial CPU Cores Offline",
+      "description": "Background A few months ago I wrote about a CPU instruction that lied on the Rubrik engineering blog. For over a year, AES-GCM encryption in our storage engine occasionally produced a wrong auth tag. The culprit was a single cloud VM whose PCLMULQDQ instruction (the carry-less multiply behind GHASH ) sometimes returned one extra bit. A carry-less multiplication producing a ghost carry like: Operand A : 0xc57ded290fecde69b4c724259c54dcf0 Operand B : 0xf7db6ff66057b68c9b60371f02762cc4 Expected : 0",
+      "date": "2026-11-18",
+      "topics": [
+        "cpu-cores",
+        "cpus"
+      ],
+      "description_html": "<h2>Background</h2> <p>A few months ago I wrote about <a href=\"https://www.rubrik.com/blog/architecture/26/6/when-a-cpu-instruction-lies-debugging-silent-data-corruption-in-the-cloud\">a CPU instruction that lied</a> on the Rubrik engineering blog.</p> <p>For over a year, <code>AES-GCM</code> encryption in our storage engine occasionally produced a wrong auth tag. The culprit was a single cloud VM whose <code>PCLMULQDQ</code> instruction (the carry-less multiply behind <code>GHASH</code>) sometimes returned one extra bit. A carry-less multiplication producing a ghost carry like:</p> <pre><code>Operand A     : 0xc57ded290fecde69b4c724259c54dcf0\nOperand B     : 0xf7db6ff66057b68c9b60371f02762cc4\nExpected      : 0x…</code></pre>"
+    }
+  ]
+}

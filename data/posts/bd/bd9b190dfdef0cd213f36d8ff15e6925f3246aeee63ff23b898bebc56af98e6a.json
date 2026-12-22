@@ -1,0 +1,38 @@
+{
+  "url": "https://rmarcus.info/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://rmarcus.info/blog/2026/07/10/peer-review.html",
+      "title": "How not to complain about peer review",
+      "description": "I think many complaints about peer review and publication decisions stem from a basic misunderstanding that goes something like this: I did good science, I wrote it up, and now my peers will read the paper and decide whether the underlying science is good. The mistake is treating “the science” as the product and the paper as its container. The paper is the product, with the purpose of communicating the new insights and intuitions you gained from doing the science. For the reader, that communicat",
+      "date": "2026-07-10",
+      "topics": [
+        "reviewing",
+        "criticism"
+      ],
+      "description_html": "<p><img alt=\"A cartoon of a scientist's shiny machine and a beat-up paper. Caption: I can’t believe reviewer 2 didn’t comment on the flux initiators! Designed and captioned by me, rendered by Gemini.\" src=\"https://rmarcus.info/blog/assets/peer_review_cartoon.avif\"></p> <p>I think many complaints about peer review and publication decisions stem from a basic misunderstanding that goes something like this: I did good science, I wrote it up, and now my peers will read the paper and decide whether the underlying science is good.</p> <p>The mistake is treating “the science” as the product and the paper as its container. The paper is the product, with the purpose of communicating the new insights and intuitions you gained from doing the science. For the reader, that communicat…</p>"
+    },
+    {
+      "link": "https://rmarcus.info/blog/2026/06/18/partial-vs-full-predicate.html",
+      "title": "Compiled and vectorized evaluation in columnar engines",
+      "description": "How do modern columnar database management systems process a query like this? SELECT SUM ( t . c ) FROM t WHERE t . a > 5 AND t . b < 7 ; Columnar systems today are generally either use compiling query engines or vectorized query engines. Compiling query engines generate code that executes the query, allowing tools like LLVM to optimize queries “end to end.” Vectorized query engines use hand-optimized subroutines that process large chunks of single columns at a time, then combine the intermediat",
+      "date": "2026-06-18",
+      "topics": [
+        "queries",
+        "sql"
+      ],
+      "description_html": "<p>How do modern columnar database management systems process a query like this?</p> <pre><code>SELECT SUM(t.c) FROM t WHERE t.a &gt; 5 AND t.b &lt; 7;\n</code></pre> <p>Columnar systems today are generally either use <em>compiling</em> query engines or <em>vectorized</em> query engines.</p> <ul> <li><em>Compiling query engines</em> generate code that executes the query, allowing tools like LLVM to optimize queries “end to end.”</li> <li><em>Vectorized query engines</em> use hand-optimized subroutines that process large chunks of single columns at a time, then combine the intermediate results…</li></ul>"
+    },
+    {
+      "link": "https://rmarcus.info/blog/2025/12/15/neo600.html",
+      "title": "Neo, 6 years and 600 citations later",
+      "description": "I was excited to see that Neo, the ne ural query o ptimizer , got its 600th citation! It’s nice to have a quantification, but what I’m most proud of is the impact Neo had on the research community. Neo was simultaneously the last paper of my PhD at Brandeis and the first paper of my postdoc at MIT. Working with my advisor Olga and then-1st-year-PhD student Chi at Brandeis, along with Mohammad , Hongzi , Pari , Nesime , and Tim (my future postdoc supervisor) at MIT, was a great experience. I coul",
+      "date": "2025-12-15",
+      "topics": [
+        "citations",
+        "neovim"
+      ],
+      "description_html": "<p>I was excited to see that <a href=\"https://rm.cab/neo\">Neo, the <strong>ne</strong>ural query <strong>o</strong>ptimizer</a>, got its 600th citation! It’s nice to have a quantification, but what I’m most proud of is the impact Neo had on the research community.</p> <p><img src=\"https://rmarcus.info/blog/assets/neo600/neo600.avif\" alt=\"Google Scholar screenshot of Neo with 600 citations\"></p> <p>Neo was simultaneously the last paper of my PhD at Brandeis and the first paper of my postdoc at MIT. Working with my advisor <a href=\"https://www.cs.brandeis.edu/~olga/\">Olga</a> and then-1st-year-PhD student <a href=\"https://sites.google.com/view/chi-zhang/home\">Chi</a> at Brandeis, along with <a href=\"https://people.csail.mit.edu/alizadeh/\">Mohammad</a>, <a href=\"https://people.csail.mit.edu/hongzi/\">Hongzi</a>, <a href=\"https://parimarjan.github.io/\">Pari</a>, <a href=\"https://people.csail.mit.edu/tatbul/\">Nesime</a>, and <a href=\"https://people.csail.mit.edu/kraska/\">Tim</a> (my future postdoc supervisor) at MIT, was a great experience. I couldn’t th…</p>"
+    }
+  ]
+}

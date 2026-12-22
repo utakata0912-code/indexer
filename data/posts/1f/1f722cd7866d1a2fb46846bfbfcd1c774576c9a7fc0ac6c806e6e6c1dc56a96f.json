@@ -1,0 +1,38 @@
+{
+  "url": "https://blogops.mixinet.net/index.xml",
+  "posts": [
+    {
+      "link": "https://blogops.mixinet.net/posts/developing_a_git_worktree_helper_with_copilot/",
+      "title": "Developing a Git Worktree Helper with Copilot",
+      "description": "Over the past few weeks I’ve been developing and using a personal command-line tool called gwt ( Git Worktree ) to manage Git repositories using worktrees. This article explains what the tool does, how it evolved, and how I used GitHub Copilot CLI to develop it (in fact the idea of building the script was also to test the tool). The Problem: Managing Multiple Branches I was working on a project with multiple active branches, including orphans; the regular branches are for fixes or features, whil",
+      "date": "2026-04-23",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>Over the past few weeks I’ve been developing and using a personal command-line tool called <code>gwt</code> (<em>Git Worktree</em>) to manage Git repositories using worktrees. This article explains what the tool does, how it evolved, and how I used <a href=\"https://github.com/features/copilot/cli/\">GitHub Copilot CLI</a> to develop it (in fact the idea of building the script was also to test the tool).</p> <h2>The Problem: Managing Multiple Branches</h2><p>I was working on a project with multiple active branches, including orphans; the regular branches are for fixes or features, while t…</p>"
+    },
+    {
+      "link": "https://blogops.mixinet.net/posts/forgejo/running_dind_with_sysbox/",
+      "title": "Running dind with sysbox",
+      "description": "When I configured forgejo-actions I used a docker-compose.yaml file to execute the runner and a dind container configured to run using privileged mode to be able to build images with it; as mentioned on my post about my setup , the use of the privileged mode is not a big issue for my use case, but reduces the overall security of the installation. On a work chat the other day someone mentioned that the GitLab documentation about using kaniko says it is no longer maintained (see the kaniko issue #",
+      "date": "2025-05-13",
+      "topics": [
+        "forgejo",
+        "gitlab",
+        "docker"
+      ],
+      "description_html": "<p>When I configured <code>forgejo-actions</code> I used a <code>docker-compose.yaml</code> file to execute the <code>runner</code> and a <code>dind</code> container configured to run using privileged mode to be able to build images with it; as mentioned on my <a href=\"https://blogops.mixinet.net/posts/forgejo/configuring_forgejo_actions/#_starting_it_with_docker_compose\">post about my setup</a>, the use of the privileged mode is not a big issue for my use case, but reduces the overall security of the installation.</p> <p>On a work chat the other day someone mentioned that the <strong>GitLab</strong> documentation about <a href=\"https://docs.gitlab.com/ci/docker/using_kaniko/\">using kaniko</a> says it is no longer maintained (see the <code>kaniko</code> issue <a href=\"https://github.com/GoogleContainerTools/kaniko/issues/3348\">#3…</a></p>"
+    },
+    {
+      "link": "https://blogops.mixinet.net/posts/k8s/playing_with_vcluster/",
+      "title": "Playing with vCluster",
+      "description": "After my previous posts related to Argo CD (one about argocd-autopilot and another with some usage examples ) I started to look into Kluctl (I also plan to review Flux , but I’m more interested on the kluctl approach right now). While reading an entry on the project blog about Cluster API somehow I ended up on the vCluster site and decided to give it a try, as it can be a valid way of providing developers with on demand clusters for debugging or run CI/CD tests before deploying things on common",
+      "date": "2025-05-12",
+      "topics": [
+        "compute-clusters",
+        "kubernetes"
+      ],
+      "description_html": "<p>After my previous posts related to <a href=\"https://argo-cd.readthedocs.io/\">Argo CD</a> (one about <a href=\"https://blogops.mixinet.net/posts/gitops/argocd-autopilot/\">argocd-autopilot</a> and another with some <a href=\"https://blogops.mixinet.net/posts/gitops/argocd_usage_examples/\">usage examples</a>) I started to look into <a href=\"https://kluctl.io/\">Kluctl</a> (I also plan to review <a href=\"https://fluxcd.io/\">Flux</a>, but I’m more interested on the <code>kluctl</code> approach right now).</p> <p>While reading an entry on the project blog about <a href=\"https://kluctl.io/blog/2024/03/13/cluster-api-kluctl/\">Cluster API</a> somehow I ended up on the <a href=\"https://www.vcluster.com/\">vCluster</a> site and decided to give it a try, as it can be a valid way of providing developers with on demand clusters for debugging or run CI/CD tests before deploying things on common cl…</p>"
+    }
+  ]
+}

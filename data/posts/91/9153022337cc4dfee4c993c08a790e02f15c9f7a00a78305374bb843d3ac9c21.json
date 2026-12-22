@@ -1,0 +1,38 @@
+{
+  "url": "https://www.corsix.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.corsix.org/content/precedence-levels-are-dead",
+      "title": "Precedence levels are dead; long live precedence sets",
+      "description": "It was recently pointed out on lobste.rs that Zig has overhauled how its parser does operator precedence. The related documentation contains this cute little flowchart of the new operator precedence rules: ┏━━━━━━━━━━━━━━━━━━━┓ ┃(expr) ┃ ┃x() x[] x.y x.* x.?┃ ┃E!T ┃ ┃x{} ┃ ┃!x -x -%x ~x &x ?x ┃ ┗━━━━━━━━━▲━━━━━━━━━┛ ┌─────────────┬──────┴───────┬───────┬──┬──┬─┐ │ │ │ │ │ │ │ ┏━━━━━━┷━━━━━┓╭Non╌Chaining╮ ╭Non╌Chaining╮┏┷┓┏┷┓┏┷┓│ ┃* *% *| / ||┃╎ % ╎ ╎ > ╎┃&┃┃^┃┃|┃│ ┗━━━━━━▲━━━━━┛╰╌╌╌╌╌╌▲╌╌╌╌╌╯ ╰╌",
+      "date": "2026-10-27",
+      "topics": [
+        "zig",
+        "syntax"
+      ],
+      "description_html": "<p>It was recently <a href=\"https://lobste.rs/s/kiivg2/partial_order_precedence\">pointed out on lobste.rs</a> that Zig has overhauled how its parser does operator precedence. The <a href=\"https://ziglang.org/documentation/master/#Operator-Precedence-Flowchart\">related documentation</a> contains this cute little flowchart of the new operator precedence rules:</p> <pre><code>                     ┏━━━━━━━━━━━━━━━━━━━┓\n                     ┃(expr)             ┃\n                     ┃x() x[] x.y x.* x.?┃\n                     ┃E!T                ┃\n                     ┃x{}                ┃\n                     ┃!x -x -%x ~x &amp;x ?x ┃\n                     ┗━━━━━━━━━▲━━━━━━━━━┛\n          ┌─────────────┬──────┴───────┬───────┬──┬──┬─┐\n          │             │              │       │  │  │ │\n   ┏━━━━━━┷━━━━━┓╭Non╌Chaining╮ ╭Non╌Chaining╮┏┷┓┏┷┓┏┷┓│\n   ┃* *% *| / ||┃╎      %     ╎ ╎ &lt;&lt; &lt;&lt;|  &gt;&gt; ╎┃&amp;┃┃^┃┃|┃│\n   ┗━━━━━━▲━━━━━┛╰╌╌╌╌╌╌▲╌…</code></pre>"
+    },
+    {
+      "link": "https://www.corsix.org/content/using-a-lookup-table-to-correct-an-approximation",
+      "title": "Using a lookup-table to correct an approximation",
+      "description": "I often find myself writing (by which I mean generating) functions to convert enums to strings. A naïve implementation of such a function might look like: const char* dxgi_format_to_string(unsigned x) { switch (x) { case 0: return \"UNKNOWN\"; case 1: return \"R32G32B32A32_TYPELESS\"; case 2: return \"R32G32B32A32_FLOAT\"; case 3: return \"R32G32B32A32_UINT\"; case 4: return \"R32G32B32A32_SINT\"; case 5: return \"R32G32B32_TYPELESS\"; case 6: return \"R32G32B32_FLOAT\"; case 7: return \"R32G32B32_UINT\"; case",
+      "date": "2026-10-21",
+      "topics": [
+        "enums"
+      ],
+      "description_html": "<p>I often find myself writing (by which I mean generating) functions to convert enums to strings. A naïve implementation of such a function might look like:</p> <pre><code>const char* dxgi_format_to_string(unsigned x) {\n  switch (x) {\n  case  0: return \"UNKNOWN\";\n  case  1: return \"R32G32B32A32_TYPELESS\";\n  case  2: return \"R32G32B32A32_FLOAT\";\n  case  3: return \"R32G32B32A32_UINT\";\n  case  4: return \"R32G32B32A32_SINT\";\n  case  5: return \"R32G32B32_TYPELESS\";\n  case  6: return \"R32G32B32_FLOAT\";\n  case  7: return \"R32G32B32_UINT\";\n  case…</code></pre>"
+    },
+    {
+      "link": "https://www.corsix.org/content/encoding-vcmpps-vcmppd",
+      "title": "Encoding vcmpps and vcmppd",
+      "description": "The x86 / x86-64 instruction sets have many instructions for comparing IEEE754 floating-point numbers. Casey Muratori recently asked about two of them: It would be great if someone from Intel would share the rationale behind the immediate bit pattern of the AVX CMP instructions (eg., vcmppd, vcmpps). I've stared at it many times and it just seems \"pure banacakes\", as Jeff would say. I can attempt to explain the immediate bit pattern of vcmpps and vcmppd, but it makes most sense to start somewher",
+      "date": "2026-08-17",
+      "topics": [
+        "binary-bits",
+        "floating-point",
+        "cpus"
+      ],
+      "description_html": "<p>The x86 / x86-64 instruction sets have many instructions for comparing IEEE754 floating-point numbers. Casey Muratori <a href=\"https://x.com/cmuratori/status/2088317769679003781\">recently asked</a> about two of them:</p> <blockquote> <p>It would be great if someone from Intel would share the rationale behind the immediate bit pattern of the AVX CMP instructions (eg., <code>vcmppd</code>, <code>vcmpps</code>). I've stared at it many times and it just seems \"pure banacakes\", as Jeff would say.</p> </blockquote> <p>I can attempt to explain the immediate bit pattern of <code>vcmpps</code> and <code>vcmppd</code>, but it makes most sense to start somewher…</p>"
+    }
+  ]
+}

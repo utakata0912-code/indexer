@@ -1,0 +1,39 @@
+{
+  "url": "https://www.stderr.nl/index.rss",
+  "posts": [
+    {
+      "link": "https://www.stderr.nl/2026/04/23#IncomeTaxSpreadsheet",
+      "title": "Spreadsheet to calculate Dutch income tax and related stuff",
+      "description": "As you might know, I like to understand how things work. This applies very much to physical, technical things, but also to laws and regulations, and then in particular my income tax. After the year ends, the Belastingdienst software can calculate your taxes for you, but I would like to be able to understand and predict that calculation. Especially since I started as a self-employed contractor, it made sense to know the impact of some choices (and to predict my taxes so I am not surprised by a bi",
+      "date": "2026-04-23",
+      "topics": [
+        "taxes",
+        "spreadsheets"
+      ],
+      "description_html": "<p><img src=\"https://www.stderr.nl/static/images/Random/BelastingSpreadsheet.png\" alt=\"Example of the spreadsheet\"></p> <p>As you might know, I like to understand how things work. This applies very much to physical, technical things, but also to laws and regulations, and then in particular my income tax. After the year ends, the Belastingdienst software can calculate your taxes for you, but I would like to be able to understand and predict that calculation. Especially since I started as a self-employed contractor, it made sense to know the impact of some choices (and to predict my taxes so I am not surprised by a bi…</p>"
+    },
+    {
+      "link": "https://www.stderr.nl/2024/05/24#DuoFirstImpression",
+      "title": "First impression: Milk-v Duo Linux board",
+      "description": "For a project (building a low-power LoRaWAN gateway to be solar powered) I am looking at simple and low-power linux boards. One board that I came across is the Milk-V Duo, which looks very promising. I have been playing around with it for just a few hours, and I like the board (and its SoC) very much already - for its size, price and open approach to documentation. The board itself is a small (21x51mm) board in Raspberry Pi Pico form factor. It is very simple - essentially only a SoC and regulat",
+      "date": "2024-05-24",
+      "topics": [
+        "hardware",
+        "pcb-design",
+        "linux"
+      ],
+      "description_html": "<p><a href=\"https://www.stderr.nl/static/images/Hardware/Milkv/Milk-v%20Duo.png\"><img src=\"https://www.stderr.nl/static/images/Hardware/Milkv/Milk-v%20Duo_thumb.png\" alt=\"Milk-v Duo board\"></a></p> <p>For a project (building a low-power LoRaWAN gateway to be solar powered) I am looking at simple and low-power linux boards. One board that I came across is the Milk-V Duo, which looks very promising. I have been playing around with it for just a few hours, and I like the board (and its SoC) very much already - for its size, price and open approach to documentation.</p> <p>The board itself is a small (21x51mm) board in Raspberry Pi Pico form factor. It is very simple - essentially only a SoC and regulat…</p>"
+    },
+    {
+      "link": "https://www.stderr.nl/2023/03/01#LvmResizeCachedLv",
+      "title": "How to resize a cached LVM volume (with less work)",
+      "description": "On my server, I use LVM for managing partitions. I have one big \"data\" partition that is stored on an HDD, but for a bit more speed, I have an LVM cache volume linked to it, so commonly used data is cached on an SSD for faster read access. Today, I wanted to resize the data volume: # lvresize -L 300G tika/data Unable to resize logical volumes of cache type. Bummer. Googling for the error message showed me some helpful posts here and here that told me you have to remove the cache from the data vo",
+      "date": "2023-03-01",
+      "topics": [
+        "disk-partitions",
+        "caching"
+      ],
+      "description_html": "<p>On my server, I use LVM for managing partitions. I have one big \"data\" partition that is stored on an HDD, but for a bit more speed, I have an LVM cache volume linked to it, so commonly used data is cached on an SSD for faster read access.</p> <p>Today, I wanted to resize the data volume:</p> <pre><code># lvresize -L 300G tika/data\nUnable to resize logical volumes of cache type.\n</code></pre> <p>Bummer. Googling for the error message showed me some helpful posts <a href=\"https://blog.pcfe.net/hugo/posts/2019-04-28-grow-cached-lv/\">here</a> and <a href=\"https://www.cowley.tech/blog/2017/05/03/extend-cached-logical-volume/\">here</a> that told me you have to remove the cache from the data vo…</p>"
+    }
+  ]
+}

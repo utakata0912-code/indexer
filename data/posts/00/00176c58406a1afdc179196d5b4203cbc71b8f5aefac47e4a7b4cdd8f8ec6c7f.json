@@ -1,0 +1,34 @@
+{
+  "url": "https://www.ppppp.dev/rss/",
+  "posts": [
+    {
+      "link": "https://www.ppppp.dev/fenwick-tree/",
+      "title": "Fenwick tree",
+      "description": "What is a Fenwick tree? I raise you a better one, who is Fenwick I imagine Fenwick tree to be another version of LSM tree in database (wow, my database background still affecting me), but it doesn't grow It doubles every layer as there are data coming in, the differences is that how it is organizing the data It uses this weird trick: class Fenwick: \"\"\"1-indexed Binary Indexed Tree for prefix sums.\"\"\" def __init__(self, n: int): self.n = n self.tree = [0] * (n + 1) def add(self, i: int, delta: in",
+      "date": "2026-11-30",
+      "topics": [
+        "trees"
+      ]
+    },
+    {
+      "link": "https://www.ppppp.dev/1851-minimum-interval-to-include-each-query/",
+      "title": "1851. Minimum Interval to Include Each Query",
+      "description": "class Solution: def minInterval(self, intervals: list[list[int]], queries: list[int]) -> list[int]: left = intervals[:] # Sorting the intervals by the left left.sort() tq = [] for i, n in enumerate(queries): tq.append((n, i)) tq.sort(key=lambda x: x[0]) output = [-1] * len(queries) h = [] heapq.heapify(h) # keeping track o fthe current interval index that is already in the heap, since we can reuse the intervals for each selecrtion of the intevals for the queryies interval_idex = 0 for j in tq: q",
+      "date": "2026-10-12",
+      "topics": [
+        "sql",
+        "algorithm-problems"
+      ]
+    },
+    {
+      "link": "https://www.ppppp.dev/fun-pet-zsh-theme/",
+      "title": "Fun Pet Zsh theme",
+      "description": "I complain a lot. Mostly at my terminal. Why doesn't it tell me I need to rebase? Why can't it just show me what changed? Why do I have to type out a command every single time I want to see the state of my own repo? Every time I run git status , I question myself. Every time I rebase, I wonder why I had to check first. The information is right there; git knows it. My prompt just doesn't say anything. On top of that, my terminal was bland. So I decided to try building my own zsh theme. I have ver",
+      "date": "2026-10-03",
+      "topics": [
+        "zsh",
+        "git"
+      ]
+    }
+  ]
+}

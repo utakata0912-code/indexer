@@ -1,0 +1,38 @@
+{
+  "url": "https://tanin.nanakorn.com/rss/",
+  "posts": [
+    {
+      "link": "https://tanin.nanakorn.com/a-slightly-crazy-way-to-report-errors-from-a-desktop-app-while-keeping-privacy-high/",
+      "title": "A slightly crazy way to report desktop app errors without compromising privacy",
+      "description": "A desktop app differs from a regular hosted app where an error would happen on the user's machine, and we would not be aware of it at all. Therefore, we need to report an error. But reporting an error is a privacy nightmare. An error message likely contains PII. It's problematic privacy-wise. So, I've invented a good way to reporting an error while maintaining high privacy by masking an error message as shown below: An ASCII character is replaced with either A or a . A number is replaced with 0",
+      "date": "2026-12-15",
+      "topics": [
+        "apps",
+        "errors",
+        "error-handling"
+      ],
+      "description_html": "<p>A desktop app differs from a regular hosted app where an error would happen on the user's machine, and we would not be aware of it at all. Therefore, we need to report an error.</p><p>But reporting an error is a privacy nightmare. An error message likely contains PII. It's problematic privacy-wise.</p><p>So, I've invented a good way to reporting an error while maintaining high privacy by masking an error message as shown below:</p><ul><li>An ASCII character is replaced with either <code>A</code> or <code>a</code>.</li><li>A number is replaced with <code>0</code>.</li><li>A uni…</li></ul>"
+    },
+    {
+      "link": "https://tanin.nanakorn.com/2-tips-on-self-hosting-glitchtip/",
+      "title": "2 tips on self-hosting GlitchTip",
+      "description": "I just deployed GlitchTip on my own VPS. While it's relatively painless, there are 2 important additions: Health-checking: without a health check, GlitchTip would be offline for a few seconds during a deployment. This is because Dokploy (or whatever platform you are using) wouldn't be able to do a blue-green/rolling deployment. The downtime is not acceptable. Using SMTP SSL: We should simply use SSL everywhere. Health-checking Since GlitchTip is using Docker Compose, the health-checking mechanis",
+      "date": "2026-12-04",
+      "topics": [
+        "self-hosting",
+        "docker"
+      ],
+      "description_html": "<p>I just deployed GlitchTip on my own VPS. While it's relatively painless, there are 2 important additions:</p><ol><li><strong>Health-checking:</strong> without a health check, GlitchTip would be offline for a few seconds during a deployment. This is because Dokploy (or whatever platform you are using) wouldn't be able to do a blue-green/rolling deployment. The downtime is not acceptable.</li><li><strong>Using SMTP SSL: </strong>We should simply use SSL everywhere.</li></ol><h3>Health-checking</h3><p>Since GlitchTip is using Docker Compose, the health-checking mechanism sh…</p>"
+    },
+    {
+      "link": "https://tanin.nanakorn.com/setting-the-health-check-command-on-dokploy/",
+      "title": "Setting the health check command on Dokploy",
+      "description": "The doc is a bit light on how to set the health check command. I've tried many combinations and found that each component has to be its own line like below: Also, your Docker image must have curl installed. Some JDK images e.g. eclipse-temurin:25-jdk-jammy don't have curl . You can test the health check endpoint by opening the terminal (on Dokploy) and running curl http://localhost:9000/health-check .",
+      "date": "2026-11-11",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<p>The doc is a bit light on how to set the health check command.</p><p>I've tried many combinations and found that each component has to be its own line like below:</p><img src=\"https://storage.ghost.io/c/8e/d4/8ed49d05-fc36-4ef7-9248-fb37c2916880/content/images/2026/11/image.png\" alt=\"\"><p>Also, your Docker image must have <code>curl</code> installed. Some JDK images e.g. <code>eclipse-temurin:25-jdk-jammy</code> don't have <code>curl</code>.</p><p>You can test the health check endpoint by opening the terminal (on Dokploy) and running <code>curl http://localhost:9000/health-check</code>.</p>"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "url": "https://voice.synesthesiam.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://voice.synesthesiam.com/whisper-name-biasing.html",
+      "title": "Whisper Name Biasing",
+      "description": "As of version 3.7.0, the whisper app has gained the ability to bias speech-to-text towards your Home Assistant entity, area, and floor names . This means that names like \"EcoBee\" will be correctly recognized instead of \"he go be\" or something else. Enable the bias_names option and restart the app to try it out. Name biasing injects area, floor, and exposed entity names into the prompt of capable speech-to-text libraries like faster-whisper , transformers , and the new qwen3-asr (slower but more",
+      "date": "2026-09-09",
+      "topics": [
+        "speech-to-text"
+      ]
+    },
+    {
+      "link": "https://voice.synesthesiam.com/how-can-i-help.html",
+      "title": "How Can I Help?",
+      "description": "Ever since the Year of Voice started in 2023, the Home Assistant voice community has grown significantly. This growth continues today, with new volunteers reaching out to me almost every day asking how they can help. While I do my best to tailor responses to each volunteer, I've decided to collect a list of ways to contribute to voice here for reference. I'll make a note when the method requires specific hardware or technical expertise. Report Problems Creating GitHub issues helps us know when t",
+      "date": "2026-09-03",
+      "topics": [
+        "voice-interfaces"
+      ]
+    },
+    {
+      "link": "https://voice.synesthesiam.com/script-agent.html",
+      "title": "Script Agent",
+      "description": "We've just released a new app (formerly add-on) called the Script Agent for people who want to add a little local A.I. to their voice assistants, but don't have a powerful GPU (if you do, check out this guide ). It uses a version of Gemma 4 , and is targeted at a mini-PC with at least 8GB of RAM. It may run on a Raspberry Pi 5 with enough RAM, but it'll be pretty slow (tens of seconds to respond, minutes to train). The app adds a conversation agent whose job is to take a voice command and then:",
+      "date": "2026-08-31",
+      "topics": [
+        "voice-interfaces"
+      ]
+    }
+  ]
+}

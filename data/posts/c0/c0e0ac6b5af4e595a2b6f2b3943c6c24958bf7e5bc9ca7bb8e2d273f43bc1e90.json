@@ -1,0 +1,36 @@
+{
+  "url": "https://sjm.io/index.xml",
+  "posts": [
+    {
+      "link": "https://sjm.io/blog/hex-s-2025-aaisp/",
+      "title": "MikroTik hEX S (2025) AAISP Configuration",
+      "description": "In my never-ending quest to screw up my Internet connection, I bought a MikroTik hEX S (2025) , otherwise known by the slightly less catchy “E60iUGS”. I used to have a RB2011UiAS-2HnD-IN which generally served me well, except the WiFi on it was well past its prime, so I bought some TP-Link Deco X55s. When they work, they’re alright; the trouble is they don’t work a lot more often than I’d like. they went through a phase where they’d constantly lose connection to each other, but that seems to hav",
+      "date": "2026-05-16",
+      "topics": [
+        "home-networking"
+      ],
+      "description_html": "<p>In my never-ending quest to screw up my Internet connection, I bought a <a href=\"https://mikrotik.com/product/hex_s_2025\">MikroTik hEX S (2025)</a>, otherwise known by the slightly less catchy “E60iUGS”.</p> <p>I used to have a <a href=\"https://mikrotik.com/product/RB2011UiAS-2HnD-IN\">RB2011UiAS-2HnD-IN</a> which generally served me well, except the WiFi on it was well past its prime, so I bought some TP-Link Deco X55s. When they work, they’re alright; the trouble is they don’t work a lot more often than I’d like. they went through a phase where they’d constantly lose connection to each other, but that seems to have…</p>"
+    },
+    {
+      "link": "https://sjm.io/blog/goodbye-aquiss/",
+      "title": "Goodbye Aquiss",
+      "description": "By my reckoning I’ve been using Aquiss as my ISP for over 10 years. Needless to say, I’ve been pretty happy with them. I like small ISPs because I like to think they give a shit about their customers. At the other end of the spectrum, you have Big Tech™ companies like Google and Cloudflare whose only motivation seems to be to get as rich and powerful as possible by exploiting their customers and users to the maximum extent they can get away with (and sometimes beyond).",
+      "date": "2026-05-01",
+      "topics": [
+        "internet-providers",
+        "google"
+      ],
+      "description_html": "<p>By my reckoning I’ve been using <a href=\"https://aquiss.net/\">Aquiss</a> as my ISP for over 10 years. Needless to say, I’ve been pretty happy with them.</p> <p>I like small ISPs because I like to think they give a shit about their customers. At the other end of the spectrum, you have Big Tech™ companies like Google and Cloudflare whose only motivation seems to be to get as rich and powerful as possible by exploiting their customers and users to the maximum extent they can get away with (and sometimes beyond).</p>"
+    },
+    {
+      "link": "https://sjm.io/blog/diagnosing-dbcontext-disposed/",
+      "title": "Diagnosing DbContext disposed InvalidOperationException",
+      "description": "While working on a large project that uses the unit of work pattern (and other things that generally make it harder to debug), I was getting an InvalidOperationException with an error about the DbContext being disposed. It wasn’t obvious where this was happening, so I came up with the following: using System.Diagnostics; namespace My.Cool.Project { internal class CustomDbContext : MyActualDbContext { protected override void Dispose( bool disposing) { if (disposing) { Debug.WriteLine( \"Disposing",
+      "date": "2025-02-19",
+      "topics": [
+        "entity-framework"
+      ],
+      "description_html": "<p>While working on a large project that uses the unit of work pattern (and other things that generally make it harder to debug), I was getting an InvalidOperationException with an error about the DbContext being disposed.</p> <p>It wasn’t obvious where this was happening, so I came up with the following:</p> <pre><code>using System.Diagnostics;\n\nnamespace My.Cool.Project\n{\n    internal class CustomDbContext : MyActualDbContext\n    {\n        protected override void Dispose(bool disposing)\n        {\n            if (disposing)\n            {\n                Debug.WriteLine(\"Disposing Cu…</code></pre>"
+    }
+  ]
+}

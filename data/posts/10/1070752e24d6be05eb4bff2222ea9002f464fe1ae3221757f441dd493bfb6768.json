@@ -1,0 +1,39 @@
+{
+  "url": "https://chrhenning.com/feed",
+  "posts": [
+    {
+      "link": "https://chrhenning.com/blog/2026/calibration/",
+      "title": "On the Dangers of Trusting Calibration in Machine Learning",
+      "description": "Calibration asks whether a model’s uncertainty matches what actually happens. Yet passing a calibration check does not mean the uncertainty is right for any particular input, or that it is useful for downstream decision making. In this post, I explain what calibration can and cannot tell us, and how it relates to proper scores. I then turn to decision making, where predictions are put to use. Two common examples with potentially severe real-world impact, namely the optimizer’s curse and the port",
+      "date": "2026-12-19",
+      "topics": [
+        "calibration",
+        "confidence"
+      ],
+      "description_html": "<p>Calibration asks whether a model’s uncertainty matches what actually happens. Yet passing a calibration check does not mean the uncertainty is right for any particular input, or that it is useful for downstream decision making. In this post, I explain what calibration can and cannot tell us, and how it relates to proper scores. I then turn to decision making, where predictions are put to use. Two common examples with potentially severe real-world impact, namely the <a href=\"https://chrhenning.com/blog/2026/calibration/#the-optimizer-s-curse\">optimizer’s curse</a> and the <a href=\"https://chrhenning.com/blog/2026/calibration/#the-portfolio-trap\">port…</a></p>"
+    },
+    {
+      "link": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
+      "title": "An Introduction to Uncertainty in Machine Learning",
+      "description": "Essentially, all models are wrong, but some are useful. George E. P. Box Most of machine learning is based on probabilistic modelling, even if it does not always seem like it. So most models carry some uncertainty, whether we chose it or not. In many decisions, it pays to take that uncertainty into account. In my experience, uncertainty in machine learning is a confusing topic to get into, so I wrote this introduction to give an intuitive overview. It is not comprehensive, but it should give you",
+      "date": "2026-10-31",
+      "topics": [
+        "machine-learning",
+        "llms",
+        "decision-models"
+      ],
+      "description_html": "<blockquote> <p>Essentially, all models are wrong, but some are useful.</p> <p>George E. P. Box </p> </blockquote> <p>Most of machine learning is based on probabilistic modelling, even if it does not always seem like it. So most models carry some uncertainty, whether we chose it or not. In many decisions, it pays to take that uncertainty into account.</p> <p>In my experience, uncertainty in machine learning is a confusing topic to get into, so I wrote this introduction to give an intuitive overview. It is not comprehensive, but it should give you…</p>"
+    },
+    {
+      "link": "https://chrhenning.com/blog/2026/conformal-prediction/",
+      "title": "Uncertainty Is Not Distribution-Free: Why Conformal Prediction Only Knows What Your Model Knows",
+      "description": "Split conformal prediction has become a popular frequentist tool for putting uncertainty on a model’s predictions. It needs no retraining and works with any model. Instead of a single answer, it returns a set of plausible answers, and a set with more than one answer signals uncertainty. These sets come with a guarantee: they contain the true answer, say, 90% of the time. This ease of use hides what the sets reflect. They are the model’s own confidence, cut off at a single threshold. If the model",
+      "date": "2026-09-25",
+      "topics": [
+        "confidence",
+        "predictions"
+      ],
+      "description_html": "<p><a href=\"https://en.wikipedia.org/wiki/Conformal_prediction\">Split conformal prediction</a> has become a popular frequentist tool for putting uncertainty on a model’s predictions. It needs no retraining and works with any model. Instead of a single answer, it returns a set of plausible answers, and a set with more than one answer signals uncertainty. These sets come with a guarantee: they contain the true answer, say, 90% of the time.</p> <p>This ease of use hides what the sets reflect. They are the model’s own confidence, cut off at a single threshold. If the model…</p>"
+    }
+  ]
+}

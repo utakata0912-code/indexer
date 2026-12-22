@@ -1,0 +1,38 @@
+{
+  "url": "https://jeanbza.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://jeanbza.github.io/c++/algorithms/memory/2026/10/06/moving-avg.html",
+      "title": "Moving average cache locality and SIMD",
+      "description": "When calculating moving average , two approaches come to mind: simple summation over a sliding window (ring buffer), or an incremental sum, where as new values come in, you add newVal to the total count, and remove oldestVal from it; and when you get the avg, you divide by total count. But, if you have floating point numbers, you’ll lose precision over time as you do those adds. That leads to Kahan summation . Simple summation is O(n), whereas Kahan summation O(1). Kahan summation is obviously b",
+      "date": "2026-10-06",
+      "topics": [
+        "caching",
+        "averages",
+        "performance"
+      ],
+      "description_html": "<p>When <a href=\"https://en.wikipedia.org/wiki/Moving_average\">calculating moving average</a>, two approaches come to mind: simple summation over a sliding window (ring buffer), or an incremental sum, where as new values come in, you add newVal to the total count, and remove oldestVal from it; and when you get the avg, you divide by total count. But, if you have floating point numbers, you’ll lose precision over time as you do those adds. That leads to <a href=\"https://en.wikipedia.org/wiki/Kahan_summation_algorithm\">Kahan summation</a>.</p> <p>Simple summation is O(n), whereas Kahan summation O(1). Kahan summation is obviously bet…</p>"
+    },
+    {
+      "link": "https://jeanbza.github.io/c++/memory/2026/09/24/allocator-1.html",
+      "title": "An unaligned memory allocator",
+      "description": "When I worked on ObjFS at Google, I had the total honour of working with some C++ legends. Several times, deep in a discussion about some deep-in-the-woods thing, one of them would mention offhand that this was all a lot easier to reason about if you’d written one of these deep-in-the-woods things yourself. That stuck with me. I’ve particularly always had a curiousity to learn more about how memory gets allocated. So, I finally got around to building a memory allocator from first principles. I a",
+      "date": "2026-09-24",
+      "topics": [
+        "memory-management",
+        "computer-memory"
+      ],
+      "description_html": "<p>When I worked on ObjFS at Google, I had the total honour of working with some C++ legends. Several times, deep in a discussion about some deep-in-the-woods thing, one of them would mention offhand that this was all a lot easier to reason about if you’d written one of these deep-in-the-woods things yourself.</p> <p>That stuck with me. I’ve particularly always had a curiousity to learn more about how memory gets allocated. So, I finally got around to building a memory allocator from first principles.</p> <p>I a…</p>"
+    },
+    {
+      "link": "https://jeanbza.github.io/c++/memory/2026/09/24/allocator-2.html",
+      "title": "An aligned memory allocator",
+      "description": "In “An unaligned memory allocator” , we built a memory allocator that allocated memory to unaligned addresses. Is it fun getting nastygrams from clang and lldb about all your misaligned addresses? No. No it is not. In this post, we’ll talk about what that means, why we would want to allocate to aligned addresses, and the code to do so. A working version of all this code can be found here . Here’s what we want our heap to look like. Every header starts at an address that’s a multiple of 16. This",
+      "date": "2026-09-24",
+      "topics": [
+        "memory-management"
+      ],
+      "description_html": "<p>In <a href=\"https://jeanbza.github.io/c++/memory/2026/09/24/allocator-1.html\">“An unaligned memory allocator”</a>, we built a memory allocator that allocated memory to unaligned addresses.</p> <p>Is it fun getting nastygrams from clang and lldb about all your misaligned addresses?</p> <p><img src=\"https://jeanbza.github.io/assets/misaligned1.png\" alt=\"Misaligned\"></p> <p>No. No it is not.</p> <p>In this post, we’ll talk about what that means, why we would want to allocate to aligned addresses, and the code to do so.</p> <p>A working version of all this code can be found <a href=\"https://gist.github.com/jeanbza/e2e361ca0b0bf3484d6a239dfb1ad55e\">here</a>.</p> <p>Here’s what we want our heap to look like. Every header starts at an address that’s a multiple of 16. This is…</p>"
+    }
+  ]
+}

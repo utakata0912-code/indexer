@@ -1,0 +1,38 @@
+{
+  "url": "https://ror.tips/feed.xml",
+  "posts": [
+    {
+      "link": "https://ror.tips/rails/how-to-delete-recurring-tasks-in-solid-queue/",
+      "title": "How to delete recurring tasks in solid queue?",
+      "description": "Solid Queue stores recurring tasks in the solid_queue_recurring_tasks table. Removing a task from config/recurring.yml does not delete the existing records. List recurring tasks SolidQueue :: RecurringTask . pluck ( :key , :class_name , :command , :schedule ) Delete a specific task SolidQueue :: RecurringTask . find_by ( key: \"clear_solid_queue_finished_jobs\" ) & . destroy Delete all recurring tasks SolidQueue :: RecurringExecution . delete_all SolidQueue :: RecurringTask . delete_all Restart bi",
+      "date": "2026-08-20",
+      "topics": [
+        "deletion",
+        "ruby-on-rails"
+      ],
+      "description_html": "<p>Solid Queue stores recurring tasks in the <code>solid_queue_recurring_tasks</code> table. Removing a task from <code>config/recurring.yml</code> does not delete the existing records.</p> <h2>List recurring tasks</h2> <pre><code>SolidQueue::RecurringTask.pluck(:key, :class_name, :command, :schedule)\n</code></pre> <h2>Delete a specific task</h2> <pre><code>SolidQueue::RecurringTask.find_by(key: \"clear_solid_queue_finished_jobs\")&amp;.destroy\n</code></pre> <h2>Delete all recurring tasks</h2> <pre><code>SolidQueue::RecurringExecution.delete_all\nSolidQueue::RecurringTask.delete_all\n</code></pre> <p>Restart <code>bin/jobs</code> after deleting so the…</p>"
+    },
+    {
+      "link": "https://ror.tips/rails/how-to-add-counter-cache-with-custom-column-in-rails/",
+      "title": "How to add counter cache with custom column in Rails?",
+      "description": "Counter caches are a handy way to maintain and optimize the performance of counting associated records in Rails. By using a counter cache, Rails keeps a separate column in the parent table to track the number of associated child records, updating it automatically whenever child records are created or destroyed. In this post, we will cover: How to add a counter cache using the default column name . How to customize the column name for the counter cache . Adding a counter cache with the default co",
+      "date": "2024-11-25",
+      "topics": [
+        "ruby-on-rails",
+        "caching"
+      ],
+      "description_html": "<p>Counter caches are a handy way to maintain and optimize the performance of counting associated records in Rails. By using a counter cache, Rails keeps a separate column in the parent table to track the number of associated child records, updating it automatically whenever child records are created or destroyed.</p> <p>In this post, we will cover:</p> <ul> <li><a href=\"https://ror.tips/rails/how-to-add-counter-cache-with-custom-column-in-rails/#adding-a-counter-cache-with-the-default-column-name\">How to add a counter cache using the default column name</a>.</li> <li><a href=\"https://ror.tips/rails/how-to-add-counter-cache-with-custom-column-in-rails/#adding-a-counter-cache-with-a-custom-column-name\">How to customize the column name for the counter cache</a>.</li> </ul> <h2>Adding a counter cache with the default colu…</h2>"
+    },
+    {
+      "link": "https://ror.tips/rails/how-to-execute-raw-sql-in-rails/",
+      "title": "How to execute raw SQL in rails?",
+      "description": "ActiveRecord::Base.connection.execute Make use of ActiveRecord::Base.connection.execute to execute raw SQL queries in rails. result = ActiveRecord :: Base . connection . execute ( \"SELECT * FROM users\" ) ActiveRecord::Base.connection.execute with complex query While it is totally acceptable to use the string version of SQL query. It is advised to use the string block for clean readable query. query = <<- SQL SELECT * FROM articles INNER JOIN users ON users.id = articles.user_id ORDER BY articles",
+      "date": "2024-08-20",
+      "topics": [
+        "ruby-on-rails",
+        "queries"
+      ],
+      "description_html": "<h2>ActiveRecord::Base.connection.execute</h2> <p>Make use of <code>ActiveRecord::Base.connection.execute</code> to execute raw SQL queries in rails.</p> <pre><code>result = ActiveRecord::Base.connection.execute(\"SELECT * FROM users\")\n</code></pre> <h2>ActiveRecord::Base.connection.execute with complex query</h2> <p>While it is totally acceptable to use the string version of SQL query.</p> <p>It is advised to use the string block for clean readable query.</p> <pre><code>query = &lt;&lt;-SQL\n  SELECT *\n  FROM articles\n  INNER JOIN users\n          ON users.id = articles.user_id\n  ORDER BY articles.created_a…</code></pre>"
+    }
+  ]
+}

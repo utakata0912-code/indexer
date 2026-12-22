@@ -1,0 +1,35 @@
+{
+  "url": "https://www.garymm.org/feed.xml",
+  "posts": [
+    {
+      "link": "http://garymm.org/blog/2026/02/06/testing-software-coding-agents/",
+      "title": "Testing software in the era of coding agents",
+      "description": "What parts of my software should be tested? And how? And how do coding agents (e.g. Claude Code) change things? This is my attempt to succinctly explain how I think about these questions at the beginning of 2026 (software development is changing so quickly I feel compelled to note the date. This may all be obsolete soon). Static analysis ⊂ testing For the purposes of this discussion, I’m going to include static analysis in the term “testing” for brevity rather than writing “testing and static an",
+      "date": "2026-02-06",
+      "topics": [
+        "testing",
+        "ai-coding",
+        "static-analysis"
+      ]
+    },
+    {
+      "link": "http://garymm.org/blog/2025/03/03/earl/",
+      "title": "Earl: a framework for scalable reinforcement learning research",
+      "description": "In this post I will briefly describe Earl , a reinforcement learning (RL) framework I wrote that enables scalable distributed training across multiple devices, and discuss some of the things I learned along the way. Earl implements the two architectures described in “ Podracer architectures for scalable Reinforcement Learning ”, which were used at DeepMind to scale training to very large batch sizes across many chips. Note these are not neural network architectures, but distributed RL architectu",
+      "date": "2025-03-03",
+      "topics": [
+        "reinforcement-learning",
+        "machine-learning"
+      ]
+    },
+    {
+      "link": "http://garymm.org/blog/2025/01/31/starflate/",
+      "title": "Starflate: Deflate decompression in C++23",
+      "description": "In this post I describe some things I learned while working on Starflate , an implementation of Deflate decompression in C++23 that I wrote with my friend Oliver Lee . Deflate is a compression codec used in GZip, Zip, PNG and other formats. I wanted to get hands-on with GPU programming and I decided implementing Deflate decompression would be a fun way to do that. After finishing the CPU-only implementation, I realized that there is no way to efficiently parallelize it, so I will have to find so",
+      "date": "2025-01-31",
+      "topics": [
+        "compression"
+      ]
+    }
+  ]
+}

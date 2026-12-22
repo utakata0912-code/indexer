@@ -1,0 +1,35 @@
+{
+  "url": "https://invisiblethreat.ca/feed.xml",
+  "posts": [
+    {
+      "link": "https://invisiblethreat.ca/tools/2026/11/06/dd-again/",
+      "title": "dd",
+      "description": "Overview of dd This is a forum post that I found 10-15 years ago. The content is not mine- I’ve been carting it around in different formats formats for all this time. It deserves to be seen by all. There are some edits for clarity and grammar, but the substance remains the same. The basic command is structured as follows: dd if=<source> of=<target> bs=<byte size> skip= seek= conv=<conversion> #\"USUALLY\" some power of 2, not less than 512 bytes # ie, 512, 1024, 2048, 4096, 8192, 16384, but can be",
+      "date": "2026-11-06",
+      "topics": [
+        "bytes"
+      ]
+    },
+    {
+      "link": "https://invisiblethreat.ca/technology/2026/03/18/synology-nfs-blocksize/",
+      "title": "Bypassing Synology's 32K NFS Block Size Limit with systemd",
+      "description": "The Synology DSM GUI caps NFS read/write packet size at 32K. For a fileserver doing large sequential transfers — media files, backups, VM disk images — that’s leaving throughput on the table. The kernel supports up to 1MB block sizes, and the GUI limit is purely artificial. This post documents how to push past it on DSM 7, which uses systemd under the hood. What the setting actually controls The NFS block size ( rsize / wsize ) determines how much data the client and server exchange in a single",
+      "date": "2026-03-18",
+      "topics": [
+        "nas",
+        "systemd",
+        "file-sizes"
+      ]
+    },
+    {
+      "link": "https://invisiblethreat.ca/technology/2026/02/18/something-something-is-happening/",
+      "title": "Something big/small/other is happening.",
+      "description": "What’s coming? There’s a back and forth in technology on whether the current AI cycle is all hype, or a true revolution that is just at the bottom of an exponential curve. It seems that, like in so many things, a nuanced position is not a popular one. I think that more than “back and forth” there are are actually three camps that compose the current balance of the tech world: AI maximalists, AI doomers, and AI doubters. The Perspectives at Play Maximalist view: Something Big is Happening Doubter",
+      "date": "2026-02-18",
+      "topics": [
+        "ai-hype",
+        "ai-risks"
+      ]
+    }
+  ]
+}

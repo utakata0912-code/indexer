@@ -1,0 +1,37 @@
+{
+  "url": "https://cerberix.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://cerberix.org/blog/2026-11-29-krellix-1-0-rc1/",
+      "title": "Krellix 1.0 RC1 is here",
+      "description": "Your desktop. Your servers. One glance. The first release candidate for Krellix 1.0 is ready to try. It brings the spirit of GKrellM to a compact, themeable monitor that can watch your own machine and remote servers side by side. Get Krellix 1.0 RC1 and see the release highlights . The release includes signed pacman, DEB, and RPM packages, native Intel and Apple silicon Mac builds, and a portable Windows preview. Optional plugins are separate downloads. This is an opt-in test release, not a repl",
+      "date": "2026-11-29",
+      "topics": [
+        "cilium"
+      ],
+      "description_html": "<p><strong>Your desktop. Your servers. One glance.</strong> The first release candidate for Krellix 1.0 is ready to try. It brings the spirit of GKrellM to a compact, themeable monitor that can watch your own machine and remote servers side by side.</p> <p><a href=\"https://cerberix.org/extras/krellix/rc1/\">Get Krellix 1.0 RC1 and see the release highlights</a>. The release includes signed pacman, DEB, and RPM packages, native Intel and Apple silicon Mac builds, and a portable Windows preview. Optional plugins are separate downloads. This is an opt-in test release, not a repla…</p>"
+    },
+    {
+      "link": "https://cerberix.org/blog/2026-04-26-krellix-remote-mode-and-docker0/",
+      "title": "krellix remote-mode fixes, and the docker0 puzzle",
+      "description": "Spent today on krellix — the Qt 6 system monitor I've been rebuilding in the spirit of GKrellM. A handful of real bugs surfaced once I started actually using --host mode in anger to watch the VPS from cerberix, plus a more interesting puzzle around how Linux bridges count traffic that's worth writing up. What landed today One commit, seven files, all addressing things that were quietly broken in --host mode. The 5-minute disconnect loop The daemon ( krellixd ) was kicking every healthy client ev",
+      "date": "2026-04-26",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<p>Spent today on <a href=\"https://github.com/yodabytz/krellix\">krellix</a> — the Qt 6 system monitor I've been rebuilding in the spirit of GKrellM. A handful of real bugs surfaced once I started actually using <code>--host</code> mode in anger to watch the VPS from cerberix, plus a more interesting puzzle around how Linux bridges count traffic that's worth writing up.</p> <h2>What landed today</h2> <p>One commit, seven files, all addressing things that were quietly broken in <code>--host</code> mode.</p> <h3>The 5-minute disconnect loop</h3> <p>The daemon (<code>krellixd</code>) was kicking every healthy client ever…</p>"
+    },
+    {
+      "link": "https://cerberix.org/blog/2026-04-24-cerberix-extra-pacman-repo/",
+      "title": "A pacman repo for the Cerberix personal toolbox",
+      "description": "Shipped something I've wanted for a while: a proper pacman repository for the personal tools that used to get copy-pasted into every Cerberix install. The repo is called cerberix-extra . It's a sibling to the (still empty) cerberix repo that'll eventually hold the distro's own packages once Shield, Connect and the installer get proper PKGBUILDs. Everything is GPG-signed with the same key that signs the ISOs. What's in it Five tools, all my own, all things I actually use: netscope — a network-and",
+      "date": "2026-04-24",
+      "topics": [
+        "packaging",
+        "git",
+        "package-managers"
+      ],
+      "description_html": "<p>Shipped something I've wanted for a while: a proper pacman repository for the personal tools that used to get copy-pasted into every Cerberix install.</p> <p>The repo is called <strong><code>cerberix-extra</code></strong>. It's a sibling to the (still empty) <code>cerberix</code> repo that'll eventually hold the distro's own packages once Shield, Connect and the installer get proper PKGBUILDs. Everything is GPG-signed with the same key that signs the ISOs.</p> <h2>What's in it</h2> <p>Five tools, all my own, all things I actually use:</p> <ul> <li><strong><a href=\"https://github.com/yodabytz/netscope\">netscope</a></strong> — a network-and-…</li></ul>"
+    }
+  ]
+}

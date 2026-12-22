@@ -1,0 +1,34 @@
+{
+  "url": "https://neurowinter.com/feed",
+  "posts": [
+    {
+      "link": "https://neurowinter.com/security/2026/07/28/the-cast-and-crew/",
+      "title": "Sixteen strangers and a shared obfuscator: mapping the wool scene",
+      "description": "TLDR: What looked like 16 independent authors is one shared tool stack. Custom obfuscator helper variable names carry between accounts, four unrelated repos target the same obscure mini program, every Unicom bot pulls device IDs from the same Gitee file, and the git-history scrub recipe is published as a how-to on one of the operators’ own blogs. These operators know GitHub is dangerous. One of them publishes a how to on wiping your commit history, and the scene treats the scrub as routine (we s",
+      "date": "2026-07-27",
+      "topics": [
+        "github",
+        "git"
+      ]
+    },
+    {
+      "link": "https://neurowinter.com/security/2026/07/27/The-trade-desk-on-health-bank-lottery/",
+      "title": "The Trade Desk is on your health portal, your bank, and the lottery",
+      "description": "TLDR: Two buy-side ad brokers, The Trade Desk and Xandr , each receive a persistent cross-site identifier from six of the ten sensitive New Zealand sites I checked: a patient portal, a bank, the national lottery, a city council and two universities. On managemyhealth.co.nz the two of them swap identifiers with each other mid page. The cookie match request is in the post. Across the whole corpus, 77 of 104 publishers send at least one persistent identifier to a third party. Every one of those req",
+      "date": "2026-07-26",
+      "topics": [
+        "cookies",
+        "domain-names"
+      ]
+    },
+    {
+      "link": "https://neurowinter.com/security/2026/07/16/forging-the-government-lottery/",
+      "title": "Forging the government’s lottery: China’s civic apps run on a shared reward backend with no real secret",
+      "description": "TLDR: The civic apps in this scene are not bespoke. The city app and the state media apps are mostly just thin skins over a handful of B2B “interactive marketing” SaaS providers eg tmuyun (天目云), aihoge, jinhua (金华云), and Duiba (兑吧) . They are separated only by a client_id . The signing that is supposed to make their reward campaigns unforgeable has no real secret . The GET signature uses a public salt , and the login HMAC key is served to you on request by an init endpoint, and every input is at",
+      "date": "2026-07-15",
+      "topics": [
+        "apps"
+      ]
+    }
+  ]
+}

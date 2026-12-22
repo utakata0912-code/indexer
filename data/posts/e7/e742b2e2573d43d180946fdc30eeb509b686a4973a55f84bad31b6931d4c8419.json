@@ -1,0 +1,36 @@
+{
+  "url": "https://centrifugal.dev/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://centrifugal.dev/blog/2026/08/17/tuning-idle-connections",
+      "title": "Tuning Centrifugo PRO for large number of idle WebSocket connections",
+      "description": "A lot of real-time systems spend most of their time doing nothing. Think about a notifications service, a presence dashboard, a \"new message\" badge — the connections sit open for hours, and messages arrive rarely. The interesting scaling question for such systems is not throughput, but how cheaply a single node can hold a large pool of connections that are mostly idle. An idle connection still isn't free: even with no application traffic, every connection costs a bit of CPU (Centrifugo runs peri",
+      "date": "2026-08-17",
+      "topics": [
+        "webhooks-websockets",
+        "scalability"
+      ],
+      "description_html": "<p>A lot of real-time systems spend most of their time doing nothing. Think about a notifications service, a presence dashboard, a \"new message\" badge — the connections sit open for hours, and messages arrive rarely. The interesting scaling question for such systems is not throughput, but how cheaply a single node can hold a large pool of connections that are mostly idle.</p> <p>An idle connection still isn't free: even with no application traffic, every connection costs a bit of CPU (Centrifugo runs peri…</p>"
+    },
+    {
+      "link": "https://centrifugal.dev/blog/2026/07/27/app-owned-state-stream-subscriptions",
+      "title": "App-owned state with stream subscriptions",
+      "description": "Most real-time features start from data that already exists somewhere — orders in an orders table, notifications, a document, a ticket queue. To show it live, the browser needs two things: the current state, and every change that happens after. In a typical app the state comes from an HTTP endpoint and the changes come from a WebSocket subscription. Each part is easy on its own. The hard part is joining them correctly, and it turns out to be hard in the same way in every application that keeps s",
+      "date": "2026-07-27",
+      "topics": [
+        "webhooks-websockets"
+      ],
+      "description_html": "<p>Most real-time features start from data that already exists somewhere — orders in an <code>orders</code> table, notifications, a document, a ticket queue. To show it live, the browser needs two things: the current state, and every change that happens after. In a typical app the state comes from an HTTP endpoint and the changes come from a WebSocket subscription.</p> <p>Each part is easy on its own. The hard part is joining them correctly, and it turns out to be hard in the same way in every application that keeps s…</p>"
+    },
+    {
+      "link": "https://centrifugal.dev/blog/2026/06/29/scaling-redis-pub-sub",
+      "title": "Scaling Redis Pub/Sub to Millions of Channels and Hundreds of Subscriber Nodes",
+      "description": "Redis Pub/Sub is a popular choice for passing messages between nodes in real-time messaging systems. It lets a system run many nodes — each holding many real-time client connections — and deliver each message to the nodes that have interested subscribers. At small scale things are quite simple. But at millions of channels and hundreds of subscriber nodes — the scale some Centrifugo users run at — Pub/Sub stops being a simple part of the design: a single Redis instance is limited by one CPU core,",
+      "date": "2026-06-29",
+      "topics": [
+        "redis"
+      ],
+      "description_html": "<p><a href=\"https://redis.io/docs/latest/develop/pubsub/\">Redis Pub/Sub</a> is a popular choice for passing messages between nodes in real-time messaging systems. It lets a system run many nodes — each holding many real-time client connections — and deliver each message to the nodes that have interested subscribers.</p> <p><img src=\"https://centrifugal.dev/assets/images/blog_redis_scaling_real_time_system-745341dc1da429728581d3aaf0093587.jpg\"></p> <p>At small scale things are quite simple. But at millions of channels and hundreds of subscriber nodes — the scale some Centrifugo users run at — Pub/Sub stops being a simple part of the design: a single Redis instance is limited by one CPU core,…</p>"
+    }
+  ]
+}

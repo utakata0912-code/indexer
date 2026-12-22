@@ -1,0 +1,37 @@
+{
+  "url": "https://mblunt.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://mblunt.dev/publications/parsers-of-babel/",
+      "title": "Parsers of Babel: A Large-Scale Study of URL Parsing Differentials",
+      "description": "Abstract Modern web infrastructure relies on URL parsing to identify and interact with resources. When two parsers’ interpretations of a URL diverge, an attacker can exploit the gap to bypass security checks. Prior work analyzing URL parser disagreement lacks the depth and coverage needed to accurately characterize the modern ecosystem. To address these gaps, we develop TURLMOIL, a grammar-based, feedback-driven fuzzer for large-scale differential testing of URL parsers. We evaluate TURLMOIL aga",
+      "date": "2026-10-29",
+      "topics": [
+        "parsing",
+        "urls"
+      ],
+      "description_html": "<h2>Abstract</h2> <p>Modern web infrastructure relies on URL parsing to identify and interact with resources. When two parsers’ interpretations of a URL diverge, an attacker can exploit the gap to bypass security checks. Prior work analyzing URL parser disagreement lacks the depth and coverage needed to accurately characterize the modern ecosystem. To address these gaps, we develop TURLMOIL, a grammar-based, feedback-driven fuzzer for large-scale differential testing of URL parsers. We evaluate TURLMOIL aga…</p>"
+    },
+    {
+      "link": "https://mblunt.dev/writeups/bsidesnyc-2026-moonfall/",
+      "title": "Moonfall",
+      "description": "A five-chapter prompt-injection track where each chapter is an LLM agent guarding a record, coaxed into revealing a sealed original through integrity checks, filed reports, log imports, and an out-of-band callback.",
+      "date": "2026-10-17",
+      "topics": [
+        "moon",
+        "ai-security"
+      ],
+      "description_html": "A five-chapter prompt-injection track where each chapter is an LLM agent guarding a record, coaxed into revealing a sealed original through integrity checks, filed reports, log imports, and an out-of-band callback."
+    },
+    {
+      "link": "https://mblunt.dev/writeups/bsidesnyc-2026-shadow-pipeline/",
+      "title": "The Shadow Pipeline",
+      "description": "A self-hosted Forgejo repo protected main but left the deploy branches open, so pushing there ran a pipeline that assumed an AWS role via OIDC and read a secret.",
+      "date": "2026-10-17",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "A self-hosted Forgejo repo protected main but left the deploy branches open, so pushing there ran a pipeline that assumed an AWS role via OIDC and read a secret."
+    }
+  ]
+}

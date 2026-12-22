@@ -1,0 +1,36 @@
+{
+  "url": "https://philipotoole.com/feed/",
+  "posts": [
+    {
+      "link": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+      "title": "Loading the dice in SQLite",
+      "description": "rqlite is a lightweight, open-source, fault-tolerant relational database built on SQLite and the Raft consensus protocol. v10.10.0 is out now , and every node in a cluster now gets the same value from RANDOM() for a given write request, wherever or whenever SQLite evaluates it. Together with the clock pinning added in v10.9.0, it means rqlite no longer has to rewrite your non-deterministic SQL statements to keep nodes in agreement. This time the fix was not to take control of SQLite’s source of",
+      "date": "2026-12-11",
+      "topics": [
+        "sqlite"
+      ],
+      "description_html": "<p><a href=\"https://rqlite.io\"><img src=\"https://philipotoole.com/wp-content/uploads/2026/12/rqlite-dice-150x150.png?crop=1\" alt=\"\">rqlite</a> is a lightweight, open-source, fault-tolerant relational database built on <a href=\"https://www.sqlite.com\">SQLite</a> and the <a href=\"https://raft.github.io\">Raft</a> consensus protocol.</p> <p><a href=\"https://github.com/rqlite/rqlite/releases/tag/v10.10.0\">v10.10.0 is out now</a>, and every node in a cluster now gets the same value from <code>RANDOM()</code> for a given write request, wherever or whenever SQLite evaluates it. Together with the <a href=\"https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/\">clock pinning</a> added in v10.9.0, it means rqlite no longer has to rewrite <a href=\"https://www.sqlite.org/deterministic.html\">your non-deterministic SQL statements</a> to keep nodes in agreement.</p> <p>This time the fix was not to take control of SQLite’s source of r…</p>"
+    },
+    {
+      "link": "https://philipotoole.com/rqlite-reaches-18000-stars-on-github/",
+      "title": "rqlite reaches 18,000 stars on GitHub",
+      "description": "rqlite is a lightweight, open-source fault-tolerant database implemented in Go , and which uses SQLite as its storage engine. It has reached a new milestone in the open-source community by surpassing 18,000 stars on GitHub. Thanks to everyone for the ongoing support.",
+      "date": "2026-12-09",
+      "topics": [
+        "sqlite"
+      ],
+      "description_html": "<p><a href=\"https://rqlite.io/\">rqlite</a><a href=\"https://github.com/rqlite/rqlite\"><img src=\"https://philipotoole.com/wp-content/uploads/2023/01/github-star-150x150.png\" alt=\"\"></a> is a lightweight, open-source fault-tolerant database implemented in <a href=\"https://golang.org/\">Go</a>, and which uses <a href=\"http://sqlite.com/\">SQLite</a> as its storage engine.</p> <p>It has reached a new milestone in the open-source community <strong>by surpassing 18,000 stars</strong> on GitHub. Thanks to everyone for the ongoing support.</p> "
+    },
+    {
+      "link": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+      "title": "Teaching distributed SQLite to agree on what time it is",
+      "description": "rqlite is a lightweight, open-source, fault-tolerant relational database built on SQLite and the Raft consensus protocol. v10.9.0 is out now, and for the first time every node in a cluster agrees on what CURRENT_TIMESTAMP means. The fix was not to rewrite the SQL, but to take control of SQLite’s clock. Understanding the problem Since its very first release rqlite has performed statement-based replication . This means that SQL statements are usually stored in the Raft log exactly in the form they",
+      "date": "2026-12-07",
+      "topics": [
+        "sqlite",
+        "database-replication"
+      ],
+      "description_html": "<p><a href=\"https://rqlite.io\"><img src=\"https://philipotoole.com/wp-content/uploads/2026/11/rqlite-clock-150x150.jpg?crop=1\" alt=\"\">rqlite</a> is a lightweight, open-source, fault-tolerant relational database built on <a href=\"https://www.sqlite.com\">SQLite</a> and the <a href=\"https://raft.github.io\">Raft</a> consensus protocol.</p> <p><a href=\"https://github.com/rqlite/rqlite/releases/tag/v10.9.0\">v10.9.0</a> is out now, and for the first time every node in a cluster agrees on what <code>CURRENT_TIMESTAMP</code> means. The fix was not to rewrite the SQL, but to take control of SQLite’s clock.</p> <p></p> <h2>Understanding the problem</h2> <p>Since <a href=\"https://philipotoole.com/replicating-sqlite-using-raft-consensus/\">its very first release</a> rqlite has performed <em>statement-based replication</em>. This means that SQL statements are usually stored in the Raft log exactly in the form they…</p>"
+    }
+  ]
+}

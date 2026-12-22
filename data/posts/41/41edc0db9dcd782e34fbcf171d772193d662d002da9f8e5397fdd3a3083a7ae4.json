@@ -1,0 +1,35 @@
+{
+  "url": "https://modularmoose.org/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://modularmoose.org/blog/2026-11-20-fast-java-jls-compliance/",
+      "title": "Checking FAST-Java against the Java Language Specification",
+      "description": "FAST-Java is the Moose metamodel of Java syntax trees. An importer builds a model from source with the Java parser of SmaCC , and an exporter writes a model back as source. Analyses, rewriting rules and interpreters built on FAST-Java can only be as right as that model. This autumn we set out to answer one question: does FAST-Java handle all of Java? Unit tests and sample projects only show that it handles what they contain. This post is about how we answered the question instead, and what we fi",
+      "date": "2026-11-20",
+      "topics": [
+        "java"
+      ],
+      "description_html": "<p><a href=\"https://github.com/moosetechnology/FAST-JAVA\">FAST-Java</a> is the Moose metamodel of Java syntax trees. An importer builds a model from source with the Java parser of <a href=\"https://github.com/j-brant/SmaCC\">SmaCC</a>, and an exporter writes a model back as source. Analyses, rewriting rules and interpreters built on FAST-Java can only be as right as that model.</p> <p>This autumn we set out to answer one question: does FAST-Java handle all of Java? Unit tests and sample projects only show that it handles what they contain. This post is about how we answered the question instead, and what we fix…</p>"
+    },
+    {
+      "link": "https://modularmoose.org/blog/2026-11-20-fast-java-v5/",
+      "title": "FAST-Java v5: a model of what Java writes",
+      "description": "FAST-Java v5.0.0 is out. It is the first release of a new major version of the Moose metamodel of Java syntax trees, and it breaks code written for v4. MIGRATION.md says what to write instead. Why a major version Checking FAST-Java against the Java Language Specification found more than missing constructs. The model could also hold programs that no Java compiler accepts, and it described the same text in different ways depending on where it stood. Fixes that kept every reader working went into v",
+      "date": "2026-11-20",
+      "topics": [
+        "java"
+      ],
+      "description_html": "<p><a href=\"https://github.com/moosetechnology/FAST-JAVA/releases/tag/v5.0.0\">FAST-Java v5.0.0</a> is out. It is the first release of a new major version of the Moose metamodel of Java syntax trees, and it breaks code written for v4. <a href=\"https://github.com/moosetechnology/FAST-JAVA/blob/v5.0.0/MIGRATION.md\">MIGRATION.md</a> says what to write instead.</p> <h2>Why a major version</h2> <p><a href=\"https://modularmoose.org/blog/2026-11-20-fast-java-jls-compliance\">Checking FAST-Java against the Java Language Specification</a> found more than missing constructs. The model could also hold programs that no Java compiler accepts, and it described the same text in different ways depending on where it stood. Fixes that kept every reader working went into v…</p>"
+    },
+    {
+      "link": "https://modularmoose.org/blog/2026-10-21-building-and-sharing-models-with-moosenexus/",
+      "title": "Building and sharing Moose models with MooseNexus",
+      "description": "Building a Moose model is often only the first step of an analysis. We also need to know which source project produced it, which dependencies were used, which tools extracted it, and how another person can build or retrieve the same model. MooseNexus brings these steps into one repeatable workflow. It builds Moose models, records how they were produced, stores them as versioned artifacts, and can share them through an artifact registry. This post first uses the MooseNexus API from a Moose image,",
+      "date": "2026-10-21",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>Building a Moose model is often only the first step of an analysis. We also need to know which source project produced it, which dependencies were used, which tools extracted it, and how another person can build or retrieve the same model.</p> <p><a href=\"https://github.com/moosetechnology/MooseNexus\">MooseNexus</a> brings these steps into one repeatable workflow. It builds Moose models, records how they were produced, stores them as versioned artifacts, and can share them through an artifact registry.</p> <p>This post first uses the MooseNexus API from a Moose image,…</p>"
+    }
+  ]
+}

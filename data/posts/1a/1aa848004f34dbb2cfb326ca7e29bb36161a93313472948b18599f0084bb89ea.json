@@ -1,0 +1,33 @@
+{
+  "url": "https://qouteall.fun/qouteall-blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://qouteall.fun/qouteall-blog/2026/Rust async traps",
+      "title": "Rust Async Traps",
+      "description": "Blocking scheduler thread Async runtime schedules async tasks on threads. When an async task suspends, the thread can run other async tasks. But it requires the async task to cooperatively suspend ( .await ). An async task can keep running without .await for long time, and the async runtime cannot force-suspend it. Then a scheduler thread will be kept occupied. This is called blocking the scheduler thread . When a scheduler thread is blocked, it reduces overall concurrency and reduces overall pe",
+      "date": "2026-05-01",
+      "topics": [
+        "async-programming",
+        "rust"
+      ]
+    },
+    {
+      "link": "https://qouteall.fun/qouteall-blog/2026/The Nonlinear World",
+      "title": "The Nonlinear World",
+      "description": "Second-order effect In this complex world, there are second-order effects. Many things may \"backfire\". Note: \"X may backfire\" should not be simplified to \"X is bad\". In Technology First-order effect: Internet makes knowledge more accessible, making learning easier. Second-order effect: Misinformation and low-quality contents are also more accessible. Discerning true and useful information is the new problem. Addictive contents are also more accessible, distracting learning. First-order effect: I",
+      "date": "2026-01-31",
+      "topics": []
+    },
+    {
+      "link": "https://qouteall.fun/qouteall-blog/2025/My Views about AI",
+      "title": "Some Notes about AI",
+      "description": "Intelligence is high-dimensional Many people tend to simplify intelligence to a one-dimensional IQ value. Intelligence is high-dimensional . Jagged intelligence: LLM is good at many things that are hard for human. LLM's knowledge is larger than any individual human. LLM is bad at many things that are easy for human. LLM can make mistakes that are obvious to human. Jagged Intelligence. Some things work extremely well (by human standards) while some things fail catastrophically (again by human sta",
+      "date": "2025-12-20",
+      "topics": [
+        "llms",
+        "ai",
+        "intelligence"
+      ]
+    }
+  ]
+}

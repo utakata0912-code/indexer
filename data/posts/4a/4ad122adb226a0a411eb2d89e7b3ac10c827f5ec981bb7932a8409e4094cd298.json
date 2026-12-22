@@ -1,0 +1,37 @@
+{
+  "url": "https://welltypedwit.ch/rss.xml",
+  "posts": [
+    {
+      "link": "https://welltypedwit.ch/posts/runst-does-not-prevent-resources-from-escaping.html",
+      "title": "runST does not prevent resources from escaping",
+      "description": "A common pattern one might see in Haskell-adjacent programming languages is the use of higher-rank types as a mechanism for delimiting the scope in which certain values can be accessed, similar to lifetimes or regions in other languages. This is sometimes called “the runST trick”, after its namesake runST :: ( forall s . ST s a) -> a runST enables Haskell to use local mutation without leaking any of the side effects to the outside. The higher-rank function parameter ensures that this is safe, an",
+      "date": "2025-12-30",
+      "topics": [
+        "programming-languages",
+        "haskell"
+      ],
+      "description_html": "<p> A common pattern one might see in Haskell-adjacent programming languages is the use of higher-rank types as a mechanism for delimiting the scope in which certain values can be accessed, similar to lifetimes or regions in other languages. This is sometimes called “the <a href=\"https://hackage-content.haskell.org/package/base-4.22.0.0/docs/Control-Monad-ST.html#v:runST\"><code>runST</code></a> trick”, after its namesake</p> <pre><code><a href=\"https://welltypedwit.ch/posts/runst-does-not-prevent-resources-from-escaping.html#cb1-1\"></a>runST :: (forall s. ST s a) -&gt; a </code></pre> <p><code>runST</code> enables Haskell to use local mutation without leaking any of the side effects to the outside. The higher-rank function parameter ensures that this is safe, and…</p>"
+    },
+    {
+      "link": "https://welltypedwit.ch/posts/value-restriction.html",
+      "title": "Violating memory safety with Haskell's value restriction",
+      "description": "A common issue in impure ML-style languages with polymorphism and mutable references is the possibility of polymorphic references . In a hypothetical impure language that had both these features, but no mitigations against polymorphic references, the following code would be extremely unsafe. unsafeCoerce :: a -> b unsafeCoerce x = let dangerous = ref Nothing dangerous := Just x case dangerous of Nothing -> error \"unreachable\" Just y -> y This code creates a reference dangerous with an initial va",
+      "date": "2025-05-16",
+      "topics": [
+        "haskell"
+      ],
+      "description_html": "<p></p> <p>A common issue in impure ML-style languages with polymorphism and mutable references is the possibility of <em>polymorphic references</em>.</p> <p>In a hypothetical impure language that had both these features, but no mitigations against polymorphic references, the following code would be extremely unsafe.</p> <pre><code><a href=\"https://welltypedwit.ch/posts/value-restriction.html#cb1-1\"></a>unsafeCoerce :: a -&gt; b\n<a href=\"https://welltypedwit.ch/posts/value-restriction.html#cb1-2\"></a>unsafeCoerce x = \n<a href=\"https://welltypedwit.ch/posts/value-restriction.html#cb1-3\"></a>    let dangerous = ref Nothing\n<a href=\"https://welltypedwit.ch/posts/value-restriction.html#cb1-4\"></a>    dangerous := Just x\n<a href=\"https://welltypedwit.ch/posts/value-restriction.html#cb1-5\"></a>    case dangerous of\n<a href=\"https://welltypedwit.ch/posts/value-restriction.html#cb1-6\"></a>        Nothing -&gt; error \"unreachable\"\n<a href=\"https://welltypedwit.ch/posts/value-restriction.html#cb1-7\"></a>        Just y -&gt; y</code></pre> <p>This code creates a reference <code>dangerous</code> with an initial val…</p>"
+    },
+    {
+      "link": "https://welltypedwit.ch/posts/newtypes.html",
+      "title": "Newtypes Are Better Than Abstract Type Synonyms",
+      "description": "One of OCaml’s flagship features is what they call “abstract types”. In essence, this lets programmers declare a type, even as a type synonym inside a module and, by hiding its definition in the signature, make it appear abstract to the outside world. module Unix : sig type file_descr (* abstract *) val open_file : string -> file_descr val read_file : file_descr -> string end = struct type file_descr = int let open_file file = some_internal_c_code_that_returns_an_int file let read_file file_desc",
+      "date": "2024-10-06",
+      "topics": [
+        "type-systems",
+        "programming-languages"
+      ],
+      "description_html": "<p> One of OCaml’s flagship features is what they call “abstract types”. In essence, this lets programmers declare a type, even as a type synonym inside a module and, by hiding its definition in the signature, make it appear abstract to the outside world.</p> <pre><code><a href=\"https://welltypedwit.ch/posts/newtypes.html#cb1-1\"></a>module Unix : sig\n<a href=\"https://welltypedwit.ch/posts/newtypes.html#cb1-2\"></a>    type file_descr (* abstract *)\n<a href=\"https://welltypedwit.ch/posts/newtypes.html#cb1-3\"></a>    val open_file : string -&gt; file_descr\n<a href=\"https://welltypedwit.ch/posts/newtypes.html#cb1-4\"></a>    val read_file : file_descr -&gt; string\n<a href=\"https://welltypedwit.ch/posts/newtypes.html#cb1-5\"></a>end = struct\n<a href=\"https://welltypedwit.ch/posts/newtypes.html#cb1-6\"></a>    type file_descr = int\n<a href=\"https://welltypedwit.ch/posts/newtypes.html#cb1-7\"></a>    \n<a href=\"https://welltypedwit.ch/posts/newtypes.html#cb1-8\"></a>    let open_file file = some_internal_c_code_that_returns_an_int file\n<a href=\"https://welltypedwit.ch/posts/newtypes.html#cb1-9\"></a>    \n<a href=\"https://welltypedwit.ch/posts/newtypes.html#cb1-10\"></a>    let read_file file_desc…</code></pre>"
+    }
+  ]
+}

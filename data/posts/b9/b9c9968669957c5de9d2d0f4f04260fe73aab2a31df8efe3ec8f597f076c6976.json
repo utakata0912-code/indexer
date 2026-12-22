@@ -1,0 +1,33 @@
+{
+  "url": "https://ibug.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://ibug.io/blog/2026/05/homebrew-for-everyone/",
+      "title": "Homebrew for Everyone: Easy FUSE trick for multi-user Homebrew on Linux setup",
+      "description": "If you have tried looking for a multi-user Homebrew setup, chances are, this article from CodeJam is among your top Google results and you have read it many a time. It shared experiences of using a shared Homebrew setup and discussed three ways to make it work. Namely, Adding group-writable permission ( g+w ) on the Homebrew installation directory and add everyone to the homebrew group. This worked at first until brew itself introduced more files without group-writable modes due to the default u",
+      "date": "2026-05-09",
+      "topics": [
+        "homebrew"
+      ]
+    },
+    {
+      "link": "https://ibug.io/blog/2026/04/python-venv-at-home/",
+      "title": "Venv at home: My solution to “error: externally-managed-environment”",
+      "description": "Since Python 3.12 (which enforces PEP 668 ) shipped with Ubuntu 24.04, like many others, I found my usual habit of installing PyPI packages to my user site directory ( ~/.local ) no longer working due to the externally-managed-environment restriction. I consider it a perfectly valid and common use case to install some frequently-used packages (e.g. regex , requests , mkdocs ) to my home directory so that they’re conveniently available whenever and wherever I start a python3 REPL shell. Fortunate",
+      "date": "2026-04-28",
+      "topics": [
+        "python"
+      ]
+    },
+    {
+      "link": "https://ibug.io/blog/2026/02/bonding-iperf3/",
+      "title": "BanD Width! It’s MyBOND!!",
+      "description": "My workstation in my univerity lab has consistently generated some 600 TiB of annual upload across two PT sites. After an upgrade to the room a few months back, it received the most wanted upgrade for years: A second 1 Gbps line to the campus network. I immediately made the two NICs into one bonded 2 Gbps interface, and it has shined for many times with multiple popular torrents. Inspired by my friend @TheRainstorm who managed to double his upload by load-balancing WireGuard over two lines from",
+      "date": "2026-02-24",
+      "topics": [
+        "internet-speed",
+        "ethernet"
+      ]
+    }
+  ]
+}

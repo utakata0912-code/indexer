@@ -1,0 +1,39 @@
+{
+  "url": "https://pradyunsg.me/index.xml",
+  "posts": [
+    {
+      "link": "https://pradyunsg.me/about/",
+      "title": "About Me",
+      "description": "I am a software engineer, who likes to work on improving the experience of using software for other humans. I have a keen interest in open source software, with deep experience with developer tooling and technical writing & communication. I wear many hats in open source software spaces, including maintaining critical projects that serve as the foundational digital infrastructure for the ecosystem of the Python programming language , making it easier to create good technical documentation website",
+      "date": "2026-04-21",
+      "topics": [
+        "open-source",
+        "python",
+        "developer-bios"
+      ],
+      "description_html": "<p>I am a software engineer, who likes to work on improving the experience of using software for other humans. I have a keen interest in open source software, with deep experience with developer tooling and technical writing &amp; communication.</p> <p>I wear many hats in open source software spaces, including maintaining critical projects that serve as the foundational digital infrastructure for the ecosystem of the <a href=\"https://en.wikipedia.org/wiki/Python_(programming_language)\">Python programming language</a>, making it easier to create good technical documentation websites…</p>"
+    },
+    {
+      "link": "https://pradyunsg.me/blog/2024/05/31/python-scripts-with-pipx-bash/",
+      "title": "Improving my dotfiles manager with pipx and inline dependency metadata",
+      "description": "I have a (somewhat unnecessarily) custom setup for managing my dotfiles and I made a nice improvement to it today. How it works The dotfiles are managed by a Python script. In broad strokes, the script will: read a TOML file locate the configured paths create symlinks, based on custom marker text in the filenames, for files in subdirectories under the configured paths 1 If there’s a conflict (i.e. two configured paths provide the same symlink target location), the TOML file contains the resoluti",
+      "date": "2024-05-31",
+      "topics": [
+        "dotfiles",
+        "dependency-management"
+      ],
+      "description_html": "<p>I have a (somewhat unnecessarily) custom setup for managing my dotfiles and I made a nice improvement to it today.</p> <h2>How it works</h2> <p>The dotfiles are managed by a Python script. In broad strokes, the script will:</p> <ul> <li>read a TOML file</li> <li>locate the configured paths</li> <li>create symlinks, based on custom marker text in the filenames, for files in subdirectories under the configured paths<a href=\"https://pradyunsg.me/blog/2024/05/31/python-scripts-with-pipx-bash/#fn:1\">1</a></li> </ul> <p>If there’s a conflict (i.e. two configured paths provide the same symlink target location), the TOML file contains the resolutio…</p>"
+    },
+    {
+      "link": "https://pradyunsg.me/blog/2024/05/13/pip-24-1-betas/",
+      "title": "pip 24.1 betas -- help us test a major upcoming change!",
+      "description": "The pip team has released pip 24.1b1 which contains a lot of significant improvements and bug fixes . I’d like to highlight a major change in this blog post: the removal of support for “legacy” versions and dependency specification, or as I like to call it, nonsensical versions and dependencies. We’re releasing this as a beta to get feedback from the community on how this change affects their workflows. Nonsensical versions and dependencies For a bunch of historical reasons, pip has allowed many",
+      "date": "2024-05-13",
+      "topics": [
+        "python",
+        "software-releases"
+      ],
+      "description_html": "<p>The pip team has released <a href=\"https://pypi.org/project/pip/24.1b1/\">pip 24.1b1</a> which contains a <a href=\"https://pip.pypa.io/en/latest/news/#b1-2024-05-06\">lot of significant improvements and bug fixes</a>.</p> <p>I’d like to highlight a major change in this blog post: the removal of support for “legacy” versions and dependency specification, or as I like to call it, nonsensical versions and dependencies. We’re releasing this as a beta to get feedback from the community on how this change affects their workflows.</p> <h2>Nonsensical versions and dependencies</h2> <p>For a bunch of historical reasons, pip has allowed many…</p>"
+    }
+  ]
+}

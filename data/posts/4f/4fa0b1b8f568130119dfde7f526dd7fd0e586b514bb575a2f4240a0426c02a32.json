@@ -1,0 +1,37 @@
+{
+  "url": "https://alexwlchan.net/atom.xml",
+  "posts": [
+    {
+      "link": "https://alexwlchan.net/2026/four-colour-theorem/",
+      "title": "The non-planarity of K 5 and the four colour theorem",
+      "description": "In my last article , I mentioned the four colour theorem , and it was a prompt to revisit a thought I’ve had since my maths degree. In graph theory , a graph is a collection of points ( vertices ) and lines connecting them ( edges ). A graph made up of ten vertices and sixteen edges, some of them overlapping. Suppose we colour in the vertices, so no two vertices connected by an edge have the same colour. This is a colouring of the graph. Here’s a colouring of the first graph that uses four colou",
+      "date": "2026-12-11",
+      "topics": [
+        "colors"
+      ],
+      "description_html": " <p>In my <a href=\"https://alexwlchan.net/2026/fish-scale-tiles/\">last article</a>, I mentioned the <a href=\"https://en.wikipedia.org/wiki/Four_colour_theorem\">four colour theorem</a>, and it was a prompt to revisit a thought I’ve had since my maths degree.</p> <p>In <a href=\"https://en.wikipedia.org/wiki/Graph_theory\">graph theory</a>, a <a href=\"https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)\">graph</a> is a collection of points (<em>vertices</em>) and lines connecting them (<em>edges</em>).</p> <p>Suppose we colour in the vertices, so no two vertices connected by an edge have the same colour. This is a <a href=\"https://en.wikipedia.org/wiki/Graph_coloring\"><em>colouring</em></a> of the graph. Here’s a colouring of the first graph that uses four colours:</p> <p>In some graphs, you can arrange the vertices so that none of the edges cross eac…</p>"
+    },
+    {
+      "link": "https://alexwlchan.net/2026/fish-scale-tiles/",
+      "title": "Drawing fish scale tiles with Python",
+      "description": "My friend Madeline has some kitchen tiles that look a bit like fish scales. The pattern is multiple rows of overlapping circles, every other row offset by half a circle, where the top half of one circle overlaps the bottom quarters of two circles in the row above. It adds a pop of colour to the backsplash: Photo from Madeline's Bluesky account , because whenever I visit her house the only thing I remember to take photos of are her corgi Tâf. I really like this pattern, and I’ve considered gettin",
+      "date": "2026-11-24",
+      "topics": [
+        "generative-art"
+      ],
+      "description_html": " <p>My friend Madeline has some kitchen tiles that look a bit like fish scales. The pattern is multiple rows of overlapping circles, every other row offset by half a circle, where the top half of one circle overlaps the bottom quarters of two circles in the row above. It adds a pop of colour to the backsplash:</p> <img alt=\"A kitchen backsplash with scalloped tiles in varying shades of blue, white, and teal.\" src=\"https://alexwlchan.net/images/2026/scalloped-tiles_1x.jpg\"> Photo from Madeline's <a href=\"https://bsky.app/profile/oldenoughtosay.com/post/3meob4ji67224\">Bluesky account</a>, because whenever I visit her house the only thing I remember to take photos of are her corgi Tâf. <p>I really like this pattern, and I’ve considered getting…</p>"
+    },
+    {
+      "link": "https://alexwlchan.net/2026/funkycache/",
+      "title": "funkycache: a Python library to cache functions in SQLite",
+      "description": "Six months ago, I wrote an SQLite-backed cache to speed up the build system for this site. A static site generator is an ideal candidate for caching , because there are lots of steps that have deterministic behaviour and no side effects. On a site with hundreds of pages, even a few milliseconds per step adds up to a meaningful improvement. That first cache was fairly basic. It supported getting and setting strings, with a namespace for different functions, and not much else: from mosaic . cache",
+      "date": "2026-11-16",
+      "topics": [
+        "caching",
+        "sqlite",
+        "static-site-generators"
+      ],
+      "description_html": " <p>Six months ago, I wrote an <a href=\"https://alexwlchan.net/2026/sqlite-cache/\">SQLite-backed cache</a> to speed up the build system for this site. A static site generator is an ideal candidate for <a href=\"https://en.wikipedia.org/wiki/Caching\">caching</a>, because there are lots of steps that have deterministic behaviour and no side effects. On a site with hundreds of pages, even a few milliseconds per step adds up to a meaningful improvement.</p> <p>That first cache was fairly basic. It supported getting and setting strings, with a namespace for different functions, and not much else:</p> <pre><code>from mosaic.cache imp…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://ahmedmemon.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://ahmedmemon.io/posts/nemesiis-autohunt-worm/",
+      "title": "NemesIIS Autohunt makes every infected IIS server the next scanner",
+      "description": "On December 9, the day after Microsoft’s .NET update fixed NemesIIS, ESET blocked exploitation attempts on about 4,500 IIS servers. The next day the count was more than 35,000, and it stayed near that level through December 15. Over those seven days ESET blocked more than 26 million attempts and recorded more than 540,000 web-shell payload detections. The flaw is CVE-2026-142748, a pre-authentication remote code execution in classic ASP.NET on .NET Framework with runtime compilation. The root ca",
+      "date": "2026-12-20",
+      "topics": [
+        "ddos",
+        "cve",
+        "malware"
+      ],
+      "description_html": "<p>On December 9, the day after Microsoft’s .NET update fixed NemesIIS, ESET blocked exploitation attempts on about 4,500 IIS servers. The next day the count was more than 35,000, and it stayed near that level through December 15. Over those seven days ESET blocked more than 26 million attempts and recorded more than 540,000 web-shell payload detections.</p> <p>The flaw is CVE-2026-142748, a pre-authentication remote code execution in classic ASP.NET on .NET Framework with runtime compilation. The root ca…</p>"
+    },
+    {
+      "link": "https://ahmedmemon.io/posts/ebpf-process-hider-getdents64/",
+      "title": "A 60-line eBPF getdents64 hook hides a process from ps and pgrep",
+      "description": "ps and pgrep list processes by reading /proc and keeping the directory entries whose names are numeric. A tracepoint program attached to getdents64 can change that list for one caller: on syscall exit it walks the linux_dirent64 records in the caller’s buffer and rewrites the first byte of one PID name. The process stays alive; ps and pgrep no longer show it. The hider is about 60 lines of BPF C and a small libbpf loader. It runs on the same Linux 6.8 lab kernel as the execve sensor , with the s",
+      "date": "2026-12-18",
+      "topics": [
+        "syscall-tracing",
+        "unix-processes"
+      ],
+      "description_html": "<p><code>ps</code> and <code>pgrep</code> list processes by reading <code>/proc</code> and keeping the directory entries whose names are numeric. A tracepoint program attached to <code>getdents64</code> can change that list for one caller: on syscall exit it walks the <code>linux_dirent64</code> records in the caller’s buffer and rewrites the first byte of one PID name. The process stays alive; <code>ps</code> and <code>pgrep</code> no longer show it.</p> <p>The hider is about 60 lines of BPF C and a small libbpf loader. It runs on the same Linux 6.8 lab kernel as the <a href=\"https://ahmedmemon.io/posts/hands-on-ebpf-for-security-execve-sensor/\">execve sensor</a>, with the so…</p>"
+    },
+    {
+      "link": "https://ahmedmemon.io/posts/gguf-quantization-q4-0-vs-q8-0/",
+      "title": "Q4_0 packs 32 weights into 18 bytes and costs 16x the error of Q8_0",
+      "description": "The first two bytes of blk.0.attn_q.weight in a Q4_0 file are b0 b0 . Decoded as an fp16 scale, that is −0.146484375. A negative scale looks like a byte-order mistake, so I checked the hex twice before finding the rule in ggml-quants.c : the quantizer sets d = max / -8 . A Q4_0 block stores 32 weights in 18 bytes: a 2-byte fp16 scale followed by 16 bytes of packed nibbles. Q8_0 stores the same 32 weights in 34 bytes: the same scale plus one signed byte per weight. I decoded all 4,202,496 blocks",
+      "date": "2026-12-18",
+      "topics": [
+        "applied-math",
+        "llms"
+      ],
+      "description_html": "<p>The first two bytes of <code>blk.0.attn_q.weight</code> in a Q4_0 file are <code>b0 b0</code>. Decoded as an fp16 scale, that is −0.146484375. A negative scale looks like a byte-order mistake, so I checked the hex twice before finding the rule in <code>ggml-quants.c</code>: the quantizer sets <code>d = max / -8</code>.</p> <p>A Q4_0 block stores 32 weights in 18 bytes: a 2-byte fp16 scale followed by 16 bytes of packed nibbles. Q8_0 stores the same 32 weights in 34 bytes: the same scale plus one signed byte per weight. I decoded all 4,202,496 blocks of…</p>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://www.nicoespeon.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.nicoespeon.com/en/2026/03/decoding-arrays-with-zod/",
+      "title": "The Proper Way to Decode Arrays (with Zod)",
+      "description": "z.array(SomeSchema) is the go-to way to validate arrays in Zod. But it has a catch: if any item fails parsing, the whole array is rejected. All valid or nothing. And that’s a scenario that comes up more often than you’d think: An inconsistent third-party API sends one oddly-shaped item in a list of 50 Your backend introduces a breaking change on one field, and suddenly your entire UI is blank I recently read The Proper Way to Decode Arrays by Lucas Barake, which tackles exactly this problem. The",
+      "date": "2026-03-24",
+      "topics": [],
+      "description_html": "<p><code>z.array(SomeSchema)</code> is the go-to way to validate arrays in Zod. But it has a catch: if <em>any</em> item fails parsing, the whole array is rejected. All valid or nothing.</p> <p>And that’s a scenario that comes up more often than you’d think:</p> <ul> <li>An inconsistent third-party API sends one oddly-shaped item in a list of 50</li> <li>Your backend introduces a breaking change on one field, and suddenly your entire UI is blank</li> </ul> <p>I recently read <a href=\"https://lucas-barake.github.io/the-proper-way-to-decode-arrays/\">The Proper Way to Decode Arrays</a> by Lucas Barake, which tackles exactly this problem. The…</p>"
+    },
+    {
+      "link": "https://www.nicoespeon.com/en/2020/10/how-to-export-git-history-pdf",
+      "title": "How to export git history in PDF",
+      "description": "A friend recently asked me if I knew a trick to generate a somehow clean PDF of a git history, as he needed to share that to a non-technical person. I used to dig into git history a lot to generate git graphs in the browser (although I don’t maintain this project anymore). So I know some tricks indeed. The git CLI is a goldmine that’s overlooked. You can retrieve many things from git log , as long as you play around with the options. Generate a PDF from git history The first step is to generate",
+      "date": "2020-08-16",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>A friend recently asked me if I knew a trick to generate a somehow clean PDF of a git history, as he needed to share that to a non-technical person.</p> <p>I used to dig into git history a lot <a href=\"https://github.com/nicoespeon/gitgraph.js/\">to generate git graphs in the browser</a> (although I don’t maintain this project anymore). So I know some tricks indeed.</p> <p>The <code>git</code> CLI is a goldmine that’s overlooked. You can retrieve many things from <code>git log</code>, as long as you play around with the options.</p> <h2><a href=\"https://www.nicoespeon.com/en/2020/10/how-to-export-git-history-pdf#generate-a-pdf-from-git-history\"></a>Generate a PDF from git history</h2> <p>The first step is to generate a…</p>"
+    },
+    {
+      "link": "https://www.nicoespeon.com/en/2020/10/prevent-vscode-extensions-automatic-updates/",
+      "title": "Prevent VS Code extensions from updating automatically",
+      "description": "If you use VS Code, you certainly have a couple of extensions installed. These extensions have a version number that looks like SemVer : vX.Y.Z. How X, Y, and Z evolve is totally up to the extension author. Good extensions usually provide a Changelog to understand the difference between 2 versions. At this point, a very legitimate question raises up: when a new version is published, how do you know you need to upgrade? Actually, do you need to upgrade extensions yourself? How do you upgrade a VS",
+      "date": "2020-08-10",
+      "topics": [
+        "extensions",
+        "visual-studio-code"
+      ],
+      "description_html": "<p>If you use VS Code, you certainly have a couple of extensions installed.</p> <p>These extensions have a version number that looks like <a href=\"https://semver.org/\">SemVer</a>: vX.Y.Z. How X, Y, and Z evolve is totally up to the extension author. Good extensions usually provide a Changelog to understand the difference between 2 versions.</p> <p>At this point, a very legitimate question raises up: when a new version is published, how do you know you need to upgrade? Actually, do you need to upgrade extensions yourself? How do you upgrade a VS…</p>"
+    }
+  ]
+}

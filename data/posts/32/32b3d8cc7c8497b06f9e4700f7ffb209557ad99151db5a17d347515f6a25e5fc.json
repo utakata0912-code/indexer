@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.martijnarts.com/rss/",
+  "posts": [
+    {
+      "link": "https://blog.martijnarts.com/agents-what-were-choosing/",
+      "title": "Agents & what we're choosing",
+      "description": "As coding moves more and more towards AI-based workflows, we're seeing a lot of tooling being built specifically for agentic coding. New types of tools, like agent harnesses and ACPs, are built around interacting with the agent, as opposed to tools specifically built for humans, like TUIs and CLIs and visual editors. I predict the way we choose technology stacks will change. Now, we pick libraries, tools, and languages based on taste and merit. Engineers have an incentive to optimize their tools",
+      "date": "2026-03-10",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>As coding moves more and more towards AI-based workflows, we're seeing a lot of tooling being built specifically for agentic coding. New types of tools, like agent harnesses and ACPs, are built around interacting with the agent, as opposed to tools specifically built for humans, like TUIs and CLIs and visual editors.</p><p>I predict the way we choose technology stacks will change.</p><p>Now, we pick libraries, tools, and languages based on taste and merit. Engineers have an incentive to optimize their tools f…</p>"
+    },
+    {
+      "link": "https://blog.martijnarts.com/claude-the-frontend-dev/",
+      "title": "Claude the frontend dev",
+      "description": "Working on Holt Kit , I need to write a lot of Leptos components. A lot . Lots of components still to be done... Holt Kit is intended to be an overly complete collection of elements, which need to be maintainable and have a consistent level of quality and implementation style. So for the first few components I've been writing these by hand. For the rest of them though, we now live in the age of AI. However, in my experience LLM coding tools haven't been great at writing UIs. Like a blind fronten",
+      "date": "2025-11-28",
+      "topics": [
+        "writing",
+        "ai-coding",
+        "tools"
+      ],
+      "description_html": "<p>Working on <a href=\"https://github.com/aonyx-ai/holt\">Holt Kit</a>, I need to write a lot of <a href=\"https://leptos.dev/\">Leptos</a> components. A <em>lot</em>.</p><img src=\"https://blog.martijnarts.com/content/images/2025/10/image.png\" alt=\"A Github sub-issues list showing five complete issues out of thirty-one total issues.\">Lots of components still to be done...<p>Holt Kit is intended to be an overly complete collection of elements, which need to be maintainable and have a consistent level of quality and implementation style. So for the first few components I've been writing these by hand. For the rest of them though, we now live in the age of AI.</p><p>However, in my experience LLM coding tools haven't been great at writing UIs.</p><h2><strong>Like a blind frontend dev</strong></h2><p>I…</p>"
+    },
+    {
+      "link": "https://blog.martijnarts.com/typescript-lets-you-spread-an-array-into-an-object/",
+      "title": "Typescript lets you spread an array into an object",
+      "description": "I ran into an instance of this Typescript bug recently. Basically, Typescript lets you do this without compiler errors: const arr = [1, 2, 3]; const x: { a: number[] } = { a: { ...arr } }; x.a.map(n => n + 1); Note the { ...arr } instead of [...arr] ! Running this throws the error x.a.map is not a function . Because objects don't have .map . The problem here is that Javascript is sorta objecty, and arrays are objects. So spreading the array arr into a property that should be an array obj.a by do",
+      "date": "2024-10-21",
+      "topics": [
+        "typescript",
+        "arrays"
+      ],
+      "description_html": "<p>I ran into an instance of this <a href=\"https://github.com/microsoft/TypeScript/issues/9726\">Typescript bug</a> recently. Basically, Typescript lets you do this without compiler errors:</p><pre><code>const arr = [1, 2, 3];\nconst x: { a: number[] } = { a: { ...arr } };\n\nx.a.map(n =&gt; n + 1);\n</code></pre> <p>Note the <code>{ ...arr }</code> instead of <code>[...arr]</code>! Running this throws the error <code>x.a.map is not a function</code>. Because objects don't have <code>.map</code>.</p><p>The problem here is that Javascript is sorta objecty, and arrays are objects. So spreading the <em>array</em> <code>arr</code> into a property that <em>should be an array</em> <code>obj.a</code> by doing <code>o…</code></p>"
+    }
+  ]
+}

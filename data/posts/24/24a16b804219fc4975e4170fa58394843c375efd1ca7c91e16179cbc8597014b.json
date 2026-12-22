@@ -1,0 +1,33 @@
+{
+  "url": "https://blog.grod.es/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.grod.es/use-the-right-model-for-every-task?utm_medium=feed&utm_source=rss",
+      "title": "Use the right model for every task",
+      "description": "(you can't) Running models is expensive and we have this dream of being able to \"use the right model for every task\" , so we can be cost-effective. The problem is: How do you determine which is the right model for a specific task? What does it even mean to be \"right\"? Does it mean fast, cheap, smart, something else? A mix of everything? How do you know that a more capable model wouldn't have solved the problem in fewer turns (ending up costing less), or that it wouldn't have avoided that non-obv",
+      "date": "2026-08-07",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "link": "https://blog.grod.es/i-have-not-written-a-line-of-code-in-five-months?utm_medium=feed&utm_source=rss",
+      "title": "I have not written a line of code in five months",
+      "description": "During the last five months, I think I have barely written a line of code by hand, and I say this for good and for bad, because using AI for programming now feels obviously faster in many cases, to the point where manual coding can feel a bit absurd sometimes. You explain the intention, guide the architecture, review the output, ask for changes, ask for tests, ask for a refactor, and suddenly something that would have taken days starts taking hours. At the same time, the engineering work has not",
+      "date": "2026-06-04",
+      "topics": [
+        "ai-coding",
+        "programming"
+      ]
+    },
+    {
+      "link": "https://blog.grod.es/postgresql-vacuum-might-acquire-an-access-exclusive-lock?utm_medium=feed&utm_source=rss",
+      "title": "PostgreSQL autovacuum can take an AccessExclusiveLock when truncating tables",
+      "description": "In this post I will explain how VACUUM might obtain an AccessExclusiveLock on a table with a very specific layout due to truncation maintenance operations. Combining that behavior with the unexpected nature of AutoVacuum can create undesirable scenarios at the worst times. Why autovacuum can unexpectedly take this lock PostgreSQL autovacuum is a background process which performs maintenance operations on database tables. You can think of it as a job that starts running based on some heuristic (w",
+      "date": "2024-06-20",
+      "topics": [
+        "postgresql"
+      ]
+    }
+  ]
+}

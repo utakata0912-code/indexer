@@ -1,0 +1,41 @@
+{
+  "url": "https://jechevarria.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://jechevarria.com/blog/2026/11/11/tokenizers/",
+      "title": "Tokenizers",
+      "description": "Tokens are the smallest units of text that language models process. At a high level, a language model takes a sequence of tokens as input and generates a sequence of tokens as output. A tokenizer is an algorithm that takes raw text and converts it into a sequence of tokens, and back again. See Figure 1. Figure 1. A tokenizer acts as an interface between the user and the language model. But what should we use as tokens? Naive solutions Word-level tokens Perhaps the most intuitive choice is to use",
+      "date": "2026-11-11",
+      "topics": [
+        "llm-tokens",
+        "llms",
+        "word-games"
+      ],
+      "description_html": "<p>Tokens are the smallest units of text that language models process. At a high level, a language model takes a sequence of tokens as input and generates a sequence of tokens as output.</p> <p>A <em>tokenizer</em> is an algorithm that takes raw text and converts it into a sequence of tokens, and back again. See Figure 1.</p> <img src=\"https://jechevarria.com/images/tokenizers/tokenizer.svg\"> Figure 1. A tokenizer acts as an interface between the user and the language model. <p>But what should we use as tokens?</p> <h2>Naive solutions </h2> <h3> Word-level tokens </h3> <p>Perhaps the most intuitive choice is to use…</p>"
+    },
+    {
+      "link": "https://jechevarria.com/blog/2026/10/24/estimator-efficiency/",
+      "title": "Efficiency of estimators",
+      "description": "Suppose we want to estimate the mean $\\theta$ of a normal distribution $\\mathcal{N}(\\theta, \\sigma^2)$ from a sample of $n$ observations. What estimator should we use? The most obvious candidate is the sample mean $T_{\\text{mean}}$. However, there are other options. For instance, since the normal distribution is symmetric, the sample median $T_{\\text{median}}$ is also an unbiased estimator of $\\theta$, that is, \\[\\mathbb{E}_\\theta[T_{\\text{mean}}]=\\mathbb{E}_\\theta[T_{\\text{median}}]=\\theta.\\] S",
+      "date": "2026-10-24",
+      "topics": [
+        "statistics",
+        "estimation",
+        "averages"
+      ],
+      "description_html": "<p>Suppose we want to estimate the mean $\\theta$ of a normal distribution $\\mathcal{N}(\\theta, \\sigma^2)$ from a sample of $n$ observations. What estimator should we use?</p> <p>The most obvious candidate is the sample mean $T_{\\text{mean}}$. However, there are other options. For instance, since the normal distribution is symmetric, the sample median $T_{\\text{median}}$ is also an unbiased estimator of $\\theta$, that is,</p> \\[\\mathbb{E}_\\theta[T_{\\text{mean}}]=\\mathbb{E}_\\theta[T_{\\text{median}}]=\\theta.\\] <p>S…</p>"
+    },
+    {
+      "link": "https://jechevarria.com/blog/2025/11/02/mersenne-twister/",
+      "title": "Mersenne Twister algorithm",
+      "description": "A pseudo-random number generator (PRNG) is an algorithm that produces sequences of numbers designed to imitate independently and identically distributed (i.i.d.) random variables from a given distribution. Despite appearing random, these sequences are entirely deterministic, controlled by an initial value called the seed . Among all probability distributions, the uniform distribution $U(0,1)$ is particularly important because it serves as a building block to sample from other distributions. One",
+      "date": "2025-11-02",
+      "topics": [
+        "algorithms",
+        "random-numbers",
+        "randomness"
+      ],
+      "description_html": "<p>A <em>pseudo-random number generator</em> (PRNG) is an algorithm that produces sequences of numbers designed to imitate independently and identically distributed (i.i.d.) random variables from a given distribution. Despite appearing random, these sequences are entirely deterministic, controlled by an initial value called the <em>seed</em>.</p> <p>Among all probability distributions, the uniform distribution $U(0,1)$ is particularly important because it serves as a building block to sample from other distributions. One o…</p>"
+    }
+  ]
+}

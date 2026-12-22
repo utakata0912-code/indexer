@@ -1,0 +1,34 @@
+{
+  "url": "https://gazagnaire.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://gazagnaire.org/blog/2026-12-02-cormack-unikernels.html",
+      "title": "Unikernels in 2026: a conversation with Justin Cormack",
+      "description": "Justin Cormack invited me for his series Unikernels in 2026 , after Geoffrey Huntley and Felipe Huici of Unikraft . I met Justin when we were building Unikernel Systems . After Docker acquired us we built Docker Desktop together, and he later became Docker's CTO. We had not caught up for a while and could have talked much longer :-) The full transcript is on his newsletter; here are the bits I wanted to write down properly. Git, container images and satellite updates are the same thing The idea",
+      "date": "2026-12-02",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<p><a href=\"https://ignorepreviousdirections.com/\">Justin Cormack</a> invited me for his series <em>Unikernels in 2026</em>, after <a href=\"https://buttondown.com/justincormack/archive/unikernels-in-2026-part-1-geoffrey-huntley/\">Geoffrey Huntley</a> and <a href=\"https://buttondown.com/justincormack/archive/unikernels-in-2026-part-2-felipe-huici/\">Felipe Huici</a> of <a href=\"https://unikraft.org/\">Unikraft</a>. I met Justin when we were building <a href=\"https://gazagnaire.org/blog/2026-04-23-docker-story.html\">Unikernel Systems</a>. After <a href=\"https://www.docker.com/\">Docker</a> acquired us we built <a href=\"https://www.docker.com/products/docker-desktop/\">Docker Desktop</a> together, and he later became Docker's CTO. We had not caught up for a while and could have talked much longer :-) The <a href=\"https://buttondown.com/justincormack/archive/unikernels-in-2026-part-3-thomas-gazagnaire/\">full transcript</a> is on his newsletter; here are the bits I wanted to write down properly.</p> <h2>Git, container images and satellite updates are the same thing</h2> <p>The idea for…</p>"
+    },
+    {
+      "link": "https://gazagnaire.org/blog/2026-11-23-eio-fs-net.html",
+      "title": "Chaos engineering as a library",
+      "description": "Netflix's Chaos Monkey shuts down machines at random in the production fleet. While I like the idea of finding out how a service copes with losing a machine when someone is around to watch, I can't quite bring myself to unplug a satellite running SpaceOS to see what its software does next :-) So, I'd like to know what happens when the radio link drops halfway through a transfer, or the power goes out just after my software says it has saved a file. My tests usually run on a laptop, where I can s",
+      "date": "2026-11-23",
+      "topics": [],
+      "description_html": "<p>Netflix's <a href=\"https://netflix.github.io/chaosmonkey/\">Chaos Monkey</a> shuts down machines at random in the production fleet. While I like the idea of finding out how a service copes with losing a machine when someone is around to watch, I can't quite bring myself to unplug a <a href=\"https://gazagnaire.org/blog/2026-02-25-satellite-software.html\">satellite</a> running <a href=\"https://parsimoni.co/\">SpaceOS</a> to see what its software does next :-) So, I'd like to know what happens when the radio link drops halfway through a transfer, or the power goes out just after my software says it has saved a file. My tests usually run on a laptop, where I can s…</p>"
+    },
+    {
+      "link": "https://gazagnaire.org/blog/2026-11-09-alcotest-dune-release.html",
+      "title": "Alcotest: finding flaky OCaml tests with JUnit reports",
+      "description": "I use Alcotest and dune-release for almost every OCaml package I release: the first runs the tests, and the second publishes the result on opam . Both had collected issues and pull requests over the years (the oldest issue I closed this week dates from 2017), so I spent the past week going through them. Alcotest 1.10.0 and dune-release 2.3.0 are the result. For me, the most useful changes are that Alcotest can now write JUnit reports without any change to your tests, and that tests can carry tag",
+      "date": "2026-11-09",
+      "topics": [
+        "testing",
+        "ocaml"
+      ],
+      "description_html": "<p>I use <a href=\"https://github.com/mirage/alcotest\">Alcotest</a> and <a href=\"https://github.com/tarides/dune-release\">dune-release</a> for almost every <a href=\"https://ocaml.org/\">OCaml</a> package I release: the first runs the tests, and the second publishes the result on <a href=\"https://opam.ocaml.org/\">opam</a>. Both had collected issues and pull requests over the years (the oldest issue I closed this week dates from 2017), so I spent the past week going through them. Alcotest 1.10.0 and dune-release 2.3.0 are the result. For me, the most useful changes are that Alcotest can now write JUnit reports without any change to your tests, and that tests can carry tags…</p>"
+    }
+  ]
+}

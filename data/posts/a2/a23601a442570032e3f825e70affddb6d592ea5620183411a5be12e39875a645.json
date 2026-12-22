@@ -1,0 +1,30 @@
+{
+  "url": "https://chosker.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://chosker.github.io/blog/opaque-refraction",
+      "title": "Cheap Refraction using inverted Reflections",
+      "description": "Many years ago I came across this UE4 forum post by ThomasKole where he’d alter the Normal in the material to point inwards, turning reflections inside out effectively making them act somewhat as a refraction. The idea seemed great as it allowed rendering opaque objects as see-through and potentially refractive, without the typical issues that come with a Translucent shader: overdraw cost, poor lighting and shadowing, sorting issues, etc. I tried it back then but the results didn’t seem convinci",
+      "date": "2026-09-26",
+      "topics": [
+        "optics"
+      ]
+    },
+    {
+      "link": "https://chosker.github.io/blog/hidden-property-editor",
+      "title": "Hidden Property Editor",
+      "description": "Sometimes when editing assets in UE5 some needed properties are not exposed. A glaring example is how the Clear Color property is exposed for RenderTarget2D but not for RenderTargetCube or RenderTargetVolume , defaulting to that very well known bright green that might show up when you least expect it. Some time ago I found an obscure option on the Details View Widget called ‘Force Hidden Property Visibility’ which as per its tooltip: If true, all properties will be visible, not just those with C",
+      "date": "2026-07-05",
+      "topics": [
+        "colors"
+      ]
+    },
+    {
+      "link": "https://chosker.github.io/blog/colored-shadow-penumbra",
+      "title": "Colored Shadow Penumbra",
+      "description": "Some time ago I saw this effect implemented by Romain Durand on a social media post where the penumbra regions of a light’s shadows would get additional color, known as Colored Penumbra or Colored Shadow Terminator. I really liked the effect and took a stab at it, and now I’m making it available. If you’re curious this Medium article by Shahriar Shahrabi goes through some of the theory. There’s different ways to go about an implementation and I’ve decided to edit the Engine Shaders for this whic",
+      "date": "2026-05-02",
+      "topics": []
+    }
+  ]
+}

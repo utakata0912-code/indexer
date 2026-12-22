@@ -1,0 +1,36 @@
+{
+  "url": "https://www.controlpaths.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.controlpaths.com/2026/12/20/alibaba-cloud-as02mc04-aurora-64b66b-10g/",
+      "title": "Alibaba Cloud AS02MC04 FPGA card: Aurora 64B/66B at 10G",
+      "description": "In the last article I wished you a Merry Christmas and said it would be the last one before the holidays, however, I didn’t realize that there was one left :) As you know, I am a great fan of cheap FPGA accelerator cards, and in January (almost one year ago…) I wrote about one of those hidden gems, the AS02MC04 from Alibaba Cloud , with a Kintex UltraScale+ and two SFP+ cages for around 200 USD. In that article I sent a counter from one SFP+ to the other using the raw transceivers. It worked, bu",
+      "date": "2026-12-20",
+      "topics": [
+        "pc-hardware"
+      ],
+      "description_html": "<p>In the last article I wished you a Merry Christmas and said it would be the last one before the holidays, however, I didn’t realize that there was one left :)</p> <p>As you know, I am a great fan of cheap FPGA accelerator cards, and in January (almost one year ago…) I wrote about one of those hidden gems, the <a href=\"https://www.controlpaths.com/2026/01/18/as02mc04-kintex-ultrascale-plus/\">AS02MC04 from <strong>Alibaba Cloud</strong></a>, with a <a href=\"https://thegatearray.com/amd/kintex-ultrascale-plus/\">Kintex UltraScale+</a> and two SFP+ cages for around 200 USD. In that article I sent a counter from one SFP+ to the other using the raw transceivers. It worked, but…</p>"
+    },
+    {
+      "link": "https://www.controlpaths.com/2026/12/06/tang-nano-4k-open-source-iir-filter/",
+      "title": "Sipeed Tang Nano 4K with open-source tools: an IIR filter on the Gowin DSP blocks",
+      "description": "Five years ago I wrote my first article about Gowin FPGAs , using the same Sipeed Tang Nano 4K I am using today. Back then the only way to program it was the Gowin EDA IDE, with its license request, and I ended that article a bit frustrated with the DSP part: the inferred multipliers of my FIR filter went to the fabric ALUs, and to use the DSP blocks I had to instantiate the MULTALU IPs by hand. The board went back to the drawer, and it stayed there for a long time. Things have changed a lot sin",
+      "date": "2026-12-06",
+      "topics": [
+        "fpgas",
+        "software"
+      ],
+      "description_html": "<p>Five years ago I wrote <a href=\"https://www.controlpaths.com/2021/12/06/discovering-gowin-fpga/\">my first article about Gowin FPGAs</a>, using the same Sipeed Tang Nano 4K I am using today. Back then the only way to program it was the Gowin EDA IDE, with its license request, and I ended that article a bit frustrated with the DSP part: the inferred multipliers of my FIR filter went to the fabric ALUs, and to use the DSP blocks I had to instantiate the <code>MULTALU</code> IPs by hand. The board went back to the drawer, and it stayed there for a long time.</p> <p>Things have changed a lot sinc…</p>"
+    },
+    {
+      "link": "https://www.controlpaths.com/2026/11/22/versal-axi-dma-kernel-driver-interrupts/",
+      "title": "A kernel driver with interrupts for the AXI DMA on Versal",
+      "description": "Update (2026-11-25): the driver was originally named xdma and has been renamed to cp_axidma (repository axidma_kernel_driver ), since XDMA is the AMD PCIe DMA IP (PG195), not the AXI DMA used here. A few months ago, iWave Global lent me a development board based on a Versal VC2302, the IG-G57D, and I used it for several projects, including one where I used the DMA to share data between the PL and the PS: Using the AXI DMA on Versal with the pyxdma driver . In that article, the PS sends a signal",
+      "date": "2026-11-22",
+      "topics": [
+        "device-drivers"
+      ],
+      "description_html": "<blockquote> <p><strong>Update (2026-11-25):</strong> the driver was originally named <code>xdma</code> and has been renamed to <code>cp_axidma</code> (repository <a href=\"https://github.com/controlpaths/axidma_kernel_driver\">axidma_kernel_driver</a>), since XDMA is the AMD PCIe DMA IP (PG195), not the AXI DMA used here.</p> </blockquote> <p>A few months ago, iWave Global lent me a development board based on a Versal VC2302, the IG-G57D, and I used it for several projects, including one where I used the DMA to share data between the PL and the PS: <a href=\"https://www.controlpaths.com/2026/10/25/dma-versal-pyxdma/\">Using the AXI DMA on Versal with the pyxdma driver</a>. In that article, the PS sends a signal th…</p>"
+    }
+  ]
+}

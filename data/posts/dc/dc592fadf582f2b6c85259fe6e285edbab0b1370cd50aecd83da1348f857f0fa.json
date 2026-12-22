@@ -1,0 +1,38 @@
+{
+  "url": "https://psocha.co.uk/feed.xml",
+  "posts": [
+    {
+      "link": "https://psocha.co.uk/wireguard-via-local-socks",
+      "title": "WireGuard for your apps via a local SOCKS proxy on Docker",
+      "description": "I’m a huge fan of Docker Compose and I’m a huge fan of Wireguard. It keeps everything simple and modular. In many cases where you want to scrape some data you’ll hit issues with your datacenter IP, so offering a simple way to allow your applications to proxy out is ideal. The issue with Wireguard though is if you bring up wg0 with AllowedIPs = 0.0.0.0/0, every application on the host goes through the tunnel. For your laptop, that’s probably what you want, but for a single application on a server",
+      "date": "2026-11-29",
+      "topics": [
+        "vpn",
+        "proxies",
+        "docker"
+      ],
+      "description_html": "I’m a huge fan of Docker Compose and I’m a huge fan of Wireguard. It keeps everything simple and modular. In many cases where you want to scrape some data you’ll hit issues with your datacenter IP, so offering a simple way to allow your applications to proxy out is ideal. The issue with Wireguard though is if you bring up wg0 with AllowedIPs = 0.0.0.0/0, every application on the host goes through the tunnel. For your laptop, that’s probably what you want, but for a single application on a server…"
+    },
+    {
+      "link": "https://psocha.co.uk/logchipper-a-log-aggregator-that-is-just-one-binary",
+      "title": "LogChipper: a simple log aggregator",
+      "description": "LogChipper is a simple log aggregator with a web UI, offered as a single self contained Docker image. I’ve used 3rd party log aggregation services in the past and they’re great. One line config change and they work. But what if you could host one yourself (almost) just as easily, with far more resources and for much less? That doesn’t really exist, at least not that I’ve found. The options are either heavy applications, need a lot of wiring, or are several products bolted together into one multi",
+      "date": "2026-09-26",
+      "topics": [
+        "logging",
+        "self-hosting"
+      ],
+      "description_html": "LogChipper is a simple log aggregator with a web UI, offered as a single self contained Docker image. I’ve used 3rd party log aggregation services in the past and they’re great. One line config change and they work. But what if you could host one yourself (almost) just as easily, with far more resources and for much less? That doesn’t really exist, at least not that I’ve found. The options are either heavy applications, need a lot of wiring, or are several products bolted together into one multi…"
+    },
+    {
+      "link": "https://psocha.co.uk/yes-you-can-code-with-local-llms",
+      "title": "Yes, you can code with local LLMs",
+      "description": "No, you won’t get Opus levels of intelligence, but it is still pretty great. I’ve been running Claude Code with a local model in Ollama, and while it’s not out this world it’s still surprising you can run something this (dare I say … this good?) on consumer hardware. You get Haiku-ish levels of intelligence. Given that a year or so ago these models were far too big to run on average laptops, this is is a big win. I’m running this on a standard Macbook Pro M5, 32GB ram with Ollama and Claude Code",
+      "date": "2026-06-17",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "No, you won’t get Opus levels of intelligence, but it is still pretty great. I’ve been running Claude Code with a local model in Ollama, and while it’s not out this world it’s still surprising you can run something this (dare I say … this good?) on consumer hardware. You get Haiku-ish levels of intelligence. Given that a year or so ago these models were far too big to run on average laptops, this is is a big win. I’m running this on a standard Macbook Pro M5, 32GB ram with Ollama and Claude Code…"
+    }
+  ]
+}

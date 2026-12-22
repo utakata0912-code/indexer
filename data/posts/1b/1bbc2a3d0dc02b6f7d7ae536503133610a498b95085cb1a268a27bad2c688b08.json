@@ -1,0 +1,34 @@
+{
+  "url": "https://danielvegamyhre.github.io/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "MXFP8 GEMM: Up to 99% of cuBLAS performance using CUDA + PTX",
+      "description": "I recently did a deep-dive on writing GEMM kernels with just CUDA + PTX for Ampere, Hopper, and Blackwell GPUs, culminating in a MXFP8 GEMM kernel which achieves up to 99% of cuBLAS ( torch._scaled_mm ) depending on the problem shape - see microbenchmarks below, measured with: B200 GPU, 1000W power CUDA 13.0 PyTorch version: 2.11.0+cu130 K-major input operands, with float32 output Matrix Size (M×K×N) Custom Kernel torch._scaled_mm (cuBLAS) Speedup 2048×2048×2048 986.90 TFLOPS 996.05 TFLOPS 0.99x",
+      "date": "2026-03-29",
+      "topics": [
+        "cuda"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Debugging deadlocks in warp-specialized GEMM kernels with CUDA-GDB",
+      "description": "While writing warp specialized GEMMs for Blackwell with CUDA + PTX, I’ve noticed there are some great resources on efficient kernel designs for this architecture, but a lack of resources on debugging the often cryptic or even completely opaque CUDA errors that arise during the kernel development process. Classic “illegal memory access” errors are relatively straight-forward to resolve with compute-sanitizer . However, in kernels with a wide range of in-line PTX instructions, and asynchronous pip",
+      "date": "2026-02-02",
+      "topics": [
+        "cuda"
+      ]
+    },
+    {
+      "link": null,
+      "title": "An illustrated deep-dive into how the compute and comms in TP+SP are overlapped using Async TP",
+      "description": "In a previous post we did a deep-dive into Megatron-style tensor parallelism. In this post, we’ll look at an additional optimization building on this prior work: asynchronous tensor parallelism, as described in the paper Overlap Communication with Dependent Computation via Decomposition in Large Deep Learning Models and implemented in PyTorch. Note other methods 1 have been proposed for achieving compute/comms overlap in TP, but this post will focus on the method natively supported in PyTorch, d",
+      "date": "2025-05-26",
+      "topics": [
+        "parallel-computing",
+        "machine-learning",
+        "performance"
+      ]
+    }
+  ]
+}

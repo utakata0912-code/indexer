@@ -1,0 +1,34 @@
+{
+  "url": "https://www.breckenridge.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://breckenedge.github.io/dev/2026/11/24/ship-any-model-any-device.html",
+      "title": "ship, seven weeks later: any model, and my phone",
+      "description": "A few weeks after I wrote about ship , Claude Code got a /ship of its own. It’s a nice built-in, with some useful subcommands. It also took the name from my skill. I typed /ship BIG-12345 and got Anthropic’s version instead of mine. Getting mine back took two tries. The first fix was the obvious one: set \"skillOverrides\": {\"ship-local\": \"off\"} in ~/.claude/settings.json . That hid the built-in, but the built-in still held the /ship name, so my skill never loaded either. I had no /ship at all unt",
+      "date": "2026-11-24",
+      "topics": [],
+      "description_html": "<p>A few weeks after I wrote about <a href=\"https://breckenedge.github.io/dev/2026/10/07/ship-unattended-claude-code-sessions.html\"><code>ship</code></a>, Claude Code got a <code>/ship</code> of its own. It’s a nice built-in, with some useful subcommands. It also took the name from my skill. I typed <code>/ship BIG-12345</code> and got Anthropic’s version instead of mine.</p> <p>Getting mine back took two tries. The first fix was the obvious one: set <code>\"skillOverrides\": {\"ship-local\": \"off\"}</code> in <code>~/.claude/settings.json</code>. That hid the built-in, but the built-in still held the <code>/ship</code> name, so my skill never loaded either. I had no <code>/ship</code> at all until…</p>"
+    },
+    {
+      "link": "https://breckenedge.github.io/dev/2026/10/07/ship-unattended-claude-code-sessions.html",
+      "title": "ship: from Jira ticket to a mergeable PR without watching",
+      "description": "Back in March I wrote that my workflow was trending toward less babysitting . That was true, but I was still the glue. Pick a ticket, make a worktree, start Claude, paste in the ticket, then keep checking back to see if CI passed or a reviewer commented. With five of those going at once, most of my day was flipping between tmux panes. So I built ship — a zsh function and a small Python dashboard that takes a Jira ticket and keeps a Claude Code session on it until the PR is ready to merge. Up fro",
+      "date": "2026-10-07",
+      "topics": [
+        "jira",
+        "tmux"
+      ],
+      "description_html": "<p>Back in March I wrote that <a href=\"https://breckenedge.github.io/dev/2026/03/11/rails-workflow-update.html\">my workflow was trending toward less babysitting</a>. That was true, but I was still the glue. Pick a ticket, make a worktree, start Claude, paste in the ticket, then keep checking back to see if CI passed or a reviewer commented. With five of those going at once, most of my day was flipping between tmux panes.</p> <p>So I built <code>ship</code> — a zsh function and a small Python dashboard that takes a Jira ticket and keeps a Claude Code session on it until the PR is ready to merge.</p> <p>Up fron…</p>"
+    },
+    {
+      "link": "https://breckenedge.github.io/dev/2026/03/11/rails-workflow-update.html",
+      "title": "My Rails workflow: March 2026 update",
+      "description": "Six weeks ago I wrote about my Rails workflow — devcontainers, Claude Code on the host, MCP servers, a Go binary for team onboarding. Most of that still holds. But enough has changed that it’s worth a follow-up. Devcontainers update I’m still using devcontainers and encouraging their adoption across the team. One thing I’ve added: checking in development decryption keys so the container can come up with zero interaction. Rails encrypted credentials need a key to decrypt, and if that key isn’t av",
+      "date": "2026-03-11",
+      "topics": [
+        "ruby-on-rails"
+      ],
+      "description_html": "<p>Six weeks ago I wrote about <a href=\"https://breckenedge.github.io/dev/2026/02/03/rails-workflow-claude-code-devcontainers-mcp.html\">my Rails workflow</a> — devcontainers, Claude Code on the host, MCP servers, a Go binary for team onboarding. Most of that still holds. But enough has changed that it’s worth a follow-up.</p> <h2>Devcontainers update</h2> <p>I’m still using devcontainers and encouraging their adoption across the team. One thing I’ve added: checking in development decryption keys so the container can come up with zero interaction. Rails encrypted credentials need a key to decrypt, and if that key isn’t av…</p>"
+    }
+  ]
+}

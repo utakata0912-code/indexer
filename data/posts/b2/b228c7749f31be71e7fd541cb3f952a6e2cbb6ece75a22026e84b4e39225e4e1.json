@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.yaros.ae/atom/",
+  "posts": [
+    {
+      "link": "https://blog.yaros.ae/storage-in-lisagui/",
+      "title": "Storage in LisaGUI",
+      "description": "On Filesystems: In LisaGUI , a filesystem volume can exist as a JavaScript object in memory, or as an IndexedDB database. These implementations are encapsulated by a class instance for each volume, and a controller which handles filesystem operations and the creation and deletion of volumes: ┌────────────┐ │ DiskABS │ │ {abstract} │ Yes, I really should call them \"Volumes\" or \"FileSystemVolumes\" or something, but \"Disk\" is shorter and more fun. Both disks and the files on them are identified by",
+      "date": "2026-12-11",
+      "topics": [
+        "filesystems",
+        "data-storage"
+      ],
+      "description_html": "<h2>On Filesystems:</h2><p>In <a href=\"https://lisaui.app\">LisaGUI</a>, a filesystem volume can exist as a JavaScript object in memory, or as an <a href=\"https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API\">IndexedDB</a> database. These implementations are encapsulated by a class instance for each volume, and a controller which handles filesystem operations and the creation and deletion of volumes:</p> ┌────────────┐ │ DiskABS │ │ {abstract} │&lt;╴╴╴╴╴╴┐ └────────────┘ ╷ △ «use»╷ │ ╷ ┌─────┴─────┐ ╷ │ │ ╷ ┌─────────┐ ┌─────────┐ ╷ │ DiskIDB │ │ DiskRAM │ ╷ └─────────┘ └─────────┘ ╷ │ │ ╷ │ 0..* │ 0..* ╷ ┌────◇─…"
+    },
+    {
+      "link": "https://blog.yaros.ae/a-better-way-to-install-software/",
+      "title": "A better way to install new software within LisaGUI",
+      "description": "LisaGUI is modeled after an interface where installing software meant inserting a floppy disk into your computer and manually dragging icons from the floppy's window to a hard disk's window. Making this the way you get new programs in a web OS was always going to be a bit clunky. The current implementation, with \"read-only\" RAM disks, is not historically accurate. I made the disks read-only so you wouldn't be able to drag other documents into them; those files would be lost on a page reload. Mak",
+      "date": "2026-12-11",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p><a href=\"https://lisaui.app\">LisaGUI</a> is modeled after an interface where installing software meant inserting a floppy disk into your computer and manually dragging icons from the floppy's window to a hard disk's window. Making <em>this</em> the way you get new programs in a web OS was always going to be a bit clunky.</p> <img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/ay/old-system.png\" alt=\"Screenshot of LisaGUI with several floppy disk windows open, and the top right menu showing a list of floppy disks, with an unopened disk highlighted in the menu.\"> <p>The current implementation, with \"read-only\" RAM disks, is not historically accurate. I made the disks read-only so you wouldn't be able to drag other documents into them; those files would be lost on a page reload. Mak…</p>"
+    },
+    {
+      "link": "https://blog.yaros.ae/new-domains-for-lisaui/",
+      "title": "New domains for LisaUI",
+      "description": "An update (2026.12.10): I picked lisaui.app as the domain name. The project itself is hosted directly at the root domain. The info pages, originally hosted at the root lisagui.com domain, are now hosted at about. lisaui.app, and the troubleshooting page is now at help. lisaui.app. Given I'm renaming LisaUI , it seems a bit odd to use the old domain, so I'll be gradually migrating over to a new one. The old ones will redirect, and current builds will remain at alpha.lisagui.com, for now. I would",
+      "date": "2026-12-10",
+      "topics": [
+        "domain-names"
+      ],
+      "description_html": "<p>An update (2026.12.10): I picked <a href=\"https://lisaui.app/\">lisaui.app</a> as the domain name. The project itself is hosted directly at the root domain. The info pages, originally hosted at the root lisagui.com domain, are now hosted at <a href=\"https://about.lisaui.app/\">about.</a>lisaui.app, and the troubleshooting page is now at <a href=\"https://help.lisaui.app/\">help.</a>lisaui.app.</p> <p>Given I'm <a href=\"https://blog.yaros.ae/whats-in-a-name/\">renaming</a> <a href=\"https://lisagui.com/\">LisaUI</a>, it seems a bit odd to use the old domain, so I'll be gradually migrating over to a new one. The old ones will redirect, and current builds will remain at alpha.lisagui.com, for now. I would hav…</p>"
+    }
+  ]
+}

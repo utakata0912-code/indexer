@@ -1,0 +1,35 @@
+{
+  "url": "https://anothermysqldba.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://anothermysqldba.blogspot.com/2026/03/does-every-pxc-node-need-xtrabackup.html",
+      "title": "Does Every PXC Node Need XtraBackup Installed?",
+      "description": "One question that surfaces regularly in the Percona forums: Does every node in a Percona XtraDB Cluster (PXC) need to have XtraBackup installed? It's a fair question, especially when managing a mixed environment or trying to minimize the software footprint on certain nodes. Here is what the actual mechanics and testing confirm. The Short Answer (But Read On) It depends on what you want that node to do. The nuance matters quite a bit here, so it is worth walking through how State Snapshot Transfe",
+      "date": "2026-03-01",
+      "topics": [],
+      "description_html": "<p>One question that surfaces regularly in the Percona forums: <em>Does every node in a Percona XtraDB Cluster (PXC) need to have XtraBackup installed?</em> It's a fair question, especially when managing a mixed environment or trying to minimize the software footprint on certain nodes. Here is what the actual mechanics and testing confirm.</p> <h3>The Short Answer (But Read On)</h3> <p><strong>It depends on what you want that node to do.</strong> The nuance matters quite a bit here, so it is worth walking through how State Snapshot Transfe…</p>"
+    },
+    {
+      "link": "https://anothermysqldba.blogspot.com/2026/02/mysql-neo4j-for-ai-workloads-why.html",
+      "title": "MySQL + Neo4j for AI Workloads: Why Relational Databases Still Matter",
+      "description": "So I figured it was about time I documented how to build persistent memory for AI agents using the databases you already know. Not vector databases - MySQL and Neo4j. This isn't theoretical. I use this architecture daily, handling AI agent memory across multiple projects. Here's the schema and query patterns that actually work. The Architecture AI agents need two types of memory: Structured memory - What happened, when, why (MySQL) Pattern memory - What connects to what (Neo4j) Vector databases",
+      "date": "2026-02-22",
+      "topics": [
+        "ai-agents",
+        "databases"
+      ],
+      "description_html": "<p>So I figured it was about time I documented how to build persistent memory for AI agents using the databases you already know. Not vector databases - MySQL and Neo4j.</p> <p>This isn't theoretical. I use this architecture daily, handling AI agent memory across multiple projects. Here's the schema and query patterns that actually work.</p> <h3>The Architecture</h3> <p>AI agents need two types of memory:</p> <ul> <li><strong>Structured memory</strong> - What happened, when, why (MySQL)</li> <li><strong>Pattern memory</strong> - What connects to what (Neo4j)</li> </ul> <p>Vector databases…</p>"
+    },
+    {
+      "link": "https://anothermysqldba.blogspot.com/2026/02/mysql-80-json-functions-practical.html",
+      "title": "MySQL 8.0 JSON Functions: Practical Examples and Indexing",
+      "description": "This post covers a hands-on walkthrough of MySQL 8.0's JSON functions. JSON support has been in MySQL since 5.7, but 8.0 added a meaningful set of improvements — better indexing strategies, new functions, and multi-valued indexes — that make working with JSON data considerably more practical. The following documents several of the most commonly needed patterns, including EXPLAIN output and performance observations worth knowing about. This isn't a \"JSON vs. relational\" debate post. If you're sto",
+      "date": "2026-02-21",
+      "topics": [
+        "json",
+        "mysql"
+      ],
+      "description_html": " <p>This post covers a hands-on walkthrough of MySQL 8.0's JSON functions. JSON support has been in MySQL since 5.7, but 8.0 added a meaningful set of improvements — better indexing strategies, new functions, and multi-valued indexes — that make working with JSON data considerably more practical. The following documents several of the most commonly needed patterns, including EXPLAIN output and performance observations worth knowing about.</p> <p>This isn't a \"JSON vs. relational\" debate post. If you're sto…</p>"
+    }
+  ]
+}

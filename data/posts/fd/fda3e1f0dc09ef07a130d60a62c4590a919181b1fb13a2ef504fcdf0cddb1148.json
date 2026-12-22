@@ -1,0 +1,38 @@
+{
+  "url": "https://alex.vxcc.dev/atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Beautifully simple parallelism in C",
+      "description": "Beautifully simple parallelism in C Beautifully simple parallelism in C Last modified: 18. November 2026 16:26 (Git # 7a99834f ) Written by Alexander Nutz If you have programmed rust, you probably heard of rayon , the fearless parallelism library: fn sum_of_squares (input: & [ i32 ]) -> i32 { input. par_iter () . map (| & i| i * i) . sum () } The parallel runtime needs to expose only one single function: join(a: fn(), b: fn()) . This function enqueues task b for work, then immediately executes t",
+      "date": "2026-11-18",
+      "topics": [
+        "parallel-computing",
+        "c-programming",
+        "rust"
+      ],
+      "description_html": "<p><br></p><h1>Beautifully simple parallelism in C</h1><p></p><p>Last modified: 18. November 2026 16:26 (Git #<code><code>7a99834f</code></code>)</p><p>Written by <a href=\"https://alex.vxcc.dev\">Alexander Nutz</a></p><p></p><p><br>If you have programmed rust, you probably heard of <code><code>rayon</code></code>, the fearless parallelism library:</p><p><code></code></p><pre><code><code>fn sum_of_squares(input: &amp;[i32]) -&gt; i32 {\n    input.par_iter()\n         .map(|&amp;i| i * i)\n         .sum()\n}</code></code></pre><p></p><p>The parallel runtime needs to expose only one single function: <code><code>join(a: fn(), b: fn())</code></code>.</p><p>This function enqueues task b for work, then immediately executes task a, and then either executes task b, or something else,…</p>"
+    },
+    {
+      "link": null,
+      "title": "I thought Netgear makes Ethernet switches, not SYNTHESIZES",
+      "description": "I thought Netgear makes Ethernet switches, not SYNTHESIZES I thought Netgear makes Ethernet switches, not SYNTHESIZES Last modified: 18. November 2026 16:26 (Git # 7a99834f ) Written by Alexander Nutz It was a quiet sunday morning. I was looking at my stereo, and then the long cable spanning halfway across my room. Naivly, I was thinking: Oh I can just replace that with an Raspberry PI over ethernet, and just power the RPI from an PoE switch. Beautiful. So of course I went on Amazon, and bought",
+      "date": "2026-11-18",
+      "topics": [
+        "ethernet"
+      ],
+      "description_html": "<p><br></p><h1>I thought Netgear makes Ethernet switches, not SYNTHESIZES</h1><p></p><p>Last modified: 18. November 2026 16:26 (Git #<code><code>7a99834f</code></code>)</p><p>Written by <a href=\"https://alex.vxcc.dev\">Alexander Nutz</a></p><p></p><p><br>It was a quiet sunday morning. I was looking at my stereo, and then the long cable spanning halfway across my room.</p><p>Naivly, I was thinking: Oh I can just replace that with an Raspberry PI over ethernet, and just power the RPI from an PoE switch. Beautiful.</p><p>So of course I went on Amazon, and bought the first reasonable-looking managed PoE switch I could find. My s…</p>"
+    },
+    {
+      "link": null,
+      "title": "Onix Lumi Arc B580 Teardown",
+      "description": "Onix Lumi Arc B580 Teardown Onix Lumi Arc B580 Teardown Last modified: 18. November 2026 16:26 (Git # 7a99834f ) Written by Alexander Nutz Introduction The cheapest Arc B580 available in Austria was the ONIX LUMI (by a few Euros) at point of purchase, so of course I bought two. 4-GPU benchmarks will follow later. Subscribe to the feed to not miss that. Why Why I bought GPUs? AI, simulations, and massively parallel interaction net runtimes. Why this card? (Advantages) PCIe4x8 (on a 16x slot): can",
+      "date": "2026-11-18",
+      "topics": [
+        "gpu",
+        "pc-hardware"
+      ],
+      "description_html": "<p><br></p><h1>Onix Lumi Arc B580 Teardown</h1><p></p><p>Last modified: 18. November 2026 16:26 (Git #<code><code>7a99834f</code></code>)</p><p>Written by <a href=\"https://alex.vxcc.dev\">Alexander Nutz</a></p><p></p><p><br></p><h2>Introduction</h2><p>The cheapest Arc B580 available in Austria was the ONIX LUMI (by a few Euros) at point of purchase, so of course I bought two.</p><p>4-GPU benchmarks will follow later. Subscribe to the <a>feed</a> to not miss that.</p><br><img alt=\"Two identical GPUs side-by-side\"><p><br></p><h2>Why</h2><p>Why <strong>I</strong> bought GPUs? AI, simulations, and massively parallel interaction net runtimes.</p><p>Why this card? (Advantages)</p><ul><li>PCIe4x8 (on a 16x slot): can fit more GPUs per CPU, and PCIe4.0 is…</li></ul>"
+    }
+  ]
+}

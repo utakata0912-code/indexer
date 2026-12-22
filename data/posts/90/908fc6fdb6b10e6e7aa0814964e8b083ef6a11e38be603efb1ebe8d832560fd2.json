@@ -1,0 +1,35 @@
+{
+  "url": "https://strugglers.net/atom.xml",
+  "posts": [
+    {
+      "link": "https://strugglers.net/posts/2026/dhcpv6-broken-in-d-i-for-tenplus-years/",
+      "title": "DHCPv6 has been broken in the Debian Installer for 10+ years",
+      "description": "I've been working on a new way to provision the operating system (Debian) on BitFolk 's hypervisor servers. As the internal networks are IPv6-only this required some way to acquire initial connectivity. DHCPv6 seemed the obvious choice, but it has not been at all plain sailing. TL;DR: It seems that in 2015 the netcfg component of the Debian Installer was modified to send a SIGTERM signal to all DHCP clients. The reasoning behind this is covered in bug #768188 . Unfortunately the DHCPv6 client in",
+      "date": "2026-08-24",
+      "topics": [
+        "ipv6",
+        "debian",
+        "network-configuration"
+      ]
+    },
+    {
+      "link": "https://strugglers.net/posts/2026/fail2ban-list-all-banned-ips/",
+      "title": "I got tired of having to look up how to list all fail2ban bans",
+      "description": "I have loads of different fail2ban jails. Every time I want to know if a given IP address is banned I have to look up how to show the banned IPs for every jail, when I don't even remember the names of all the jails. I find it pretty strange that fail2ban-client doesn't have a command that does this. You have to first list off the names of all your jails and then list all the IPs that each jail has banned. I got tired of looking up how to do this, so here's a function for my .bash_profile that do",
+      "date": "2026-08-13",
+      "topics": [
+        "ddos"
+      ]
+    },
+    {
+      "link": "https://strugglers.net/posts/2026/communication-must-do-better/",
+      "title": "Communication: must do better",
+      "description": "A couple of days ago something happened that left me absolutely mortified. It was rooted in a miscommunication and it's prompted me to be a lot more rigorous, possibly pedantically so, but I think it'll be best for everyone. Dog sitting For the past 6 years or so I've had a side gig of being a professional dog sitter . No, this wasn't a COVID-19 thing — I had in fact started doing it less professionally before that, and had decided around the end of 2019 that it needed to be more professionally",
+      "date": "2026-03-25",
+      "topics": [
+        "dogs",
+        "pandemics"
+      ]
+    }
+  ]
+}

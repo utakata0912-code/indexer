@@ -1,0 +1,37 @@
+{
+  "url": "https://ortiz.sh/feed.xml",
+  "posts": [
+    {
+      "link": "https://ortiz.sh/gaming/2026/07/07/PROJECT-SPACE-WHALE.html",
+      "title": "Project Space Whale: A Love Letter to the Browser Games and MMOs I Played on Ubuntu in 2005",
+      "description": "TL;DR: Go play it, dawg. The Jedi Problem This all started because a friend sent me a link to this excellent noclip documentary . The noclip crew interviews an original team member behind Star Wars: Galaxies, the greatest sandbox MMO of all time, and goes into how the team dealt with (or failed to deal with) the fact that everyone wants to be a Jedi in a world that canonically can’t have many Jedi. It’s a great documentary. You should check it out. Friend: https://youtu.be/UAv0LYLQi5c @Friday yo",
+      "date": "2026-07-07",
+      "topics": [
+        "multiplayer-games",
+        "star-wars"
+      ],
+      "description_html": "<p><strong>TL;DR:</strong> <a href=\"https://ortiz.sh/game/\">Go play it, dawg.</a></p> <h2>The Jedi Problem</h2> <p>This all started because a friend sent me a link to <a href=\"https://youtu.be/UAv0LYLQi5c\">this excellent noclip documentary</a>. The noclip crew interviews an original team member behind Star Wars: Galaxies, the greatest sandbox MMO of all time, and goes into how the team dealt with (or failed to deal with) the fact that everyone wants to be a Jedi in a world that canonically can’t have many Jedi. It’s a great documentary. You should check it out.</p> <blockquote> <p>Friend: https://youtu.be/UAv0LYLQi5c @Friday you…</p></blockquote>"
+    },
+    {
+      "link": "https://ortiz.sh/linux/2026/05/08/TURN-THAT-SHIT-OFF.html",
+      "title": "Who turned all this shit on? A Kernel Hardening Guide",
+      "description": "tl;dr : I asked the nice robot to help me build a repo that categorizes kernel config options by risk and legitimate users, creating a hardening guide for things you should probably just disable. ‘tl;dr’tl;dr : turn off the ham radio modules, please. Hardening Kconfig here . Hardening module blocklist here . If you want a quick and dirty check… git clone git@github.com:FridayOrtiz/turn-that-shit-off.git cd turn-that-shit-off/hardening sudo HARDENING_CONF=$(pwd)/hardening.conf ./verify.sh --probe",
+      "date": "2026-05-08",
+      "topics": [
+        "linux-kernel"
+      ],
+      "description_html": "<p><strong>tl;dr</strong>: I asked the nice robot to help me build a repo that categorizes kernel config options by risk and legitimate users, creating a hardening guide for things you should probably just disable.</p> <p><strong>‘tl;dr’tl;dr</strong>: turn off the ham radio modules, please.</p> <p>Hardening Kconfig <a href=\"https://github.com/FridayOrtiz/turn-that-shit-off/blob/main/hardening/hardening.kconfig\">here</a>. Hardening module blocklist <a href=\"https://github.com/FridayOrtiz/turn-that-shit-off/blob/main/hardening/hardening.conf\">here</a>.</p> <p>If you want a quick and dirty check…</p> <pre><code>git clone git@github.com:FridayOrtiz/turn-that-shit-off.git\ncd turn-that-shit-off/hardening\nsudo HARDENING_CONF=$(pwd)/hardening.conf ./verify.sh --probe\n</code></pre> <p>Thi…</p>"
+    },
+    {
+      "link": "https://ortiz.sh/linux/2025/10/02/B33-SM0K3R.html",
+      "title": "Introducing 0xB33SM0K3R: The Ultimate eBPF Bypass Technique",
+      "description": "TL;DR : Your eBPF tools are safe. This is tongue-in-cheek post about a general exploit technique applied to the eBPF subsystem, parodying clout chasing tweeters and overwrought corporate blogs. It could be useful for rootkits, but is not a vulnerability in and of itself. What is it, and why should I care? This is a technique you can use after gaining kernelspace execution to effectively silence the eBPF subsystem, without it being obvious from the outside that the subsystem has been silenced. Pr",
+      "date": "2025-10-02",
+      "topics": [
+        "ebpf",
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p><strong>TL;DR</strong>: Your eBPF tools are safe. This is tongue-in-cheek post about a general exploit technique applied to the eBPF subsystem, parodying clout chasing tweeters and overwrought corporate blogs. It could be useful for rootkits, but is not a vulnerability in and of itself.</p> <h2>What is it, and why should I care?</h2> <p>This is a technique you can use after gaining kernelspace execution to effectively silence the eBPF subsystem, without it being obvious from the outside that the subsystem has been silenced. Pro…</p>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://openforecast.org/feed/",
+  "posts": [
+    {
+      "link": "https://openforecast.org/2026/12/14/same-shots-different-winner-why-error-measures-matter/",
+      "title": "Same shots, different winner: why error measures matter",
+      "description": "Why have I spent so many posts discussing error measures and what they reward? Who cares that RMSE rewards the mean and sMAPE a weighted median? Can we not just use whatever measure we like and be done with it? Well, no. Let me explain why this is important with a simple analogy. Imagine a shooting competition (see the image in the post), where two contestants shoot at targets. Shooter A has all the bullets land close to the centre, while Shooter B hits the outer ring more often than the centre.",
+      "date": "2026-12-14",
+      "topics": [
+        "averages"
+      ],
+      "description_html": "<p>Why have I spent <a href=\"https://openforecast.org/2026/11/23/what-does-it-mean-that-mse-prefers-the-mean/\">so</a> <a href=\"https://openforecast.org/2026/11/30/what-does-mape-reward/\">many</a> <a href=\"https://openforecast.org/2026/12/07/smape-the-thermometer-that-cannot-tell-39-from-42/\">posts</a> <a href=\"https://openforecast.org/2024/04/17/avoid-using-mape/\">discussing</a> <a href=\"https://openforecast.org/category/forecasting-theory/forecast-evaluation/\">error measures</a> and what they reward? Who cares that RMSE rewards the mean and sMAPE a weighted median? Can we not just use whatever measure we like and be done with it?</p> <p>Well, no. Let me explain why this is important with a simple analogy.</p> <p>Imagine a shooting competition (see the image in the post), where two contestants shoot at targets. Shooter A has all the bullets land close to the centre, while Shooter B hits the outer ring more often than the centre.…</p>"
+    },
+    {
+      "link": "https://openforecast.org/2026/12/07/smape-the-thermometer-that-cannot-tell-39-from-42/",
+      "title": "sMAPE: the thermometer that cannot tell 39 from 42",
+      "description": "sMAPE is a weird error measure. It was proposed as a remedy for MAPE, which punishes overforecasts more than underforecasts . But it was then shown not to be symmetric either. Several studies have been published over the years showing issues with sMAPE, yet it is still occasionally used by some practitioners and academics. So, let me explain what it is, what the issues with it are, and what it rewards. This article is based on a recent study I’ve done, available here . What is sMAPE? sMAPE (symm",
+      "date": "2026-12-07",
+      "topics": [],
+      "description_html": "<p>sMAPE is a weird error measure. It was proposed as a remedy for MAPE, <a href=\"https://openforecast.org/2026/11/30/what-does-mape-reward/\">which punishes overforecasts more than underforecasts</a>. But it was then shown not to be symmetric either. <a href=\"https://doi.org/10.3390/forecast8020024\">Several</a> <a href=\"https://doi.org/10.1016/S0169-2070(99)00007-2\">studies</a> <a href=\"https://doi.org/10.1016/j.ijforecast.2006.03.001\">have been</a> published over the years showing issues with sMAPE, yet it is still occasionally used by some practitioners and academics. So, let me explain what it is, what the issues with it are, and what it rewards. This article is based on a recent study I’ve done, <a href=\"https://entrylib.org/p/2026.000013\">available here</a>.</p> <h3>What is sMAPE?</h3> <p>sMAPE (symmet…</p>"
+    },
+    {
+      "link": "https://openforecast.org/2026/11/30/what-does-mape-reward/",
+      "title": "What does MAPE reward?",
+      "description": "In my previous post, I showed what it means that RMSE rewards the mean and MAE rewards the median . But what about MAPE, which is still one of the most popular error measures in practice? Which forecasts does it reward? As discussed in an old post of mine , MAPE measures the error as a percentage of the actual value. If you sold 100 units and forecasted 50, the error is 50%. If you forecasted 150, it is also 50%. Sounds fair, but the underforecast can never be worse than 100% (forecasting zero),",
+      "date": "2026-11-30",
+      "topics": [
+        "forecasting",
+        "averages"
+      ],
+      "description_html": "<p>In my previous post, <a href=\"https://openforecast.org/2026/11/23/what-does-it-mean-that-mse-prefers-the-mean/\">I showed what it means that RMSE rewards the mean and MAE rewards the median</a>. But what about MAPE, which is still one of the most popular error measures in practice? Which forecasts does it reward?</p> <p>As discussed in <a href=\"https://openforecast.org/2024/04/17/avoid-using-mape/\">an old post of mine</a>, MAPE measures the error as a percentage of the actual value. If you sold 100 units and forecasted 50, the error is 50%. If you forecasted 150, it is also 50%. Sounds fair, but the underforecast can never be worse than 100% (forecasting zero), w…</p>"
+    }
+  ]
+}

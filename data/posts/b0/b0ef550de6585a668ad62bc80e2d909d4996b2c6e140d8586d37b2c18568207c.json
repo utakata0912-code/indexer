@@ -1,0 +1,40 @@
+{
+  "url": "https://andykong.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://andykong.org/blog/stripeflap/",
+      "title": "hacking the shopify split flap display",
+      "description": "Hello! Today we're hacking a Shopify split-flap counter so it can display our own numbers. In my case, that's the number of Chargerless purchases on Stripe. A little board inside the counter fetches the purchases over Wi-Fi and tells the flaps where to go. Note: I still need to add the teardown photos, exact internal wiring and power connections, and a public copy of the complete firmware. The display-test sketch is included below, but this isn't a complete start-to-finish tutorial yet. Motivati",
+      "date": "2026-12-08",
+      "topics": [
+        "stripe",
+        "displays",
+        "shopify"
+      ],
+      "description_html": "<p>Hello! Today we're hacking a Shopify split-flap counter so it can display our own numbers. In my case, that's the number of Chargerless purchases on Stripe. A little board inside the counter fetches the purchases over Wi-Fi and tells the flaps where to go.</p> <p><strong>Note:</strong> I still need to add the teardown photos, exact internal wiring and power connections, and a public copy of the complete firmware. The display-test sketch is included below, but this isn't a complete start-to-finish tutorial yet.</p> <h1>Motivati…</h1>"
+    },
+    {
+      "link": "https://andykong.org/blog/fast_mobile_e2e/",
+      "title": "Fast automated mobile E2E testing — the unwritten manual",
+      "description": "Most \"drive your phone with code\" stacks (XCUITest/WDA, uiautomator, Appium, mobile-mcp) work by taking a snapshot of the UI tree, parsing it, and tapping coordinates from the result. That works. It is also dramatically slower than it has any right to be — by default. This is the document I wanted before I started. Concrete numbers from one app (SwiftUI iOS + Compose Android): chain unoptimized optimized speedup Android launch → advanced settings 14.0s 5.3s 2.6× iOS launch → advanced settings 14",
+      "date": "2026-05-13",
+      "topics": [
+        "ios",
+        "testing"
+      ],
+      "description_html": "<p>Most \"drive your phone with code\" stacks (XCUITest/WDA, uiautomator, Appium, mobile-mcp) work by taking a snapshot of the UI tree, parsing it, and tapping coordinates from the result. That works. It is also dramatically slower than it has any right to be — by default. This is the document I wanted before I started.</p> <p>Concrete numbers from one app (SwiftUI iOS + Compose Android):</p> <table> <thead> <tr> <th>chain</th> <th>unoptimized</th> <th>optimized</th> <th>speedup</th> </tr> </thead> <tbody> <tr> <td>Android <code>launch → advanced settings</code></td> <td>14.0s</td> <td>5.3s</td> <td>2.6×</td> </tr> <tr> <td>iOS <code>launch → advanced settings</code></td> <td>14…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://andykong.org/blog/fpc-electrode-clip/",
+      "title": "Using flex PCB as electrode mount",
+      "description": "Recently I built a wearable EKG circuit with Lucia for a fun party device that visualizes your heart rate. The most clunky part of any biosensing project is coupling the human to the circuit, and this was no different. We had to get EKG gel electrodes, corresponding snap electrode cables, and then connect them to the person in question. This is annoying because the electrodes are disposable, the wires are too long and windy, and the connection to the board is bulky because the EKG electrodes nor",
+      "date": "2026-02-03",
+      "topics": [
+        "heart-health",
+        "sensors",
+        "health-tracking"
+      ],
+      "description_html": "<p>Recently I built a wearable EKG circuit with Lucia for a fun party device that visualizes your heart rate.</p> <img alt=\"Mirror selfie with two red LEDs glowing through a black tank top from the wearable EKG heart visualizer\" src=\"https://andykong.org/static/fpc-electrode-clip/0.png\"> <p>The most clunky part of any biosensing project is coupling the human to the circuit, and this was no different. We had to get EKG gel electrodes, corresponding snap electrode cables, and then connect them to the person in question. This is annoying because the electrodes are disposable, the wires are too long and windy, and the connection to the board is bulky because the EKG electrodes nor…</p>"
+    }
+  ]
+}

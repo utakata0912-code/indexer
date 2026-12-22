@@ -1,0 +1,35 @@
+{
+  "url": "https://thomasburgess.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://thomasburgess.dev/work/resume/",
+      "title": "Resume",
+      "description": "Thomas Burgess me@thomasburgess.dev · https://github.com/ThomasBurgess2000 · https://www.linkedin.com/in/jthomasburgess MeetKai | December 2020–Present Lead Software Engineer, Jan 2025–Present · Previously Technical Lead and Software Engineer Build MKA1’s AI platform across its APIs, SDK, model gateway, agent services, and developer console. Develop agent infrastructure using Firecracker, containers, and Temporal, supporting persistent memory, scheduled execution, workspace checkpointing, and re",
+      "date": "2026-12-10",
+      "topics": [
+        "ai-business",
+        "ai-agents"
+      ],
+      "description_html": "<h1>Thomas Burgess</h1> <p>me@thomasburgess.dev · <a href=\"https://github.com/ThomasBurgess2000\">https://github.com/ThomasBurgess2000</a> · <a href=\"https://www.linkedin.com/in/jthomasburgess\">https://www.linkedin.com/in/jthomasburgess</a></p> <h3>MeetKai | December 2020–Present</h3> <p><em>Lead Software Engineer, Jan 2025–Present · Previously Technical Lead and Software Engineer</em></p> <ul> <li>Build MKA1’s AI platform across its APIs, SDK, model gateway, agent services, and developer console.</li> <li>Develop agent infrastructure using Firecracker, containers, and Temporal, supporting persistent memory, scheduled execution, workspace checkpointing, and re…</li></ul>"
+    },
+    {
+      "link": "https://thomasburgess.dev/dev-log/raspberry-pi/how-to-use-an-ultrasonic-sensor-with-r-pi-and-c/",
+      "title": "How to Use an Ultrasonic Sensor with RPi and C++",
+      "description": "Follow this wiring diagram for the HC-SR04 ultrasonic sensor: I used 1KΩ and 2KΩ resistors instead of 330Ω and 470Ω (because it's what I had on hand). Here's what that looked like: Test the wiring with this simple Python script: from gpiozero import DistanceSensor from time import sleep ultrasonic = DistanceSensor(echo=17, trigger=4, max_distance=4) while True: print(f\"{ultrasonic.distance * 100:.1f} cm\") sleep(1) Then install WiringPi , the fastest RPi GPIO access library: git clone https://git",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p>Follow this wiring diagram for the HC-SR04 ultrasonic sensor: <img src=\"https://thomasburgess.dev/img/user/Dev%20Log/attachments/Pasted%20image%2020241203012203.png\" alt=\"\"></p> <p>I used 1KΩ and 2KΩ resistors instead of 330Ω and 470Ω (because it's what I had on hand). Here's what that looked like:</p> <p><img src=\"https://thomasburgess.dev/img/user/Dev%20Log/attachments/Pasted%20image%2020241203014349.png\" alt=\"\"></p> <p>Test the wiring with this simple Python script:</p> <pre><code>from gpiozero import DistanceSensor\nfrom time import sleep\n\nultrasonic = DistanceSensor(echo=17, trigger=4, max_distance=4)\n\nwhile True:\n&nbsp; &nbsp; print(f\"{ultrasonic.distance * 100:.1f} cm\")\n&nbsp; &nbsp; sleep(1)\n</code></pre> <p>Then install <a href=\"https://github.com/WiringPi/WiringPi\">WiringPi</a> , the fastest RPi GPIO access library:</p> <pre><code>git clone https://git…</code></pre>"
+    },
+    {
+      "link": "https://thomasburgess.dev/dev-log/meet-kai/tracking-camera-with-head-animation/",
+      "title": "Tracking Camera with Head Animation",
+      "description": "I wanted to make the player's head track with the camera. So first, I had to disconnect the animations from controlling the neck and overriding whatever rotations I was setting. Then I had to make the neck's rotation correspond to the rotation of the camera. Defining this behavior turned out to be quite difficult. Firstly, I could not merely match the rotation of the camera to the neck because they used different systems to determine rotation. The ArcRotateCamera we are using has a target (the p",
+      "date": "2026-12-10",
+      "topics": [
+        "cameras",
+        "rotation"
+      ],
+      "description_html": "<p>I wanted to make the player's head track with the camera. So first, I had to disconnect the animations from controlling the neck and overriding whatever rotations I was setting. Then I had to make the neck's rotation correspond to the rotation of the camera.</p> <p>Defining this behavior turned out to be quite difficult. Firstly, I could not merely match the rotation of the camera to the neck because they used different systems to determine rotation. The <code>ArcRotateCamera</code> we are using has a target (the p…</p>"
+    }
+  ]
+}

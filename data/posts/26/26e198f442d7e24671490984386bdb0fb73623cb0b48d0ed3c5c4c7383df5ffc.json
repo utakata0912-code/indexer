@@ -1,0 +1,28 @@
+{
+  "url": "https://www.npopov.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.npopov.com/2026/01/31/This-year-in-LLVM-2025.html",
+      "title": "This year in LLVM (2025)",
+      "description": "It’s 2026, so it’s time for my yearly summary blog post. I’m a bit late, but at least it’s still January! As usual, this summary is about my own work, and only covers the more significant / higher-level items. Previous years: 2024 , 2023 , 2022 ptradd I have been making slow progress on the ptradd migration over the last three years. The goal of this change is to move away from the type-based getelementptr (GEP) representation, towards a ptradd instruction, which just adds an integer offset to a",
+      "date": "2026-01-31",
+      "topics": []
+    },
+    {
+      "link": "https://www.npopov.com/2026/01/11/LLVM-The-bad-parts.html",
+      "title": "LLVM: The bad parts",
+      "description": "A few years ago, I wrote a blog post on design issues in LLVM IR . Since then, one of these issues has been fixed fully (opaque pointers migration), one has been mostly fixed (constant expression removal), and one is well on the way towards being fixed (ptradd migration). This time I’m going to be more ambitious and not stop at three issues. Of course, not all of these issues are of equal importance, and how important they are depends on who you ask. In the interest of brevity, I will mostly jus",
+      "date": "2026-01-11",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "link": "https://www.npopov.com/2025/01/05/This-year-in-LLVM-2024.html",
+      "title": "This year in LLVM (2024)",
+      "description": "Another year has passed, so it’s once again time for my yearly summary blog post. As usual, this summary is mostly about my own work, and only covers the more significant / higher level items. Previous years: 2023 , 2022 ptradd I started working on the ptradd migration last year, but the first significant steps towards it only landed this year. The goal is to move away from the type-based/structural getelementptr (GEP) instruction, to a ptradd instruction, which does no more and no less than add",
+      "date": "2025-01-05",
+      "topics": []
+    }
+  ]
+}

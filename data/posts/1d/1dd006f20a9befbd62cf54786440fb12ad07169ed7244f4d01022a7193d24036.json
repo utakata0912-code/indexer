@@ -1,0 +1,37 @@
+{
+  "url": "https://colinpaice.blog/feed/",
+  "posts": [
+    {
+      "link": "https://colinpaice.blog/2026/12/19/reading-a-keyring-with-gsk-system-system-ssl/",
+      "title": "Reading a keyring with GSK System (System SSL)",
+      "description": "Several times I’ve needed to read a keyring through System SSL. It is not difficult, I just forget how to do it! Certificates can be stored in a keyring, a datastore (file) or LDAP. You can open these and get back a handle. You then use that handle to get the record of interest, or loop through the data source. Where can you read certificates from? You can open a data store using gsk_open_database() . This opens a file. a z/OS keyring an LDAP directory using gsk_open_directory Open a keyring gsk",
+      "date": "2026-12-19",
+      "topics": [
+        "tls",
+        "security-keys"
+      ],
+      "description_html": " <p>Several times I’ve needed to read a keyring through System SSL. It is not difficult, I just forget how to do it!</p> <p>Certificates can be stored in a keyring, a datastore (file) or LDAP. You can open these and get back a handle. You then use that handle to get the record of interest, or loop through the data source.</p> <h2>Where can you read certificates from? </h2> <p>You can open </p> <ul> <li>a data store using <a href=\"https://www.ibm.com/docs/en/zos/3.2.0?topic=reference-gsk-open-database\">gsk_open_database()</a>. This opens a file.</li> <li>a z/OS <a href=\"https://www.ibm.com/docs/en/zos/3.2.0?topic=reference-gsk-open-keyring\">keyring</a></li> <li>an LDAP directory using<a href=\"https://www.ibm.com/docs/en/zos/3.2.0?topic=reference-gsk-open-directory\"> gsk_open_directory</a></li> </ul> <h2>Open a keyring</h2> <pre>gsk_…</pre>"
+    },
+    {
+      "link": "https://colinpaice.blog/2026/12/19/getting-git-working-on-z-os-unix/",
+      "title": "Getting git working on z/OS Unix",
+      "description": "On the whole, this was easy to do. Get your files in the correct code page Before you start using git to manage your source, you need to consider the code page of the files, and how they are tagged. If you want the source to be readable off z/OS, the files will need to be tagged as ISO8869-1 or as utf-8. You can use the iconv command to convert file ls -ltrT fff.sh - untagged T=off -rwx------ ... fff.sh iconv -f IBM-1047 -t ISO8859-1 fff.sh > fffa.py iconv -f IBM-1047 -t utf-8 fff.sh > fffu.sh I",
+      "date": "2026-12-19",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p>On the whole, this was easy to do.</p> <h2>Get your files in the correct code page</h2> <p>Before you start using git to manage your source, you need to consider the code page of the files, and how they are tagged. If you want the source to be readable off z/OS, the files will need to be tagged as ISO8869-1 or as utf-8.</p> <p>You can use the iconv command to convert file</p> <pre>ls -ltrT fff.sh                                   <br>- untagged    T=off -rwx------   ... fff.sh<br><br>iconv  -f IBM-1047   -t ISO8859-1 fff.sh &gt; fffa.py <br>iconv  -f IBM-1047   -t utf-8     fff.sh &gt; fffu.sh</pre> <p>I’…</p>"
+    },
+    {
+      "link": "https://colinpaice.blog/2026/12/16/why-cant-i-see-a-private-key-in-a-keyring-and-whoops-ive-exposed-a-private-key/",
+      "title": "Why can’t I see a private key in a keyring? and whoops I’ve exposed a private key",
+      "description": "I wasted half a day trying to use a certificate (and its private key) to decrypt an IBM MQ AMS message. It kept saying there was no private certificate – but there was a private certificate! The one line answer Security developers have the dilemma of wanting to put out helpful messages, but not too helpful, in that the messages should not help someone trying to break into the system. The message saying there is no private certificate has two meanings. The certificate really does not have a priva",
+      "date": "2026-12-16",
+      "topics": [
+        "tls",
+        "public-key-crypto"
+      ],
+      "description_html": " <p>I wasted half a day trying to use a certificate (and its private key) to decrypt an IBM MQ AMS message. It kept saying there was no private certificate – but there was a private certificate!</p> <h2>The one line answer</h2> <p>Security developers have the dilemma of wanting to put out helpful messages, but not too helpful, in that the messages should not help someone trying to break into the system.</p> <p>The message saying there is no private certificate has two meanings.</p> <ol> <li>The certificate really does not have a priva…</li></ol>"
+    }
+  ]
+}

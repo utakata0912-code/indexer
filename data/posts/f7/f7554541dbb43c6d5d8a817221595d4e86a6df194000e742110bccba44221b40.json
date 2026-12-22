@@ -1,0 +1,38 @@
+{
+  "url": "https://wasmgroundup.com/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://wasmgroundup.com/blog/wasm-vm-part-2",
+      "title": "A WebAssembly interpreter (Part 2)",
+      "description": "In our last blog post, we implemented a WebAssembly interpreter that can do arithmetic and comparison operations on i32 values. In this post, we’re going to extend the interpreter: rather than only operating on literal values, we’ll add support for local and global variables. And just like before, we’re writing everything from scratch, in JavaScript — no libraries or frameworks. If that sounds like your cup of tea, keep reading. 🛠️ Setup If you’d like to follow along by running the code yourself",
+      "date": "2026-02-20",
+      "topics": [
+        "webassembly",
+        "programming-languages",
+        "javascript"
+      ],
+      "description_html": " <p>In our last blog post, we implemented <a href=\"https://wasmgroundup.com/blog/wasm-vm-part-1\">a WebAssembly interpreter that can do arithmetic and comparison operations</a> on <code>i32</code> values.</p> <p>In this post, we’re going to extend the interpreter: rather than only operating on literal values, we’ll add support for local and global variables. And just like before, we’re writing everything from scratch, in JavaScript — no libraries or frameworks.</p> <p>If that sounds like your cup of tea, keep reading.</p> <h2>🛠️ Setup<a href=\"https://wasmgroundup.com/blog/wasm-vm-part-2#%EF%B8%8F-setup\">​</a></h2><p>If you’d like to follow along by running the code yourself…</p>"
+    },
+    {
+      "link": "https://wasmgroundup.com/blog/wasm-vm-part-1",
+      "title": "A WebAssembly interpreter (Part 1)",
+      "description": "In our last blog post, we showed you a WebAssembly compiler that fits in a tweet . In just 192 bytes of JavaScript, it takes arithmetic expression written in postfix notation — like 20 2 * 2 + — and produces a Wasm module with a single function which evaluates the expression. In this post, we’re going to look at WebAssembly from another angle: we’re going to write an interpreter for Wasm from scratch. So, rather than executing the Wasm module with Node.js, we’re going to examine the instructions",
+      "date": "2025-11-20",
+      "topics": [
+        "webassembly",
+        "compilers"
+      ],
+      "description_html": " <p>In our last blog post, we showed you <a href=\"https://wasmgroundup.com/blog/wasm-compiler-in-a-tweet/\">a WebAssembly compiler that fits in a tweet</a>. In just 192 bytes of JavaScript, it takes arithmetic expression written in postfix notation — like <code>20 2 * 2 +</code> — and produces a Wasm module with a single function which evaluates the expression.</p> <p>In this post, we’re going to look at WebAssembly from another angle: we’re going to write an interpreter for Wasm from scratch. So, rather than executing the Wasm module with Node.js, we’re going to examine the instructions…</p>"
+    },
+    {
+      "link": "https://wasmgroundup.com/blog/wasm-compiler-in-a-tweet",
+      "title": "A WebAssembly compiler that fits in a tweet",
+      "description": "Introduction One of the initial explorations that started this book was how small and simple a compile-to-WebAssembly language implemented in JavaScript could be. Our first “WebAssembly compiler in a tweet” was 269 bytes; since then, we’ve managed to whittle it down to a measly 192 bytes. The final result is a compiler that takes an arithmetic expression — written in reverse polish notation — and compiles it down to a valid WebAssembly module. That module exports a single function which returns",
+      "date": "2025-01-24",
+      "topics": [
+        "webassembly"
+      ],
+      "description_html": " <h2>Introduction</h2> <p>One of the initial explorations that started this book was how small and simple a compile-to-WebAssembly language implemented in JavaScript could be. Our first “WebAssembly compiler in a tweet” was 269 bytes; since then, we’ve managed to whittle it down to a measly 192 bytes.</p> <p>The final result is a compiler that takes an arithmetic expression — written in reverse polish notation — and compiles it down to a valid WebAssembly module. That module exports a single function which returns…</p>"
+    }
+  ]
+}

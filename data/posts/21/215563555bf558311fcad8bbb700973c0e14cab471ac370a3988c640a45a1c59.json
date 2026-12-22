@@ -1,0 +1,38 @@
+{
+  "url": "https://plug-world.com/index.xml",
+  "posts": [
+    {
+      "link": "https://plug-world.com/posts/2026/thinkpad-e14-gen2/",
+      "title": "Thinkpad E14 Gen2: Linux setup",
+      "description": "Some common fixes for issues I’ve ran into with Arch Linux on the Thinkpad E14 Gen2, regarding hibernate and sleep. This guide assumes you are using BTRFS and the grub bootloader. Fixing unresponsive trackpoint after waking from sleep/hibernate Edit: /usr/lib/systemd/system-sleep/10-trackpoint-reload.sh #!bin/sh case $1 / $2 in post/*) # Reload input drivers after waking from sleep or hibernate /usr/sbin/modprobe -r elan_i2c psmouse /usr/bin/sleep 0.5 /usr/sbin/modprobe psmouse elan_i2c ;; esac",
+      "date": "2026-08-05",
+      "topics": [
+        "btrfs",
+        "suspend-and-wake"
+      ],
+      "description_html": "<p> </p> <a href=\"https://plug-world.com/posts/2026/thinkpad-e14-gen2/thinkpad.jpg\"> <img src=\"https://plug-world.com/posts/2026/thinkpad-e14-gen2/thinkpad_hu_a0e1d8c4e018b81b.jpg\" alt=\"my thinkpad\"> </a> <p></p> <p>Some common fixes for issues I’ve ran into with Arch Linux on the Thinkpad E14 Gen2, regarding hibernate and sleep. This guide assumes you are using BTRFS and the grub bootloader.</p> <h1>Fixing unresponsive trackpoint after waking from sleep/hibernate</h1> <p>Edit: <code>/usr/lib/systemd/system-sleep/10-trackpoint-reload.sh</code></p> <pre><code>#!bin/sh\ncase $1/$2 in\n  post/*)\n    # Reload input drivers after waking from sleep or hibernate\n    /usr/sbin/modprobe -r elan_i2c psmouse\n    /usr/bin/sleep 0.5\n    /usr/sbin/modprobe psmouse elan_i2c\n    ;;\nesac\n</code></pre><p>Ma…</p>"
+    },
+    {
+      "link": "https://plug-world.com/posts/2026/asrock-bc250-the-budget-steam-machine/",
+      "title": "ASRock BC250 - Building the Budget Steam Machine",
+      "description": "My complete guide for setting up the ASRock BC-250. You can’t beat its price for performance, and it’s perfect for those who love tinkering with projects. TL;DR (For those with BC-250 experience) : Use 6GB VRAM allocation: It still dynamically allocates, but some games will have terrible texture quality if you use 512MB. It will take a chunk of your usable system RAM away, but it won’t matter in practice. Disable Steam precached shader downloading: This needs to be recommended more! With it enab",
+      "date": "2026-07-08",
+      "topics": [
+        "ram",
+        "steam"
+      ],
+      "description_html": "<p> </p> <a href=\"https://plug-world.com/posts/2026/asrock-bc250-the-budget-steam-machine/new-case.jpg\"> <img src=\"https://plug-world.com/posts/2026/asrock-bc250-the-budget-steam-machine/new-case_hu_27b6bbede76f4b90.jpg\" alt=\"BC250 in a fancy case\"> </a> <p></p> <p>My complete guide for setting up the ASRock BC-250. You can’t beat its price for performance, and it’s perfect for those who love tinkering with projects.</p> <p>TL;DR <em>(For those with BC-250 experience)</em>:</p> <ul> <li><strong>Use 6GB VRAM allocation:</strong> It still dynamically allocates, but some games will have terrible texture quality if you use 512MB. It will take a chunk of your usable system RAM away, but it won’t matter in practice.</li> <li><strong>Disable Steam precached shader downloading:</strong> This needs to be recommended more! With it enabl…</li></ul>"
+    },
+    {
+      "link": "https://plug-world.com/posts/2025/fixing-nvidia-hardware-transcoding-in-plex-docker-container/",
+      "title": "Fixing Nvidia Hardware Transcoding in Plex Docker Container",
+      "description": "Recently, I’ve been having major issues with hardware accelerated transcoding in Plex. It seems that no matter what I did, despite Plex seeing the Nvidia card, it refused to use it for transcoding. Heading to the logs only further demonstrated that this was an issue. docker exec -it plex bash -c \"grep -i 'hw' /config/Library/Application\\ Support/Plex\\ Media\\ Server/Logs/Plex\\ Media\\ Serv er.log | tail -20\" Dec 05, 2025 16:07:41.643 [140280869260088] DEBUG - [Req#588/Transcode] Codecs: testing he",
+      "date": "2025-12-09",
+      "topics": [
+        "nvidia",
+        "plex"
+      ],
+      "description_html": "<p>Recently, I’ve been having major issues with hardware accelerated transcoding in Plex. It seems that no matter what I did, despite Plex seeing the Nvidia card, it refused to use it for transcoding.</p> <p>Heading to the logs only further demonstrated that this was an issue.</p> <pre><code>docker exec -it plex bash -c \"grep -i 'hw' /config/Library/Application\\ Support/Plex\\ Media\\ Server/Logs/Plex\\ Media\\ Serv  \ner.log | tail -20\"\n</code></pre><pre><code>Dec 05, 2025 16:07:41.643 [140280869260088] DEBUG - [Req#588/Transcode] Codecs: testing he…</code></pre>"
+    }
+  ]
+}

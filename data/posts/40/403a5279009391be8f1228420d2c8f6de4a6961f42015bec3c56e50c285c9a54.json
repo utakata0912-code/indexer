@@ -1,0 +1,37 @@
+{
+  "url": "https://rockorager.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://rockorager.dev/misc/visibility-reports/",
+      "title": "Private Mode for Terminal Visibility Reports",
+      "description": "Terminal applications may perform expensive rendering work even when their output cannot be seen. Focus reports do not solve this problem: an unfocused terminal may remain visible, while a focused terminal may be occluded, suspended, or displayed in a background tab. This specification defines a new DEC Private Mode that enables terminal visibility reports: 2033 - Enable or disable terminal visibility reports Visibility is an advisory, conservative state. It combines the terminal's own knowledge",
+      "date": "2026-07-25",
+      "topics": [
+        "command-line",
+        "terminals"
+      ],
+      "description_html": "<p>Terminal applications may perform expensive rendering work even when their output cannot be seen. Focus reports do not solve this problem: an unfocused terminal may remain visible, while a focused terminal may be occluded, suspended, or displayed in a background tab.</p><p>This specification defines a new DEC Private Mode that enables terminal visibility reports:</p><ul><li><code>2033</code> - Enable or disable terminal visibility reports</li></ul><p>Visibility is an advisory, conservative state. It combines the terminal's own knowledge of…</p>"
+    },
+    {
+      "link": "https://rockorager.dev/misc/bracketed-paste-mime/",
+      "title": "Private Mode for Automatic Paste Notifications",
+      "description": "Terminal applications commonly use bracketed paste mode (private mode 2004) to distinguish between typed input and pasted content. This prevents accidental command execution and allows special handling of multi-line pastes. However, bracketed paste only provides plain text data and no MIME type information. The Kitty clipboard protocol defines a request-response mechanism for reading and writing clipboard data with full MIME type support. However, this requires applications to explicitly request",
+      "date": "2025-11-04",
+      "topics": [
+        "copy-paste"
+      ],
+      "description_html": "<p>Terminal applications commonly use bracketed paste mode (private mode 2004) to distinguish between typed input and pasted content. This prevents accidental command execution and allows special handling of multi-line pastes. However, bracketed paste only provides plain text data and no MIME type information.</p><p>The <a href=\"https://sw.kovidgoyal.net/kitty/clipboard/\">Kitty clipboard protocol</a> defines a request-response mechanism for reading and writing clipboard data with full MIME type support. However, this requires applications to explicitly request…</p>"
+    },
+    {
+      "link": "https://rockorager.dev/misc/osc-9-4-progress-bars/",
+      "title": "OSC 9;4 - Progress Bar Sequence",
+      "description": "This document is provided for ease of visibility. The canonical specification is maintained by ConEmu at https://conemu.github.io/en/AnsiEscapeCodes.html The OSC 9;4 sequence is a terminal escape sequence originally created by ConEmu for displaying progress bars. It has since been adopted by other terminal emulators including Ghostty and Windows Terminal. In supporting terminals, this sequence can display a native GUI progress bar that shows operation progress, completion state, and errors. Sequ",
+      "date": "2025-10-27",
+      "topics": [
+        "terminals",
+        "math-sequences"
+      ],
+      "description_html": " This document is provided for ease of visibility. The canonical specification is maintained by ConEmu at <a href=\"https://conemu.github.io/en/AnsiEscapeCodes.html#ConEmu_specific_OSC\">https://conemu.github.io/en/AnsiEscapeCodes.html</a> <p>The OSC 9;4 sequence is a terminal escape sequence originally created by ConEmu for displaying progress bars. It has since been adopted by other terminal emulators including Ghostty and Windows Terminal.</p><p>In supporting terminals, this sequence can display a native GUI progress bar that shows operation progress, completion state, and errors.</p><h2>Sequen…</h2>"
+    }
+  ]
+}

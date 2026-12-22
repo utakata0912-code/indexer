@@ -1,0 +1,36 @@
+{
+  "url": "https://xd009642.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://xd009642.github.io/2026/12/07/fork-off-fixing-an-old-tarpaulin-bug/",
+      "title": "Fork Off: fixing an old Tarpaulin bug",
+      "description": "For a while when using ptrace in Tarpaulin, there’s been potentially intermittent failures with tests that spawn other processes or fork a process. These are mainly observed in CI and users often can’t recreate them. Typically, changing other parts of the Tarpaulin run configuration would result in the issue going away completely and then it became easy to kick the can down the road. Indeed it happened in my Tarpaulin tests as well, but not that often maybe 1 in 50 runs initially. But at the sta",
+      "date": "2026-12-07",
+      "topics": [
+        "syscall-tracing"
+      ],
+      "description_html": "<p>For a while when using ptrace in Tarpaulin, there’s been potentially intermittent failures with tests that spawn other processes or fork a process. These are mainly observed in CI and users often can’t recreate them. Typically, changing other parts of the Tarpaulin run configuration would result in the issue going away completely and then it became easy to kick the can down the road. Indeed it happened in my Tarpaulin tests as well, but not that often maybe 1 in 50 runs initially. But at the sta…</p>"
+    },
+    {
+      "link": "https://xd009642.github.io/2026/11/27/LLMs-Are-Pattern-Amplifiers/",
+      "title": "LLMs are Pattern Amplifiers",
+      "description": "It shouldn’t be a surprise to anyone that the world of software has changed a lot recently. We’re experiencing an unprecedented increase in the speed people are outputting software with impacts seen all over. This has been an exponential jump in the ability to automate the production of software and outputting of code to the point where a lot of people say they don’t write a single line of code themselves anymore. We’ve also seen agents perform a number of impressive feats and find issues that h",
+      "date": "2026-11-27",
+      "topics": [
+        "ai-coding",
+        "llms"
+      ],
+      "description_html": "<p>It shouldn’t be a surprise to anyone that the world of software has changed a lot recently. We’re experiencing an unprecedented increase in the speed people are outputting software with impacts seen all over. This has been an exponential jump in the ability to automate the production of software and outputting of code to the point where a lot of people say they don’t write a single line of code themselves anymore. We’ve also seen agents perform a number of impressive feats and find issues that h…</p>"
+    },
+    {
+      "link": "https://xd009642.github.io/2026/11/10/Catching-Panics-in-Production/",
+      "title": "Catching Panics in Production",
+      "description": "When writing services in Rust I’ve always aimed for zero panics in production. Aside from general correctness and code quality this also improves the API quality - our user should always expect a response from a HTTP endpoint with a meaningful status code and body when there’s an error. But sometimes things go awry and your service has a panic that it hits in production. This post is a small trick I’ve made use of to make sure you can catch those panics and make fixing them easier, setting a cus",
+      "date": "2026-11-10",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>When writing services in Rust I’ve always aimed for zero panics in production. Aside from general correctness and code quality this also improves the API quality - our user should always expect a response from a HTTP endpoint with a meaningful status code and body when there’s an error. But sometimes things go awry and your service has a panic that it hits in production. This post is a small trick I’ve made use of to make sure you can catch those panics and make fixing them easier, setting a cus…</p>"
+    }
+  ]
+}

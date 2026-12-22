@@ -1,0 +1,38 @@
+{
+  "url": "https://dev.to/feed/stuffbreaker",
+  "posts": [
+    {
+      "link": "https://dev.to/stuffbreaker/making-your-data-intensive-custom-elements-faster-25if",
+      "title": "Making Your Data-Intensive Custom Elements Faster",
+      "description": "TL;DR Put a component's initial data in an inline JSON block and bind it to a property. The element renders on upgrade with no request, no loading state, and no timing code. You stop maintaining attribute parsing and JS glue. The data contract lives with the component. In our throttled-phone tests, this made data appear 16–45% sooner and removed layout shifts. It removes the API waterfalls without a framework-specific rendering server. What we've done in the past When building build data-heavy c",
+      "date": "2026-12-16",
+      "topics": [
+        "ui-components"
+      ],
+      "description_html": "<h2> TL;DR </h2> <ul> <li>Put a component's initial data in an inline JSON block and bind it to a property. The element renders on upgrade with no request, no loading state, and no timing code.</li> <li>You stop maintaining attribute parsing and JS glue. The data contract lives with the component.</li> <li>In our throttled-phone tests, this made data appear <em>16–45% sooner</em> and removed layout shifts.</li> <li>It removes the API waterfalls without a framework-specific rendering server.</li> </ul> <h2> What we've done in the past </h2> <p>When building build data-heavy c…</p>"
+    },
+    {
+      "link": "https://dev.to/stuffbreaker/give-more-dimes-3bmp",
+      "title": "Give More Dimes",
+      "description": "When I used to teach martial arts, one of the things we would discuss is the \"warm glow\" effect (or contagious positivity). One of the ways we would reinforce the point was with the 1972 psychology experiment by Alice Isen and Paul Levin involving some loose change and a payphone. The Experiment I know I'm dating myself a little here, but back in the day when we used payphones, after hanging up the phone we always did one thing - check the coin return to see if the phone accidentally returned ou",
+      "date": "2026-11-26",
+      "topics": [
+        "martial-arts",
+        "behavior"
+      ],
+      "description_html": "<p>When I used to teach martial arts, one of the things we would discuss is the \"warm glow\" effect (or contagious positivity). One of the ways we would reinforce the point was with the 1972 psychology experiment by Alice Isen and Paul Levin involving some loose change and a payphone.</p> <h2> The Experiment </h2> <p>I know I'm dating myself a little here, but back in the day when we used payphones, after hanging up the phone we always did one thing - check the coin return to see if the phone accidentally returned ou…</p>"
+    },
+    {
+      "link": "https://dev.to/stuffbreaker/using-css-masks-to-improve-icons-in-design-systems-bja",
+      "title": "Using CSS Masks to Improve Icons in Design Systems",
+      "description": "Design system icons often appear dozens of times on one screen, and inline SVG can create a separate subtree per instance. For our monochrome icons, CSS masks removed that markup, simplified updates, and made theming across Shadow DOM easier. Here's how the approach works, where it scales, and when SVG may still be a better choice. The problem with inline SVGs Originally, every one of our icon components resolved to an SVG string. The component parsed the string, cloned an <svg> element, inserte",
+      "date": "2026-11-17",
+      "topics": [
+        "svg",
+        "icons",
+        "css"
+      ],
+      "description_html": "<p>Design system icons often appear dozens of times on one screen, and inline SVG can create a separate subtree per instance. For our monochrome icons, CSS masks removed that markup, simplified updates, and made theming across Shadow DOM easier.</p> <p>Here's how the approach works, where it scales, and when SVG may still be a better choice.</p> <h2> The problem with inline SVGs </h2> <p>Originally, every one of our icon components resolved to an SVG string. The component parsed the string, cloned an <code>&lt;svg&gt;</code> element, inserte…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://jao.io/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://jao.io/blog/geiser-moved-to-codeberg.html",
+      "title": "geiser moved to codeberg",
+      "description": "I've moved the repositories of the geiser packages I maintain to codeberg , so make sure you update your remotes if you access them directly through git. The URLs are already updated in the ELPAs, so nothing changed if you installed them via their packages. Seventeen years and running. Happy hacking! Tags : emacs",
+      "date": "2026-05-04",
+      "topics": [
+        "codeberg",
+        "emacs"
+      ],
+      "description_html": " <p> I've moved the repositories of the <a href=\"https://geiser.nongnu.org\">geiser</a> packages I maintain to <a href=\"https://codeberg.org/geiser\">codeberg</a>, so make sure you update your remotes if you access them directly through git. The URLs are already updated in the ELPAs, so nothing changed if you installed them via their packages. </p> <p> Seventeen years and running. Happy hacking! </p> <a href=\"https://jao.io/blog/tags.html\">Tags</a>: <a href=\"https://jao.io/blog/tag-emacs.html\">emacs</a> "
+    },
+    {
+      "link": "https://jao.io/blog/mailbox-spring-cleaning-with-notmuch.html",
+      "title": "mailbox spring cleaning with notmuch",
+      "description": "After many years of switching between email systems, service providers, backup and sychronisation strategies, mail folders layouts, protocols and inadvertent replications, i ended up with a sizeable amount of local email folders containing, i was quite sure, lots of duplicates. My current email handling systems of choice, Gnus with nnml and notmuch, are pretty good at hiding them from me in normal operation, but i know those dups are there, lurking in the dark, and periodically look for a way to",
+      "date": "2025-10-03",
+      "topics": [
+        "housework",
+        "email"
+      ],
+      "description_html": " <p> After many years of switching between email systems, service providers, backup and sychronisation strategies, mail folders layouts, protocols and inadvertent replications, i ended up with a sizeable amount of local email folders containing, i was quite sure, lots of duplicates. My current email handling systems of choice, Gnus with nnml and notmuch, are pretty good at hiding them from me in normal operation, but i know those dups are there, lurking in the dark, and periodically look for a way to…</p>"
+    },
+    {
+      "link": "https://jao.io/blog/application-badges-at-your-command-line.html",
+      "title": "application badges at your command line",
+      "description": "I've been playing with macOS lately, and needed a quick way of grabbing the number of unread articles in NetNewsWire . So I wondered if I could somehow access its application badge label. The tip Turns out one can: lsappinfo info -app NetNewsWire -only StatusLabel which produces something like: \"StatusLabel\"={ \"label\"=\"6\" } One day I'll learn awk and feel ashamed of what I'm about to write below, but here's how to use grep to get just that count, if you must: lsappinfo info -app NetNewsWire -onl",
+      "date": "2025-10-02",
+      "topics": [
+        "command-line-tools"
+      ],
+      "description_html": " <p> I've been playing with macOS lately, and <i>needed</i> a quick way of grabbing the number of unread articles in <a href=\"https://en.wikipedia.org/wiki/NetNewsWire\">NetNewsWire</a>. So I wondered if I could somehow access its application badge label. </p> <h2>The tip</h2> <p> Turns out one can: </p> <pre>lsappinfo info -app NetNewsWire -only StatusLabel\n</pre> <p> which produces something like: </p> <pre>\"StatusLabel\"={ \"label\"=\"6\" }\n</pre> <p> One day I'll learn <code>awk</code> and feel ashamed of what I'm about to write below, but here's how to use grep to get just that count, if you must: </p> <pre>lsappinfo info -app NetNewsWire -only…</pre>"
+    }
+  ]
+}

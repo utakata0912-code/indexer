@@ -1,0 +1,36 @@
+{
+  "url": "https://nabraj.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://nabraj.com/blog/building-runtime-controlled-ai-agents",
+      "title": "Building runtime-controlled AI agents",
+      "description": "We've all seen what happens when you give an AI agent free rein. It drifts, loses its mind, and goes rogue, burning through your API budget. The problem isn't always the model, it's the lack of guardrails. I wanted to see what happens when AI agents aren't allowed to act like one big general-purpose coding assistant. To test this, I built an experiment where the LLM is stripped of its autonomy and has a small runtime to force the boundaries. Architecture The runtime creates a small workspace and",
+      "date": "2026-06-14",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <p>We've all seen what happens when you give an AI agent free rein. It drifts, loses its mind, and goes rogue, burning through your API budget. The problem isn't always the model, it's the lack of guardrails. I wanted to see what happens when AI agents aren't allowed to act like one big general-purpose coding assistant. To test this, I built an experiment where the LLM is stripped of its autonomy and has a small runtime to force the boundaries.</p> <p> <img src=\"https://nabraj.com/static/1702639ab573ca70af0282fafa02661d/e5953/architecture.png\" alt=\"Building runtime-controlled AI agents.\"> </p> <h3>Architecture</h3> <p>The runtime creates a small workspace and…</p>"
+    },
+    {
+      "link": "https://nabraj.com/blog/react-at-1000-updates-per-second",
+      "title": "React at 1,000 updates per second: Streaming market data",
+      "description": "Financial tickers are a useful stress test for frontend architecture because the data update rate is high, and the failures are visible immediately. The screen has to remain responsive while thousands of quotes arrive to update table cells and paint real-time canvas charts simultaneously. In a typical React application, data flows downward through state updates. When a component receives new data (via hook or prop), React schedules render work, diffs the virtual DOM, and updates the real DOM. Th",
+      "date": "2026-06-01",
+      "topics": [
+        "ui-components",
+        "react"
+      ],
+      "description_html": " <p>Financial tickers are a useful stress test for frontend architecture because the data update rate is high, and the failures are visible immediately. The screen has to remain responsive while thousands of quotes arrive to update table cells and paint real-time canvas charts simultaneously.</p> <p>In a typical React application, data flows downward through state updates. When a component receives new data (via hook or prop), React schedules render work, diffs the virtual DOM, and updates the real DOM. </p> <p>Th…</p>"
+    },
+    {
+      "link": "https://nabraj.com/blog/codebase-explainer",
+      "title": "Turning source code into queryable system knowledge using LangChain",
+      "description": "Turning codebases into queryable knowledge with LangChain This project takes a GitHub Repository URL and produces four outputs: Architecture summary API summary Onboarding guide Architecture diagram (mermaid) It is built using LangChain, embeddings and a simple multi-agent workflow. ingest → architecture → api → onboarding → diagram What is actually happening? Step 1: Repository is cloned locally First, the repository is cloned using GitPython into a local filesystem. Step 2: Code is split into",
+      "date": "2026-04-20",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": " <h2>Turning codebases into queryable knowledge with LangChain</h2> <p>This project takes a GitHub Repository URL and produces four outputs:</p> <ul> <li>Architecture summary</li> <li>API summary</li> <li>Onboarding guide</li> <li>Architecture diagram (mermaid)</li> </ul> <p>It is built using LangChain, embeddings and a simple multi-agent workflow.</p> <p>ingest → architecture → api → onboarding → diagram</p> <h3>What is actually happening?</h3> <h3>Step 1: Repository is cloned locally</h3> <p>First, the repository is cloned using GitPython into a local filesystem. </p> <h3>Step 2: Code is split into…</h3>"
+    }
+  ]
+}

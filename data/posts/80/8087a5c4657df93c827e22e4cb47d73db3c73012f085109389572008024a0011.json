@@ -1,0 +1,35 @@
+{
+  "url": "https://kitallis.in/rss.xml",
+  "posts": [
+    {
+      "link": "https://kitallis.in/p/hutch-a-local-code-review-interface-for-magit/",
+      "title": "hutch: local code reviews in emacs for the mildly disenfranchised",
+      "description": "I haven't had a real job in four years. Which is a fairly long time. I suppose I have been working , but not in the traditional sense of having a person who tells you what to do and then gives you money at the end of the month. I'd been torso-deep building a startup that some people used and paid us money for (sometimes after lots of convincing, aka selling). At the time, I was too occupied to pay much attention to the frontier of AI technology. But I finally caught up! And it appears that codin",
+      "date": "2026-10-05",
+      "topics": [
+        "programming",
+        "small-business"
+      ],
+      "description_html": "<p>I haven't had a real job in four years. Which is a fairly long time. I suppose I have been <i>working</i>, but not in the traditional sense of having a person who tells you what to do and then gives you money at the end of the month. I'd been torso-deep building a <a href=\"https://tramline.app\">startup</a> that some people used and paid us money for (sometimes after lots of convincing, aka selling). At the time, I was too occupied to pay much attention to the frontier of AI technology. But I finally caught up! And it appears that coding…</p>"
+    },
+    {
+      "link": "https://kitallis.in/p/sum-series-and-time-complexity/",
+      "title": "sum series and time complexity",
+      "description": "My highly sophisticated rule of thumb for eyeballing time complexity is to find the cheapest unit of work and count how many times it runs. I find it a bit more reliable than counting the nested loops . This is easy to see why: left = 0 (0...n).each do |right| while bad left += 1 end end Here, right and left only move forward once , so the total amount of movement is 2n , linear time. Similarly, a nested loop that doubles against the cut off internally: (1...n).each do |i| j = i while j < n j *=",
+      "date": "2026-05-26",
+      "topics": [],
+      "description_html": "<p>My highly sophisticated rule of thumb for eyeballing time complexity is to find the cheapest unit of work and count how many times it runs. I find it a bit more reliable than <i>counting the nested loops</i>. This is easy to see why:</p><pre><code>left = 0\n(0...n).each do |right|\n  while bad\n    left += 1\n  end\nend\n</code></pre><p>Here, <code>right</code> and <code>left</code> only move forward <strong>once</strong>, so the total amount of movement is <code>2n</code>, linear time.</p><p>Similarly, a nested loop that doubles against the cut off internally:</p><pre><code>(1...n).each do |i|\n  j = i\n  while j &lt; n\n    j *= 2\n  end…</code></pre>"
+    },
+    {
+      "link": "https://kitallis.in/p/heating-up-food/",
+      "title": "heating up food",
+      "description": "The principal use of bread, unlike some western households, should not be sopping. There are no meat juices, runny eggs or olive oils on my plate that require an eatable towel to clear it. At our house, bread comes out toasty, gets buttered or turned into dahi toasts and bread pohas, and gets consumed while it is still hot. Not until much later in life, sadly, did I realize I was pretty lucky to get hot prepared meals on my plate at least four days a week. My mother, likely influenced by her par",
+      "date": "2026-02-18",
+      "topics": [
+        "bread",
+        "cooking"
+      ],
+      "description_html": "<p>The principal use of bread, unlike some western households, should not be sopping. There are no meat juices, runny eggs or olive oils on my plate that require an eatable towel to clear it. At our house, bread comes out toasty, gets buttered or turned into <a href=\"https://recipe.exchange/recipes/01JEZHM9TEVMKNXZ9W4SK8S2J7\">dahi toasts</a> and bread pohas, and gets consumed while it is still hot. </p><p>Not until much later in life, sadly, did I realize I was pretty lucky to get hot prepared meals on my plate at least four days a week. My mother, likely influenced by her par…</p>"
+    }
+  ]
+}

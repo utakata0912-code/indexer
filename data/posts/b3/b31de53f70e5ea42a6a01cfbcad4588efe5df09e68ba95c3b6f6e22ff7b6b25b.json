@@ -1,0 +1,38 @@
+{
+  "url": "https://benmandrew.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://benmandrew.com/articles/finite-proofs-of-infinite-theorems",
+      "title": "Finite Proofs of Infinite Theorems",
+      "description": "I’ve always found it strange that, with an argument of finite size, we are allowed to prove properties of infinitely large sets. How is this possibly justified, when nothing infinite physically exists in the universe? I wanted to find out what allows it, going all the way down to the rules of the logic that proofs are checked in. Let’s say I want to claim that, for every natural number , . This is infinitely many claims, one per natural number. I might try to prove this by proving each case: “it",
+      "date": "2026-12-15",
+      "topics": [
+        "infinity",
+        "math-proofs"
+      ],
+      "description_html": " <p>I’ve always found it strange that, with an argument of finite size, we are allowed to prove properties of infinitely large sets. How is this possibly justified, when nothing infinite physically exists in the universe? I wanted to find out what allows it, going all the way down to the rules of the logic that proofs are checked in.</p> <p>Let’s say I want to claim that, for every natural number <img src=\"https://benmandrew.com/assets/feed-maths/1945f0abcb771624.svg\" alt=\"n\">, <img src=\"https://benmandrew.com/assets/feed-maths/577373f18a6f53eb.svg\" alt=\"n + 0 = n\">. This is <em>infinitely</em> many claims, one per natural number. I might try to prove this by proving each case: “it…</p>"
+    },
+    {
+      "link": "https://benmandrew.com/articles/trusting-ai-written-proofs",
+      "title": "Trusting AI-Written Proofs",
+      "description": "Formal methods are a way of increasing confidence in the systems we design. These include many tools spread along the cost-benefit curve, from simple type systems to full formal proofs of mathematical properties. Full proofs have historically been out of reach for all but the most critical systems, requiring both rare skills and exorbitant time. However, AI seems to be doing pretty well. Can we use it to write Lean proofs while still trusting the results? We have to be very careful about what ex",
+      "date": "2026-12-01",
+      "topics": [
+        "math-proofs",
+        "trust",
+        "lean-prover"
+      ],
+      "description_html": "<p>Formal methods are a way of increasing confidence in the systems we design. These include many tools spread along the cost-benefit curve, from simple type systems to full formal proofs of mathematical properties. Full proofs have historically been out of reach for all but the most critical systems, requiring both rare skills and exorbitant time. However, AI seems to be doing pretty well. Can we use it to write <a href=\"https://lean-lang.org/\">Lean</a> proofs while still trusting the results?</p> <p>We have to be very careful about <em>what</em> ex…</p>"
+    },
+    {
+      "link": "https://benmandrew.com/articles/what-is-malloc-doing-anyway",
+      "title": "What is malloc doing, anyway?",
+      "description": "malloc has a very nice and simple interface: you ask for a certain amount of memory, and you’re given a void pointer to your block of contiguous bytes that’s been magicked into existence. Once you’re done with it, you call free with the same pointer and the memory disappears into the ether. But what’s actually happening here? Obviously, as we’re running as a userspace program, malloc must be asking the kernel for the memory through syscalls . However, we may be allocating many small blocks, and",
+      "date": "2026-11-08",
+      "topics": [
+        "memory-management"
+      ],
+      "description_html": "<p><code>malloc</code> has a very nice and simple interface: you ask for a certain amount of memory, and you’re given a <code>void</code> pointer to your block of contiguous bytes that’s been magicked into existence. Once you’re done with it, you call <code>free</code> with the same pointer and the memory disappears into the ether.</p> <p>But what’s actually happening here? Obviously, as we’re running as a userspace program, <code>malloc</code> must be asking the kernel for the memory through <em>syscalls</em>. However, we may be allocating many small blocks, and s…</p>"
+    }
+  ]
+}

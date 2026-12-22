@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.p-y.wtf/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.p-y.wtf/new-roots-same-square",
+      "title": "New roots, same Square",
+      "description": "Exactly one year ago, after 12 years in San Francisco, I moved back to France. Life since has been a whirlwind: selling the condo, moving a container overseas, rediscovering French culture (I had to relearn to say \"Bonjour\" before talking to anyone), finding a school for the kids, buying a house, renovating it, and finally settling in. Recently I retold the story of how that came to be and I realized I never shared that in writing, so there you go. The decision In 2013 I joined Square and moved",
+      "date": "2026-07-02",
+      "topics": [
+        "relocating",
+        "house-buying"
+      ],
+      "description_html": "<p>Exactly one year ago, after 12 years in San Francisco, I moved back to France.</p> <p>Life since has been a whirlwind: selling the condo, moving a container overseas, rediscovering French culture (I had to relearn to say \"Bonjour\" before talking to anyone), finding a school for the kids, buying a house, renovating it, and finally settling in.</p> <p>Recently I retold the story of how that came to be and I realized I never shared that in writing, so there you go.</p> <h1>The decision</h1> <p>In 2013 I joined Square and moved…</p>"
+    },
+    {
+      "link": "https://blog.p-y.wtf/parallelism-with-android-sqlite",
+      "title": "Parallelism with Android SQLite",
+      "description": "The SQLDelight documentation provides this example: val players: Flow<List<HockeyPlayer>> = playerQueries.selectAll() .asFlow() .mapToList(Dispatchers.IO) This looks reasonable, right? In the Square Point Of Sale application, we recently discovered that using Dispatchers.IO to run SQLite queries could slow down other application tasks. Let’s dig into SQLite Android internals! Single connection On Android, by default SQLite can open at most one connection per database (source: SQLiteConnectionPoo",
+      "date": "2025-02-05",
+      "topics": [
+        "sqlite"
+      ],
+      "description_html": "<p>The <a href=\"https://sqldelight.github.io/sqldelight/2.0.2/android_sqlite/coroutines/\">SQLDelight documentation</a> provides this example:</p> <pre><code>val players: Flow&lt;List&lt;HockeyPlayer&gt;&gt; = \n  playerQueries.selectAll()\n    .asFlow()\n    .mapToList(Dispatchers.IO)\n</code></pre> <p>This looks reasonable, right? In the Square Point Of Sale application, we recently discovered that using <code>Dispatchers.IO</code> to run SQLite queries could slow down other application tasks. Let’s dig into SQLite Android internals!</p> <h1>Single connection</h1> <p>On Android, <strong>by default</strong> SQLite can open <strong>at most one connection per database</strong> (source: <a href=\"https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/java/android/database/sqlite/SQLiteConnectionPool.java;l=713;drc=05d9bfb652e9ec78502ba70515c49cf2eae3f988\">SQLiteConnectionPoo…</a></p>"
+    },
+    {
+      "link": "https://blog.p-y.wtf/rendering-the-java-heap-as-a-treemap",
+      "title": "Rendering the Java heap as a Treemap",
+      "description": "Exploring heap dumps I have investigated many heap dumps over the years, and I usually switch back and forth between two tools: YourKit Java Profiler to poke around the heap and look for interesting things (ask your company to buy a license!) Shark when I'm trying to perform more complex aggregation questions or queries that YourKit can't answer easily. Side quest: Shark + Graphviz I wanted to show off how the Shark APIs allow you to explore the heap graph in any way you want, so I wrote a Kotli",
+      "date": "2024-09-25",
+      "topics": [
+        "graphs",
+        "memory-management"
+      ],
+      "description_html": "<h1>Exploring heap dumps</h1> <p>I have investigated many heap dumps over the years, and I usually switch back and forth between two tools:</p> <ul> <li><p><a href=\"https://www.yourkit.com/\">YourKit Java Profiler</a> to poke around the heap and look for interesting things (ask your company to buy a license!)</p> </li> <li><p><a href=\"https://square.github.io/leakcanary/shark/\">Shark</a> when I'm trying to perform more complex aggregation questions or queries that YourKit can't answer easily.</p> </li> </ul> <h1>Side quest: Shark + Graphviz</h1> <p>I wanted to show off how the Shark APIs allow you to explore the heap graph in any way you want, so I wrote a Kotli…</p>"
+    }
+  ]
+}

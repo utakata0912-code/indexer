@@ -1,0 +1,35 @@
+{
+  "url": "https://strayvoltage.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://strayvoltage.bearblog.dev/using-xss-to-steal-tokens-from-ios-via-the-javascript-native-bridge/",
+      "title": "Using XSS to steal tokens from iOS via the JavaScript Native Bridge",
+      "description": "This lab comes from MobileHackingLab and is called FreshCart. The challenge instructs us to: Escape the Webview: Your task is to craft a payload that exploits the vulnerability in the Freshcart app to steal the user's token via the JavaScript-native bridge. Lab Setup I'm using the same setup as in the previous post, I don't think I used anything fancy here but it was helpful being able to proxy the traffic through burp so I didn't have to type longer payloads using the phone keyboard. Exploring",
+      "date": "2026-12-16",
+      "topics": [
+        "ios"
+      ],
+      "description_html": "<p>This lab comes from <a href=\"https://www.mobilehackinglab.com/\">MobileHackingLab</a> and is called FreshCart.</p> <p>The challenge instructs us to:</p> <blockquote> <p>Escape the Webview: Your task is to craft a payload that exploits the vulnerability in the Freshcart app to steal the user's token via the JavaScript-native bridge.</p> </blockquote> <h1>Lab Setup</h1><p>I'm using the same setup as in the previous post, I don't think I used anything fancy here but it was helpful being able to proxy the traffic through burp so I didn't have to type longer payloads using the phone keyboard.</p> <h1>Exploring t…</h1>"
+    },
+    {
+      "link": "https://strayvoltage.bearblog.dev/ios-xss-payloads/",
+      "title": "iOS XSS Payloads",
+      "description": "I was going through the Damn Vulnerable iOS App (DVIAv2) the other night for the Webview Issues section, and because I haven't exploited iOS XSS vulnerabilities before I went looking for some walkthroughs. I was irked by many of the solutions which basically involved people putting <script>alert(1)</script> in the input and saying they'd solved the lab. I couldn't find any solutions in the end so worked through it myself which I'll document here. Lab Setup I'm using an iPhone 7 rooted with Paler",
+      "date": "2026-12-10",
+      "topics": [
+        "ios"
+      ],
+      "description_html": "<p>I was going through the Damn Vulnerable iOS App (DVIAv2) the other night for the Webview Issues section, and because I haven't exploited iOS XSS vulnerabilities before I went looking for some walkthroughs.</p> <p>I was irked by many of the solutions which basically involved people putting <code>&lt;script&gt;alert(1)&lt;/script&gt;</code> in the input and saying they'd solved the lab. I couldn't find any solutions in the end so worked through it myself which I'll document here.</p> <h1>Lab Setup</h1><p>I'm using an iPhone 7 rooted with Palera…</p>"
+    },
+    {
+      "link": "https://strayvoltage.bearblog.dev/pinned-htb/",
+      "title": "Pinned (HTB)",
+      "description": "Write-ups exist for this lab in abundance but I had some specific problems with this one and wanted to document the work-arounds. The lab is called Pinned and is available in HTB's mobile exploitation track. Lab Setup I initially set up an android 10, API 29 emulator like the readme recommended. When I did this I encountered this issue , and since no resolution exists there I set my lab up using API 30 instead. I then followed these steps to install the burp certificate on the emulator. APK Inst",
+      "date": "2026-04-14",
+      "topics": [
+        "apps"
+      ],
+      "description_html": "<p>Write-ups exist for this lab in abundance but I had some specific problems with this one and wanted to document the work-arounds.</p> <p>The lab is called Pinned and is available in HTB's mobile exploitation track.</p> <h1>Lab Setup</h1><p>I initially set up an android 10, API 29 emulator like the readme recommended. When I did this I encountered <a href=\"https://github.com/frida/frida/issues/3720\">this issue</a>, and since no resolution exists there I set my lab up using API 30 instead.</p> <p>I then followed <a href=\"https://redfoxsecurity.medium.com/burp-suite-install-how-to-add-burps-ca-certificate-as-a-system-certificate-on-android-05909e6a1d6b\">these steps</a> to install the burp certificate on the emulator.</p> <h1>APK Instal…</h1>"
+    }
+  ]
+}

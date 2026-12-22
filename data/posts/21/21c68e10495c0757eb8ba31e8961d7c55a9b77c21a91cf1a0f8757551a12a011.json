@@ -1,0 +1,26 @@
+{
+  "url": "https://tensor.khalilli.ai/atom.xml",
+  "posts": [
+    {
+      "link": "https://tensor.khalilli.ai/blog/floating-point/",
+      "title": "Floating Point",
+      "description": "Run this anywhere: >>> 0.1 + 0.2 0.30000000000000004 >>> 0.1 + 0.2 == 0.3 False And in real training runs, this happens: step 39,998 loss 2.41 step 39,999 loss 2.40 step 40,000 loss nan Both outputs have the same cause: the way computers store numbers. By the end of this page you will be able to predict both, explain them to someone else, and read a line like \"MXFP4, E2M1, block 32, E8M0 scale\" part by part. No prior knowledge is assumed. Every measured number on this page comes from a small scr",
+      "date": "2026-08-10",
+      "topics": [
+        "floating-point",
+        "loss-functions"
+      ],
+      "description_html": "<p>Run this anywhere:</p> <pre><code>&gt;&gt;&gt; 0.1 + 0.2\n0.30000000000000004\n&gt;&gt;&gt; 0.1 + 0.2 == 0.3\nFalse</code></pre> <p>And in real training runs, this happens:</p> <pre><code>step 39,998   loss 2.41\nstep 39,999   loss 2.40\nstep 40,000   loss nan</code></pre> <p>Both outputs have the same cause: the way computers store numbers. By the end of this page you will be able to predict both, explain them to someone else, and read a line like \"MXFP4, E2M1, block 32, E8M0 scale\" part by part. No prior knowledge is assumed. Every measured number on this page comes from a small scr…</p>"
+    },
+    {
+      "link": "https://tensor.khalilli.ai/blog/part-0-the-map/",
+      "title": "The Map",
+      "description": "Figure 1. the program this whole series is about. You have typed something like this a thousand times. This series exists so that, by its end, you know everything these lines do. All of it: the Python they touch, the C++ they land in, the graph they record, the kernels they choose, the memory they use, and the two clocks they run on. Each of those words gets a plain meaning on its floor below. This is Part 0, the map. First we go down through all the layers once, fast. Then we draw the territory",
+      "date": "2026-08-07",
+      "topics": [
+        "maps"
+      ],
+      "description_html": " <img src=\"https://tensor.khalilli.ai/ldr/ch00/drawings/three-lines-light.svg?h=1d20d92e38f6fcf4bd4a\" alt=\"a code panel with the three lines x equals torch dot randn, loss equals model of x dot sum, loss dot backward, and an orange arrow pointing down to the words eight floors below this code\"> <img src=\"https://tensor.khalilli.ai/ldr/ch00/drawings/three-lines-dark.svg?h=10f8a5b8c0f3b629cc0f\" alt=\"a code panel with the three lines x equals torch dot randn, loss equals model of x dot sum, loss dot backward, and an orange arrow pointing down to the words eight floors below this code\"> Figure 1. the program this whole series is about. <p>You have typed something like this a thousand times. This series exists so that, by its end, you know everything these lines do. All of it: the Python they touch, the C++ they land in, the graph they record, the kernels they choose, the memory they use, and the two clocks they run on. Each of those words gets a plain meaning on its floor below.</p> <p>This is Part 0, the map. First we go down through all the layers once, fast. Then we draw the territory…</p>"
+    }
+  ]
+}

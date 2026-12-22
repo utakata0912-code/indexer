@@ -1,0 +1,36 @@
+{
+  "url": "https://jimmybogard.com/rss/",
+  "posts": [
+    {
+      "link": "https://www.jimmybogard.com/automapper-17-0-and-mediatr-15-0-released/",
+      "title": "AutoMapper 17.0 and MediatR 15.0 Released",
+      "description": "Today I pushed out AutoMapper 17.0.0 and MediatR 15.0.0. Both are major releases for .NET 11, and in both libraries the main change is which versions of .NET they target. .NET 11 support Both packages now target .NET 11: AutoMapper: .NET 10, .NET 11, .NET Standard 2.0 and .NET Framework 4.7.1 MediatR: .NET 10, .NET 11, .NET Standard 2.0 and .NET Framework 4.6.2. MediatR.Contracts still only targets .NET Standard 2.0. The net8.0 and net9.0 builds are gone. .NET 8 and .NET 9 both reached end of su",
+      "date": "2026-11-12",
+      "topics": [
+        "dotnet"
+      ],
+      "description_html": "<p>Today I pushed out AutoMapper 17.0.0 and MediatR 15.0.0. Both are major releases for .NET 11, and in both libraries the main change is which versions of .NET they target.</p> <h2>.NET 11 support</h2> <p>Both packages now target .NET 11:</p> <ul> <li><strong>AutoMapper:</strong> .NET 10, .NET 11, .NET Standard 2.0 and .NET Framework 4.7.1</li> <li><strong>MediatR:</strong> .NET 10, .NET 11, .NET Standard 2.0 and .NET Framework 4.6.2. <code>MediatR.Contracts</code> still only targets .NET Standard 2.0.</li> </ul> <p>The <code>net8.0</code> and <code>net9.0</code> builds are gone. .NET 8 and .NET 9 both reached end of su…</p>"
+    },
+    {
+      "link": "https://www.jimmybogard.com/automapper-16-3-0-and-15-1-4-released-with-security-fixes/",
+      "title": "AutoMapper 16.3.0 and 15.1.4 Released with Security Fixes",
+      "description": "Today I pushed out AutoMapper 16.3.0 and 15.1.4. Both releases fix two security issues, so if you're on either 16.x or 15.x, you should upgrade. Security Back in March, 16.1.1 fixed a denial of service issue where mapping a deeply nested, self-referential object graph could exhaust the stack ( GHSA-rvv3-g6hj-g44x ). The fix applied a default MaxDepth of 64 to self-referential maps, and setting MaxDepth yourself was the recommended mitigation. It turned out that several mapping paths still didn't",
+      "date": "2026-11-05",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<p>Today I pushed out AutoMapper 16.3.0 and 15.1.4. Both releases fix two security issues, so if you're on either 16.x or 15.x, you should upgrade.</p><h2>Security</h2><p>Back in March, 16.1.1 fixed a denial of service issue where mapping a deeply nested, self-referential object graph could exhaust the stack (<a href=\"https://github.com/LuckyPennySoftware/AutoMapper/security/advisories/GHSA-rvv3-g6hj-g44x?ref=jimmybogard.com\">GHSA-rvv3-g6hj-g44x</a>). The fix applied a default <code>MaxDepth</code> of 64 to self-referential maps, and setting <code>MaxDepth</code> yourself was the recommended mitigation.</p><p>It turned out that several mapping paths still didn't enfo…</p>"
+    },
+    {
+      "link": "https://www.jimmybogard.com/vertical-slice-architecture-webinar/",
+      "title": "Vertical Slice Architecture Webinar",
+      "description": "Next month I'm hosting a free webinar on Vertical Slice Architecture, DDD, and how they fit in with AI-assisted development. I, like a lot of developers, have embraced AI assistance for designing and building systems. While these tools can accelerate the creation of code, they don't necessarily create malleable or maintainable code. This has real-world impacts on the systems we build - burning tokens on long review cycles, introducing bugs, or simply complexity, rather than value-add features. I",
+      "date": "2026-07-23",
+      "topics": [
+        "using-ai",
+        "ai-coding"
+      ],
+      "description_html": "<p>Next month I'm hosting a free webinar on Vertical Slice Architecture, DDD, and how they fit in with AI-assisted development. I, like a lot of developers, have embraced AI assistance for designing and building systems. While these tools can accelerate the <strong>creation</strong> of code, they don't necessarily create <strong>malleable or maintainable</strong> code. This has real-world impacts on the systems we build - burning tokens on long review cycles, introducing bugs, or simply complexity, rather than value-add features. I…</p>"
+    }
+  ]
+}

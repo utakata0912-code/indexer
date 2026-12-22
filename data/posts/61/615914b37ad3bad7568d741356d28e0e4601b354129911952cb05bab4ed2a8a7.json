@@ -1,0 +1,39 @@
+{
+  "url": "https://www.tjmaher.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://www.tjmaher.com/2026/10/how-to-add-static-application-security.html",
+      "title": "How to add Static Application Security Testing (SAST) with SonarQube Cloud Free Tier to a GitLab CI/ CD pipeline",
+      "description": "ESLint catches code quality issues. Typecheckers ensures variables and functions use the correct data types. Prettier automatically formats code for consistent style. But how can we start incorporating security testing into this GitLab CI/CD pipeline we have built? GitLab repo: https://gitlab.com/tjmaher/bun-create-playwright For this blog post we will be looking at one way to do Static Application Security Testing (SAST), adding SonarQube to our project. What is Static Application Security Test",
+      "date": "2026-10-15",
+      "topics": [
+        "static-analysis",
+        "gitlab",
+        "testing"
+      ],
+      "description_html": "ESLint catches code quality issues. Typecheckers ensures variables and functions use the correct data types. Prettier automatically formats code for consistent style. But how can we start incorporating security testing into this GitLab CI/CD pipeline we have built? <ul><li><b>GitLab repo:</b> <a href=\"https://gitlab.com/tjmaher/bun-create-playwright\">https://gitlab.com/tjmaher/bun-create-playwright</a></li></ul>For this blog post we will be looking at one way to do <b>Static Application Security Testing</b> (SAST), adding <b>SonarQube </b>to our project.<br><h2>What is Static Application Security Testin…</h2>"
+    },
+    {
+      "link": "https://www.tjmaher.com/2026/08/publishing-playwright-html-reports-on.html",
+      "title": "Publishing Playwright HTML reports on GitLab Pages",
+      "description": "We've added a lot to our demo project, bun--create-playwright . We've explored setting up a Playwright framework using bun , a new package manager bundled into Claude Code. We've added typechecking , and formatting and linting . We've set up a CI/ CD pipeline for our tests using GitLab, one with three stages: Quality : We check that the formatting, linting and typechecking is correct for any changes we attempt to push to the code base. Test : We run the smoke and then the regression tests to mak",
+      "date": "2026-10-15",
+      "topics": [
+        "gitlab",
+        "html"
+      ],
+      "description_html": "We've added a lot to our demo project, <a href=\"https://www.tjmaher.com/2026/08/introducing-bun-new-package-manager-and.html\">bun--create-playwright</a>. <br>We've explored setting up a <a href=\"https://www.tjmaher.com/2026/08/what-happens-when-you-create-playwright.html\">Playwright framework using bun</a>, a new package manager bundled into Claude Code. We've added <a href=\"https://www.tjmaher.com/2026/08/add-type-checking-and-tsconfig-to-bun.html\">typechecking</a>, and <a href=\"https://www.tjmaher.com/2026/08/checking-code-with-lint-formatting-it.html\">formatting and linting</a>. We've <a href=\"https://www.tjmaher.com/2026/08/setting-up-ci-cd-pipeline-with-gitlab.html\">set up a CI/ CD pipeline</a> for our tests using GitLab, one with three stages: <ul><li><b>Quality</b>: We check that the formatting, linting and typechecking is correct for any changes we attempt to push to the code base.</li><li><b>Test</b>: We run the smoke and then the regression tests to make sure…</li></ul>"
+    },
+    {
+      "link": "https://www.tjmaher.com/2026/08/examining-artifacts-job-of-playwright.html",
+      "title": "Examining the artifacts job of a Playwright GitLab CI / CD pipeline",
+      "description": "You may have noticed that in the GitLab CI / CD Pipeline for our Playwright project, in the .gitlab-ci.yml file, after our scripts has run, in the Test stage, there is a subsection called \"artifacts\" with certain paths to something called \"playwright-report\", \"test-results\", and \"reports\". The Playwright -> Artifacts -> Reports stage playwright : extends : .bun_playwright stage : test timeout : 30 minutes ... ... artifacts : when : always paths : - playwright-report/ - test-results/ - reports/ r",
+      "date": "2026-10-15",
+      "topics": [
+        "gitlab",
+        "testing"
+      ],
+      "description_html": "You may have noticed that in <a href=\"https://www.tjmaher.com/2026/08/setting-up-ci-cd-pipeline-with-gitlab.html\">the GitLab CI / CD Pipeline</a> for our Playwright project, in the .gitlab-ci.yml file, after our scripts has run, in the Test stage, there is a subsection called \"artifacts\" with certain paths to something called \"playwright-report\", \"test-results\", and \"reports\". <br><b><u>The Playwright -&gt; Artifacts -&gt; Reports stage</u></b>playwright: extends: .bun_playwright stage: test timeout: 30 minutes<br>......<br> artifacts: when: always paths: - playwright-report/ - test-results/ - reports/ reports: ju…"
+    }
+  ]
+}

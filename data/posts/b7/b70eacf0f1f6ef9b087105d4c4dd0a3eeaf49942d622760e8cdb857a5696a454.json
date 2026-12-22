@@ -1,0 +1,38 @@
+{
+  "url": "https://dashaun.com/index.xml",
+  "posts": [
+    {
+      "link": "https://dashaun.com/posts/starting-a-software-factory-slsa-l3/",
+      "title": "SLSA Build Level 3 for a Spring Boot Software Factory",
+      "description": "The short version: I’m building a Spring Boot and Cloud Foundry software factory behind dashaun.cloud , and I wanted the supply-chain pieces working before I start cranking out apps. Every Maven repo in the dashaun-cloud organization now builds through one central SLSA Build Level 3 reusable workflow in dashaun-cloud/.github . Public GitHub Releases carry only the CycloneDX SBOM, any VEX files, the Sigstore build provenance bundle, and checksums. The executable jars go privately to my homelab Ne",
+      "date": "2026-12-19",
+      "topics": [
+        "packaging",
+        "spring-boot"
+      ],
+      "description_html": "<p><strong>The short version:</strong> I’m building a Spring Boot and Cloud Foundry software factory behind <a href=\"https://dashaun.cloud\">dashaun.cloud</a>, and I wanted the supply-chain pieces working before I start cranking out apps. Every Maven repo in the <a href=\"https://github.com/dashaun-cloud\">dashaun-cloud</a> organization now builds through one central <a href=\"https://slsa.dev/spec/v1.0/levels\">SLSA Build Level 3</a> reusable workflow in <a href=\"https://github.com/dashaun-cloud/.github\">dashaun-cloud/.github</a>. Public GitHub Releases carry only the CycloneDX SBOM, any VEX files, the Sigstore build provenance bundle, and checksums. The executable jars go privately to my homelab Nexu…</p>"
+    },
+    {
+      "link": "https://dashaun.com/posts/mulesoft-to-spring-boot-openrewrite/",
+      "title": "MuleSoft to Spring Boot with OpenRewrite, and When to Stop",
+      "description": "The short version: mule-to-spring-recipes is a set of OpenRewrite recipes that turns a MuleSoft Mule 4 HTTP application into a Spring Boot 4 application built on the Spring Integration Java DSL. mulesoft-example is a small Mule 4 application with contract tests that pass against both the Mule runtime and the migrated Spring Boot jar. I built both during SpringOne Tour in Salt Lake City, for a customer conversation about continuous remediation and continuous migration. The recipes could have been",
+      "date": "2026-12-17",
+      "topics": [
+        "spring-boot",
+        "testing"
+      ],
+      "description_html": "<p><strong>The short version:</strong> <a href=\"https://github.com/dashaun/mule-to-spring-recipes\">mule-to-spring-recipes</a> is a set of OpenRewrite recipes that turns a MuleSoft Mule 4 HTTP application into a Spring Boot 4 application built on the Spring Integration Java DSL. <a href=\"https://github.com/dashaun/mulesoft-example\">mulesoft-example</a> is a small Mule 4 application with contract tests that pass against both the Mule runtime and the migrated Spring Boot jar. I built both during SpringOne Tour in Salt Lake City, for a customer conversation about continuous remediation and continuous migration. The recipes could have been…</p>"
+    },
+    {
+      "link": "https://dashaun.com/posts/agentgateway-one-endpoint-every-agent/",
+      "title": "One Endpoint for Every Agent: Why I Put agentgateway in Front of My Homelab Models",
+      "description": "I get a new model to try out almost every week. Since the middle of November, seven models have landed in my homelab, running on four different machines. Some of them are served by vLLM and some by Ollama. I switch between them all the time. I also run a lot of agents. Coding agents in my terminal, tau (a Spring AI agent compiled to a GraalVM native binary), devrelbot (a set of Spring AI agents that help me with my DevRel work), Open WebUI, and a few more experiments. Every time a new model show",
+      "date": "2026-12-15",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>I get a new model to try out almost every week. Since the middle of November, seven models have landed in my homelab, running on four different machines. Some of them are served by vLLM and some by Ollama. I switch between them all the time.</p> <p>I also run a lot of agents. Coding agents in my terminal, <a href=\"https://github.com/dashaun/tau-agent\">tau</a> (a Spring AI agent compiled to a GraalVM native binary), devrelbot (a set of Spring AI agents that help me with my DevRel work), Open WebUI, and a few more experiments. Every time a new model show…</p>"
+    }
+  ]
+}

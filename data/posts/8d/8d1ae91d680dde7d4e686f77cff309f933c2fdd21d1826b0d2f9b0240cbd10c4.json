@@ -1,0 +1,33 @@
+{
+  "url": "https://philjackson.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://philjackson.github.io//go/linux/ptrace/2026/07/26/memhack-a-scanmem-alike-for-the-terminal/",
+      "title": "memhack, a scanmem-alike for the terminal",
+      "description": "I’ve been putting together memhack , a memory scanner for Linux written in Go. You point it at a running process, search its memory for a value, narrow the matches down as that value changes, then write new values back. On Windows this is what Cheat Engine is for, and on Linux there’s already scanmem , with GameConqueror as its GTK front-end. Cheat Engine in particular still goes well beyond memhack, with pointer scanning and a disassembler; scanmem covers much the same day-to-day scanning groun",
+      "date": "2026-07-26",
+      "topics": [
+        "computer-memory",
+        "memory-management"
+      ]
+    },
+    {
+      "link": "https://philjackson.github.io//babashka/clojure/2023/07/18/using-djblues-portal-for-tap-in-babashka/",
+      "title": "Using Djblue's portal for tap in Babashka",
+      "description": "It’s often the case one has to deal with a repl-crashing amount of data via Babashka. In clojure I reach for hashp but this time I thought I’d try out Chris Badahdah’s Portal which describes itself as the following: “A clojure tool to navigate through your data”. Amazingly, you can even try it out online! Here’s how to set it up: In bb.edn: { ... :deps { djblue/portal { :mvn/version \"0.42.1\" }} ... } Then in the REPL: ( do ( .addShutdownHook ( Runtime/getRuntime ) ( Thread. ( fn [] ( p/close )))",
+      "date": "2023-07-18",
+      "topics": [
+        "clojure"
+      ]
+    },
+    {
+      "link": "https://philjackson.github.io//emacs/hydra/doom/2023/05/16/hydra-for-multiple-cursors/",
+      "title": "Hydra for evil-mc",
+      "description": "At least in Doom Emacs the default keybindings for evil-mc are really cumbersome, here’s a Hydra that makes things much easier: ( defhydra my-mc-hydra ( :color pink :hint nil :pre ( evil-mc-pause-cursors )) \" ^Match^ ^Line-wise^ ^Manual^ ^^^^^^---------------------------------------------------- _Z_: match all _J_: make & go down _z_: toggle here _m_: make & next _K_: make & go up _r_: remove last _M_: make & prev ^ ^ _R_: remove all _n_: skip & next ^ ^ _p_: pause/resume _N_: skip & prev Curren",
+      "date": "2023-05-16",
+      "topics": [
+        "keybindings"
+      ]
+    }
+  ]
+}

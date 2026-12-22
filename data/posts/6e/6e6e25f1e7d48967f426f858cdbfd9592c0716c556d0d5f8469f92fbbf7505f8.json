@@ -1,0 +1,33 @@
+{
+  "url": "https://leosimons.com/feed/",
+  "posts": [
+    {
+      "link": "https://leosimons.com/2026/08/20/limiting-the-number-of-turns-in-agent-loops-through-manual-caching/",
+      "title": "Limiting the number of turns in agent loops through manual caching",
+      "description": "I’m creating my own reusable skills . This week I learned something more about the ergonomics: it can be worth it to design what is loaded into context not just around limiting the size, but also around how many turns and tool calls are needed, reducing latency while using the skill. For example, in the verification step of my /setup skill , I wanted the AI to double-check it had properly filled in all <placeholders> when processing a template. Initially I had this: Syntactic: did I write valid",
+      "date": "2026-08-20",
+      "topics": [
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://leosimons.com/2026/08/11/my-new-agent-skill-setup/",
+      "title": "My new agent skill: /setup",
+      "description": "I’ve made a /setup skill, the first agent skill I’ve built that’s intended for reuse. It brings the scaffolding and boilerplate for any project up to a high standard, adding things such as mise task management, dependency pinning, issue tracking standards, test coverage, and continuous integration. Example improvements made with /setup Here are some pull requests from running /setup along with some of the improvements the agent decided to make: Python project : pinning uv dependencies, adding ac",
+      "date": "2026-08-11",
+      "topics": [
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://leosimons.com/2026/07/26/fact-based-modelling-and-linkml/",
+      "title": "Fact-based modelling and LinkML",
+      "description": "This blog post was co-authored with AI (Anthropic Claude Fable). Domain-driven design works best when the people who know the domain can check the model. Most modelling notations get in the way of that. Fact-based modelling helps. Instead of starting from tables or classes, you describe the domain as short sentences that a domain expert can confirm or reject. This post walks through that way of working, then translates the result into LinkML , a schema language with good code generation. Think i",
+      "date": "2026-07-26",
+      "topics": [
+        "semantic-web",
+        "data-modeling"
+      ]
+    }
+  ]
+}

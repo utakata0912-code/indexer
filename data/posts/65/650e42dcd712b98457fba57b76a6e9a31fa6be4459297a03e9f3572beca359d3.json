@@ -1,0 +1,37 @@
+{
+  "url": "https://basicdos.com/feed",
+  "posts": [
+    {
+      "link": "https://basicdos.com/blog/2026/11/07/",
+      "title": "Retrospection",
+      "description": "In 2021, my final BASIC-DOS Preview highlighted an IBM PC running two DOS sessions side by side, each in its own 40-column half of a CGA screen. That was May 2021, three months before the PC’s 40th anniversary, at which point I had run out of steam. The demo fit on a single-sided 160K diskette, the same kind that PC DOS 1.00 shipped on, and the machine was a 4.77Mhz IBM PC with 128K of memory and a Color Display. The left session is running DIR in a loop (type CTRL-C to stop it), while the right",
+      "date": "2026-11-07",
+      "topics": [
+        "ms-dos",
+        "computers"
+      ],
+      "description_html": "<p>In 2021, my final BASIC-DOS <a href=\"https://basicdos.com/machines/demos/preview/\">Preview</a> highlighted an IBM PC running two DOS sessions side by side, each in its own 40-column half of a CGA screen. That was May 2021, three months before the PC’s 40th anniversary, at which point I had run out of steam. The demo fit on a single-sided 160K diskette, the same kind that PC DOS 1.00 shipped on, and the machine was a 4.77Mhz IBM PC with 128K of memory and a Color Display.</p> <p>The left session is running <code>DIR</code> in a loop (type CTRL-C to stop it), while the right…</p>"
+    },
+    {
+      "link": "https://basicdos.com/blog/2026/10/23/",
+      "title": "Generation",
+      "description": "Every BASIC program that BASIC-DOS runs is compiled into 8086 code, and that code is generated and executed one line at a time. To illustrate the process, I ran PRIMES.BAS with breakpoints in the code generator, and captured the code and the variables that each line produced. Here’s the program. It prints the primes below 1000 (or below the number on its command line), by trial division with odd divisors up to the square root of each candidate: 10 defint a-z 11 let limit=val(arg$(1)) 13 if limit",
+      "date": "2026-10-23",
+      "topics": [
+        "ms-dos",
+        "prime-numbers"
+      ],
+      "description_html": "<p>Every BASIC program that BASIC-DOS runs is compiled into 8086 code, and that code is generated and executed one line at a time. To illustrate the process, I ran <a href=\"https://github.com/jeffpar/basicdos/blob/main/src/demos/primes/PRIMES.BAS\">PRIMES.BAS</a> with breakpoints in the code generator, and captured the code and the variables that each line produced.</p> <p>Here’s the program. It prints the primes below 1000 (or below the number on its command line), by trial division with odd divisors up to the square root of each candidate:</p> <pre><code>10 defint a-z\n11 let limit=val(arg$(1))\n13 if limit…</code></pre>"
+    },
+    {
+      "link": "https://basicdos.com/blog/2026/10/17/",
+      "title": "Realization",
+      "description": "The last post here was written in early 2021, a month after the first Preview of BASIC-DOS. That preview demonstrated the potential of BASIC-DOS, but it also demonstrated the limits of what one person, building an operating system one assembly-language instruction at a time, could realistically hope to finish. Then AI agents like Claude Code arrived, and suddenly it was possible for a single person to complete what used to require a small team. So I decided to revisit my old thought experiment:",
+      "date": "2026-10-17",
+      "topics": [
+        "ms-dos"
+      ],
+      "description_html": "<p>The last post here was written in early 2021, a month after the first <a href=\"https://basicdos.com/machines/demos/preview/\">Preview</a> of BASIC-DOS. That preview demonstrated the potential of BASIC-DOS, but it also demonstrated the limits of what one person, building an operating system one assembly-language instruction at a time, could realistically hope to finish.</p> <p>Then AI agents like Claude Code arrived, and suddenly it <em>was</em> possible for a single person to complete what used to require a small team. So I decided to revisit my old thought experiment:…</p>"
+    }
+  ]
+}

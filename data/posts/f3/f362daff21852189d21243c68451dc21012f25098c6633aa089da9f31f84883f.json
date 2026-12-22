@@ -1,0 +1,35 @@
+{
+  "url": "https://port53.me/index.xml",
+  "posts": [
+    {
+      "link": "https://port53.me/blog/2026/08/09/skyrim-proton-enb-hotkey-fix/",
+      "title": "Skyrim Proton ENB Hotkey Fix",
+      "description": "If you've ever tried to setup the ENB hook/plugin/thing for Skyrim and noticed that the hotkey doesn't work to open the ENB panel in game (interestingly never had this issue before in Fallout though) then there is an easy fix. This commit 3866017 added is what ultimately caused the issue. You can fix it by reverting that commit in the wine submodule in the proton repo and building your own version of proton. Source is this reddit post who found the issue, I'm re-posting here for preservation. He",
+      "date": "2026-08-09",
+      "topics": [
+        "bugs",
+        "keybindings",
+        "wine"
+      ],
+      "description_html": "<p>If you've ever tried to setup the ENB hook/plugin/thing for Skyrim and noticed that the hotkey doesn't work to open the ENB panel in game (interestingly never had this issue before in Fallout though) then there is an easy fix.</p> <p>This commit <a href=\"https://github.com/ValveSoftware/wine/commit/3866017\">3866017</a> added is what ultimately caused the issue. You can fix it by reverting that commit in the wine submodule in the <a href=\"https://github.com/ceepu45/Proton-ceepufixes\">proton</a> repo and building your own version of proton.</p> <p>Source is this <a href=\"https://old.reddit.com/r/linux_gaming/comments/1f114h3/proton_fix_for_enb_menu_key_in_skyrimfalloutetc/\">reddit post</a> who found the issue, I'm re-posting here for preservation.</p> <p>He…</p>"
+    },
+    {
+      "link": "https://port53.me/blog/2026/02/24/more-workspaces-for-mango/",
+      "title": "More Workspaces for Mango",
+      "description": "I've been test driving Mango Wayland Compositor and I really really like it so far but have been having issues with the fact it's limited to 9 total workspaces. I use a single ultra wide so I tend to have a lot of crap open at any given time. Well poked around a bit and found it was easy enough to add so here is a quick patch for enabling 15 total workspaces. diff --git a/src/config/preset.h b/src/config/preset.h index d982458..12b7443 100644 --- a/src/config/preset.h +++ b/src/config/preset.h @",
+      "date": "2026-02-24",
+      "topics": [],
+      "description_html": "<p>I've been test driving Mango Wayland Compositor and I really really like it so far but have been having issues with the fact it's limited to 9 total workspaces. I use a single ultra wide so I tend to have a lot of crap open at any given time.</p> <p>Well poked around a bit and found it was easy enough to add so here is a quick patch for enabling 15 total workspaces.</p> <pre><code>diff --git a/src/config/preset.h b/src/config/preset.h\nindex d982458..12b7443 100644\n--- a/src/config/preset.h\n+++ b/src/config/preset.h\n@…</code></pre>"
+    },
+    {
+      "link": "https://port53.me/blog/2026/02/23/herb-spiral/",
+      "title": "Herb Spiral",
+      "description": "I've been slacking recently quite a lot in keeping up with our farm projects so in an attempt to rectify that I wanted to post about our most recent addition. My wife found this \"Herb Spiral\" idea in a farming book she had. The idea is that you build up with bricks a spiral that allows you to have a high, medium and low point in a small footprint area. On the surface this all sounds pretty straight forward, and indeed it might be if I didn't have to build this spiral on an uphill section. This r",
+      "date": "2026-02-23",
+      "topics": [
+        "bricks"
+      ],
+      "description_html": "<p>I've been slacking recently quite a lot in keeping up with our farm projects so in an attempt to rectify that I wanted to post about our most recent addition.</p> <p>My wife found this \"Herb Spiral\" idea in a farming book she had. The idea is that you build up with bricks a spiral that allows you to have a high, medium and low point in a small footprint area.</p> <p>On the surface this all sounds pretty straight forward, and indeed it might be if I didn't have to build this spiral on an uphill section. This r…</p>"
+    }
+  ]
+}

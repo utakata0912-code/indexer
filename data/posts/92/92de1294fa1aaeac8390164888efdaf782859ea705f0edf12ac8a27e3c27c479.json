@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.eliperkins.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.eliperkins.com/conditional-rendering-over-nil-coalescing",
+      "title": "Conditional Rendering Over Nil Coalescing",
+      "description": "Stop writing count ?? 0 in your UI code. Stop writing items ?? [] in your API return values. Please, for the love of god , stop writing item ? . id ?? \"\" , especially. Coalescing feels satisfying when you appease the compiler or typechecker, but what you're doing is introducing a ticking timebomb instead. I've been guilty of using each of these patterns over my career. What I should have done instead was understand why those values could be nil and handle them with some loud error or better yet,",
+      "date": "2026-05-18",
+      "topics": [
+        "software"
+      ],
+      "description_html": "<p>Stop writing <code>count ?? 0</code> in your UI code.</p> <p>Stop writing <code>items ?? []</code> in your API return values.</p> <p>Please, <em>for the love of god</em>, stop writing <code>item?.id ?? \"\"</code>, especially. Coalescing feels satisfying when you appease the compiler or typechecker, but what you're doing is introducing a ticking timebomb instead.</p> <p>I've been guilty of using each of these patterns over my career. What I should have done instead was understand <em>why</em> those values could be nil and handle them with some loud error or better yet, some…</p>"
+    },
+    {
+      "link": "https://blog.eliperkins.com/tools-i-love-secretive",
+      "title": "Tools I Love: Secretive",
+      "description": "I did a git commit and a git push this morning and realized there's a tool that I've used for many years now (or at least 4 years, depending on when I actually put it in my Brewfile ). Secretive is one of the first tools I put on any new Mac. It does one thing and does it well: it creates and stores keys and handles key signing so you don't have to think about those ssh-keygen commands, putting that lil' Secure Enclave in your Mac to work. The beauty of the Secure Enclave is that all of the sign",
+      "date": "2026-05-13",
+      "topics": [
+        "mac",
+        "secrets-management"
+      ],
+      "description_html": "<p>I did a <code>git commit</code> and a <code>git push</code> this morning and realized there's a tool that I've used for many years now (or at least 4 years, depending on <a href=\"https://github.com/eliperkins/dotfiles/blob/8fd4a95d2fe257839963f3e396db959b7d1a60c7/homebrew/Brewfile#L154\">when I actually put it in my Brewfile</a>).</p> <p><a href=\"https://github.com/maxgoedjen/secretive\">Secretive</a> is one of the first tools I put on any new Mac. It does one thing and does it well: it creates and stores keys and handles key signing so you don't have to think about those <code>ssh-keygen</code> commands, putting that lil' <a href=\"https://support.apple.com/en-us/105098\">Secure Enclave</a> in your Mac to work. The beauty of the Secure Enclave is that all of the signi…</p>"
+    },
+    {
+      "link": "https://blog.eliperkins.com/tools-i-love-plannotator",
+      "title": "Tools I Love: Plannotator",
+      "description": "I've been using Claude Code a lot more over the last 6 months. The best outputs I've gotten from Claude Code have come from plans that are well thought out, explore a variety of edge cases or various strategies, and then consolidate on a plan of attack. The terminal is great, but the chat UI in general can leave me feeling less precise and more like I'm backseat driving a junior developer via Slack than writing my best code. Plannotator is a tool that makes coming up with these plans feel more c",
+      "date": "2026-03-18",
+      "topics": [
+        "claude-code",
+        "llms"
+      ],
+      "description_html": "<p>I've been using Claude Code a lot more over the last 6 months. The best outputs I've gotten from Claude Code have come from plans that are well thought out, explore a variety of edge cases or various strategies, and then consolidate on a plan of attack. The terminal is great, but the chat UI in general can leave me feeling less precise and more like I'm backseat driving a junior developer via Slack than writing my best code.</p> <p><a href=\"https://plannotator.ai\">Plannotator</a> is a tool that makes coming up with these plans feel more c…</p>"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "url": "https://kgptalkie.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://kgptalkie.com/tutorials/llm-benchmarking/amazon-ergo-architecture-teardown",
+      "title": "Amazon Ergo Architecture Teardown: 1.1T Parameters, 55B Active",
+      "description": "Amazon Ergo is a new open-weights model from Amazon Frontier Model Research, released on December 1, 2026. It is built for coding and agent work. In simple words, it is a very large model that stores 1.1 trillion parameters but uses only 55 billion of them for each token. Ergo is far too big for our RTX 5090, so we did not run it. Instead, we read its config file, the header of every weight file, and the Hugging Face Transformers code that runs it. We also downloaded a few small tensors to look",
+      "date": "2026-12-03",
+      "topics": [
+        "open-source-ai"
+      ]
+    },
+    {
+      "link": "https://kgptalkie.com/tutorials/transformers/day-30-scaling-laws",
+      "title": "Scaling Laws From Kaplan to Chinchilla: How Big Should Your Model Be?",
+      "description": "We have spent this series inside a Transformer: tokens become vectors, attention connects positions, caches support generation, and GPU kernels carry out the work. This final lesson steps back. Before training a model, we must choose its size and decide how many data tokens it should see. A scaling law is an observed mathematical pattern that helps make that choice. A training plan is a three-way balance, not a single choice of parameter count. What Do We Measure? Researchers often measure held-",
+      "date": "2026-11-14",
+      "topics": [
+        "scalability"
+      ]
+    },
+    {
+      "link": "https://kgptalkie.com/tutorials/transformers/day-29-rope",
+      "title": "RoPE: Rotary Position Embeddings and Long Context",
+      "description": "Day 17 introduced positional encoding: attention alone does not know whether dog bites man has the same order as man bites dog . Rotary Position Embeddings , usually called RoPE , add position information in a different way. Instead of adding a position vector to a token vector, RoPE rotates pairs of query and key values by an angle that depends on token position. The token content stays in Q and K while its position changes their orientation. Begin With a Two-Dimensional Rotation Take a pair of",
+      "date": "2026-11-11",
+      "topics": [
+        "rotation"
+      ]
+    }
+  ]
+}

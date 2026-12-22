@@ -1,0 +1,38 @@
+{
+  "url": "http://blog.brlink.eu/index.rss",
+  "posts": [
+    {
+      "link": "http://blog.brlink.eu/index.html#i73",
+      "title": "What the dollar sign means in regular expressions.",
+      "description": "This week I learned something new about how python (and also some other languages) interpret the dollar sign ($) in regular expressions. In [1]: import re ...: print(re.search(r\".*\\$.*\\n.*\", re.__doc__).group(0)) \"$\" Matches the end of the string or just before the newline at the end of the string. I knew that with re.MULTILINE the dollar sign matches before a end of line marker: In [2]: re.search(r\"^foobar$\", \"ignore\\nfoobar\\nignore\\n\", re.MULTILINE) Out[2]: but it matching before the end of th",
+      "date": "2026-12-20",
+      "topics": [
+        "regex",
+        "python"
+      ],
+      "description_html": "<p>This week I learned something new about how python (and also some other languages) interpret the dollar sign ($) in regular expressions.</p> <pre>In [1]: import re\n   ...: print(re.search(r\".*\\$.*\\n.*\", re.__doc__).group(0))\n    \"$\"      Matches the end of the string or just before the newline at\n             the end of the string.\n</pre> <p>I knew that with re.MULTILINE the dollar sign matches before a end of line marker:</p> <pre>In [2]: re.search(r\"^foobar$\", \"ignore\\nfoobar\\nignore\\n\", re.MULTILINE)\nOut[2]: \n</pre> <p>but it matching before the end of th…</p>"
+    },
+    {
+      "link": "http://blog.brlink.eu/index.html#i72",
+      "title": "I learned something new about URLs today",
+      "description": "Today I stumbled over some behavior that I found quite surprising: $ ipython3 -c 'import httpx;print(httpx.URL(\"https://example.com/foo/bar/../../baz\"))' https://example.com/baz Even more surprising that behavior is actually standards-compliant, even mandated by RFC 3986. The underlying motivation is relative reverences. If some resource reachable by \" https://example.com/foo/bar \" references another resource relatively as \" ../../baz \" then this is of course the intended result. Getting from th",
+      "date": "2026-08-03",
+      "topics": [
+        "urls",
+        "http"
+      ],
+      "description_html": "<p> Today I stumbled over some behavior that I found quite surprising: </p> <pre>$ ipython3 -c 'import httpx;print(httpx.URL(\"https://example.com/foo/bar/../../baz\"))'\nhttps://example.com/baz\n</pre> <p> Even more surprising that behavior is actually standards-compliant, even mandated by RFC 3986. </p> <p> The underlying motivation is relative reverences. If some resource reachable by \"https://example.com/foo/bar\" references another resource relatively as \"../../baz\" then this is of course the intended result. </p> <p>Getting from this p…</p>"
+    },
+    {
+      "link": "http://blog.brlink.eu/index.html#i71",
+      "title": "Firefox 69 dropped support for",
+      "description": "With version 69, firefox removed the support for the <keygen> feature to easily deploy TLS client certificates. It's kind of sad how used I've become to firefox giving me less and less reasons to use it...",
+      "date": "2019-09-20",
+      "topics": [
+        "firefox",
+        "tls"
+      ],
+      "description_html": "With version 69, firefox removed the support for the &lt;keygen&gt; feature to easily deploy TLS client certificates. <br> It's kind of sad how used I've become to firefox giving me less and less reasons to use it... "
+    }
+  ]
+}

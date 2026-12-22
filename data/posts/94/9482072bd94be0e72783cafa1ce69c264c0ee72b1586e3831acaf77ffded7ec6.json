@@ -1,0 +1,38 @@
+{
+  "url": "https://lemon.rip/atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Chasing a -O2 pessimization in antcc",
+      "description": "Recently I was benchmarking the generated code efficiency for my C compiler antcc , and I noticed something concerning in a simple Lua benchmark: benchmark opt runtime lua 1.048s lua -O1 1.077s lua -O2 1.410s The \"optimized\" builds were actually slower. Now, my compiler doesn't implement many optimizations at the moment so I wouldn't expect a huge improvement, but being 1.4x slower should definitely not happen. [1] One of the optimizations that antcc does have is inlining, which generally speaki",
+      "date": "2026-10-12",
+      "topics": [
+        "benchmarks",
+        "performance"
+      ],
+      "description_html": "<p>Recently I was benchmarking the generated code efficiency for my C compiler <a href=\"https://codeberg.org/lsof/antcc/\">antcc</a>, and I noticed something concerning in a simple Lua benchmark:</p> <pre><code>benchmark    opt       runtime\n lua                    1.048s\n lua         -O1        1.077s\n lua         -O2        1.410s</code></pre> <p>The \"optimized\" builds were actually slower. Now, my compiler doesn't implement many optimizations at the moment so I wouldn't expect a huge improvement, but being 1.4x slower should definitely not happen.<a>[1]</a> One of the optimizations that antcc <em>does</em> have is inlining, which generally speaking…</p>"
+    },
+    {
+      "link": null,
+      "title": "On C extensions, portability, and alternative compilers",
+      "description": "Anyone who's written C knows that full ISO C standard-adhering code is an impractical rarity. Most real world C code out there relies on non-standard behaviors and language extensions to varying extents, and a lot of this isn't for extra features, but just to work around bugs and gaps in different compilers and libraries. A lot of codebases will try somewhat to support various environments, mostly through the use of preprocessor checks and guards, but these attempts are finicky at best and strai",
+      "date": "2026-05-24",
+      "topics": [
+        "c-programming"
+      ],
+      "description_html": "<p>Anyone who's written C knows that full ISO C standard-adhering code is an impractical rarity. Most real world C code out there relies on non-standard behaviors and language extensions to varying extents, and a lot of this isn't for extra features, but just to work around bugs and gaps in different compilers and libraries. A lot of codebases will try somewhat to support various environments, mostly through the use of preprocessor checks and guards, but these attempts are finicky at best and strai…</p>"
+    },
+    {
+      "link": null,
+      "title": "Transitioning to self-hosting",
+      "description": "I have migrated this site from Codeberg Pages (and before that, sourcehut pages [1] ) to a VPS. This is something I've been considering for a long time and finally got around to it this week, in no small part encouraged by recent discourse (see: one , two , three ). Git I already moved off GitHub many years ago, seeing the, uh, direction, it was taking after the Microsoft acquisition... I remember when GitHub used to be a good example of a lightweight website, but much ink has been spilled alrea",
+      "date": "2026-05-01",
+      "topics": [
+        "self-hosting",
+        "github",
+        "git"
+      ],
+      "description_html": "<p>I have migrated this site from <a href=\"https://codeberg.page/\">Codeberg Pages</a> (and before that, <a href=\"https://srht.site/\">sourcehut pages</a><a>[1]</a>) to a VPS. This is something I've been considering for a long time and finally got around to it this week, in no small part encouraged by recent discourse (see: <a href=\"https://technomancy.us/204\">one</a>, <a href=\"https://lonami.dev/blog/ditching-github/\">two</a>, <a href=\"https://dbushell.com/2026/04/29/github-is-sinking/\">three</a>).</p> <h1>Git</h1> <p>I already moved off GitHub many years ago, seeing the, uh, direction, it was taking after the Microsoft acquisition... I remember when GitHub used to be a good example of a lightweight website, but much ink has been spilled already on…</p>"
+    }
+  ]
+}

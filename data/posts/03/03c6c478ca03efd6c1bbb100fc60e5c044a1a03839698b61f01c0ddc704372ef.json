@@ -1,0 +1,38 @@
+{
+  "url": "https://walters.app/blog/feed.atom",
+  "posts": [
+    {
+      "link": "https://walters.app/blog/composing-apis-clis",
+      "title": "The best code is no code: composing APIs and CLIs in the era of LLMs",
+      "description": "It’s early 2026. Industry practice is divided on how to structure tool descriptions within the context window of an LLM. One strategy is to provide top-level tools that perform fine grained actions (e.g. list pull requests in a GitHub repo). Another increasingly popular strategy is to eschew new tools per se and to simply inform the model of useful shell commands it may invoke. In both cases reusable skills can be defined that give the model tips on how to perform useful work with the tools; the",
+      "date": "2026-01-19",
+      "topics": [
+        "command-line",
+        "ai-coding",
+        "software-tools"
+      ],
+      "description_html": "<p>It’s early 2026. Industry practice is divided on how to structure tool descriptions within the context window of an LLM. One strategy is to provide top-level tools that perform fine grained actions (e.g. <a href=\"https://gist.github.com/didier-durand/2970be82fec6c84d522f7953ac7881b4/5002ceca092388b6748933265a16de392024f856#file-github-mcp-tools-json-L1272\">list pull requests</a> in a GitHub repo). Another increasingly popular strategy is to eschew new tools per se and to simply inform the model of useful shell commands it may invoke. In both cases reusable skills can be defined that give the model tips on how to perform useful work with the tools; the…</p>"
+    },
+    {
+      "link": "https://walters.app/blog/bootstrapping-bun",
+      "title": "Bootstrapping Bun",
+      "description": "This article describes my journey running the build system for the Bun JavaScript toolkit without relying on any of its usual binary dependencies—namely itself . It all started when I wanted to try OpenCode for LLM-assisted coding. I found that it wasn’t easy to install—my distro packaged neither OpenCode itself, nor Bun, the JavaScript runtime used by OpenCode. The aur didn’t come to the rescue either as the latest revision of the Bun package failed to build. Note: Bun was packaged for Arch Lin",
+      "date": "2026-01-18",
+      "topics": [
+        "ai-coding",
+        "javascript"
+      ],
+      "description_html": "<p>This article describes my journey running the build system for the <a href=\"https://bun.sh\">Bun</a> JavaScript toolkit without relying on any of its usual binary dependencies—namely <em>itself</em>.</p><p>It all started when I wanted to try <a href=\"https://opencode.ai/\">OpenCode</a> for LLM-assisted coding. I found that it wasn’t easy to install—my distro packaged neither OpenCode itself, nor Bun, the JavaScript runtime <a href=\"https://github.com/anomalyco/opencode/issues/3877\">used by</a> OpenCode. The aur didn’t come to the rescue either as the latest revision of the Bun package failed to build.</p><p><em>Note: Bun was packaged for Arch Linux…</em></p>"
+    },
+    {
+      "link": "https://walters.app/blog/detour-to-creduce",
+      "title": "Detour: to creduce",
+      "description": "creduce is a tool to automatically create a minimal reproduction case from interesting code. I thought I had a use case for exactly that when I was working to make Bun bootstrappable . While debugging a tricky SIGABRT when loading Bun’s assert.js builtin from WebKit JavaScriptCore, I assumed there must be some syntax incompatibility hidden inside the huge JS file. If this were the case then creduce would be the perfect tool for the job. creduce in its basic usage takes two command line arguments",
+      "date": "2026-01-17",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p><a href=\"https://github.com/csmith-project/creduce\">creduce</a> is a tool to automatically create a minimal reproduction case from interesting code. I thought I had a use case for exactly that when I was working to <a href=\"https://walters.app/blog/bootstrapping-bun\">make Bun bootstrappable</a>.</p><p>While debugging a tricky <code>SIGABRT</code> when loading Bun’s <code>assert.js</code> builtin from WebKit JavaScriptCore, I assumed there must be some syntax incompatibility hidden inside the huge JS file. If this were the case then creduce would be the perfect tool for the job.</p><p>creduce in its basic usage takes two command line arguments: a…</p>"
+    }
+  ]
+}

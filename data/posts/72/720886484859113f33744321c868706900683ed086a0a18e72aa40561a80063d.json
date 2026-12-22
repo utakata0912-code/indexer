@@ -1,0 +1,37 @@
+{
+  "url": "https://lxsameer.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://lxsameer.com/essays/concurrency-in-serene-3/",
+      "title": "Concurrency in Serene's Runtime - Part 3: A Tiny HTTP Server",
+      "description": "This post is the third part of a three part series on concurrency in Serene’s runtime. Choosing the building blocks Fibers, the scheduler and the reactor A tiny HTTP server (this post) So far this series has been all machinery. The first post argued its way to fibers, and the second opened them up, along with the scheduler that knows nothing about why a fiber waits and the IO Reactor that wakes it when the world answers. Now let’s watch the three of them cooperate in an actual program. Putting i",
+      "date": "2026-08-02",
+      "topics": [
+        "concurrency",
+        "fibers"
+      ],
+      "description_html": "<blockquote> <p>This post is the third part of a three part series on concurrency in Serene’s runtime.</p> <ol> <li><a href=\"https://lxsameer.com/essays/concurrency-in-serene-1/\">Choosing the building blocks</a></li> <li><a href=\"https://lxsameer.com/essays/concurrency-in-serene-2/\">Fibers, the scheduler and the reactor</a></li> <li><strong>A tiny HTTP server</strong> (this post)</li> </ol> </blockquote> <p>So far this series has been all machinery. The <a href=\"https://lxsameer.com/essays/concurrency-in-serene-1/\">first post</a> argued its way to fibers, and the <a href=\"https://lxsameer.com/essays/concurrency-in-serene-2/\">second</a> opened them up, along with the scheduler that knows nothing about why a fiber waits and the IO Reactor that wakes it when the world answers.</p> <p>Now let’s watch the three of them cooperate in an actual program.</p> <h2>Putting i…</h2>"
+    },
+    {
+      "link": "https://lxsameer.com/essays/concurrency-in-serene-2/",
+      "title": "Concurrency in Serene's Runtime - Part 2: Fibers, the Scheduler and the Reactor",
+      "description": "This post is the second part of a three part series on concurrency in Serene’s runtime. Choosing the building blocks Fibers, the scheduler and the reactor (this post) A tiny HTTP server In the previous post I went through the popular concurrency building blocks, complained about all of them, and landed on fibers. Cooperative so nothing interrupts them, stackful so they can suspend any code on the stack including JIT output and foreign C, and fixed in stack size because Serene has no garbage coll",
+      "date": "2026-08-01",
+      "topics": [
+        "concurrency",
+        "fibers"
+      ],
+      "description_html": "<blockquote> <p>This post is the second part of a three part series on concurrency in Serene’s runtime.</p> <ol> <li><a href=\"https://lxsameer.com/essays/concurrency-in-serene-1/\">Choosing the building blocks</a></li> <li><strong>Fibers, the scheduler and the reactor</strong> (this post)</li> <li><a href=\"https://lxsameer.com/essays/concurrency-in-serene-3/\">A tiny HTTP server</a></li> </ol> </blockquote> <p>In the <a href=\"https://lxsameer.com/essays/concurrency-in-serene-1/\">previous post</a> I went through the popular concurrency building blocks, complained about all of them, and landed on fibers. Cooperative so nothing interrupts them, stackful so they can suspend any code on the stack including JIT output and foreign C, and fixed in stack size because Serene has no garbage coll…</p>"
+    },
+    {
+      "link": "https://lxsameer.com/essays/concurrency-in-serene-1/",
+      "title": "Concurrency in Serene's Runtime - Part 1: Choosing the Building Blocks",
+      "description": "This post is the first part of a three part series on concurrency in Serene’s runtime. Choosing the building blocks (this post) Fibers, the scheduler and the reactor A tiny HTTP server As you may know, I’m working on a programming language called Serene . It has a runtime library that provides the crucial bits every program needs while it’s running. The runtime library is perfectly usable outside Serene too; in fact, I use it in several of my own tools that have nothing to do with the language.",
+      "date": "2026-07-30",
+      "topics": [
+        "concurrency"
+      ],
+      "description_html": "<blockquote> <p>This post is the first part of a three part series on concurrency in Serene’s runtime.</p> <ol> <li><strong>Choosing the building blocks</strong> (this post)</li> <li><a href=\"https://lxsameer.com/essays/concurrency-in-serene-2/\">Fibers, the scheduler and the reactor</a></li> <li><a href=\"https://lxsameer.com/essays/concurrency-in-serene-3/\">A tiny HTTP server</a></li> </ol> </blockquote> <p>As you may know, I’m working on a programming language called <a href=\"https://serene-lang.org\">Serene</a>. It has a <a href=\"https://serene-lang.org/docs/runtime/api/\">runtime library</a> that provides the crucial bits every program needs while it’s running. The runtime library is perfectly usable outside Serene too; in fact, I use it in several of my own tools that have nothing to do with the language. I…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://kurtmckee.org/feed/",
+  "posts": [
+    {
+      "link": "https://kurtmckee.org/2026/06/upcoming-site-changes/",
+      "title": "Upcoming site changes",
+      "description": "I'm preparing to change website hosts, and I anticipate that some existing URLs will break. In particular, due to technical restrictions, the new host won't support the current feed URLs and doesn't appear to support redirects. Please watch for this change and update your feed readers.",
+      "date": "2026-06-19",
+      "topics": [
+        "urls",
+        "rss"
+      ]
+    },
+    {
+      "link": "https://kurtmckee.org/2023/08/revitalizing-stalled-open-source-projects/",
+      "title": "Revitalizing stalled open source projects",
+      "description": "I recently encountered an open source project that hadn't received updates for a while. The issue tracker had ~200 open issues, ~70 open pull requests, and CI was partially failing. It's not uncommon for projects to go through lulls, and that's where this project was at. As is often the case, some person had posted an issue to ask \"Is this project still maintained?\" The person ended with this line: If there's any way I can help, please let me know. This post is a response to this very common ref",
+      "date": "2023-08-24",
+      "topics": [
+        "open-source",
+        "projects"
+      ]
+    },
+    {
+      "link": "https://kurtmckee.org/2023/05/build-wheels-to-go-faster/",
+      "title": "Test suite performance: Build wheels to go faster",
+      "description": "Python test suites on Windows typically run very slowly on my computer. For one of my projects, though, I noticed that setting up the test environment took significantly longer than executing the tests: py311: OK (12.19=setup[8.86]+cmd[3.33] seconds) py310: OK (9.66=setup[7.19]+cmd[2.47] seconds) py39: OK (12.17=setup[8.75]+cmd[3.42] seconds) py38: OK (12.05=setup[8.84]+cmd[3.20] seconds) This post is broken up into two sections: How I investigated slow setup times How to configure tox to avoid",
+      "date": "2023-05-24",
+      "topics": [
+        "testing",
+        "python"
+      ]
+    }
+  ]
+}

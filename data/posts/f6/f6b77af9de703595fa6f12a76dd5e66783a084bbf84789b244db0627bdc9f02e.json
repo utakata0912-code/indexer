@@ -1,0 +1,38 @@
+{
+  "url": "https://aogavrilov.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://aogavrilov.com/publications/inspectable-control/",
+      "title": "Inspectable Control for Structure-Preserving Software Regeneration",
+      "description": "Research question: How can a generative model modify selected parts of a program while preserving chosen elements of its coarse structure? Abstract: Software-engineering workflows such as constrained repair, staged refinement, and structure-preserving modification require control over what changes and what remains fixed. Token-level generation is a weak control surface for these operations because it constrains local surface text rather than the coarse structural invariants that software enginee",
+      "date": "2026-08-01",
+      "topics": [
+        "fault-tolerance",
+        "refactoring",
+        "compilers"
+      ],
+      "description_html": "Research question: How can a generative model modify selected parts of a program while preserving chosen elements of its coarse structure? Abstract: Software-engineering workflows such as constrained repair, staged refinement, and structure-preserving modification require control over what changes and what remains fixed. Token-level generation is a weak control surface for these operations because it constrains local surface text rather than the coarse structural invariants that software enginee…"
+    },
+    {
+      "link": "https://aogavrilov.com/publications/where-quality-breaks/",
+      "title": "Where Quality Breaks in Compressed Short-Text Generation: Staged Bottleneck Localization",
+      "description": "Research question: How can quality loss in a compressed text-generation pipeline be attributed separately to the codec and to the latent generator? Abstract: Compressed short-text generators can fail in two different places: the codec may discard information before generation starts, or the latent generator may produce weak codes. Without separating these failure modes, researchers can spend compute improving the wrong component. We study this problem in a controlled 64-to-16 TinyStories case st",
+      "date": "2026-07-31",
+      "topics": [
+        "compression",
+        "low-level-programming"
+      ],
+      "description_html": "Research question: How can quality loss in a compressed text-generation pipeline be attributed separately to the codec and to the latent generator? Abstract: Compressed short-text generators can fail in two different places: the codec may discard information before generation starts, or the latent generator may produce weak codes. Without separating these failure modes, researchers can spend compute improving the wrong component. We study this problem in a controlled 64-to-16 TinyStories case st…"
+    },
+    {
+      "link": "https://aogavrilov.com/research/discrete-latent-generation/",
+      "title": "How can AI edit code without regenerating the entire program?",
+      "description": "Code editing is not merely code generation with a shorter prompt: it combines an intended change with a preservation contract. This guide distinguishes full generation, automated program repair, infilling and edit models, grammar-constrained decoding, and hierarchical latent control. It explains how to evaluate outside-region change, editable-region freedom, syntax, structural invariants, functional evidence, diversity, and uncertainty without treating parse rate as proof of correctness.",
+      "date": "2026-07-30",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "Code editing is not merely code generation with a shorter prompt: it combines an intended change with a preservation contract. This guide distinguishes full generation, automated program repair, infilling and edit models, grammar-constrained decoding, and hierarchical latent control. It explains how to evaluate outside-region change, editable-region freedom, syntax, structural invariants, functional evidence, diversity, and uncertainty without treating parse rate as proof of correctness."
+    }
+  ]
+}

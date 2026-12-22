@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.gandalfk7.it/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.gandalfk7.it/posts/20261205_01_einkTablet/",
+      "title": "path to an eink tablet",
+      "description": "premise # I have a thing for e-ink displays and devices using that technology. I wish I could have a laptop with an e-ink display, this is a first timid step in that direction. This post is a work in progress and will be updated. goal TL;DR: version # finding an eink tablet that suits my needs of reading, organizing my days and accessing my kb. goal and history and considerations # for some time I had an ipad air 4th gen with a keyboard folio case from logitech which I tried to use as a pc repla",
+      "date": "2026-12-05",
+      "topics": [
+        "ipad",
+        "e-readers"
+      ],
+      "description_html": "<h1>premise <a href=\"https://blog.gandalfk7.it/posts/20261205_01_einkTablet/#premise\">#</a></h1> <p>I have a thing for e-ink displays and devices using that technology.</p> <p>I wish I could have a laptop with an e-ink display, this is a first timid step in that direction.</p> <p>This post is a work in progress and will be updated.</p> <h1>goal TL;DR: version <a href=\"https://blog.gandalfk7.it/posts/20261205_01_einkTablet/#goal-tl%3Bdr%3A-version\">#</a></h1> <p>finding an eink tablet that suits my needs of reading, organizing my days and accessing my kb.</p> <h1>goal and history and considerations <a href=\"https://blog.gandalfk7.it/posts/20261205_01_einkTablet/#goal-and-history-and-considerations\">#</a></h1> <p>for some time I had an ipad air 4th gen with a keyboard folio case from logitech which I tried to use as a pc repla…</p>"
+    },
+    {
+      "link": "https://blog.gandalfk7.it/posts/20261122_01_tailcat/",
+      "title": "tailcat",
+      "description": "goal # connecting 2 machines without exposing ports, the aim is to allow a proxmox host to backup to a proxmox backup server using tailcat tailcat is a tool that leverages tailscale network without crating a tailnet or additional steps in this guide we'll set it up with persistence se at the restart of the service the keys remain the same prerequisites # two linux machines, in my case two debian 13, which we will refer to as: server: the machine which hosts proxmox backup server and will be the",
+      "date": "2026-11-22",
+      "topics": [
+        "proxmox"
+      ],
+      "description_html": "<h1>goal <a href=\"https://blog.gandalfk7.it/posts/20261122_01_tailcat/#goal\">#</a></h1> <p>connecting 2 machines without exposing ports,<br> the aim is to allow a proxmox host to backup to a proxmox backup server using tailcat</p> <p>tailcat is a tool that leverages tailscale network without crating a tailnet or additional steps</p> <p>in this guide we'll set it up with persistence se at the restart of the service the keys remain the same</p> <h1>prerequisites <a href=\"https://blog.gandalfk7.it/posts/20261122_01_tailcat/#prerequisites\">#</a></h1> <p>two linux machines, in my case two debian 13, which we will refer to as:</p> <ul> <li>server: the machine which hosts proxmox backup server and will be the…</li></ul>"
+    },
+    {
+      "link": "https://blog.gandalfk7.it/posts/20260910_02_debian13upgradeWithNvidia/",
+      "title": "upgrade from deb12 to deb13 breaks my machines",
+      "description": "IPv6 # after the update from debian 12 to 13 I've encountered a strange issue on multiple machines after the full-upgrade reboot the system hanged in boot sequence throwing: job networking.service/start running (1m46s / no limit) Commenting iface eno1 inet6 auto in /etc/network/interfaces fixes boot because Proxmoxs ifupdown2 mistakenly combines it with the IPv4 DHCP stanza, starts an unnecessary dhclient -6 that never completes, and therefore leaves networking.service blocking the rest of the b",
+      "date": "2026-09-10",
+      "topics": [
+        "ipv6"
+      ],
+      "description_html": "<h1>IPv6 <a href=\"https://blog.gandalfk7.it/posts/20260910_02_debian13upgradeWithNvidia/#ipv6\">#</a></h1> <p>after the update from debian 12 to 13 I've encountered a strange issue on multiple machines</p> <p>after the full-upgrade reboot the system hanged in boot sequence throwing:</p> <pre><code>job networking.service/start running (1m46s / no limit)\n</code></pre> <p>Commenting <code>iface eno1 inet6 auto</code> in <code>/etc/network/interfaces</code> fixes boot because Proxmoxs ifupdown2 mistakenly combines it with the IPv4 DHCP stanza, starts an unnecessary dhclient -6 that never completes, and therefore leaves networking.service blocking the rest of the b…</p>"
+    }
+  ]
+}

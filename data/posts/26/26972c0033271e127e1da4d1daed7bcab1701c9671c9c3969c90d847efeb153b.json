@@ -1,0 +1,37 @@
+{
+  "url": "https://dev-jedi.hashnode.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://dev-jedi.hashnode.dev/why-cockroachdb",
+      "title": "Why CockroachDB?",
+      "description": "I've been taking a deep dive into distributed systems and their internals, and this blog is a result of that exploration. I've always been intrigued by the idea of CockroachDB. What makes it so resilient? What makes it different from a conventional relational database? And how does it manage to distribute data across multiple machines without compromising on consistency? This article is an attempt to understand these very questions. We'll start with the problem CockroachDB was designed to solve,",
+      "date": "2026-12-12",
+      "topics": [
+        "databases",
+        "distributed-systems"
+      ],
+      "description_html": "<p>I've been taking a deep dive into distributed systems and their internals, and this blog is a result of that exploration.</p> <p>I've always been intrigued by the idea of CockroachDB. What makes it so resilient? What makes it different from a conventional relational database? And how does it manage to distribute data across multiple machines without compromising on consistency?</p> <p>This article is an attempt to understand these very questions. We'll start with the problem CockroachDB was designed to solve,…</p>"
+    },
+    {
+      "link": "https://dev-jedi.hashnode.dev/backend-architecture-controllers-services-repositories-and-middlewares",
+      "title": "Backend Architecture: Controllers, Services, Repositories and Middlewares",
+      "description": "We've talked quite a bit about what happens when a request reaches our backend. We know about HTTP. We know how routing works. We know how data gets serialized and deserialized. We know about authentication, validation and transformation. But there's one question left: Where does all of this code actually live? If we put everything inside one giant function, technically the application might still work. But as the application grows, this becomes a nightmare to maintain. So backend applications u",
+      "date": "2026-09-28",
+      "topics": [
+        "frontend-backend",
+        "software"
+      ],
+      "description_html": "<p>We've talked quite a bit about what happens when a request reaches our backend. We know about HTTP. We know how routing works. We know how data gets serialized and deserialized. We know about authentication, validation and transformation.</p> <p>But there's one question left:</p> <blockquote> <p>Where does all of this code actually live?</p> </blockquote> <p>If we put everything inside one giant function, technically the application might still work. But as the application grows, this becomes a nightmare to maintain.</p> <p>So backend applications u…</p>"
+    },
+    {
+      "link": "https://dev-jedi.hashnode.dev/validations-and-transformations-for-backend-engineers",
+      "title": "Validations and Transformations for Backend Engineers",
+      "description": "So far in this series, we've talked about HTTP, routing, serialization, authentication, and how requests eventually reach our backend. But there's one assumption we've quietly been making: The data coming from the client is correct. And that's definitely not something a backend should assume. Imagine our API expects: { \"name\": \"Obi-Wan Kenobi\", \"age\": 38 } but receives: { \"name\": 66, \"age\": \"hello there\" } That's still perfectly valid JSON. The server can receive it. The JSON parser can deserial",
+      "date": "2026-09-01",
+      "topics": [
+        "json"
+      ],
+      "description_html": "<p>So far in this series, we've talked about HTTP, routing, serialization, authentication, and how requests eventually reach our backend.</p> <p>But there's one assumption we've quietly been making:</p> <blockquote> <p>The data coming from the client is correct.</p> </blockquote> <p>And that's definitely not something a backend should assume.</p> <p>Imagine our API expects:</p> <pre><code>{\n  \"name\": \"Obi-Wan Kenobi\",\n  \"age\": 38\n}\n</code></pre> <p>but receives:</p> <pre><code>{\n  \"name\": 66,\n  \"age\": \"hello there\"\n}\n</code></pre> <p>That's still perfectly valid JSON. The server can receive it. The JSON parser can deserial…</p>"
+    }
+  ]
+}

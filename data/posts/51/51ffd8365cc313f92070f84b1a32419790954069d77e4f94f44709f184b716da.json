@@ -1,0 +1,36 @@
+{
+  "url": "https://www.gpmidi.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.gpmidi.net/posts/2026/best-place-to-run-the-pa-mixer-from/",
+      "title": "Best Place To Run The PA Mixer From",
+      "description": "Always a nice place to set up a PA for an event!",
+      "date": "2026-05-05",
+      "topics": [
+        "local-events"
+      ],
+      "description_html": "<p>Always a nice place to set up a PA for an event! </p>"
+    },
+    {
+      "link": "https://www.gpmidi.net/posts/2026/scalar-tape-libraries-decrypting-gui-logins-updated-script/",
+      "title": "Scalar Tape Libraries - Decrypting GUI Logins - Updated Script",
+      "description": "Thanks to a curious reader there is now an updated version of the script from this post for decrypting the gui logins! Now with Python 3 support! (Yes, I'm old, I used Python 2 for the first version ;) import base64 import sys def decrypt(ep_b64, pk_b64): ep = base64.b64decode(ep_b64).decode(‘utf-8’) pk = base64.b64decode(pk_b64).decode(‘utf-8’) res = [] ln = 0 maxlen = 0 offset = 0 for i in range(len(ep)): if i == 0: maxlen = ord(ep[i]) - ord(pk[i]) elif i == 1: offset = ord(ep[i]) - ord(pk[i])",
+      "date": "2026-05-05",
+      "topics": [
+        "python",
+        "binary-encoding"
+      ],
+      "description_html": "<p>Thanks to a curious reader there is now an updated version of the script <a href=\"https://www.gpmidi.net/node/48\">from this post</a> for decrypting the gui logins! Now with Python 3 support! (Yes, I'm old, I used Python 2 for the first version ;)</p><pre><code>import base64\nimport sys\n<p>def decrypt(ep_b64, pk_b64):\nep = base64.b64decode(ep_b64).decode(‘utf-8’)\npk = base64.b64decode(pk_b64).decode(‘utf-8’)</p>\n<pre><code>res = []\nln = 0\nmaxlen = 0\noffset = 0\n\nfor i in range(len(ep)):\n if i == 0:\n maxlen = ord(ep[i]) - ord(pk[i])\n elif i == 1:\n offset = ord(ep[i]) - ord(pk[i])…</code></pre></code></pre>"
+    },
+    {
+      "link": "https://www.gpmidi.net/posts/2026/servers-2026/",
+      "title": "Servers (2026)",
+      "description": "My home server infra. Updated for 2026.",
+      "date": "2026-04-18",
+      "topics": [
+        "servers"
+      ],
+      "description_html": "My home server infra. Updated for 2026."
+    }
+  ]
+}

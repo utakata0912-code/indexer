@@ -1,0 +1,37 @@
+{
+  "url": "https://smhk.net/index.xml",
+  "posts": [
+    {
+      "link": "https://smhk.net/note/2026/04/dear-imgui-c/",
+      "title": "Using Dear ImGui from C",
+      "description": "These notes cover how to add Dear ImGui into an existing C project using the SDL3_Renderer backend. Since Dear ImGui is C++, we use the C bindings provided by Dear Bindings . The end result is a C application with a couple of example GUI windows. Bindings Since Dear ImGui is written in C++, we need some bindings to enable us to use it from C. Two popular options are: Dear Bindings cimgui Both of these take the Dear ImGui C++ source as input, and perform some processing to output C bindings.",
+      "date": "2026-04-29",
+      "topics": [
+        "sdks",
+        "windows-apps"
+      ],
+      "description_html": "<p>These notes cover how to add <em>Dear ImGui</em> into an existing C project using the SDL3_Renderer backend. Since <em>Dear ImGui</em> is C++, we use the C bindings provided by <em>Dear Bindings</em>. The <a href=\"https://smhk.net/note/2026/04/dear-imgui-c/#end-result\">end result</a> is a C application with a couple of example GUI windows.</p> <h2>Bindings</h2> <p>Since Dear ImGui is written in C++, we need some bindings to enable us to use it from C.</p> <p>Two popular options are:</p> <ul> <li><a href=\"https://github.com/dearimgui/dear_bindings\">Dear Bindings</a></li> <li><a href=\"https://github.com/cimgui/cimgui\">cimgui</a></li> </ul> <p>Both of these take the <em>Dear ImGui</em> C++ source as input, and perform some processing to output C bindings.</p>"
+    },
+    {
+      "link": "https://smhk.net/note/2025/11/firefox-profile-traditional-vs-fancy/",
+      "title": "Firefox Profile Nomenclature: Traditional vs Fancy",
+      "description": "As someone who has been using Firefox Profiles for years, I was initially excited by the announcement of the new profile management feature . It sounded like this was promoting the existing feature with a UI refresh. Confusingly, it’s a completely separate feature that shares the exact same name! Let’s invent some terminology so that we can be clear: Traditional Profiles These have been around for years. They are managed through about:profiles . Fancy Profiles : These began a gradual rollout 1 o",
+      "date": "2025-11-28",
+      "topics": [
+        "firefox",
+        "browsers"
+      ],
+      "description_html": "<p>As someone who has been using Firefox Profiles for years, I was initially excited by <a href=\"https://blog.mozilla.org/en/firefox/profile-management/\">the announcement</a> of the new <em>profile management feature</em>. It sounded like this was promoting the existing feature with a UI refresh.</p> <p><strong>Confusingly, it’s a completely separate feature that shares the exact same name!</strong></p> <p>Let’s invent some terminology so that we can be clear:</p> <ul> <li><em>Traditional Profiles</em> <ul> <li>These have been around for years.</li> <li>They are <a href=\"https://support.mozilla.org/en-US/kb/profile-manager-create-remove-switch-firefox-profiles\">managed</a> through <code>about:profiles</code>.</li> </ul> </li> <li><em>Fancy Profiles</em>: <ul> <li>These began a gradual rollout<a href=\"https://smhk.net/note/2025/11/firefox-profile-traditional-vs-fancy/#fn:1\">1</a> on 14…</li></ul></li></ul>"
+    },
+    {
+      "link": "https://smhk.net/note/2025/10/pixel-perfect-rendering-in-sdl2/",
+      "title": "Pixel Perfect Rendering in SDL2",
+      "description": "TL;DR: To ensure SDL2 rendering is pixel perfect, you must use “nearest pixel sampling” for the render quality, and mark the process as “DPI aware” on Windows. Enable nearest pixel sampling The scale quality must be set to \"0\" , which is nearest pixel sampling . SDL_SetHint ( SDL_HINT_RENDER_SCALE_QUALITY , \"0\" ); If set to \"1\" ( \"linear\" ) or \"2\" ( \"best\" ), SDL2 will use linear filtering when scaling textures, resulting in antialiasing . Set DPI aware on Windows Windows 10 may automatically ap",
+      "date": "2025-10-10",
+      "topics": [
+        "pixels"
+      ],
+      "description_html": "<p><em>TL;DR: To ensure SDL2 rendering is pixel perfect, you must use “nearest pixel sampling” for the render quality, and mark the process as “DPI aware” on Windows.</em></p> <h2>Enable nearest pixel sampling</h2> <p>The <a href=\"https://wiki.libsdl.org/SDL2/SDL_HINT_RENDER_SCALE_QUALITY\">scale quality</a> must be set to <code>\"0\"</code>, which is <em>nearest pixel sampling</em>.</p> <pre><code>SDL_SetHint(SDL_HINT_RENDER_SCALE_QUALITY, \"0\");</code></pre> <p>If set to <code>\"1\"</code> (<code>\"linear\"</code>) or <code>\"2\"</code> (<code>\"best\"</code>), SDL2 will use linear filtering when scaling textures, <a href=\"https://stackoverflow.com/questions/19859891/sdl2-antialiasing\">resulting in antialiasing</a>.</p> <h2>Set DPI aware on Windows</h2> <p>Windows 10 may automatically apply <a href=\"https://stackoverflow.com/a/52028160/3190803\">a scali…</a></p>"
+    }
+  ]
+}

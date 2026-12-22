@@ -1,0 +1,34 @@
+{
+  "url": "https://dustinsmith.info/index.xml",
+  "posts": [
+    {
+      "link": "https://dustinsmith.info/blog/comet-1-2-delta-release/",
+      "title": "Native Delta Lake Reads Ship in DataFusion Comet 1.2.0. Here's How to Run Them",
+      "description": "In August, I wrote about what the native Delta read path does , and in October, about the 58 days it took to merge . Both promised a follow-up once you could run it. Comet 1.2.0 is out , and it’s the first release that can read a Delta table natively, with a small caveat. That’s why this post is mostly a guide. Part of the feature is in the jar you already download from Maven, and the rest you build yourself. It’s a small build, a couple of minutes in Docker, and after it, I’ll walk through runn",
+      "date": "2026-11-02",
+      "topics": [
+        "lakes",
+        "maven"
+      ],
+      "description_html": "<p>In August, I wrote about <a href=\"https://dustinsmith.info/blog/comet-delta-native-scan/\">what the native Delta read path does</a>, and in October, about <a href=\"https://dustinsmith.info/blog/comet-delta-58-days-to-merge/\">the 58 days it took to merge</a>. Both promised a follow-up once you could run it. <a href=\"https://datafusion.apache.org/blog/output/2026/11/02/datafusion-comet-1.2.0/\">Comet 1.2.0 is out</a>, and it’s the first release that can read a Delta table natively, with a small caveat.</p> <p>That’s why this post is mostly a guide. Part of the feature is in the jar you already download from Maven, and the rest you build yourself. It’s a small build, a couple of minutes in Docker, and after it, I’ll walk through running…</p>"
+    },
+    {
+      "link": "https://dustinsmith.info/blog/comet-delta-58-days-to-merge/",
+      "title": "58 Days to Merge: Getting Native Delta Lake Into DataFusion Comet",
+      "description": "In August, I wrote about what the native Delta read path does : why Comet turned away every Delta table, and how a Delta query can reuse Comet’s parquet scan with deletion vectors (the bitmaps Delta uses to mark rows deleted without rewriting the file) applied inside it. This one is about what it took to get it accepted. apache/datafusion-comet#5365 opened on August 15 and merged on October 13, 58 days later. Along the way, the PR collected 336 comments between the review threads and the convers",
+      "date": "2026-10-13",
+      "topics": [],
+      "description_html": "<p>In August, I wrote about <a href=\"https://dustinsmith.info/blog/comet-delta-native-scan/\">what the native Delta read path does</a>: why Comet turned away every Delta table, and how a Delta query can reuse Comet’s parquet scan with deletion vectors (the bitmaps Delta uses to mark rows deleted without rewriting the file) applied inside it. This one is about what it took to get it accepted.</p> <p><a href=\"https://github.com/apache/datafusion-comet/pull/5365\">apache/datafusion-comet#5365</a> opened on August 15 and merged on October 13, 58 days later. Along the way, the PR collected 336 comments between the review threads and the conversa…</p>"
+    },
+    {
+      "link": "https://dustinsmith.info/blog/comet-1-1-per-task-costs/",
+      "title": "Pay Once, Not Per Task: Four Repeated Costs Comet 1.1.0 Stopped Paying",
+      "description": "Apache DataFusion Comet 1.1.0 is out: 398 commits from 40 contributors in the seven weeks since 1.0.0. The project’s release post walks through the big features, like native Iceberg writes, Celeborn remote shuffle and S3 credential handling, and the 1.1.0 changelog has everything else. My last two posts were about reading less data: page indexes that EMR and Glue ignore , and a native Delta scan that respects them. This one is about a different kind of waste, one that has nothing to do with how",
+      "date": "2026-10-07",
+      "topics": [
+        "commit-stats"
+      ],
+      "description_html": "<p><a href=\"https://github.com/apache/datafusion-comet/releases/tag/1.1.0\">Apache DataFusion Comet 1.1.0</a> is out: 398 commits from 40 contributors in the seven weeks since 1.0.0. The project’s <a href=\"https://datafusion.apache.org/blog/output/2026/10/01/datafusion-comet-1.1.0/\">release post</a> walks through the big features, like native Iceberg writes, Celeborn remote shuffle and S3 credential handling, and the <a href=\"https://datafusion.apache.org/comet/changelog/1.1.0.html\">1.1.0 changelog</a> has everything else.</p> <p>My last two posts were about reading less data: <a href=\"https://dustinsmith.info/blog/aws-parquet-column-index/\">page indexes that EMR and Glue ignore</a>, and <a href=\"https://dustinsmith.info/blog/comet-delta-native-scan/\">a native Delta scan</a> that respects them. This one is about a different kind of waste, one that has nothing to do with how m…</p>"
+    }
+  ]
+}

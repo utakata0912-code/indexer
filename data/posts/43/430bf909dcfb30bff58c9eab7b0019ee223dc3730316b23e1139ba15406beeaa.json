@@ -1,0 +1,36 @@
+{
+  "url": "https://kenhys.hatenablog.jp/feed/category/PlanetDebian",
+  "posts": [
+    {
+      "link": "https://kenhys.hatenablog.jp/entry/2026/12/19/191922",
+      "title": "grpc-java breaks bazel-bootstrap on Debian unstable",
+      "description": "bazel-bootstrap in Debian unstable stopped working in December 2026. bazel (build toolchain) exits with Server crashed during startup , and the server log shows why: java.lang.UnsupportedOperationException at io.grpc.netty.AbstractHttp2Headers.iterator(AbstractHttp2Headers.java:500) at io.netty.handler.codec.http2.DefaultHttp2ConnectionDecoder.validatePseudoHeadersDirection(...) Debian's libgrpc-java 1.41.3 does not implement Http2Headers.iterator() , which Netty 4.1.140 now calls for RFC 9113 p",
+      "date": "2026-12-19",
+      "topics": [
+        "bazel"
+      ],
+      "description_html": "<p><code>bazel-bootstrap</code> in Debian unstable stopped working in December 2026. <code>bazel</code> (build toolchain) exits with <code>Server crashed during startup</code>, and the server log shows why:</p> <pre>java.lang.UnsupportedOperationException\n        at io.grpc.netty.AbstractHttp2Headers.iterator(AbstractHttp2Headers.java:500)\n        at io.netty.handler.codec.http2.DefaultHttp2ConnectionDecoder.validatePseudoHeadersDirection(...)</pre> <p>Debian's <code>libgrpc-java</code> 1.41.3 does not implement <code>Http2Headers.iterator()</code>, which Netty 4.1.140 now calls for RFC 9113 pse…</p>"
+    },
+    {
+      "link": "https://kenhys.hatenablog.jp/entry/2026/12/04/202325",
+      "title": "dh-bazel has been accepted into the Debian archive",
+      "description": "Introduction dh-bazel , a debhelper buildsystem for packaging software that uses Bazel, has been accepted into the Debian archive. Version 0.10.1 is now available in Debian unstable. With dh-bazel now available in unstable, I can update Mozc's Debian packaging to use it for the Bazel build. I have been developing dh-bazel for several months as part of my effort to package newer versions of Mozc with Bazel. The project has gone through several iterations since the initial prototype. Before the fi",
+      "date": "2026-12-04",
+      "topics": [
+        "bazel",
+        "debian"
+      ],
+      "description_html": "<h2>Introduction</h2> <p><code>dh-bazel</code>, a debhelper buildsystem for packaging software that uses Bazel, has been accepted into the Debian archive. Version 0.10.1 is now available in Debian unstable.</p> <p>With <code>dh-bazel</code> now available in unstable, I can update Mozc's Debian packaging to use it for the Bazel build.</p> <p>I have been developing <code>dh-bazel</code> for several months as part of my effort to package newer versions of Mozc with Bazel. The project has gone through several iterations since the initial prototype. Before the fir…</p>"
+    },
+    {
+      "link": "https://kenhys.hatenablog.jp/entry/2026/10/07/214713",
+      "title": "Testing Japanese IMEs on virtual desktops with virt-japanese-desktop",
+      "description": "Japanese input method editors (IMEs) such as Mozc are essential for typing Japanese (yes, skk, anthy and more, but it's out-of-scope in this article). Testing them is a surprisingly fiddly job: an IME behaves differently depending on the desktop environment (GNOME, KDE, Xfce, Budgie), the input framework (ibus, fcitx5, uim), and the Wayland or X11 session. Setting up a fresh VM for every combination from scratch is slow and repetitive, and breaking your host's environment while experimenting is",
+      "date": "2026-10-07",
+      "topics": [
+        "japanese"
+      ],
+      "description_html": "<p>Japanese input method editors (IMEs) such as <strong>Mozc</strong> are essential for typing Japanese (yes, skk, anthy and more, but it's out-of-scope in this article). Testing them is a surprisingly fiddly job: an IME behaves differently depending on the desktop environment (GNOME, KDE, Xfce, Budgie), the input framework (ibus, fcitx5, uim), and the Wayland or X11 session. Setting up a fresh VM for every combination from scratch is slow and repetitive, and breaking your host's environment while experimenting is…</p>"
+    }
+  ]
+}

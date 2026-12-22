@@ -1,0 +1,38 @@
+{
+  "url": "https://x3ro.de/atom.xml",
+  "posts": [
+    {
+      "link": "https://x3ro.de/ditching-github/",
+      "title": "Ditching GitHub",
+      "description": "While somewhat late to the party, I’ve also decided to divest from GitHub for my code-hosting needs. Much has been written about why one might not feel comfortable on GitHub these days, and there are many good reasons to not use the platform: As many other companies embracing AI, Microsoft/GitHub are training their models based on code and other data that does not belong to them. For example, GitHub Copilot is trained exclusively on projects hosted on GitHub, and completely ignores copyleft lice",
+      "date": "2026-01-17",
+      "topics": [
+        "github"
+      ],
+      "description_html": "<p>While somewhat late to the party, I’ve also decided to divest from GitHub for my code-hosting needs. Much has been written about why one might not feel comfortable on GitHub these days, and there are many good reasons to not use the platform:</p> <ul> <li> <p>As many other companies embracing AI, Microsoft/GitHub are training their models based on code and other data that does not belong to them. For example, GitHub Copilot is trained exclusively on projects hosted on GitHub, and completely ignores copyleft lice…</p></li></ul>"
+    },
+    {
+      "link": "https://x3ro.de/fixing-slow-tcp-traffic-over-tailscale/",
+      "title": "Fixing slow TCP traffic over Tailscale",
+      "description": "When making my home NAS reachable via Tailscale I experienced very slow TCP speeds, but only when uploading from the NAS and only when going through the Tailscale tunnel. The journey I was trying to get some data from my NAS, and noticed that the connection seemed quite slow, around 8-10 MBit. I started out by making sure that this is not an issue with my internet connection. I ran the following from various machines on that network, and got consistent results: $ docker run --rm moutten/speedtes",
+      "date": "2026-01-08",
+      "topics": [
+        "tailscale",
+        "network-troubleshooting",
+        "internet-speed"
+      ],
+      "description_html": "<p>When making my home NAS reachable via Tailscale I experienced very slow TCP speeds, but only when uploading from the NAS and only when going through the Tailscale tunnel.</p> <h3>The journey</h3> <p>I was trying to get some data from my NAS, and noticed that the connection seemed quite slow, around 8-10 MBit. I started out by making sure that this is not an issue with my internet connection. I ran the following from various machines on that network, and got consistent results:</p> <pre><code>$ docker run --rm moutten/speedtes…</code></pre>"
+    },
+    {
+      "link": "https://x3ro.de/photoview-on-a-synology-nas/",
+      "title": "Photoview on a Synology NAS",
+      "description": "Getting Photoview to work properly on my Synology NAS was a bit of a hassle, so I’m documenting it here for posterity. I won’t go into detail here about how to set up docker on a Synology NAS . Also, I’m using sqlite as the database, because everything else seemed like overkill for my use-case. The problem: No matter how I mounted my photos, they were always mounted with rwx permissions only for the user. This didn’t work for me because the photos weren’t all owned by the same user. I’m not sure",
+      "date": "2026-01-01",
+      "topics": [
+        "nas",
+        "photo-storage"
+      ],
+      "description_html": "<p>Getting <a href=\"https://github.com/photoview/photoview\">Photoview</a> to work properly on my Synology NAS was a bit of a hassle, so I’m documenting it here for posterity.</p> I won’t go into detail here about how to <a href=\"https://davejansen.com/manage-docker-without-needing-sudo-on-your-synology-nas/\">set up docker on a Synology NAS</a>. Also, I’m using sqlite as the database, because everything else seemed like overkill for my use-case. <p><strong>The problem:</strong> No matter how I mounted my photos, they were always mounted with <code>rwx</code> permissions only for the user. This didn’t work for me because the photos weren’t all owned by the same user. I’m not sure…</p>"
+    }
+  ]
+}

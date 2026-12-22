@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.tty8.org/feeds/all.atom",
+  "posts": [
+    {
+      "link": "https://blog.tty8.org/posts/2026-09-06-notes-from-migrating-to-a-new-computer.html",
+      "title": "Notes from migrating to a new computer",
+      "description": "A few weeks back, my trusty Dell 7577 started making a loud whirring noise. Replacing the faulty fan made the machine quieter, but didn’t fix it completely. After discovering it’s a known problem with this model , I added some space between the fan and the plate it’s mounted on, but that only changed the pitch of the sound. This laptop has two fans actually, and I can browse Internet with one disabled, but heavy workloads like compiling programs overwhelms the cooling system and CPU reaches 80°C",
+      "date": "2026-09-06",
+      "topics": [
+        "cooling-fans",
+        "laptops"
+      ],
+      "description_html": "<p>A few weeks back, my trusty Dell 7577 started making a loud whirring noise. Replacing the faulty fan made the machine quieter, but didn’t fix it completely. After discovering <a href=\"https://www.reddit.com/r/Dell/comments/zoe63y/inspiron_7577_left_fan_noise/\">it’s a known problem with this model</a>, I added some space between the fan and the plate it’s mounted on, but that only changed the pitch of the sound.</p> <p>This laptop has <em>two</em> fans actually, and I can browse Internet with one disabled, but heavy workloads like compiling programs overwhelms the cooling system and CPU reaches 80°C…</p>"
+    },
+    {
+      "link": "https://blog.tty8.org/posts/2026-09-03-how-to-power-limit-nvidia-cards-on-boot-in-debian.html",
+      "title": "How to power-limit NVIDIA cards on boot in Debian",
+      "description": "There is an ocean of blog posts about running nvidia-smi --power-limit on boot, but they lack Debian’s specifics and may employ SysV-style hacks like running the command on a timer. This post is going to show The Proper Way™. Power limit is part of the driver state, but that state is dropped when no-one is using the driver, e.g. if the GPU is used for occasional compute rather than video output. NVIDIA provides two ways to make the driver state persistent. Debian uses one, and every post out the",
+      "date": "2026-09-03",
+      "topics": [
+        "nvidia",
+        "gpu"
+      ],
+      "description_html": "<p>There is an ocean of blog posts about running <code>nvidia-smi --power-limit</code> on boot, but they lack Debian’s specifics and may employ SysV-style hacks like running the command on a timer. This post is going to show The Proper Way™.</p> <p>Power limit is part of the driver state, but that state is dropped when no-one is using the driver, e.g. if the GPU is used for occasional compute rather than video output. NVIDIA provides two ways to make the driver state persistent. Debian uses one, and every post out the…</p>"
+    },
+    {
+      "link": "https://blog.tty8.org/posts/2026-08-07-if-you-like-it-put-your-name-in-maintainers.html",
+      "title": "If you like it, put your name in MAINTAINERS",
+      "description": "If the FLOSS project you like seems unmaintained, nominate yourself. The only hard requirements are time and will to do the work. Skill is, in my opinion, a secondary concern; there’s probably a lot you don’t know, but I assure you there’d be plenty of chances to learn. This is apropos to LightDM being effectively unmaintained a few years back (via LWN ): I had hoped that someone might come forward who wanted to maintain it but I haven’t seen any interest (though I have also not actively tried t",
+      "date": "2026-08-07",
+      "topics": [],
+      "description_html": "<p>If the FLOSS project you like seems unmaintained, nominate yourself. The only hard requirements are time and will to do the work. Skill is, in my opinion, a secondary concern; there’s probably a lot you don’t know, but I assure you there’d be plenty of chances to learn.</p> <p>This is apropos to <a href=\"https://discourse.ubuntu.com/t/current-status-of-lightdm/29048/17\">LightDM being effectively unmaintained</a> a few years back (via <a href=\"https://lwn.net/Articles/1087759/\">LWN</a>):</p> <blockquote> <p>I had hoped that someone might come forward who wanted to maintain it but I haven’t seen any interest (though I have also not actively tried to…</p></blockquote>"
+    }
+  ]
+}

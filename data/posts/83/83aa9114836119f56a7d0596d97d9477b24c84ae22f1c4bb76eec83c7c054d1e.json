@@ -1,0 +1,35 @@
+{
+  "url": "https://alexalejandre.com/index.xml",
+  "posts": [
+    {
+      "link": "https://alexalejandre.com/notes/my-work-on-janet/",
+      "title": "State of Janet",
+      "description": "December 2026 Writing a tutorial and docs for gistish, a VSA/hyperdimensional programming library in Janet, which is fairly performant (built on varray ). I’m polishing up the stuff which interacts with my logic programming library etc. Chipping away at Janet performance optimization ideas (I spent a few weeks playing with the parser, garbage collector etc. and burnt out on the curiosity side, so now I’m polishing up the ones which show the biggest changes.) 5 ideas ended up breaking code I wasn",
+      "date": "2026-12-09",
+      "topics": [
+        "programming"
+      ],
+      "description_html": "<h1>December 2026 </h1><ul> <li>Writing a <a href=\"https://alexalejandre.com/programming/lisp/gistish-intro/\">tutorial</a> and docs for <a href=\"https://codeberg.org/veqq/gistish\">gistish, a VSA/hyperdimensional programming</a> library in Janet, which is fairly performant (built on <a href=\"https://codeberg.org/veqq/varray\">varray</a>). I’m polishing up the stuff which interacts with my <a href=\"https://codeberg.org/veqq/declarative-dsls\">logic programming library</a> etc.</li> <li>Chipping away at Janet performance optimization ideas (I spent a few weeks playing with the parser, garbage collector etc. and burnt out on the curiosity side, so now I’m polishing up the ones which show the biggest changes.) 5 ideas ended up breaking code I wasn’…</li></ul>"
+    },
+    {
+      "link": "https://alexalejandre.com/notes/state-of-janet/",
+      "title": "State of Janet",
+      "description": "Garbage Collection if Janet uses mark-sweep and calls malloc for every single cons, etc, but that suggests they’re leaving a lot on the table by not taking more direct control of memory layout and their memory management strategy - prevognsen Janet does not have cons, but works on arrays, hash maps etc. Nevertheless, every single object does get its own malloc… There were some original sins, perhaps made from ignorance (and certainly not expecting an actual user base to appear) mixed in with a d",
+      "date": "2026-12-09",
+      "topics": [
+        "memory-management"
+      ],
+      "description_html": "<h3><a href=\"https://alexalejandre.com/notes/state-of-janet/#garbage-collection\"></a>Garbage Collection </h3><blockquote> <p>if Janet uses mark-sweep and calls malloc for every single cons, etc, but that suggests they’re leaving a lot on the table by not taking more direct control of memory layout and their memory management strategy - <a href=\"https://lobste.rs/c/e5egg4\">prevognsen</a></p> </blockquote> <p>Janet does not have cons, but works on arrays, hash maps etc. Nevertheless, every single object does get its own malloc… There were some original sins, perhaps made from ignorance (and certainly not expecting an actual user base to appear) mixed in with a d…</p>"
+    },
+    {
+      "link": "https://alexalejandre.com/programming/lisp/gistish-intro/",
+      "title": "Introduction to Hyperdimensional Computing with Gistish",
+      "description": "Gistish is a vector symbolic architecture (VSA) (also known as hyperdimensional computing) library for Janet. But what is that? Tutorial A hypervector (HV) is an array of 10,000 random 1 s and -1 s. (g/hv :usa) uses :usa as the seed to always make the same HV, so :usa is the HV. To store facts, combine HVs: (g/bind (g/hv :capital) (g/hv :washington)) makes an HV for “capital is washington”. g/bind is its own inverse, so binding “capital is washington” with (g/hv :capital) gives you (g/hv :washin",
+      "date": "2026-12-05",
+      "topics": [
+        "computing"
+      ],
+      "description_html": "<p><a href=\"https://codeberg.org/veqq/gistish\">Gistish</a> is a vector symbolic architecture (VSA) (also known as hyperdimensional computing) library for Janet. But what is that?</p> <h2><a href=\"https://alexalejandre.com/programming/lisp/gistish-intro/#tutorial\"></a>Tutorial </h2><p>A hypervector (HV) is an array of 10,000 random <code>1</code>s and <code>-1</code>s. <code>(g/hv :usa)</code> uses <code>:usa</code> as the seed to always make the same HV, so <code>:usa</code> <em>is</em> the HV. To store facts, combine HVs: <code>(g/bind (g/hv :capital) (g/hv :washington))</code> makes an HV for “capital is washington”. <code>g/bind</code> is its own inverse, so binding “capital is washington” with <code>(g/hv :capital)</code> gives you <code>(g/hv :washingt…</code></p>"
+    }
+  ]
+}

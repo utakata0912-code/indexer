@@ -1,0 +1,35 @@
+{
+  "url": "https://n0w0n.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://n0w0n.com/post/libmseed_in_go_without_cgo",
+      "title": "How I Kept the Original C Library and Dropped CGO: Porting libmseed to Go with wazero",
+      "description": "If I hand you a minute of ground motion sampled at 100 Hz, you have 6,000 numbers. Write them to a miniSEED file and read them back, and you should still have 6,000 numbers, from the same station, starting at the same time. What you shouldn't need is my C compiler. libmseed already knows how to read and write these seismic waveform records. I wanted that implementation in a Go program without asking everyone who builds the program to install a C toolchain for their target platform. Rewriting the",
+      "date": "2026-12-03",
+      "topics": [
+        "c-programming",
+        "software-libraries",
+        "software"
+      ],
+      "description_html": "<p>If I hand you a minute of ground motion sampled at 100 Hz, you have 6,000 numbers. Write them to a miniSEED file and read them back, and you should still have 6,000 numbers, from the same station, starting at the same time. What you shouldn't need is my C compiler.</p> <p><a href=\"https://github.com/EarthScope/libmseed\">libmseed</a> already knows how to read and write these seismic waveform records. I wanted that implementation in a Go program without asking everyone who builds the program to install a C toolchain for their target platform. Rewriting the…</p>"
+    },
+    {
+      "link": "https://n0w0n.com/post/seiscomp_plugin_impl_in_go",
+      "title": "No C, No Python, No Problem: Writing a SeisComP Plugin in Pure Go",
+      "description": "It has been a few months since I left Seeed Studio and started working on my own business, AnyShake Project , a open-source project targeted at Raspberry Shake and other similar products. As part of building a complete seismograph solution — both hardware and software — I knew from the beginning that integration with SeisComP was a must. It's one of the most widely used tools in professional seismology for real-time monitoring, data acquisition, and event detection. However, most SeisComP plugin",
+      "date": "2025-09-24",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>It has been a few months since I left Seeed Studio and started working on my own business, <a href=\"https://anyshake.org\">AnyShake Project</a>, a open-source project targeted at Raspberry Shake and other similar products.</p> <p>As part of building a complete seismograph solution — both hardware and software — I knew from the beginning that integration with SeisComP was a must. It's one of the most widely used tools in professional seismology for real-time monitoring, data acquisition, and event detection. However, most SeisComP plugins…</p>"
+    },
+    {
+      "link": "https://n0w0n.com/post/the_60000_usd_patch_is_a_triumph",
+      "title": "The $60,000 Patch: A Newcomer's One-Week Triumph",
+      "description": "In mid-October, after three rounds of assessments and interviews, I finally get a work from a company that specializing in open-source IoT and embedded development. As an application engineer at this company, my responsibilities include building libraries, maintaining product documentation on the wiki, and creating customized demos for various edge computing devices. Just a few days into the role, I learned about a legacy issue with one of the products. Specifically, the RS485 interfaces had a c",
+      "date": "2025-01-21",
+      "topics": [],
+      "description_html": "<p>In mid-October, after three rounds of assessments and interviews, I finally get a work from a company that specializing in open-source IoT and embedded development.</p> <p>As an application engineer at this company, my responsibilities include building libraries, maintaining product documentation on the wiki, and creating customized demos for various edge computing devices. Just a few days into the role, I learned about a legacy issue with one of the products. Specifically, the RS485 interfaces had a c…</p>"
+    }
+  ]
+}

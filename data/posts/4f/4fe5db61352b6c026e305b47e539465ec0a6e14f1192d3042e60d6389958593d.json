@@ -1,0 +1,39 @@
+{
+  "url": "https://kolistat.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://kolistat.com/blog/bedevere-duckdb-monthly-46/",
+      "title": "Bedevere in DuckDB Monthly #46",
+      "description": "DuckDB Monthly #46, the newsletter Simon writes for MotherDuck, went out on 18 October and Bedevere is in there. Thank you, Simon! The item describes it as \"a local-first viewer that utilizes DuckDB-WASM\", which is correct, but it's not the full story. What Bedevere is Bedevere opens the files a statistician (or a clinical programmer) is usually handed: SAS ( sas7bdat and xpt ), SPSS ( sav ), Stata ( dta ), Parquet, Excel, and CSV. You can query them with SQL, sort and filter a grid that handles",
+      "date": "2026-10-22",
+      "topics": [
+        "duckdb",
+        "data-analysis"
+      ],
+      "description_html": "<p>DuckDB Monthly #46, the newsletter Simon writes for MotherDuck, went out on 18 October and <a href=\"https://bedeverewise.app\">Bedevere</a> is in there. Thank you, Simon! The item describes it as \"a local-first viewer that utilizes DuckDB-WASM\", which is correct, but it's not the full story.</p> <h2><a href=\"https://kolistat.com/blog/bedevere-duckdb-monthly-46/#what-bedevere-is\">What Bedevere is</a></h2> <p>Bedevere opens the files a statistician (or a clinical programmer) is usually handed: SAS (<code>sas7bdat</code> and <code>xpt</code>), SPSS (<code>sav</code>), Stata (<code>dta</code>), Parquet, Excel, and CSV. You can query them with SQL, sort and filter a grid that handles milli…</p>"
+    },
+    {
+      "link": "https://kolistat.com/blog/bedevere-0-15/",
+      "title": "Bedevere 0.15: what changed since June",
+      "description": "Bedevere is our SQL data viewer for SAS, SPSS, Stata, Parquet, Excel, and CSV files. It runs DuckDB in your browser, so the file you open never leaves your machine. Since June it has had three releases: v0.13 , v0.14 , and v0.15 , which shipped on 5 September with the desktop beta. Here is what changed, with two live demos you can edit. Every entry is in the changelog . The Statistical Report look v0.14 gave Bedevere the same identity as this site. The default theme is now Paper : warm paper and",
+      "date": "2026-09-23",
+      "topics": [
+        "databases",
+        "duckdb",
+        "changelogs"
+      ],
+      "description_html": "<p><a href=\"https://bedeverewise.app\">Bedevere</a> is our SQL data viewer for SAS, SPSS, Stata, Parquet, Excel, and CSV files. It runs DuckDB in your browser, so the file you open never leaves your machine. Since June it has had three releases: <strong>v0.13</strong>, <strong>v0.14</strong>, and <strong>v0.15</strong>, which shipped on 5 September with the desktop beta. Here is what changed, with two live demos you can edit. Every entry is in the <a href=\"https://github.com/KoliStat/bedevere-wise/blob/main/CHANGELOG.md\">changelog</a>.</p> <h2><a href=\"https://kolistat.com/blog/bedevere-0-15/#the-statistical-report-look\">The Statistical Report look</a></h2> <p>v0.14 gave Bedevere the same identity as this site. The default theme is now <strong>Paper</strong>: warm paper and ink,…</p>"
+    },
+    {
+      "link": "https://kolistat.com/blog/the-stats-duck-v0-7/",
+      "title": "the-stats-duck v0.7 — a regression in every GROUP BY",
+      "description": "the-stats-duck — our open-source DuckDB extension for statistics — just shipped v0.7.0 , and it's now a one-line install from the DuckDB community extensions (see below). v0.6 taught DuckDB to fit a regression: lm took an R-style formula and gave you back a coefficient table for the whole query. Good for one model. But clinical trial work is rarely just one model — it's usually one model per site , per arm , per cohort — and the standard errors you report had better survive a reviewer who knows",
+      "date": "2026-07-06",
+      "topics": [
+        "duckdb",
+        "statistics"
+      ],
+      "description_html": "<p><code>the-stats-duck</code> — our open-source DuckDB extension for statistics — just shipped <strong><a href=\"https://github.com/KoliStat/the-stats-duck/releases/tag/v0.7.0\">v0.7.0</a></strong>, and it's now a one-line install from the <a href=\"https://duckdb.org/community_extensions/extensions/stats_duck\">DuckDB community extensions</a> (see below).</p> <p>v0.6 taught DuckDB to fit a regression: <a href=\"https://kolistat.com/blog/the-stats-duck-v0-6-0/\"><code>lm</code></a> took an R-style formula and gave you back a coefficient table for the whole query. Good for one model. But clinical trial work is rarely just one model — it's usually <em>one model per site</em>, <em>per arm</em>, <em>per cohort</em> — and the standard errors you report had better survive a reviewer who knows the…</p>"
+    }
+  ]
+}

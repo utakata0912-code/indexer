@@ -1,0 +1,37 @@
+{
+  "url": "https://brianvia.blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://brianvia.blog/posts/optimal-samba-nfs-settings-macos-linux-file-sharing/",
+      "title": "Optimal Samba and NFS settings for macOS ↔ Linux file-sharing performance",
+      "description": "Here’s some optimal Samba and NFS settings for the best macOS ↔ Linux file-sharing performance. Linux server — Samba /etc/samba/smb.conf [global] server min protocol = SMB3_00 server multi channel support = yes smb encrypt = off server signing = disabled ea support = yes vfs objects = catia fruit streams_xattr fruit:aapl = yes fruit:metadata = stream fruit:model = MacSamba fruit:copyfile = yes fruit:posix_rename = yes fruit:zero_file_id = yes fruit:veto_apple_double = no fruit:wipe_intentionally",
+      "date": "2026-09-15",
+      "topics": [
+        "samba"
+      ],
+      "description_html": "<p>Here’s some optimal Samba and NFS settings for the best macOS ↔ Linux file-sharing performance.</p> <h2>Linux server — Samba</h2> <p><code>/etc/samba/smb.conf</code></p> <pre><code>[global]\n    server min protocol = SMB3_00\n    server multi channel support = yes\n    smb encrypt = off\n    server signing = disabled\n    ea support = yes\n    vfs objects = catia fruit streams_xattr\n    fruit:aapl = yes\n    fruit:metadata = stream\n    fruit:model = MacSamba\n    fruit:copyfile = yes\n    fruit:posix_rename = yes\n    fruit:zero_file_id = yes\n    fruit:veto_apple_double = no\n    fruit:wipe_intentionally…</code></pre>"
+    },
+    {
+      "link": "https://brianvia.blog/posts/prebaking-sandbox-images-for-claude-code/",
+      "title": "Sub 1s start time using Cloudflare Sandboxes with pre-built images",
+      "description": "⚠️ Since publishing: Cloudflare added a backup/restore API for sandboxes — setup once, snapshot to R2, restore in ~2s. Evaluate that before using a prebuilt docker image. A while back (before the claude -p pricing change) I was using Cloudflare Sandboxes to spin up ephemeral workspaces to triage issues i’d see in our errors slack channel. It was an API invocable LLM workspace (think a home built Devin). The idea was to just spawn off a task into a cloud workspace, come back to a finished PR or a",
+      "date": "2026-06-10",
+      "topics": [
+        "cloudflare",
+        "docker"
+      ],
+      "description_html": "<blockquote> <p>⚠️ Since publishing: Cloudflare added a <a href=\"https://developers.cloudflare.com/sandbox/guides/backup-restore/\">backup/restore API</a> for sandboxes — setup once, snapshot to R2, restore in ~2s. Evaluate that before using a prebuilt docker image.</p> </blockquote> <p>A while back (before the <code>claude -p</code> pricing change) I was using Cloudflare Sandboxes to spin up ephemeral workspaces to triage issues i’d see in our errors slack channel. </p> <p>It was an API invocable LLM workspace (think a home built Devin). The idea was to just spawn off a task into a cloud workspace, come back to a finished PR or a…</p>"
+    },
+    {
+      "link": "https://brianvia.blog/posts/coding-agents-have-inverted-constraints/",
+      "title": "Coding agents have inverted the constraints",
+      "description": "Writing the software used to be the slow part. It was always the easy part (most smart people knew this), but depending on your skill level, it was typically the slow part. At least in my opinion. Picture a double sided funnel, on the left, requirements go in, in the middle is writing software, on the right is product validation. The tightest point of that funnel probably used to be when the software was being written. Requirements gathering and ideation could be done typically faster than the s",
+      "date": "2026-01-21",
+      "topics": [
+        "software-engineering",
+        "ai-coding"
+      ],
+      "description_html": "<p>Writing the software used to be the slow part. It was always the easy part (most smart people knew this), but depending on your skill level, it was typically the slow part. At least in my opinion.</p> <p>Picture a double sided funnel, on the left, requirements go in, in the middle is writing software, on the right is product validation. The tightest point of that funnel probably used to be when the software was being written. Requirements gathering and ideation could be done typically faster than the s…</p>"
+    }
+  ]
+}

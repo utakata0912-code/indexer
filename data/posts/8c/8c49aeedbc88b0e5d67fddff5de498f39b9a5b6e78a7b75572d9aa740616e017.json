@@ -1,0 +1,38 @@
+{
+  "url": "https://jdx.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://jdx.dev/posts/2026-09-07-dotfiles-that-save-themselves/",
+      "title": "Dotfiles That Save Themselves",
+      "description": "mise bootstrap already supported two common ways of managing dotfiles: keep them in a repository and symlink them into place, as GNU Stow does, or generate the live files from stored sources and templates, as chezmoi normally does. I wanted to add a third model: automatic bidirectional syncing of the files I already edit, without symlinks . Change .zshrc on my laptop and mise saves it, shares it, and applies it on my desktop. Edit it on the desktop and the change flows back. The live files stay",
+      "date": "2026-09-07",
+      "topics": [
+        "dotfiles",
+        "files"
+      ],
+      "description_html": "<p><code>mise bootstrap</code> already supported two common ways of managing dotfiles: keep them in a repository and symlink them into place, as <a href=\"https://www.gnu.org/software/stow/\">GNU Stow</a> does, or generate the live files from stored sources and templates, as <a href=\"https://www.chezmoi.io/user-guide/frequently-asked-questions/design/#why-doesnt-chezmoi-use-symlinks-like-gnu-stow\">chezmoi</a> normally does.</p> <p>I wanted to add a third model: <strong>automatic bidirectional syncing of the files I already edit, without symlinks</strong>. Change <code>.zshrc</code> on my laptop and mise saves it, shares it, and applies it on my desktop. Edit it on the desktop and the change flows back. The live files stay w…</p>"
+    },
+    {
+      "link": "https://jdx.dev/posts/2026-09-05-introducing-mr-boxington/",
+      "title": "Introducing mr-boxington: fix target/",
+      "description": "Note Updated October 3, 2026 for mbx 1.21. Since this post first went up, the install command changed, existing target/ directories are adopted instead of replaced, cargo check and cargo clippy run beside builds without a second target directory, and mbx analyze explains where a build’s time went. The sections below describe the current release. I’m introducing mr-boxington , a build cache for Rust that shares compilations across your machine and cleans up after itself. The command is mbx . Set",
+      "date": "2026-09-05",
+      "topics": [
+        "build-times",
+        "rust"
+      ],
+      "description_html": " Note <p>Updated October 3, 2026 for mbx 1.21. Since this post first went up, the install command changed, existing <code>target/</code> directories are adopted instead of replaced, <code>cargo check</code> and <code>cargo clippy</code> run beside builds without a second target directory, and <code>mbx analyze</code> explains where a build’s time went. The sections below describe the current release.</p> <p>I’m introducing <a href=\"https://mr-boxington.jdx.dev\">mr-boxington</a>, a build cache for Rust that shares compilations across your machine and cleans up after itself. The command is <code>mbx</code>. Set it…</p>"
+    },
+    {
+      "link": "https://jdx.dev/posts/2026-09-05-introducing-packslip/",
+      "title": "Introducing packslip",
+      "description": "I’m introducing packslip , a signed manifest vendors publish alongside their releases. It tells package managers which binaries to download, how to verify and install them, and where to find matching shell completions and agent skills. mise supports packslip as a tier 1 backend, preferred over the github and aqua backends for new tools. Completions follow the tool version active in your project, and you can opt in to making that version’s skills available to your coding agent.",
+      "date": "2026-09-05",
+      "topics": [
+        "software",
+        "packaging"
+      ],
+      "description_html": "<p>I’m introducing <a href=\"https://packslip.dev\">packslip</a>, a signed manifest vendors publish alongside their releases. It tells package managers which binaries to download, how to verify and install them, and where to find matching shell completions and agent skills.</p> <p><a href=\"https://mise.jdx.dev\">mise</a> supports packslip as a tier 1 backend, preferred over the github and aqua backends for new tools. Completions follow the tool version active in your project, and you can opt in to making that version’s skills available to your coding agent.</p>"
+    }
+  ]
+}

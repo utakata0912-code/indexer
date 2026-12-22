@@ -1,0 +1,37 @@
+{
+  "url": "https://www.ryanprior.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.ryanprior.com/posts/nyquist-limit-frequency-of-changes-in-tech-invalidates-understanding/",
+      "title": "Nyquist Limit",
+      "description": "Product teams are using LLMs to increase the frequency of change in technology, and near a certain limit, the sample rate (the human decision maker's rate of understanding and evaluating technology) would need to more than double every time the frequency of changes does in order to retain validity, but that's not happening. The result is that these teams think they're measuring signal, but are actually measuring noise and filtering that through an LLM to produce signal-shaped noise.",
+      "date": "2026-11-02",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p> Product teams are using LLMs to increase the frequency of change in technology, and near a certain limit, the <em>sample rate</em> (the human decision maker's rate of understanding and evaluating technology) would need to more than double <em>every time the frequency of changes does</em> in order to retain validity, but that's not happening. The result is that these teams think they're measuring signal, but are actually measuring noise and filtering that through an LLM to produce signal-shaped noise.</p>"
+    },
+    {
+      "link": "https://www.ryanprior.com/posts/build-standalone-lua-applications-with-zig-and-fnlpack/",
+      "title": "Build Standalone Lua Applications with Zig and =fnlpack=",
+      "description": "I built a standalone binary distribution for technomancy/search , which is a small search engine written in the Fennel programming language . I'm excited to tell you about it because search is not historically an example of an application that would be easy to turn into a standalone binary, because while search itself is pretty simple on the surface, the parts it's built out of hide layers of complexity. The work I've done is to build some tools that simplify those parts so that the whole thing",
+      "date": "2026-10-30",
+      "topics": [
+        "lua",
+        "binaries",
+        "software"
+      ],
+      "description_html": "<p> I built a <a href=\"https://codeberg.org/ryanprior/technomancy-search\">standalone binary distribution</a> for <a href=\"https://git.sr.ht/~technomancy/search\"><code>technomancy/search</code></a>, which is a small search engine written in the <a href=\"https://fennel-lang.org/\">Fennel programming language</a>. I'm excited to tell you about it because <code>search</code> is not historically an example of an application that would be easy to turn into a standalone binary, because while <code>search</code> itself is pretty simple on the surface, the parts it's built out of hide layers of complexity. The work I've done is to build some tools that simplify those parts so that the whole thing go…</p>"
+    },
+    {
+      "link": "https://www.ryanprior.com/posts/rescue-unprivileged-guix-daemon/",
+      "title": "How I Rescued My Unprivileged =guix-daemon=",
+      "description": "After the recent round of Guix security vulnerability disclosures introduced a regression in the unprivileged guix-daemon , I was left with a Guix installation that refused to download substitutes . Using Guix without substitutes is possible by just passing --no-substitutes to any Guix command, but this is a tradeoff with huge consequences: building my entire package tree from sources and minimal binary seeds would take days on my computer, during which I would not be able to use it for much els",
+      "date": "2026-07-10",
+      "topics": [
+        "guix"
+      ],
+      "description_html": "<p> After the recent <a href=\"https://guix.gnu.org/en/blog/2026/guix-substitute-pull-vulnerabilities/\">round of Guix security vulnerability disclosures</a> introduced a <a href=\"https://codeberg.org/guix/guix/issues/9686\">regression in the unprivileged <code>guix-daemon</code></a>, I was left with a Guix installation that refused to download <a href=\"https://guix.gnu.org/manual/1.5.0/en/html_node/Substitutes.html\">substitutes</a>.</p> <p> Using Guix without substitutes is possible by just passing <code>--no-substitutes</code> to any Guix command, but this is a tradeoff with huge consequences: building my entire package tree from sources and minimal binary seeds would take days on my computer, during which I would not be able to use it for much else.…</p>"
+    }
+  ]
+}

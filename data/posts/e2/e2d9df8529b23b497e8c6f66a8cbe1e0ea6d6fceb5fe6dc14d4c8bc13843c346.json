@@ -1,0 +1,32 @@
+{
+  "url": "https://www.benashby.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.benashby.com/gstreamer-live-pipeline-start-order-race/",
+      "title": "A GStreamer source that pushes into a READY element stops for good, silently",
+      "description": "When you add a branch to a running GStreamer pipeline, a source that pushes its first buffer into a downstream element that is still in READY gets GST_FLOW_FLUSHING back, and its streaming task pauses for good. No data ever flows and no error reaches the bus. In a real-time audio engine I am building (Rust, GStreamer, ONNX Runtime), file playback failed to start in 5 of 80 test runs under CPU load. A trace showed wavparse pausing its task 0.2 ms before decodebin3 reached PAUSED inside uridecodeb",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>When you add a branch to a running GStreamer pipeline, a source that pushes its first buffer into a downstream element that is still in READY gets <code>GST_FLOW_FLUSHING</code> back, and its streaming task pauses for good. No data ever flows and no error reaches the bus. In a real-time audio engine I am building (Rust, GStreamer, ONNX Runtime), file playback failed to start in 5 of 80 test runs under CPU load. A trace showed <code>wavparse</code> pausing its task 0.2 ms before <code>decodebin3</code> reached PAUSED inside <code>uridecodeb…</code></p>"
+    },
+    {
+      "link": "https://www.benashby.com/streaming-stt-gpu-batching-onnxruntime/",
+      "title": "Batching a streaming speech recognizer on one GPU: 7 streams to 64 on a T4",
+      "description": "With ONNX Runtime 1.24.4's CUDA provider , giving every audio stream its own session costs about 2.1 GiB of GPU memory per stream for the fp16 encoder of a 0.6B streaming transducer (NVIDIA's Nemotron speech streaming model, 160 ms chunks). A 16 GB Tesla T4 runs out of memory at the 8th stream and an 80 GB H100 held 32, the most I ran, in 69 GiB, while p95 lag was still 34 ms and 25 ms. Sharing one copy of the weights between sessions and running the encoder at fixed batch shapes carries 64 real",
+      "date": "2026-12-19",
+      "topics": [
+        "ram",
+        "performance"
+      ],
+      "description_html": "<p>With <a href=\"https://www.benashby.com/glossary/onnx/\">ONNX Runtime</a> 1.24.4's <a href=\"https://www.benashby.com/glossary/execution-provider/\">CUDA provider</a>, giving every audio stream its own session costs about 2.1 GiB of GPU memory per stream for the <a href=\"https://www.benashby.com/glossary/float-precision/\">fp16</a> <a href=\"https://www.benashby.com/glossary/encoder-decoder/\">encoder</a> of a <a href=\"https://www.benashby.com/glossary/model-parameters/\">0.6B</a> <a href=\"https://www.benashby.com/glossary/transducer/\">streaming transducer</a> (NVIDIA's Nemotron speech streaming model, 160 ms chunks). A 16 GB Tesla T4 runs out of memory at the 8th stream and an 80 GB H100 held 32, the most I ran, in 69 GiB, while p95 lag was still 34 ms and 25 ms. Sharing one copy of the weights between sessions and running the encoder at <a href=\"https://www.benashby.com/glossary/batching/\">fixed batch shapes</a> carries 64 real-…</p>"
+    },
+    {
+      "link": "https://www.benashby.com/onnxruntime-amx-int8-two-threads/",
+      "title": "ONNX Runtime 1.24.4 mis-decodes an int8 model on AMX Xeons, only at two threads",
+      "description": "On Intel Xeons with AMX (Sapphire Rapids and Emerald Rapids), ONNX Runtime 1.24.4 decodes a dynamically quantised int8 streaming speech-to-text model wrongly when the session has exactly two intra-op threads . Over a 70-file corpus the word error rate is 8.66% at two threads and 6.19% at one, three or four threads, or at two threads with AMX masked off. The wrong output is the same on both CPU generations. The fix that ONNX Runtime shipped in 1.25.0 makes the same model about 1.9 times slower on",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p>On Intel Xeons with <a href=\"https://www.benashby.com/glossary/amx-vnni/\">AMX</a> (Sapphire Rapids and Emerald Rapids), <a href=\"https://www.benashby.com/glossary/onnx/\">ONNX Runtime</a> 1.24.4 decodes a <a href=\"https://www.benashby.com/glossary/dynamic-quantization/\">dynamically quantised</a> <a href=\"https://www.benashby.com/glossary/quantization/\">int8</a> streaming speech-to-text model wrongly when the session has exactly two <a href=\"https://www.benashby.com/glossary/intra-op-threads/\">intra-op threads</a>. Over a 70-file corpus the <a href=\"https://www.benashby.com/glossary/word-error-rate/\">word error rate</a> is 8.66% at two threads and 6.19% at one, three or four threads, or at two threads with AMX masked off. The wrong output is the same on both CPU generations. The fix that ONNX Runtime shipped in 1.25.0 makes the same model about 1.9 times slower on…</p>"
+    }
+  ]
+}

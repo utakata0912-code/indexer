@@ -1,0 +1,40 @@
+{
+  "url": "https://blog.josefsson.org/feed/",
+  "posts": [
+    {
+      "link": "https://blog.josefsson.org/2026/09/04/soft-launching-the-diffos-project/",
+      "title": "Soft-launching the DiffOS project",
+      "description": "Today marks the day of soft-launching of my Debian derivative, which I’ve been using on several of my own machines for the past year or so. This is still work in progress, but I wanted to establish a launch date of the project so below is the DiffOS manifesto as motivation for continued work. DiffOS is For Freedom! DiffOS is the Debian Increment For Freedom Operating System. Aspire to the goals of GNU FSDG and become a recognized Free GNU/Linux distribution . Uses Debian GNU/Linux as upstream. S",
+      "date": "2026-09-04",
+      "topics": [
+        "debian",
+        "linux",
+        "packaging"
+      ],
+      "description_html": " <p>Today marks the day of soft-launching of my Debian derivative, which I’ve been using on several of my own machines for the past year or so. This is still work in progress, but I wanted to establish a launch date of the project so below is the DiffOS manifesto as motivation for continued work.</p> <p><a href=\"https://www.diffos.org/\">DiffOS</a> is For Freedom! <a href=\"https://www.diffos.org/\">DiffOS</a> is the Debian Increment For Freedom Operating System.</p> <ul> <li>Aspire to the goals of <a href=\"https://www.gnu.org/distros/free-system-distribution-guidelines.html\">GNU FSDG</a> and become a recognized <a href=\"https://www.gnu.org/distros/free-distros.html\">Free GNU/Linux distribution</a>.</li> <li>Uses <a href=\"https://www.debian.org/\">Debian GNU/Linux</a> as upstream.</li> <li>Su…</li></ul>"
+    },
+    {
+      "link": "https://blog.josefsson.org/2026/01/18/backup-of-s3-objects-using-rsnapshot/",
+      "title": "Backup of S3 Objects Using rsnapshot",
+      "description": "I’ve been using rsnapshot to take backups of around 10 servers and laptops for well over 15 years, and it is a remarkably reliable tool that has proven itself many times. Rsnapshot uses rsync over SSH and maintains a temporal hard-link file pool. Once rsnapshot is configured and running, on the backup server, you get a hardlink farm with directories like this for the remote server: /backup/serverA.domain/.sync/foo /backup/serverA.domain/daily.0/foo /backup/serverA.domain/daily.1/foo /backup/serv",
+      "date": "2026-01-17",
+      "topics": [
+        "backups",
+        "s3-storage",
+        "file-transfer"
+      ],
+      "description_html": " <p>I’ve been using <a href=\"https://rsnapshot.org/\">rsnapshot</a> to take backups of around 10 servers and laptops for well over 15 years, and it is a remarkably reliable tool that has proven itself many times. Rsnapshot uses <a href=\"https://rsync.samba.org/\">rsync</a> over <a href=\"https://www.openssh.org/\">SSH</a> and maintains a temporal hard-link file pool. Once rsnapshot is configured and running, on the backup server, you get a hardlink farm with directories like this for the remote server:</p> <pre><code>/backup/serverA.domain/.sync/foo\n/backup/serverA.domain/daily.0/foo\n/backup/serverA.domain/daily.1/foo\n/backup/serv…</code></pre>"
+    },
+    {
+      "link": "https://blog.josefsson.org/2026/01/13/debian-libre-live-13-3-0-is-released/",
+      "title": "Debian Libre Live 13.3.0 is released!",
+      "description": "Following up on my initial announcement about Debian Libre Live I am happy to report on continued progress and the release of Debian Libre Live version 13.3.0 . Since both this and the previous 13.2.0 release are based on the stable Debian trixie release , there really isn’t a lot of major changes but instead incremental minor progress for the installation process. Repeated installations has a tendency to reveal bugs, and we have resolved the apt sources list confusion for Calamares -based insta",
+      "date": "2026-01-13",
+      "topics": [
+        "debian",
+        "package-managers"
+      ],
+      "description_html": " <p>Following up on my <a href=\"https://blog.josefsson.org/2025/11/13/introducing-the-debian-libre-live-images/\">initial announcement about Debian Libre Live</a> I am happy to report on continued progress and the <a href=\"https://gitlab.com/debdistutils/debian-libre/debian-libre-live/-/releases/13.3.0\">release of Debian Libre Live version 13.3.0</a>.</p> <p>Since both this and the <a href=\"https://gitlab.com/debdistutils/debian-libre/debian-libre-live/-/releases/13.2.0\">previous 13.2.0 release</a> are based on the stable <a href=\"https://www.debian.org/releases/trixie/\">Debian trixie release</a>, there really isn’t a lot of major changes but instead incremental minor progress for the installation process. Repeated installations has a tendency to reveal bugs, and we have resolved the apt sources list confusion for <a href=\"https://calamares.codeberg.page/\">Calamares</a>-based installa…</p>"
+    }
+  ]
+}

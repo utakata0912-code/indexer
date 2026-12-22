@@ -1,0 +1,36 @@
+{
+  "url": "https://www.aaron-gray.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.aaron-gray.com/ai-and-chauffeur-knowledge/",
+      "title": "AI and Chauffeur Knowledge",
+      "description": "In Poor Charlie’s Almanac , Charlie Munger tells a story that struck me. “Max Planck, after he won the Nobel Prize, went around Germany giving the same standard lecture on the new quantum mechanics. Over time, his chauffeur memorized the lecture and said, ‘Would you mind, Professor Planck, because it’s so boring to stay in our routine, if I gave the lecture in Munich and you just sat in front wearing my chauffeur’s hat?’ Planck said, ‘Why not?’ And the chauffeur got up and gave this long lecture",
+      "date": "2026-08-22",
+      "topics": [],
+      "description_html": " <p>In <a href=\"https://www.stripe.press/poor-charlies-almanack/talk-ten\">Poor Charlie’s Almanac</a>, Charlie Munger tells a story that struck me.</p> <p><em>“Max Planck, after he won the Nobel Prize, went around Germany giving the same standard lecture on the new quantum mechanics. Over time, his chauffeur memorized the lecture and said, ‘Would you mind, Professor Planck, because it’s so boring to stay in our routine, if I gave the lecture in Munich and you just sat in front wearing my chauffeur’s hat?’ Planck said, ‘Why not?’ And the chauffeur got up and gave this long lecture…</em></p>"
+    },
+    {
+      "link": "https://www.aaron-gray.com/resolving-merge-conflicts-in-rails-encrypted-credentials/",
+      "title": "Resolving merge conflicts in Rails Encrypted Credentials",
+      "description": "Wanted to post my current workflow for resolving merge conflicts in Rails Encrypted Credentials. Because these files are encrypted, git has trouble working out merge conflicts in them. Maybe this will be useful to someone or maybe someone else has an even better way of doing this you can tell me about. git checkout master touch master_credentials.yml rails credentials:show > master_credentials.yml git checkout mybranch touch branch_credentials.yml rails credentials:show > branch_credentials.yml",
+      "date": "2025-11-14",
+      "topics": [
+        "git",
+        "merging",
+        "credentials"
+      ],
+      "description_html": " <p>Wanted to post my current workflow for resolving merge conflicts in Rails Encrypted Credentials. Because these files are encrypted, git has trouble working out merge conflicts in them. Maybe this will be useful to someone or maybe someone else has an even better way of doing this you can tell me about.</p> <pre><code>git checkout master\ntouch master_credentials.yml\nrails credentials:show &gt; master_credentials.yml\ngit checkout mybranch\ntouch branch_credentials.yml\nrails credentials:show &gt; branch_credentials.yml…</code></pre>"
+    },
+    {
+      "link": "https://www.aaron-gray.com/breaking-up-big-pull-requests-into-smaller-ones/",
+      "title": "Breaking up Big Pull Requests into Smaller Ones",
+      "description": "Today I learned that if you have a big Pull Request on GitHub / GitLab, and you want to split it up into smaller PR’s, git’s rebase will automatically remove those commits from your big Pull Request if you open new smaller Pull Requests for them via cherry-pick : Open a big PR, realize it has too many commits. In this case, the branch was vin-decoder-version-update#web-31721 . Find the commit SHA’s I want to extract to a new branch. git log Swap to master. git checkout master Pull the latest. gi",
+      "date": "2025-11-05",
+      "topics": [
+        "git",
+        "pull-requests"
+      ],
+      "description_html": " <p>Today I learned that if you have a big Pull Request on GitHub / GitLab, and you want to split it up into smaller PR’s, git’s <code>rebase</code> will automatically remove those commits from your big Pull Request if you open new smaller Pull Requests for them via <code>cherry-pick</code>:</p> <ol> <li>Open a big PR, realize it has too many commits. In this case, the branch was <code>vin-decoder-version-update#web-31721</code>.</li> <li>Find the commit SHA’s I want to extract to a new branch. <code>git log</code></li> <li>Swap to master. <code>git checkout master</code></li> <li>Pull the latest. <code>git…</code></li></ol>"
+    }
+  ]
+}

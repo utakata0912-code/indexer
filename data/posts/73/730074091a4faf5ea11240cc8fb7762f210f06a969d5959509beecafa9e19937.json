@@ -1,0 +1,36 @@
+{
+  "url": "https://www.conseval.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.conseval.com/p/97/",
+      "title": "The LLM Agent Wrote it’s Own Agent Loop",
+      "description": "In the previous chapter , I partially made an LLM Agent. One that is missing the agent loop. In this chapter, I use ipython to manually tell the LLM Agent to write it’s own agent loop. It succeeded (GPT-4.1). There are two sections: Write Your Own Agent Loop – contains the ipython session, and Example Use. Write Your Own Agent Loop In [1]: load \"inferscript.py\" This is where I define the task. In [3]: c.push_easy_input_message(\"The CWD is a Python project of an LLM Agent. ⋮ Ignore the md file. L",
+      "date": "2026-02-22",
+      "topics": [
+        "ai-agents",
+        "python"
+      ]
+    },
+    {
+      "link": "https://www.conseval.com/p/90/",
+      "title": "How an Agent Works: The Infer Function",
+      "description": "To this end, I have shown the circular context , the toolkit , and the evaluator . Now is the time to use these three components. In this chapter, I show infer , a function that uses the circular context, toolkit and evaluator. I do not automate everything. I still manually manage the messages, but I introduce infer to interact with the three components. I name the function infer for two reasons. One, it is similar to inference. Two, it is similar to inferrer, just like how eval is similar to ev",
+      "date": "2026-02-21",
+      "topics": [
+        "ai-agents",
+        "reasoning"
+      ]
+    },
+    {
+      "link": "https://www.conseval.com/p/70/",
+      "title": "Making a REPL with an Evaluator",
+      "description": "In the previous chapter , I have shown a Toolkit component. The Toolkit contains definitions for function tools for the LLM API. But it does not explicitly perform a tool call (that will be done in later chapters). In this chapter, I show the evaluator component. The evaluator is a program to which you can send program code. A code interpreter. But the focus here is an evaluator that the LLM can interact with. The LLM sends a function tool call to interact with the evaluator. Here are my two goa",
+      "date": "2026-02-20",
+      "topics": [
+        "ai-evals",
+        "ai-coding",
+        "llms"
+      ]
+    }
+  ]
+}

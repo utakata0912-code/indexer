@@ -1,0 +1,33 @@
+{
+  "url": "https://uvdn7.github.io/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Altoids Project",
+      "description": "My 12-year-old son and I spent about two months on, what we call, the Altoids project. Here is the final product ( video ): It all started when I took him to MIT Swapfest for the first time. We saw an assembled robot from a couple’s booth; later we learned that it was from a kit . It was built by their daughter many years ago. After realizing I had come with my son, they gave us the robot for free. We also picked up a used ThinkPad laptop at a very reasonable price, which we used for the project",
+      "date": "2026-10-31",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Atomic Queue",
+      "description": "This post is about folly ’s AtomicQueue . It is a lock-free MPSC(multiple-producer-single-consumer) queue that only wakes up the consumer when necessary. It is mainly used as the notification queue for folly::EventBase , as a way to pass work from external threads to be executed on the EventBase thread. In this context, the EventBase is the consumer, and it always runs on the same thread. There can be many producers requesting work to be done inside the EventBase. The main loop of folly::EventBa",
+      "date": "2026-04-29",
+      "topics": [
+        "queues",
+        "multi-threading"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Integer Division in Bucketed Time Series",
+      "description": "This post is about a cool piece of integer math code in folly::BucketedTimeSeries . Context Folly, Facebook’s open-source C++ library, has a class template called folly::BucketedTimeSeries , which handles stats aggregation over a duration. For example, one might want to track the number of page views on a website over time. The user can have a BucketedTimeSeries for a minute worth of duration, split into 60 buckets. For each page view, we add 1 to the time series. The time-series keeps track of",
+      "date": "2025-07-11",
+      "topics": [
+        "numbers"
+      ]
+    }
+  ]
+}

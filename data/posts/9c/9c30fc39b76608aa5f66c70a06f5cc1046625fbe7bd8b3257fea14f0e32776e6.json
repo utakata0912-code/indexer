@@ -1,0 +1,34 @@
+{
+  "url": "https://rockbox-desktop.leaflet.pub/atom",
+  "posts": [
+    {
+      "link": "https://rockbox-desktop.leaflet.pub/3mkjx5kshds2s",
+      "title": "Rockbox -> Snapcast : FIFO & TCP PCM Sinks",
+      "description": "This document traces every hop an audio frame takes from the Rockbox C firmware through the Snapcast PCM sinks to a Snapcast server. Two complementary sinks are available: FIFO / pipe | audio_output = \"fifo\" | Named FIFO or stdout | pipe:// TCP (direct) | audio_output = \"snapcast_tcp\" | TCP socket | tcp:// | The FIFO sink is the traditional approach: rockboxd writes to a named pipe that snapserver reads. The TCP sink connects directly to snapserver's TCP source port — no FIFO, no filesystem depe",
+      "date": "2026-04-28",
+      "topics": [
+        "networking",
+        "audio",
+        "network-protocols"
+      ]
+    },
+    {
+      "link": "https://rockbox-desktop.leaflet.pub/3mjtzyyvsik2w",
+      "title": "Migrating Rockbox Search to Typesense",
+      "description": "Rockbox Zig 's search just got a significant overhaul. I replaced the embedded Tantivy full-text search engine with Typesense , an open-source, self-hosted search server. This post covers what changed, why we made the switch, and how the new system works end-to-end. The Old Approach: Tantivy The previous search was powered by Tantivy , a Rust full-text search library that runs embedded inside the Rockbox process. The implementation lived in a dedicated /crates/search/ crate and maintained separa",
+      "date": "2026-04-19",
+      "topics": [
+        "search"
+      ]
+    },
+    {
+      "link": "https://rockbox-desktop.leaflet.pub/3mjmq7yiqd22z",
+      "title": "Hacking Rockbox to Stream Audio Over HTTP",
+      "description": "Rockbox is a legendary open-source audio firmware originally written for portable hardware players like the iPod. It is a deeply embedded system: written in C, designed for flash storage and tiny CPUs, with no operating system underneath it. Every track it has ever played in its two-decade history lived on a local filesystem. This post documents how I extended Rockbox — running as a hosted desktop application for Linux/MacOS — to transparently stream audio over HTTP, while keeping the codec laye",
+      "date": "2026-04-16",
+      "topics": [
+        "audio"
+      ]
+    }
+  ]
+}

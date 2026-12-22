@@ -1,0 +1,37 @@
+{
+  "url": "https://www.turbogeek.co.uk/feed/",
+  "posts": [
+    {
+      "link": "https://www.turbogeek.co.uk/grafana-https-troubleshooting-lab/",
+      "title": "Grafana HTTPS troubleshooting lab",
+      "description": "Find the failing connection before changing Grafana settings. This lab covers browser access to self-hosted Grafana, including a reverse proxy. It assumes you already have a working installation and a disposable environment where you can introduce faults. Documentation reviewed on 2 November 2026. The exercises and commands below have not been run. Expected outcomes are acceptance criteria, not reported results. Prepare a baseline Record your Grafana and proxy versions, public URL, listening por",
+      "date": "2026-12-08",
+      "topics": [
+        "grafana",
+        "https",
+        "network-ports"
+      ],
+      "description_html": "<p>Find the failing connection before changing Grafana settings. This lab covers browser access to self-hosted Grafana, including a reverse proxy. It assumes you already have a working installation and a disposable environment where you can introduce faults.</p> <p>Documentation reviewed on 2 November 2026. The exercises and commands below have not been run. Expected outcomes are acceptance criteria, not reported results.</p> <h2>Prepare a baseline</h2> <p>Record your Grafana and proxy versions, public URL, listening por…</p>"
+    },
+    {
+      "link": "https://www.turbogeek.co.uk/migrate-ingress-nginx-gateway-api/",
+      "title": "Migrate ingress-nginx Routes to Kubernetes Gateway API",
+      "description": "Start with a saved Ingress manifest and a list of requests your application must still answer. In this lab, /catalog and /orders return different bodies, an unknown path returns 404, and a 4,097-byte order exceeds a 4 KiB upload limit. Those four behaviours give us a way to judge the migration. The Kubernetes project retired the community ingress-nginx controller on 24 March 2026. A Gateway API migration changes the controller and how its configuration is expressed. On this small example, the co",
+      "date": "2026-12-08",
+      "topics": [
+        "kubernetes"
+      ],
+      "description_html": "<p>Start with a saved Ingress manifest and a list of requests your application must still answer. In this lab, <code>/catalog</code> and <code>/orders</code> return different bodies, an unknown path returns 404, and a 4,097-byte order exceeds a 4 KiB upload limit. Those four behaviours give us a way to judge the migration.</p> <p>The Kubernetes project retired the community ingress-nginx controller on 24 March 2026. A Gateway API migration changes the controller and how its configuration is expressed. On this small example, the co…</p>"
+    },
+    {
+      "link": "https://www.turbogeek.co.uk/test-certbot-nginx-64-day-certificates/",
+      "title": "Test Certbot and Nginx for Let’s Encrypt’s 64-Day Certificates",
+      "description": "A Certbot dry run can succeed while Nginx continues to serve yesterday’s certificate. Test both halves of renewal. Obtain a certificate from Let’s Encrypt staging, renew it once, then compare the serial number on disk with the one returned by a new TLS connection. Let’s Encrypt moved its default staging profile to 64-day certificates in October 2026. The production default is scheduled to change on 10 February 2027 for newly issued and renewed certificates. Existing certificates keep their expir",
+      "date": "2026-12-08",
+      "topics": [
+        "tls"
+      ],
+      "description_html": "<p>A Certbot dry run can succeed while Nginx continues to serve yesterday’s certificate. Test both halves of renewal. Obtain a certificate from Let’s Encrypt staging, renew it once, then compare the serial number on disk with the one returned by a new TLS connection.</p> <p>Let’s Encrypt moved its default staging profile to 64-day certificates in October 2026. The production default is scheduled to change on 10 February 2027 for newly issued and renewed certificates. Existing certificates keep their expir…</p>"
+    }
+  ]
+}

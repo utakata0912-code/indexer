@@ -1,0 +1,37 @@
+{
+  "url": "https://gruchalski.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://gruchalski.com/posts/2026-10-30-gpu-in-a-vm-on-apple-silicon/",
+      "title": "GPU in a Linux VM on Apple Silicon",
+      "description": "I have been running the pi coding agent (a CLI that drives an LLM to read code, edit files, run commands) in a Linux VM on Apple Silicon for a while now. For an agent, to write working software operarting in real world, the agent must have the freedom to navigate in said world. More complex tasks, for example browser applications or extensions, require the agent to operate the software, like we do. Writing a Kubernetes operator is the best done when the agent can run what it’s building in a real",
+      "date": "2026-10-31",
+      "topics": [
+        "ai-agents",
+        "gpu"
+      ],
+      "description_html": "<p>I have been running the pi coding agent (a CLI that drives an LLM to read code, edit files, run commands) in a Linux VM on Apple Silicon for a while now. For an agent, to write working software operarting in real world, the agent must have the freedom to navigate in said world. More complex tasks, for example browser applications or extensions, require the agent to operate the software, like we do. Writing a Kubernetes operator is the best done when the agent can run what it’s building in a real…</p>"
+    },
+    {
+      "link": "https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/",
+      "title": "Building a macOS Power‑Usage Prometheus Exporter with Supervised MiniMax 2.5",
+      "description": "table of contents Caveat emptor Introduction Problem Statement Design Goals & Constraints The “Supervised MiniMax 2.5” Workflow Step‑by‑Step Development Journey 5.1. Setting Up the Repository & Toolchain 5.2. Scaffolding the CLI ( cmd/main.go ) 5.3. Implementing the HTTP Exporter ( internal/power_usage_exporter ) 5.4. Designing the Power‑Metrics Reader ( internal/power_usage_reader ) 5.5. Parsing powermetrics Output – Regex & Validation 5.6. Handling Duplicate GPU Lines & State Management 5.7. P",
+      "date": "2026-10-29",
+      "topics": [
+        "prometheus"
+      ],
+      "description_html": " <h2>table of contents</h2> <ol> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#caveat-emptor\">Caveat emptor</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#introduction\">Introduction</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#problem-statement\">Problem Statement</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#design-goals--constraints\">Design Goals &amp; Constraints</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#the-supervised-minimax25-workflow\">The “Supervised MiniMax 2.5” Workflow</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#stepbystep-development-journey\">Step‑by‑Step Development Journey</a> <ol> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#51-setting-up-the-repository--toolchain\">5.1. Setting Up the Repository &amp; Toolchain</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#52-scaffolding-the-cli-cmdmaingo\">5.2. Scaffolding the CLI (<code>cmd/main.go</code>)</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#53-implementing-the-http-exporter-internalpower_usage_exporter\">5.3. Implementing the HTTP Exporter (<code>internal/power_usage_exporter</code>)</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#54-designing-the-powermetrics-reader-internalpower_usage_reader\">5.4. Designing the Power‑Metrics Reader (<code>internal/power_usage_reader</code>)</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#55-parsing-powermetrics-output--regex--validation\">5.5. Parsing <code>powermetrics</code> Output – Regex &amp; Validation</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#56-handling-duplicate-gpu-lines--state-management\">5.6. Handling Duplicate GPU Lines &amp; State Management</a></li> <li><a href=\"https://gruchalski.com/posts/2026-04-23-macos-power-consumption-exporter/#57-prometheus-metric-definitions-pkgmetrics\">5.7. Prometh…</a></li></ol></li></ol>"
+    },
+    {
+      "link": "https://gruchalski.com/posts/2025-11-04-the-leading-thought/",
+      "title": "The leading thought",
+      "description": "I have been experimenting with LLMs for some time, and now it is the right moment to talk about it. My experience formed mainly through interactions with OpenAI ChatGPT. Very low barrier of entry. I used it for code generation, what else! To write code means two fundamental things: To come up with a plan of what is it to be built, and roughly how. Execute the manual labor of typing the code. The first part leads to an API: how do I communicate with the part of the world I am going to build? This",
+      "date": "2026-10-29",
+      "topics": [
+        "using-ai",
+        "llms"
+      ],
+      "description_html": "<p>I have been experimenting with LLMs for some time, and now it is the right moment to talk about it. My experience formed mainly through interactions with OpenAI ChatGPT. Very low barrier of entry. I used it for code generation, what else!</p> <p>To write code means two fundamental things:</p> <ol> <li>To come up with a plan of what is it to be built, and roughly how.</li> <li>Execute the manual labor of typing the code.</li> </ol> <p>The first part leads to an API: how do I communicate with the part of the world I am going to build? This…</p>"
+    }
+  ]
+}

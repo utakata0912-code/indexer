@@ -1,0 +1,38 @@
+{
+  "url": "https://sigh.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://sigh.dev/posts/vibecoding-faster-react-tests/",
+      "title": "React Testing Library is faster when it's part of the DOM",
+      "description": "Previously, I made one React Testing Library test file 43% faster by fixing three hot paths in jsdom and DOMSelector. I’ve made a bunch more prs since and most of it shipped in jsdom 30.1.0 . React Testing Library’s API is great. getByRole and friends read like how a person uses the page, and because it only touches the DOM’s public API, the same tests run on jsdom, happy-dom or a real browser. The downside is that it can’t take any shortcuts and has to go through the DOM’s public API for every",
+      "date": "2026-11-24",
+      "topics": [
+        "react",
+        "testing"
+      ],
+      "description_html": "<p>Previously, I <a href=\"https://sigh.dev/posts/making-react-testing-library-faster/\">made one React Testing Library test file 43% faster</a> by fixing three hot paths in jsdom and DOMSelector. I’ve made a bunch more prs since and most of it shipped in <a href=\"https://github.com/jsdom/jsdom/releases/tag/v30.1.0\">jsdom 30.1.0</a>.</p> <p>React Testing Library’s API is great. <code>getByRole</code> and friends read like how a person uses the page, and because it only touches the DOM’s public API, the same tests run on jsdom, happy-dom or a real browser. The downside is that it can’t take any shortcuts and has to go through the DOM’s public API for every q…</p>"
+    },
+    {
+      "link": "https://sigh.dev/posts/metas-muse-is-fantastic-for-web-scraping/",
+      "title": "Meta’s Muse is fantastic for web scraping",
+      "description": "I haven’t found much use for the personal assistant part of Muse. People on X (Twitter) keep using these assistants to order DoorDash or something. I order DoorDash like five times a year, so that’s not going to speed anything up for me. I also don’t get many emails, and managing my appointments is easy enough already. What I do need is a bunch of data from Reddit and YouTube and a boatload of cheap AI tokens. That’s where Muse comes in handy. I’m building fullsets.fm , a side project that aggre",
+      "date": "2026-10-01",
+      "topics": [
+        "web-scraping",
+        "meta-ai",
+        "using-ai"
+      ],
+      "description_html": "<p>I haven’t found much use for the personal assistant part of Muse. People on X (Twitter) keep using these assistants to order DoorDash or something. I order DoorDash like five times a year, so that’s not going to speed anything up for me. I also don’t get many emails, and managing my appointments is easy enough already.</p> <p>What I do need is a bunch of data from Reddit and YouTube and a boatload of cheap AI tokens. That’s where Muse comes in handy. I’m building <a href=\"https://fullsets.fm\">fullsets.fm</a>, a side project that aggreg…</p>"
+    },
+    {
+      "link": "https://sigh.dev/posts/making-react-testing-library-faster/",
+      "title": "Making React Testing Library Tests 43% Faster",
+      "description": "React Testing Library’s getByRole is the correct way to test a form. It checks that fields have the roles and accessible names a user relies on, so a passing test tells me the form is at least minimally accessible and labeled correctly. That takes more work than querySelector : it has to find candidates, work out their implicit roles, filter inaccessible elements, and calculate accessible names. On a large DOM, that can be a lot of work. It’s Sentry’s annual HackWeek, and alongside my more stand",
+      "date": "2026-08-20",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>React Testing Library’s <code>getByRole</code> is the correct way to test a form. It checks that fields have the roles and accessible names a user relies on, so a passing test tells me the form is at least minimally accessible and labeled correctly. That takes more work than <code>querySelector</code>: it has to find candidates, work out their implicit roles, filter inaccessible elements, and calculate accessible names. On a large DOM, that can be a lot of work.</p> <p>It’s Sentry’s annual HackWeek, and alongside my more standa…</p>"
+    }
+  ]
+}

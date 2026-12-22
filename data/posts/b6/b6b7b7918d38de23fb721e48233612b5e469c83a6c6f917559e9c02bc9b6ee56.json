@@ -1,0 +1,37 @@
+{
+  "url": "https://samof76.space/feed.xml",
+  "posts": [
+    {
+      "link": "https://samof76.github.io/kubernetes-in-anger.html",
+      "title": "Kubernetes In Anger",
+      "description": "NOTE: Any discussions can be had on Lobsters 0. Quick start (emergency edition) Is this the right guide? YES, if: You’re debugging a live EKS production issue You need to upgrade/change EKS safely You want to prevent common EKS outages You’re oncall for EKS workloads NO, if: You’re learning Kubernetes basics (try the official tutorials first) You need EKS setup instructions (use AWS documentation) You want comprehensive Kubernetes reference (use kubernetes.io) Emergency shortcuts Cluster is on f",
+      "date": "2026-05-21",
+      "topics": [
+        "kubernetes"
+      ],
+      "description_html": "<blockquote> <p>NOTE: Any discussions can be had on <a href=\"https://lobste.rs/s/iggblv/kubernetes_anger\">Lobsters</a></p> </blockquote> <h2>0. Quick start (emergency edition)</h2> <h3>Is this the right guide?</h3> <p><strong>YES, if:</strong></p> <ul> <li>You’re debugging a live EKS production issue</li> <li>You need to upgrade/change EKS safely</li> <li>You want to prevent common EKS outages</li> <li>You’re oncall for EKS workloads</li> </ul> <p><strong>NO, if:</strong></p> <ul> <li>You’re learning Kubernetes basics (try the official tutorials first)</li> <li>You need EKS setup instructions (use AWS documentation)</li> <li>You want comprehensive Kubernetes reference (use kubernetes.io)</li> </ul> <h3>Emergency shortcuts</h3> <p><strong>Cluster is on f…</strong></p>"
+    },
+    {
+      "link": "https://samof76.github.io/life-of-a-packet-in-aws-eks.html",
+      "title": "Life of a Packet in Amazon EKS",
+      "description": "If you already know Kubernetes architecture, skip to section 3. 1. Kubernetes architecture Kubernetes has two planes. The control plane runs the API server, etcd, scheduler, controller manager, and cloud controller manager. The data plane is worker nodes where pods run. Each node has kubelet (starts pods, checks health) and kube-proxy (configures network rules for service traffic). +----------------------- Kubernetes Cluster ---------------------+ | | | +--------------- Control Plane -----------",
+      "date": "2026-05-01",
+      "topics": [
+        "kubernetes",
+        "containers"
+      ],
+      "description_html": "<p>If you already know Kubernetes architecture, skip to section 3.</p> <h2>1. Kubernetes architecture</h2> <p>Kubernetes has two planes. The <strong>control plane</strong> runs the API server, etcd, scheduler, controller manager, and cloud controller manager. The <strong>data plane</strong> is worker nodes where pods run. Each node has kubelet (starts pods, checks health) and kube-proxy (configures network rules for service traffic).</p> <pre><code>+----------------------- Kubernetes Cluster ---------------------+\n|                                                                |\n|  +--------------- Control Plane -----------…</code></pre>"
+    },
+    {
+      "link": "https://samof76.github.io/aws-diwali-outage.html",
+      "title": "AWS’s Diwali Damaka",
+      "description": "UPDATE: Added some lingering questions at the end of this. May be there will be more added, but added those that are most pertinent to this issue. UPDATE2: Adding ways in which applications could have failed. I suppose this was one of the worst outages in AWS history, and it had significant impact across many internet services, products and platforms. And sadly for many of us Indians it happened on a Diwali day, and we were barely trying to keep the lights on on this festival of lights. The AWS’",
+      "date": "2025-10-25",
+      "topics": [
+        "aws",
+        "outages"
+      ],
+      "description_html": "<blockquote> <p><strong>UPDATE:</strong> Added some lingering questions at the end of this. May be there will be more added, but added those that are most pertinent to this issue.</p> </blockquote> <blockquote> <p><strong>UPDATE2:</strong> Adding ways in which applications could have failed.</p> </blockquote> <p>I suppose this was one of the worst outages in AWS history, and it had significant impact across many internet services, products and platforms. And sadly for many of us Indians it happened on a Diwali day, and we were barely trying to keep the lights on on this festival of lights. The <a href=\"https://aws.amazon.com/message/101925/\">AWS’…</a></p>"
+    }
+  ]
+}

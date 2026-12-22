@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.polybdenum.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+      "title": "If You Give a Module a Subtype",
+      "description": "Earlier this year, I released the programming language 1SubML , which aims to support OCaml-like modules with a unified module and value language, subtyping, and complete type inference for monomorphic code. Unfortunately, these properties interact in a way that has unexpectedly far-reaching consequences, as I’ll explain in this post. I. Module alias members OCaml allows modules to contain type aliases : module M = struct type t = int end (* M.t and int are interchangeable *) let x : M . t = 42",
+      "date": "2026-12-19",
+      "topics": [
+        "type-systems",
+        "ocaml",
+        "structs"
+      ],
+      "description_html": "<p>Earlier this year, I released the programming language <a href=\"https://github.com/Storyyeller/1subml\">1SubML</a>, which aims to support OCaml-like modules with a unified module and value language, subtyping, and complete type inference for monomorphic code. Unfortunately, these properties interact in a way that has unexpectedly far-reaching consequences, as I’ll explain in this post.</p> <h2>I. Module alias members</h2> <p>OCaml allows modules to contain <em>type aliases</em>:</p> <pre><code>module M = struct \n    type t = int \nend\n\n(* M.t and int are interchangeable *)\nlet x: M.t = 42\nlet y…</code></pre>"
+    },
+    {
+      "link": "https://blog.polybdenum.com/2026/11/17/fable-5-2-incorrectly-fixes-bug-in-3-out-of-4-trials.html",
+      "title": "Fable 5.2 incorrectly fixes bug in 3 out of 4 trials",
+      "description": "Last month, I used Claude Code (Opus 5.5) to look for bugs in 1SubML , a project I wrote last winter. It found a number of bugs, but one bug was particularly notable because Claude incorrectly identified the problem. Claude had found a test case which demonstrated a real soundness bug in the compiler, but it was wrong about the cause of the bug, incorrectly blaming the coercion code and suggesting a change there. Fortunately, as 1SubML was a project I wrote myself, I had a pretty good understand",
+      "date": "2026-11-17",
+      "topics": [
+        "bugs",
+        "llms"
+      ],
+      "description_html": "<p>Last month, I used Claude Code (Opus 5.5) to look for bugs in <a href=\"https://github.com/Storyyeller/1subml\">1SubML</a>, a project I wrote last winter. It found a number of bugs, but one bug was particularly notable because Claude incorrectly identified the problem.</p> <p>Claude had found a test case which demonstrated a real soundness bug in the compiler, but it was wrong about the <em>cause</em> of the bug, incorrectly blaming the coercion code and suggesting a change there. Fortunately, as 1SubML was a project I wrote myself, I had a pretty good understandi…</p>"
+    },
+    {
+      "link": "https://blog.polybdenum.com/2026/04/05/1subml-plan-vs-reality.html",
+      "title": "1SubML: Plan vs Reality",
+      "description": "Last August, I wrote a series of posts outlining my ideas and plans for my then-upcoming programming language 1SubML. Now that I’ve finally released 1SubML , I decided to look back at how my original plans compare to what I actually ended up implementing. Overall, I was successfully able to fulfill the original vision for 1SubML, but there were lots of under-the-hood changes and lots of minor features that I ended up not doing or doing differently, as well as new features that I didn’t originall",
+      "date": "2026-04-05",
+      "topics": [
+        "planning",
+        "side-projects"
+      ],
+      "description_html": "<p>Last August, I wrote <a href=\"https://blog.polybdenum.com/2025/08/19/x-design-notes-unifying-ocaml-modules-and-values.html\">a series of posts</a> outlining my ideas and plans for my then-upcoming programming language 1SubML. Now that <a href=\"https://github.com/Storyyeller/1subml\">I’ve finally released 1SubML</a>, I decided to look back at how my original plans compare to what I actually ended up implementing.</p> <p>Overall, I was successfully able to fulfill the original vision for 1SubML, but there were lots of under-the-hood changes and lots of minor features that I ended up not doing or doing differently, as well as new features that I didn’t originally…</p>"
+    }
+  ]
+}

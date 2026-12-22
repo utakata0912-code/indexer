@@ -1,0 +1,38 @@
+{
+  "url": "https://kyle.cascade.family/index.xml",
+  "posts": [
+    {
+      "link": "https://kyle.cascade.family/posts/introducing-systemd-lite-a-k8s-friendly-process-supervisor/",
+      "title": "Introducing systemd-lite, a k8s-friendly Process Supervisor",
+      "description": "In a previous post I did a survey of all the PID 1 supervisors that you can run in a container. After writing that post, I felt a little weird. I didn’t think any of these are very good. It’s probably just my own systemd bias. I’ll say it. I like systemd as a supervisor. It’s too bad that in the Kubernetes pod model, it’s considered an anti-pattern to run systemd (multiple processes) in one container. Why would you run two processes when you could run two whole containers!",
+      "date": "2026-12-18",
+      "topics": [
+        "systemd",
+        "containers",
+        "kubernetes"
+      ],
+      "description_html": "<p>In a <a href=\"https://kyle.cascade.family/posts/a-comparison-of-container-init-systems-in-2025/\">previous post</a> I did a survey of all the PID 1 supervisors that you can run in a container. After writing that post, I felt a little weird. I didn’t think any of these are very good. It’s probably just my own systemd bias. I’ll say it. I like systemd as a supervisor.</p> <p>It’s too bad that in the Kubernetes pod model, it’s considered an <a href=\"https://github.com/docker-library/official-images#init\">anti-pattern</a> to run systemd (multiple processes) in one container. Why would you run two processes when you could run two whole containers!</p>"
+    },
+    {
+      "link": "https://kyle.cascade.family/posts/my-cool-and-fast-auto-suspending-local-ai-setup/",
+      "title": "My Cool and Fast Auto-Suspending Local AI Setup",
+      "description": "Intro I want to share my local AI (LLM) setup at home. I’ve finally shrinkwrapped Claude like I’ve always wanted. Here are my constraints: Must use my existing old hardware (see below) Must automatically suspend itself when not in use to save electricity Must be competent (actually good at stuff) Must be as fast or faster than normal hosted LLMs (~250 tok/s generation on this hardware) Must still be able to “talk” to it, just like in the Claude Code remote app (via Gboard dictation) Hardware I d",
+      "date": "2026-12-18",
+      "topics": [
+        "ai",
+        "llms"
+      ],
+      "description_html": "<h2>Intro</h2> <p>I want to share my local AI (LLM) setup at home. I’ve finally <a href=\"https://kyle.cascade.family/posts/i-love-talking-to-claude-i-want-to-shrinkwrap-it/\">shrinkwrapped Claude</a> like I’ve always wanted.</p> <p>Here are my constraints:</p> <ul> <li>Must use my existing old hardware (see below)</li> <li>Must automatically suspend itself when not in use to save electricity</li> <li>Must be competent (actually good at stuff)</li> <li>Must be as fast or faster than normal hosted LLMs (~250 tok/s generation on this hardware)</li> <li>Must still be able to “talk” to it, just like in the Claude Code remote app (via Gboard dictation)</li> </ul> <h2>Hardware</h2> <p>I d…</p>"
+    },
+    {
+      "link": "https://kyle.cascade.family/posts/turning-my-cheap-ringlight-on-and-off-with-my-webcam/",
+      "title": "Turning My Cheap Ringlight On and Off With My Webcam",
+      "description": "Intro I have an inexpensive ringlight that came with my helping hands soldering kit that I use to light my face when I’m doing video calls. It is powered via USB and uses an extremely common controller with four buttons. Basically any cheap ring light will have this controller. The ring light makes a huge difference to the video quality of my calls! But instead of clicking the power button all the time, I wanted to automate it.",
+      "date": "2026-12-16",
+      "topics": [
+        "lighting"
+      ],
+      "description_html": "<h2>Intro</h2> <p>I have an inexpensive ringlight that came with my helping hands soldering kit that I use to light my face when I’m doing video calls. It is powered via USB and uses an extremely common controller with four buttons.</p> <p><img src=\"https://kyle.cascade.family/uploads/2026-12-16-turning-my-cheap-ringlight-on-and-off-with-my-webcam/ringlight-controller.jpeg\" alt=\"The ring light’s four-button controller\"></p> <p>Basically any cheap ring light will have this controller.</p> <p>The ring light makes a huge difference to the video quality of my calls! But instead of clicking the power button all the time, I wanted to automate it.</p>"
+    }
+  ]
+}

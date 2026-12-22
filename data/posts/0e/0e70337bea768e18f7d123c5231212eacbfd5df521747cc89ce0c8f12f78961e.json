@@ -1,0 +1,40 @@
+{
+  "url": "https://alexsci.com/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://alexsci.com/blog/roku-fish-dns-ad-blocking/",
+      "title": "DNS ad blocking and ECS spoofing",
+      "description": "This month my Roku streaming device reminded me that I don’t really own it and that it doesn’t serve my interests. I’ve long liked the fish screen saver as a calm, quiet backdrop that appears when I leave the TV on the same screen for too long. After Roku’s recent acquisition by Fox, the screen saver developer decided not to renew the contract . So the fish are gone. But to make matters worse, Roku switched to a screen saver with built-in ads. Roku has been gradually increasing ads on the home s",
+      "date": "2026-12-11",
+      "topics": [
+        "roku",
+        "ad-blocking",
+        "advertising"
+      ],
+      "description_html": " <p>This month my Roku streaming device reminded me that I don’t really own it and that it doesn’t serve my interests. I’ve long liked the fish screen saver as a calm, quiet backdrop that appears when I leave the TV on the same screen for too long. After <a href=\"https://arstechnica.com/gadgets/2026/11/artist-pulls-popular-screensaver-from-roku-os-because-of-fox-acquisition/\">Roku’s recent acquisition by Fox, the screen saver developer decided not to renew the contract</a>. So the fish are gone. But to make matters worse, Roku switched to a screen saver with built-in ads.</p> <p>Roku has been gradually increasing ads on the home sc…</p>"
+    },
+    {
+      "link": "https://alexsci.com/blog/the-race-to-secure-record-like-information-for-domains/",
+      "title": "The race to secure record-like information for domains",
+      "description": "It’s sort of surprising, but we’re still figuring out how to secure simple, record-like information for domain names in an application-accessible way. Think about it. How would you bind the following to a domain name? example.com Key-1: Value-1 Key-2: Value-2 Importantly, how would you secure it? DNS and DNSSEC Since we’re talking about domain names, lets start with DNS. The classic solution adds configuration as TXT records: _PROTOCOL.EXAMPLE.COM. IN TXT \"v=PROTOCOLv1; Key-1=Value-1; Key-2=Valu",
+      "date": "2026-11-09",
+      "topics": [
+        "dns",
+        "domain-names"
+      ],
+      "description_html": " <p>It’s sort of surprising, but we’re still figuring out how to secure simple, record-like information for domain names in an application-accessible way.</p> <p>Think about it. How would you bind the following to a domain name?</p> <pre><code>example.com\n    Key-1: Value-1\n    Key-2: Value-2\n</code></pre> <p>Importantly, how would you secure it?</p> <h2>DNS and DNSSEC</h2> <p>Since we’re talking about domain names, lets start with DNS. The classic solution adds configuration as TXT records:</p> <pre><code>_PROTOCOL.EXAMPLE.COM.  IN  TXT   \"v=PROTOCOLv1; Key-1=Value-1; Key-2=Valu…</code></pre>"
+    },
+    {
+      "link": "https://alexsci.com/blog/preparing-to-change-the-clocks/",
+      "title": "Preparing to change the clocks",
+      "description": "I really wish we’d cancel daylight savings time. It’s a popular feeling so I won’t rehash all the reasons, you probably know them, and if not the news will be full of examples this weekend. This post is about manually adjusting clocks, which those of us afflicted by this scourge are compelled to do twice a year. There are four manually-set clocks in my life: my stove, my microwave, my car, and an analog wall clock. I want exactly zero of those devices to have Internet access, so I must tend to t",
+      "date": "2026-10-29",
+      "topics": [
+        "clocks",
+        "daylight",
+        "time-sync"
+      ],
+      "description_html": " <p>I really wish we’d cancel daylight savings time. It’s a popular feeling so I won’t rehash all the reasons, you probably know them, and if not the news will be full of examples this weekend. This post is about manually adjusting clocks, which those of us afflicted by this scourge are compelled to do twice a year.</p> <p>There are four manually-set clocks in my life: my stove, my microwave, my car, and an analog wall clock. I want exactly zero of those devices to have Internet access, so I must tend to t…</p>"
+    }
+  ]
+}

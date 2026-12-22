@@ -1,0 +1,34 @@
+{
+  "url": "https://www.openmymind.net/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.openmymind.net/Arena-Allocators-and-ArrayLists/",
+      "title": "ArenaAllocators don't play nicely with ArrayLists",
+      "description": "A while ago, we looked at ArenaAllocators and why you should view their free as a noop. The short version is that, in order for a free or destroy to actually return memory to the arena, two conditions need to be met: The freed memory must have been the last allocated memory, and The freed memory must have been allocated on the Arena's current node (which is an internal detail of how the Arena grows) Thus, given this code: var a = try arena.alloc(u8, 100); var b = try arena.alloc(u8, 100); arena.",
+      "date": "2026-08-04",
+      "topics": [
+        "memory-management"
+      ]
+    },
+    {
+      "link": "https://www.openmymind.net/std-io-writer-allocating-ate-my-memory/",
+      "title": "std.Io.Writer.Allocating ate all my memory",
+      "description": "If I told you that the following prints 1665 : var b: std.ArrayList(u8) = try .initCapacity(init.gpa, 1024); try b.appendSlice(init.gpa, \"a\" ** 1025); std.debug.print(\"{d}\\n\", .{b.capacity}); Would you be able to guess what this prints? var w: Io.Writer.Allocating = try .initCapacity(init.gpa, 1024); try w.writer.writeAll(\"a\" ** 1025); std.debug.print(\"{d}\\n\", .{w.writer.buffer.len}); Like me, you might be surprised to see 3204 . What's even weirder is that if you split the write, you get a more",
+      "date": "2026-07-30",
+      "topics": [
+        "storage-writes",
+        "memory-management",
+        "bytes"
+      ]
+    },
+    {
+      "link": "https://www.openmymind.net/On-AI/",
+      "title": "On AI",
+      "description": "I use AI (Claude Code). A lot. I think it's a useful tool and like all tools, its usefulness will vary based on how you use it and what you're trying to do with it. Considering where things stand now, I have a hard time imagining a case where the value doesn't outweigh the cost. I think there's one major factor that will determine how useful these tools are for you: do you enjoy doing code reviews? If you don't, then I imagine the experience will be unpleasant and the result far from ideal. Anec",
+      "date": "2026-05-22",
+      "topics": [
+        "code-review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.kukiel.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.kukiel.dev/posts/lucee-8-on-lambda-container.html",
+      "title": "CFML in Lambda, Six Years On: Lucee 8, One Container and Optional SnapStart",
+      "description": "Back in 2020 I wrote about running CFML in AWS Lambda using Fuseless. It worked, but it was fiddly. You compiled things, you packaged jars, and what ran in Lambda was not what ran on your laptop. I wanted to see how far that has come, so I had another go with Lucee 8. The short version: you can now take the stock Lucee Docker image, add one file from AWS, and run it in Lambda. Same image locally and in AWS. No fork of Lucee, no recompile. Live demo: d15bsk1y2cq34t.cloudfront.net How it fits toge",
+      "date": "2026-11-30",
+      "topics": [
+        "aws-lambda",
+        "aws"
+      ],
+      "description_html": "<p>Back in 2020 I wrote about <a href=\"https://blog.kukiel.dev/posts/CFML-Lucee-in-Lambda-with-APIGateway.html\">running CFML in AWS Lambda</a> using Fuseless. It worked, but it was fiddly. You compiled things, you packaged jars, and what ran in Lambda was not what ran on your laptop.</p> <p>I wanted to see how far that has come, so I had another go with Lucee 8. The short version: you can now take the stock Lucee Docker image, add one file from AWS, and run it in Lambda. Same image locally and in AWS. No fork of Lucee, no recompile.</p> <ul> <li>Live demo: <a href=\"https://d15bsk1y2cq34t.cloudfront.net/\">d15bsk1y2cq34t.cloudfront.net</a></li> <li>How it fits toge…</li></ul>"
+    },
+    {
+      "link": "https://blog.kukiel.dev/posts/cfml-seo-metadata-ai-on-lucee.html",
+      "title": "AI-Written SEO Metadata in CFML on Lucee",
+      "description": "I came across a neat little open-source component from codemonkeystudios : give it a page’s title and content, and it uses AI to write you an SEO meta title and description. Clean, practical, the kind of thing every CMS could use. It’s built on ColdFusion 2025’s native AI , the new ChatModel() function. Credit where it’s due — in CF2025 that’s a single built-in call, no SDK, no HTTP plumbing: var chat_model = ChatModel ( config ); var response = chat_model.chat ( prompt ); That’s about as easy a",
+      "date": "2026-06-20",
+      "topics": [
+        "search"
+      ],
+      "description_html": "<p>I came across a neat little open-source component from <a href=\"https://github.com/codemonkeystudios/cfml_seo_and_metadata_ai\">codemonkeystudios</a>: give it a page’s title and content, and it uses AI to write you an SEO meta title and description. Clean, practical, the kind of thing every CMS could use.</p> <p>It’s built on <strong>ColdFusion 2025’s native AI</strong>, the new <code>ChatModel()</code> function. Credit where it’s due — in CF2025 that’s a single built-in call, no SDK, no HTTP plumbing:</p> <pre><code>var chat_model = ChatModel( config );\nvar response   = chat_model.chat( prompt );\n</code></pre> <p>That’s about as easy as it…</p>"
+    },
+    {
+      "link": "https://blog.kukiel.dev/posts/cfml-ai-images-with-cloudflare.html",
+      "title": "AI Image Generation from CFML in One Function Call",
+      "description": "I wanted to generate images from CFML. Not call out to some heavyweight Python service, not stand up a GPU — just write a prompt in Lucee and get a picture back. So I built a small library that wraps Cloudflare’s Workers AI image models, and the whole thing comes down to this: cf = new cloudflareimages.CloudflareImages (); // creds from env img = cf.generate ( prompt = \"a lighthouse on a rocky coast at sunset, painterly\" ); img.toFile ( expandPath ( \"./lighthouse.jpg\" ) ); That call produced thi",
+      "date": "2026-06-14",
+      "topics": [
+        "images",
+        "cloudflare",
+        "ai-art"
+      ],
+      "description_html": "<p>I wanted to generate images from CFML. Not call out to some heavyweight Python service, not stand up a GPU — just write a prompt in Lucee and get a picture back. So I built a small library that wraps <a href=\"https://developers.cloudflare.com/workers-ai/\">Cloudflare’s Workers AI</a> image models, and the whole thing comes down to this:</p> <pre><code>cf  = new cloudflareimages.CloudflareImages();   // creds from env\nimg = cf.generate( prompt = \"a lighthouse on a rocky coast at sunset, painterly\" );\nimg.toFile( expandPath( \"./lighthouse.jpg\" ) );\n</code></pre> <p>That call produced this:</p> <p><img src=\"https://blog.kukiel.dev/assets/post/2026-06-14-cfml-ai-images-with-cloudflare/lighthouse.jpg\" alt=\"A lighthouse on a rocky coast at sunset\"></p> <h2>T…</h2>"
+    }
+  ]
+}

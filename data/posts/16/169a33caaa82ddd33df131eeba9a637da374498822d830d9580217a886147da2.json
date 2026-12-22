@@ -1,0 +1,37 @@
+{
+  "url": "https://tommyp.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://tommyp.org/blog/40-years-of-the-designers-republic/",
+      "title": "40 years of The Designers Republic",
+      "description": "A few weeks ago, I went to a Q&A in a pub basement with Ian Anderson, aka The Designers Republic . The Designers Republic, or TDR, is a hugely influential advertising and design studio, mostly known for their work on the Wipeout series , but they've also got a huge portfolio of work for Warp Records, Adidas, Coca-Cola, and loads of other recognisable names. Originally a team of many people, it is now just Ian Anderson behind it. I played Wipeout when I was a kid, but I didn't really understand i",
+      "date": "2026-11-09",
+      "topics": [
+        "designers",
+        "business-news"
+      ],
+      "description_html": "<p>A few weeks ago, I went to a Q&amp;A in a pub basement with Ian Anderson, aka <a href=\"https://www.thedesignersrepublic.com/\">The Designers Republic</a>.</p> <p>The Designers Republic, or TDR, is a hugely influential advertising and design studio, mostly known for their work on the <a href=\"https://en.wikipedia.org/wiki/Wipeout_(video_game_series)\">Wipeout series</a>, but they've also got a huge portfolio of work for Warp Records, Adidas, Coca-Cola, and loads of other recognisable names. Originally a team of many people, it is now just Ian Anderson behind it.</p> <p>I played Wipeout when I was a kid, but I didn't really understand it…</p>"
+    },
+    {
+      "link": "https://tommyp.org/blog/pressing-buttons/",
+      "title": "Pressing buttons",
+      "description": "As a dance music fan , and occasional DJ , there's a somewhat related hobby I've avoided until recently. It starts out small, first with one purchase, then a few, then all of a sudden you realise you've spent hundreds or even thousands of pounds on synths and drum machines. Now that I'm approaching my 40s, it was only a matter of time before I got into music hardware. There seems to be an unwritten rule of raving: if you spend your 20s and 30s on dancefloors, you mix up your fourth decade by spe",
+      "date": "2026-10-20",
+      "topics": [
+        "music"
+      ],
+      "description_html": "<p>As a <a href=\"https://tommyp.org/blog/everybody-in-the-place\">dance music fan</a>, and <a href=\"https://soundcloud.com/syntax-terror-exe\">occasional DJ</a>, there's a somewhat related hobby I've avoided until recently. It starts out small, first with one purchase, then a few, then all of a sudden you realise you've spent hundreds or even thousands of pounds on synths and drum machines.</p> <p>Now that I'm approaching my 40s, it was only a matter of time before I got into music hardware. There seems to be an unwritten rule of raving: if you spend your 20s and 30s on dancefloors, you mix up your fourth decade by spend…</p>"
+    },
+    {
+      "link": "https://tommyp.org/blog/a-different-syntax-for-phoenix-livecomponents/",
+      "title": "A different syntax for Phoenix LiveComponents",
+      "description": "Even after writing Elixir and Phoenix for quite a few years, I've picked up some new tricks at Verna and I wanted to share my favourite one. In Phoenix, there are two different syntaxes for rendering components. Functional components without any state can be defined like so: defmodule MyAppWeb.GreetingComponent do use MyAppWeb, :html attr :name, :string, required: true def greeting(assigns) do ~H\"\"\" <h1>Hello {@name}</h1> \"\"\" end end And then imported and rendered with: import MyAppWeb.GreetingC",
+      "date": "2026-05-11",
+      "topics": [
+        "rendering",
+        "ui-components"
+      ],
+      "description_html": "<p>Even after writing Elixir and Phoenix for quite a few years, I've picked up some new tricks at <a href=\"https://verna.earth/\">Verna</a> and I wanted to share my favourite one.</p> <p>In Phoenix, there are two different syntaxes for rendering components. Functional components without any state can be defined like so:</p> <pre><code>defmodule MyAppWeb.GreetingComponent do\n  use MyAppWeb, :html\n\n  attr :name, :string, required: true\n\n  def greeting(assigns) do\n    ~H\"\"\"\n      &lt;h1&gt;Hello {@name}&lt;/h1&gt;\n    \"\"\"\n  end\nend\n</code></pre> <p>And then imported and rendered with:</p> <pre><code>import MyAppWeb.GreetingC…</code></pre>"
+    }
+  ]
+}

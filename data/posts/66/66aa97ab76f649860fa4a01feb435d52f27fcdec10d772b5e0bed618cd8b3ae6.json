@@ -1,0 +1,36 @@
+{
+  "url": "https://anandnalya.com/feed/",
+  "posts": [
+    {
+      "link": "https://anandnalya.com/2026/12/locking-down-local-files-in-apache-kyuubi/",
+      "title": "Locking down local files in Apache Kyuubi",
+      "description": "We run Apache Kyuubi as the front door to Spark on our Hadoop clusters. People connect to it over JDBC, pipelines submit batch jobs through its REST API, and in both cases Kyuubi launches spark-submit on their behalf. This year we moved our jobs’ credentials (third-party API keys, service-account files, etc.) out of HDFS and into a read-only directory on the Kyuubi servers. That move is only safe if Kyuubi decides, per user, which of those files a Spark job may pick up. Out of the box it can’t,",
+      "date": "2026-12-04",
+      "topics": [
+        "files"
+      ],
+      "description_html": " <p>We run <a href=\"https://kyuubi.apache.org/\">Apache Kyuubi</a> as the front door to Spark on our Hadoop clusters. People connect to it over JDBC, pipelines submit batch jobs through its REST API, and in both cases Kyuubi launches <code>spark-submit</code> on their behalf. This year we moved our jobs’ credentials (third-party API keys, service-account files, etc.) out of HDFS and into a read-only directory on the Kyuubi servers. That move is only safe if Kyuubi decides, per user, which of those files a Spark job may pick up. Out of the box it can’t,…</p>"
+    },
+    {
+      "link": "https://anandnalya.com/2026/08/three-months-of-ai-assisted-engineering-measured/",
+      "title": "Three months of AI-assisted engineering, measured",
+      "description": "This spring I took part in a two-week AI enablement training at work. I was skeptical that it would change much, so I measured it. I compared my GitHub and internal-blog activity for the three months before the training (December 15 to March 15) with the three months after it settled in (May 18 to August 17). The numbers Pull requests are a crude measure of engineering output. Design work, reviews of direction, operations and mentoring never show up as PRs. But it’s a measure I can apply the sam",
+      "date": "2026-08-22",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": " <p>This spring I took part in a two-week AI enablement training at work. I was skeptical that it would change much, so I measured it. I compared my GitHub and internal-blog activity for the three months before the training (December 15 to March 15) with the three months after it settled in (May 18 to August 17).</p> <h2>The numbers</h2> <p>Pull requests are a crude measure of engineering output. Design work, reviews of direction, operations and mentoring never show up as PRs. But it’s a measure I can apply the sam…</p>"
+    },
+    {
+      "link": "https://anandnalya.com/2026/05/building-an-agentic-development-pipeline-twice/",
+      "title": "Building an agentic development pipeline twice",
+      "description": "When one AI agent writes both the code and its tests, the tests tend to check what the code does, not what it was supposed to do. A bug becomes expected behaviour, CI stays green, and nobody notices. A colleague proposed a different structure for AI-assisted development to get around that, and over the past few weeks the two of us built it, twice, on our data engineering monorepo. This post is about what the first version taught us and what we changed in the second. The idea Instead of one agent",
+      "date": "2026-05-26",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": " <p>When one AI agent writes both the code and its tests, the tests tend to check what the code does, not what it was supposed to do. A bug becomes expected behaviour, CI stays green, and nobody notices. A colleague proposed a different structure for AI-assisted development to get around that, and over the past few weeks the two of us built it, twice, on our data engineering monorepo. This post is about what the first version taught us and what we changed in the second.</p> <h2>The idea</h2> <p>Instead of one agent…</p>"
+    }
+  ]
+}

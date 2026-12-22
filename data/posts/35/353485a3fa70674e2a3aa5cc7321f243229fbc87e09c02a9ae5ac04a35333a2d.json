@@ -1,0 +1,34 @@
+{
+  "url": "https://netzro.github.io/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://netzro.github.io/posts/2026/Oct/12/understanding-linux-file-system-part-2-inodes-links-permissions/",
+      "title": "Understanding the Linux File System — Part 2: Inodes, Links, and Permissions",
+      "description": "Understanding the Linux File System — Part 2: Inodes, Links, and Permissions In Part 1 I walked the directory tree: what lives in /etc , why /proc isn't real storage, where your logs go. This part goes underneath the tree. Because the tree is a lie of convenience. A directory is not a container holding your files. It's a list of names mapped to numbers, and those numbers point somewhere else entirely. Once that clicks, links and permissions stop being trivia and start being obvious. What an inod",
+      "date": "2026-10-11",
+      "topics": [
+        "filesystems",
+        "folders"
+      ]
+    },
+    {
+      "link": "https://netzro.github.io/posts/2026/Oct/11/exit-codes/",
+      "title": "Exit Codes: The Numbers Your Terminal Won't Show You",
+      "description": "Exit Codes: The Numbers Your Terminal Won't Show You Every command you run ends by handing your shell a number. Almost nobody looks at it, which is a shame, because when something fails silently that number is usually the only witness. The one rule everything follows Zero means success. Anything else means failure. That convention is backwards from how most languages treat numbers. In C, 0 is false; here, 0 means everything is fine. You've been seeing this number all along, whether you noticed i",
+      "date": "2026-10-10",
+      "topics": [
+        "command-line"
+      ]
+    },
+    {
+      "link": "https://netzro.github.io/posts/2026/Sep/23/understanding-linux-file-system-part-1-structure-walkthrough/",
+      "title": "Understanding the Linux File System — Part 1: Structure Walkthrough",
+      "description": "Linux keeps everything under one root — / . No drive letters, no C: or D: . Every storage device, every file, every configuration lives somewhere under this single tree. Once you get the layout, navigating any Linux system feels obvious. The Root Directory / Everything starts here. / is not your home directory — it's the top of the entire filesystem. Disks, partitions, and virtual filesystems all branch off from here. ls / You'll see the standard directories that make up the Filesystem Hierarchy",
+      "date": "2026-09-22",
+      "topics": [
+        "filesystems",
+        "folders"
+      ]
+    }
+  ]
+}

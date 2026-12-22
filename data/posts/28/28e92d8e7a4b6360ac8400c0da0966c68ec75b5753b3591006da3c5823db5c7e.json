@@ -1,0 +1,36 @@
+{
+  "url": "http://blog.vrplumber.com/b/feeds/categories/snaking/",
+  "posts": [
+    {
+      "link": "http://blog.vrplumber.com/b/2026/12/20/wayland-direct-to-hardware-encoding/",
+      "title": "Wayland Direct to Hardware Encoding",
+      "description": "So I created a little spike test that creates a captive Wayland desktop that lets you capture the output from another application directly into a GPU buffer. It builds on pyopengl-video's encoder framework and is obviously currently only Linux. \"Why?\", you may ask. Sometimes you want to capture the output from a Chromium web browser into a video stream and this should make it fairly efficient.",
+      "date": "2026-12-20",
+      "topics": [
+        "videos"
+      ],
+      "description_html": " <p>So I created a <a href=\"https://github.com/mcfletch/wayland-recorder\">little spike test</a> that creates a captive Wayland desktop that lets you capture the output from another application directly into a GPU buffer. It builds on pyopengl-video's encoder framework and is obviously currently only Linux. \"Why?\", you may ask. Sometimes you want to capture the output from a Chromium web browser into a video stream and this should make it fairly efficient.</p> "
+    },
+    {
+      "link": "http://blog.vrplumber.com/b/2026/12/13/semi-procedural-cars/",
+      "title": "Semi-Procedural Cars",
+      "description": "For the Glisteel demo for OpenGLContext we needed nicer cars than Opus was creating with direct generation, so I had it use an image generator, a 3D mesh generator, and a bunch of cross checking to model cars in Blender. I wouldn't call them realistic, more like \"real enough that they look fine for a game where the focus is on the driving\". The roster of cars is still pretty small, just 13 vehicles, but that's likely enough for Glisteel's use. If someone wants to play with it, the code is up on",
+      "date": "2026-12-13",
+      "topics": [
+        "cars"
+      ],
+      "description_html": " <p>For the Glisteel demo for OpenGLContext we needed nicer cars than Opus was creating with direct generation, so I had it use an image generator, a 3D mesh generator, and a bunch of cross checking to model cars in Blender. I wouldn't call them realistic, more like \"real enough that they look fine for a game where the focus is on the driving\".</p> <p>The roster of cars is still pretty small, just 13 vehicles, but that's likely enough for Glisteel's use. If someone wants to play with it, the <a href=\"https://github.com/mcfletch/blender-vehicles/blob/main/README.md\">code is up on…</a></p>"
+    },
+    {
+      "link": "http://blog.vrplumber.com/b/2026/12/13/pyopengl-400-released/",
+      "title": "PyOpenGL 4.0.0 Released",
+      "description": "PyOpenGL 4.0.0 (final) is now released. This is a major rework of the package from the 3.x branch and represents both a large number of fixes and features as well as the removal of some support. It is by a large measure the best tested release we've ever made, but it still has only CI testing for MacOS. Features: PyOpenGL now includes a C accelerator module that wraps core entry points directly EGL and GLES support is now far more complete and tested Test suites are now far more extensive, both",
+      "date": "2026-12-13",
+      "topics": [
+        "software-releases",
+        "graphics-programming"
+      ],
+      "description_html": " <p><a href=\"https://mcfletch.github.io/pyopengl/\">PyOpenGL 4.0.0</a> (final) is now released. This is a major rework of the package from the 3.x branch and represents both a large number of fixes and features as well as the removal of some support. It is by a large measure the best tested release we've ever made, but it still has only CI testing for MacOS.</p> <p>Features:<br></p><ul><li>PyOpenGL now includes a C accelerator module that wraps core entry points directly</li><br><li>EGL and GLES support is now far more complete and tested</li><br><li>Test suites are now far more extensive, both in…</li></ul>"
+    }
+  ]
+}

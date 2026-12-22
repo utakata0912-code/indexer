@@ -1,0 +1,35 @@
+{
+  "url": "https://k5602.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://k5602.github.io/blog/meta-ast-refactoring-and-scaling/",
+      "title": "Deleting 3,300 lines from meta-ast and making scope resolution 18x faster",
+      "description": "over a few weeks of auditing and trimming meta-ast , i deleted 6,065 lines, added 2,755 back, and landed the six pull requests on main on December 11, leaving the crate 3,310 lines lighter and 18x faster on 1,024-file scope resolution. the goal behind the cleanup is extending metacall-deploy and the MetaCall Function Mesh project. when i shipped meta-ast for GSoC in August , i kept bolting on features as fast as the roadmap asked for them. four months later, the codebase had a half-wired dataflo",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "<p>over a few weeks of auditing and trimming <a href=\"https://github.com/metacall/meta-ast\"><code>meta-ast</code></a>, i deleted 6,065 lines, added 2,755 back, and landed the six pull requests on <code>main</code> on December 11, leaving the crate 3,310 lines lighter and 18x faster on 1,024-file scope resolution.</p> <p>the goal behind the cleanup is extending <a href=\"https://github.com/metacall/meta-ast/blob/main/docs/src/DEPLOY.md\"><code>metacall-deploy</code></a> and the MetaCall Function Mesh project. when i shipped <code>meta-ast</code> for GSoC in <a href=\"https://k5602.github.io/blog/meta-ast-polyglot-static-analysis\">August</a>, i kept bolting on features as fast as the roadmap asked for them. four months later, the codebase had a half-wired dataflow…</p>"
+    },
+    {
+      "link": "https://k5602.github.io/blog/toy-raft-typestate-consensus-core/",
+      "title": "toy_raft: a Rust sketch of the Go consensus core",
+      "description": "the deliverable is go. i wrote the reference in rust anyway. snap is ten students. the github org describes us as \"A heavily partitioned, fault-tolerant cluster of chaotic people\" . the description is accurate, and it happens to match the course topic. the distributed systems course asks for a paper implementation. our paper is raft, and the artifact is a raft core in go. before the group writes it, i wrote toy_raft : seven modules, about 1,600 lines, no dependencies, no sockets, no clock, and n",
+      "date": "2026-12-06",
+      "topics": [
+        "rust",
+        "distributed-systems",
+        "golang"
+      ],
+      "description_html": "<p>the deliverable is go. i wrote the reference in rust anyway.</p> <p>snap is ten students. the github org describes us as <a href=\"https://github.com/snaps-sys\">\"A heavily partitioned, fault-tolerant cluster of chaotic people\"</a>. the description is accurate, and it happens to match the course topic.</p> <p>the distributed systems course asks for a paper implementation. our paper is raft, and the artifact is a raft core in go. before the group writes it, i wrote <a href=\"https://github.com/k5602/toy_raft\">toy_raft</a>: seven modules, about 1,600 lines, no dependencies, no sockets, no clock, and no…</p>"
+    },
+    {
+      "link": "https://k5602.github.io/blog/meta-ast-polyglot-static-analysis/",
+      "title": "Building meta-ast: Sub-Millisecond Incremental Polyglot Static Analysis in Rust",
+      "description": "During Google Summer of Code (GSoC) 2026 with MetaCall , I designed and implemented meta-ast : a standalone, high-performance static analysis engine written in Rust. The engine parses 9 programming languages (Rust, C, C++, Go, Python, JavaScript, TypeScript, TSX, and Ruby). It extracts a normalized symbol Intermediate Representation (IR), resolves cross-language dependency graphs, isolates cyclic modules via Tarjan Strongly Connected Components (SCC), and partitions polyglot applications into de",
+      "date": "2026-08-21",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>During Google Summer of Code (GSoC) 2026 with <a href=\"https://github.com/metacall\">MetaCall</a>, I designed and implemented <a href=\"https://github.com/metacall/meta-ast\"><code>meta-ast</code></a>: a standalone, high-performance static analysis engine written in Rust.</p> <p>The engine parses 9 programming languages (Rust, C, C++, Go, Python, JavaScript, TypeScript, TSX, and Ruby). It extracts a normalized symbol Intermediate Representation (IR), resolves cross-language dependency graphs, isolates cyclic modules via Tarjan Strongly Connected Components (SCC), and partitions polyglot applications into dete…</p>"
+    }
+  ]
+}

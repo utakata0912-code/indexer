@@ -1,0 +1,39 @@
+{
+  "url": "https://devblogs.microsoft.com/dotnet/feed/",
+  "posts": [
+    {
+      "link": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+      "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+      "description": "Many of the requests apps send to AI don’t ask for text. They ask for a decision, like routing a ticket, flagging a return, or approving an expense. When the input is unstructured, such as an email or a screenshot, that decision is hard to write as code. A chat model can return it as structured output, but you get back a single generated answer with no real measure of how sure the model is. Decision models are built for these requests. They return a probability for each option you give them, so",
+      "date": "2026-12-15",
+      "topics": [
+        "decision-models",
+        "llms"
+      ],
+      "description_html": "<p>Many of the requests apps send to AI don’t ask for text. They ask for a decision, like routing a ticket, flagging a return, or approving an expense. When the input is unstructured, such as an email or a screenshot, that decision is hard to write as code. A chat model can return it as structured output, but you get back a single generated answer with no real measure of how sure the model is. Decision models are built for these requests. They return a probability for each option you give them, so…</p>"
+    },
+    {
+      "link": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+      "title": "Serve open models with vLLM, .NET, and Aspire",
+      "description": "Open models, like the ones on Hugging Face, give you a lot of control. You pick the model, you decide where it runs, and your data stays inside infrastructure you own. The tricky part is serving those models well. Someone has to load them onto a GPU, handle many requests at once, and expose an API your apps can call. That’s what vLLM does. With the new vLLM integrations in the Aspire Community Toolkit , it takes a few lines of C# to run vLLM next to your .NET apps, on your machine or in Azure. I",
+      "date": "2026-12-09",
+      "topics": [
+        "llms",
+        "virtualization"
+      ],
+      "description_html": "<p>Open models, like the ones on Hugging Face, give you a lot of control. You pick the model, you decide where it runs, and your data stays inside infrastructure you own. The tricky part is serving those models well. Someone has to load them onto a GPU, handle many requests at once, and expose an API your apps can call.</p> <p>That’s what vLLM does. With the new vLLM integrations in the <a href=\"https://github.com/CommunityToolkit/Aspire\">Aspire Community Toolkit</a>, it takes a few lines of C# to run vLLM next to your .NET apps, on your machine or in Azure.</p> <p>In…</p>"
+    },
+    {
+      "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+      "title": ".NET and .NET Framework December 2026 servicing updates",
+      "description": "The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release notes, and download links for this month’s updates, along with resources for .NET Framework servicing. Note : .NET 8 and .NET 9 reached end of support on November 10, 2026, and no longer receive security and other servicing updates. We recommend upgrading to .NET 10 or .NET 11 immediately to continue receiving security and other update",
+      "date": "2026-12-08",
+      "topics": [
+        "dotnet",
+        "windows",
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p>The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release notes, and download links for this month’s updates, along with resources for .NET Framework servicing. </p> <p><em><strong>Note</strong>: .NET 8 and .NET 9 reached end of support on November 10, 2026, and no longer receive security and other servicing updates. We recommend upgrading to .NET 10 or .NET 11 immediately to continue receiving security and other updates…</em></p>"
+    }
+  ]
+}

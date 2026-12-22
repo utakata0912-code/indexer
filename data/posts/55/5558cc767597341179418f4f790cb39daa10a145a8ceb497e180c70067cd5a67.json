@@ -1,0 +1,39 @@
+{
+  "url": "https://bou.ke/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "The many stages of compression",
+      "description": "At Monumental have a large application, it’s a lot of TypeScript combined with a Rust core that we compile to WASM. Our WASM blob is 40MB, enormous. This application is constantly updated as we push changes and has to get updated over a WiFi and 5G/Starlink connection, which isn’t always the most reliable. To keep our load times acceptable I’ve been on a multi-year quest to get this download as small as I can. Through many iterations I’ve gotten updates down to about 4MB, a respectable 90% reduc",
+      "date": "2026-12-18",
+      "topics": [
+        "compression",
+        "downloads"
+      ],
+      "description_html": "<p>At <a href=\"https://www.monumental.co/\">Monumental</a> have a large application, it’s a lot of TypeScript combined with a Rust core that we compile to WASM. Our WASM blob is 40MB, enormous. This application is constantly updated as we push changes and has to get updated over a WiFi and 5G/Starlink connection, which isn’t always the most reliable. To keep our load times acceptable I’ve been on a multi-year quest to get this download as small as I can. Through many iterations I’ve gotten updates down to about 4MB, a respectable 90% reduc…</p>"
+    },
+    {
+      "link": null,
+      "title": "Decompiling games with AI: Virtueel Zoetermeer",
+      "description": "I’m completely captivated by AI-assisted game decompilations. The way these projects work is by taking a game, running a disassembly tool on it and then writing the equivalent the source code until the compiled code matches the binary. In the past (i.e. one year ago) this would involve a lot of manual labor, for example Paper Mario was completely done by hand. Once this byte-matching decompilation is done, you end up with source code that can then be inspected and modified to fix bugs, add suppo",
+      "date": "2026-10-23",
+      "topics": [
+        "ai-games",
+        "binaries",
+        "game-development"
+      ],
+      "description_html": "<p>I’m completely captivated by AI-assisted game decompilations. The way these projects work is by taking a game, running a disassembly tool on it and then writing the equivalent the source code until the compiled code matches the binary. In the past (i.e. one year ago) this would involve a lot of manual labor, for example <a href=\"https://github.com/pmret/papermario\">Paper Mario</a> was completely done by hand. Once this byte-matching decompilation is done, you end up with source code that can then be inspected and modified to fix bugs, add suppo…</p>"
+    },
+    {
+      "link": null,
+      "title": "Minimal NixOS systemd-nspawn containers",
+      "description": "As I’ve mentioned before on this blog, I really like using Nix and NixOS to manage and deploy my systems. Now that I’m doing more projects than ever , I’ve started experiencing some friction with the monolithic deployment model of NixOS—I have multiple git repositories in which I’m developing various projects and I don’t want to constantly redeploy my main DigitalOcean droplet NixOS config every time I make a small change. NixOS uses systemd which provides a great lightweight container tool call",
+      "date": "2026-03-09",
+      "topics": [
+        "nix",
+        "containers"
+      ],
+      "description_html": "<p>As I’ve <a>mentioned before</a> on this blog, I really like using Nix and NixOS to manage and deploy my systems. Now that I’m <a>doing more projects than ever</a>, I’ve started experiencing some friction with the monolithic deployment model of NixOS—I have multiple git repositories in which I’m developing various projects and I don’t want to constantly redeploy my main DigitalOcean droplet NixOS config every time I make a small change.</p> <p>NixOS uses systemd which provides a great lightweight container tool calle…</p>"
+    }
+  ]
+}

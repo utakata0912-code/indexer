@@ -1,0 +1,36 @@
+{
+  "url": "https://antranigv.am/feed/atom/",
+  "posts": [
+    {
+      "link": "https://antranigv.am/posts/2026/11/its-been-a-good-year-for-star-wars-gaming/",
+      "title": "It’s been a good year for Star Wars gaming",
+      "description": "It’s been such a good year for Star Wars gaming, and it has made my life much, much more interesting. I should start from scratch. Back in 2022, after watching the first season of Andor, I realized that I had the need to enjoy more Star Wars content. Alas, there were no new shows or movies coming up. I could (and of course I do) watch all existing 7 movies (Original, Prequels and Rogue One; and not Disney’s fan fiction), all of The Clone Wars episodes and some of the books (which frankly speakin",
+      "date": "2026-11-13",
+      "topics": [
+        "star-wars"
+      ],
+      "description_html": "<p>It’s been such a good year for Star Wars gaming, and it has made my life much, much more interesting.</p> <p>I should start from scratch.</p> <p>Back in 2022, after watching the first season of Andor, I realized that I had the need to enjoy more Star Wars content. Alas, there were no new shows or movies coming up. I could (and of course I do) watch all existing 7 movies (Original, Prequels and Rogue One; and not Disney’s fan fiction), all of The Clone Wars episodes and some of the books (which frankly speakin…</p>"
+    },
+    {
+      "link": "https://antranigv.am/posts/2026/11/setting-up-a-new-zone-in-bind-with-dnssec/",
+      "title": "Setting up a new zone in BIND with DNSSEC",
+      "description": "I finally decided to get a new domain (another week, another domain…), but I completely forgot how to use BIND’s inline signing to sign domains. In order to not make the same mistake as today (forgetting things), I thought it would be a cool idea to document as I go. First things first, in named.conf I add the zone configuration zone \"antranig.am\" { type master; file \"/usr/local/etc/namedb/pri/antranig.am/antranig.am.zone\"; allow-query { any; }; allow-transfer { he; ns2; }; inline-signing yes; d",
+      "date": "2026-11-06",
+      "topics": [
+        "dns"
+      ],
+      "description_html": "<p>I finally decided to get a new domain (another week, another domain…), but I completely forgot how to use BIND’s inline signing to sign domains.</p> <p>In order to not make the same mistake as today (forgetting things), I thought it would be a cool idea to document as I go.</p> <p>First things first, in <code>named.conf</code> I add the zone configuration</p> <pre><code>zone \"antranig.am\" {\n  type master;\n  file \"/usr/local/etc/namedb/pri/antranig.am/antranig.am.zone\";\n  allow-query { any; };\n  allow-transfer { he; ns2; };\n  inline-signing yes;\n  d…</code></pre>"
+    },
+    {
+      "link": "https://antranigv.am/posts/2026/08/til-zfs-userspace/",
+      "title": "TIL zfs-userspace(8)",
+      "description": "There are 141 tips in the FreeBSD tips file that is displayed by fortune every time you log into a FreeBSD system. root@geonosis:~ # grep -E '^%' /usr/share/games/fortune/freebsd-tips | wc -l 141 Most of the time, I know the tips very well. Sometime, however, I do learn a new thing. Today I Learned that To set a quota of 10 GB for the user named foo on a ZFS dataset, run the following command: # zfs set userquota@foo=10G pool/home/foo The zfs userspace command can display the quota and current s",
+      "date": "2026-08-05",
+      "topics": [
+        "zfs",
+        "bsd"
+      ],
+      "description_html": "<p>There are 141 tips in the <a href=\"https://git.bsd.am/FreeBSD/src/src/commit/4ebcdb8dd9a7bdddbc97ff6ee47e0a7556c76b5a/usr.bin/fortune/datfiles/freebsd-tips\">FreeBSD tips file</a> that is displayed by fortune every time you log into a FreeBSD system.</p> <pre>root@geonosis:~ #  grep -E '^%' /usr/share/games/fortune/freebsd-tips | wc -l\n     141\n</pre> <p>Most of the time, I know the tips very well. Sometime, however, I do learn a new thing.</p> <p>Today I Learned that</p> <pre><code>To set a quota of 10 GB for the user named foo on a ZFS dataset, run the\nfollowing command:\n\n# zfs set userquota@foo=10G pool/home/foo\n\nThe zfs userspace command can display the quota and current s…</code></pre>"
+    }
+  ]
+}

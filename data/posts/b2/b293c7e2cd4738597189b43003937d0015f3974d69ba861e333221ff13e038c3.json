@@ -1,0 +1,38 @@
+{
+  "url": "https://dancroak.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://dancroak.com/changelog#2026-12-18",
+      "title": "I keep my own rules for model routing",
+      "description": "A hosted router can handle the model catalog and switch providers when one fails. It can also use a cheaper tier of the same model if I can accept less predictable response times. I still want to choose what counts as a good result for my work. In ai / router , I now compare low and medium reasoning because those are the settings I use. A higher score can cost more per task or take more steps. I count steps as a rough guide to speed, since they don't measure elapsed time. I kept my Warp settings",
+      "date": "2026-12-18",
+      "topics": [
+        "routers",
+        "benchmarks"
+      ],
+      "description_html": "<p>A hosted router can handle the model catalog and switch providers when one fails. It can also use a cheaper tier of the same model if I can accept less predictable response times. I still want to choose what counts as a good result for my work.</p> <p>In <a href=\"https://dancroak.com/ai/router\">ai / router</a>, I now compare low and medium reasoning because those are the settings I use. A higher score can cost more per task or take more steps. I count steps as a rough guide to speed, since they don't measure elapsed time.</p> <p>I kept my Warp settings.…</p>"
+    },
+    {
+      "link": "https://dancroak.com/changelog#2026-12-11",
+      "title": "My local dev processes get only dev secrets",
+      "description": "I used to keep development secrets in a .env file. Now I start local dev processes with op run , which reads their secrets from a 1Password Environment. Each worktree keeps its local database URL and port in .env.local . Those values stay readable in logs because op run masks values it gets from 1Password. The deploy command reads my own deploy key from 1Password when I run it. Touch ID confirms the read. I keep that key out of the development environment so a local web server can't use it to de",
+      "date": "2026-12-11",
+      "topics": [
+        "secrets-management",
+        "environment-variables",
+        "security-keys"
+      ],
+      "description_html": "<p>I used to keep development secrets in a <code>.env</code> file. Now I start <a href=\"https://dancroak.com/go/env\">local dev processes</a> with <code>op run</code>, which reads their secrets from a 1Password Environment. Each worktree keeps its local database URL and port in <code>.env.local</code>. Those values stay readable in logs because <code>op run</code> masks values it gets from 1Password.</p> <p>The <a href=\"https://dancroak.com/cmd/deploy\">deploy command</a> reads my own deploy key from 1Password when I run it. Touch ID confirms the read. I keep that key out of the development environment so a local web server can't use it to depl…</p>"
+    },
+    {
+      "link": "https://dancroak.com/changelog#2026-12-04",
+      "title": "SSH private keys belong in 1Password, not on disk",
+      "description": "My SSH private key now lives in 1Password, and I deleted the key file from my laptop. The 1Password SSH agent asks for Touch ID each time a program requests a signature, so no program can read the key. I skip the Secure Enclave. On macOS 26 it makes P-256 and ML-DSA keys, and OpenSSH accepts only the P-256 type. Post-quantum SSH has two parts. Key exchange protects recorded traffic from later decryption, so I install Homebrew OpenSSH . Apple's ssh prefers a NIST curve over mlkem768x25519-sha256",
+      "date": "2026-12-04",
+      "topics": [
+        "ssh"
+      ],
+      "description_html": "<p>My SSH private key now lives in 1Password, and I deleted the key file from my laptop. The <a href=\"https://dancroak.com/unix/ssh\">1Password SSH agent</a> asks for Touch ID each time a program requests a signature, so no program can read the key. I skip the Secure Enclave. On macOS 26 it makes P-256 and ML-DSA keys, and OpenSSH accepts only the P-256 type.</p> <p>Post-quantum SSH has two parts. Key exchange protects recorded traffic from later decryption, so I install <a href=\"https://dancroak.com/unix/ssh#post-quantum\">Homebrew OpenSSH</a>. Apple's <code>ssh</code> prefers a NIST curve over <code>mlkem768x25519-sha256</code>.…</p>"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "url": "https://00f.net/atom.xml",
+  "posts": [
+    {
+      "link": "https://00f.net/2026/12/18/post-quantum-authentication-for-javascript/",
+      "title": "Post-quantum authentication for JavaScript",
+      "description": "A lot of HTTP request authentication happens in JavaScript. This is especially true on CDNs. JavaScript is the primary way to run code at the edge, and a CDN is typically where authentication gets enforced: invalid requests get rejected before they cost the origin anything. And for fast cryptography, JavaScript code typically use the widely available WebCrypto APIs. And ML-DSA is slowly showing up there: Chrome 158, Node 26 and Deno 2.9 support it. Bun doesn’t yet, and neither do CDNs that haven",
+      "date": "2026-12-17",
+      "topics": [
+        "javascript",
+        "post-quantum",
+        "authentication"
+      ],
+      "description_html": "<p>A lot of HTTP request authentication happens in JavaScript.</p> <p>This is especially true on CDNs. JavaScript is the primary way to run code at the edge, and a CDN is typically where authentication gets enforced: invalid requests get rejected before they cost the origin anything.</p> <p>And for fast cryptography, JavaScript code typically use the widely available WebCrypto APIs. And ML-DSA is slowly showing up there: Chrome 158, Node 26 and Deno 2.9 support it.</p> <p>Bun doesn’t yet, and neither do CDNs that haven…</p>"
+    },
+    {
+      "link": "https://00f.net/2026/12/15/clever-wasm-libsodium-benchmark/",
+      "title": "clever-wasm, a new WebAssembly runtime",
+      "description": "Update (December 18, 2026): A few days after this post was published, the clever-wasm developers released clever-wasm 0.1.1 , with huge performance improvements and support for SIMD and wide arithmetic. So I ran all the benchmarks again and rewrote this post. There’s a new WebAssembly runtime out there, named clever-wasm . It ships a JIT for x86_64 and ARM64, an interpreter, and a compiler from WebAssembly to C. It’s pretty new so it wasn’t part of the previous webassembly benchmarks , but as it",
+      "date": "2026-12-14",
+      "topics": [
+        "benchmarks",
+        "webassembly",
+        "assembly-language"
+      ],
+      "description_html": "<p><strong>Update (December 18, 2026):</strong> A few days after this post was published, the clever-wasm developers released <a href=\"https://github.com/cleverlang/clever-wasm/releases/tag/v0.1.1\">clever-wasm 0.1.1</a>, with huge performance improvements and support for SIMD and wide arithmetic. So I ran all the benchmarks again and rewrote this post.</p> <p>There’s a new WebAssembly runtime out there, named <a href=\"https://github.com/cleverlang/clever-wasm\">clever-wasm</a>.</p> <p>It ships a JIT for x86_64 and ARM64, an interpreter, and a compiler from WebAssembly to C.</p> <p>It’s pretty new so it wasn’t part of the <a href=\"https://00f.net/2026/06/23/webassembly-runtimes-2026/\">previous webassembly benchmarks</a>, but as its R…</p>"
+    },
+    {
+      "link": "https://00f.net/2026/12/11/you-havent-migrated-until-you-remove-the-old-keys/",
+      "title": "You haven't migrated until you remove the old keys",
+      "description": "Since the NSA pushed everyone to move to post-quantum cryptography immediately over the recent elliptic-curve discoveries, companies have been rushing to ship updates. In practice, most of them bump a library, turn on a new algorithm, generate new keys, maybe dual-sign a few artifacts, and declare victory: “we’ve migrated.” No, they haven’t. Turning on a new algorithm is just adoption. For digital signatures, adoption protects nobody while verifiers still accept the old keys. A migration only en",
+      "date": "2026-12-10",
+      "topics": [
+        "migrations",
+        "post-quantum",
+        "public-key-crypto"
+      ],
+      "description_html": "<p>Since the NSA pushed everyone to move to post-quantum cryptography immediately over the recent elliptic-curve discoveries, companies have been rushing to ship updates.</p> <p>In practice, most of them bump a library, turn on a new algorithm, generate new keys, maybe dual-sign a few artifacts, and declare victory: “we’ve migrated.”</p> <p>No, they haven’t.</p> <p>Turning on a new algorithm is just adoption. For digital signatures, adoption protects nobody while verifiers still accept the old keys.</p> <p>A migration only en…</p>"
+    }
+  ]
+}

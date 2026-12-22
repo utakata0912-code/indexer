@@ -1,0 +1,32 @@
+{
+  "url": "https://blog.shish.io/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.shishnet.org/2026/07/05/docker-ipv6.html",
+      "title": "IPv6 with Docker on Kimsufi (OVH)",
+      "description": "Kimsufi only gives a single /128 IPv6 address per host, so we can’t just give containers routable addresses D: But we can do NAT (similar to how IPv4 works), with the docker host having one public IP, and using iptables to route traffic to the container’s internal private IPs. /etc/docker/daemon.json : ipv6 is needed to enable IPv6 support in Docker fixed-cidr-v6 is needed for ipv6 even though for each network which we want to be ipv6 enabled, we’ll specify a different range, the docker deamon s",
+      "date": "2026-07-05",
+      "topics": [
+        "ipv6",
+        "docker"
+      ],
+      "description_html": "<p>Kimsufi only gives a single /128 IPv6 address per host, so we can’t just give containers routable addresses D:</p> <p>But we can do NAT (similar to how IPv4 works), with the docker host having one public IP, and using iptables to route traffic to the container’s internal private IPs.</p> <p><code>/etc/docker/daemon.json</code>:</p> <ul> <li><code>ipv6</code> is needed to enable IPv6 support in Docker</li> <li><code>fixed-cidr-v6</code> is needed for <code>ipv6</code> <ul> <li>even though for each network which we want to be ipv6 enabled, we’ll specify a different range, the docker deamon st…</li></ul></li></ul>"
+    },
+    {
+      "link": "https://blog.shishnet.org/2025/08/01/a-better-world.html",
+      "title": "A Better World",
+      "description": "Things I would change if I was in charge: Towels would come in ISO sizes (Hand towels being A4, body towels as A0, etc) “Dogging” would become synonymous with “dog-walking”. Walking two dogs at the same time would be called “Double Dogging”. No shame against fucking in cars, I just think it would make more sense for that to be called “fucking in cars”.",
+      "date": "2025-08-01",
+      "topics": [],
+      "description_html": "<p>Things I would change if I was in charge:</p> <ul> <li>Towels would come in ISO sizes (Hand towels being A4, body towels as A0, etc)</li> <li>“Dogging” would become synonymous with “dog-walking”. Walking two dogs at the same time would be called “Double Dogging”. No shame against fucking in cars, I just think it would make more sense for that to be called “fucking in cars”.</li> </ul>"
+    },
+    {
+      "link": "https://blog.shishnet.org/2025/05/22/chrono-trigger.html",
+      "title": "Chrono Trigger",
+      "description": "I’ve played Chrono Trigger a few times, but always stopped close to the end, this time I’m a little more determined to complete it. Also notable that I’m playing this after FF16 in an attempt to restore my faith in humanity – pretty much every section below could be prefixed with “Wow, I’m amazed at how much better this is compared to FF16”. World CT feels like going on an adventure – all the places, times, factions, and characters feel distinct. I always want to see what’s around the next corne",
+      "date": "2025-05-22",
+      "topics": [],
+      "description_html": "<p>I’ve played Chrono Trigger a few times, but always stopped close to the end, this time I’m a little more determined to complete it. Also notable that I’m playing this after FF16 in an attempt to restore my faith in humanity – pretty much every section below could be prefixed with “Wow, I’m amazed at how much better this is compared to FF16”.</p> <h3>World</h3> <p>CT feels like going on an adventure – all the places, times, factions, and characters feel distinct. I always want to see what’s around the next corne…</p>"
+    }
+  ]
+}

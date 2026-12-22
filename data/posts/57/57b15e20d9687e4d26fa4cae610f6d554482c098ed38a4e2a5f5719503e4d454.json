@@ -1,0 +1,35 @@
+{
+  "url": "https://qsoe-dev.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://qsoe-dev.blogspot.com/2026/11/usable-sel4-on-risc-v-qsoel-vs-sculpt.html",
+      "title": "Usable seL4 on RISC-V: QSOE/L vs Sculpt",
+      "description": "I wanted to know which seL4-based systems on RISC-V you can actually use as a workstation — compile code, keep files on a real disk, run a shell — rather than flash once and leave running. So I put the question to Google's AI Mode. It came back with a comparison of two: QSOE/L and Sculpt OS running on seL4. The structure was sound; several of the details were wrong. Here it is, corrected. QSOE/L (0.5) Sculpt OS on RISC-V + seL4 OS model QNX Neutrino-style POSIX microkernel: shell, dynamic proces",
+      "date": "2026-11-07",
+      "topics": [
+        "risc-v"
+      ],
+      "description_html": "<h1></h1> <p>I wanted to know which seL4-based systems on RISC-V you can actually use as a workstation — compile code, keep files on a real disk, run a shell — rather than flash once and leave running. So I put the question to Google's AI Mode. It came back with a comparison of two: QSOE/L and Sculpt OS running on seL4. The structure was sound; several of the details were wrong. Here it is, corrected.</p> <table> <thead> <tr> <th><br></th> <th>QSOE/L (0.5)</th> <th>Sculpt OS on RISC-V + seL4</th> </tr> </thead> <tbody> <tr> <td><b>OS model</b></td> <td>QNX Neutrino-style POSIX microkernel: shell, dynamic proces…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://qsoe-dev.blogspot.com/2026/10/i-wanted-to-build-qsoe-04-on-azure.html",
+      "title": "I Wanted to Build QSOE 0.4 on Azure Linux 4.0 -- Here's What Happened",
+      "description": "QSOE is built every day on Debian. The 0.4 release was tested from a fresh clone on Debian too, and that's exactly the problem: a build that has only ever seen one distro silently learns that distro's habits. So on Monday evening, a day after the 0.4 release, I tried something different: a brand-new Azure Linux 4.0 virtual machine in QEMU, an 8 GB disk, a minimal install, and nothing else. RPM packages, tdnf , no apt anywhere. The rule for the evening was simple: clone, type make , and write dow",
+      "date": "2026-10-05",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": "<p>QSOE is built every day on Debian. The 0.4 release was tested from a fresh clone on Debian too, and that's exactly the problem: a build that has only ever seen one distro silently learns that distro's habits. So on Monday evening, a day after the 0.4 release, I tried something different: a brand-new <b>Azure Linux 4.0</b> virtual machine in QEMU, an 8 GB disk, a minimal install, and nothing else. RPM packages, tdnf, no apt anywhere.</p> <p>The rule for the evening was simple: clone, type make, and write down…</p>"
+    },
+    {
+      "link": "https://qsoe-dev.blogspot.com/2026/10/qsoe-04-released.html",
+      "title": "QSOE 0.4 released",
+      "description": "QSOE 0.4 is out today. In component terms: Component What it is 0.3 0.4 nq QSOE/N — the Skimmer microkernel and its taskman 0.30 0.36 lq QSOE/L — the seL4 taskman, its seam and its kernel patches 0.26 0.32 libc the C library, libqsoe and crt0 0.19 0.25 quser the shared userspace 0.18 0.24 qupkg the package manager, new in this release — 0.2 mr-bml the bootloader, shipped alongside 1.0 1.0 0.3 gave you a disk that keeps what you wrote. 0.4 gives you a system you can listen to, and one you install",
+      "date": "2026-10-04",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "<p>QSOE 0.4 is out today. In component terms:</p> <table> <thead> <tr> <th>Component</th> <th>What it is</th> <th>0.3</th> <th>0.4</th> </tr> </thead> <tbody> <tr> <td><code>nq</code></td> <td>QSOE/N — the Skimmer microkernel and its taskman</td> <td>0.30</td> <td>0.36</td> </tr> <tr> <td><code>lq</code></td> <td>QSOE/L — the seL4 taskman, its seam and its kernel patches</td> <td>0.26</td> <td>0.32</td> </tr> <tr> <td><code>libc</code></td> <td>the C library, <code>libqsoe</code> and <code>crt0</code></td> <td>0.19</td> <td>0.25</td> </tr> <tr> <td><code>quser</code></td> <td>the shared userspace</td> <td>0.18</td> <td>0.24</td> </tr> <tr> <td><code>qupkg</code></td> <td>the package manager, new in this release</td> <td>—</td> <td>0.2</td> </tr> <tr> <td><code>mr-bml</code></td> <td>the bootloader, shipped alongside</td> <td>1.0</td> <td>1.0</td> </tr> </tbody> </table> <p>0.3 gave you a disk that keeps what you wrote. 0.4 gives you a system you can listen to, and one you install…</p>"
+    }
+  ]
+}

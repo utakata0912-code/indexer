@@ -1,0 +1,38 @@
+{
+  "url": "https://echasnovski.com/blog.xml",
+  "posts": [
+    {
+      "link": "https://echasnovski.com/blog/2026-03-13-a-guide-to-vim-pack.html",
+      "title": "A Guide to vim.pack (Neovim built-in plugin manager)",
+      "description": "The upcoming Neovim 0.12 release will have a built-in plugin manager . It is implemented in Lua and is available as a built-in vim.pack module (hence the name). This blog post describes the fundamentals of how vim.pack is intended to be used. Reading only selected sections should be fine, but it is written to be read from top to bottom. Note Beware that, although unlikely, some information from this post can become outdated. Neovim’s own documentation is always the higher authority. From the run",
+      "date": "2026-03-13",
+      "topics": [
+        "vim",
+        "neovim"
+      ],
+      "description_html": " <p>The upcoming Neovim 0.12 release <a href=\"https://echasnovski.com/blog/2025-07-04-neovim-now-has-builtin-plugin-manager.html\">will have a built-in plugin manager</a>. It is implemented in Lua and is available as a built-in <a href=\"https://neovim.io/doc/user/helptag.html?tag=vim.pack\"><code>vim.pack</code></a> module (hence the name). This blog post describes the fundamentals of how <code>vim.pack</code> is intended to be used. Reading only selected sections should be fine, but it is written to be read from top to bottom.</p> <i></i> Note <p>Beware that, although unlikely, some information from this post can become outdated. Neovim’s own documentation is always the higher authority. From the runn…</p>"
+    },
+    {
+      "link": "https://echasnovski.com/blog/2026-01-27-how-many-neovim-plugins-is-too-many.html",
+      "title": "How many Neovim plugins is too many",
+      "description": "First, to directly answer the implied question in the title: there is no specific number. Each Neovim user decides for themselves how many plugins bring the most joy out of using the editor. It can be as low as zero and as many as 100+. What I am curious about is how the number of loaded plugins affects overall performance of using Neovim. Motivation There are at least two main reasons for me to explore this: Measure a performance benefit of using ‘mini.nvim’ as a single plugin instead of many i",
+      "date": "2026-01-27",
+      "topics": [
+        "neovim"
+      ],
+      "description_html": " <p>First, to directly answer the implied question in the title: there is no specific number. Each Neovim user decides for themselves how many plugins bring the most joy out of using the editor. It can be as low as zero and as many as 100+.</p> <p>What I am curious about is how the number of loaded plugins affects overall performance of using Neovim.</p> <h2>Motivation</h2> <p>There are at least two main reasons for me to explore this:</p> <ul> <li>Measure a performance benefit of using <a href=\"https://nvim-mini.org/mini.nvim/\">‘mini.nvim’</a> as a single plugin instead of many i…</li></ul>"
+    },
+    {
+      "link": "https://echasnovski.com/blog/2025-07-04-neovim-now-has-builtin-plugin-manager.html",
+      "title": "Neovim now has built-in plugin manager",
+      "description": "Originally posted on Reddit Hello, Neovim users! After rounds of discussions and iterations, Neovim now has a minimal built-in plugin manager . Its functionality is present only on latest master branch and located in vim.pack module. It is planned to land in 0.12 (which is still not quite soon). You can read more about the design and workflow here . You can also see the demo of the latest state in the PR’s first comment . The overall design is based on ‘mini.deps’ module, but it is visibly rewor",
+      "date": "2025-07-04",
+      "topics": [
+        "neovim",
+        "vim",
+        "plugins"
+      ],
+      "description_html": " <p><em>Originally <a href=\"https://www.reddit.com/r/neovim/comments/1lriv80/neovim_now_has_builtin_plugin_manager/\">posted on Reddit</a></em></p> <p>Hello, Neovim users!</p> <p>After rounds of discussions and iterations, Neovim <a href=\"https://github.com/neovim/neovim/pull/34009\">now has a minimal built-in plugin manager</a>. Its functionality is present only on latest <code>master</code> branch and located in <code>vim.pack</code> module. It is planned to land in 0.12 (which is still not quite soon).</p> <p>You can read more about the design and workflow <a href=\"https://github.com/neovim/neovim/blob/cbfc3d1cdc199ce65368a2f40dc4b1ddc4331714/runtime/doc/lua.txt#L2529\">here</a>. You can also see the demo of the latest state in the <a href=\"https://github.com/neovim/neovim/pull/34009#issue-3060712969\">PR’s first comment</a>.</p> <p>The overall design is based on ‘mini.deps’ module, but it is visibly reworked…</p>"
+    }
+  ]
+}

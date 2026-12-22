@@ -1,0 +1,37 @@
+{
+  "url": "http://feeds.feedburner.com/norswap",
+  "posts": [
+    {
+      "link": "https://norswap.com/agent-setup",
+      "title": "Safe human-friendly multi-agent setup",
+      "description": "Like everyone else I've been playing with agents. But I had two problems: I didn't want to --dangerously-skip-permissions and give Claude access to my entire computer unsupervised. Besides regular agent stupidity, prompt injections are a thing. I couldn't safely run two agents or more on the same repo. I also wanted a solution that would let me edit and run the code on my machine, even if the agent runs inside a VM or container. This seems like a common set of issues and requirements. But the on",
+      "date": "2026-06-30",
+      "topics": [
+        "ai-agents",
+        "ai-security"
+      ],
+      "description_html": " <p>Like everyone else I've been playing with agents.</p> <p>But I had two problems:</p> <ol> <li>I didn't want to <code>--dangerously-skip-permissions</code> and give Claude access to my entire computer unsupervised. Besides regular agent stupidity, <a href=\"https://owasp.org/www-community/attacks/PromptInjection\">prompt injections</a> are a thing.</li> <li>I couldn't safely run two agents or more on the same repo.</li> </ol> <p>I also wanted a solution that would let me edit and run the code on my machine, even if the agent runs inside a VM or container.</p> <p>This seems like a common set of issues and requirements. But the on…</p>"
+    },
+    {
+      "link": "https://norswap.com/okayfail-released",
+      "title": "Okayfail Library Released",
+      "description": "I'm dropping a little library called \"okayfail\" implementing a Result<Value, Error> type for TypeScript. (Like the Rust Result type, or the NeverThrow TypeScript library.) My favorite feature is the ability to do checked/typed exceptions via generators: declare const numberResult : Result < number , Error > declare function fNumberResult ( ): Result < number , string > declare const shouldSum : boolean const foo : () => Result < number , Error | string > = fresult ( function *() { const v1 = yie",
+      "date": "2026-06-29",
+      "topics": [
+        "typescript"
+      ],
+      "description_html": " <p>I'm dropping <a href=\"https://github.com/norswap/evmetal/tree/master/pkgs/okayfail\">a little library called \"okayfail\"</a> implementing a <code>Result&lt;Value, Error&gt;</code> type for TypeScript. (Like the Rust Result type, or the NeverThrow TypeScript library.)</p> <p>My favorite feature is the ability to do checked/typed exceptions via generators:</p> <pre><code>declare const numberResult: Result&lt;number, Error&gt;\ndeclare function fNumberResult(): Result&lt;number, string&gt;\ndeclare const shouldSum: boolean\n\nconst foo: () =&gt; Result&lt;number, Error | string&gt; =\n   fresult(function *() {\n       const v1 = yield* numberResult\n       //…</code></pre>"
+    },
+    {
+      "link": "https://norswap.com/typescript-type-variable-inference",
+      "title": "How TypeScript infers type variables",
+      "description": "This is the second article about what I learned about the TypeScript type system while writing a small library. This one is about how TypeScript assigns a type to type variables defined in functions via inference. You can also read the first article about how TypeScript distributes unions . Type variable inference is a complex process. It often does what you expect or want, although when you're lost in the type sauce, it's not always obvious what that is. Sometimes however, it's a little bit bon",
+      "date": "2026-06-02",
+      "topics": [
+        "typescript",
+        "type-systems"
+      ],
+      "description_html": " <p>This is the second article about what I learned about the TypeScript type system while writing a small library. This one is about how TypeScript assigns a type to type variables defined in functions via inference.</p> <p>You can also read <a href=\"https://norswap.com/typescript-distribute\">the first article about how TypeScript distributes unions</a>.</p> <p>Type variable inference is a complex process. It often does what you expect or want, although when you're lost in the type sauce, it's not always obvious what that is.</p> <p>Sometimes however, it's a little bit bonk…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://joe.blog.freemansoft.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://joe.blog.freemansoft.com/2026/12/pimoroni-pico-explorer-base-gp16-miso.html",
+      "title": "Pimoroni Pico Explorer Base: the GP16 “MISO” pin is really the LCD’s DC",
+      "description": "The silkscreen labels on the back and front connector silkscreen label GP16 as MISO . The ST7789 never sends data back, so Pimoroni reassigned the pin on the Explorer Base connecting GP16 to the onboard LCD's DC pin. The display uses DC to tell commands from pixel data. Pimoroni’s own code agrees. See common/pimoroni_bus.cpp in the pimoroni-pico repo. Pimoroni’s MicroPython firmware is built on this C++ code. For the Pico Explorer Base’s LCD, get_spi_pins() returns: cs=17 sck=18 mosi=19 miso=PIN",
+      "date": "2026-12-02",
+      "topics": [
+        "pinouts-connectors"
+      ],
+      "description_html": " The silkscreen labels on the back and front connector silkscreen label <code>GP16</code> as <code>MISO</code>. The ST7789 never sends data back, so Pimoroni reassigned the pin on the Explorer Base connecting <code>GP16</code> to the onboard LCD's <code>DC</code> pin. The display uses <code>DC</code> to tell commands from pixel data. <br>Pimoroni’s own code agrees. See <code>common/pimoroni_bus.cpp</code> in the pimoroni-pico repo. Pimoroni’s MicroPython firmware is built on this C++ code. For the Pico Explorer Base’s LCD, <code>get_spi_pins()</code> returns: <code> cs=17 sck=18 mosi=19 miso=PIN_…</code>"
+    },
+    {
+      "link": "https://joe.blog.freemansoft.com/2026/11/building-general-entity-matcher.html",
+      "title": "Building a general entity matcher requires more than one dataset - 3",
+      "description": "Entity resolution decides whether two listings from different sources describe the same real-world business. The listings share no key, and their names and addresses rarely match letter for letter. The same problem turns up in customer master data, supplier deduplication, provider directories and fraud detection. Entitopia is an open-source project for this kind of matching on Elasticsearch. It keeps everything specific to a dataset in JSON configuration. One sample project reads the US register",
+      "date": "2026-11-24",
+      "topics": [
+        "search"
+      ],
+      "description_html": "<p> Entity resolution decides whether two listings from different sources describe the same real-world business. The listings share no key, and their names and addresses rarely match letter for letter. The same problem turns up in customer master data, supplier deduplication, provider directories and fraud detection. </p> <p> <a href=\"https://github.com/freemansoft/entitopia\">Entitopia</a> is an open-source project for this kind of matching on Elasticsearch. It keeps everything specific to a dataset in JSON configuration. One sample project reads the US register…</p>"
+    },
+    {
+      "link": "https://joe.blog.freemansoft.com/2026/11/tuning-entity-matcher-fix-candidate.html",
+      "title": "Tuning an entity matcher: fix the candidate search before the weights - 2",
+      "description": "An entity matcher decides whether two listings describe the same real-world business. Once it runs, it produces a list of likely pairs, and someone notices a match it missed. The usual response is to lower the threshold or change the weights. Neither helps when the missing listing never reached the scorer. entitopia is an open-source project for this kind of matching on Elasticsearch. One of its sample projects reads the US register of motor carriers, about 2.1 million companies. It looks for ca",
+      "date": "2026-11-24",
+      "topics": [
+        "search",
+        "llms"
+      ],
+      "description_html": "<p></p><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbXSqZgXbriN6Tnx0x7GrUKt-Up-aI5C6SKJfbo_qeK4AzloqpUQAthNiYwsCoNKPcs6OXqqsdFAnlwxqydFZOu_4TO7l7a6fBfmtMjCvSPcZxcMDJe4_DiqiZ14sL-NQu1mDb3xlFmiyidYHWvGe7TMOaixYn8zXeaFJl2DytI3sI30X6GUUj4SorjpkM/s1600/entity-comparison.drawio.png\"><img alt=\"\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbXSqZgXbriN6Tnx0x7GrUKt-Up-aI5C6SKJfbo_qeK4AzloqpUQAthNiYwsCoNKPcs6OXqqsdFAnlwxqydFZOu_4TO7l7a6fBfmtMjCvSPcZxcMDJe4_DiqiZ14sL-NQu1mDb3xlFmiyidYHWvGe7TMOaixYn8zXeaFJl2DytI3sI30X6GUUj4SorjpkM/s1600/entity-comparison.drawio.png\"></a> An entity matcher decides whether two listings describe the same real-world business. Once it runs, it produces a list of likely pairs, and someone notices a match it missed. The usual response is to lower the threshold or change the weights. Neither helps when the missing listing never reached the scorer. <p></p> <p> <a href=\"https://github.com/freemansoft/entitopia\">entitopia</a> is an open-source project for this kind of matching on Elasticsearch. One of its sample projects reads the US register of motor carriers, about 2.1 million companies. It looks for ca…</p>"
+    }
+  ]
+}

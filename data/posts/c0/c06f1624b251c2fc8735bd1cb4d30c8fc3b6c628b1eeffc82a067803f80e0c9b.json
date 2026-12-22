@@ -1,0 +1,39 @@
+{
+  "url": "https://aredko.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://aredko.blogspot.com/2026/09/jdk-27-hard-sell.html",
+      "title": "JDK-27: hard sell?",
+      "description": "The JDK release train is so stable that many do not pay attention anymore! Nonetheless, the new JDK-27 release is there and quite a few things to unpack. JEP 527: Post-Quantum Hybrid Key Exchange for TLS 1.3 : enhances the security of Java applications that require secure network communication by implementing hybrid key exchange algorithms for TLS 1.3. Such algorithms defend against future quantum computing attacks by combining a quantum-resistant algorithm with a traditional algorithm. Applicat",
+      "date": "2026-09-23",
+      "topics": [
+        "java",
+        "tls",
+        "post-quantum"
+      ],
+      "description_html": "<p>The JDK release train is so stable that many do not pay attention anymore! Nonetheless, the new <a href=\"https://openjdk.org/projects/jdk/27/\">JDK-27</a> release is there and quite a few things to unpack.</p> <ul> <li><p><a href=\"https://openjdk.org/jeps/527\">JEP 527: Post-Quantum Hybrid Key Exchange for TLS 1.3</a>: enhances the security of Java applications that require secure network communication by implementing <a href=\"https://www.rfc-editor.org/info/rfc9954\">hybrid key exchange</a> algorithms for <a href=\"https://en.wikipedia.org/wiki/Transport_Layer_Security\">TLS</a> 1.3. Such algorithms defend against future quantum computing attacks by combining a quantum-resistant algorithm with a traditional algorithm. Applicati…</p></li></ul>"
+    },
+    {
+      "link": "https://aredko.blogspot.com/2026/06/unexpected-usefulness-of.html",
+      "title": "Unexpected usefulness of the MessageDigest::isEqual method",
+      "description": "How one would compare two String s for equality in Java? There are a few options that come to mind, String::equals or Objects::equals would probably be among those. But for certain, not MessageDigest::isEqual , not even close. So what gives? No doubts, String::equals is very efficient and returns result as soon as possible. In majority of cases, this is the desired behavior. But what if you compare secrets or alike? For example, tokens, API keys, etc. Not a big deal, right? It turns out it is, y",
+      "date": "2026-06-28",
+      "topics": [
+        "equality",
+        "strings"
+      ],
+      "description_html": "<p>How one would compare two <code>String</code>s for equality in Java? There are a few options that come to mind, <a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html#equals-java.lang.Object-\">String::equals</a> or <a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#equals-java.lang.Object-java.lang.Object-\">Objects::equals</a> would probably be among those. But for certain, not <a href=\"https://docs.oracle.com/javase/8/docs/api/java/security/MessageDigest.html#isEqual-byte:A-byte:A-\">MessageDigest::isEqual</a>, not even close.</p> <p>So what gives? No doubts, <a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html#equals-java.lang.Object-\">String::equals</a> is very efficient and returns result as soon as possible. In majority of cases, this is the desired behavior. But what if you compare secrets or alike? For example, tokens, API keys, etc. Not a big deal, right? It turns out it is, you…</p>"
+    },
+    {
+      "link": "https://aredko.blogspot.com/2026/03/jdk-26-incremental-improvement.html",
+      "title": "JDK-26: incremental improvement",
+      "description": "Time for celebration once again: the JDK-26 was released just a few days ago! Although from all perspectives this release looks like incremental improvement (not a feature fest), it is worth paying close attention to. JEP 500: Prepare to Make Final Mean Final : issues warnings about uses of deep reflection to mutate final fields. These warnings aim to prepare developers for a future release that ensures integrity by default by restricting final field mutation, which will make Java programs safer",
+      "date": "2026-03-21",
+      "topics": [
+        "java",
+        "software-releases"
+      ],
+      "description_html": "<p>Time for celebration once again: the <a href=\"https://openjdk.org/projects/jdk/26/\">JDK-26</a> was released just a few days ago! Although from all perspectives this release looks like incremental improvement (not a feature fest), it is worth paying close attention to.</p> <ul> <li><p><a href=\"https://openjdk.org/jeps/500\">JEP 500: Prepare to Make Final Mean Final</a>: issues warnings about uses of deep reflection to mutate final fields. These warnings aim to prepare developers for a future release that ensures <a href=\"https://openjdk.org/jeps/8305968\">integrity by default</a> by restricting final field mutation, which will make Java programs safer…</p></li></ul>"
+    }
+  ]
+}

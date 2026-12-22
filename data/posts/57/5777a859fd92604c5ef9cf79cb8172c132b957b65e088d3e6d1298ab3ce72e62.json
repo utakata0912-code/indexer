@@ -1,0 +1,37 @@
+{
+  "url": "https://tibleiz.net/blog/news.rss",
+  "posts": [
+    {
+      "link": "https://tibleiz.net/blog/2026-12-06-outdated-and-paragraph-comments.html",
+      "title": "Outdated and Paragraph Comments",
+      "description": "Today I'm going to play the devil's advocate regarding code comments. Every guideline tells you to avoid annotations that simply repeat the code, and critics argue that outdated comments are worse than none at all. I'm going to show that both can be useful sometimes. Paragraph Comments Good developers know exactly the right amount of comments to put in their code. It is usually a pleasure to maintain and debug their code: it's easy to read, free of boilerplate, the tricky parts include a brief e",
+      "date": "2026-12-06",
+      "topics": [
+        "code-quality"
+      ],
+      "description_html": " <p>Today I'm going to play the devil's advocate regarding code comments. Every guideline tells you to avoid annotations that simply repeat the code, and critics argue that outdated comments are worse than none at all. I'm going to show that both can be useful sometimes.</p> <h2>Paragraph Comments</h2> <p>Good developers know exactly the right amount of comments to put in their code. It is usually a pleasure to maintain and debug their code: it's easy to read, free of boilerplate, the tricky parts include a brief e…</p>"
+    },
+    {
+      "link": "https://tibleiz.net/blog/2025-03-16-union-types-and-option-types.html",
+      "title": "Union Types and Option Types",
+      "description": "In past years, I've experimented union types in a low level language (Copper) and a higher level language. I got very interesting results but I'm currently experimenting a trimmed down version: just the option types. What is an Union Type? An union type is a list of two or more alternative types that a value can hold. For example: func f ( x : Int | String ) ... end the parameter x can be either a string or an integer. Some languages accept to perform directly operations that are commons to all",
+      "date": "2025-03-16",
+      "topics": [
+        "type-systems",
+        "programming-languages",
+        "labor-unions"
+      ],
+      "description_html": " <p>In past years, I've experimented union types in a low level language (Copper) and a higher level language. I got very interesting results but I'm currently experimenting a trimmed down version: just the option types.</p> <h2>What is an Union Type?</h2> <p>An union type is a list of two or more alternative types that a value can hold. For example:</p> <pre><code>func f(x: Int | String) ... end\n        </code></pre> <p>the parameter <code>x</code> can be either a string or an integer.</p> <p>Some languages accept to perform directly operations that are commons to all type…</p>"
+    },
+    {
+      "link": "https://tibleiz.net/blog/2024-12-14-my-take-on-exceptions.html",
+      "title": "My Take on Exceptions",
+      "description": "Some time ago, I tried to implement exceptions in my main programming language. It was an interesting experiment even if in the end I dropped everything. Before telling my journey, I'll give a bit more context on my view of error handling. Part 1 - Random Thoughts on Exceptions Correct error handling is hard , with or without exceptions. Handling Errors in Memory Allocation I use extensively a kind of Model View Controller (MVC) pattern in my applications: there can be many views that are unknow",
+      "date": "2024-12-14",
+      "topics": [
+        "error-handling"
+      ],
+      "description_html": " <p>Some time ago, I tried to implement exceptions in my main programming language. It was an interesting experiment even if in the end I dropped everything. </p> <p>Before telling my journey, I'll give a bit more context on my view of error handling.</p> <h2>Part 1 - Random Thoughts on Exceptions</h2> <p>Correct error handling is <a href=\"https://devblogs.microsoft.com/oldnewthing/20050114-00/?p=36693\">hard</a>, with or without exceptions.</p> <h3>Handling Errors in Memory Allocation</h3> <p>I use extensively a kind of Model View Controller (MVC) pattern in my applications: there can be many views that are unknown…</p>"
+    }
+  ]
+}

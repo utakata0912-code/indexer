@@ -1,0 +1,38 @@
+{
+  "url": "https://connormcgarr.github.io/feed",
+  "posts": [
+    {
+      "link": null,
+      "title": "Windows Internals: Look, Ma, No Reboots! — Inside Driver Hot-Swap",
+      "description": "Introduction A few months ago I was involved in a conversation with some friends related to some kernel-mode features on Windows. The conversation was specifically related to Windows support for things like Hypervisor Hot Restart to allow the ability to load a new version of software (even in kernel-mode) without requiring the ability to reboot. Of course, during the conversation, my friend Alex Ionescu had something valuable to add! What he mentioned was that “there is something called DriverPr",
+      "date": "2026-12-18",
+      "topics": [
+        "device-drivers",
+        "restarts",
+        "linux-kernel"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>A few months ago I was involved in a conversation with some friends related to some kernel-mode features on Windows. The conversation was specifically related to Windows support for things like <a href=\"https://techcommunity.microsoft.com/blog/windowsosplatform/azure-host-os-update-with-hypervisor-hot-restart/3918850\">Hypervisor Hot Restart</a> to allow the ability to load a new version of software (even in kernel-mode) without requiring the ability to reboot. Of course, during the conversation, my friend <a href=\"https://x.com/aionescu\">Alex Ionescu</a> had something valuable to add! What he mentioned was that “there is something called <em>DriverPr…</em></p>"
+    },
+    {
+      "link": null,
+      "title": "Windows Internals: Check Your Privilege - The Curious Case of ETW’s SecurityTrace Flag",
+      "description": "This blog post is from the original post I made on the Origin (by Prelude) blog. The original can be found here . Introduction Recently, while investigating new feature development for our Origin (by Prelude) Runtime Memory Protection research preview product, we were forced to dig into the inner-workings of Event Tracing for Windows (ETW). In the course of leveraging our internal ETW tooling, which executes at a signing and protection level of Antimalware Protected Process Light (PPL) , we noti",
+      "date": "2026-01-16",
+      "topics": [
+        "malware",
+        "privileges"
+      ],
+      "description_html": "<blockquote> <p>This blog post is from the original post I made on the <a href=\"https://www.originhq.com/\">Origin</a> (by Prelude) blog. The original can be found <a href=\"https://www.originhq.com/blog/securitytrace-etw-ppl\">here</a>.</p> </blockquote> <h2>Introduction</h2> <p>Recently, while investigating new feature development for our <a href=\"https://www.preludesecurity.com/runtime-memory-protection\">Origin (by Prelude) Runtime Memory Protection</a> research preview product, we were forced to dig into the inner-workings of Event Tracing for Windows (ETW). In the course of leveraging our internal ETW tooling, which executes at a signing and protection level of <a href=\"https://www.alex-ionescu.com/the-evolution-of-protected-processes-pass-the-hash-mitigations-in-windows-8-1/\">Antimalware Protected Process Light (PPL)</a>, we notice…</p>"
+    },
+    {
+      "link": null,
+      "title": "Windows ARM64 Internals: Pardon The Interruption! Interrupts on Windows for ARM",
+      "description": "Introduction Recently, I posted a blog which introduced some building blocks related to Windows on ARM (WoA) systems. I have always “known” that interrupts are fairly architecture-specific, and that the implementation of an “interrupt schema” can differ based on this notion. Given this, I thought it would be interesting to investigate the interrupt functionality surrounding WoA systems. In this blog post, there are likely going to be many omissions - including the fact that (Generic Interrupt Co",
+      "date": "2026-01-02",
+      "topics": [
+        "cpu-architectures"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>Recently, I posted a <a href=\"https://connormcgarr.github.io/arm64-windows-internals-basics/\">blog</a> which introduced some building blocks related to Windows on ARM (WoA) systems. I have always “known” that interrupts are fairly architecture-specific, and that the implementation of an “interrupt schema” can differ based on this notion. Given this, I thought it would be interesting to investigate the interrupt functionality surrounding WoA systems.</p> <p>In this blog post, there are likely going to be many omissions - including the fact that (Generic Interrupt Co…</p>"
+    }
+  ]
+}

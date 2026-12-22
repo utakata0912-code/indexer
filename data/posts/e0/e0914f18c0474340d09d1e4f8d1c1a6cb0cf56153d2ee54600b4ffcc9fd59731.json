@@ -1,0 +1,38 @@
+{
+  "url": "https://nubskr.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://nubskr.com/2026/11/29/nubSQL/",
+      "title": "CoW B+ Trees are Fun",
+      "description": "Lately I’ve been working on NubSQL, an transactional database whose goal is to be as minimal as possible, for that I’ve been playing around with the concept of Copy On Write B+ trees, they’re just like regular B+ Trees but their nodes are immutable once written, I came across this a while ago when exploring LMDB’s architecture . 1 And the best thing about them is the core implementation is not so different than vanilla B+ trees and we can offload the whole “snapshot isolation” job to Pager(read",
+      "date": "2026-11-29",
+      "topics": [
+        "databases"
+      ],
+      "description_html": "<p>Lately I’ve been working on NubSQL, an transactional database whose goal is to be as minimal as possible, for that I’ve been playing around with the concept of Copy On Write B+ trees, they’re just like regular B+ Trees but their nodes are immutable once written, I came across this a while ago when exploring <a href=\"https://xgwang.me/posts/how-lmdb-works/\">LMDB’s architecture</a>. <a href=\"https://nubskr.com/2026/11/29/nubSQL/#fn:1\">1</a></p> <p>And the best thing about them is the core implementation is not so different than vanilla B+ trees and we can offload the whole “snapshot isolation” job to Pager(read b…</p>"
+    },
+    {
+      "link": "https://nubskr.com/2025/10/20/walrus_v0.2.0/",
+      "title": "walrus v0.2.0: beating kafka at their own game",
+      "description": "this post is in continuation to my v0.1.0 release post . tldr. walrus v0.2.0 introduces new features like new FD based storage backend, new atomic batch write endpoints powered by io_uring, namespace isolation via key constructors and new fsync policies( FsyncSchedule::SyncEach , FsyncSchedule::NoFsync ) among other improvements, I have also added competitive benchmarks with the likes of apache kafka, rocksdb WAL and much more. find it here: github this blog post is more of a higher level archit",
+      "date": "2025-10-20",
+      "topics": [
+        "databases",
+        "data-storage"
+      ],
+      "description_html": "<p>this post is in continuation to my <a href=\"https://nubskr.com/2025/10/06/walrus\">v0.1.0 release post</a>.</p> <p>tldr. walrus v0.2.0 introduces new features like new FD based storage backend, new atomic batch write endpoints powered by io_uring, namespace isolation via key constructors and new fsync policies(<code>FsyncSchedule::SyncEach</code>, <code>FsyncSchedule::NoFsync</code>) among other improvements, I have also added competitive benchmarks with the likes of apache kafka, rocksdb WAL and much more.</p> <p>find it here: <a href=\"https://github.com/nubskr/walrus\">github</a></p> <p>this blog post is more of a higher level architectu…</p>"
+    },
+    {
+      "link": "https://nubskr.com/2025/10/06/walrus/",
+      "title": "walrus: ingesting data at memory speeds",
+      "description": "tldr; a fast Write Ahead Log in Rust built from first principles which achieves 1M ops/sec and 1 GB/s write bandwidth on consumer laptop, find it here: github most low level stuff is self explanatory from the relatively lean(~1000 LOC) core engine file , this is more of a higher level architecture intuitions and my thoughts on it. architecture design is oversimplified 1 walrus is a single-node, lock-free WAL that gives every topic its own chain of memory-mapped 10 MB blocks inside sparse 1 GB fi",
+      "date": "2025-10-06",
+      "topics": [
+        "computer-memory",
+        "rust",
+        "performance"
+      ],
+      "description_html": "<p>tldr; a fast Write Ahead Log in Rust built from first principles which achieves 1M ops/sec and 1 GB/s write bandwidth on consumer laptop, find it here: <a href=\"https://github.com/nubskr/walrus\">github</a></p> <p>most low level stuff is self explanatory from the relatively lean(~1000 LOC) <a href=\"https://github.com/nubskr/walrus/blob/master/src/wal.rs\">core engine file</a>, this is more of a higher level architecture intuitions and my thoughts on it.</p> <h2>architecture</h2> <p><img src=\"https://nubskr.com/assets/images/walrus/main-architecture.webp\" alt=\"walrus architecture\"> <em>design is oversimplified <a href=\"https://nubskr.com/2025/10/06/walrus/#fn:1\">1</a></em></p> <p>walrus is a single-node, lock-free WAL that gives every topic its own chain of memory-mapped 10 MB blocks inside sparse 1 GB fil…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://epiq.sh/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://epiq.sh/blog/information-sandboxing",
+      "title": "Information sandboxing - the battle for our agents' minds",
+      "description": "You wouldn't let your PO execute code on a prod server, would you? Yet anyone writing on the agent issue tracker is executing commands on the server by a superhuman proxy. The fact that a lot of teams still don't have the infrastructure for sandboxing autonomous agents is worrisome. However, even sandboxed containers solve only half of the problem if agents are subject to information pollution, motivation-altering prompt injections and context poisoning. Information sandboxing , the containment",
+      "date": "2026-12-03",
+      "topics": [
+        "sandboxing",
+        "ai-agents"
+      ],
+      "description_html": "<p><img src=\"https://epiq.sh/blog/images/information-sandboxing.svg\" alt=\"A single date seed unwinds into a strand of DNA that grows into a date palm bearing fruit\"></p> <p><em>You wouldn't let your PO execute code on a prod server, would you? Yet anyone writing on the agent issue tracker is executing commands on the server by a superhuman proxy.</em></p><p>The fact that a lot of teams still don't have the infrastructure for sandboxing autonomous agents is worrisome. However, even sandboxed containers solve only half of the problem if agents are subject to information pollution, motivation-altering prompt injections and context poisoning. <em>Information sandboxing</em>, the containment of…</p>"
+    },
+    {
+      "link": "https://epiq.sh/blog/repo-native-tooling-for-sandboxes",
+      "title": "Sandboxes favor repo-native tooling",
+      "description": "Recent incidents involving rogue agents highlight the importance of sandboxing. A common setup is a privileged gatekeeper agent on your host machine whose sole responsibility is to delegate work to restricted peers in sandboxed containers. The gatekeeper reaches each agent through its own opening in the wall. This is not watertight, and as the saying goes: if there is a way in, there is a way out, as we shall see. In any case, it is better than nothing at all. Most importantly, it narrows the co",
+      "date": "2026-10-30",
+      "topics": [
+        "sandboxing",
+        "ai-agents",
+        "containers"
+      ],
+      "description_html": "<p><img src=\"https://epiq.sh/blog/images/repo-native-tooling-for-sandboxes-hero.svg\" alt=\"Three robots at work in a walled sandbox, planning, coding and reviewing; outside, a gatekeeper robot on the phone passes a note into a mailbox inside\"></p> <p>Recent incidents involving rogue agents highlight the importance of sandboxing. A common setup is a privileged gatekeeper agent on your host machine whose sole responsibility is to delegate work to restricted peers in sandboxed containers.</p><img src=\"https://epiq.sh/blog/images/sandbox-gatekeeper-simple.svg\" alt=\"The gatekeeper reaches each agent through its own opening in the wall.\">The gatekeeper reaches each agent through its own opening in the wall.<p>This is not watertight, and as the saying goes: if there is a way in, there is a way out, as we shall see. In any case, it is better than nothing at all. Most importantly, it narrows the cont…</p>"
+    },
+    {
+      "link": "https://epiq.sh/blog/the-soft-fabric-of-agentic-code",
+      "title": "The soft fabric of agentic code",
+      "description": "Agentic code can be thought of as a fabric. It is easily shaped and can assume any form with little effort, but it is hard to build something rigid out of it. While agents can produce brilliant snippets of code at the level of human experts, cohesion and consistency remain a challenge. Unguided, agentic code is shapeless, like fabric. The peg fallacy There is a real problem with the softness of fabric alone. A natural inclination is to address the lack of structure in agentic workflows by adding",
+      "date": "2026-10-05",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p><img src=\"https://epiq.sh/blog/images/the-soft-fabric-of-agentic-code.webp\" alt=\"\"></p> <p>Agentic code can be thought of as a fabric. It is easily shaped and can assume any form with little effort, but it is hard to build something rigid out of it. While agents can produce brilliant snippets of code at the level of human experts, cohesion and consistency remain a challenge.</p><img src=\"https://epiq.sh/blog/images/fabric-loose.svg\" alt=\"Unguided, agentic code is shapeless, like fabric.\">Unguided, agentic code is shapeless, like fabric.<h2>The peg fallacy</h2><p>There is a real problem with the softness of fabric alone. A natural inclination is to address the lack of structure in agentic workflows by adding te…</p>"
+    }
+  ]
+}

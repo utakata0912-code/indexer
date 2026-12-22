@@ -1,0 +1,37 @@
+{
+  "url": "https://osvaldas.info/rss/blog",
+  "posts": [
+    {
+      "link": "https://osvaldas.info/you-probably-dont-need-behaviour-smooth-in-scrollintoview",
+      "title": "You Probably Don’t Need behavior: smooth in scrollIntoView",
+      "description": "Unconditional behavior: smooth use in scrollIntoView or scrollIntoViewIfNeeded is your website’s accessibility failure for people who prefer reduced motion. Therefore you probably 1 don’t need to… // ✘ node . scrollIntoView ( { behavior : \"smooth\" } ) …because this combination… // ✔︎ node . scrollIntoView ( ) html { @media ( prefers-reduced-motion : no-preference ) { scroll-behavior : smooth ; } } …is an accessible way to do smooth scrolling: default behavior ’s value is auto means : auto: scrol",
+      "date": "2026-04-06",
+      "topics": [
+        "scrolling"
+      ],
+      "description_html": "<p>Unconditional <code>behavior: smooth</code> use in <code>scrollIntoView</code> or <code>scrollIntoViewIfNeeded</code> is your website’s accessibility failure for people who prefer reduced motion.</p> <p> <img src=\"https://osvaldas.info/static/0307891703ac58c07ad9b30909646873/249e2/you-probably-dont-need-behaviour-smooth-in-scrollintoview-2.png\" alt=\"Reduce motion setting in macOS\"> </p> <p>Therefore you probably<a href=\"https://osvaldas.info/you-probably-dont-need-behaviour-smooth-in-scrollintoview#note-1\">1</a> don’t need to…</p> <pre><code>// ✘\nnode.scrollIntoView({ behavior: \"smooth\" })</code></pre> <p>…because this combination…</p> <pre><code>// ✔︎\nnode.scrollIntoView()</code></pre> <pre><code>html {\n  @media (prefers-reduced-motion: no-preference) {\n    scroll-behavior: smooth;\n  }\n}</code></pre> <p>…is an accessible way to do smooth scrolling: default <code>behavior</code>’s value is <code>auto</code> <a href=\"https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollIntoView#options\">means</a>:</p> <blockquote> <p>auto: scroll behavior is dete…</p></blockquote>"
+    },
+    {
+      "link": "https://osvaldas.info/modals-with-portal-in-phoenix-liveview",
+      "title": "Modals With <.portal/> in Phoenix LiveView",
+      "description": "The deal with modals is you usually want them to live on the first floor inside <body> . In most cases, not all (we'll talk about one). Reasons for that being a risk of modal getting clipped out of view due to setup of parent elements, e.g. overflow: hidden; position: relative; transform: <...> . Even though position: fixed is the remedy for the most part, but hey, there's this transform dude... I will not cover strategies for showing, hiding a modal, full semantics or accessibility but rather f",
+      "date": "2026-03-28",
+      "topics": [
+        "bugs",
+        "css",
+        "modal-dialogs"
+      ],
+      "description_html": "<p>The deal with modals is you usually want them to live on the first floor inside <code>&lt;body&gt;</code>. In most cases, not all (we'll talk about one). Reasons for that being a risk of modal getting clipped out of view due to setup of parent elements, e.g. <code>overflow: hidden; position: relative; transform: &lt;...&gt;</code>. Even though <code>position: fixed</code> is the remedy for the most part, but hey, there's this <code>transform</code> dude...</p> <p>I will not cover strategies for showing, hiding a modal, full semantics or accessibility but rather foc…</p>"
+    },
+    {
+      "link": "https://osvaldas.info/beforeunload-in-phoenix-liveview",
+      "title": "beforeunload in Phoenix LiveView",
+      "description": "Usually beforeunload is pretty straightforward: function formHasChanged ( ) { window . addEventListener ( ` beforeunload ` , ( e ) => { e . preventDefault ( ) } ) } Now just call formHasChanged once form field values have changed. However, Phoenix LiveView is a different case because of its pushState -based navigation nature, which means we need to polyfill this in addition to the browser-native implementation above: const message = ` You have unsaved changes. Are you sure you want to leave? ` f",
+      "date": "2026-03-15",
+      "topics": [
+        "livestreams"
+      ],
+      "description_html": "<p>Usually <code>beforeunload</code> is pretty straightforward:</p> <pre><code>function formHasChanged() {\n  window.addEventListener(`beforeunload`, (e) =&gt; {\n    e.preventDefault()\n  })\n}</code></pre> <p>Now just call <code>formHasChanged</code> once form field values have changed.</p> <p>However, Phoenix LiveView is a different case because of its <code>pushState</code>-based navigation nature, which means we need to polyfill this in addition to the browser-native implementation above:</p> <pre><code>const message = `You have unsaved changes. Are you sure you want to leave?`\n\nfunction handleWinBe…</code></pre>"
+    }
+  ]
+}

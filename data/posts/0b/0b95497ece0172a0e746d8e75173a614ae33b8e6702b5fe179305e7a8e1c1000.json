@@ -1,0 +1,34 @@
+{
+  "url": "https://medwa.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://medwa.gitlab.io/medwa.io/projects/misc/mammoth-challenge-patch-holders/",
+      "title": "Mammoth Challenge Patch Holders",
+      "description": "Using Fusion360, I design and print a simple holder for the Ice Age Trail Mammoth Challenge patches recieved upon completion each year. The patch holder affixes to a simple stand for display on a shelf or desk. None of my hiking group members intended on sewing their patch, anyways. 2025 Design For 2025, I chose to work smarter by downloading an image of the patch logo and using GIMP to export it as an SVG. I imported the SVG into Fusion360 and created the same border dimensions as the previous",
+      "date": "2026-07-26",
+      "topics": [
+        "challenges"
+      ],
+      "description_html": "<p>Using Fusion360, I design and print a simple holder for the Ice Age Trail Mammoth Challenge patches recieved upon completion each year. The patch holder affixes to a simple stand for display on a shelf or desk. None of my hiking group members intended on sewing their patch, anyways.</p> <h2>2025 Design</h2> <p><a href=\"https://medwa.gitlab.io/medwa.io/asset/projects/mammoth-2025_raw.jpg\"><img src=\"https://medwa.gitlab.io/medwa.io/asset/projects/mammoth-2025.jpg\" alt=\"\"></a></p> <p>For 2025, I chose to work smarter by downloading an image of the <a href=\"https://www.iceagetrail.org/wp-content/uploads/MHC25Shield.png\">patch logo</a> and using GIMP to export it as an SVG. I imported the SVG into Fusion360 and created the same border dimensions as the previous…</p>"
+    },
+    {
+      "link": "https://medwa.gitlab.io/medwa.io/notes/tech-edc/",
+      "title": "Tech EDC",
+      "description": "Notes WIP, as with most of this site’s content Tech pouch Pouch: Rough Enough RE8253 Pine64 PinePower 65W Pine64 Type-C cable 3.3ft Sabrent Thunderbolt cable 0.5ft Fasgear Type-C to microUSB 1ft Apple Type-C to MagSafe YubiKey 5C NFC Sabrent USB-A to Type-C adapter PNY Elite-X Fit USB 128GB SanDisk microSD to SD adapter",
+      "date": "2024-11-03",
+      "topics": [],
+      "description_html": "<p><em>Notes WIP, as with most of this site’s content</em></p> <h2>Tech pouch</h2> <ul> <li>Pouch: Rough Enough RE8253</li> <li>Pine64 PinePower 65W</li> <li>Pine64 Type-C cable 3.3ft</li> <li>Sabrent Thunderbolt cable 0.5ft</li> <li>Fasgear Type-C to microUSB 1ft</li> <li>Apple Type-C to MagSafe</li> <li>YubiKey 5C NFC</li> <li>Sabrent USB-A to Type-C adapter</li> <li>PNY Elite-X Fit USB 128GB</li> <li>SanDisk microSD to SD adapter</li> </ul>"
+    },
+    {
+      "link": "https://medwa.gitlab.io/medwa.io/docs/archiving-a-youtube-channel/",
+      "title": "Archiving a YouTube Channel",
+      "description": "Table of Contents Prerequisites Process Initial archive Auto-archive new videos Troubleshooting Rate-limiting Prerequisites Install youtube-dl or yt-dlp . Process Initial archive The initial channel archive can be completed with a simple command: yt-dlp --add-metadata <channel url> Note that yt-dlp automatically passes the -f bestvideo*+bestaudio/best flag. Specify your desired format if applicable. Auto-archive new videos To continue auto-archiving the channel: #!/bin/sh while IFS= read line; d",
+      "date": "2024-07-07",
+      "topics": [
+        "youtube",
+        "videos"
+      ],
+      "description_html": "<h2>Table of Contents</h2> <ul> <li><a href=\"https://medwa.gitlab.io/medwa.io/docs/archiving-a-youtube-channel/#prerequisites\">Prerequisites</a></li> <li><a href=\"https://medwa.gitlab.io/medwa.io/docs/archiving-a-youtube-channel/#process\">Process</a></li> <ul> <li><a href=\"https://medwa.gitlab.io/medwa.io/docs/archiving-a-youtube-channel/#initial\">Initial archive</a></li> <li><a href=\"https://medwa.gitlab.io/medwa.io/docs/archiving-a-youtube-channel/#auto-archive\">Auto-archive new videos</a></li> </ul> <li><a href=\"https://medwa.gitlab.io/medwa.io/docs/archiving-a-youtube-channel/#troubleshooting\">Troubleshooting</a></li> <ul> <li><a href=\"https://medwa.gitlab.io/medwa.io/docs/archiving-a-youtube-channel/#rate-limiting\">Rate-limiting</a></li> </ul> </ul> <h2>Prerequisites</h2> <p>Install <a href=\"https://github.com/ytdl-org/youtube-dl\">youtube-dl</a> or <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a>.</p> <h2>Process</h2> <h3>Initial archive</h3> <p>The initial channel archive can be completed with a simple command:</p> <pre><code>yt-dlp --add-metadata &lt;channel url&gt;\n</code></pre><p>Note that yt-dlp automatically passes the <code>-f bestvideo*+bestaudio/best</code> flag. Specify your desired format if applicable.</p> <h3>Auto-archive new videos</h3> <p>To continue auto-archiving the channel:</p> <pre><code>#!/bin/sh\nwhile IFS= read line; do…</code></pre>"
+    }
+  ]
+}

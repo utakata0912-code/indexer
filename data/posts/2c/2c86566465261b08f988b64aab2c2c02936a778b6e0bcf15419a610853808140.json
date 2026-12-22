@@ -1,0 +1,33 @@
+{
+  "url": "https://www.agwa.name/blog/feed",
+  "posts": [
+    {
+      "link": "https://www.agwa.name/blog/post/you_dont_have_to_replace_your_p-256_certificates_this_weekend",
+      "title": "You Don't Have To Replace Your P-256 Certificates This Weekend",
+      "description": "This week we learned that 256-bit elliptic curve cryptography is most likely broken. That includes P-256, the only 256-bit elliptic curve used in publicly-trusted SSL certificates. Consequentially, a lot of people have been replacing their P-256 certificates with P-384 or RSA certificates, including over the weekend. If you have nothing better to do this weekend than rekey certificates, it doesn't hurt, but it doesn't help either. That's because web browsers will continue to trust P-256 certific",
+      "date": "2026-12-06",
+      "topics": [
+        "tls",
+        "elliptic-curves"
+      ]
+    },
+    {
+      "link": "https://www.agwa.name/blog/post/monitoring_go_modules_without_noise",
+      "title": "sourcespotter-authorize: Monitor Your Go Modules for Malicious Versions, Without the Noise",
+      "description": "You can protect the users of your Go modules from supply chain attacks, such as a compromise of your GitHub account, by monitoring Go's checksum database (sumdb). Since the go command won't install a module unless its checksum is published in the sumdb, monitoring the sumdb lets you discover unauthorized versions of your modules. Since the sumdb is a transparency log, you can even detect if Google themselves go rogue and publish a malicious version of your module. Although you can only detect, n",
+      "date": "2026-10-06",
+      "topics": [
+        "golang"
+      ]
+    },
+    {
+      "link": "https://www.agwa.name/blog/post/macos_cant_clone_dumb_git_repos_over_http2",
+      "title": "macOS Can't Clone \"Dumb\" Git Repositories Over HTTP/2",
+      "description": "Try the following Git clone with libcurl 8.7.1 (which happens to be the version shipped in macOS 14.6 and newer) and it fails or hangs: git clone https://software.sslmate.com/src/macosgitbug.git Disable HTTP/2 and it works: git clone -c http.version=HTTP/1.1 https://software.sslmate.com/src/macosgitbug.git The bug is in libcurl 8.7.1's handling of the FAILONERROR option. FAILONERROR tells libcurl to treat unsuccessful HTTP status codes, such as 404, as a request failure. When HTTP/2 is used, the",
+      "date": "2026-09-24",
+      "topics": [
+        "git"
+      ]
+    }
+  ]
+}

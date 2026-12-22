@@ -1,0 +1,32 @@
+{
+  "url": "https://riftmap.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://riftmap.dev/blog/what-pinning-cant-tell-you/",
+      "title": "Pinning is a consent control, not a blast-radius control",
+      "description": "I asked platform engineers how they work out who is downstream of a shared change before it ships. Then I scanned two public organisations. In one, 149 of 149 consumers of a shared module were pinned, across six versions. The best answer I got was not a problem I have spent a chunk of this year sending cold emails to platform engineers with one question in them. How do you work out which repositories a shared change lands in, before it ships. The best answers I got were not problems. They were m",
+      "date": "2026-08-26",
+      "topics": [
+        "git",
+        "repositories"
+      ]
+    },
+    {
+      "link": "https://riftmap.dev/blog/nx-polygraph-synthetic-monorepo/",
+      "title": "Nx Polygraph and the synthetic monorepo",
+      "description": "On 26 June 2026, Nx published a post called Announcing Polygraph: A Meta-Harness for Maximum Agent Autonomy . I read it the week it landed and had the slightly uncomfortable experience of watching a much larger company name the thing I have been arguing for since I started building Riftmap. The phrase is synthetic monorepo , and it lives a few clicks from that announcement, on Nx's own monorepo.tools , which defines it in one sentence: \"A synthetic monorepo connects separate repositories into a",
+      "date": "2026-07-28",
+      "topics": []
+    },
+    {
+      "link": "https://riftmap.dev/blog/version-constraints-across-real-terraform-estates/",
+      "title": "What version constraints actually look like across real Terraform estates",
+      "description": "I parsed the public HCL of four Terraform module estates and bucketed how every module block pins its version. How a module version is written turns out to be an organisational habit, not a per-module choice. I expected the Azure Verified Modules to be a ~> world. I was wrong, and the way I was wrong is the point of this post. I mirrored twelve of the AVM pattern modules into a throwaway org and parsed how their examples/ pin the modules they consume. The unit I am counting is a module block tha",
+      "date": "2026-07-21",
+      "topics": [
+        "terraform",
+        "azure"
+      ]
+    }
+  ]
+}

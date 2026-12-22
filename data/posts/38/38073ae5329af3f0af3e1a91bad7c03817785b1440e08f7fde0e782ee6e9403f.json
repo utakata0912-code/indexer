@@ -1,0 +1,36 @@
+{
+  "url": "https://tinyapps.org/blog/index.rss",
+  "posts": [
+    {
+      "link": "https://tinyapps.org/blog/icloud-steals-previous-recipients.html",
+      "title": "iCloud quietly syncs Previous Recipients even with Contacts disabled",
+      "description": "Several years ago, signing into iCloud to facilitate screen sharing with another Mac user revealed some unexpected side effects. Even with iCloud Contacts disabled, Mail's Previous Recipients were silently uploaded to and synchronized via iCloud (along with keyboard text replacements (System Preferences → Keyboard → Text)). Running Sabri Haddouche's iRemember script to purge Previous Recipients from iCloud promptly removed them from all devices, including the Mac from which they originated. Fort",
+      "date": "2026-12-20",
+      "topics": [
+        "icloud"
+      ],
+      "description_html": "<p>Several years ago, signing into iCloud to facilitate screen sharing with another Mac user revealed some unexpected side effects. Even with iCloud Contacts disabled, Mail's Previous Recipients were silently uploaded to and synchronized via iCloud (along with keyboard text replacements (System Preferences → Keyboard → Text)).</p> <p>Running Sabri Haddouche's <a href=\"https://web.archive.org/web/20180531200513/https://gist.github.com/pwnsdx/9a8092604363bbaf5560f1d68171ccd9\">iRemember</a> script to purge Previous Recipients from iCloud promptly removed them from all devices, including the Mac from which they originated. Fort…</p>"
+    },
+    {
+      "link": "https://tinyapps.org/blog/recover-blurry-serial-number.html",
+      "title": "Recovering drive serial number from blurry photograph",
+      "description": "Needed to recover the serial number of a Samsung 850 EVO 500GB SSD from a badly motion-blurred photograph. Both Claude Fable 5.2 and Gemini 4 Neon deemed recovery impossible, even with a bit of prodding. GPT-6.3 Astra ventured a tentative transcription. Asked it to generate a barcode from that guess, blur it to match the one in the photograph, and compare the two. Astra wrote and ran a Python script to simulate the camera motion, compare the resulting brightness profiles, and test alternative tr",
+      "date": "2026-12-20",
+      "topics": [
+        "ssds",
+        "photography"
+      ],
+      "description_html": "<p>Needed to recover the serial number of a Samsung 850 EVO 500GB SSD from a badly motion-blurred photograph. Both <a href=\"https://www.anthropic.com/claude-fable-and-mythos-5-2\">Claude Fable 5.2</a> and <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/\">Gemini 4 Neon</a> deemed recovery impossible, even with a bit of prodding.</p> <p><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a> ventured a tentative transcription. Asked it to generate a barcode from that guess, blur it to match the one in the photograph, and compare the two.</p> <p>Astra wrote and ran <a href=\"https://tinyapps.org/downloads/blurcode.py\">a Python script</a> to simulate the camera motion, compare the resulting brightness profiles, and test alternative tr…</p>"
+    },
+    {
+      "link": "https://tinyapps.org/blog/failed-to-start-veeamendpointbackupsvc.html",
+      "title": "Failed to start service VeeamEndpointBackupSvc",
+      "description": "Installing Veeam Agent for Microsoft Windows 13.2.0.151 on a new Windows 11 Pro PC repeatedly yielded \"Failed to start service 'VeeamEndpointBackupSvc'. Click Retry to attempt to start the service again. Click Cancel to continue installation without starting the service.\" Repairing, uninstalling, rebooting, etc. made no difference. Setup succeeded after manually installing the x64 ASP.NET Core Runtime and .NET Desktop Runtime (both 10.0.16) and disabling Smart App Control as Veeam recommends (th",
+      "date": "2026-12-16",
+      "topics": [
+        "debugging"
+      ],
+      "description_html": "<p>Installing Veeam Agent for Microsoft Windows 13.2.0.151 on a new Windows 11 Pro PC repeatedly yielded \"Failed to start service 'VeeamEndpointBackupSvc'. Click Retry to attempt to start the service again. Click Cancel to continue installation without starting the service.\" Repairing, uninstalling, rebooting, etc. made no difference.</p> <p>Setup succeeded after manually installing the x64 <a href=\"https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-10.0.16-windows-x64-installer\">ASP.NET Core Runtime</a> and <a href=\"https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-10.0.16-windows-x64-installer\">.NET Desktop Runtime</a> (both 10.0.16) and disabling Smart App Control <a href=\"https://helpcenter.veeam.com/docs/agentforwindows/userguide/installation_before.html\">as Veeam recommends</a> (th…</p>"
+    }
+  ]
+}

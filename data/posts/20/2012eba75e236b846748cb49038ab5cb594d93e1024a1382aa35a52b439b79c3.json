@@ -1,0 +1,36 @@
+{
+  "url": "https://mll.sh/feed.xml",
+  "posts": [
+    {
+      "link": "https://mll.sh/borrowing-wpm-to-politely-ignore-dep/",
+      "title": "borrowing wpm to politely ignore dep",
+      "description": "DEP is why the naive ret-to-shellcode trick stopped working on x86 win. The stack is read/write, not execute, so a nop sled parked there is just data. Point eip at it and the cpu says no. One trick we can use is to ask the process to copy our shellcode into executable memory with WriteProcessMemory 1 , then pivot the stack into that copy. The process already trusts the function; we just borrow it through a rop chain. In this post the victim is GatoFTP 2 , a toy ftp server with an unchecked USER",
+      "date": "2026-11-27",
+      "topics": [
+        "binaries",
+        "linux-kernel"
+      ],
+      "description_html": "<p>DEP is why the naive ret-to-shellcode trick stopped working on x86 win. The stack is read/write, not execute, so a nop sled parked there is just data. Point eip at it and the cpu says no.</p> <p>One trick we can use is to ask the process to copy our shellcode into executable memory with <code>WriteProcessMemory</code><a href=\"https://mll.sh/borrowing-wpm-to-politely-ignore-dep/#fn:wpm\">1</a>, then pivot the stack into that copy. The process already trusts the function; we just borrow it through a rop chain.</p> <p>In this post <strong>the victim is GatoFTP</strong><a href=\"https://mll.sh/borrowing-wpm-to-politely-ignore-dep/#fn:cats\">2</a>, a toy ftp server with an unchecked <code>USER</code> comm…</p>"
+    },
+    {
+      "link": "https://mll.sh/kali-on-qemu-on-debian-speedrun-setup/",
+      "title": "kali on qemu on debian: a speedrun setup",
+      "description": "After years of virtualbox and vmware, I finally moved to qemu. I run debian as my daily driver, and qemu/kvm is native to the kernel, so you can forget about the third-party kernel modules that break on every update, the “please reinstall guest additions” rituals. 🤮 As you might have guessed, the main thing I virtualize is kali. Qemu with kvm acceleration gives you near-native performance because it hooks directly into the linux kernel’s virtualization extensions (intel vt-x / amd-v) instead of",
+      "date": "2026-11-26",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": "<p>After years of virtualbox and vmware, I finally moved to qemu. I run debian as my daily driver, and qemu/kvm is <em>native</em> to the kernel, so you can forget about the third-party kernel modules that break on every update, the <em>“please reinstall guest additions”</em> rituals. 🤮</p> <p>As you might have guessed, the main thing I virtualize is kali. Qemu with kvm acceleration gives you near-native performance because it hooks directly into the linux kernel’s virtualization extensions (intel vt-x / amd-v) instead of…</p>"
+    },
+    {
+      "link": "https://mll.sh/passing-osai/",
+      "title": "passing the osai cert in just 1h 22min",
+      "description": "I recently passed the OSAI exam on the first attempt, scoring 100/100 points. I reached the passing score (75 points) in just 1h 22min, with 80 points, and maxed out the exam in 2h 59min. I spent a grand total of $4.96 on tokens (including the report generation) 1 : In this post I’ll share my personal experience with the course and preparing for this exam. [!WARNING] spoiler There will be no spoilers here. It’s just my personal experience, without anything that isn’t already public. [!NOTE] edit",
+      "date": "2026-11-26",
+      "topics": [
+        "exams"
+      ],
+      "description_html": "<p>I recently passed the OSAI exam on the first attempt, scoring 100/100 points. I reached the passing score (75 points) in just 1h 22min, with 80 points, and maxed out the exam in 2h 59min.</p> <p>I spent a grand total of $4.96 on tokens (including the report generation)<a href=\"https://mll.sh/passing-osai/#fn:1\">1</a>:</p> <p><img src=\"https://mll.sh/assets/img/passing-osai/01_deepseek_tokens.jpeg\" alt=\"deepseek platform spending\"></p> <p>In this post I’ll share my personal experience with the course and preparing for this exam.</p> <blockquote> <p>[!WARNING] spoiler There will be no <em>spoilers</em> here. It’s just my personal experience, without anything that isn’t already public.</p> </blockquote> <blockquote> <p>[!NOTE] edit W…</p></blockquote>"
+    }
+  ]
+}

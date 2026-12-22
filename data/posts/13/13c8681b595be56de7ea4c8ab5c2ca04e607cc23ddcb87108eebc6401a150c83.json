@@ -1,0 +1,40 @@
+{
+  "url": "https://www.adyxax.org/blog/index.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Encrypted root on ZFS FreeBSD with an SSH unlock rescue system",
+      "description": "Introduction This article explains how I setup FreeBSD systems nowadays. My use case is mostly to have a FreeBSD rescue handy at cheap VPS providers that do not natively support FreeBSD, and protect my data against providers that might not properly erase disks when I stop using a VPS. Remote unlock over SSH is for convenience. This is achieved by creating a small unencrypted ZFS pool that holds /boot and a minimal FreeBSD system that will be called the outerbase in this article. On boot, I SSH i",
+      "date": "2026-11-19",
+      "topics": [
+        "bsd",
+        "zfs"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>This article explains how I setup FreeBSD systems nowadays. My use case is mostly to have a FreeBSD rescue handy at cheap VPS providers that do not natively support FreeBSD, and protect my data against providers that might not properly erase disks when I stop using a VPS. Remote unlock over SSH is for convenience.</p> <p>This is achieved by creating a small unencrypted ZFS pool that holds /boot and a minimal FreeBSD system that will be called the outerbase in this article. On boot, I SSH i…</p>"
+    },
+    {
+      "link": null,
+      "title": "Start OpenSSH from the FreeBSD installer",
+      "description": "Introduction This article explains how to start an OpenSSH server from the FreeBSD installer. It is usually quite easy to do on Linux, but on FreeBSD it requires a few commands that I want to document here. My use case is a web KVM or virtual machine VNC or SPICE interface that restrict copy/paste operations during rescue or install operations. Procedure First, boot the installation media normally then select “Shell” on the first menu screen. Then set up the network however is appropriate in you",
+      "date": "2026-11-02",
+      "topics": [
+        "bsd",
+        "software-installation",
+        "ssh"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>This article explains how to start an OpenSSH server from the FreeBSD installer. It is usually quite easy to do on Linux, but on FreeBSD it requires a few commands that I want to document here. My use case is a web KVM or virtual machine VNC or SPICE interface that restrict copy/paste operations during rescue or install operations.</p> <h2>Procedure</h2> <p>First, boot the installation media normally then select “Shell” on the first menu screen. Then set up the network however is appropriate in you…</p>"
+    },
+    {
+      "link": null,
+      "title": "Fixing two bugs in Forgejo",
+      "description": "Introduction Last month while working on my OpenTofu/Terraform provider for Forgejo, I encountered a bug in the Forgejo API. I had some time to investigate so I wrote a fix, and was pleasantly surprised at how welcoming the project was to a new contributor. The problem The problematic endpoint is PATCH /orgs/{org} . This endpoint returned 200 OK when I tried to set an organization’s visibility to public , but the setting remained unchanged. Before creating a new issue, I searched through the lis",
+      "date": "2026-10-18",
+      "topics": [
+        "forgejo",
+        "debugging",
+        "bugs"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>Last month while working on my OpenTofu/Terraform provider for Forgejo, I encountered a bug in the Forgejo API. I had some time to investigate so I wrote a fix, and was pleasantly surprised at how welcoming the project was to a new contributor.</p> <h2>The problem</h2> <p>The problematic endpoint is <code>PATCH /orgs/{org}</code>. This endpoint returned 200 OK when I tried to set an organization’s visibility to <code>public</code>, but the setting remained unchanged.</p> <p>Before creating a new issue, I searched through the list…</p>"
+    }
+  ]
+}

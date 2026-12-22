@@ -1,0 +1,36 @@
+{
+  "url": "https://theptrk.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://theptrk.com/2026/09/24/llama-cpp-beginners-guide-for-mac/?utm_source=rss&utm_medium=rss&utm_campaign=llama-cpp-beginners-guide-for-mac",
+      "title": "llama.cpp — Beginner’s Guide for Mac",
+      "description": "llama.cpp — Beginner’s Guide for Mac Run an AI model on your Mac, chat with it in your browser, and connect to it from other apps. This guide uses llama.cpp’s built-in Hugging Face downloads. Pick a model, run one command, and let llama.cpp manage the files. 1. Install llama.cpp If you don’t have Homebrew, install it from brew.sh . In Terminal, run: brew install llama.cpp Check the installation: llama version If you already have llama.cpp installed, update it: brew update brew upgrade llama.cpp",
+      "date": "2026-10-15",
+      "topics": [
+        "llms"
+      ],
+      "description_html": " <h1>llama.cpp — Beginner’s Guide for Mac</h1> <p>Run an AI model on your Mac, chat with it in your browser, and connect to it from other apps.</p> <p>This guide uses llama.cpp’s built-in Hugging Face downloads. Pick a model, run one command, and let llama.cpp manage the files.</p> <h2>1. Install llama.cpp</h2> <p>If you don’t have Homebrew, install it from <a href=\"https://brew.sh\">brew.sh</a>.</p> <p>In Terminal, run:</p> <pre><code>brew install llama.cpp\n</code></pre> <p>Check the installation:</p> <pre><code>llama version\n</code></pre> <p>If you already have llama.cpp installed, update it:</p> <pre><code>brew update\nbrew upgrade llama.cpp\n</code></pre> <p>T…</p>"
+    },
+    {
+      "link": "https://theptrk.com/2026/08/12/django-5-x-removes-3-2x-recommendation-for-timezone-middleware/?utm_source=rss&utm_medium=rss&utm_campaign=django-5-x-removes-3-2x-recommendation-for-timezone-middleware",
+      "title": "Django 5.x removes 3.2x recommendation for timezone middleware",
+      "description": "Remember 3.2? https://docs.djangoproject.com/en/3.2/topics/i18n/timezones/ Python import pytz from django.utils import timezone class TimezoneMiddleware : def __init__ (self, get_response): self .get_response = get_response def __call__ (self, request): tzname = request.session.get( 'django_timezone' ) if tzname: timezone.activate(pytz.timezone(tzname)) else : timezone.deactivate() return self .get_response(request) Yeah, don’t do that anymore. Use “zoneinfo.ZoneInfo(…)” https://docs.djangoproje",
+      "date": "2026-08-12",
+      "topics": [
+        "time-zones"
+      ],
+      "description_html": " <p>Remember 3.2? <a href=\"https://docs.djangoproject.com/en/3.2/topics/i18n/timezones/\">https://docs.djangoproject.com/en/3.2/topics/i18n/timezones/</a></p> Python<pre><code>import pytz\n\nfrom django.utils import timezone\n\nclass TimezoneMiddleware:\n    def __init__(self, get_response):\n        self.get_response = get_response\n\n    def __call__(self, request):\n        tzname = request.session.get('django_timezone')\n        if tzname:\n            timezone.activate(pytz.timezone(tzname))\n        else:\n            timezone.deactivate()\n        return self.get_response(request)</code></pre> <p>Yeah, don’t do that anymore. Use “zoneinfo.ZoneInfo(…)” <a href=\"https://docs.djangoproject.com/en/5.2/topics/i18n/timezones/\">https://docs.djangoproject.com/en…</a></p>"
+    },
+    {
+      "link": "https://theptrk.com/2026/01/27/how-do-i-write-a-file-in-python/?utm_source=rss&utm_medium=rss&utm_campaign=how-do-i-write-a-file-in-python",
+      "title": "How do I write a file in python?",
+      "description": "Python with open ( \"time.log\" , \"a\" ) as f: f.write( f \"your appended text \\n \" ) with open ( \"time.log\" , \"w\" ) as f: f.write( f \"your overwriting text\" ) What is a file? A file is a thing that stores data The filename is the name of that thing Files are made of bytes: Some bytes are used to store readable text Decoded with UTF-8 or ASCII Some bytes are meant for programs only PDFs and Excel files need special programs to be read Plaintext files are meant to be read by humans as text No special",
+      "date": "2026-01-27",
+      "topics": [
+        "file-handling",
+        "files"
+      ],
+      "description_html": " Python<pre><code>with open(\"time.log\", \"a\") as f:\n    f.write(f\"your appended text\\n\")\n    \nwith open(\"time.log\", \"w\") as f:\n    f.write(f\"your overwriting text\")</code></pre> <h2>What is a file? </h2> <p>A file is a thing that stores data<br>The filename is the name of that thing</p> <p>Files are made of bytes:</p> <ul> <li>Some bytes are used to store readable text <ul> <li>Decoded with UTF-8 or ASCII</li> </ul> </li> <li>Some bytes are meant for programs only <ul> <li>PDFs and Excel files need special programs to be read</li> </ul> </li> </ul> <p>Plaintext files are meant to be read by humans as text</p> <ul> <li>No special encoding or propr…</li></ul>"
+    }
+  ]
+}

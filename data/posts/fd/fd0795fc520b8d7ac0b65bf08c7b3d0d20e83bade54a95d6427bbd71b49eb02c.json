@@ -1,0 +1,35 @@
+{
+  "url": "https://banteg.xyz/index.xml",
+  "posts": [
+    {
+      "link": "https://banteg.xyz/posts/twocrypto/",
+      "title": "A balanced pool broke my Twocrypto proof",
+      "description": "My test pool held 50 of each coin. Given the invariant and the first balance, Twocrypto’s get_y recovers the other. The answer should have been 50. To my surprise, get_y divided by zero. I took one wei off the first balance and got an integer overflow. I used Z3 theorem prover to show that get_y was accurate to 10⁻⁸ for every input the contract accepted. Here I couldn’t even get an answer. I toyed with the pool parameters and finally got an answer. It was far too low. An unchecked multiplication",
+      "date": "2026-12-18",
+      "topics": [
+        "coins"
+      ],
+      "description_html": " <p>My test pool held 50 of each coin. Given the invariant and the first balance, Twocrypto’s <code>get_y</code> recovers the other. The answer should have been 50. To my surprise, <code>get_y</code> divided by zero. I took one wei off the first balance and got an integer overflow.</p> <p>I used Z3 theorem prover to show that <code>get_y</code> was accurate to 10⁻⁸ for every input the contract accepted. Here I couldn’t even get an answer.</p> <p>I toyed with the pool parameters and finally got an answer. It was far too low. An unchecked multiplication…</p>"
+    },
+    {
+      "link": "https://banteg.xyz/posts/sokoban/",
+      "title": "Eight moves to the exit",
+      "description": "The first room of Heroes of Sokoban puts a red warrior eight squares left of the exit. All eight language models I tested sent the same first legal move, RRRRRRRR , though Claude Opus 5.5 and Claude Sonnet 5.5 needed two tries. On their first turn, both counted the squares, showed their arithmetic, and handed the right keys to a referee that wanted only the keys. Neither warrior moved. Sixty-six rooms later, at the end of the third game, every finisher landed on the same move again. Between thos",
+      "date": "2026-11-10",
+      "topics": [
+        "sports"
+      ],
+      "description_html": " <p>The first room of <em>Heroes of Sokoban</em> puts a red warrior eight squares left of the exit. All eight language models I tested sent the same first legal move, <code>RRRRRRRR</code>, though Claude Opus 5.5 and Claude Sonnet 5.5 needed two tries. On their first turn, both counted the squares, showed their arithmetic, and handed the right keys to a referee that wanted only the keys. Neither warrior moved.</p> <p>Sixty-six rooms later, at the end of the third game, every finisher landed on the same move again. Between those…</p>"
+    },
+    {
+      "link": "https://banteg.xyz/posts/snail-mail/",
+      "title": "Delivering Snail Mail",
+      "description": "In May 2017, a player found the creator of a forgotten 2004 game hiding behind a different one. The developer of Chromadrome 2 had just shipped on Steam, and someone in the comments asked: did you make Snail Mail ? He did. And he still had it. I still have all the code and assets for Snail Mail. — Alpha72 Games, Steam discussions , May 2017 He owned the game, he explained, but not its title, its art, or its music. He wasn’t sure who did. The publisher had been bought, the buyer had folded, and f",
+      "date": "2026-10-08",
+      "topics": [
+        "gaming"
+      ],
+      "description_html": " <p>In May 2017, a player found the creator of a forgotten 2004 game hiding behind a different one. The developer of <em>Chromadrome 2</em> had just shipped on Steam, and someone in the comments asked: did you make <em>Snail Mail</em>?</p> <p>He did. And he still had it.</p> <blockquote> <p>I still have all the code and assets for Snail Mail.</p> <p>— Alpha72 Games, <a href=\"https://steamcommunity.com/app/378350/discussions/0/1327844097112596303/\">Steam discussions</a>, May 2017</p> </blockquote> <p>He owned the game, he explained, but not its title, its art, or its music. He wasn’t sure who did. The publisher had been bought, the buyer had folded, and for…</p>"
+    }
+  ]
+}

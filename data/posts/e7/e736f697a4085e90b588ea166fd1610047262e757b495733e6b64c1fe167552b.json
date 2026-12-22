@@ -1,0 +1,36 @@
+{
+  "url": "https://mwop.net/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://mwop.net/blog/2026-12-06-identifying-earliest-tag-containing-commit.html",
+      "title": "Identifying the Earliest Tag Containing A Commit Using the Git CLI",
+      "description": "I'm reviewing some security reports for Laminas, and needed to identify the earliest branch to patch. The GitHub UI has become so incredibly slow, and requires so many different clicks to get at the information that I decided to see if I could do it from the command line. As such, I learned a couple of git commands I'd not used previously. We pin to explicit PHP minor versions in our composer.json files. As such, I needed to determine when the line with the PHP dependency was changed such that i",
+      "date": "2026-12-06",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p>I'm reviewing some security reports for <a>Laminas</a>, and needed to identify the earliest branch to patch. The GitHub UI has become so incredibly slow, and requires so many different clicks to get at the information that I decided to see if I could do it from the command line. As such, I learned a couple of git commands I'd not used previously.</p> <p>We pin to explicit PHP minor versions in our <code>composer.json</code> files. As such, I needed to determine when the line with the PHP dependency was changed such that i…</p>"
+    },
+    {
+      "link": "https://mwop.net/blog/2026-12-02-timing-long-processes.html",
+      "title": "Timing Long-Running Processes on Linux",
+      "description": "In my homelab, I've been setting up a number of scheduled jobs for things like backups, RAID consistency scans, and more. Some of these take longer than others, and some will actively impact others if they run at the same time. In some cases, I'd put in timeouts... and am hitting them, because I underestimated the time required. So, I needed to determine how long they were running. And I realized this after I'd started a process, so I needed to learn how to identify when it started, and when it",
+      "date": "2026-12-02",
+      "topics": [
+        "unix-processes"
+      ],
+      "description_html": " <p>In my homelab, I've been setting up a number of scheduled jobs for things like backups, RAID consistency scans, and more. Some of these take longer than others, and some will actively impact others if they run at the same time. In some cases, I'd put in timeouts... and am hitting them, because I underestimated the time required.</p> <p>So, I needed to determine how long they were running. And I realized this <em>after</em> I'd started a process, so I needed to learn how to identify when it started, and when it…</p>"
+    },
+    {
+      "link": "https://mwop.net/blog/2026-09-18-webmentions.html",
+      "title": "Web men tion support",
+      "description": "I've known about webmentions for years, as well as microformats; I've even included microformats in my markup for probably close to a decade at this point. But accepting and sending webmentions, while it seemed like a great idea, just never really made it to my priority list. Until it did. Inspired by James Titcumb and Owls, I started investigating how to implement webmentions, and ended up going down the rabbit hole myself. There has long been a PHP API for Microformats (php-mf2). It's not been",
+      "date": "2026-09-18",
+      "topics": [
+        "php",
+        "web-development"
+      ],
+      "description_html": " <p>I've known about <a href=\"https://indieweb.org/Webmention\">webmentions</a> for years, as well as <a href=\"https://microformats.org\">microformats</a>; I've even included microformats in my markup for probably close to a decade at this point. But accepting and sending webmentions, while it seemed like a great idea, just never really made it to my priority list.</p> <p>Until it did.</p> <p>Inspired by <a href=\"https://www.jamestitcumb.com/posts/webmentions\">James Titcumb</a> and <a href=\"https://godless-internets.org/2026/08/27/critique-of-microformats2\">Owls</a>, I started investigating how to implement webmentions, and ended up going down the rabbit hole myself.</p> <p>There has long been a <a href=\"https://packagist.org/packages/mf2/mf2\">PHP API for Microformats (php-mf2)</a>. It's not been…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://vpetkov.net/index.xml",
+  "posts": [
+    {
+      "link": "https://vpetkov.net/2026/11/09/forward-it-dont-click-it-an-ai-phishing-checker/",
+      "title": "Forward It, Don't Click It: An AI Phishing Checker",
+      "description": "Everyone gets the “is this real?” email. Security teams get a steady stream of people asking about them. So I built a service that answers them: forward a suspicious email to one address, and about 15 seconds later you get a reply with a verdict (phishing, suspicious or likely safe) and the specific red flags behind it, written so you can spot the next one yourself. It runs serverless on AWS, with Claude on Amazon Bedrock doing the judging: https://github.com/ventz/ai-phishing-email-detection Th",
+      "date": "2026-11-09",
+      "topics": [
+        "phishing",
+        "email"
+      ],
+      "description_html": "<p>Everyone gets the “is this real?” email. Security teams get a steady stream of people asking about them. So I built a service that answers them: forward a suspicious email to one address, and about 15 seconds later you get a reply with a verdict (phishing, suspicious or likely safe) and the specific red flags behind it, written so you can spot the next one yourself. It runs serverless on AWS, with Claude on Amazon Bedrock doing the judging: <a href=\"https://github.com/ventz/ai-phishing-email-detection\">https://github.com/ventz/ai-phishing-email-detection</a></p> <p>Th…</p>"
+    },
+    {
+      "link": "https://vpetkov.net/2026/10/11/flying-a-goose-with-openais-decisions-api/",
+      "title": "Flying a Goose With OpenAI's Decisions API",
+      "description": "OpenAI’s new Decisions API is built for classification: routing tickets, flagging content, scoring things. It returns a typed answer (a probability, a choice, a score) instead of text, and it is pitched as about 10x faster than the Responses API. So I gave it the most unfair test I could think of: flying a goose through pipes in Honk , a Flappy Bird-style game that runs inside Reddit. It finishes the test level 20 out of 20 times at about 110-150ms per decision, and in endless mode it has flown",
+      "date": "2026-10-11",
+      "topics": [
+        "openai"
+      ],
+      "description_html": "<p>OpenAI’s new Decisions API is built for classification: routing tickets, flagging content, scoring things. It returns a typed answer (a probability, a choice, a score) instead of text, and it is pitched as about 10x faster than the Responses API. So I gave it the most unfair test I could think of: flying a goose through pipes in <a href=\"https://www.reddit.com/r/honk/\">Honk</a>, a Flappy Bird-style game that runs inside Reddit. It finishes the test level <strong>20 out of 20</strong> times at about 110-150ms per decision, and in endless mode it has flown t…</p>"
+    },
+    {
+      "link": "https://vpetkov.net/2026/09/15/pixel-perfect-turning-ai-pixel-art-into-real-pixel-art/",
+      "title": "Pixel-Perfect: Turning AI Pixel Art Into Real Pixel Art",
+      "description": "Ask any image model for “pixel art” and you get something that looks right from across the room and falls apart the moment you try to use it. Zoom in and the “pixels” are different sizes, the edges are blurry, and a sprite that should have 16 colors has 40,000. So I built a tool that recovers the real image hiding underneath: https://github.com/ventz/pixel-perfect Before and after Left: straight out of an image model. Right: restored. Click to enlarge. The left side is what the model actually ga",
+      "date": "2026-09-15",
+      "topics": [
+        "pixel-art",
+        "pixels",
+        "image-processing"
+      ],
+      "description_html": "<p>Ask any image model for “pixel art” and you get something that looks right from across the room and falls apart the moment you try to use it. Zoom in and the “pixels” are different sizes, the edges are blurry, and a sprite that should have 16 colors has 40,000. So I built a tool that recovers the real image hiding underneath: <a href=\"https://github.com/ventz/pixel-perfect\">https://github.com/ventz/pixel-perfect</a></p> <h2>Before and after</h2> <a href=\"https://raw.githubusercontent.com/ventz/pixel-perfect/main/docs/images/before-after.png\"> <img src=\"https://raw.githubusercontent.com/ventz/pixel-perfect/main/docs/images/before-after.png\" alt=\"Left: an AI-generated pixel art character with blurry edges, uneven cells, and tens of thousands of colors. Right: the same character restored to a true low-resolution pixel grid with a small palette and hard edges.\"> </a> <p>Left: straight out of an image model. Right: restored. Click to enlarge.</p> <p>The left side is what the model actually ga…</p>"
+    }
+  ]
+}

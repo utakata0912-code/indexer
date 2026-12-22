@@ -1,0 +1,37 @@
+{
+  "url": "https://konnorrogers.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://konnorrogers.com/posts/2026/untangling-the-data-layer-of-hanami/",
+      "title": "Untangling the data layer of Hanami",
+      "description": "Coming from Rails, Hanami can be a massive shock. Immediately when starting Hanami, you get introduced to Repositories, Relations, Changesets, and Structs, oh my! Rails is my biggest point of reference and will be used throughout to compare and contrast, and is also why Hanami presenting these structures is so foregin to me. What do you mean there is no ActiveRecord ? We won’t detail the “why” too much of why Hanami did not use the ActiveRecord pattern , other than that rather than having everyt",
+      "date": "2026-10-17",
+      "topics": [
+        "hanami"
+      ],
+      "description_html": "<p>Coming from Rails, Hanami can be a massive shock. Immediately when starting Hanami, you get introduced to Repositories, Relations, Changesets, and Structs, oh my!</p> <p>Rails is my biggest point of reference and will be used throughout to compare and contrast, and is also why Hanami presenting these structures is so foregin to me. What do you mean there is no <code>ActiveRecord</code>?</p> <p>We won’t detail the “why” too much of why Hanami did not use the <a href=\"https://www.martinfowler.com/eaaCatalog/activeRecord.html\">ActiveRecord pattern</a>, other than that rather than having everythi…</p>"
+    },
+    {
+      "link": "https://konnorrogers.com/posts/2025/apis-assumptions-and-admitting-when-things-arent-working/",
+      "title": "APIs, Assumptions, and Admitting When Things Aren’t Working",
+      "description": "This post will be brief. I largely steered the ship for the Web Awesome form controls API design. The API design was meant to mimic the native platform. The native platform for dirty checking form controls is really cumbersome and error prone. The belief was that if we followed the platform, we would be able to integrate better with existing backends and frontend form libraries. The assumption was wrong. But it sounded good in theory. After numerous reports of bugs, value attributes vs value pro",
+      "date": "2025-08-11",
+      "topics": [
+        "apis",
+        "web-development",
+        "frontend-backend"
+      ],
+      "description_html": "<p>This post will be brief. I largely steered the ship for the Web Awesome form controls API design. The API design was meant to mimic the native platform.</p> <p>The native platform for dirty checking form controls is really cumbersome and error prone.</p> <p>The belief was that if we followed the platform, we would be able to integrate better with existing backends and frontend form libraries. The assumption was wrong. But it sounded good in theory.</p> <p>After numerous reports of bugs, value attributes vs value pro…</p>"
+    },
+    {
+      "link": "https://konnorrogers.com/posts/2025/highlight-multiline-labels-in-dragonruby/",
+      "title": "Highlight Multiline Labels in Dragonruby",
+      "description": "The purpose of this post is to highlight a couple of techniques for dealing with multi line labels. The first being that DragonRuby has a really cool technique for multi-line labels where you increment the anchor_y property. Like so: def tick ( args ) lines = [ \"line1\" , \"line2\" , \"line3\" , \"line4\" ] labels = lines . map . with_index do | text , index | { x: 1280 / 2 , y: 720 / 2 , text: text , anchor_y: index } end args . outputs . labels . concat ( labels ) end By incrementing the anchor_y pro",
+      "date": "2025-07-31",
+      "topics": [
+        "syntax-highlighting"
+      ],
+      "description_html": "<p>The purpose of this post is to highlight a couple of techniques for dealing with multi line labels.</p> <p>The first being that DragonRuby has a really cool technique for multi-line labels where you increment the <code>anchor_y</code> property. Like so:</p> <pre><code>def tick(args)\n  lines = [\"line1\", \"line2\", \"line3\", \"line4\"]\n  labels = lines.map.with_index do |text, index|\n    {\n      x: 1280 / 2,\n      y: 720 / 2,\n      text: text,\n      anchor_y: index\n    }\n  end\n  args.outputs.labels.concat(labels)\nend\n</code></pre> <p><img src=\"https://konnorrogers.com/images/highlight-multiline-labels/example-1.png\"></p> <p>By incrementing the <code>anchor_y</code> property by 1 everytime, the l…</p>"
+    }
+  ]
+}

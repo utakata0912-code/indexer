@@ -1,0 +1,36 @@
+{
+  "url": "https://www.geek.no/feed/",
+  "posts": [
+    {
+      "link": "https://www.geek.no/2026/02/object-oriented-programming-and-classes-in-javascript/",
+      "title": "Object oriented programming and classes in JavaScript",
+      "description": "**What is Object-Oriented Programming (OOP)?** OOP is a way of structuring code around **objects** that: * represent *things* (users, cars, games, etc.) * bundle **data (properties)** and **behavior (methods)** together In JavaScript, since ECMAScript 2015 (ES6), this is may be done with **classes**. > Classes in JavaScript are *syntactic sugar over prototypes*. They did not change how the language works internally, but they made object-oriented code easier to read and write. ## 1. A simple clas",
+      "date": "2026-02-03",
+      "topics": [
+        "javascript",
+        "object-oriented"
+      ],
+      "description_html": "<p>**What is Object-Oriented Programming (OOP)?**</p> <p>OOP is a way of structuring code around **objects** that:<br> * represent *things* (users, cars, games, etc.)<br> * bundle **data (properties)** and **behavior (methods)** together</p> <p>In JavaScript, since ECMAScript 2015 (ES6), this is may be done with **classes**.</p> <p>&gt; Classes in JavaScript are *syntactic sugar over prototypes*. They did not change how the language works internally, but they made object-oriented code easier to read and write. </p> <p>## 1. A simple clas…</p>"
+    },
+    {
+      "link": "https://www.geek.no/2026/02/what-is-inheritance/",
+      "title": "What is inheritance?",
+      "description": "**Inheritance** means one class can **reuse** and **extend** another class. The new class *inherits* properties and methods from the old one. ## Example 1 — Basic inheritance JavaScript Example: “`js class Animal { speak() { console.log(“Some sound”); } } class Dog extends Animal { bark() { console.log(“Woof!”); } } const d = new Dog(); d.speak(); // “Some sound” (inherited) d.bark(); // “Woof!” (its own method) “` * `Dog` **extends** `Animal` ? gets all of Animal’s methods for free. * You can a",
+      "date": "2026-02-02",
+      "topics": [
+        "object-oriented"
+      ],
+      "description_html": "<p>**Inheritance** means one class can **reuse** and **extend** another class.<br> The new class *inherits* properties and methods from the old one.<br> ## Example 1 — Basic inheritance<br> JavaScript Example:<br> “`js<br> class Animal {<br> speak() {<br> console.log(“Some sound”);<br> }<br> }</p> <p>class Dog extends Animal {<br> bark() {<br> console.log(“Woof!”);<br> }<br> }</p> <p>const d = new Dog();<br> d.speak(); // “Some sound” (inherited)<br> d.bark(); // “Woof!” (its own method)<br> “`<br> * `Dog` **extends** `Animal` ? gets all of Animal’s methods for free.<br> * You can a…</p>"
+    },
+    {
+      "link": "https://www.geek.no/2026/01/what-is-a-method/",
+      "title": "What is a method?",
+      "description": "A **method** is just a **function that belongs to a class** (or an object). It’s something the object *can do*. ## Example 1 — A simple class with one method JavaScript Example: “`js class Person { sayHello() { console.log(“Hello!”); } } const p = new Person(); p.sayHello(); // “Hello!” “` * `sayHello()` is a *method*. * You call it on the object with `p.sayHello()`. ## Example 2 — Method using `this` JavaScript Example: “`js class Person { constructor(name) { this.name = name; // property } gre",
+      "date": "2026-01-30",
+      "topics": [
+        "object-oriented"
+      ],
+      "description_html": "<p>A **method** is just a **function that belongs to a class** (or an object).<br> It’s something the object *can do*.</p> <p>## Example 1 — A simple class with one method<br> JavaScript Example:<br> “`js<br> class Person {<br> sayHello() {<br> console.log(“Hello!”);<br> }<br> }</p> <p>const p = new Person();<br> p.sayHello(); // “Hello!”<br> “`<br> * `sayHello()` is a *method*.<br> * You call it on the object with `p.sayHello()`.</p> <p>## Example 2 — Method using `this`<br> JavaScript Example:<br> “`js<br> class Person {<br> constructor(name) {<br> this.name = name; // property<br> }</p> <p> gre…</p>"
+    }
+  ]
+}

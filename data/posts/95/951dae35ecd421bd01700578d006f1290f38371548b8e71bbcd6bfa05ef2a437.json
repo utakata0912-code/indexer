@@ -1,0 +1,37 @@
+{
+  "url": "https://ebadfd.tech/blog.rss",
+  "posts": [
+    {
+      "link": "https://ebadfd.tech/blog/slop-kiddies",
+      "title": "Dear Slop Kiddie, Dear Slop Dev",
+      "description": "For a long time we've had a fairly stable cast of characters in this industry. Black hats, white hats, gray hats. And at the bottom of the food chain, the script kiddies: people running tools they didn't write against systems they didn't understand, mostly making noise and occasionally getting lucky. Script kiddies were never really the threat model. They were loud, they were sloppy, and their ceiling was whatever exploit someone else had already packaged for them. That ceiling is gone. I think",
+      "date": "2026-11-26",
+      "topics": [
+        "ai-slop",
+        "characters"
+      ],
+      "description_html": "<p>For a long time we've had a fairly stable cast of characters in this industry. Black hats, white hats, gray hats. And at the bottom of the food chain, the script kiddies: people running tools they didn't write against systems they didn't understand, mostly making noise and occasionally getting lucky.</p> <p>Script kiddies were never really the threat model. They were loud, they were sloppy, and their ceiling was whatever exploit someone else had already packaged for them.</p> <p>That ceiling is gone.</p> <p>I think…</p>"
+    },
+    {
+      "link": "https://ebadfd.tech/blog/php-8512-incomplete-fix-claims-audited",
+      "title": "Auditing the PHP 8.5.12 Incomplete-Fix Claims",
+      "description": "The Claims PHP 8.5.12 released October 22 with the fix for CVE-2026-109618 and CVE-2026-109619, two OOM bailout bugs already in KEV. Claims followed that the fix was incomplete and the same residue class was still exploitable on the patched release, backed by a working PoC, hardcoded offsets, and file:line references. The claim list, condensed: zend_deactivate_modules() wraps every module request_shutdown_func in zend_try / zend_end_try , so a bailout raised inside one module's RSHUTDOWN is swal",
+      "date": "2026-10-23",
+      "topics": [
+        "php",
+        "bugs"
+      ],
+      "description_html": "<h2><a href=\"https://ebadfd.tech/blog/php-8512-incomplete-fix-claims-audited#the-claims\"></a>The Claims</h2> <p>PHP 8.5.12 released October 22 with the fix for CVE-2026-109618 and CVE-2026-109619, two OOM bailout bugs already in KEV. Claims followed that the fix was incomplete and the same residue class was still exploitable on the patched release, backed by a working PoC, hardcoded offsets, and file:line references.</p> <p>The claim list, condensed:</p> <ol> <li><code>zend_deactivate_modules()</code> wraps every module <code>request_shutdown_func</code> in <code>zend_try</code>/<code>zend_end_try</code>, so a bailout raised inside one module's RSHUTDOWN is swallow…</li></ol>"
+    },
+    {
+      "link": "https://ebadfd.tech/blog/srilanka-airlines-phishing-rat-teardown",
+      "title": "Tearing Down a Banking RAT Disguised as SriLankan Airlines",
+      "description": "In early March 2026, a phishing APK targeting Sri Lankan citizens surfaced. It posed as the official SriLankan Airlines app, distributed through a convincing fake landing page. Underneath, it was a fully-featured Android banking RAT — live camera streaming, SMS interception, screen recording, bank credential overlays, and full remote device control. At the time of our analysis, the C2 server was live with active victim surveillance and hundreds of gigabytes of exfiltrated data. This research was",
+      "date": "2026-03-19",
+      "topics": [
+        "phishing"
+      ],
+      "description_html": "<p>In early March 2026, a phishing APK targeting Sri Lankan citizens surfaced. It posed as the official SriLankan Airlines app, distributed through a convincing fake landing page. Underneath, it was a fully-featured Android banking RAT — live camera streaming, SMS interception, screen recording, bank credential overlays, and full remote device control. At the time of our analysis, the C2 server was live with active victim surveillance and hundreds of gigabytes of exfiltrated data.</p> <p>This research was…</p>"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://julesbelveze.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://julesbelveze.github.io/the-model-had-the-answer/",
+      "title": "This model knows the answer. It just can’t stop thinking.",
+      "description": "This is Qwen3.5-0.8B, about 4,000 tokens on an algebra problem. $45 + 2 = 47$. $47 - 5 = 42$. $42 + 5 = 47$. Okay, I am confident in 47. Wait, I should check if there is any hidden trick. Maybe the expression is $a \\star b = 9a + 2b - ab + 5$. Wait, let me check if the term is $-ab$ or $+ab$. […] Wait, let me check if the term is $-ab$ or $+ab$. Wait, let me check if the term is $-ab$ or $+ab$. Then it writes that last line for 28,000 more tokens, until the budget runs out. Since it never gives",
+      "date": "2026-11-17",
+      "topics": []
+    },
+    {
+      "link": "https://julesbelveze.github.io/one-linear-layer-broke-my-int8-encoder/",
+      "title": "One Linear layer broke my INT8 encoder",
+      "description": "My last two posts argued that if your job is classification, a fine-tuned encoder is still hard to beat. Once I had a model that worked, the next question came naturally: can I make it smaller and faster on CPU without losing much quality? I went for dynamic INT8 quantization first, mostly because it's the lazy option (in a good way). You keep the trained checkpoint, lower the precision of the Linear operations, and get cheaper inference without training anything new. I expected a boring tradeof",
+      "date": "2026-11-05",
+      "topics": [
+        "low-level-programming",
+        "machine-learning"
+      ]
+    },
+    {
+      "link": "https://julesbelveze.github.io/zero-shot-plateau/",
+      "title": "The Zero-Shot Plateau",
+      "description": "My last post made a narrow claim: on a classification taxonomy of my own, a fine-tuned encoder beats the zero-shot “decision models” everyone shipped this autumn by about 30 macro-F1 points, at a fraction of the cost. Four fair objections came up, all some version of “you went easy on the zero-shot side”: Use a bigger or better zero-shot model. Fine-tune the decision model, then. Escalate the hard cases to a frontier LLM. Route on the confidence scores instead of taking the top label. So I ran a",
+      "date": "2026-10-12",
+      "topics": [
+        "llms"
+      ]
+    }
+  ]
+}

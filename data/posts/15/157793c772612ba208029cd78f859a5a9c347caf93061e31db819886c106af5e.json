@@ -1,0 +1,40 @@
+{
+  "url": "https://aorith.github.io/atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "neovim",
+      "description": "I started using neovim when v0.5.0 was released, that version was the first to introduce init.lua as your starting point. I was happy with vim, but always found vimscript cumbersome to use. I like to customize my editor a bit, nothing really complicated or defying the defaults, but you know, some QoL mapping here, a time-saving function there... and vimscript was setting me back. Lua is a very simple language and contrary to vimscript, I don't need to be constantly searching how to properly crea",
+      "date": "2026-04-24",
+      "topics": [
+        "neovim",
+        "vim"
+      ],
+      "description_html": "<p>I started using <a href=\"https://neovim.io/\">neovim</a> when <code>v0.5.0</code> was released, that version was the first to introduce <code>init.lua</code> as your starting point. I was happy with vim, but always found vimscript cumbersome to use. I like to customize my editor a bit, nothing really complicated or defying the defaults, but you know, some QoL mapping here, a time-saving function there... and vimscript was setting me back.</p> <p>Lua is a very simple language and contrary to vimscript, I don't need to be constantly searching how to properly crea…</p>"
+    },
+    {
+      "link": null,
+      "title": "blocking ips with nftables",
+      "description": "Internet is plagued with bots searching for security vulnerabilities, often this involves running a port scan of some sort to discover services on remote hosts. I run a small VPS to host some services and while most of them are only listening on the wireguard interface I wanted a system that automatically blocked such port scans. In the process I also wanted to switch the system to fully utilize nftables and learn about it along the way. logging connection attempts to suspicious ports I thought",
+      "date": "2026-01-18",
+      "topics": [
+        "firewalls",
+        "vpn",
+        "network-security"
+      ],
+      "description_html": "<p>Internet is plagued with bots searching for security vulnerabilities, often this involves running a port scan of some sort to discover services on remote hosts. I run a small VPS to host some services and while most of them are only listening on the wireguard interface I wanted a system that automatically blocked such port scans.</p> <p>In the process I also wanted to switch the system to fully utilize <a href=\"https://netfilter.org/projects/nftables/\">nftables</a> and learn about it along the way.</p> <h2>logging connection attempts to suspicious ports</h2> <p>I thought…</p>"
+    },
+    {
+      "link": null,
+      "title": "pre-pulling k8s images",
+      "description": "I was surprised to learn that Kubernetes doesn't include a built-in mechanism to pre-pull images before initiating a deployment rollout. In my mind, it makes perfect sense to pull the image before any other action. Of course, this choice aligns with the Kubernetes philosophy of managing stateless, ephemeral workloads where multiple replicas and nodes are expected to mitigate the impact of pod startup times. However, in real-world scenarios, conditions are often less than ideal. I'm sure that thi",
+      "date": "2024-11-13",
+      "topics": [
+        "container-images",
+        "kubernetes",
+        "containers"
+      ],
+      "description_html": "<p>I was surprised to learn that Kubernetes doesn't include a built-in mechanism to pre-pull images before initiating a deployment rollout. In my mind, it makes perfect sense to pull the image before any other action.</p> <p>Of course, this choice aligns with the Kubernetes philosophy of managing stateless, ephemeral workloads where multiple replicas and nodes are expected to mitigate the impact of pod startup times.</p> <p>However, in real-world scenarios, conditions are often less than ideal. I'm sure that thi…</p>"
+    }
+  ]
+}

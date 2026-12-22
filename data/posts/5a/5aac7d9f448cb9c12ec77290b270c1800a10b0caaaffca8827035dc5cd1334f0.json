@@ -1,0 +1,34 @@
+{
+  "url": "https://noulin.net/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://noulin.net/blog/hardware/2026/12/12/gamebub-cores.html",
+      "title": "Gamebub FPGA cores",
+      "description": "Gamebub Firmware v1.1.0 supports loading FPGA cores, there are 30 cores available as of now. About Gamebub Gamebub core library The interface is pretty neat, select the core to configure in a menu then select the ROM file and it runs. The Atari 2600, Nintento NES, SNES, 64, Megadrive and Neo Geo cores are working flawlessly. The Neo Geo needs extra rom files to run correctly: System BIOS uni-bios_4_0.rom System SFIX sfix.sfix Zoom table 000-lo.lo And the game roms have to be converted to .neo fo",
+      "date": "2026-12-12",
+      "topics": [
+        "fpgas",
+        "retro-gaming"
+      ],
+      "description_html": "<p>Gamebub Firmware v1.1.0 supports loading FPGA cores, there are 30 cores available as of now.</p> <p><a href=\"https://noulin.net/blog/hardware/2026/08/27/i-have-got-my-game-bub-fpga.html\">About Gamebub</a></p> <p><a href=\"https://cores.gamebub.net/\">Gamebub core library</a></p> <p>The interface is pretty neat, select the core to configure in a menu then select the ROM file and it runs.</p> <p>The Atari 2600, Nintento NES, SNES, 64, Megadrive and Neo Geo cores are working flawlessly.</p> <p>The Neo Geo needs extra rom files to run correctly:</p> <ul> <li>System BIOS <code>uni-bios_4_0.rom</code></li> <li>System SFIX <code>sfix.sfix</code></li> <li>Zoom table <code>000-lo.lo</code></li> </ul> <p>And the game roms have to be converted to <code>.neo</code> fo…</p>"
+    },
+    {
+      "link": "https://noulin.net/blog/programming/2026/12/11/an-nps-server.html",
+      "title": "An NPS server",
+      "description": "nps is the nightfall postal service in nightfall city. Nightfall city Last year, I created a nex server ( nexserv ) which I use to serve my nex station. My nex station nexserv: a nex server written in C npsserv is my nps server running on my host, mails are sent using nc , type your message and end it with . : nc gmi.noulin.net 1915 text . My gemini browser (under development) supports the nps protocol with nps:// urls. My nps address The mails I receive are displayed on this page: My nps mails",
+      "date": "2026-12-11",
+      "topics": [
+        "npm"
+      ],
+      "description_html": "<p><code>nps</code> is the nightfall postal service in nightfall city.</p> <p><a>Nightfall city</a></p> <p>Last year, I created a nex server (<code>nexserv</code>) which I use to serve my nex station. <a>My nex station</a></p> <p><a href=\"https://noulin.net/blog/programming/2025/09/29/a-nex-server-written-in-c.html\">nexserv: a nex server written in C</a></p> <p><code>npsserv</code> is my nps server running on my host, mails are sent using <code>nc</code>, type your message and end it with <code>.</code>:</p> <pre><code>nc gmi.noulin.net 1915\ntext\n.\n</code></pre> <p>My gemini browser (under development) supports the nps protocol with <code>nps://</code> urls. <a>My nps address</a></p> <p>The mails I receive are displayed on this page: <a>My nps mails</a></p> <p>The…</p>"
+    },
+    {
+      "link": "https://noulin.net/blog/linux/2026/11/16/3-tuis-blocks-tm-and-foo.html",
+      "title": "3 tuis - blocks, tm and foo",
+      "description": "blocks and tm are screensavers and foo is utility. blocks blocks displays blue rectangles of various shade and blends the colors as they appear and disappear randomly in the terminal. tm tm displays the patterns as shown on the outside of the thinking machine cm-5 computers. It uses 2x3 block characters to show the (random) patterns. CM-5 foo foo converts a json string to yml as it is typed character by character. It also does the opposite, it converts yml to json. The result are displayed immed",
+      "date": "2026-11-16",
+      "topics": [],
+      "description_html": "<p><code>blocks</code> and <code>tm</code> are screensavers and <code>foo</code> is utility.</p> <h2>blocks</h2> <p><img src=\"https://noulin.net/blog/images/blocks.png\" alt=\"blocks\"></p> <p><code>blocks</code> displays blue rectangles of various shade and blends the colors as they appear and disappear randomly in the terminal.</p> <h2>tm</h2> <p><img src=\"https://noulin.net/blog/images/tm.png\" alt=\"tm\"></p> <p>tm displays the patterns as shown on the outside of the thinking machine cm-5 computers. It uses 2x3 block characters to show the (random) patterns.</p> <p><a href=\"https://en.wikipedia.org/wiki/Connection_Machine\">CM-5</a></p> <h2>foo</h2> <p><img src=\"https://noulin.net/blog/images/foo.png\" alt=\"foo\"></p> <p><code>foo</code> converts a json string to yml as it is typed character by character. It also does the opposite, it converts yml to json. The result are displayed immed…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://boxcat.site/atom.xml",
+  "posts": [
+    {
+      "link": "https://boxcat.site/blog/2026-11-14-emulation-is-dead/",
+      "title": "Emulators is dead, current recompilers suck",
+      "description": "Recently a vulnerability in the Nintendo Switch 2 has been found which allows dumping userspace applications, which promptly sparked a lot work on emulators to get console exclusives to work on other platforms. The wide knowledge obtained on the original Switch by homebrew and emulator developers gave everyone a head start. While the built in chip is newer, it’s still an ARM64 CPU with an NVidia GPU. The architectural differences in the operating system are mostly invisible to games. Two ways of",
+      "date": "2026-11-14",
+      "topics": [
+        "emulators",
+        "nintendo-switch",
+        "retro-gaming"
+      ],
+      "description_html": "<p>Recently a vulnerability in the Nintendo Switch 2 has been found which allows dumping userspace applications, which promptly sparked a lot work on emulators to get console exclusives to work on other platforms. The wide knowledge obtained on the original Switch by homebrew and emulator developers gave everyone a head start. While the built in chip is newer, it’s still an ARM64 CPU with an NVidia GPU. The architectural differences in the operating system are mostly invisible to games.</p> <p>Two ways of…</p>"
+    },
+    {
+      "link": "https://boxcat.site/blog/2026-07-18-spawning-threads-isnt-free/",
+      "title": "Spawning threads isn't free",
+      "description": "Lately I’ve been writing on a media gallery and it turned out to be a large lerning opportunity. In desktop applications, nothing can ever block the UI thread, or a user will notice. Loading textures, even if it’s gigabytes per second, should never wait on the UI thread for completion. Neither should unloding those. So I’ve quickly started moving everything CPU or IO intensive onto background threads. Interesting observations I made: 🔗 Spawning threads is expensive The speed of that operation mo",
+      "date": "2026-07-18",
+      "topics": [
+        "multi-threading",
+        "cpus"
+      ],
+      "description_html": "<p>Lately I’ve been writing on a media gallery and it turned out to be a large lerning opportunity. In desktop applications, nothing can ever block the UI thread, or a user will notice. Loading textures, even if it’s gigabytes per second, should never wait on the UI thread for completion. Neither should unloding those.</p> <p>So I’ve quickly started moving everything CPU or IO intensive onto background threads. Interesting observations I made:</p> <h1><a href=\"https://boxcat.site/blog/2026-07-18-spawning-threads-isnt-free/#spawning-threads-is-expensive\">🔗</a>Spawning threads is expensive</h1> <p>The speed of that operation mos…</p>"
+    },
+    {
+      "link": "https://boxcat.site/blog/2026-07-02-gnome-sucks/",
+      "title": "Gnome sucks",
+      "description": "Today I saw that Superluminal was released on linux and I wanted to try it, so I threw my latest toy project in there. I was immediately overwhelmed with a great amount of threads. I thought I was careful with my thread creation, using pools for background workers. After tagging all my own threads I was still left with 434 threads that I couldn’t identify. most of them were very short lived. They show up at startup and the entire process takes about 100ms. There are always a bunch spawned sequen",
+      "date": "2026-07-02",
+      "topics": [
+        "multi-threading"
+      ],
+      "description_html": "<p>Today I saw that <a href=\"https://superluminal.eu/\">Superluminal</a> was released on linux and I wanted to try it, so I threw my latest toy project in there. I was immediately overwhelmed with a great amount of threads. I thought I was careful with my thread creation, using pools for background workers. After tagging all my own threads I was still left with 434 threads that I couldn’t identify. most of them were very short lived. They show up at startup and the entire process takes about 100ms. There are always a bunch spawned sequen…</p>"
+    }
+  ]
+}

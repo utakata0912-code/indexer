@@ -1,0 +1,37 @@
+{
+  "url": "http://modern-c.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://modern-c.blogspot.com/2026/12/lua-55-in-pure-go-reference.html",
+      "title": "Lua 5.5 in Pure Go: the Reference Implementation, Translated",
+      "description": "modernc.org/lua is PUC-Rio Lua 5.5.1, the reference implementation, translated to Go by ccgo . There is no cgo, so it cross-compiles like any other Go package. The official Lua 5.5.1 test suite passes on 21 targets, from linux/s390x to windows/arm64, and so do the internal tests that ltests.c builds into the interpreter. On the benchmarks below it takes 2.69 times as long as C Lua. The four most-starred pure Go Lua engines take 3.59 to 13.26 times as long. v0.3.1 is the current release. This pos",
+      "date": "2026-12-07",
+      "topics": [
+        "lua",
+        "golang"
+      ],
+      "description_html": "<p><a href=\"https://pkg.go.dev/modernc.org/lua\">modernc.org/lua</a> is PUC-Rio Lua 5.5.1, the reference implementation, translated to Go by <a href=\"https://pkg.go.dev/modernc.org/ccgo/v4\">ccgo</a>. There is no cgo, so it cross-compiles like any other Go package. The official Lua 5.5.1 test suite passes on 21 targets, from linux/s390x to windows/arm64, and so do the internal tests that ltests.c builds into the interpreter. On the benchmarks below it takes 2.69 times as long as C Lua. The four most-starred pure Go Lua engines take 3.59 to 13.26 times as long.</p> <p>v0.3.1 is the current release. This post…</p>"
+    },
+    {
+      "link": "http://modern-c.blogspot.com/2026/12/thank-you-moderncorgsqlite-in-sqlite.html",
+      "title": "Thank you: modernc.org/sqlite in the SQLite drivers benchmarks, 26.12",
+      "description": "The SQLite Drivers Benchmarks Game compares three database/sql drivers for SQLite on 15 platforms: mattn/go-sqlite3 (cgo), ncruces/go-sqlite3 (SQLite compiled to Wasm, translated to Go) and modernc.org/sqlite (SQLite's C transpiled to Go). The fastest driver in each test gets one point. In the November run (26.11), modernc.org/sqlite came last. In the December run (26.12), with v1.64.0, it came first: 26.11 26.12 modernc.org/sqlite 24 (3rd) 123 (1st) mattn/go-sqlite3 80 57 ncruces/go-sqlite3 104",
+      "date": "2026-12-02",
+      "topics": [
+        "sqlite",
+        "database-performance"
+      ],
+      "description_html": "<p>The <a href=\"https://gitlab.com/cznic/sqlite-bench\">SQLite Drivers Benchmarks Game</a> compares three <code>database/sql</code> drivers for SQLite on 15 platforms: <a href=\"https://github.com/mattn/go-sqlite3\">mattn/go-sqlite3</a> (cgo), <a href=\"https://github.com/ncruces/go-sqlite3\">ncruces/go-sqlite3</a> (SQLite compiled to Wasm, translated to Go) and <a href=\"https://pkg.go.dev/modernc.org/sqlite\">modernc.org/sqlite</a> (SQLite's C transpiled to Go). The fastest driver in each test gets one point. In the November run (26.11), modernc.org/sqlite came last. In the December run (26.12), with v1.64.0, it came first:</p> <table> <tbody><tr><th></th><th>26.11</th><th>26.12</th></tr> <tr><td>modernc.org/sqlite</td><td>24 (3rd)</td><td>123 (1st)</td></tr> <tr><td>mattn/go-sqlite3</td><td>80</td><td>57</td></tr> <tr><td>ncruces/go-sqlite3</td><td>104</td><td>15</td></tr> </tbody></table> <p>Tha…</p>"
+    },
+    {
+      "link": "http://modern-c.blogspot.com/2026/02/taming-regex-monster-optimizing-massive.html",
+      "title": "Taming the Regex Monster: Optimizing Massive Literal Alternations",
+      "description": "Update, November 2026: the DFA has since been rewritten as a lazy DFA behind the ordinary Regexp API, with no compile tax. This pattern now matches about 420x faster than the standard library with plain MatchString. See The Regex Monster Revisited: a Lazy DFA for Go's regexp . A recent discussion on the Gophers Slack caught my eye regarding the performance of Go's standard library regexp package when handling massive alternations of literal strings. The user posted the following observation: \"I'",
+      "date": "2026-11-30",
+      "topics": [
+        "regex"
+      ],
+      "description_html": "<p>Update, November 2026: the DFA has since been rewritten as a lazy DFA behind the ordinary Regexp API, with no compile tax. This pattern now matches about 420x faster than the standard library with plain MatchString. See <a href=\"https://modern-c.blogspot.com/2026/11/the-regex-monster-revisited-lazy-dfa.html\">The Regex Monster Revisited: a Lazy DFA for Go's regexp</a>.</p> <a></a><p>A recent discussion on the Gophers Slack caught my eye regarding the performance of Go's standard library <code>regexp</code> package when handling massive alternations of literal strings.</p> <p>The user posted the following observation:</p> <blockquote> \"I'v…</blockquote>"
+    }
+  ]
+}

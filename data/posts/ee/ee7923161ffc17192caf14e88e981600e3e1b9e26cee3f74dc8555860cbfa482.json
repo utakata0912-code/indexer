@@ -1,0 +1,36 @@
+{
+  "url": "https://debasishg.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://debasishg.github.io/blog/ring-lean-blog/",
+      "title": "Proving a lock-free ring's arithmetic in Lean, from a Rust implementation",
+      "description": "Proving a lock-free ring's arithmetic in Lean, from a Rust implementation ringmpsc-rs is a lock free MPSC channel built from one SPSC ring per producer. I have blogged quite a bit on the various architectural aspects of the ring buffer and the thoughts that went behind making the data structure safe and performant. The core ring buffer crate is hosted on my github repo . A basic understanding of the architecture of the ring-buffer will be useful to get a better feel of how the safety features ar",
+      "date": "2026-12-13",
+      "topics": [
+        "concurrency",
+        "rust"
+      ],
+      "description_html": "<h1>Proving a lock-free ring's arithmetic in Lean, from a Rust implementation</h1> <p><code>ringmpsc-rs</code> is a lock free MPSC channel built from one SPSC ring per producer. I have <a href=\"https://debasishg.github.io/tags/lock-free/\">blogged</a> quite a bit on the various architectural aspects of the ring buffer and the thoughts that went behind making the data structure safe and performant. The core ring buffer crate is hosted on my <a href=\"https://github.com/debasishg/ringmpsc-rs/tree/main/crates/ringmpsc\">github repo</a>.</p> <p>A basic understanding of the architecture of the ring-buffer will be useful to get a better feel of how the safety features are…</p>"
+    },
+    {
+      "link": "https://debasishg.github.io/blog/push-ifs-up-fors-down/",
+      "title": "Push Ifs Up and Fors Down: The Idiom, Its Algebra, and Its Limits",
+      "description": "Push Ifs Up and Fors Down: The Idiom, Its Algebra, and Its Limits Introduction One of the recommendations from the Tiger Style document of TigerBeetle .. Centralize control flow. When splitting a large function, try to keep all switch/if statements in the \"parent\" function, and move non-branchy logic fragments to helper functions. Divide responsibility. All control flow should be handled by one function, the rest shouldn't care about control flow at all. In other words, \"push ifs up and fors dow",
+      "date": "2026-10-04",
+      "topics": [
+        "conditionals"
+      ],
+      "description_html": "<h1>Push Ifs Up and Fors Down: The Idiom, Its Algebra, and Its Limits</h1> <h2>Introduction</h2> <p>One of the recommendations from the <a href=\"https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md\">Tiger Style document</a> of TigerBeetle ..</p> <blockquote> <p>Centralize control flow. When splitting a large function, try to keep all switch/if statements in the \"parent\" function, and move non-branchy logic fragments to helper functions. Divide responsibility. All control flow should be handled by one function, the rest shouldn't care about control flow at all. In other words, \"push ifs up and fors dow…</p></blockquote>"
+    },
+    {
+      "link": "https://debasishg.github.io/blog/niche-optimization-rust/",
+      "title": "Niche Optimization in Rust: How `Option` can Get to Be Free",
+      "description": "Niche Optimization in Rust: How Option can Get to Be Free When we think of a type as a bound on the values it can represent, it automatically imposes a validity constraint on it. A bool takes a whole byte, but the valid values can only be 0 or 1. A reference is never null, an enum with 3 variants leaves every value past the third discriminant unused. Rust exploits these unusable patterns as an optimization technique for layout of the data structure - it calls this technique a niche . The compile",
+      "date": "2026-09-20",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<h1>Niche Optimization in Rust: How <code>Option</code> can Get to Be Free</h1> <p>When we think of a type as a bound on the values it can represent, it automatically imposes a validity constraint on it. A <code>bool</code> takes a whole byte, but the valid values can only be 0 or 1. A reference is never null, an enum with 3 variants leaves every value past the third discriminant unused.</p> <p>Rust exploits these unusable patterns as an optimization technique for layout of the data structure - it calls this technique a <em>niche</em>. The compiler…</p>"
+    }
+  ]
+}

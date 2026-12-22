@@ -1,0 +1,37 @@
+{
+  "url": "http://www.jtrive.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.jtrive.com/posts/frequentism-bayesianism/frequentism-bayesianism.html",
+      "title": "Frequentism and Bayesianism - A Python-driven Primer",
+      "description": "At a recent Data Science Journal Club meeting, I walked through Frequentism and Bayesianism: A Python-driven Primer , a paper by Jake VanderPlas that serves as an even-handed introduction to the philosophical and practical differences between frequentist and Bayesian statistical inference. His main argument is that the distinction between the two approaches stems from fundamentally different interpretations of probability. This post revisits two examples from the paper: the first illustrates how",
+      "date": "2026-12-15",
+      "topics": [
+        "bayesian-statistics",
+        "probability"
+      ],
+      "description_html": " <p>At a recent Data Science Journal Club meeting, I walked through <a href=\"https://arxiv.org/pdf/1411.5018\">Frequentism and Bayesianism: A Python-driven Primer</a>, a paper by Jake VanderPlas that serves as an even-handed introduction to the philosophical and practical differences between frequentist and Bayesian statistical inference. His main argument is that the distinction between the two approaches stems from fundamentally different interpretations of probability.</p> <p>This post revisits two examples from the paper: the first illustrates how…</p>"
+    },
+    {
+      "link": "https://www.jtrive.com/posts/time-lapse-video-creation/timelapse-wildflowers-with-opencv-final.html",
+      "title": "Creating Time Lapse Videos with OpenCV",
+      "description": "This spring, my daughter Liv and I created a time-lapse video documenting the growth cycle of the wildflowers we planted in the backyard. We built a weatherproof enclosure for a Raspberry Pi-powered camera and configured it to take a photograph every 30 minutes, from 5 a.m. to 10 p.m. each day, May 10th thru September 2. We used Picamera2 to capture the images, and the code to take the pictures was high-level enough that Liv was able to write it herself. We attempted a similar project in 2025 to",
+      "date": "2026-11-08",
+      "topics": [
+        "videos",
+        "photography"
+      ],
+      "description_html": " <p>This spring, my daughter Liv and I created a time-lapse video documenting the growth cycle of the wildflowers we planted in the backyard. We built a weatherproof enclosure for a Raspberry Pi-powered camera and configured it to take a photograph every 30 minutes, from 5 a.m. to 10 p.m. each day, May 10th thru September 2. We used Picamera2 to capture the images, and the code to take the pictures was high-level enough that Liv was able to write it herself.</p> <p>We attempted a similar project in 2025 to…</p>"
+    },
+    {
+      "link": "https://www.jtrive.com/posts/practical-nlp-for-risk-modeling-supplement/mean-pooling-attention-mask.html",
+      "title": "Practical NLP for Risk Modeling Supplement - Mean Pooling With an Attention Mask",
+      "description": "In Part I of the Practical NLP for Risk Modeling series, we used mean pooling to turn the token-level output of a pre-trained transformer into a single vector representing an a single text sample. In this supplement, we’ll walkthrough how any padding tokens added to a sample are excluded from the mean pooling operation. The basic idea is: where is the transformer embedding for token , and is the corresponding attention-mask value: 1 for a real token and 0 for padding. It is easiest to see why ma",
+      "date": "2026-09-07",
+      "topics": [
+        "natural-language-processing"
+      ],
+      "description_html": " <p>In <a href=\"https://www.jtrive.com/posts/practical-nlp-for-risk-modeling-part-1/practical-nlp-for-risk-modeling-part-1.html\">Part I</a> of the Practical NLP for Risk Modeling series, we used mean pooling to turn the token-level output of a pre-trained transformer into a single vector representing an a single text sample. In this supplement, we’ll walkthrough how any padding tokens added to a sample are excluded from the mean pooling operation.</p> <p>The basic idea is:</p> <p><img src=\"https://latex.codecogs.com/png.latex?%0A%5Ctext%7Bpooled%20embedding%7D%20=%5Cfrac%7B%5Csum_t%20m_t%20h_t%7D%7B%5Csum_t%20m_t%7D%0A\"></p> <p>where <img src=\"https://latex.codecogs.com/png.latex?h_t\"> is the transformer embedding for token <img src=\"https://latex.codecogs.com/png.latex?t\">, and is the corresponding attention-mask value: 1 for a real token and 0 for padding.</p> <p>It is easiest to see why ma…</p>"
+    }
+  ]
+}

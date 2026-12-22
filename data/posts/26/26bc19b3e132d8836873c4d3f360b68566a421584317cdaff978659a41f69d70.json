@@ -1,0 +1,37 @@
+{
+  "url": "https://nishparadox.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://nishparadox.com/research/weightmap/",
+      "title": "Weightmap: Training-Free Linear Maps Between Small and Large Language Models",
+      "description": "Backstory. I had been circling this idea for a while. My earlier project, ConceptGate [1] , reads and steers concepts inside one frozen model by treating a concept as a direction in its activations. The next question was whether the same direction exists in a different model, and whether something simple could transfer it across. Then, in early November 2026, “Sparks of Weight-Space Programming” [2] showed an agent editing a small model’s weights by hand, with no training, and Barry [3] reduced",
+      "date": "2026-11-27",
+      "topics": [
+        "llms",
+        "open-source-ai"
+      ],
+      "description_html": " <blockquote> <p><strong>Backstory.</strong> I had been circling this idea for a while. My earlier project, <a href=\"https://nishparadox.com/research/conceptgate/\">ConceptGate</a> <a href=\"https://nishparadox.com/research/weightmap/#ref-conceptgate\">[1]</a>, reads and steers concepts inside one frozen model by treating a concept as a direction in its activations. The next question was whether the same direction exists in a <em>different</em> model, and whether something simple could transfer it across. Then, in early November 2026, “Sparks of Weight-Space Programming” <a href=\"https://nishparadox.com/research/weightmap/#ref-sparks\">[2]</a> showed an agent editing a small model’s weights by hand, with no training, and Barry <a href=\"https://nishparadox.com/research/weightmap/#ref-barry\">[3]</a> reduced i…</p></blockquote>"
+    },
+    {
+      "link": "https://nishparadox.com/research/conceptgate/",
+      "title": "ConceptGate: Few-Shot Concept Reading and Steering in Frozen Language Models",
+      "description": "⚠ A living report, not peer reviewed, written with help from a generative model. The paper on Zenodo is the version of record. 📄 Paper: doi.org/10.5281/zenodo.24287378 (Zenodo) · Code This report is the long-form interactive companion to the paper. Abstract. Language models encode many concepts as directions in their activations, so one direction can both detect a concept and steer the model. Operators of deployed models want both, often from a few examples and without retraining. We test how fa",
+      "date": "2026-11-16",
+      "topics": [
+        "llms"
+      ],
+      "description_html": " <p> <strong>⚠</strong> A living report, not peer reviewed, written with help from a generative model. The paper on Zenodo is the version of record. </p> <p> 📄 Paper: <a href=\"https://doi.org/10.5281/zenodo.24287378\">doi.org/10.5281/zenodo.24287378</a> (Zenodo) · <a href=\"https://github.com/NISH1001/conceptgate\">Code</a><br> This report is the long-form interactive companion to the paper. </p> <p><strong>Abstract.</strong> Language models encode many concepts as directions in their activations, so one direction can both detect a concept and steer the model. Operators of deployed models want both, often from a few examples and without retraining. We test how fa…</p>"
+    },
+    {
+      "link": "https://nishparadox.com/research/decision-eval/",
+      "title": "decision-eval: An Opinionated Benchmark for Zero-Shot Decision Models",
+      "description": "Disclaimer. This is an opinionated, small-scale evaluation suite run by one person, not a leaderboard of record. Opinionated in which models are in: an open-weight model has to be fast and cheap to run on a laptop, so models above 1B parameters are left out for now, and a closed model has to have cheap token pricing. The suites are hand-picked, each task uses one prompt wording, no model was tuned, and hosted models can change behind the same name. Read the numbers as a snapshot under the protoc",
+      "date": "2026-10-16",
+      "topics": [
+        "decision-models",
+        "llms"
+      ],
+      "description_html": " <p><strong>Disclaimer.</strong> This is an opinionated, small-scale evaluation suite run by one person, not a leaderboard of record. Opinionated in which models are in: an open-weight model has to be fast and cheap to run on a laptop, so models above 1B parameters are left out for now, and a closed model has to have cheap token pricing. The suites are hand-picked, each task uses one prompt wording, no model was tuned, and hosted models can change behind the same name. Read the numbers as a snapshot under the protoc…</p>"
+    }
+  ]
+}

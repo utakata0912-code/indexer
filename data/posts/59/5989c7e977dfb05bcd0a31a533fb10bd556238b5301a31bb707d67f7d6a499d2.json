@@ -1,0 +1,37 @@
+{
+  "url": "https://lograker.app/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://lograker.app/blog/amazon-rds-and-aurora-logs-in-one-stream",
+      "title": "Amazon RDS and Aurora logs, in one Stream",
+      "description": "The database, last but not least First came EC2 , then Lambda , then ECS . All of them run code, and sooner or later pretty much all of that code talks to a database, which on AWS more often than not lives on Amazon RDS or Aurora. And when something goes sideways in an app, the question sooner or later is what the database had to say about it. RDS keeps those logs as files on each database instance. You can look at them in the RDS console, one instance and one file at a time, or you can publish",
+      "date": "2026-12-13",
+      "topics": [
+        "aws",
+        "logging"
+      ],
+      "description_html": "<h2>The database, last but not least</h2> <p>First came <a href=\"https://lograker.app/blog/your-whole-ec2-fleet-in-one-stream\">EC2</a>, then <a href=\"https://lograker.app/blog/all-your-lambda-functions-in-one-stream\">Lambda</a>, then <a href=\"https://lograker.app/docs/sources-ecs\">ECS</a>. All of them run code, and sooner or later pretty much all of that code talks to a database, which on AWS more often than not lives on Amazon RDS or Aurora. And when something goes sideways in an app, the question sooner or later is what the database had to say about it.</p> <p>RDS keeps those logs as files on each database instance. You can look at them in the RDS console, one instance and one file at a time, or you can <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_LogAccess.Procedural.UploadtoCloudWatch.html\">publish the…</a></p>"
+    },
+    {
+      "link": "https://lograker.app/blog/lograker-for-your-whole-team",
+      "title": "LogRaker for your whole team",
+      "description": "Buying for more than one Since LogRaker went Pro it has had two plans, Yearly and Lifetime, and both of them assume one person with one or a few Macs (up to three for a single license). Which works fine for me (one guy on a boat with a Mac mini), but not so much when a whole team wants it. Then somebody has to go through the checkout once per person, keep track of who got which key, and remember whose subscription renews when. Or everybody buys their own and files an expense report, which, let’s",
+      "date": "2026-12-12",
+      "topics": [
+        "pricing"
+      ],
+      "description_html": "<h2>Buying for more than one</h2> <p>Since LogRaker went Pro it has had two plans, Yearly and Lifetime, and both of them assume one person with one or a few Macs (up to three for a single license). Which works fine for me (one guy on a boat with a Mac mini), but not so much when a whole team wants it. Then somebody has to go through the checkout once per person, keep track of who got which key, and remember whose subscription renews when. Or everybody buys their own and files an expense report, which, let’s…</p>"
+    },
+    {
+      "link": "https://lograker.app/blog/your-sites-mapped",
+      "title": "Your Google Cloud functions and Firebase sites, mapped",
+      "description": "Google’s turn The last five releases were mostly about AWS (EC2, Lambda, ECS, and the Live Tail bill I can’t stop talking about ), which is a little funny, since Firebase was the first cloud LogRaker ever learned to read. It’s where the other half of my boat tracker lives, the half that figures out the boat is underway again and pings everyone who wants to know. And this very website runs on Firebase Hosting, with seven of its addresses (the download link and the app’s update feed among them) ha",
+      "date": "2026-12-11",
+      "topics": [
+        "cloud",
+        "google"
+      ],
+      "description_html": "<h2>Google’s turn</h2> <p>The last five releases were mostly about AWS (EC2, Lambda, ECS, and the Live Tail bill I <a href=\"https://lograker.app/blog/your-free-live-tail-minutes-counted\">can’t stop talking about</a>), which is a little funny, since Firebase was the first cloud LogRaker ever learned to read. It’s where the other half of my boat tracker lives, the half that figures out the boat is underway again and pings everyone who wants to know. And this very website runs on Firebase Hosting, with seven of its addresses (the download link and the app’s update feed among them) han…</p>"
+    }
+  ]
+}

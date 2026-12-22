@@ -1,0 +1,32 @@
+{
+  "url": "https://webjose.hashnode.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://webjose.hashnode.dev/turning-the-page-replacing-single-spa-with-collagejs",
+      "title": "Turning the Page: Replacing single-spa with CollageJS",
+      "description": "It's been a while since I don't write about the micro-frontends topic, mostly due to other responsibilities and then other interests. However, today I'm back with this very interesting topic: Micro-frontends. As many people know already, I created only short 4 years ago the only plug-in in existence for Vite and the excellent single-spa routing library. The plug-in, named vite-plugin-single-spa was highly successful, serving up to 25,000+ downloads from npmjs.com weekly with less than 10 bugs re",
+      "date": "2026-11-13",
+      "topics": [],
+      "description_html": "<p>It's been a while since I don't write about the micro-frontends topic, mostly due to other responsibilities and then other interests.</p> <p>However, today I'm back with this very interesting topic: Micro-frontends.</p> <p>As many people know already, I created only short 4 years ago the only plug-in in existence for Vite and the excellent <code>single-spa</code> routing library. The plug-in, named <code>vite-plugin-single-spa</code> was highly successful, serving up to 25,000+ downloads from <a href=\"http://npmjs.com/package/vite-plugin-single-spa\">npmjs.com</a> weekly with less than 10 bugs re…</p>"
+    },
+    {
+      "link": "https://webjose.hashnode.dev/the-ugly-truth-all-popular-fetch-wrappers-do-it-wrong",
+      "title": "The Ugly Truth: All Popular fetch() Wrappers Do It Wrong",
+      "description": "Please have a look at the following two pieces of code. The purpose is to do something (writing to the console) if the value of x is false. const x = false ; try { if (!x) { throw new Error ( \"x is false\" ); } } catch { console .log( 'x is false' ); } const x = false ; if (!x) { console .log( 'x is false' ) } What can we say about these two when we compare them? In a nutshell, we can declare the first one madness . Why would I want to throw just because some variable’s value is false ? Clearly,",
+      "date": "2025-03-10",
+      "topics": [
+        "conditionals",
+        "error-handling"
+      ],
+      "description_html": "<p>Please have a look at the following two pieces of code. The purpose is to do something (writing to the console) if the value of <code>x</code> is false.</p> <pre><code>const x = false;\ntry {\n    if (!x) {\n        throw new Error(\"x is false\");\n    }\n}\ncatch {\n    console.log('x is false');\n}\n</code></pre> <pre><code>\nconst x = false;\nif (!x) {\n    console.log('x is false')\n}\n</code></pre> <p>What can we say about these two when we compare them? In a nutshell, we can declare the first one <strong>madness</strong>. Why would I want to throw just because some variable’s value is <code>false</code>? Clearly, I should do a…</p>"
+    },
+    {
+      "link": "https://webjose.hashnode.dev/svelte-reactivity-lets-talk-about-effects",
+      "title": "Svelte Reactivity: Let's Talk About $Effects",
+      "description": "In the previous article of the series, we learned the basics of Svelte v5’s reactivity system: The basic runes. We learned that this version of Svelte now reacts to things in runtime rather than depending on the static code analysis provided in previous versions. But what does this mean? Let’s find out. The $effect Rune in Detail Before we can talk about effects, let’s remind us about proxies in JavaScript: Proxies are objects that take the place of other objects in order to intercept calls to i",
+      "date": "2025-02-19",
+      "topics": [],
+      "description_html": "<p>In the <a href=\"https://webjose.hashnode.dev/learning-the-new-svelte-v5-reactivity-system\">previous article</a> of the series, we learned the basics of Svelte v5’s reactivity system: The basic runes. We learned that this version of Svelte now reacts to things in runtime rather than depending on the static code analysis provided in previous versions. But what does this mean? Let’s find out.</p> <h1>The $effect Rune in Detail</h1> <p>Before we can talk about effects, let’s remind us about proxies in JavaScript: Proxies are objects that take the place of other objects in order to <strong>intercept</strong> calls to i…</p>"
+    }
+  ]
+}

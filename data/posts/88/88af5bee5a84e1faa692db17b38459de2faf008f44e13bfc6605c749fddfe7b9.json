@@ -1,0 +1,37 @@
+{
+  "url": "https://wpewebkit.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://wpewebkit.org/security/WSA-2026-0008.html",
+      "title": "WebKitGTK and WPE WebKit Security Advisory WSA-2026-0008",
+      "description": "Date Reported: December 18, 2026 Advisory ID: WSA-2026-0008 CVE identifiers: CVE-2026-112697 , CVE-2026-112702 , CVE-2026-113949 , CVE-2026-132500 , CVE-2026-135055 , CVE-2026-146739 , CVE-2026-154236 Several vulnerabilities were discovered in WebKitGTK and WPE WebKit. CVE-2026-112697 Versions affected: WebKitGTK and WPE WebKit before 2.54.3. Credit to OpenAI Codex Security - Amy Burnett, 은태 장. Impact: Processing maliciously crafted web content may lead to arbitrary code execution. Description:",
+      "date": "2026-12-18",
+      "topics": [
+        "cve"
+      ],
+      "description_html": "<ul> <li> <p>Date Reported: <strong>December 18, 2026</strong></p> </li> <li> <p>Advisory ID: <strong>WSA-2026-0008</strong></p> </li> <li> <p>CVE identifiers: <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-112697\">CVE-2026-112697</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-112702\">CVE-2026-112702</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-113949\">CVE-2026-113949</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-132500\">CVE-2026-132500</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-135055\">CVE-2026-135055</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-146739\">CVE-2026-146739</a>, <a href=\"https://wpewebkit.org/security/WSA-2026-0008.html#CVE-2026-154236\">CVE-2026-154236</a></p> </li> </ul> <p>Several vulnerabilities were discovered in WebKitGTK and WPE WebKit.</p> <ul> <li> <p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112697\">CVE-2026-112697</a></p> <ul> <li>Versions affected: WebKitGTK and WPE WebKit before 2.54.3.</li> <li>Credit to OpenAI Codex Security - Amy Burnett, 은태 장.</li> <li>Impact: Processing maliciously crafted web content may lead to arbitrary code execution. Description: A use-…</li></ul></li></ul>"
+    },
+    {
+      "link": "https://wpewebkit.org/release/wpewebkit-2.55.2.html",
+      "title": "WPE WebKit 2.55.2 released",
+      "description": "This is a development release leading towards the 2.56 series. What’s new in WPE WebKit 2.55.2? Enable GPU process by default for WebGL. Make it possible to start a rendering update when the previous one is still being composited. Add new wpe_view_buffer_discarded() function to the WPEPlatform API. This signals that a buffer was not used for rendering and may be released while still marking the frame as completed. Add User-Agent quirk for Prime Video. Fix rendering glitches when running in fulls",
+      "date": "2026-12-18",
+      "topics": [
+        "webgpu",
+        "rendering",
+        "web-video"
+      ],
+      "description_html": "<p>This is a development release leading towards the 2.56 series.</p> <h3>What’s new in WPE WebKit 2.55.2?</h3> <ul> <li>Enable GPU process by default for WebGL.</li> <li>Make it possible to start a rendering update when the previous one is still being composited.</li> <li>Add new <code>wpe_view_buffer_discarded()</code> function to the WPEPlatform API. This signals that a buffer was not used for rendering and may be released while still marking the frame as completed.</li> <li>Add <code>User-Agent</code> quirk for Prime Video.</li> <li>Fix rendering glitches when running in fulls…</li></ul>"
+    },
+    {
+      "link": "https://wpewebkit.org/release/wpewebkit-2.54.5.html",
+      "title": "WPE WebKit 2.54.5 released",
+      "description": "This is a bug fix release in the stable 2.54 series. What’s new in WPE WebKit 2.54.5? Add missing PGO instrumentation for the Skia graphics library. Fix font optical sizing not being applied. Fix jitter in WebXR experiences caused by incorrect repeated calls to xrLocateViews() . Fix collapsed table borders not being painted when CSS zoom makes them thinner than half a pixel. Fix setting colors with wpe_input_method_underline_set_color() and wpe_input_method_underline_copy() . Fix loading of medi",
+      "date": "2026-12-14",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<p>This is a bug fix release in the stable 2.54 series.</p> <h3>What’s new in WPE WebKit 2.54.5?</h3> <ul> <li>Add missing PGO instrumentation for the Skia graphics library.</li> <li>Fix font optical sizing not being applied.</li> <li>Fix jitter in WebXR experiences caused by incorrect repeated calls to <code>xrLocateViews()</code>.</li> <li>Fix collapsed table borders not being painted when CSS zoom makes them thinner than half a pixel.</li> <li>Fix setting colors with <code>wpe_input_method_underline_set_color()</code> and <code>wpe_input_method_underline_copy()</code>.</li> <li>Fix loading of media…</li></ul>"
+    }
+  ]
+}

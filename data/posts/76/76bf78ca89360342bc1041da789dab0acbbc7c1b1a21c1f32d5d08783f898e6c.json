@@ -1,0 +1,36 @@
+{
+  "url": "https://jack-vanlightly.com/?format=rss",
+  "posts": [
+    {
+      "link": "https://jack-vanlightly.com/blog/2026/12/19/what-i-found-running-specular-on-apache-iceberg-core",
+      "title": "What I found running Specular on Apache Iceberg core",
+      "description": "This is a follow on post from my “What I found running Specular on Apache Kafka consumer groups”. A couple of years ago I formally verified Apache Iceberg v2 and wrote about its consistency model on my blog. So naturally, I figured Iceberg would make a good next target for my campaign of terror with Specular. Apache Iceberg has a lot of modules but I wanted to focus on the core module, focusing on table operations, garbage collection and the REST catalog. With the help of Neon, we settled on the",
+      "date": "2026-12-19",
+      "topics": [
+        "kafka"
+      ],
+      "description_html": "This is a follow on post from my “What I found running Specular on Apache Kafka consumer groups”. A couple of years ago I formally verified Apache Iceberg v2 and wrote about its consistency model on my blog. So naturally, I figured Iceberg would make a good next target for my campaign of terror with Specular. Apache Iceberg has a lot of modules but I wanted to focus on the core module, focusing on table operations, garbage collection and the REST catalog. With the help of Neon, we settled on the…"
+    },
+    {
+      "link": "https://jack-vanlightly.com/blog/2026/12/18/what-i-found-running-specular-on-apache-kafka-consumer-groups",
+      "title": "What I found running Specular on Apache Kafka consumer groups",
+      "description": "Specular is an automated bug hunter built for distributed and concurrent systems. Point it at a codebase and its coding agents derive TLA+ specifications directly from the implementation, formulate the invariants that define correctness, model-check the specs for violations, and confirm each counterexample by reproducing it against the real code. It has already uncovered dozens of deep bugs across major open-source systems. Two weeks ago I ran Specular on an abandoned toy hobby distributed syste",
+      "date": "2026-12-18",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "Specular is an automated bug hunter built for distributed and concurrent systems. Point it at a codebase and its coding agents derive TLA+ specifications directly from the implementation, formulate the invariants that define correctness, model-check the specs for violations, and confirm each counterexample by reproducing it against the real code. It has already uncovered dozens of deep bugs across major open-source systems. Two weeks ago I ran Specular on an abandoned toy hobby distributed syste…"
+    },
+    {
+      "link": "https://jack-vanlightly.com/blog/2026/8/28/the-atomiclog-logdrive-strong-vs-weak-sealing",
+      "title": "The AtomicLog + LogDrive: Strong vs weak sealing",
+      "description": "This post continues to elaborate on Virtual Consensus and the new Loglet abstractions of the AtomicLog and LogDrive . My last post focused on composability, this post looks at log sealing. A common aspect of segmented logs is that when extending the log with a new segment, the current active segment needs to be sealed to prevent further appends. This post discusses segment sealing in the AtomicLog and LogDrive abstractions. I’m going to treat Virtual Consensus here less as a fixed API and more a",
+      "date": "2026-08-28",
+      "topics": [
+        "logging",
+        "distributed-systems"
+      ],
+      "description_html": "<p>This post continues to elaborate on Virtual Consensus and the new Loglet abstractions of the <a href=\"https://www.usenix.org/system/files/osdi26-vickers.pdf\">AtomicLog and LogDrive</a>. My <a href=\"https://jack-vanlightly.com/blog/2026/8/25/the-logdrive-flexible-composition-through-abstraction-in-shared-logs\">last post</a> focused on composability, this post looks at log sealing.</p><p>A common aspect of segmented logs is that when extending the log with a new segment, the current active segment needs to be sealed to prevent further appends. This post discusses segment sealing in the AtomicLog and LogDrive abstractions.</p><p>I’m going to treat Virtual Consensus here less as a fixed API and more as a…</p>"
+    }
+  ]
+}

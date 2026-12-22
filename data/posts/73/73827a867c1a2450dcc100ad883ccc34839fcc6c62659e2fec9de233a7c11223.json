@@ -1,0 +1,36 @@
+{
+  "url": "https://tqwewe.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://tqwewe.com/blog/how-i-solved-event-sourcing/",
+      "title": "How I Solved Event Sourcing",
+      "description": "I've rebuilt the same application four times in four years. Not the same product: the same shape. A log of facts, some code that decides what's allowed into it, some code that turns it into tables you can query, and some code that talks to the outside world when something lands. Each rebuild kept the shape and swapped the technology underneath, because each time some piece of it turned out to answer a question I hadn't asked properly. The last one was: what happens to an id when the handler that",
+      "date": "2026-09-11",
+      "topics": [],
+      "description_html": " <img src=\"https://tqwewe.com/how-i-solved-event-sourcing-banner-transparent.png\" alt=\"banner\"> <p>I've rebuilt the same application four times in four years.</p> <p>Not the same product: the same shape. A log of facts, some code that decides what's allowed into it, some code that turns it into tables you can query, and some code that talks to the outside world when something lands. Each rebuild kept the shape and swapped the technology underneath, because each time some piece of it turned out to answer a question I hadn't asked properly. The last one was: what happens to an id when the handler that…</p>"
+    },
+    {
+      "link": "https://tqwewe.com/blog/building-event-sourcing-app-rust/",
+      "title": "Building an Event-Sourcing Application in Rust with SierraDB",
+      "description": "Introduction In this guide, we'll learn how to build a collaborative task board using event-sourcing with Rust and SierraDB . We'll keep things as simple as possible, and build our app using a single Task aggregate with three basic events: TaskCreated , TaskAssigned , TaskCompleted . This guide assumes a basic understanding of Rust, and event sourcing, and is focused on showing how to use SierraDB as an event store. Initializing SierraDB SierraDB can be ran locally with docker: docker run -p 909",
+      "date": "2025-11-20",
+      "topics": [
+        "rust",
+        "event-driven-architecture"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>In this guide, we'll learn how to build a collaborative task board using event-sourcing with Rust and <a href=\"https://sierradb.io\">SierraDB</a>. We'll keep things as simple as possible, and build our app using a single <code>Task</code> aggregate with three basic events: <code>TaskCreated</code>, <code>TaskAssigned</code>, <code>TaskCompleted</code>.</p> <p>This guide assumes a basic understanding of Rust, and event sourcing, and is focused on showing how to use SierraDB as an event store.</p> <h2>Initializing SierraDB</h2> <p>SierraDB can be ran locally with docker:</p> <pre><code>docker run -p 9090:90…</code></pre>"
+    },
+    {
+      "link": "https://tqwewe.com/blog/building-sierradb/",
+      "title": "SierraDB: A Distributed Event Store Built in Rust",
+      "description": "Introduction Every system has a story — event sourcing makes sure you never forget it. Event sourcing is a niche, yet important pattern in software development. Despite this, there's absolutely no clear cut way of approaching it for new projects, especially when it comes to how and where events are stored. Some advise using existing general purpose databases such as Postgres, or even Kafka. However, event sourcing has specific requirements that make general-purpose databases either overkill or m",
+      "date": "2025-10-21",
+      "topics": [
+        "event-driven-architecture",
+        "postgresql",
+        "databases"
+      ],
+      "description_html": "<p><a href=\"https://github.com/sierra-db/sierradb\"><img src=\"https://tqwewe.com/sierradb-banner.jpg\" alt=\"SierraDB Repo\"></a></p> <h2>Introduction</h2> <p>Every system has a story — event sourcing makes sure you never forget it. Event sourcing is a niche, yet important pattern in software development. Despite this, there's absolutely no clear cut way of approaching it for new projects, especially when it comes to how and where events are stored. Some advise using existing general purpose databases such as Postgres, or even Kafka. However, event sourcing has specific requirements that make general-purpose databases either overkill or m…</p>"
+    }
+  ]
+}

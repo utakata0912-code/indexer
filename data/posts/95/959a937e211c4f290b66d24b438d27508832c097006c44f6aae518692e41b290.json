@@ -1,0 +1,37 @@
+{
+  "url": "https://gallon.me/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://gallon.me/i-believe-everything-my-agents-tell-me",
+      "title": "I Believe Everything My Agents Tell Me",
+      "description": "The Three-Level Review That Makes That Safe This talk was presented at AI Engineer New York 2026 . You can watch the talk here . Watch I Believe Everything My Agents Tell Me from AI Engineer New York 2026 I believe everything my agents tell me. And yet, my agents get things wrong all the time. Both of those are true, and this piece is about how. It's the companion to my talk at AI Engineer New York 2026, and it does two jobs. If you're a person, it walks through the review method I run on my age",
+      "date": "2026-10-13",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<h2>The Three-Level Review That Makes That Safe</h2> <p>This talk was presented at <a href=\"https://ai.engineer/nyc/2026\">AI Engineer New York 2026</a>. You can watch the talk <a href=\"https://www.youtube.com/watch?v=dYh7TQkuYFE\">here</a>.</p> Watch I Believe Everything My Agents Tell Me from AI Engineer New York 2026 <p>I believe everything my agents tell me.</p> <p>And yet, my agents get things wrong all the time.</p> <p>Both of those are true, and this piece is about how. It's the companion to my talk at AI Engineer New York 2026, and it does two jobs. If you're a person, it walks through the review method I run on my agent…</p>"
+    },
+    {
+      "link": "https://gallon.me/letting-codex-agents-commit-making-git-writable-in-the-workspace-write-sandbox",
+      "title": "Letting Codex Agents Commit: Making .git Writable in the workspace-write Sandbox",
+      "description": "Codex CLI's workspace-write sandbox lets the agent edit anything in your repo -- except commit. Every git commit dies with: fatal: Unable to create '/path/to/repo/.git/index.lock': Read-only file system This is deliberate. On Linux, Codex's bubblewrap sandbox mounts your writable roots read-write, then re-applies .git (plus .codex and .agents ) as read-only on top. The security rationale is sound: a writable .git/hooks would let the agent plant a hook that executes outside the sandbox the next t",
+      "date": "2026-07-22",
+      "topics": [
+        "git",
+        "credentials"
+      ],
+      "description_html": "<p>Codex CLI's <code>workspace-write</code> sandbox lets the agent edit anything in your repo -- except commit. Every <code>git commit</code> dies with:</p> <pre><code>fatal: Unable to create '/path/to/repo/.git/index.lock': Read-only file system\n</code></pre> <p>This is deliberate. On Linux, Codex's bubblewrap sandbox mounts your writable roots read-write, then <strong>re-applies <code>.git</code> (plus <code>.codex</code> and <code>.agents</code>) as read-only</strong> on top. The security rationale is sound: a writable <code>.git/hooks</code> would let the agent plant a hook that executes <em>outside</em> the sandbox the next ti…</p>"
+    },
+    {
+      "link": "https://gallon.me/the-dark-arts-of-web-automation",
+      "title": "The Dark Arts of Web Automation",
+      "description": "Teaching AI Agents to Use Websites Just Like Humans This talk was originally given at AI Engineer World's Fair . You can watch it on YouTube here. The Dark Arts of Web Automation at AI Engineer World's Fair 2026 Ominous, right? Sounds like I'm about to teach you something you'll need a lawyer for. …We'll come back to the lawyer in a bit. Here's a little bit of background… FIGURE 2 ⋅ Ban threat So… I was getting ready for this talk -- and OpenAI threatened to ban my account ... Just for the work",
+      "date": "2026-07-16",
+      "topics": [
+        "ai-and-the-web",
+        "ai-agents"
+      ],
+      "description_html": "<h2>Teaching AI Agents to Use Websites Just Like Humans</h2> <p>This talk was originally given at <a href=\"https://ai.engineer/worldsfair/2026\">AI Engineer World's Fair</a>. You can watch it on YouTube here.</p> The Dark Arts of Web Automation at AI Engineer World's Fair 2026 <p>Ominous, right?</p> <p>Sounds like I'm about to teach you something you'll need a lawyer for.</p> <p>…We'll come back to the lawyer in a bit.</p> <p>Here's a little bit of background…</p> <img alt=\"Ban threat\" src=\"https://gallon.me/images/dark-arts-of-web-automation/slide-02.png\">FIGURE 2 ⋅ Ban threat <p>So…</p> <p>I was getting ready for this talk -- and OpenAI threatened to ban my account ...</p> <p>Just for the work t…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://david-bach.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://david-bach.com/pages/posts/2026-12-09-relational-decision-programs/",
+      "title": "Relational Decision Programs",
+      "description": "Relational Decision Programs A decision problem is a set of variables, constraints, and objectives. Solvers attempt to find an optimal or feasible assignment that satisfies all constraints. Algorithms to solve these decision problems have been around for a while. Simplex dates back to 1947. Numerical solvers need numerical encodings of the problem: rows and columns of numbers encoding the constraints and objectives. There is an elegant connection between relational languages and decision problem",
+      "date": "2026-12-09",
+      "topics": [
+        "decision-models",
+        "programming-languages"
+      ],
+      "description_html": "<h1>Relational Decision Programs</h1><p>A decision problem is a set of variables, constraints, and objectives. Solvers attempt to find an optimal or feasible assignment that satisfies all constraints. Algorithms to solve these decision problems have been around for a while. Simplex dates back to 1947. Numerical solvers need numerical encodings of the problem: rows and columns of numbers encoding the constraints and objectives.</p><p>There is an elegant connection between relational languages and decision problems.…</p>"
+    },
+    {
+      "link": "https://david-bach.com/pages/posts/2026-07-15-comptime-is-funtime/",
+      "title": "Comptime is funtime: Container-level Mutable State",
+      "description": "Comptime is funtime: Container-level Mutable State In my free time, I have been following Casey Muratori’s excellent Performance-Aware Programming Series . In Part 2: Basic Profiling, the task is to build a simple profiler. While doing so, I discovered a neat feature of Zig’s comptime and generics. The profiler is supposed to be easy to use, accurate, and, crucially, have low overhead. It has the three global variables shown below. These are not thread-safe, as we intentionally only want to prof",
+      "date": "2026-07-15",
+      "topics": [
+        "profiling",
+        "zig"
+      ],
+      "description_html": "<h1>Comptime is funtime: Container-level Mutable State</h1><p>In my free time, I have been following Casey Muratori’s excellent <a href=\"https://www.computerenhance.com/p/table-of-contents\">Performance-Aware Programming Series</a>. In Part 2: Basic Profiling, the task is to build a simple profiler. While doing so, I discovered a neat feature of Zig’s comptime and generics.</p><p>The profiler is supposed to be easy to use, accurate, and, crucially, have low overhead. It has the three global variables shown below. These are not thread-safe, as we intentionally only want to profile…</p>"
+    },
+    {
+      "link": "https://david-bach.com/pages/posts/2026-06-15-fixed-csv/",
+      "title": "Comptime is funtime",
+      "description": "Comptime is fun time For a recent project we had to write a columnar CSV parser with a fixed schema and decided to use Zig for this. The CSV files we were supposed to read were all with a set of compile-time known schemas, about 13 different ones. After parsing we needed to efficiently access the records in a columnar way. We could not use a columnar format like Arrow, we had to read CSV files. Schema We decided to use MultiArrayList to represent slices of records in a columnar way. In our case",
+      "date": "2026-06-15",
+      "topics": [
+        "csv",
+        "data-modeling"
+      ],
+      "description_html": "<h1>Comptime is fun time</h1><p>For a recent project we had to write a columnar CSV parser with a fixed schema and decided to use Zig for this.</p><p>The CSV files we were supposed to read were all with a set of compile-time known schemas, about 13 different ones. After parsing we needed to efficiently access the records in a columnar way. We could not use a columnar format like Arrow, we had to read CSV files.</p><h2>Schema</h2><p>We decided to use <code>MultiArrayList</code> to represent slices of records in a columnar way. In our case some…</p>"
+    }
+  ]
+}

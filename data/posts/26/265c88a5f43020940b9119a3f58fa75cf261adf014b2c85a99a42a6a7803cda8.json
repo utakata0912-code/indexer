@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.yossarian.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "title": "A 17 year old macOS bug",
+      "description": "This is a short writeup of a bug that my colleague Konsti hit recently. As far as I can tell, it’s been lurking in macOS since 2009 (or 2001, depending on how you count). TL;DR : There’s a 17 year old bug in macOS’s install -C that can make pre-existing HFS-compressed files appear empty when they aren’t. More generally, copying or clearing file flags with APIs like chflags(2) and fchflags(2) can result in transparently compressed files appearing empty. Background # To understand how this bug man",
+      "date": "2026-12-20",
+      "topics": [
+        "compression"
+      ],
+      "description_html": "<p>This is a short writeup of a bug that my colleague <a href=\"https://github.com/konstin\">Konsti</a> hit recently. As far as I can tell, it’s been lurking in macOS since 2009 (or 2001, depending on how you count).</p> <p><strong>TL;DR</strong>: There’s a 17 year old bug in macOS’s <code>install -C</code> that can make pre-existing HFS-compressed files appear empty when they aren’t. More generally, copying or clearing file flags with APIs like <a href=\"https://manp.gs/mac/2/chflags\"><code>chflags(2)</code></a> and <a href=\"https://manp.gs/mac/2/fchflags\"><code>fchflags(2)</code></a> can result in transparently compressed files appearing empty.</p> <h2>Background<a href=\"https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug#background\">#</a></h2> <p>To understand how this bug manif…</p>"
+    },
+    {
+      "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "title": "GitHub needs collective moderation primitives",
+      "description": "TL;DR : GitHub currently makes it difficult for open source maintainers to collectively moderate (and thus heal) the open source commons, in part because GitHub’s moderation primitives operate at the scope of individual accounts and organizations. To strengthen the commons, GitHub can provide better primitives for allowing open source maintainers to collaborate on and mass-apply moderation decisions. GitHub is in the midst of a significant spam problem. If you’re like me, this is what the recent",
+      "date": "2026-12-07",
+      "topics": [
+        "github"
+      ],
+      "description_html": "<p><strong>TL;DR</strong>: GitHub currently makes it difficult for open source maintainers to collectively moderate (and thus heal) the open source commons, in part because GitHub’s moderation primitives operate at the scope of individual accounts and organizations. To strengthen the commons, GitHub can provide better primitives for allowing open source maintainers to collaborate on and mass-apply moderation decisions.</p> <p>GitHub is in the midst of a significant spam problem.</p> <p>If you’re like me, this is what the recent…</p>"
+    },
+    {
+      "link": "https://blog.yossarian.net/2026/08/31/Introducing-vulnbrocards-com",
+      "title": "Introducing vulnbrocards.com",
+      "description": "TL;DR: I’ve turned my April post on Brocards for vulnerability triage into a more permanent website. You can now link to each brocard directly, like this , without having to worry about link rot 1 . This is a short announcement post for vulnbrocards.com : Several people have asked me for a more stable way to reference the brocards in the original post , and this is my long-term solution. I hope you (dear reader) find it useful! My blog’s URLs should be very stable, but a separate domain and site",
+      "date": "2026-08-31",
+      "topics": [
+        "cardmaking",
+        "links"
+      ],
+      "description_html": "<p>TL;DR: I’ve turned my April post on <a href=\"https://blog.yossarian.net/2026/04/11/Brocards-for-vulnerability-triage\">Brocards for vulnerability triage</a> into a more permanent website. You can now link to each brocard directly, <a href=\"https://vulnbrocards.com/brocards/vb001-no-vuln-report-without-threat-model/\">like this</a>, without having to worry about link rot<a href=\"https://blog.yossarian.net/2026/08/31/Introducing-vulnbrocards-com#fn:blog\">1</a>.</p> <p>This is a short announcement post for <a href=\"https://vulnbrocards.com\">vulnbrocards.com</a>:</p> <p><a href=\"https://vulnbrocards.com\"><img src=\"https://blog.yossarian.net/assets/vulnbrocards.com.png\" alt=\"A screenshot of vulnbrocards.com\"></a></p> <p>Several people have asked me for a more stable way to reference the brocards in <a href=\"https://blog.yossarian.net/2026/04/11/Brocards-for-vulnerability-triage\">the original post</a>, and this is my long-term solution. I hope you (dear reader) find it useful!</p> <ol> <li> <p>My blog’s URLs should be very stable, but a separate domain and site shou…</p></li></ol>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://jacob.jkrall.net/rss.xml",
+  "posts": [
+    {
+      "link": "http://jacob.jkrall.net/phev",
+      "title": "Plug-in your hybrid",
+      "description": "After four years of driving it, I traded in my Volvo XC90 Recharge plug-in hybrid-electric vehicle (PHEV), for the fully electric equivalent, Volvo EX90. Here are some thoughts I’ve had about the PHEV driving experience. Drive train types Plug-in hybrids exist on a spectrum of electrification: In my mind, the points on the spectrum are: Internal combustion a small, high-amperage automotive battery is used to start the internal combustion engine once per trip Auto-stop a slightly larger battery a",
+      "date": "2026-01-31",
+      "topics": [
+        "electric-vehicles"
+      ],
+      "description_html": "<p>After four years of driving it, I traded in my Volvo XC90 Recharge plug-in hybrid-electric vehicle (PHEV), for the fully electric equivalent, Volvo EX90.</p> <p>Here are some thoughts I’ve had about the PHEV driving experience.</p> <h4>Drive train types</h4> <p>Plug-in hybrids exist on a spectrum of electrification:</p> <p>In my mind, the points on the spectrum are:</p> <ul> <li><strong>Internal combustion</strong> <ul> <li>a small, high-amperage automotive battery is used to start the internal combustion engine once per trip</li> </ul> </li> <li><strong>Auto-stop</strong> <ul> <li>a slightly larger battery a…</li></ul></li></ul>"
+    },
+    {
+      "link": "http://jacob.jkrall.net/bracket-city",
+      "title": "Bracket City",
+      "description": "In today’s Bracket City puzzle , one of the first clues available is “ [first year it made sense to make new year's glasses 🤓🎉] ”. Now, I know what answer they wanted, and I got Rank: 🔮 (Puppet Master) as I desired, but I still have several objections — and I found a few more while researching for this article: First, Richard E. Sclafani and Peter S. Cicero’s patent, USD335134S Novelty eyeglass frames , was filed in July 1992 and granted in April 1993. It shows 1991 through 2004 as possibilities",
+      "date": "2026-01-16",
+      "topics": [
+        "eyewear"
+      ],
+      "description_html": "<p>In <a href=\"https://www.theatlantic.com/games/bracket-city/?date=2026-01-15\">today’s Bracket City puzzle</a>, one of the first clues available is “<code>[first year it made sense to make new year's glasses 🤓🎉]</code>”.</p> <p>Now, I know what answer they wanted, and I got <strong><code>Rank: 🔮 (Puppet Master)</code></strong> as I desired, but I still have several objections — and I found a few more while researching for this article:</p> <p>First, Richard E. Sclafani and Peter S. Cicero’s patent, <a href=\"https://patents.google.com/patent/USD335134S/\">USD335134S <em>Novelty eyeglass frames</em></a>, was filed in July 1992 and granted in April 1993. It shows 1991 through 2004 as possibilities, so…</p>"
+    },
+    {
+      "link": "http://jacob.jkrall.net/set-length-isnt-equality",
+      "title": "Equal set length doesn't imply set equality",
+      "description": "On one of my projects, I happened to glance at a legacy function that was supposed to check if the user had permission to add or remove some Doohickeys from a Widget . But it wasn’t actually doing that: record Doohickey ( string Id , string Name ); record Widget ( string Id , string Name , ImmutableHashSet < Doohickey > Doohickeys ); class WidgetPermissionCheck : UserPermissionCheck { public void AssertOnBeforeSave ( Widget old , Widget @new ) { Assert ( User , Permissions . CanWriteWidgets ); i",
+      "date": "2023-03-03",
+      "topics": [
+        "equality"
+      ],
+      "description_html": "<p>On one of my projects, I happened to glance at a legacy function that was supposed to check if the user had permission to add or remove some <code>Doohickeys</code> from a <code>Widget</code>. But it wasn’t actually doing that:</p> <pre><code>record Doohickey\n(\n    string Id,\n    string Name\n);\n\nrecord Widget\n(\n    string Id,\n    string Name,\n    ImmutableHashSet&lt;Doohickey&gt; Doohickeys\n);\n\nclass WidgetPermissionCheck : UserPermissionCheck\n{\n    public void AssertOnBeforeSave(Widget old, Widget @new)\n    {\n        Assert(User, Permissions.CanWriteWidgets);\n\n        if (old.Doohickeys…</code></pre>"
+    }
+  ]
+}

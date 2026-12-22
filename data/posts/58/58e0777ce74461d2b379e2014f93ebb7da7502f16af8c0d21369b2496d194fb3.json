@@ -1,0 +1,39 @@
+{
+  "url": "https://simonshine.dk/index.xml",
+  "posts": [
+    {
+      "link": "https://simonshine.dk/articles/kubeapi-on-443-without-tls-termination/",
+      "title": "KubeAPI on 443 without TLS termination",
+      "description": "The Kubernetes API listens on 6443. On some networks that port is blocked, and the web ingress already owns 443. I did not want to put the API behind the web TLS terminator: that would give up end-to-end TLS for client certificates and move the API certificate into another service. One listener, two TLS endpoints ¶ ssl_preread does not terminate TLS. It waits for the ClientHello, reads the SNI, and forwards the TCP stream. The gateway can therefore share 443: the API hostname goes to kube-apiser",
+      "date": "2026-12-21",
+      "topics": [
+        "tls",
+        "kubernetes",
+        "https"
+      ],
+      "description_html": "<p>The Kubernetes API listens on 6443. On some networks that port is blocked, and the web ingress already owns 443. I did not want to put the API behind the web TLS terminator: that would give up end-to-end TLS for client certificates and move the API certificate into another service.</p> <h2> One listener, two TLS endpoints <a href=\"https://simonshine.dk/articles/kubeapi-on-443-without-tls-termination/#one-listener-two-tls-endpoints\">¶</a> </h2> <p><a href=\"https://nginx.org/en/docs/stream/ngx_stream_ssl_preread_module.html\">ssl_preread</a> does not terminate TLS. It waits for the ClientHello, reads the SNI, and forwards the TCP stream. The gateway can therefore share 443: the API hostname goes to kube-apiser…</p>"
+    },
+    {
+      "link": "https://simonshine.dk/articles/kokoro-speak-cpu-gpu-benchmark/",
+      "title": "Kokoro-82M: CPU and GPU benchmarks",
+      "description": "tl;dr ¶ I benchmarked the Kokoro-82M text-to-speech model on CPU and GPU, using the same Nix package for both. The CPU is an Intel Core i7-11700 (8 cores / 16 threads, 2.5–4.9 GHz). The GPU is the one this machine exposes: NVIDIA GeForce RTX 3060 Laptop GPU , 6 GB, 80 W, according to nvidia-smi . Warm synthesis is 5.08× faster at 5 words, 7.3–8.7× at 20–100 words, and 10.1× at 300–1000 words. The GPU holds a steady ~32× realtime ; the CPU does 3.2–4.2× realtime . A fresh one-sentence command is",
+      "date": "2026-11-15",
+      "topics": [
+        "benchmarks",
+        "cpus",
+        "pc-hardware"
+      ],
+      "description_html": "<h2> tl;dr <a href=\"https://simonshine.dk/articles/kokoro-speak-cpu-gpu-benchmark/#tldr\">¶</a> </h2> <ul> <li>I benchmarked the <a href=\"https://huggingface.co/hexgrad/Kokoro-82M\">Kokoro-82M</a> text-to-speech model on CPU and GPU, using the same Nix package for both.</li> <li>The CPU is an <strong>Intel Core i7-11700</strong> (8 cores / 16 threads, 2.5–4.9 GHz).</li> <li>The GPU is the one this machine exposes: <strong>NVIDIA GeForce RTX 3060 Laptop GPU</strong>, 6 GB, 80 W, according to <code>nvidia-smi</code>.</li> <li>Warm synthesis is <strong>5.08× faster</strong> at 5 words, <strong>7.3–8.7×</strong> at 20–100 words, and <strong>10.1×</strong> at 300–1000 words.</li> <li>The GPU holds a steady <strong>~32× realtime</strong>; the CPU does <strong>3.2–4.2× realtime</strong>.</li> <li>A fresh one-sentence command is <strong>slig…</strong></li></ul>"
+    },
+    {
+      "link": "https://simonshine.dk/articles/0rwx/",
+      "title": "0rwx:",
+      "description": "Do I sometimes blog with AI-assistance? Yup! Is that an offensive waste of time of my fellow human beings? It could be! The YouTuber No Boilerplate published The 0rwx Framework ( video ), a way of indicating to your readers how much AI was used to produce an article. So I’m going through all of my articles and remarking whether I wrote them myself entirely, I used AI for research, but wrote everything myself, I adapted AI-generated material, or the article is 100% YOLO. Or with Markdown metadata",
+      "date": "2026-11-13",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p>Do I sometimes blog with AI-assistance? Yup! Is that an offensive waste of time of my fellow human beings? It could be! The YouTuber <a href=\"https://www.youtube.com/@NoBoilerplate\">No Boilerplate</a> published <a href=\"https://0rwx.com/\">The 0rwx Framework</a> (<a href=\"https://www.youtube.com/watch?v=E6-1u_savRs\">video</a>), a way of indicating to your readers how much AI was used to produce an article.</p> <p>So I’m going through all of my articles and remarking whether I wrote them myself entirely, I used AI for research, but wrote everything myself, I adapted AI-generated material, or the article is 100% YOLO. Or with Markdown metadata: <code>…</code></p>"
+    }
+  ]
+}

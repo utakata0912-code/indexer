@@ -1,0 +1,37 @@
+{
+  "url": "https://gburghoorn.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://gburghoorn.com/posts/verilog-combinational-always/",
+      "title": "Verilog combinational always blocks",
+      "description": "Verilog provides three main ways to encode semantics: Structural Modeling defines the value of a net as an expression. Gate-Level Modeling defines the value of a net as a gate output. Behavioral Modeling defines the value of variables using a sequence of procedural statements. Below, you can see how to implement an AND -gate in all three ways. // Structural Modeling assign z = a & b; // Gate-Level Modeling and ( z , a, b); // Behavioral Modeling always @(*) z = a & b; However, these according to",
+      "date": "2026-12-14",
+      "topics": [
+        "programming-languages"
+      ],
+      "description_html": "<p>Verilog provides three main ways to encode semantics:</p> <ol> <li><em>Structural Modeling</em> defines the value of a <em>net</em> as an expression.</li> <li><em>Gate-Level Modeling</em> defines the value of a <em>net</em> as a gate output.</li> <li><em>Behavioral Modeling</em> defines the value of <em>variables</em> using a sequence of procedural statements.</li> </ol> <p>Below, you can see how to implement an <code>AND</code>-gate in all three ways.</p> <pre><code>// Structural Modeling\nassign z = a &amp; b;\n\n// Gate-Level Modeling\nand(z, a, b);\n\n// Behavioral Modeling\nalways @(*) z = a &amp; b;</code></pre> <p>However, these according to the…</p>"
+    },
+    {
+      "link": "https://gburghoorn.com/about-me/",
+      "title": "About Me",
+      "description": "Hi! My name is Gijs Burghoorn. I am passionate about Hardware Design, Security, Electronic Design Automation and contributing to open-source software. Education Over the years, I studied with a primary focus on computer security, software design and cryptography. Below is an overview of all the major parts of my education. Year University Program Note 2018 - 2020 Leiden University Mathematics Not Concluded 2018 - 2021 Leiden University Computer Science 2021 - 2022 Université Grenoble Alpes Infor",
+      "date": "2024-12-08",
+      "topics": [
+        "developer-bios",
+        "cs-education"
+      ],
+      "description_html": "<p>Hi! My name is Gijs Burghoorn. I am passionate about Hardware Design, Security, Electronic Design Automation and contributing to open-source software.</p> <p><img src=\"https://gburghoorn.com/imgs/mugshot.png\" alt=\"Mugshot\"></p> <h2>Education</h2> <p>Over the years, I studied with a primary focus on computer security, software design and cryptography. Below is an overview of all the major parts of my education.</p> <table><thead><tr><th>Year</th><th>University</th><th>Program</th><th>Note</th></tr></thead><tbody> <tr><td>2018 - 2020</td><td>Leiden University</td><td>Mathematics</td><td><em>Not Concluded</em></td></tr> <tr><td>2018 - 2021</td><td>Leiden University</td><td>Computer Science</td><td></td></tr> <tr><td>2021 - 2022</td><td>Université Grenoble Alpes</td><td>Informatics</td><td></td></tr> <tr><td>202…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://gburghoorn.com/posts/just-nix-rust-wasm/",
+      "title": "Just a simple Nix Flake for Rust and WASM",
+      "description": "I struggled a lot to get Nix, Rust and WASM to collaborate and all the examples online on how to get it to work did not work or got really complicated. So here is my solution using rustPlatform.buildRustPackage . It is based on this article , but I just made a single file. This way you can adjust it as you would like. This also works in cargo workspaces. You only need to change the INSERT_PACKAGE_NAME to the name of your cargo package. { inputs = { nixpkgs . url = \"github:nixos/nixpkgs\" ; utils",
+      "date": "2024-04-05",
+      "topics": [
+        "rust",
+        "nix"
+      ],
+      "description_html": "<p>I struggled a lot to get Nix, Rust and WASM to collaborate and all the examples online on how to get it to work did not work or got really complicated. So here is my solution using <code>rustPlatform.buildRustPackage</code>. It is based on <a href=\"https://www.tweag.io/blog/2022-09-22-rust-nix/\">this article</a>, but I just made a single file. This way you can adjust it as you would like. This also works in cargo workspaces.</p> <p><em>You only need to change the <code>INSERT_PACKAGE_NAME</code> to the name of your cargo package.</em></p> <pre><code>{\n  inputs = {\n    nixpkgs.url = \"github:nixos/nixpkgs\";\n    utils.url =…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://medium.com/feed/airtable-eng",
+  "posts": [
+    {
+      "link": "https://medium.com/airtable-eng/rebuilding-omni-a-coding-agent-for-airtable-c53e541c2030?source=rss----103630b30187---4",
+      "title": "Rebuilding Omni: A Coding Agent for Airtable",
+      "description": "We released Omni in the summer of 2025, an AI agent for Airtable apps. It could search your data, create tables and interfaces and automations, and for the most part it worked. But it felt stunted. Users who pushed Omni even a bit off its well-defined path found it cumbersome and easily confused. We wrote about Omni previously , but underneath that agent veneer was in reality a workflow system lubricated by LLMs. A user’s prompt was sent to a router agent, which would route it to one of our spec",
+      "date": "2026-10-26",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*Sd3TeMAq_xdJ85_mYyF6eg.png\"><p>We released Omni in the summer of 2025, an AI agent for Airtable apps. It could search your data, create tables and interfaces and automations, and for the most part it worked. But it felt stunted. Users who pushed Omni even a bit off its well-defined path found it cumbersome and easily confused.</p><p>We <a href=\"https://medium.com/airtable-eng/how-we-built-a-high-quality-q-a-assistant-738ae9efeb7a\">wrote about Omni</a> <a href=\"https://medium.com/airtable-eng/how-we-built-ai-agents-at-airtable-70838d73cc43\">previously</a>, but underneath that agent veneer was in reality a workflow system lubricated by LLMs. A user’s prompt was sent to a router agent, which would route it to one of our specia…</p>"
+    },
+    {
+      "link": "https://medium.com/airtable-eng/moving-airtables-android-data-layer-out-of-a-webview-with-a-small-team-and-no-feature-freeze-0503a160b6ad?source=rss----103630b30187---4",
+      "title": "Moving Airtable’s Android data layer out of a WebView, with a small team and no feature freeze",
+      "description": "By Steven Meliopoulos and Oren Freiberg Airtable’s Android app drew almost all of its screens natively, but for eleven years the layers beneath ran in an invisible instance of the web client inside the app. A native app with a WebView as its data layer An unusual but effective approach initially made it possible to quickly bring Airtable’s rich functionality to mobile users when our Android app was first created more than ten years ago. The UI layer was almost entirely native, but all the state,",
+      "date": "2026-10-08",
+      "topics": [
+        "android"
+      ],
+      "description_html": "<p>By Steven Meliopoulos and Oren Freiberg</p><p>Airtable’s Android app drew almost all of its screens natively, but for eleven years the layers beneath ran in an invisible instance of the web client inside the app.</p><h3>A native app with a WebView as its data layer</h3><p>An unusual but effective approach initially made it possible to quickly bring Airtable’s rich functionality to mobile users when our Android app was first created more than ten years ago. The UI layer was almost entirely native, but all the state, lo…</p>"
+    },
+    {
+      "link": "https://medium.com/airtable-eng/supporting-realtime-query-updates-in-our-new-multi-threaded-backend-327259b2d019?source=rss----103630b30187---4",
+      "title": "Supporting Realtime Query Updates in Our New Multi-Threaded Backend",
+      "description": "Continuing in our series documenting Airtable’s move to our new proprietary Rust in-memory database ( [1] , [2] ), this post covers how we migrated our realtime engine to work on top of the new database and the multi-threaded request serving architecture it backs. Realtime updates are a core piece of the magic of Airtable: when a user makes an edit to the base, it’s instantly reflected on all other connected clients. This spans simple cell edits to large schema changes. Ensuring full compatibili",
+      "date": "2026-09-03",
+      "topics": [
+        "real-time",
+        "queries",
+        "databases"
+      ],
+      "description_html": "<p>Continuing in our series documenting Airtable’s move to our new proprietary Rust in-memory database (<a href=\"https://medium.com/airtable-eng/rewriting-our-database-in-rust-f64e37a482ef\">[1]</a>, <a href=\"https://medium.com/airtable-eng/instant-schema-changes-in-airtables-new-database-6998d04b9675\">[2]</a>), this post covers how we migrated our realtime engine to work on top of the new database and the multi-threaded request serving architecture it backs.</p><p>Realtime updates are a core piece of the magic of Airtable: when a user makes an edit to the base, it’s instantly reflected on all other connected clients. This spans simple cell edits to large schema changes. Ensuring full compatibility w…</p>"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://oliviagallucci.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://oliviagallucci.com/iboot-stage-main-bootloader-security-on-macos/",
+      "title": "iBoot stage (main bootloader) security on macOS",
+      "description": "iBoot is the last checkpoint between your Mac’s firmware and macOS. If it can’t verify what it’s about to load, the Mac doesn’t boot. This post covers what iBoot checks on Apple Silicon, the protections around it, and why there’s still no public iBoot exploit for M-series Macs (as of the time of writing). It picks up where my post on the Low-Level Bootloader (LLB) left off. If I missed a notable exploit, please let me know. Let’s get started! In this post What iBoot checks : kernel collection si",
+      "date": "2026-12-02",
+      "topics": [
+        "mac",
+        "secure-boot",
+        "bootloaders"
+      ],
+      "description_html": " <p>iBoot is the last checkpoint between your Mac’s firmware and macOS. If it can’t verify what it’s about to load, the Mac doesn’t boot. This post covers what iBoot checks on Apple Silicon, the protections around it, and why there’s still no public iBoot exploit for M-series Macs (as of the time of writing). It picks up where my post on the <a href=\"https://oliviagallucci.com/low-level-bootloader-llb-security-on-macos/\">Low-Level Bootloader (LLB)</a> left off. If I missed a notable exploit, please let me know. Let’s get started! </p> <p><strong>In this post</strong></p> <ul> <li><a href=\"https://oliviagallucci.com/iboot-stage-main-bootloader-security-on-macos/#iboot-security\">What iBoot checks</a>: kernel collection sig…</li></ul>"
+    },
+    {
+      "link": "https://oliviagallucci.com/boot-rom-security-on-silicon-macs-m1-m2-m3/",
+      "title": "Boot ROM Security on Silicon Macs (M1/M2/M3)",
+      "description": "On an Apple silicon Mac, the very first code that runs is burned into the chip and can never be updated. That makes it the root of trust for everything that follows. It is also why a Boot ROM bug can never be patched on existing hardware, as checkm8 showed on every iPhone from the 4S to the X. This post covers what the Boot ROM does, how it protects the boot chain, and the exploits that shaped its design. Booting is the process of starting a computer by loading the operating system into memory.",
+      "date": "2026-11-29",
+      "topics": [
+        "bootloaders",
+        "secure-boot"
+      ],
+      "description_html": " <p>On an Apple silicon Mac, the very first code that runs is burned into the chip and can never be updated. That makes it the root of trust for everything that follows. It is also why a Boot ROM bug can never be patched on existing hardware, as checkm8 showed on every iPhone from the 4S to the X. This post covers what the Boot ROM does, how it protects the boot chain, and the exploits that shaped its design.</p> <p>Booting is the process of starting a computer by loading the operating system into memory.…</p>"
+    },
+    {
+      "link": "https://oliviagallucci.com/low-level-bootloader-llb-security-on-macos/",
+      "title": "Low-Level Bootloader (LLB) Security on macOS",
+      "description": "The Low-Level Bootloader (LLB) is the second stage of an Apple silicon Mac’s boot chain: Boot ROM, then LLB, then iBoot, then macOS. It decides how strictly your Mac checks everything that loads after it. This post covers what LLB verifies, the security modes it enforces, how it could be attacked, and how Apple has hardened it. It’s part of my series on Mac boot security, after the Boot ROM stage . If I missed a notable exploit, please let me know. After the Boot ROM authenticates and launches t",
+      "date": "2026-11-29",
+      "topics": [
+        "secure-boot",
+        "bootloaders",
+        "mac"
+      ],
+      "description_html": " <p>The Low-Level Bootloader (LLB) is the second stage of an Apple silicon Mac’s boot chain: Boot ROM, then LLB, then iBoot, then macOS. It decides how strictly your Mac checks everything that loads after it. This post covers what LLB verifies, the security modes it enforces, how it could be attacked, and how Apple has hardened it. It’s part of my series on Mac boot security, after <a href=\"https://oliviagallucci.com/boot-rom-security-on-silicon-macs-m1-m2-m3/\">the Boot ROM stage</a>. If I missed a notable exploit, please let me know. </p> <p>After the Boot ROM authenticates and launches th…</p>"
+    }
+  ]
+}

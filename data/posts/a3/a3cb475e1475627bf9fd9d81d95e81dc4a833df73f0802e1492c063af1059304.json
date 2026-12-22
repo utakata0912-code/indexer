@@ -1,0 +1,23 @@
+{
+  "url": "https://paganel-dev.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://paganel-dev.github.io/blog/pag-drift/",
+      "title": "Comparing a MySQL table with its Postgres copy without moving the rows",
+      "description": "A lot of tables have a copy somewhere else that another tool keeps in sync: a replica, a CDC feed into a second database, a nightly job. None of those tools tell you whether the copy still has the same rows. Paganel's new pag drift command checks that. You describe the pair, and it names the rows that differ: pair \"payment_live\" { source { connection = connection . src table = \" payment \" } target { connection = connection . dst table = \" payment \" } } ✗ pair payment_live (payment) - MISMATCH, n",
+      "date": "2026-12-05",
+      "topics": [
+        "database-replication"
+      ]
+    },
+    {
+      "link": "https://paganel-dev.github.io/blog/migrations-with-a-receipt/",
+      "title": "Paganel: migrations with a receipt",
+      "description": "Paganel is a single-binary tool that moves data and schema between systems, then proves the destination still matches what it wrote, down to the row. It's open source (AGPL) and written in Rust. Where it came from # Paganel comes from an old work problem: I had a large schema migration with lots of transformations and several environments to check. One of the main requirements was to validate whether the data had moved correctly, and I was not allowed to use any SaaS tools because it was forbidd",
+      "date": "2026-10-21",
+      "topics": [
+        "migrations"
+      ]
+    }
+  ]
+}

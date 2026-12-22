@@ -1,0 +1,35 @@
+{
+  "url": "https://zhenyu.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://zhenyu.github.io/2026/09/02/why-a-gpu-profiling-capture-turned-into-a-distributed-systems-problem/",
+      "title": "Why a GPU Profiling Capture Turned into a Distributed Systems Problem",
+      "description": "Starting from the ideas behind Meta’s MAIProf, I redesigned capture ownership, process discovery, and trace delivery for Kubernetes. A training job has already been running for hours when throughput suddenly starts to fluctuate. At that point, the thing you usually want is not to stop the job, add a pile of profiler flags, and try to reproduce the issue. You want to take a snapshot of what is happening right now: Start capturing for a few seconds, now, and bring back GPU traces from every rank.",
+      "date": "2026-09-02",
+      "topics": [
+        "gpu",
+        "performance"
+      ]
+    },
+    {
+      "link": "https://zhenyu.github.io/2026/06/29/starting-from-the-gpu-roofline-tuning-the-data-path-for-multimodal-video-training-dataloader/",
+      "title": "Starting from the GPU Roofline: Tuning the Data Path for Multimodal Video Training",
+      "description": "In a previous post , I wrote about design patterns for large-scale multimodal training data pipelines: metadata + blobs, distributed streaming DAGs, and pre-sharded training artifacts. The main difference between these patterns is not the tool. It is which work should remain dynamic, and which work should be materialized into a training-time artifact . This post is a concrete case study from that design space. It is not a Ray Data tutorial, and it is not a checklist of parameters I tuned. The re",
+      "date": "2026-06-29",
+      "topics": [
+        "computer-vision",
+        "ray-tracing",
+        "videos"
+      ]
+    },
+    {
+      "link": "https://zhenyu.github.io/2026/06/05/how-to-get-tensor-core-metrics-from-sagemaker-training/",
+      "title": "How to Get Tensor Core Metrics from a SageMaker Training Job",
+      "description": "W&B will happily tell you your GPU is at “100% utilization.” It will not tell you whether the workload actually hit the tensor-instruction path, whether the SMs were meaningfully occupied, or whether the memory subsystem was the real bottleneck. Those are very different facts. A default dashboard usually shows only one of them. I went looking for the second fact — Tensor Core activity, SM occupancy, DRAM bandwidth — inside a normal SageMaker training job. It turned into a satisfying little rabbi",
+      "date": "2026-06-05",
+      "topics": [
+        "gpu"
+      ]
+    }
+  ]
+}

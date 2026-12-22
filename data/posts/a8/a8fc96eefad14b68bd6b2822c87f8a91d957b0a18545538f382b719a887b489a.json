@@ -1,0 +1,37 @@
+{
+  "url": "https://staticthinking.wordpress.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://staticthinking.wordpress.com/2026/05/23/simple_write_to_buffer-is-complicated/",
+      "title": "simple_write_to_buffer() is complicated",
+      "description": "People say that it’s a red flag when a function has “simple” in the name and that’s true for the simple_write_to_buffer() function, for sure. Kernel read/write functions look something like this: ssize_t vfs_write(struct file *file, const char __user *buf, size_t count, loff_t *ppos); The “file” pointer has a ->private_data member where we store our driver information. The “buf” points to the user’s buffer that we are going to write to the kernel. The “count” variable says how many bytes we are",
+      "date": "2026-05-23",
+      "topics": [
+        "buffers",
+        "filesystems"
+      ]
+    },
+    {
+      "link": "https://staticthinking.wordpress.com/2026/01/27/no-ai-slop/",
+      "title": "No AI Slop",
+      "description": "You have probably been directed here because someone suspects you have sent AI Slop. AI is a powerful tool and the kernel community uses AI. However, if an AI writes something for you and you can’t be bothered to read it then don’t send it. Just delete it. As soon as people suspect you are sending AI Slop they will delete the whole email thread. No one has time for AI Slop. Email Conversations: If someone asks you a question and you enter the question into a AI text generator, then don’t send us",
+      "date": "2026-01-27",
+      "topics": [
+        "ai-slop",
+        "using-ai",
+        "ai-writing"
+      ]
+    },
+    {
+      "link": "https://staticthinking.wordpress.com/2025/03/31/reviewing-magical-cleanup-functions/",
+      "title": "Reviewing Magical Cleanup Functions",
+      "description": "I’ve previously blogged about how to write error handling . In that blog I mention an anti-pattern called One Err Style cleanup which has just one vaguely named error label handle all the cleanup: err: free(foo); free(bar); return ret; I also mentioned a sub category of this called One Magical Cleanup Function style which takes it a step further and hides all the cleanup in a separate function. err: free_stuff(p); return ret; The name is based on the time where someone told me to re-write my cod",
+      "date": "2025-04-12",
+      "topics": [
+        "housework",
+        "error-handling",
+        "deletion"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://en.andros.dev/blog/feed/en/",
+  "posts": [
+    {
+      "link": "http://en.andros.dev/blog/76095fbd/emacs-pricing-plans/",
+      "title": "Emacs Pricing Plans",
+      "description": "Just for fun, let's imagine for a moment that Emacs wasn't free. What would it cost? What features would each plan include? We could split it into subscription plans, where the most basic features would be free, and the advanced ones would be limited in the cheap plans and unlimited in the expensive ones. Plans Free €0/month . Forever. 1 buffer: *scratch* . 1 window. 1 theme: light theme only. Kill ring with 1 item: you can only paste the last thing you cut. M-x limited to 10 commands. fill-colu",
+      "date": "2026-12-20",
+      "topics": [
+        "pricing"
+      ],
+      "description_html": "<p>Just for fun, let's imagine for a moment that Emacs wasn't free. What would it cost? What features would each plan include? We could split it into subscription plans, where the most basic features would be free, and the advanced ones would be limited in the cheap plans and unlimited in the expensive ones.</p> <h2>Plans</h2> <h3>Free</h3> <p><strong>€0/month</strong>. Forever.</p> <ul> <li>1 buffer: <code>*scratch*</code>.</li> <li>1 window.</li> <li>1 theme: light theme only.</li> <li>Kill ring with 1 item: you can only paste the last thing you cut.</li> <li><code>M-x</code> limited to 10 commands.</li> <li><code>fill-column</code>…</li></ul>"
+    },
+    {
+      "link": "http://en.andros.dev/blog/877489ba/a-real-time-chat-in-django-without-channels/",
+      "title": "A real-time chat in Django, without Channels",
+      "description": "Working with WebSockets in Django has always been a bit cumbersome. You need several pieces that have to fit together: an ASGI application server (like Daphne), Channels as the WebSocket abstraction in Django, and a pub/sub backend (like Redis) so several processes can talk to each other. You also need a separate routing.py to declare the endpoints ( consumers ). And if you want presence (who is online), you have to reach for an external package. On top of that, Channels moves slowly because it",
+      "date": "2026-12-16",
+      "topics": [
+        "django",
+        "chat",
+        "webhooks-websockets"
+      ],
+      "description_html": "<p>Working with WebSockets in Django has always been a bit cumbersome. You need several pieces that have to fit together: an ASGI application server (like Daphne), Channels as the WebSocket abstraction in Django, and a pub/sub backend (like Redis) so several processes can talk to each other. You also need a separate <code>routing.py</code> to declare the endpoints (<code>consumers</code>). And if you want presence (who is online), you have to reach for an external package. On top of that, Channels moves slowly because it la…</p>"
+    },
+    {
+      "link": "http://en.andros.dev/blog/8b001d3b/websocket-scales-well/",
+      "title": "WebSocket scales well",
+      "description": "There's a mantra I keep reading: \"WebSocket doesn't scale\". A short sentence that ends threads and conversations. Yet I rarely see numbers to back it up. Since I wanted to make some performance improvements to Django LiveView , I thought it was the right moment to get my own figures. With a few benchmarks I could measure the latency and find the bottlenecks. A message to 10,000 connected users on a modest server took 7 s to arrive (median). After tuning some settings and spreading the processes,",
+      "date": "2026-12-10",
+      "topics": [
+        "webhooks-websockets",
+        "latency",
+        "backend-performance"
+      ],
+      "description_html": "<p>There's a mantra I keep reading: \"WebSocket doesn't scale\". A short sentence that ends threads and conversations. Yet I rarely see numbers to back it up. Since I wanted to make some performance improvements to <a href=\"https://django-liveview.andros.dev/\">Django LiveView</a>, I thought it was the right moment to get my own figures.</p> <p>With a few benchmarks I could measure the latency and find the bottlenecks. A message to 10,000 connected users on a modest server took 7 s to arrive (median). After tuning some settings and spreading the processes,…</p>"
+    }
+  ]
+}

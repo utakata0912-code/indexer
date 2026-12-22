@@ -1,0 +1,34 @@
+{
+  "url": "https://aras-p.info/atom.xml",
+  "posts": [
+    {
+      "link": "https://aras-p.info/blog/2026/12/16/Blender-LineArt-optimizations/",
+      "title": "Blender LineArt optimizations",
+      "description": "I think I have a talent for accidentally going into random off-tangent topics. For example, the whole reason why I have been contributing to Blender since 2022 is partially a tweet by Arseny, and partially because I was building a house at the time. Now, this happened: I was working on new FBX exporter (more about it some other day, perhaps), and while profiling export times on one of the test files, I noticed that something called “Line Art calculation” was taking up most of export time, and th",
+      "date": "2026-12-16",
+      "topics": [
+        "optimization"
+      ]
+    },
+    {
+      "link": "https://aras-p.info/blog/2026/10/05/Unroll-a-loop-make-shader-10x-faster/",
+      "title": "Unroll a loop, make shader 10x faster",
+      "description": "Loop unrolling is complexicated. Usual knowledge is that the compiler has way more knowledge than you might have about source code and the target machine, and so you should just write a loop, and let the compiler decide what to actually do with it. This is a good rule of thumb, most of the time. The other day I made one GPU compute shader in Blender 10 times (ten times!) faster by unrolling a loop though.",
+      "date": "2026-10-05",
+      "topics": [
+        "shaders",
+        "gpu"
+      ]
+    },
+    {
+      "link": "https://aras-p.info/blog/2026/10/01/Fast-blur-with-animated-radius/",
+      "title": "Fast blur with animated radius",
+      "description": "Almost a year ago, while testing some Blender compositor related things, I noticed that their “Fast Blur” mode is not very fast in some cases, and I started to wonder maybe Blender should get a Dual Kawase blur mode, but that had limitations, and after a whole bunch of poofing around I assembled a bunch of existing blurry ideas into Smol Gaussian. So! As everyone knows, doing a Gaussian blur in the most naïve way is a cost that grows up as square of the blur radius.",
+      "date": "2026-10-01",
+      "topics": [
+        "photography",
+        "gaussians"
+      ]
+    }
+  ]
+}

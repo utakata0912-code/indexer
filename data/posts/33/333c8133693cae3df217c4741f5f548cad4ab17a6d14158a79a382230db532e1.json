@@ -1,0 +1,31 @@
+{
+  "url": "https://thierrymoudiki.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://thierrymoudiki.github.io/blog/2026/12/19/r/python/sklearn-glm-vs-rvflglm-pricing",
+      "title": "Pricing with sklearn GLMs vs GPopt-tuned `rvflglm`; a nonlinear glm model with heterogenous effects",
+      "description": "Pricing with sklearn GLMs vs GPopt-tuned rvflglm ; a nonlinear glm model with heterogenous effects GLMs are the workhorse of insurance pricing: an exponential-family response, a log link, exposure weights, and coefficients an actuary can read. Their weakness is shape. rvflglm (the R version is here: https://github.com/Techtonique/rvflglm_r ) keeps the GLM and widens its inputs. A fixed random hidden layer (Random Vector Functional Link) feeds a penalised GLM head: z(x) = standardised x H(x) = ta",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<h1>Pricing with sklearn GLMs vs GPopt-tuned <code>rvflglm</code>; a nonlinear glm model with heterogenous effects</h1> <p>GLMs are the workhorse of insurance pricing: an exponential-family response, a log link, exposure weights, and coefficients an actuary can read. Their weakness is shape.</p> <p><a href=\"https://github.com/Techtonique/rvflglm\"><code>rvflglm</code></a> (the R version is here: <a href=\"https://github.com/Techtonique/rvflglm_r\">https://github.com/Techtonique/rvflglm_r</a>) keeps the GLM and widens its inputs. A fixed random hidden layer (Random Vector Functional Link) feeds a penalised GLM head:</p> <pre><code>z(x) = standardised x      H(x) = tanh…</code></pre>"
+    },
+    {
+      "link": "https://thierrymoudiki.github.io/blog/2026/12/14/python/mlarch",
+      "title": "mlarch: a (nnetsauce) flexible hybrid approach to probabilistic stock forecasting that combines machine learning with ARCH effects",
+      "description": "nnetsauce ’s MLARCH is benchmarked against an AR(1)-GARCH(1,1)-t benchmark from the arch package in the code below, which runs the full experiment from start to finish. It downloads three years of daily log returns for eight assets (stocks with ticker symbols AAPL, MSFT, GOOGL, AMZN, JPM, XOM, SPY and PLTR) and aligns them on common trading dates. For each asset and forecast horizon (5 and 20 days), it tunes MLARCH on the first 70% of the data. The search covers the mean, volatility and residual",
+      "date": "2026-12-14",
+      "topics": [
+        "forecasting"
+      ],
+      "description_html": "<p><a href=\"https://github.com/Techtonique/nnetsauce\">nnetsauce</a>’s <a href=\"https://thierrymoudiki.github.io/blog/2025/06/03/python/beyond-garch-python\"><code>MLARCH</code></a> is benchmarked <em>against</em> an AR(1)-GARCH(1,1)-t benchmark from the <code>arch</code> package in the code below, which runs the full experiment from start to finish. It downloads three years of daily log returns for eight assets (stocks with ticker symbols AAPL, MSFT, GOOGL, AMZN, JPM, XOM, SPY and PLTR) and aligns them on common trading dates. For each asset and forecast horizon (5 and 20 days), it tunes <code>MLARCH</code> on the first 70% of the data. The search covers the mean, volatility and residual…</p>"
+    },
+    {
+      "link": "https://thierrymoudiki.github.io/blog/2026/12/13/r/python/survival-stacking-caretS3-vs-cox",
+      "title": "Survival stacking (turns right-censored data into a binary classification problem) with caretS3 classifiers vs Cox",
+      "description": "Survival stacking (Craig, Zhong & Tibshirani, 2021, arXiv:2107.13480 ) turns right-censored data into a binary classification problem: For each event time \\(t_j\\), the risk set holds every subject still under observation. Each subject in the risk set gives one row: covariates, time features, and label 1 if its event is at \\(t_j\\). Any probabilistic classifier fitted to the stacked rows gives a discrete hazard \\(\\hat h(t_j\\mid x)\\), and \\(\\hat S(t\\mid x)=\\prod_{t_j\\le t}(1-\\hat h(t_j\\mid x))\\). T",
+      "date": "2026-12-13",
+      "topics": [],
+      "description_html": "<p><strong>Survival stacking</strong> (Craig, Zhong &amp; Tibshirani, 2021, <a href=\"https://arxiv.org/abs/2107.13480\">arXiv:2107.13480</a>) turns right-censored data into a binary classification problem:</p> <ol> <li>For each event time \\(t_j\\), the risk set holds every subject still under observation.</li> <li>Each subject in the risk set gives one row: covariates, time features, and label 1 if its event is at \\(t_j\\).</li> <li>Any probabilistic classifier fitted to the stacked rows gives a discrete hazard \\(\\hat h(t_j\\mid x)\\), and \\(\\hat S(t\\mid x)=\\prod_{t_j\\le t}(1-\\hat h(t_j\\mid x))\\).</li> </ol> <p>Th…</p>"
+    }
+  ]
+}

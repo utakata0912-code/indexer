@@ -1,0 +1,36 @@
+{
+  "url": "https://tanaschita.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://tanaschita.com/swiftui-undo-redo-observable-wrapper",
+      "title": "Making UndoManager observable in SwiftUI",
+      "description": "We can use Foundation's UndoManager to support undo and redo in SwiftUI . It works with callbacks and notifications, so connecting it to SwiftUI takes some extra code, especially when we want our buttons to stay up to date as the history changes. To reuse that integration across our views, we can put it into an observable wrapper. In this article, we'll build one that handles registering changes, running Undo and Redo and keeping our SwiftUI controls up to date. Creating an observable wrapper Sw",
+      "date": "2026-12-13",
+      "topics": [
+        "swiftui"
+      ],
+      "description_html": "<p>We can use Foundation's <code>UndoManager</code> to <a href=\"https://tanaschita.com/swiftui-undo-redo/\">support undo and redo in SwiftUI</a>. It works with callbacks and notifications, so connecting it to SwiftUI takes some extra code, especially when we want our buttons to stay up to date as the history changes.</p><p>To reuse that integration across our views, we can put it into an observable wrapper. In this article, we'll build one that handles registering changes, running Undo and Redo and keeping our SwiftUI controls up to date.</p><h3>Creating an observable wrapper</h3><p>SwiftU…</p>"
+    },
+    {
+      "link": "https://tanaschita.com/swiftui-undo-redo",
+      "title": "Supporting undo and redo in SwiftUI",
+      "description": "When building iOS products, we can give users a way to undo their actiions and, if needed, redo it. To support undo redo functionality, we can use Foundation's UndoManager , and SwiftUI gives us access to it through the environment. In this article, we'll look at how to register an undoable change, how the same method can support redo and how to connect both to our interface. Accessing the undo manager We can read the current undo manager in a SwiftUI view with @Environment : @Environment(\\.undo",
+      "date": "2026-12-06",
+      "topics": [
+        "swiftui",
+        "ios"
+      ],
+      "description_html": "<p>When building iOS products, we can give users a way to undo their actiions and, if needed, redo it. To support undo redo functionality, we can use Foundation's <code>UndoManager</code>, and SwiftUI gives us access to it through the environment.</p><p>In this article, we'll look at how to register an undoable change, how the same method can support redo and how to connect both to our interface.</p><h3>Accessing the undo manager</h3><p>We can read the current undo manager in a SwiftUI view with <code>@Environment</code>:</p><pre><code>@Environment(\\.undoManage…</code></pre>"
+    },
+    {
+      "link": "https://tanaschita.com/swiftui-scene-storage",
+      "title": "Restoring UI state with SceneStorage in SwiftUI",
+      "description": "SwiftUI’s @SceneStorage gives us a way to remember UI state beyond the lifetime of a view. In this article, we'll look at how to use it, how its storage is scoped to a scene and when it makes sense to choose it over @State or @AppStorage . Restoring a view property We can declare a @SceneStorage property with a key and a default value: @SceneStorage(\"documents.searchQuery\") private var searchQuery = \"\" The key identifies the stored value. When SwiftUI restores the scene, it uses the saved value",
+      "date": "2026-11-29",
+      "topics": [
+        "swiftui"
+      ],
+      "description_html": "<p>SwiftUI’s <code>@SceneStorage</code> gives us a way to remember UI state beyond the lifetime of a view.</p><p>In this article, we'll look at how to use it, how its storage is scoped to a scene and when it makes sense to choose it over <code>@State</code> or <code>@AppStorage</code>.</p><h3>Restoring a view property</h3><p>We can declare a <code>@SceneStorage</code> property with a key and a default value:</p><pre><code>@SceneStorage(\"documents.searchQuery\") private var searchQuery = \"\"\n</code></pre><p>The key identifies the stored value. When SwiftUI restores the scene, it uses the saved value if on…</p>"
+    }
+  ]
+}

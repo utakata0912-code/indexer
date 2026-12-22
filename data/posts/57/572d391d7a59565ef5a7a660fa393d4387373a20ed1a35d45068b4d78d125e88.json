@@ -1,0 +1,38 @@
+{
+  "url": "https://buffer.com/resources/overflow/rss/",
+  "posts": [
+    {
+      "link": "https://buffer.com/resources/infrastructure-refactoring/",
+      "title": "What We Learned After Finding 7 Forgotten Jobs Running for 5 Years",
+      "description": "We recently started a small project to clean up how parts of our systems communicate behind the scenes at Buffer. Some quick context: we use something called SQS (Amazon Simple Queue Service. These queues act like waiting rooms for tasks. One part of our system drops off a message, and another picks it up later. Think of it like leaving a note for a coworker: \"Hey, when you get a chance, process this data.\" The system that sends the note doesn't have to wait around for a response. Our project wa",
+      "date": "2026-03-13",
+      "topics": [
+        "queues",
+        "buffers"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/6d/21/6d217297-aa70-41fe-b68d-e29e411dd3ed/content/images/2026/03/Infra-Refactor-Blog-Image.png\" alt=\"What We Learned After Finding 7 Forgotten Jobs Running for 5 Years\"><p>We recently started a small project to clean up how parts of our systems communicate behind the scenes at Buffer.</p><p>Some quick context: we use something called SQS (Amazon Simple Queue Service. These queues act like waiting rooms for tasks. One part of our system drops off a message, and another picks it up later. Think of it like leaving a note for a coworker: \"Hey, when you get a chance, process this data.\" The system that sends the note doesn't have to wait around for a response.</p><p>Our project was…</p>"
+    },
+    {
+      "link": "https://buffer.com/resources/popcorn-to-go/",
+      "title": "Popcorn To Go: Our New Mobile Design System for iOS and Android",
+      "description": "Delivering consistent mobile experiences is hard . Between iOS and Android's distinct design languages, different versions of native components, and Buffer's own design language, mobile apps can sometimes feel fragmented. Designers and developers end up speaking different languages, duplicating work, and shipping experiences that feel inconsistent across platforms. At Buffer, we really felt this friction. Our mobile design workflow wasn't as efficient as it could have been. We spent too much tim",
+      "date": "2025-12-12",
+      "topics": [
+        "mobile",
+        "apps",
+        "ios"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/6d/21/6d217297-aa70-41fe-b68d-e29e411dd3ed/content/images/2025/12/Popcorn-to-Go.png\" alt=\"Popcorn To Go: Our New Mobile Design System for iOS and Android\"><p>Delivering consistent mobile experiences is <em>hard</em>.</p><p>Between iOS and Android's distinct design languages, different versions of native components, and Buffer's own design language, mobile apps can sometimes feel fragmented. Designers and developers end up speaking different languages, duplicating work, and shipping experiences that feel inconsistent across platforms.</p><p>At Buffer, we really felt this friction. Our mobile design workflow wasn't as efficient as it could have been. We spent too much time r…</p>"
+    },
+    {
+      "link": "https://buffer.com/resources/we-replaced-sms-authentication-with-email-and-authenticator-apps-heres-why/",
+      "title": "We Replaced SMS Authentication With Email and Authenticator Apps — Here's Why",
+      "description": "At Buffer, security has always been a balance: keeping our customers’ accounts safe while making login as seamless as possible for our global user base. A few months ago, we made a decision that might sound surprising — we removed SMS-based two-factor authentication (2FA) and moved fully to email-based verification. It wasn’t a change we took lightly. SMS has long been seen as the standard for 2FA. But over time, the drawbacks began to outweigh the benefits. Here’s the story of how we got there,",
+      "date": "2025-10-03",
+      "topics": [
+        "authentication"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/6d/21/6d217297-aa70-41fe-b68d-e29e411dd3ed/content/images/2025/10/sms-authentication-replaced.png\" alt=\"We Replaced SMS Authentication With Email and Authenticator Apps — Here's Why\"><p>At Buffer, security has always been a balance: keeping our customers’ accounts safe while making login as seamless as possible for our global user base.</p><p>A few months ago, we made a decision that might sound surprising — we removed SMS-based two-factor authentication (2FA) and moved fully to email-based verification.</p><p>It wasn’t a change we took lightly. SMS has long been seen as the standard for 2FA. But over time, the drawbacks began to outweigh the benefits.</p><p>Here’s the story of how we got there, wh…</p>"
+    }
+  ]
+}

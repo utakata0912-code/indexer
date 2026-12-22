@@ -1,0 +1,37 @@
+{
+  "url": "https://fidget-spinner.github.io/feed",
+  "posts": [
+    {
+      "link": "https://fidget-spinner.github.io/posts/ultra-fast-tracing.html",
+      "title": "Python 3.15’s Ultra-Low Overhead Interpreter Profiling Mode",
+      "description": "Python 3.15’s Ultra-Low Overhead Interpreter Profiling Mode 1 July 2026 Python’s 3.15 JIT shows modest speedups over the interpreter . Key to that is a (to the best of my knowledge), new form of interpreter profiling that was developed for recording execution through the interpreter for JIT compilation. This form of profiling does not introduce much overhead over the interpreter as well, allowing for low-overhead JIT compilation. I wouldn’t be surprised if someone actually already came up with t",
+      "date": "2026-07-01",
+      "topics": [
+        "python",
+        "benchmarks"
+      ],
+      "description_html": "<h1>Python 3.15’s Ultra-Low Overhead Interpreter Profiling Mode</h1> <p>1 July 2026</p> <p>Python’s 3.15 JIT shows <a href=\"https://fidget-spinner.github.io/posts/jit-on-track.html\">modest speedups over the interpreter</a>. Key to that is a (to the best of my knowledge), new form of interpreter profiling that was developed for recording execution through the interpreter for JIT compilation. This form of profiling does not introduce much overhead over the interpreter as well, allowing for low-overhead JIT compilation. I wouldn’t be surprised if someone actually already came up with th…</p>"
+    },
+    {
+      "link": "https://fidget-spinner.github.io/posts/jit-on-track.html",
+      "title": "Python 3.15’s JIT is now back on track",
+      "description": "Python 3.15’s JIT is now back on track 17 Mar 2026 (JIT performance as of 17 March (PST). Lower is better versus interpreter. Image credits to https://doesjitgobrrr.com/). Great news—we’ve hit our (very modest) performance goals for the CPython JIT over a year early for macOS AArch64, and a few months early for x86_64 Linux. The 3.15 alpha JIT is about 11-12% faster on macOS AArch64 than the tail calling interpreter, and 5-6% faster than the standard interpreter on x86_64 Linux. These numbers ar",
+      "date": "2026-03-17",
+      "topics": [
+        "python",
+        "benchmarks"
+      ],
+      "description_html": "<h1>Python 3.15’s JIT is now back on track</h1> <p>17 Mar 2026</p> <p><img src=\"https://fidget-spinner.github.io/media/jit-on-track/brrr-20260317.png\" alt=\"JIT performance as of 17 March (PST). Lower is better versus interpreter\"> (JIT performance as of 17 March (PST). Lower is better versus interpreter. Image credits to https://doesjitgobrrr.com/).</p> <p>Great news—we’ve hit our (very modest) performance goals for the CPython JIT over a year early for macOS AArch64, and a few months early for x86_64 Linux. The 3.15 alpha JIT is about <strong>11-12%</strong> faster on macOS AArch64 than the tail calling interpreter, and <strong>5-6%</strong> faster than the standard interpreter on x86_64 Linux. These <a href=\"https://doesjitgobrrr.com/run/2026-03-17\">numbers</a> ar…</p>"
+    },
+    {
+      "link": "https://fidget-spinner.github.io/posts/no-longer-sorry.html",
+      "title": "Python 3.15’s interpreter for Windows x86-64 should hopefully be 15% faster",
+      "description": "Python 3.15’s interpreter for Windows x86-64 should hopefully be 15% faster 24 December 2025 Some time ago I posted an apology piece for Python’s tail calling results. I apologized for communicating performance results without noticing a compiler bug had occured. I can proudly say today that I am partially retracting that apology, but only for two platforms—macOS AArch64 (XCode Clang) and Windows x86-64 (MSVC). In our own experiments, the tail calling interpreter for CPython was found to beat th",
+      "date": "2025-12-24",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<h1>Python 3.15’s interpreter for Windows x86-64 should hopefully be 15% faster</h1> <p>24 December 2025</p> <p>Some time ago I posted an <a href=\"https://fidget-spinner.github.io/posts/apology-tail-call.html\">apology piece</a> for Python’s tail calling results. I apologized for communicating performance results without noticing a compiler bug had occured.</p> <p>I can proudly say today that I am partially retracting that apology, but only for two platforms—macOS AArch64 (XCode Clang) and Windows x86-64 (MSVC).</p> <p>In our own experiments, the tail calling interpreter for CPython was found to beat th…</p>"
+    }
+  ]
+}

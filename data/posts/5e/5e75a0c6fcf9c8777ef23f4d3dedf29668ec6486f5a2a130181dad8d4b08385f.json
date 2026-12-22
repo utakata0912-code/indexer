@@ -1,0 +1,34 @@
+{
+  "url": "https://marler8997.github.io/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://marler8997.github.io/blog/zig-patch/",
+      "title": "Patching Zig's std",
+      "description": "Zig 0.17.0 shipped with std.http.Client.connectUnix broken. The fix is small, but even if I send it upstream today, the earliest it can ship is 0.18.0, and the time between Zig releases has typically been 6 to 9 months. That’s the deal you take when you stick to stable releases instead of following master. Well I don’t like that deal. I want my cake (a stable release) and to eat it too (fix bugs now), so let’s see how. Let’s make an example that needs the now-broken connectUnix function. Docker",
+      "date": "2026-10-12",
+      "topics": [
+        "zig"
+      ],
+      "description_html": "<p>Zig 0.17.0 shipped with <code>std.http.Client.connectUnix</code> broken. The fix is small, but even if I send it upstream today, the earliest it can ship is 0.18.0, and the time between Zig releases has typically been 6 to 9 months. That’s the deal you take when you stick to stable releases instead of following master. Well I don’t like that deal. I want my cake (a stable release) and to eat it too (fix bugs now), so let’s see how.</p><p>Let’s make an example that needs the now-broken <code>connectUnix</code> function. Docker s…</p>"
+    },
+    {
+      "link": "https://marler8997.github.io/blog/fixed-windows/",
+      "title": "I Fixed Windows Native Development",
+      "description": "Imagine you’re maintaining a native project. You use Visual Studio for building on Windows, so you do the responsible thing and list it as a dependency Build Requirements: Install Visual Studio If you’re lucky enough not to know this yet, I envy you. Unfortunately, at this point even Boromir knows… Well put Boromir What you may not realize is, you’ve actually signed up to be unpaid tech support for Microsoft’s “Visual Studio Installer”. You might notice GitHub Issues becoming less about your cod",
+      "date": "2026-01-26",
+      "topics": [],
+      "description_html": "<p>Imagine you’re maintaining a native project. You use Visual Studio for building on Windows, so you do the responsible thing and list it as a dependency</p><blockquote><p>Build Requirements: Install Visual Studio</p></blockquote><p>If you’re lucky enough not to know this yet, I envy you. Unfortunately, at this point even Boromir knows…</p><p></p><img src=\"https://marler8997.github.io/SimplyInstallVs.png\"> Well put Boromir<p></p><p>What you may not realize is, you’ve actually signed up to be unpaid tech support for Microsoft’s “Visual Studio Installer”. You might notice GitHub Issues becoming less about your code a…</p>"
+    },
+    {
+      "link": "https://marler8997.github.io/blog/god-mode/",
+      "title": "Creating a Programming Language and God Mode in a Couple weekends",
+      "description": "A couple weeks ago my gaming group wanted to play the game R.E.P.O , a hilarious co-op horror game. We’d played it many times before and had become accustomed to a mod that allowed us to share upgrades . These upgrades are crucial to surviving further into the game, but they require paying your very limited resources to buy and only apply to a single player. This made the upgrades a point of hostility that I didn’t enjoy much. It was enough of an annoyance that I was willing to help three other",
+      "date": "2025-11-18",
+      "topics": [
+        "godot",
+        "multiplayer-games"
+      ],
+      "description_html": "<p>A couple weeks ago my gaming group wanted to play the game <a href=\"https://store.steampowered.com/app/3241660/REPO/\">R.E.P.O</a>, a hilarious co-op horror game. We’d played it many times before and had become accustomed to a mod that allowed us to <strong>share upgrades</strong>. These upgrades are crucial to surviving further into the game, but they require paying your very limited resources to buy and only apply to a single player. This made the upgrades a point of hostility that I didn’t enjoy much. It was enough of an annoyance that I was willing to help three other “n…</p>"
+    }
+  ]
+}

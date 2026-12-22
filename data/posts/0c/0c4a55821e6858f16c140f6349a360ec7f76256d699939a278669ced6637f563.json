@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.legoktm.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.legoktm.com/2026/12/06/also-hardening-my-ssh-config-on-debian.html",
+      "title": "Also hardening my SSH config on Debian",
+      "description": "Given the recent cryptographic news, it feels that everyone has had roughly the same idea and begun hardening their SSH setups. Jonathan Carter wrote My SSH Hardening Config on Debian a few days ago; along that vein I'm writing about how I hardened my SSH setup in a quite different direction. Jonathan linked to sshaudit.com as a resource to test your configuration; here's the result I get: ...which is the result I was hoping for! That's the change I made: using Tailscale for access and firewalli",
+      "date": "2026-12-07",
+      "topics": [
+        "ssh"
+      ],
+      "description_html": "<p>Given the recent cryptographic news, it feels that everyone has had roughly the same idea and begun hardening their SSH setups. Jonathan Carter wrote <a href=\"https://jonathancarter.org/2026/12/04/my-ssh-hardening-config-on-debian/\">My SSH Hardening Config on Debian</a> a few days ago; along that vein I'm writing about how I hardened my SSH setup in a quite different direction.</p> <p>Jonathan linked to <a href=\"https://www.sshaudit.com/\">sshaudit.com</a> as a resource to test your configuration; here's the result I get:</p> <img src=\"https://blog.legoktm.com/images/sshaudit.png\"> <p>...which is the result I was hoping for! That's the change I made: using Tailscale for access and firewalli…</p>"
+    },
+    {
+      "link": "https://blog.legoktm.com/2026/11/15/most-rust-projects-dont-bundle-ca-roots.html",
+      "title": "Most Rust projects don't bundle CA roots",
+      "description": "In the fallout from the eMudhra certificate \"compromise\", there were a few posts going around discussing how Rust projects, with the specific example of uv , needed to issue releases with an updated bundled set of CA roots. For example, Michał Górny posted : Many #RustLang packages (think uv) also use a bundled certificate store. All these packages need a lockfile update and rebuilding, meaning downstream patching or new upstream release. So yes, everyone (including Gentoo users, because Rust do",
+      "date": "2026-11-15",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>In the fallout from the eMudhra certificate \"compromise\", there were a few posts going around discussing how Rust projects, with the specific example of <a href=\"https://docs.astral.sh/uv/\">uv</a>, needed to issue releases with an updated bundled set of CA roots.</p> <p>For example, Michał Górny <a href=\"https://social.treehouse.systems/@mgorny/117476539516487756\">posted</a>:</p> <blockquote> <p>Many #RustLang packages (think uv) also use a bundled certificate store. All these packages need a lockfile update and rebuilding, meaning downstream patching or new upstream release. So yes, everyone (including Gentoo users, because Rust does…</p></blockquote>"
+    },
+    {
+      "link": "https://blog.legoktm.com/2026/10/24/dont-let-a-security-emergency-go-to-waste.html",
+      "title": "Don't let a security emergency go to waste",
+      "description": "I shitposted about this on Mastodon earlier, but seriously, I think this is a unique opportunity where multiple internet security incidents have escaped containment and gone mainstream. Our non-tech friends and family are paying attention and may just be motivated enough to take basic digital security steps that at least I have been recommending for years. When my friends proactively asked me what they should be doing, I put together the following list: Update all of your devices, reboot, and en",
+      "date": "2026-10-24",
+      "topics": [
+        "security",
+        "tls"
+      ],
+      "description_html": "<p>I <a href=\"https://wikis.world/@legoktm/117479693718911167\">shitposted</a> about this on Mastodon earlier, but seriously, I think this is a unique opportunity where multiple internet security incidents have escaped containment and gone mainstream. Our non-tech friends and <a href=\"https://cloudisland.nz/@ehashman/117481992432596098\">family</a> are paying attention and may just be motivated enough to take basic digital security steps that at least I have been recommending for years.</p> <p>When my friends proactively asked me what they should be doing, I put together the following list:</p> <ol> <li>Update all of your devices, reboot, and en…</li></ol>"
+    }
+  ]
+}

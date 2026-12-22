@@ -1,0 +1,36 @@
+{
+  "url": "https://mighil.com/feed",
+  "posts": [
+    {
+      "link": "https://mighil.com/how-to-mount-a-storage-box-on-macos-with-rclone",
+      "title": "How to mount a storage box on macOS with rclone",
+      "description": "I'm mostly writing this down so I remember how I did it. Maybe someone else will find it useful too. I wanted my HostBrr storage box to show up as a regular folder in Finder, so I could browse, play and drag files in and out without opening an SFTP app every time. I set this up on my HostBrr box, but it should work on pretty much any storage box or server you can SSH into. This uses rclone's nfsmount , so you don't need to install any extra drivers or kernel extensions. Tested on macOS 27.3 with",
+      "date": "2026-12-19",
+      "topics": [
+        "filesystems"
+      ],
+      "description_html": "<p>I'm mostly writing this down so I remember how I did it. Maybe someone else will find it useful too. I wanted my HostBrr storage box to show up as a regular folder in Finder, so I could browse, play and drag files in and out without opening an SFTP app every time. I set this up on my HostBrr box, but it should work on pretty much any storage box or server you can SSH into. This uses rclone's <code>nfsmount</code>, so you don't need to install any extra drivers or kernel extensions. Tested on macOS 27.3 with…</p>"
+    },
+    {
+      "link": "https://mighil.com/how-to-run-qbittorrent-web-ui-on-a-hostbrr-storage-box",
+      "title": "How to run qBittorrent Web UI on a HostBrr storage box",
+      "description": "I wanted to see if I could get qBittorrent running directly on my HostBrr storage box without using another VPS just for it. The storage box already has terminal access, a decent amount of storage, and a regular Linux environment. The idea was to run qBittorrent-nox, access its Web UI, and save everything directly inside the existing media directory. There is one important thing to mention before getting into the commands. This article is for archival and educational purposes only. Running qBitt",
+      "date": "2026-12-18",
+      "topics": [
+        "file-transfer"
+      ],
+      "description_html": "<p>I wanted to see if I could get qBittorrent running directly on my HostBrr storage box without using another VPS just for it. The storage box already has terminal access, a decent amount of storage, and a regular Linux environment. The idea was to run qBittorrent-nox, access its Web UI, and save everything directly inside the existing media directory. </p> <p><img src=\"https://static.mighil.com/images/2026/1797600435381_hostbrr-qbittorrent-web-ui.webp\" alt=\"\"></p> <p>There is one important thing to mention before getting into the commands.</p> <blockquote> <p>This article is for archival and educational purposes only. Running qBitt…</p></blockquote>"
+    },
+    {
+      "link": "https://mighil.com/how-the-astrohonk-game-soundtrack-is-made",
+      "title": "How the Astrohonk game soundtrack is made",
+      "description": "Every song in Astrohonk is original, written from scratch for the game. The last post covered how the songs are typed in as text and played by a small synth in the browser while you play. That synth was made to play quietly behind the game, so it needed work before the songs could stand on their own as albums. The pulse waves got cleaner, the bitcrusher lost its fizz, and every song got a mix and master step. This post follows one track from start to finish: number 56, \"One Angry Goose (Main The",
+      "date": "2026-12-13",
+      "topics": [
+        "music",
+        "songs"
+      ],
+      "description_html": "<p><img src=\"https://mighil.com/static/ahmusic/m0-cover.png\" alt=\"\"></p> <p>Every song in Astrohonk is original, written from scratch for the game. The <a href=\"https://mighil.com/notes-from-building-astrohonk-game\">last post</a> covered how the songs are typed in as text and played by a small synth in the browser while you play.</p> <p>That synth was made to play quietly behind the game, so it needed work before the songs could stand on their own as albums. The pulse waves got cleaner, the bitcrusher lost its fizz, and every song got a mix and master step.</p> <p>This post follows one track from start to finish: number 56, \"One Angry Goose (Main The…</p>"
+    }
+  ]
+}

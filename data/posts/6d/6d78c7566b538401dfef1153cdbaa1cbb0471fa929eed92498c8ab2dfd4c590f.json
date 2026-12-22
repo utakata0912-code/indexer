@@ -1,0 +1,36 @@
+{
+  "url": "https://shambu.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://shambu.bearblog.dev/extract-samsung-health-data/",
+      "title": "Building a Personal Health Dashboard from Samsung Health",
+      "description": "I've had my reliable Samsung Galaxy Watch 4 now for almost 5 years and have been wearing it daily, even when I am asleep. As a result, it has collected a lot of health data. My parents (who live 10 time zones away) keep asking about my vitals, as tracked by the watch, almost every time I call them. Mostly because I don't reveal much about myself or how I am doing. They ask how many steps I've taken that day to see if I have been on the couch all day, how much sleep I got to see if something kept",
+      "date": "2026-07-02",
+      "topics": [
+        "health-tracking",
+        "watches"
+      ]
+    },
+    {
+      "link": "https://shambu.bearblog.dev/no-inbound-ssm-bastion-rds/",
+      "title": "I built a database bastion with no inbound ports. Is that actually secure?",
+      "description": "A bastion with no open ports I needed to reach a private Postgres database from my laptop, so I built a little bastion to tunnel through. The interesting thing about it is that it has no open ports at all. Nothing listens for inbound connections. You can't ssh to it. You can't reach it from the internet in any way. And when I'd finished, I felt safe. That feeling turned out to be mostly an illusion. Not entirely. The thing is better than the alternative. But the part of it I was proud of was not",
+      "date": "2026-06-11",
+      "topics": [
+        "ssh",
+        "security",
+        "firewalls"
+      ]
+    },
+    {
+      "link": "https://shambu.bearblog.dev/share-gpus-with-genv-and-docker/",
+      "title": "How to share Nvidia GPUs that don’t support MIG and when vGPU isn’t an option",
+      "description": "I recently had to build a system to share two Nvidia L40S GPUs (each with 48 GB of memory) among a group of users. The L40S does not support MIG (Multi-instance GPU) as it was designed as a PCIe-only GPU. Therefore, hardware slicing an individual GPU was not an option. Nvidia's vGPU was another option, but it would require separate per-GPU or per-user licensing, which did not make sense for a small academic setup. How can I share a couple of GPUs with a small group of users without MIG, using vG",
+      "date": "2025-11-16",
+      "topics": [
+        "gpu",
+        "nvidia"
+      ]
+    }
+  ]
+}

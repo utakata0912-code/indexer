@@ -1,0 +1,34 @@
+{
+  "url": "https://ep2aes.asis.sh/feed.xml",
+  "posts": [
+    {
+      "link": "https://ep2aes.asis.sh/log/2026/12/16/qrz-top-1000-30-day-leaderboard-analysis/",
+      "title": "Inside the Global Top 1,000: A 30-Day Statistical Analysis of QRZ.com Leaderboard Dynamics",
+      "description": "When I launched qrz-rank.asis.sh earlier this year, the goal was simple: look up a callsign’s live QRZ.com Logbook standing without manually paging through leaderboard tables. Since then, the backend has grown into a continuous telemetry pipeline—filtering out 8,157 empty or inactive logbook IDs ( qrz_empty_bids ), tracking 447,274 refined active operators across 251 countries and territories , and archiving 30,224,100 hourly rank samples between October 23 and December 16, 2026. With a complete",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>When I launched <a href=\"https://qrz-rank.asis.sh\">qrz-rank.asis.sh</a> earlier this year, the goal was simple: look up a callsign’s live QRZ.com Logbook standing without manually paging through leaderboard tables. Since then, the backend has grown into a continuous telemetry pipeline—filtering out <code>8,157</code> empty or inactive logbook IDs (<code>qrz_empty_bids</code>), tracking <strong><code>447,274</code> refined active operators</strong> across <strong><code>251</code> countries and territories</strong>, and archiving <strong><code>30,224,100</code> hourly rank samples</strong> between October 23 and December 16, 2026.</p> <p>With a complete, u…</p>"
+    },
+    {
+      "link": "https://ep2aes.asis.sh/log/2026/12/14/optimizing-ft8-lib-to-match-jt9-on-raspberry-pi/",
+      "title": "From Raw ft8_lib to Near-jt9 Performance on a Raspberry Pi: Bottlenecks, Bugs, and Benchmarks",
+      "description": "When I started building AutoPi8 —an autonomous, headless C++20 FT8/FT4 station daemon running on Raspberry Pi for EP2AES —my goal was straightforward: decode crowded HF bands in real time, stay strictly within the 15-second FT8 (and 7.5-second FT4) slot boundaries, and do it all without running the heavy WSJT-X GUI stack. For the underlying modem layer, I started with the open-source C99 library ft8_lib , created by Kārlis Goba ( YL3JG ) . ft8_lib was originally developed to bring FT8 and FT4 en",
+      "date": "2026-12-14",
+      "topics": [
+        "performance",
+        "benchmarks"
+      ],
+      "description_html": "<p>When I started building <strong>AutoPi8</strong>—an autonomous, headless C++20 FT8/FT4 station daemon running on Raspberry Pi for <strong>EP2AES</strong>—my goal was straightforward: decode crowded HF bands in real time, stay strictly within the 15-second FT8 (and 7.5-second FT4) slot boundaries, and do it all without running the heavy WSJT-X GUI stack.</p> <p>For the underlying modem layer, I started with the open-source C99 library <a href=\"https://github.com/kgoba/ft8_lib\"><strong><code>ft8_lib</code></strong></a>, created by <strong>Kārlis Goba (<code>YL3JG</code>)</strong>. <code>ft8_lib</code> was originally developed to bring FT8 and FT4 encoding…</p>"
+    },
+    {
+      "link": "https://ep2aes.asis.sh/log/2026/12/03/lab599-tx500-firmware-reverse-engineering-undocumented-cat/",
+      "title": "From Firmware Curiosity to Full Disassembly: Reverse Engineering the Lab599 TX-500 & Uncovering 10 Undocumented CAT Commands",
+      "description": "It started with a simple, nagging curiosity. Whenever you download a firmware update for the Lab599 TX-500 Discovery (like mtrx1.30.00.fw ), you get a ~246 KB binary blob that the updater pushes straight to the radio over serial—as I previously documented when building my native macOS firmware updater and disassembling Lab599’s official v1.2 updater . No release notes ever explain what lives inside that .fw container. Running strings returns random noise, and binwalk shrugs its shoulders. As som",
+      "date": "2026-12-03",
+      "topics": [
+        "firmware"
+      ],
+      "description_html": "<p>It started with a simple, nagging curiosity. Whenever you download a firmware update for the <strong>Lab599 TX-500 Discovery</strong> (like <code>mtrx1.30.00.fw</code>), you get a ~246 KB binary blob that the updater pushes straight to the radio over serial—as I previously documented when building <a href=\"https://ep2aes.asis.sh/log/2026/09/18/lab599-tx-500-native-macos-firmware-updater/\">my native macOS firmware updater</a> and <a href=\"https://ep2aes.asis.sh/log/2026/11/17/lab599-firmware-updater-v1-2-reverse-engineering/\">disassembling Lab599’s official v1.2 updater</a>.</p> <p>No release notes ever explain what lives inside that <code>.fw</code> container. Running <code>strings</code> returns random noise, and <code>binwalk</code> shrugs its shoulders. As someo…</p>"
+    }
+  ]
+}

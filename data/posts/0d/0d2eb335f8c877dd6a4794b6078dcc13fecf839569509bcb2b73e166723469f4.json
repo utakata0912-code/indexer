@@ -1,0 +1,35 @@
+{
+  "url": "https://www.someodd.zip/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "4-ch over Gopher",
+      "description": "I wrote a tiny open source 4-ch.net viewer that runs over Gopher . The interesting part is the format. It uses my gopher applet style: a README that is also a literate Haskell script . You run it directly: ./4_ch.md No build system. No framework. Just runghc . Writing it this way felt like a strange inversion of TDD. Instead of tests, the README comes first. The code exists to obey the explanation. “README-driven design.” This works especially well for: small scripts teaching Haskell self-docume",
+      "date": "2026-01-25",
+      "topics": [
+        "golang",
+        "haskell"
+      ]
+    },
+    {
+      "link": null,
+      "title": "The Missing Link in My TLS Chain",
+      "description": "I lost a few hours today to what looked like a cursed, haunted networking bug. Some people could reach https://gopher.someodd.zip just fine. Others got: “unable to get local issuer certificate” “unable to verify the first certificate” or Firefox HSTS hard failures. At first it smelled like DNS. Then IPv6. Then routers. Then ghosts. But the truth was smaller and more embarrassing. I was serving the wrong certificate file. Let’s Encrypt gives you four files: cert.pem - your site’s leaf certificate",
+      "date": "2026-01-25",
+      "topics": [
+        "tls",
+        "https"
+      ]
+    },
+    {
+      "link": null,
+      "title": "ChatGopherPT: talking to LLMs over Gopher",
+      "description": "I’m the bastard who brought Chinese AI to the pre-web Internet. I wanted a way to talk to a language model that felt closer to a daemon than a platform. So I put ollama behind Gopher, using DeepSeek’s models. Available here: gopher://gopher.someodd.zip/1/gateway/ollama/list ChatGopherPT runs on my own server. It exposes local models as a plain text Gopher menu, accepts a prompt, and streams the reply line by line. Port 70 in, text out. That is the whole interface. There are no accounts to create",
+      "date": "2026-01-20",
+      "topics": [
+        "llms",
+        "golang"
+      ]
+    }
+  ]
+}

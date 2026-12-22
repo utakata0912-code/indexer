@@ -1,0 +1,37 @@
+{
+  "url": "https://desired-state.leaflet.pub/rss",
+  "posts": [
+    {
+      "link": "https://desired-state.leaflet.pub/3mpvhzjwjlk2a",
+      "title": "Sätteri plugin that turns GitHub links into badges",
+      "description": "This post explains how to create a Sätteri plugin to transform Markdown links that link to GitHub users or organisations into beautiful badges. If you are looking for the equivalent Rehype plugin, check out this post . Create the plugin code This is the entire code for the Sätteri plugin: import { defineHastPlugin } from \"satteri\"; export function satteriGitHubBadgeLinks() { return defineHastPlugin({ name: \"github-badge-links\", element: { filter: [\"a\"], visit(node, ctx) { const href = node.prope",
+      "date": "2026-07-05",
+      "topics": [
+        "github"
+      ],
+      "description_html": "<p>This post explains how to create a <a href=\"https://satteri.bruits.org/docs/plugins/\">Sätteri plugin</a> to transform Markdown links that link to GitHub users or organisations into beautiful badges.</p> <p>If you are looking for the equivalent Rehype plugin, check out <a href=\"https://desired-state.leaflet.pub/3mpvgufpwwk2m\">this post</a>.</p> <h2>Create the plugin code</h2> <p>This is the entire code for the Sätteri plugin:</p> <pre><code>import { defineHastPlugin } from \"satteri\";\n\nexport function satteriGitHubBadgeLinks() {\n  return defineHastPlugin({\n    name: \"github-badge-links\",\n    element: {\n      filter: [\"a\"],\n      visit(node, ctx) {\n        const href = node.proper…</code></pre>"
+    },
+    {
+      "link": "https://desired-state.leaflet.pub/3mpvwzmluok2z",
+      "title": "Recommended Git Config",
+      "description": "In order to optimize my git workflow, specifically for GitHub, I present you with some configs and tricks that I set up. Automatic rebase Since I like to keep my commit history linear, I personally prefer to rebase instead of merge when I pull new changes from the remote repository. This means that if I run git pull , it will not perform a fetch and merge but rather a fetch followed by a rebase , which results in my local commits being automatically included on top of the remote commits coming i",
+      "date": "2026-03-08",
+      "topics": [
+        "git",
+        "github-actions"
+      ],
+      "description_html": "<p>In order to optimize my git workflow, specifically for GitHub, I present you with some configs and tricks that I set up.</p> <h2>Automatic rebase</h2> <p>Since I like to keep my commit history linear, I personally prefer to rebase instead of merge when I pull new changes from the remote repository. This means that if I run <code>git pull</code>, it will not perform a <code>fetch</code> and <code>merge</code> but rather a <code>fetch</code> followed by a <code>rebase</code>, which results in my local commits being automatically included on top of the remote commits coming in.…</p>"
+    },
+    {
+      "link": "https://desired-state.leaflet.pub/3mpvwhvlubs2z",
+      "title": "Uncommon Git Commands",
+      "description": "I like to use the git CLI. I have tried UIs like GitKraken, Fork or GitHub Desktop. I don't like them. The majority of commands can be remembered after a short amount of time because you use them daily. However, there are some commands you only need here and there, which makes them really difficult to memorize. Every time I need them, I haven't used them for so long that I forget which option it was. Then I have to look them up again, feeling frustrated and uncool for not knowing Git by heart. I",
+      "date": "2026-03-08",
+      "topics": [
+        "git",
+        "command-line"
+      ],
+      "description_html": "<p>I like to use the <code>git</code> CLI. I have tried UIs like GitKraken, Fork or GitHub Desktop. I don't like them.</p> <p>The majority of commands can be remembered after a short amount of time because you use them daily. However, there are some commands you only need here and there, which makes them really difficult to memorize. Every time I need them, I haven't used them for so long that I forget which option it was. Then I have to look them up again, feeling frustrated and uncool for not knowing Git by heart. I…</p>"
+    }
+  ]
+}

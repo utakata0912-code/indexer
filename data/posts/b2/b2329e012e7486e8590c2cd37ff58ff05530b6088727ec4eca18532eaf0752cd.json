@@ -1,0 +1,33 @@
+{
+  "url": "https://sfalken.tech/index.xml",
+  "posts": [
+    {
+      "link": "https://sfalken.tech/posts/2026-10-05-fossy-kde/",
+      "title": "2026-10-05 Fossy Camp KDE",
+      "description": "Camp KDE at FOSSY 2026: Vancouver Edition I just got to writing this blog post, regarding FOSSY 2026 in Vancouver, where I co-ran the Camp KDE track, gave a talk, sat on a panel, and spent a decent chunk of the weekend standing behind a table full of stickers. Here’s how it went. The Camp KDE booth at FOSSY 2026 with everyone who helped out",
+      "date": "2026-10-05",
+      "topics": [],
+      "description_html": "<h1>Camp KDE at FOSSY 2026: Vancouver Edition</h1> <p>I just got to writing this blog post, regarding FOSSY 2026 in Vancouver, where I co-ran the Camp KDE track, gave a talk, sat on a panel, and spent a decent chunk of the weekend standing behind a table full of stickers. Here’s how it went.</p> <img src=\"https://sfalken.tech/img/2026-10-05/PXL_20260809_201224507.jpg\" alt=\"The Camp KDE booth at FOSSY 2026 with everyone who helped out\"> <p>The Camp KDE booth at FOSSY 2026 with everyone who helped out</p>"
+    },
+    {
+      "link": "https://sfalken.tech/posts/2026-07-02-per-container-atuin-history/",
+      "title": "2026-07-02 Per Container Atuin History",
+      "description": "Separating Atuin shell history per Distrobox container By default Atuin keeps a single shell history database in ~/.local/share/atuin , since home directories are shared into every Distrobox container, that means every container is dumping its history into the same database. That’s not great — history from one distrobox ends up mixed in with others. The fix is to give each container its own Atuin data directory, keyed off the container name, while leaving the host with the original untouched dat",
+      "date": "2026-07-02",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<h1>Separating Atuin shell history per Distrobox container</h1> <p>By default Atuin keeps a single shell history database in <code>~/.local/share/atuin</code>, since home directories are shared into every Distrobox container, that means every container is dumping its history into the <em>same</em> database. That’s not great — history from one distrobox ends up mixed in with others.</p> <p>The fix is to give each container its own Atuin data directory, keyed off the container name, while leaving the host with the original untouched data…</p>"
+    },
+    {
+      "link": "https://sfalken.tech/posts/2025-12-12-notes-to-remember/",
+      "title": "2025-12-12 Notes to Remember",
+      "description": "openSUSE Kernel cmdline INSECURE=1 to boot test ISO’s without signed repositories on the image Build ProductBuilder images outside of openSUSE:Factory Grab the following packages 000product installation-images skelcd-control-* Example repository configuration for building: <project name=\"home:sfalken:kalpa:images\"> <title>Kalpa Images Devel Project</title> <description/> <person userid=\"sfalken\" role=\"bugowner\"/> <person userid=\"sfalken\" role=\"maintainer\"/> <build> <disable arch=\"i586\"/> <disabl",
+      "date": "2025-12-12",
+      "topics": [
+        "secure-boot"
+      ],
+      "description_html": "<h1>openSUSE</h1> <p>Kernel cmdline <code>INSECURE=1</code> to boot test ISO’s without signed repositories on the image</p> <h2>Build ProductBuilder images outside of openSUSE:Factory</h2> <p>Grab the following packages <code>000product</code> <code>installation-images</code> <code>skelcd-control-*</code></p> <p>Example repository configuration for building:</p> <pre><code>&lt;project name=\"home:sfalken:kalpa:images\"&gt;\n  &lt;title&gt;Kalpa Images Devel Project&lt;/title&gt;\n  &lt;description/&gt;\n  &lt;person userid=\"sfalken\" role=\"bugowner\"/&gt;\n  &lt;person userid=\"sfalken\" role=\"maintainer\"/&gt;\n  &lt;build&gt;\n    &lt;disable arch=\"i586\"/&gt;\n    &lt;disabl…</code></pre>"
+    }
+  ]
+}

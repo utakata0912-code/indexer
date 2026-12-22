@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.chaospixel.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.chaospixel.com/linux/2026/10/ceph-osd-removal-or-replace.html",
+      "title": "Removing and Replacing Ceph OSDs",
+      "description": "Removing and Replacing Ceph OSDs: orch osd rm , rm , destroy and purge Explained Ceph has five commands that sound like they remove an OSD: ceph orch osd rm ceph orch osd rm --replace ceph osd rm ceph osd destroy ceph osd purge They do different things, and picking the wrong one can leave orphaned daemons, stale keys, an OSD ID you can’t reuse, or a second round of rebalancing. TL;DR Goal cephadm cluster Classic cluster (packages + systemd) Remove an OSD permanently ceph orch osd rm <id> --zap c",
+      "date": "2026-10-03",
+      "topics": [
+        "system-cleanup"
+      ],
+      "description_html": "<h1>Removing and Replacing Ceph OSDs: <code>orch osd rm</code>, <code>rm</code>, <code>destroy</code> and <code>purge</code> Explained</h1> <p>Ceph has five commands that sound like they remove an OSD:</p> <ul> <li><code>ceph orch osd rm</code></li> <li><code>ceph orch osd rm --replace</code></li> <li><code>ceph osd rm</code></li> <li><code>ceph osd destroy</code></li> <li><code>ceph osd purge</code></li> </ul> <p>They do different things, and picking the wrong one can leave orphaned daemons, stale keys, an OSD ID you can’t reuse, or a second round of rebalancing.</p> <h2>TL;DR</h2> <table> <thead> <tr> <th>Goal</th> <th>cephadm cluster</th> <th>Classic cluster (packages + systemd)</th> </tr> </thead> <tbody> <tr> <td>Remove an OSD permanently</td> <td><code>ceph orch osd rm &lt;id&gt; --zap</code></td> <td><code>cep…</code></td></tr></tbody></table>"
+    },
+    {
+      "link": "https://blog.chaospixel.com/linux/2026/04/debian-lxc-with-libvirt.html",
+      "title": "A Minimal Debian Trixie VPS with libvirt + LXC for Linux containers",
+      "description": "I recently rebuilt my personal VPS and wanted something small, simple, and easy to reason about. No Docker, no Kubernetes, no overlay networks — just a handful of isolated environments on a single host, each looking and feeling like its own little Debian box. This post walks through the setup I ended up with: a Debian Trixie host running libvirt-lxc containers that share the host’s network namespace and bind directly to the host NIC over IPv6. Goals Before diving in, here is what I wanted out of",
+      "date": "2026-04-10",
+      "topics": [
+        "containers",
+        "docker",
+        "virtualization"
+      ],
+      "description_html": "<p>I recently rebuilt my personal VPS and wanted something small, simple, and easy to reason about. No Docker, no Kubernetes, no overlay networks — just a handful of isolated environments on a single host, each looking and feeling like its own little Debian box.</p> <p>This post walks through the setup I ended up with: a Debian Trixie host running <a href=\"https://libvirt.org/drvlxc.html\">libvirt-lxc</a> containers that share the host’s network namespace and bind directly to the host NIC over IPv6.</p> <h2>Goals</h2> <p>Before diving in, here is what I wanted out of…</p>"
+    },
+    {
+      "link": "https://blog.chaospixel.com/photography/2026/04/artworkphoto-chapelle-de-la-madeleine.html",
+      "title": "Chapelle de la Madeleine",
+      "description": "France 2024 Copyright: Daniel Vogelbacher Capture settings",
+      "date": "2026-04-05",
+      "topics": [],
+      "description_html": "<p>France 2024</p> <p><em>Copyright:</em> Daniel Vogelbacher</p> <h4>Capture settings</h4>"
+    }
+  ]
+}

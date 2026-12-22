@@ -1,0 +1,36 @@
+{
+  "url": "https://www.malachisoord.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.malachisoord.com/2026/12/19/securing-home-assistant-with-mtls/",
+      "title": "Securing Home Assistant with mutual TLS (mTLS)",
+      "description": "If you expose Home Assistant to the internet, mutual TLS (mTLS) lets you require every client to present a certificate before a request gets through. Unlike standard TLS, where only the server proves its identity, the client has to prove its identity too. This post covers why you’d want it and how to set it up with Cloudflare. Why mTLS? Suppose you’re running haaska , an Alexa-to-Home Assistant bridge, on AWS Lambda. Your Home Assistant URL is public, and the only thing protecting it is a long-l",
+      "date": "2026-12-19",
+      "topics": [
+        "tls"
+      ],
+      "description_html": "<p>If you expose Home Assistant to the internet, mutual TLS (mTLS) lets you require every client to present a certificate before a request gets through. Unlike standard TLS, where only the server proves its identity, the client has to prove its identity too. This post covers why you’d want it and how to set it up with Cloudflare.</p> <h2>Why mTLS?</h2> <p>Suppose you’re running <a href=\"https://github.com/inverse/haaska\">haaska</a>, an Alexa-to-Home Assistant bridge, on AWS Lambda. Your Home Assistant URL is public, and the only thing protecting it is a long-li…</p>"
+    },
+    {
+      "link": "https://www.malachisoord.com/2026/12/15/cert-host-scraper/",
+      "title": "Cert Host Scraper",
+      "description": "Every publicly trusted TLS certificate gets logged in certificate transparency (CT) logs, and anyone can search them. That’s great for auditing, but it also means every subdomain that ever got a certificate is out there in public, including the staging box and the admin panel someone forgot about. I wanted a quick way to pull that list for a keyword and see which hosts are still alive, so I wrote cert-host-scraper . What It Does Give it a keyword and it searches a CT log provider, either crt.sh",
+      "date": "2026-12-15",
+      "topics": [
+        "web-scraping",
+        "tls"
+      ],
+      "description_html": "<p>Every publicly trusted TLS certificate gets logged in certificate transparency (CT) logs, and anyone can search them. That’s great for auditing, but it also means every subdomain that ever got a certificate is out there in public, including the staging box and the admin panel someone forgot about. I wanted a quick way to pull that list for a keyword and see which hosts are still alive, so I wrote <a href=\"https://github.com/inverse/cert-host-scraper\">cert-host-scraper</a>.</p> <h2>What It Does</h2> <p>Give it a keyword and it searches a CT log provider, either <a href=\"https://crt.sh\">crt.sh</a> o…</p>"
+    },
+    {
+      "link": "https://www.malachisoord.com/2026/09/20/reset-emqx-admin-password/",
+      "title": "Reset EMQX admin password",
+      "description": "I recently forgot the password for the admin dashboard on my EMQX instance running on Home Assistant OS and needed to reset it. Thankfully EMQX ships a built-in CLI that makes this easy without restarting anything. First, shell into the running EMQX container. Since addons use a unique ID you can look it up by filtering the running containers: docker exec -it $( docker ps --format json | jq -r -c 'select( .Names | contains(\"emqx\")).ID' ) bash Then reset the password for the default admin user: /",
+      "date": "2026-09-19",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<p>I recently forgot the password for the admin dashboard on my EMQX instance running on Home Assistant OS and needed to reset it.</p> <p>Thankfully EMQX ships a built-in CLI that makes this easy without restarting anything.</p> <p>First, shell into the running EMQX container. Since addons use a unique ID you can look it up by filtering the running containers:</p> <pre><code>docker exec -it $(docker ps --format json | jq -r -c 'select( .Names | contains(\"emqx\")).ID') bash\n</code></pre> <p>Then reset the password for the default <code>admin</code> user:</p> <pre><code>/op…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://blog.mathieui.net/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.mathieui.net/slixmpp-1-18.html",
+      "title": "slixmpp v1.18.0",
+      "description": "Here is a new version for slixmpp, the python XMPP library. The highlight of this release is a fix for a possible man-in-the-middle, so I encourage everyone to upgrade, or apply a patch against their old version if required. Thanks to all contributors for this release! Security Handling of the error in previous versions would allow attackers to redirect the stream before STARTTLS. Direct TLS (added in slixmpp 1.10.0 and preferred) is not affected. The fixed code does not change the domain for wh",
+      "date": "2026-11-28",
+      "topics": [
+        "tls"
+      ]
+    },
+    {
+      "link": "https://blog.mathieui.net/tinc-notes.html",
+      "title": "Tinc notes",
+      "description": "Tinc is my VPN solution of choice, despite wireguard being the go-to option these days: It is ridiculously easy to setup (I have a set of ansible roles that do it trivially, used to be public but LLM scrapers want to kill my forgejo). Configuration is a breeze, you only need to generate keys and drop one config file per host. Its dynamic mesh routing means that if a node exists, it will be reachable, no questions asked; this is the killer feature for me, I don’t have to actually think about rout",
+      "date": "2026-08-03",
+      "topics": [
+        "vpn",
+        "networking"
+      ]
+    },
+    {
+      "link": "https://blog.mathieui.net/slixmpp-1-17.html",
+      "title": "slixmpp v1.17.0",
+      "description": "Here is a new version for slixmpp, the python XMPP library. This release has one major deprecation, two bug fixes, several new features as well as plenty of improvements under the hood. Thanks to everyone involved! Deprecations Using BaseXMPP.__getitem__ , which usually translates to the xmpp[\"xep_XXXX\"] pattern in the code, is now deprecated. The proper way is using the plugin attribute for the exact same effect: xmpp.plugin[\"xep_XXXX\"] . This allows proper type checking of plugin usage. The ve",
+      "date": "2026-07-08",
+      "topics": [
+        "python"
+      ]
+    }
+  ]
+}

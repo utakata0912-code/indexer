@@ -1,0 +1,33 @@
+{
+  "url": "https://carloscarrasco.com/index.xml",
+  "posts": [
+    {
+      "link": "https://carloscarrasco.com/nimby-rails-october-2026/",
+      "title": "NIMBY Rails devblog 2026-10",
+      "description": "Pax commuters The theme for v1.20 is a rework and improvement of pax mechanics, and the first item was implementing pax commuters. In v1.20, when a pax spawns, there’s a chance it does so as a commuter pax. These pax store two extra bits of information: a flag that indicates they are a commuter on the arrival trip, and the time they plan to start their return trip. During their trip they are otherwise normal pax with no special rules or preferences. But on arriving to their destination, rather t",
+      "date": "2026-10-29",
+      "topics": [],
+      "description_html": "<h2>Pax commuters</h2> <p>The theme for v1.20 is a rework and improvement of pax mechanics, and the first item was implementing pax commuters. In v1.20, when a pax spawns, there’s a chance it does so as a commuter pax. These pax store two extra bits of information: a flag that indicates they are a commuter on the arrival trip, and the time they plan to start their return trip. During their trip they are otherwise normal pax with no special rules or preferences. But on arriving to their destination, rather t…</p>"
+    },
+    {
+      "link": "https://carloscarrasco.com/nimby-rails-may-2026/",
+      "title": "NIMBY Rails devblog 2026-05",
+      "description": "Raster layers After successfully implementing loading and rendering of a new vector layer in MLT format inside a PMTiles container, it was time to do the same with the raster layers. The idea was to analyze the 4 raster layers bundled with the game (land, relief, population and buildup), decide to use a newer of different dataset (or not), and use some existing industry tool to convert the dataset to a PMTiles container with the tiles in some standard image format. But none of these goals ended",
+      "date": "2026-05-29",
+      "topics": [
+        "ruby-on-rails"
+      ],
+      "description_html": "<h3>Raster layers</h3> <p>After successfully implementing loading and rendering of a new vector layer in MLT format inside a PMTiles container, it was time to do the same with the raster layers. The idea was to analyze the 4 raster layers bundled with the game (land, relief, population and buildup), decide to use a newer of different dataset (or not), and use some existing industry tool to convert the dataset to a PMTiles container with the tiles in some standard image format. But none of these goals ended…</p>"
+    },
+    {
+      "link": "https://carloscarrasco.com/nimby-rails-march-2026/",
+      "title": "NIMBY Rails devblog 2026-03",
+      "description": "New train motion integration loop Simulation games use the concept of “time slice” to advance the time of a simulation. At the start of processing a new simulation frame, a clock is simulated which advances a certain amount of time, and the various simulation systems also change the state of the simulation based on the elapsed time for the given frame, starting from the current state and using the elapsed time as the input (and also player input). There’s a variety of approaches to pick the elap",
+      "date": "2026-03-31",
+      "topics": [
+        "simulations"
+      ],
+      "description_html": "<h2>New train motion integration loop</h2> <p>Simulation games use the concept of “time slice” to advance the time of a simulation. At the start of processing a new simulation frame, a clock is simulated which advances a certain amount of time, and the various simulation systems also change the state of the simulation based on the elapsed time for the given frame, starting from the current state and using the elapsed time as the input (and also player input).</p> <p>There’s a variety of approaches to pick the elap…</p>"
+    }
+  ]
+}

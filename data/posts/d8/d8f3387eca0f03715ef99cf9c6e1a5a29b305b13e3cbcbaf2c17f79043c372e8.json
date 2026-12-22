@@ -1,0 +1,37 @@
+{
+  "url": "http://mangelmaxime.fr/feed.xml",
+  "posts": [
+    {
+      "link": "https://mangelmaxime.fr/blog/2026/dotnet-tool-startup/",
+      "title": "From 170 ms to 11 ms: chasing the startup time of a .NET tool",
+      "description": "Lately, I have been taking the time to work on a new library to build CLIs with great UX (User Experience). More on it in a future post. To try it, I decided to port ShipIt , my release tool for .NET projects ( the introduction post ), to it. I needed to make it as fast as possible, so completion for commands and options feels instantaneous. While doing that, I discovered that even compiled with Native AOT, ShipIt might not start fast enough when run the standard way, as a local tool with dotnet",
+      "date": "2026-12-10",
+      "topics": [
+        "dotnet",
+        "command-line"
+      ],
+      "description_html": "<p>Lately, I have been taking the time to work on a new library to build CLIs with great UX (User Experience). More on it in a future post.</p> <p>To try it, I decided to port <a href=\"https://github.com/easybuild-org/EasyBuild.ShipIt\">ShipIt</a>, my release tool for .NET projects (<a href=\"https://mangelmaxime.fr/blog/2026/releasing-with-easybuild-shipit/\">the introduction post</a>), to it. I needed to make it as fast as possible, so completion for commands and options feels instantaneous.</p> <p>While doing that, I discovered that even compiled with Native AOT, ShipIt might not start fast enough when run the standard way, as a local tool with <code>dotnet sh…</code></p>"
+    },
+    {
+      "link": "https://mangelmaxime.fr/blog/2026/releasing-with-easybuild-shipit/",
+      "title": "EasyBuild.ShipIt: versions and changelogs from your commits",
+      "description": "EasyBuild.ShipIt turns your commit history into versions, changelogs and release pull requests. It is a .NET tool. For each project, it computes the next version from your commits, writes the changelog entry and opens a pull request for the release. When you merge that pull request, your workflow publishes the packages. Try it Terminal dotnet tool install EasyBuild.ShipIt dotnet shipit init changelog dotnet shipit --dry-run init changelog creates a minimal CHANGELOG.md . --dry-run shows what Shi",
+      "date": "2026-12-10",
+      "topics": [
+        "git",
+        "version-control"
+      ],
+      "description_html": "<p>EasyBuild.ShipIt turns your commit history into versions, changelogs and release pull requests.</p> <p>It is a .NET tool. For each project, it computes the next version from your commits, writes the changelog entry and opens a pull request for the release. When you merge that pull request, your workflow publishes the packages.</p> <h2>Try it<a href=\"https://mangelmaxime.fr/blog/2026/releasing-with-easybuild-shipit/#try-it\"></a></h2> Terminal<pre><code>dotnet tool install EasyBuild.ShipIt\ndotnet shipit init changelog\ndotnet shipit --dry-run\n</code></pre> <p><code>init changelog</code> creates a minimal <code>CHANGELOG.md</code>. <code>--dry-run</code> shows what ShipI…</p>"
+    },
+    {
+      "link": "https://mangelmaxime.fr/blog/2026/fable-repl-5/",
+      "title": "Fable REPL 5, a full rewrite",
+      "description": "Fable compiles F# to JavaScript and other languages, and the Fable REPL lets you try it in your browser, with nothing to install. I had wanted to rework the REPL for a long time. The previous version used an outdated build system, and it could no longer load external libraries, which limited the examples we could show. Monaco , the editor from Visual Studio Code that it used, was also a pain to deal with. This was also a good opportunity to use Fable.Ripple , my reactive UI library for Fable ( t",
+      "date": "2026-12-04",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>Fable compiles F# to JavaScript and other languages, and the <a href=\"https://fable.io/repl/\">Fable REPL</a> lets you try it in your browser, with nothing to install.</p> <p>I had wanted to rework the REPL for a long time. The previous version used an outdated build system, and it could no longer load external libraries, which limited the examples we could show. <a href=\"https://github.com/microsoft/monaco-editor\">Monaco</a>, the editor from Visual Studio Code that it used, was also a pain to deal with.</p> <p>This was also a good opportunity to use <a href=\"https://github.com/fable-hub/Fable.Ripple\">Fable.Ripple</a>, my reactive UI library for Fable (<a href=\"https://mangelmaxime.fr/blog/2026/introducing-fable-ripple/\">the…</a></p>"
+    }
+  ]
+}

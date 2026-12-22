@@ -1,0 +1,35 @@
+{
+  "url": "https://higheranddeeper.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://higheranddeeper.bearblog.dev/jj-is-life/",
+      "title": "jj is life",
+      "description": "I can't express how happy I am to have found and adopted jj. For a long time I was a mercurial guy, but it always felt slow and didn't invite experimentation. Then git, much arcana, have you tried throwing away your repository and starting over again? JJ is different. Oh, this needs to have been done before this merge. Hey, I'd like to go a different way. No problem. Nah, let's go back. Let's try this merge the other way. Would it be better if this edit happened before that one? And it's all so",
+      "date": "2026-05-13",
+      "topics": [
+        "jj-vcs",
+        "git",
+        "merging"
+      ],
+      "description_html": "<p>I can't express how happy I am to have found and adopted jj.</p> <p>For a long time I was a mercurial guy, but it always felt slow and didn't invite experimentation.</p> <p>Then git, much arcana, have you tried throwing away your repository and starting over again?</p> <p>JJ is different. Oh, this needs to have been done before this merge. Hey, I'd like to go a different way. No problem. Nah, let's go back. Let's try this merge the other way. Would it be better if this edit happened before that one?</p> <p>And it's all so…</p>"
+    },
+    {
+      "link": "https://higheranddeeper.bearblog.dev/jj-icdiff/",
+      "title": "jj and icdiff",
+      "description": "Since it wasn't that obvious 1 from the website that you need to define a merge-tools section to get a diff tool up and running for jj, this is what you need in .config/jj/config.toml [merge-tools.icdiff] diff-args = [ \"$left\", \"$right\", \"-r\"] then you can do jj diff --tool icdiff https://jj-vcs.github.io/jj/latest/config/#generating-diffs-by-external-command - its' very obvious when you search for diff.tool instead of diff-tool. ↩",
+      "date": "2026-05-13",
+      "topics": [],
+      "description_html": "<p>Since it wasn't that obvious <a href=\"https://higheranddeeper.bearblog.dev/jj-icdiff/#fn-1\">1</a> from the website that you need to define a merge-tools section to get a diff tool up and running for jj, this is what you need in .config/jj/config.toml</p> <pre>[merge-tools.icdiff]\ndiff-args = [ \"$left\", \"$right\", \"-r\"]\n</pre> <p>then you can do <code>jj diff --tool icdiff</code></p> <ol> <li><p><a href=\"https://jj-vcs.github.io/jj/latest/config/#generating-diffs-by-external-command\">https://jj-vcs.github.io/jj/latest/config/#generating-diffs-by-external-command</a> - its' very obvious when you search for diff.tool instead of diff-tool.<a href=\"https://higheranddeeper.bearblog.dev/jj-icdiff/#fnref-1\">↩</a></p></li> </ol> "
+    },
+    {
+      "link": "https://higheranddeeper.bearblog.dev/bambu-studio-in-nixos-2311/",
+      "title": "Bambu-studio in nixos 23.11",
+      "description": "If you want to run bambu-studio in nixos 23.11, you'll find it only packaged for the (current) unstable. And running that with nix run nixpkgs/master#bambu-studio , all you get is empty windows. You'll need to export WEBKIT_DISABLE_DMABUF_RENDERER=1 to actually see something. Here's a nixpkgs overlay, assuming you have added a recent nixpkgs commit as nixpkgs_for_bambu as as input: ( final : prev : { bambu-studio = let unwrapped = ( import nixpkgs_for_bambu { inherit ( prev ) system ;}) . bambu",
+      "date": "2024-03-25",
+      "topics": [
+        "nix"
+      ],
+      "description_html": "<p>If you want to run bambu-studio in nixos 23.11, you'll find it only packaged for the (current) unstable. And running that with <code>nix run nixpkgs/master#bambu-studio</code>, all you get is empty windows.</p> <p>You'll need to export <code>WEBKIT_DISABLE_DMABUF_RENDERER=1</code> to actually see something.</p> <p>Here's a nixpkgs overlay, assuming you have added a recent nixpkgs commit as nixpkgs_for_bambu as as input:</p> <pre>(\n\tfinal: prev: {\n\t  bambu-studio = let\n\t\tunwrapped = (import nixpkgs_for_bambu {inherit (prev) system;}).bambu-studio;\n\t  in…</pre>"
+    }
+  ]
+}

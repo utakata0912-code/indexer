@@ -1,0 +1,36 @@
+{
+  "url": "https://magarcia.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://magarcia.io/using-claude-code-agent-teams-for-incident-investigation/",
+      "title": "Using Claude Code Agent Teams for Incident Investigation",
+      "description": "Last week we had a production incident at work. Services were failing, pods were restarting, and the on-call channel was filling up fast. I decided to try something I hadn't used in a real scenario before: Claude Code's agent teams feature. The result surprised me. With a single, unstructured prompt and a few MCP integrations, Claude self-organized a parallel investigation that identified the root cause in minutes. Agent teams: parallel Claude sessions that talk to each other Claude Code has an",
+      "date": "2026-03-02",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://magarcia.io/stop-hardcoding-secrets-in-your-zshrc/",
+      "title": "Moving Shell Secrets from .zshrc to 1Password CLI",
+      "description": "I keep my shell config in a dotfiles repo so I can track changes in git. But a few API keys needed to be available at shell startup, and hardcoding them in .zshrc wasn't an option. So I loaded them from a separate .env file — one that stayed out of the repo. The secrets were still plaintext, just in a different file. One wrong git add and they'd be in history. Then I thought: 1Password could handle this. I moved the keys there and now load them at shell startup with op inject — one call, biometr",
+      "date": "2026-02-20",
+      "topics": [
+        "zsh",
+        "secrets-management",
+        "password-managers"
+      ]
+    },
+    {
+      "link": "https://magarcia.io/your-test-output-is-burning-tokens/",
+      "title": "Your Test Output Is Burning Tokens: Taming Verbose Reporters for AI Agents",
+      "description": "Test runners like Jest and Vitest ship with reporters designed for humans watching terminals. Every file gets a line: PASS src/components/Button.test.tsx PASS src/components/Card.test.tsx PASS src/components/Dialog.test.tsx PASS src/components/Dropdown.test.tsx PASS src/utils/format.test.ts PASS src/utils/date.test.ts ... (200 more lines) FAIL src/components/Nav.test.tsx ● Nav > renders active state Expected: \"active\" Received: \"inactive\" For a developer at their terminal, scrolling green text r",
+      "date": "2026-02-09",
+      "topics": [
+        "ai-coding",
+        "testing"
+      ]
+    }
+  ]
+}

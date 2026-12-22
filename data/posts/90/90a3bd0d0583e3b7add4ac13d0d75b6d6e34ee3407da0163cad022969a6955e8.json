@@ -1,0 +1,36 @@
+{
+  "url": "https://guysrd.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://guysrd.github.io/vr-llm-observations-2026-dec",
+      "title": "Vulnerability Research LLM Observations for December 2026",
+      "description": "A couple of days ago I published my LLM observations with a specific emphasis on Vulnerability Research on Twitter . The post got a bit of traffic, which was nice but not why I posted it. I wanted to hear where people disagree with me. LLM and especially LLM with Cyber is moving fast nowadays. Last March I did not believe a local open weight model or a frontier model can reliably exploit the epoll uaf I wrote about . Nine months have passed and I now believe, though I have not tried it on that b",
+      "date": "2026-12-14",
+      "topics": [
+        "llms",
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p>A couple of days ago I published my LLM observations with a specific emphasis on Vulnerability Research on <a href=\"https://x.com/Shiftreduce/status/2131812586345910581\">Twitter</a>. The post got a bit of traffic, which was nice but not why I posted it. I wanted to hear where people disagree with me.</p> <p>LLM and especially LLM with Cyber is moving fast nowadays. Last March I did not believe a local open weight model or a frontier model can reliably exploit the <a href=\"https://guysrd.github.io/epoll-uaf\">epoll uaf I wrote about</a>. Nine months have passed and I now believe, though I have not tried it on that bug…</p>"
+    },
+    {
+      "link": "https://guysrd.github.io/epoll-uaf-agent",
+      "title": "I handed the epoll UAF to an agent",
+      "description": "In the last post I burned a few weeks on Nicholas’s epoll graph-walker UAF, got a constrained write but I never turned it into anything. That bug was a blind write into a freed eventpoll and I did not try to turn it into an infoleak, so the only strategy I had was PTE corruption and the timing never lined up. So I did something a little different. I took a sibling bug in the same file, pointed Claude at my Pixel 10 over adb, and let it drive. Everything below the entire port to Frankel, every of",
+      "date": "2026-07-13",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<p>In <a href=\"https://guysrd.github.io/epoll-uaf\">the last post</a> I burned a few weeks on Nicholas’s epoll graph-walker UAF, got a constrained write but I never turned it into anything. That bug was a <em>blind</em> write into a freed <code>eventpoll</code> and I did not try to turn it into an infoleak, so the only strategy I had was PTE corruption and the timing never lined up.</p> <p>So I did something a little different. I took a <em>sibling</em> bug in the same file, pointed Claude at my Pixel 10 over adb, and let it drive. <strong>Everything below the entire port to Frankel, every of…</strong></p>"
+    },
+    {
+      "link": "https://guysrd.github.io/rtmutex",
+      "title": "futex: remove_waiter stack uaf",
+      "description": "This post describes a stack uaf in the Linux futex subsystem, sitting in the code since 2011 and patched in April 2026. It allowed any adversary with an untrusted SELinux context to elevate privileges with the right magic. I did not reach code execution with it, I only managed to trigger it and shared my thoughts on the journey, I hope you’d like it. LLM Technical summary A stack use after free in `remove_waiter()` in `kernel/locking/rtmutex.c`. The function clears `current->pi_blocked_on` but o",
+      "date": "2026-06-13",
+      "topics": [
+        "linux-kernel"
+      ],
+      "description_html": "<p>This post describes a stack uaf in the Linux futex subsystem, sitting in the code since 2011 and patched in April 2026. It allowed any adversary with an untrusted SELinux context to elevate privileges with the right magic. I did not reach code execution with it, I only managed to trigger it and shared my thoughts on the journey, I hope you’d like it.</p> LLM Technical summary A stack use after free in `remove_waiter()` in `kernel/locking/rtmutex.c`. The function clears `current-&gt;pi_blocked_on` but o…"
+    }
+  ]
+}

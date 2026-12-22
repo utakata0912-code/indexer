@@ -1,0 +1,36 @@
+{
+  "url": "https://artjomplaunov.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://artjomplaunov.github.io/2026/02/09/pretty-printing-the-art.html",
+      "title": "Pretty Printing the ART (Adaptive Radix Tree) in DuckDB",
+      "description": "In this post I’m going to give a very casual overview of the ART (adaptive radix tree) 1 data structure used for indexing in DuckDB. 2 This is mainly to give a feel of the data structure as a whole without any concerns for how it is integrated into the database. I haven’t written in a while, so I thought showing a pretty printer would be a fun and easy post to write :-) I made the pretty printer by prettifying some existing printing code that was in the code base, although it’s grown into its ow",
+      "date": "2026-02-09",
+      "topics": [
+        "duckdb",
+        "databases",
+        "printing"
+      ]
+    },
+    {
+      "link": "https://artjomplaunov.github.io/ocaml/networking/systems/2025/05/08/ocaml-tcp-2.html",
+      "title": "TCP/IP in OCaml Part 2 - Concurrency Design with OCaml Multicore and EIO",
+      "description": "In the last two sections, we went over how TUN devices work, and I showed some local network setup that allows two tun devices to forward packets between each other. In this section, I will go over an overarching sketch of the concurrency architecture for my TCP stack, and create the skeleton for the client/TCP program interaction. Overarching Design My TCP implementation will have a big initial constraint: it will be a user space program embeddable within a client program, that is, an entire TC",
+      "date": "2025-05-08",
+      "topics": [
+        "network-protocols",
+        "ocaml"
+      ]
+    },
+    {
+      "link": "https://artjomplaunov.github.io/ocaml/networking/systems/2025/04/21/ocaml_tuntap.html",
+      "title": "TCP/IP in OCaml Part 1 - TUN/TAP and IP Packet Parsing",
+      "description": "As I set out to implement TCP in OCaml, I ran up against a very simple problem: where should it go? There is an existing kernel space tcp, and I want to implement my own as a user space program. The solution to this is TUN/TAP. TUN/TAP allows you to implement a user space program that can read IP packets over a virtual network device. [note] This post is a very intuitive overview as someone learning this stuff for the first time. It can be seen as the mental hurdles I faced trying to learn what",
+      "date": "2025-04-21",
+      "topics": [
+        "network-protocols",
+        "networking"
+      ]
+    }
+  ]
+}

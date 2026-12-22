@@ -1,0 +1,34 @@
+{
+  "url": "https://mropert.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://mropert.github.io/2026/11/24/filesystem_traps/",
+      "title": "4 filesystem performance traps in the standard library",
+      "description": "For the past 2 years I have been toying with graphics and one of the things I keep improving is the startup time. Last year I wrote about using executors vs TBB to throw more cores at the problem. With that more or less addressed, the bottleneck has moved to the filesystem. Or more precisely, to misuses of the C++ file and filesystem APIs. Below are 4 performance traps in the standard library that you need to be aware of. I have personally had to deal with each of them, although some are older a",
+      "date": "2026-11-24",
+      "topics": [
+        "filesystems",
+        "benchmarks"
+      ]
+    },
+    {
+      "link": "https://mropert.github.io/2026/10/20/making_games_tick_part9_5/",
+      "title": "What makes a game tick? Part 9.5 - The Curse of the Scheduler Latency",
+      "description": "After part 9 we were done with the thread scheduling part of our data-driven tick system and getting ready to move on to the data storage part of the problem. But in the interval I got to do some performance audits on mobile and ran into some interesting results that I feel I should share before we go on. Scheduling tick tasks In the past articles we focused on how to turn our list of tick updates into a task graph, but we did not go into the specifics of how to schedule and execute them. This w",
+      "date": "2026-10-20",
+      "topics": [
+        "scheduling",
+        "latency"
+      ]
+    },
+    {
+      "link": "https://mropert.github.io/2026/09/02/implicit_vs_explicit_api/",
+      "title": "Make APIs that fail gracefully rather that fallback silently",
+      "description": "I have been on and off toying with my own 3d renderer since last year. I started on Windows but recently I have tried to validate the cross-platform capabilities by porting it to Mac. I had to fight off the limitation of MoltenVK for a while, but the real issue came from a different source. For weeks, if not more, my lighting/colours were off. And when I thought I had finally fixed them to get something I was happy with on Mac, it turned out completely off and washed out on Windows. Back and for",
+      "date": "2026-09-02",
+      "topics": [
+        "mac"
+      ]
+    }
+  ]
+}

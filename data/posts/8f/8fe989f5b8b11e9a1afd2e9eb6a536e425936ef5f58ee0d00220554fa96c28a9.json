@@ -1,0 +1,35 @@
+{
+  "url": "https://ridaayed.com/index.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Patch private methods in python",
+      "description": "I’ve encountered this rather profane yet tricky problem while testing a method: class MyClass : def __method (self) -> str: pass def test () with patch . object(MyClass, \"__method\" ) as _: pass pytest E AttributeError: <class 'MyClass'> does not have the attribute '__method' A llm pointed to the name mangling cause. Changing __method to _MyClass__method fixes the error: def test () with patch . object(MyClass, \"_MyClass__method\" ) as _: pass The reason for this post, is that searching (ctrl+f) f",
+      "date": "2026-02-08",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>I’ve encountered this rather profane yet tricky problem while testing a method: <br></p> <pre><code>class MyClass:\n\n    def __method(self) -&gt; str:\n        pass</code></pre> <pre><code>def test()\n   with patch.object(MyClass,\"__method\") as _:\n       pass</code></pre> <pre><code>pytest</code></pre> <pre><code>E           AttributeError: &lt;class 'MyClass'&gt; does not have the attribute '__method'</code></pre> <p>A llm pointed to the name mangling cause. <br> Changing __method to <code>_MyClass__method</code> fixes the error: <br></p> <pre><code>def test()\n   with patch.object(MyClass,\"_MyClass__method\") as _:\n       pass</code></pre> <p>The reason for this post, is that searching (ctrl+f) for ‘mangl’ o…</p>"
+    },
+    {
+      "link": null,
+      "title": "Display the wireless status on the emacs mode-line",
+      "description": "I found this code 1 to display the wireless status in the modeline. A first attempt led to nothing i.e. nothing was shown in my modeline. I had to modify the regex in order to match the output of /proc/net/wireless : diff --git a/wireless.el b/wireless.el index 55ec7fc..e08f864 100644 --- a/wireless.el +++ b/wireless.el @@ -55,7 +55,7 @@ :group 'wireless) (defcustom wireless-procfile-regexp - \"^[ ]+\\\\(....\\\\):[ ]+\\\\([0-9]+\\\\)[ ]+\\\\([0-9]+\\\\)[ .]+\\\\([0-9]+\\\\)[ .]+\\\\([0-9]+\\\\)\" + \"\\\\(^.*\\\\):[ ]+\\\\",
+      "date": "2026-01-23",
+      "topics": [
+        "wifi"
+      ],
+      "description_html": "<p>I found this code<a>1</a> to display the wireless status in the modeline.</p> <p>A first attempt led to nothing i.e. nothing was shown in my modeline.</p> <p>I had to modify the regex in order to match the <a>output</a> of <a>/proc/net/wireless</a>:</p> <pre><code>diff --git a/wireless.el b/wireless.el\nindex 55ec7fc..e08f864 100644\n--- a/wireless.el\n+++ b/wireless.el\n@@ -55,7 +55,7 @@\n   :group 'wireless)\n\n (defcustom wireless-procfile-regexp\n-  \"^[ ]+\\\\(....\\\\):[ ]+\\\\([0-9]+\\\\)[ ]+\\\\([0-9]+\\\\)[ .]+\\\\([0-9]+\\\\)[ .]+\\\\([0-9]+\\\\)\"\n+  \"\\\\(^.*\\\\):[ ]+\\\\([…</code></pre>"
+    },
+    {
+      "link": null,
+      "title": "Stop google chromium from hijacking MIMEs on arch linux",
+      "description": "In addition to this blogpost – whom focuses on chrome but on chromium, I had to run the following command to get rid of the chromium tick: sudo sed -i 's/chromium.desktop;//' /usr/share/applications/mimeinfo.cache",
+      "date": "2025-11-02",
+      "topics": [
+        "chrome"
+      ],
+      "description_html": "<p>In addition to this <a href=\"https://sergei.nz/stop-google-chrome-from-hijacking-mimes/\">blogpost</a> – whom focuses on chrome but on chromium, I had to run the following command to get rid of the chromium tick:</p> <p><code>sudo sed -i 's/chromium.desktop;//' /usr/share/applications/mimeinfo.cache</code></p> "
+    }
+  ]
+}

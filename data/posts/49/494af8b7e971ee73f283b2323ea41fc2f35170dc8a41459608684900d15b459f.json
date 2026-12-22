@@ -1,0 +1,36 @@
+{
+  "url": "http://ojalgo.org/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.ojalgo.org/2026/12/mip-benchmark-miplib-update/",
+      "title": "MIP Benchmark: MIPLIB Update",
+      "description": "In September we published our first MIP benchmark . ojAlgo solved 64 of the 103 models, and on those it was often faster than the native code solvers. Since then all four solvers have new versions, and after the updates of the QP and LP benchmarks it is time to rerun the MIP benchmark too. ojAlgo v58.2 solves 87 of the 104 models, and it is the fastest solver on 42 of them, more than any other. The solvers ojAlgo v58.2.0 (Java) SSC-LP v5.0.4 via ojAlgo-ssclp v1.0.0 (Java) HiGHS v1.16.0 via ojAlg",
+      "date": "2026-12-18",
+      "topics": [
+        "benchmarks",
+        "java"
+      ],
+      "description_html": "<p>In September we published our <a href=\"https://www.ojalgo.org/2026/09/mip-benchmark-miplib/\">first MIP benchmark</a>. ojAlgo solved 64 of the 103 models, and on those it was often faster than the native code solvers. Since then all four solvers have new versions, and after the updates of the <a href=\"https://www.ojalgo.org/2026/12/qp-benchmark-maros-meszaros-mpc/\">QP</a> and <a href=\"https://www.ojalgo.org/2026/12/lp-benchmark-netlib-miplib/\">LP</a> benchmarks it is time to rerun the MIP benchmark too.</p> <p>ojAlgo v58.2 solves 87 of the 104 models, and it is the fastest solver on 42 of them, more than any other.</p> <h2>The solvers</h2> <ul> <li><strong>ojAlgo</strong> v58.2.0 (Java)</li> <li><strong>SSC-LP</strong> v5.0.4 via ojAlgo-ssclp v1.0.0 (Java)</li> <li><strong>HiGHS</strong> v1.16.0 via ojAlgo…</li></ul>"
+    },
+    {
+      "link": "https://www.ojalgo.org/2026/12/lp-benchmark-netlib-miplib/",
+      "title": "LP Benchmark: Netlib and Relaxed MIPLIB",
+      "description": "The previous post covered QP. Now it is time for LP, and an update of the LP benchmark from June . ojAlgo's LP solver has changed a lot since then, and there is more to measure it on: The Netlib models, the same 97 as in June. A second, much larger test set: 489 LP models made from the MIPLIB collection. SSC-LP, a pure Java solver that has not been in our LP benchmarks before. ojAlgo is the only one of the four solvers that solves all 586 models, and it is the fastest on 353 of them. The solvers",
+      "date": "2026-12-15",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "<p>The <a href=\"https://www.ojalgo.org/2026/12/qp-benchmark-maros-meszaros-mpc/\">previous post</a> covered QP. Now it is time for LP, and an update of the <a href=\"https://www.ojalgo.org/2026/06/lp-qp-performance-v57/\">LP benchmark from June</a>. ojAlgo's LP solver has changed a lot since then, and there is more to measure it on:</p> <ul> <li>The Netlib models, the same 97 as in June.</li> <li>A second, much larger test set: 489 LP models made from the MIPLIB collection.</li> <li>SSC-LP, a pure Java solver that has not been in our LP benchmarks before.</li> </ul> <p>ojAlgo is the only one of the four solvers that solves all 586 models, and it is the fastest on 353 of them.</p> <h2>The solvers</h2> <ul> <li><strong>…</strong></li></ul>"
+    },
+    {
+      "link": "https://www.ojalgo.org/2026/12/qp-benchmark-maros-meszaros-mpc/",
+      "title": "QP Benchmark: Maros-Meszaros and MPC",
+      "description": "ojAlgo v58.1.0 is out, and with it comes an update of the QP benchmark from June . The solvers are the same four, but there is more to measure them on: The full Maros-Meszaros collection, not just the 48 models used before. A second test set: QPs from model predictive control (MPC). Hipparchus 5.0, which comes with an entirely new QP solver. The benchmark harness has also been reworked since June. A solution now has to satisfy the model's constraints, not just have the right objective function v",
+      "date": "2026-12-14",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "<p>ojAlgo v58.1.0 is out, and with it comes an update of the <a href=\"https://www.ojalgo.org/2026/06/lp-qp-performance-v57/\">QP benchmark from June</a>. The solvers are the same four, but there is more to measure them on:</p> <ul> <li>The full Maros-Meszaros collection, not just the 48 models used before.</li> <li>A second test set: QPs from model predictive control (MPC).</li> <li>Hipparchus 5.0, which comes with an entirely new QP solver.</li> </ul> <p>The benchmark harness has also been reworked since June. A solution now has to satisfy the model's constraints, not just have the right objective function va…</p>"
+    }
+  ]
+}

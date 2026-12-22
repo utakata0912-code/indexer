@@ -1,0 +1,36 @@
+{
+  "url": "https://wridgeu.com/feed/?type=rss",
+  "posts": [
+    {
+      "link": "https://wridgeu.com/blog/msg-type-e-dynpro-ewm-rf/",
+      "title": "MESSAGE TYPE E in EWM RF - Dynpro knowledge that we may slowly lose",
+      "description": "After around 5 years of quite frankly mostly dodging it, I recently had the pleasure of actively working with EWM RF again. If you don't know anything about Radio Frequency Framework (RF) in EWM, then the quickest summary would be: A technology that connects handheld devices, scanners, and vehicle-mounted terminals directly to the warehouse management system in real-time. It enables warehouse personnel to perform tasks like picking, packing, and inventory, improving efficiency and accuracy. It's",
+      "date": "2026-02-24",
+      "topics": [
+        "radio"
+      ],
+      "description_html": "<p>After around 5 years of quite frankly mostly dodging it, I recently had the pleasure of actively working with EWM RF again.</p> <p>If you don't know anything about Radio Frequency Framework (RF) in EWM, then the quickest summary would be:</p> <blockquote> <p>A technology that connects handheld devices, scanners, and vehicle-mounted terminals directly to the warehouse management system in real-time. It enables warehouse personnel to perform tasks like picking, packing, and inventory, improving efficiency and accuracy.</p> </blockquote> <p>It's…</p>"
+    },
+    {
+      "link": "https://wridgeu.com/blog/type-of-db-tab-or-work-area-not-unicode-convertible/",
+      "title": "the type of the database table and work area (or internal table) are not unicode convertible",
+      "description": "While troubleshooting our company internal EWM sandbox, I encountered an interesting issue worth sharing. But what was the error and its cause? Could it be related to an SAP Note? error analysis & resolution The error occurred in one of the core handling unit selection implementations in an EWM system, the function module /SCWM/HU_SELECT , causing system-wide dumps, across most EWM functionalities. The dump itself didn't say a lot, aside from mentioning a syntax error. But a syntax error in SAP",
+      "date": "2025-11-22",
+      "topics": [
+        "bugs",
+        "unicode"
+      ],
+      "description_html": "<p>While troubleshooting our company internal EWM sandbox, I encountered an interesting issue worth sharing.</p> <p>But what was the error and its cause? Could it be related to an SAP Note?</p> <h2>error analysis &amp; resolution</h2><p>The error occurred in one of the <strong>core</strong> handling unit selection implementations in an EWM system, the function module <code>/SCWM/HU_SELECT</code>, causing system-wide dumps, across most EWM functionalities.</p> <p>The dump itself didn't say a lot, aside from mentioning a syntax error. But a syntax error in SAP st…</p>"
+    },
+    {
+      "link": "https://wridgeu.com/blog/persisting-application-logs-luw-independent-using-a-service-connection/",
+      "title": "persisting application logs: LUW independent using a service connection",
+      "description": "If you want to persist a log to the database for later analysis, regardless of LUW handling or ownership of the LUW, you may benefit using a secondary database connection. More specifically, in this case, a service connection. What do I mean when I say \"regardless of LUW handling or ownership of the LUW\"? There are times when you write code for others to consume, and in doing so, you can't always, with certainty, know if it is ok to use COMMIT WORK. or ROLLBACK WORK. statements (or any other exp",
+      "date": "2025-10-18",
+      "topics": [
+        "logging"
+      ],
+      "description_html": "<p>If you want to persist a log to the database for later analysis, regardless of LUW handling or ownership of the LUW, you may benefit using a secondary database connection. More specifically, in this case, a service connection.</p> <p>What do I mean when I say \"regardless of LUW handling or ownership of the LUW\"? There are times when you write code for others to consume, and in doing so, you can't always, with certainty, know if it is ok to use <code>COMMIT WORK.</code> or <code>ROLLBACK WORK.</code> statements (or any other exp…</p>"
+    }
+  ]
+}

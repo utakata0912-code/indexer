@@ -1,0 +1,38 @@
+{
+  "url": "https://jpcamara.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://jpcamara.com/2026/08/31/solidqueue-batches-evolution-and-architecture.html",
+      "title": "SolidQueue Batches: evolution and architecture",
+      "description": "When Rosa first released SolidQueue, she did a fantastic talk on the internals of how it works and what trade-offs she made when building it. You should give it a watch . It’s where I first learned how the SolidQueue approach works, and why it performs as well as it does. I wrote the batch implementation for SolidQueue (with feedback from loads of folks!), so as a complement to Rosa’s original talk, here’s a bit about how the internals of batches work. As a quick refresher of what batches look l",
+      "date": "2026-08-31",
+      "topics": [
+        "databases"
+      ],
+      "description_html": "<p><img src=\"https://cdn.uploads.micro.blog/98548/2026/chatgpt-image-aug-31-2026-12-51-45-am.png\" alt=\"\"></p> <p>When <a href=\"https://bsky.app/profile/rosa.codes\">Rosa</a> first released SolidQueue, she did a fantastic talk on the internals of how it works and what trade-offs she made when building it. You should give it <a href=\"https://www.rubyevents.org/talks/solid-queue-internals-externals-and-all-the-things-in-between\">a watch</a>. It’s where I first learned how the SolidQueue approach works, and why it performs as well as it does.</p> <p>I wrote the batch implementation for SolidQueue (with feedback from loads of folks!), so as a complement to Rosa’s original talk, here’s a bit about how the internals of batches work.</p> <p>As a quick refresher of what batches look li…</p>"
+    },
+    {
+      "link": "https://jpcamara.com/2026/08/24/a-guide-to-using-batches.html",
+      "title": "A Guide to using Batches in SolidQueue",
+      "description": "SolidQueue is the default queue system shipped with Ruby on Rails. It’s a great choice for your jobs, and works out of the box with Postgres, SQLite and MySQL. It took two and a half years, but as of SolidQueue 1.7, it supports batches of jobs as well! We’ll dig into what batch support means for SolidQueue, and how you can use it to orchestrate jobs in new and powerful ways. What is a “batch”? At its simplest, a batch is just a group of jobs that can be tracked together. SolidQueue :: Batch . en",
+      "date": "2026-08-24",
+      "topics": [
+        "job-queues",
+        "queues",
+        "postgresql"
+      ],
+      "description_html": "<p><img src=\"https://cdn.uploads.micro.blog/98548/2026/screenshot-2026-08-23-at-10.43.51pm.png\" alt=\"\"></p> <p>SolidQueue is the default queue system shipped with Ruby on Rails. It’s a great choice for your jobs, and works out of the box with Postgres, SQLite and MySQL.</p> <p>It took two and a half years, but as of SolidQueue 1.7, it supports batches of jobs as well! We’ll dig into what batch support means for SolidQueue, and how you can use it to orchestrate jobs in new and powerful ways.</p> <h2>What is a “batch”?</h2> <p>At its simplest, a batch is just a group of jobs that can be tracked together.</p> <pre><code>SolidQueue::Batch.enqueu…</code></pre>"
+    },
+    {
+      "link": "https://jpcamara.com/2025/12/30/when-good-threads-go-bad.html",
+      "title": "When good threads go bad",
+      "description": "👋🏼 This is part of series on concurrency, parallelism and asynchronous programming in Ruby. It’s a deep dive, so it’s divided into several parts: Your Ruby programs are always multi-threaded: Part 1 Your Ruby programs are always multi-threaded: Part 2 Consistent, request-local state Ruby methods are colorless The Thread API Bitmasks, Ruby Threads and Interrupts, oh my! When good threads go bad Thread and its MaNy friends Fibers Processes, Ractors and alternative runtimes Scaling concurrency with",
+      "date": "2025-12-30",
+      "topics": [
+        "multi-threading",
+        "ruby"
+      ],
+      "description_html": "<p><img src=\"https://cdn.uploads.micro.blog/98548/2025/whengoodthreadsgobad.jpg\" alt=\"\"></p> <blockquote> <p>👋🏼 This is part of series on concurrency, parallelism and asynchronous programming in Ruby. It’s a deep dive, so it’s divided into several parts:</p> <ul> <li><a href=\"https://jpcamara.com/2024/06/04/your-ruby-programs.html\">Your Ruby programs are always multi-threaded: Part 1</a></li> <li><a href=\"https://jpcamara.com/2024/06/23/your-ruby-programs.html\">Your Ruby programs are always multi-threaded: Part 2</a></li> <li><a href=\"https://jpcamara.com/2024/06/27/consistent-requestlocal-state.html\">Consistent, request-local state</a></li> <li><a href=\"https://jpcamara.com/2024/07/15/ruby-methods-are.html\">Ruby methods are colorless</a></li> <li><a href=\"https://jpcamara.com/2024/08/26/the-thread-api.html\">The Thread API</a></li> <li><a href=\"https://jpcamara.com/2025/10/22/bitmasks-threads-and-interrupts-concurrent.html\">Bitmasks, Ruby Threads and Interrupts, oh my!</a></li> <li>When good threads go bad</li> <li>Thread and its MaNy friends</li> <li>Fibers</li> <li>Processes, Ractors and alternative runtimes</li> <li>Scaling concurrency with…</li></ul></blockquote>"
+    }
+  ]
+}

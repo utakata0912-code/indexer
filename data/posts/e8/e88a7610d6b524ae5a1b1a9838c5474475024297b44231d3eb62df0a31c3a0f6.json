@@ -1,0 +1,38 @@
+{
+  "url": "https://dev.to/feed/bennypowers",
+  "posts": [
+    {
+      "link": "https://dev.to/bennypowers/let-equals-equal-equals-3imc",
+      "title": "Let Equals Equal Equals",
+      "description": "TL;DR: Setting ariaDescribedByElements on a node silently fails when the target is in a different shadow root. The spec broke = to preserve encapsulation purity. This violates the Priority of Constituencies, harms AT users, and should be fixed immediately. Reference Target is complementary and welcome, but it is not a substitute for making imperative assignment work. The Bug Here's a line of JavaScript that looks like it does something: input . ariaDescribedByElements = [ helpText ]; You'd expec",
+      "date": "2026-05-28",
+      "topics": [
+        "variable-scope",
+        "equality",
+        "html"
+      ],
+      "description_html": "<blockquote> <p>TL;DR: Setting <code>ariaDescribedByElements</code> on a node silently fails when the<br> target is in a different shadow root. The spec broke <code>=</code> to preserve<br> encapsulation purity. This violates the Priority of Constituencies,<br> harms AT users, and should be fixed immediately. Reference Target is<br> complementary and welcome, but it is not a substitute for making<br> imperative assignment work.</p> </blockquote> <h2> The Bug </h2> <p>Here's a line of JavaScript that looks like it does something:<br> </p> <pre><code>input.ariaDescribedByElements = [helpText];\n</code></pre> <p>You'd expect th…</p>"
+    },
+    {
+      "link": "https://dev.to/bennypowers/introducing-backlit-lit-ssr-for-drupal-hold-the-node-20om",
+      "title": "Introducing Backlit: Lit SSR for Drupal, Hold the Node",
+      "description": "Two years ago I wrote about server rendering Lit web components with Drupal . The approach worked, but it required a Node.js HTTP service running alongside Drupal in a container. That meant Docker/Podman, networking between containers, and an extra process to manage. It was a proof of concept, and it felt like one. Well, introducing Backlit -- a Drupal module that server-renders Lit web components with Declarative Shadow DOM . No Node.js, no containers, no external services. Two lines to install",
+      "date": "2026-03-19",
+      "topics": [
+        "rendering",
+        "containers"
+      ],
+      "description_html": "<p>Two years ago I wrote about <a href=\"https://bennypowers.dev/posts/drupal-lit-ssr/\">server rendering Lit web components with Drupal</a>. The approach worked, but it required a Node.js HTTP service running alongside Drupal in a container. That meant Docker/Podman, networking between containers, and an extra process to manage. It was a proof of concept, and it felt like one.</p> <p>Well, introducing <a href=\"https://github.com/bennypowers/backlit\">Backlit</a> -- a Drupal module that server-renders <a href=\"https://lit.dev\">Lit</a> web components with <a href=\"https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootmode\">Declarative Shadow DOM</a>. No Node.js, no containers, no external services. Two lines to install,…</p>"
+    },
+    {
+      "link": "https://dev.to/bennypowers/gnome-220-but-its-web-components-3dk6",
+      "title": "GNOME 2.20 but its Web Components",
+      "description": "A couple of days ago, this youtube video rolled into my recommendations feed It's an essay by this youtuber called onion boots on how websites used to be weird and playful. And I got to thinking about how I missed that old timey tinkerer's network. Then I thought at my website, and how it looks like... a website, and decided it wasn't weird enough. Well, its a few days later and I've turned my website into the GNOME 2 desktop circa 2002. It's built out of web components, using Lit. Specifically",
+      "date": "2026-03-01",
+      "topics": [
+        "desktops"
+      ],
+      "description_html": "<p>A couple of days ago, this youtube video rolled into my recommendations feed</p> <p> </p> <p>It's an essay by this youtuber called <a href=\"https://onio.club/\">onion boots</a> on how websites used to be weird and playful. And I got to thinking about how I missed that old timey tinkerer's network. Then I thought at my website, and how it looks like... a website, and decided it wasn't weird enough.</p> <p>Well, its a few days later and I've turned my website into the GNOME 2 desktop circa 2002. It's built out of web components, using Lit. Specifically…</p>"
+    }
+  ]
+}

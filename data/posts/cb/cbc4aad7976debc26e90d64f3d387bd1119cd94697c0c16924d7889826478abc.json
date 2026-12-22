@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.serendeep.tech/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.serendeep.tech/blog/the-task-in-the-vector",
+      "title": "The Task in the Vector: What Ten Examples Leave Behind",
+      "description": "The Task in the Vector: What Ten Examples Leave Behind Give GPT-J ten antonym pairs and it will answer the eleventh. Copy one 4,096-number vector out of the middle of that forward pass, paste it into a prompt that has no examples at all, and the model gets back a bit over half of what the ten examples bought it. That trick has two names, task vector and function vector, and the first one already meant something else. For a reproducibility paper at BlackboxNLP this year, I checked whether it surv",
+      "date": "2026-10-22",
+      "topics": [
+        "llms"
+      ],
+      "description_html": " <img src=\"https://rkumthbfannfizghzqff.supabase.co/storage/v1/object/public/blog_images/featured/cat-a2b76025-207e-4448-8c33-d3e788d1252b.jpg\" alt=\"The Task in the Vector: What Ten Examples Leave Behind\"> The Task in the Vector: What Ten Examples Leave Behind <p>Give GPT-J ten antonym pairs and it will answer the eleventh. Copy one 4,096-number vector out of the middle of that forward pass, paste it into a prompt that has no examples at all, and the model gets back a bit over half of what the ten examples bought it.</p> <p>That trick has two names, task vector and function vector, and the first one already meant something else. For <a href=\"https://serendeep.tech/research/function-task-vectors/\">a reproducibility paper</a> at BlackboxNLP this year, I checked whether it surv…</p>"
+    },
+    {
+      "link": "https://blog.serendeep.tech/blog/reward-at-test-time",
+      "title": "Reward at Test Time: What Happens When the Objective Reaches the State",
+      "description": "Reward at Test Time: What Happens When the Objective Reaches the State Mamba, test-time training and Titans all update state as tokens arrive, but they use different rules. Mamba updates a recurrent state from each input. TTT takes a gradient step on a model stored in its state. Titans updates neural memory with a gradient term and learned forgetting. Part 1 compared changes to the reward and optimizer, then ended with Jev, a model that returns typed decisions. This article asks a different ques",
+      "date": "2026-09-22",
+      "topics": [
+        "llms",
+        "state-management",
+        "reinforcement-learning"
+      ],
+      "description_html": " <img src=\"https://rkumthbfannfizghzqff.supabase.co/storage/v1/object/public/blog_images/featured/dog-3302cd1f-391e-438b-ae51-4f8fa769397c.jpg\" alt=\"Reward at Test Time: What Happens When the Objective Reaches the State\"> Reward at Test Time: What Happens When the Objective Reaches the State <p>Mamba, test-time training and Titans all update state as tokens arrive, but they use different rules. Mamba updates a recurrent state from each input. TTT takes a gradient step on a model stored in its state. Titans updates neural memory with a gradient term and learned forgetting.</p> <p><a href=\"https://blog.serendeep.tech/blog/rl-by-subtraction\">Part 1</a> compared changes to the reward and optimizer, then ended with Jev, a model that returns typed decisions. This article asks a different ques…</p>"
+    },
+    {
+      "link": "https://blog.serendeep.tech/blog/rl-by-subtraction",
+      "title": "RL by Subtraction: Everything We Stopped Needing",
+      "description": "RL by Subtraction: Everything We Stopped Needing On 15 September 2026, TypeSafe announced Jev, a model that returns typed decisions instead of generated text. Give it context and a question; it returns a choice, score or yes/no answer with probabilities. It can't explain its decision. TypeSafe calls Jev's training method RLCD, or Reinforcement Learning for Calibrated Decisions. Its public AI primer describes RLCD as training for calibrated decisions and probabilities, but does not specify the re",
+      "date": "2026-09-22",
+      "topics": [
+        "reinforcement-learning",
+        "jev"
+      ],
+      "description_html": " <img src=\"https://rkumthbfannfizghzqff.supabase.co/storage/v1/object/public/blog_images/featured/rl-by-subtraction-1790098939811.jpg\" alt=\"RL by Subtraction: Everything We Stopped Needing\"> RL by Subtraction: Everything We Stopped Needing <p>On 15 September 2026, TypeSafe announced Jev, a model that returns typed decisions instead of generated text. Give it context and a question; it returns a choice, score or yes/no answer with probabilities. It can't explain its decision.</p> <p>TypeSafe calls Jev's training method RLCD, or Reinforcement Learning for Calibrated Decisions. Its <a href=\"https://docs.typesafe.ai/introduction/machine-learning-primer\">public AI primer</a> describes RLCD as training for calibrated decisions and probabilities, but does not specify the re…</p>"
+    }
+  ]
+}

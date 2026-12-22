@@ -1,0 +1,38 @@
+{
+  "url": "http://xdividr.com/feed/",
+  "posts": [
+    {
+      "link": "https://xdividr.com/fun-quick-project---ssh-chat-thing",
+      "title": "Fun quick project - SSH chat thing",
+      "description": "Psst! Let’s say you’re, a kid who is, setting up a pretend office. Shhh! You’ll want a computer. And you’ll want that computer to be able to send messages to your adults. And get messages from them? Here’s what to tell your adult! SSH into a computer that you both can access. This could even be your computer! If you're on a mac, click the Apple in the upper left > Sys Settings > Sharing > Remote Login (checked). $ ssh meh@coputar.local Paste this bash loop that appends a new message to the chat",
+      "date": "2026-11-02",
+      "topics": [
+        "chat",
+        "ssh"
+      ],
+      "description_html": "<p>Psst! Let’s say you’re, a kid who is, setting up a pretend office. Shhh! You’ll want a computer. And you’ll want that computer to be able to send messages to your adults. And get messages from them? <strong>Here’s what to tell your adult!</strong></p> <p>SSH into a computer that you both can access. This could even be your computer! If you're on a mac, click the Apple in the upper left &gt; Sys Settings &gt; Sharing &gt; Remote Login (checked).</p> <pre><code>$ ssh meh@coputar.local</code></pre> <p>Paste this bash loop that appends a new message to the chat…</p>"
+    },
+    {
+      "link": "https://xdividr.com/quick-tip---in-firefox-enable-dark-reader-on-mozillaorg-pages",
+      "title": "Quick tip - in Firefox, enable Dark Reader on mozilla.org pages",
+      "description": "Dark Reader icon > \"More\" tab > gear icon \"All Settings\" > \"Advanced\" tab: \"Enable on Restricted Pages\" > checked In about:config search for: extensions.webextensions.restrictedDomains Change: accounts-static.cdn.mozilla.net,addons.cdn.mozilla.net,api.accounts.firefox.com,content.cdn.mozilla.net,discovery.addons.mozilla.org,oauth.accounts.firefox.com,support.mozilla.org to: accounts-static.cdn.mozilla.net,addons.cdn.mozilla.net,api.accounts.firefox.com,content.cdn.mozilla.net,discovery.addons.mo",
+      "date": "2026-10-30",
+      "topics": [
+        "dark-mode",
+        "browsers"
+      ],
+      "description_html": "<p>Dark Reader icon &gt; \"More\" tab &gt; gear icon \"All Settings\" &gt; \"Advanced\" tab:</p> <p>\"Enable on Restricted Pages\" &gt; checked</p> <p>In about:config search for:</p> <pre><code>extensions.webextensions.restrictedDomains</code></pre> <p>Change:</p> <pre><code>accounts-static.cdn.mozilla.net,addons.cdn.mozilla.net,api.accounts.firefox.com,content.cdn.mozilla.net,discovery.addons.mozilla.org,oauth.accounts.firefox.com,support.mozilla.org</code></pre> <p>to:</p> <pre><code>accounts-static.cdn.mozilla.net,addons.cdn.mozilla.net,api.accounts.firefox.com,content.cdn.mozilla.net,discovery.addons.mo…</code></pre>"
+    },
+    {
+      "link": "https://xdividr.com/how-to-update-php-from-packagessuryorg",
+      "title": "How to update PHP from packages.sury.org",
+      "description": "Add the sury.org repository using its archive keyring, then install update PHP: sudo apt update sudo apt install -y ca-certificates curl sudo install -d -m 0755 /etc/apt/keyrings curl -fsSL https://packages.sury.org/debsuryorg-archive-keyring.deb \\ -o /tmp/debsuryorg-archive-keyring.deb sudo apt install -y /tmp/debsuryorg-archive-keyring.deb . /etc/os-release echo \"Types: deb URIs: https://packages.sury.org/php Suites: ${VERSION_CODENAME} Components: main Signed-By: /usr/share/keyrings/debsuryor",
+      "date": "2026-10-21",
+      "topics": [
+        "php",
+        "tls"
+      ],
+      "description_html": "<p>Add the sury.org repository using its archive keyring, then install update PHP:</p> <pre><code>sudo apt update\nsudo apt install -y ca-certificates curl\nsudo install -d -m 0755 /etc/apt/keyrings\n\ncurl -fsSL https://packages.sury.org/debsuryorg-archive-keyring.deb \\\n  -o /tmp/debsuryorg-archive-keyring.deb\nsudo apt install -y /tmp/debsuryorg-archive-keyring.deb\n\n. /etc/os-release\necho \"Types: deb\nURIs: https://packages.sury.org/php\nSuites: ${VERSION_CODENAME}\nComponents: main\nSigned-By: /usr/share/keyrings/debsuryor…</code></pre>"
+    }
+  ]
+}

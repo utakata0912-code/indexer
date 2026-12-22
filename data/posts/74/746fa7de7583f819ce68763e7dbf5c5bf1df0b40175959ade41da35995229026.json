@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.queze.net/feed/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.queze.net/post/2026/12/17/Fixing-flaky-tests-efficiently-with-agents",
+      "title": "Fixing flaky tests efficiently with agents",
+      "description": "Ask an AI agent to fix an intermittent test failure, and it will produce a patch, usually a good looking one. Whether that patch fixes the failure we actually see in CI is another question, and answering it shouldn't cost engineers their time. Fixing the failure seen in CI When pointed at a log that doesn't say what happened, agents often produce fixes for issues they made up. When they find a real race by reading the code, it may not be the one failing in CI: the fix gets reviewed and landed, t",
+      "date": "2026-12-17",
+      "topics": [
+        "testing"
+      ],
+      "description_html": " <p>Ask an AI agent to fix an intermittent test failure, and it will produce a patch, usually a good looking one. Whether that patch fixes the failure we actually see in CI is another question, and answering it shouldn't cost engineers their time.</p> <h2>Fixing the failure seen in CI</h2> <p>When pointed at a log that doesn't say what happened, agents often produce fixes for issues they made up. When they find a real race by reading the code, it may not be the one failing in CI: the fix gets reviewed and landed, t…</p>"
+    },
+    {
+      "link": "https://blog.queze.net/post/2026/12/07/Reproducing-CI-only-failures-on-a-fast-workstation",
+      "title": "Reproducing CI-only failures on a fast Linux machine",
+      "description": "When a test fails in CI but not on my workstation, these are the commands I use to make my machine behave more like a CI machine. Run the test many times --verify is what the Test Verify job runs: the test 10 times in one browser, 5 times in a fresh browser each time, then all of that again in chaos mode. ./mach test --verify < test > --run-until-failure keeps running the test until it fails, up to the --repeat count: ./mach mochitest --run-until-failure --repeat 100 < test > The chaos mode of -",
+      "date": "2026-12-07",
+      "topics": [
+        "testing"
+      ],
+      "description_html": " <p>When a test fails in CI but not on my workstation, these are the commands I use to make my machine behave more like a CI machine.</p> <h2>Run the test many times</h2> <p><code>--verify</code> is what the Test Verify job runs: the test 10 times in one browser, 5 times in a fresh browser each time, then all of that again in chaos mode.</p> <pre><code>./mach test --verify &lt;test&gt;\n</code></pre> <p><code>--run-until-failure</code> keeps running the test until it fails, up to the <code>--repeat</code> count:</p> <pre><code>./mach mochitest --run-until-failure --repeat 100 &lt;test&gt;\n</code></pre> <p>The chaos mode of <code>--ver…</code></p>"
+    },
+    {
+      "link": "https://blog.queze.net/post/2026/11/28/Every-mochitest-can-now-run-alone-and-twice-in-a-row",
+      "title": "Every mochitest can now run alone, and twice in a row",
+      "description": "Yesterday, mochitest-plain-repeat jobs started running on autoland and mozilla-central . With that, every mochitest suite now has tier 1 jobs enforcing that each test passes when it runs alone in a fresh browser, and when it runs twice in a row. If you have ever tried to debug a test locally and been confused by a failure that had nothing to do with what you were investigating, this is for you. Why this matters When fixing a test locally. Running a single test with ./mach mochitest path/to/test.",
+      "date": "2026-11-28",
+      "topics": [
+        "testing"
+      ],
+      "description_html": " <p>Yesterday, <a href=\"https://bugzilla.mozilla.org/show_bug.cgi?id=2095794\"><code>mochitest-plain-repeat</code> jobs started running on autoland and mozilla-central</a>. With that, every mochitest suite now has <a href=\"https://wiki.mozilla.org/Sheriffing/Job_Visibility_Policy#Overview_of_the_Job_Visibility_Tiers\">tier 1</a> jobs enforcing that each test passes when it runs alone in a fresh browser, and when it runs twice in a row. If you have ever tried to debug a test locally and been confused by a failure that had nothing to do with what you were investigating, this is for you.</p> <h2>Why this matters</h2> <p><strong>When fixing a test locally.</strong> Running a single test with <code>./mach mochitest path/to/test.j…</code></p>"
+    }
+  ]
+}

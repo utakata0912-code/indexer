@@ -1,0 +1,37 @@
+{
+  "url": "https://pvk.ca/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.pvk.ca/Blog/2025/12/30/six-versions-accessing/",
+      "title": "Six versions accessing: wait-free protected versions with bounded cardinality",
+      "description": "For moon child . This post describes a reader/writer version management scheme I recently came up with. I find it interesting because it is wait-free for readers and for the writer doesn’t need atomics (including fences) on TSO , or on ARMv8-a 1 for readers that keep up with the writer supports dynamic reader registration (dually, supports sleeping readers) bounds the number of protected (live) versions as a function of the number of stuck readers, assuming all other readers keep up guarantees t",
+      "date": "2025-12-30",
+      "topics": [
+        "version-control",
+        "concurrency",
+        "storage-writes"
+      ],
+      "description_html": "<p>For <a href=\"https://web.archive.org/web/20251111171856/https://outerproduct.net/\">moon</a><a href=\"https://social.applied-langua.ge/users/moonchild\">child</a>.</p> <p>This post describes a reader/writer version management scheme I recently came up with. I find it interesting because it</p> <ol> <li>is wait-free for readers and for the writer</li> <li>doesn’t need atomics (including fences) on <a href=\"https://en.wikipedia.org/wiki/Memory_ordering#In_symmetric_multiprocessing_(SMP)_microprocessor_systems\">TSO</a>, or on <a href=\"https://developer.arm.com/documentation/ddi0487/latest\">ARMv8-a</a><a href=\"https://www.pvk.ca/Blog/2025/12/30/six-versions-accessing/#fn:req\">1</a> for readers that keep up with the writer</li> <li>supports dynamic reader registration (dually, supports sleeping readers)</li> <li>bounds the number of protected (live) versions as a function of the number of stuck readers, assuming all other readers keep up</li> <li>guarantees that…</li></ol>"
+    },
+    {
+      "link": "https://www.pvk.ca/Blog/2025/08/19/monoid-augmented-fifos/",
+      "title": "Monoid-augmented FIFOs, deamortised",
+      "description": "Nothing novel, just a different presentation for a decade-old data structure . I want to nail the presentation because this data structure is useful in many situations. Augmented FIFOs come up frequently in streaming analytics. For example, to compute the sum of the last \\(k\\) values observed in a stream (or more generally, in the turnstile model ), we can increment an accumulator by each value as it’s pushed onto the FIFO, and decrement the accumulator by the exiting value (increment by the val",
+      "date": "2025-08-20",
+      "topics": [
+        "arithmetic"
+      ],
+      "description_html": "<p>Nothing novel, just a different presentation for a <a href=\"https://hirzels.com/martin/papers/tr15-rc25574-daba.pdf\">decade-old data structure</a>. I want to nail the presentation because <a href=\"https://www.pvk.ca/images/2025-08-19-monoid-augmented-fifos/monoid-fifo.py\">this data structure</a> is useful in many situations.</p> <p>Augmented FIFOs come up frequently in streaming analytics. For example, to compute the sum of the last \\(k\\) values observed in a stream (or more generally, in the <a href=\"https://en.wikipedia.org/wiki/Streaming_algorithm#Turnstile_and_cash_register_models\">turnstile model</a>), we can increment an accumulator by each value as it’s pushed onto the FIFO, and decrement the accumulator by the exiting value (increment by the value…</p>"
+    },
+    {
+      "link": "https://www.pvk.ca/Blog/2024/11/22/vpternlog-ternary-isnt-50-percent/",
+      "title": "VPTERNLOG: when three is 100% more than two",
+      "description": "Like many, when I first saw VPTERNLOG , my reaction was “\\(\\log_2(3) \\approx 1.58\\) is a nice reduction in depth, but my code mostly doesn’t have super deep reductions.” A little bit of thinking reveals a big win at smaller (reasonable) scales: a binary operator takes two values and outputs one, while a ternary operator takes three and outputs one. In a reduction, each application of the binary operator decrements the number of values by \\(2 - 1 = 1\\), but each application of the ternary operato",
+      "date": "2024-11-23",
+      "topics": [
+        "math"
+      ],
+      "description_html": "<p>Like many, when I first saw <a href=\"https://www.felixcloutier.com/x86/vpternlogd:vpternlogq\">VPTERNLOG</a>, my reaction was “\\(\\log_2(3) \\approx 1.58\\) is a nice reduction in depth, but my code mostly doesn’t have super deep reductions.”</p> <p>A little bit of thinking reveals a big win at smaller (reasonable) scales: a binary operator takes two values and outputs one, while a ternary operator takes three and outputs one. In a reduction, each application of the binary operator decrements the number of values by \\(2 - 1 = 1\\), but each application of the ternary operator…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://philparsons.co.uk/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://philparsons.co.uk/blog/prioritising-main-thread-work-with-the-scheduler-api/",
+      "title": "Prioritising main thread work with the Scheduler API",
+      "description": "Everything a page does runs on the browser's main thread, one task at a time. Event handlers, rendering, timers and network messages all take their turn. While one task runs, everything else waits, including the response to someone pressing a button. The browser decides which task runs next, but it can't tell which of the page's own work matters most. Recording analytics can wait, but responding to the person using the page can't. The Prioritized Task Scheduling API lets a page tell the browser,",
+      "date": "2026-12-19",
+      "topics": [
+        "scheduling"
+      ],
+      "description_html": "<p>Everything a page does runs on the browser's main thread, one task at a time. Event handlers, rendering, timers and network messages all take their turn. While one task runs, everything else waits, including the response to someone pressing a button.</p> <p>The browser decides which task runs next, but it can't tell which of the page's own work matters most. Recording analytics can wait, but responding to the person using the page can't. The <a href=\"https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API\">Prioritized Task Scheduling API</a> lets a page tell the browser,…</p>"
+    },
+    {
+      "link": "https://philparsons.co.uk/blog/isolating-micro-frontends-with-scoped-custom-element-registries/",
+      "title": "Isolating micro-frontends with scoped custom element registries",
+      "description": "A page has one custom element registry, and an element can only be defined in it once. A design system built with web components defines its elements there, such as a <ds-button> that every part of the page uses for its buttons. That means every part of the page has to use the same version of the design system. When several teams' micro-frontends share a page, upgrading it becomes a release they all have to make together. Scoped custom element registries remove that limit. A shadow root can have",
+      "date": "2026-12-12",
+      "topics": [
+        "frontend",
+        "software"
+      ],
+      "description_html": "<p>A page has one custom element registry, and an element can only be defined in it once. A design system built with web components defines its elements there, such as a <code>&lt;ds-button&gt;</code> that every part of the page uses for its buttons. That means every part of the page has to use the same version of the design system. When several teams' micro-frontends share a page, upgrading it becomes a release they all have to make together.</p> <p><a href=\"https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements#scoped_custom_element_registries\">Scoped custom element registries</a> remove that limit. A shadow root can have…</p>"
+    },
+    {
+      "link": "https://philparsons.co.uk/blog/asserting-on-telemetry-in-micro-frontend-tests/",
+      "title": "Asserting on telemetry in micro-frontend tests",
+      "description": "In part 3 order entry ran in Storybook, a test harness and the deployed app, with an adapter for each. Its end-to-end specs ran in two tiers: the harness against a mocked backend, and the deployed app against the real one. One thing outside order entry still isn't behind the port: telemetry. In this post we'll add it. In the deployed app, order entry's spans go to the collector with the rest of the app's: a bid's trace is linked to the trace the backend starts for its request and to the update t",
+      "date": "2026-12-08",
+      "topics": [
+        "telemetry"
+      ],
+      "description_html": "<p>In <a href=\"https://philparsons.co.uk/blog/developing-and-testing-micro-frontends-in-isolation/\">part 3</a> order entry ran in Storybook, a test harness and the deployed app, with an adapter for each. Its end-to-end specs ran in two tiers: the harness against a mocked backend, and the deployed app against the real one.</p> <p>One thing outside order entry still isn't behind the port: telemetry. In this post we'll add it. In the deployed app, order entry's spans go to the collector with the rest of the app's: a bid's trace is linked to the trace the backend starts for its request and to the update t…</p>"
+    }
+  ]
+}

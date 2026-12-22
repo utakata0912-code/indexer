@@ -1,0 +1,35 @@
+{
+  "url": "https://mackow.ski/feed/",
+  "posts": [
+    {
+      "link": "https://mackow.ski/blog/cot-v08-lazily-transactional/",
+      "title": "Cot v0.8: Lazily Transactional",
+      "description": "Following up on our previous announcement , Cot v0.8 is here! This is one of the biggest releases so far: the ORM gets transactions, ordering, pattern matching, raw SQL, and migration rollbacks, the router has been rewritten from scratch, and the CLI got a lot smarter. Let’s dig in. What’s new? Transactions Transactions were one of the most requested ORM features, and they’re finally here. Call Database::begin to start one, then pass it anywhere you’d normally pass the database - insert , save ,",
+      "date": "2026-11-09",
+      "topics": [
+        "transactions",
+        "databases"
+      ],
+      "description_html": "<p>Following up on <a href=\"https://mackow.ski/blog/cot-v07-lazily-thorough/\">our previous announcement</a>, Cot v0.8 is here! This is one of the biggest releases so far: the ORM gets transactions, ordering, pattern matching, raw SQL, and migration rollbacks, the router has been rewritten from scratch, and the CLI got a lot smarter. Let’s dig in.</p> <h2><a href=\"https://mackow.ski/blog/cot-v08-lazily-transactional/#whats-new\"></a>What’s new?</h2> <h3><a href=\"https://mackow.ski/blog/cot-v08-lazily-transactional/#transactions\"></a>Transactions</h3> <p>Transactions were one of the most requested ORM features, and they’re finally here. Call <code>Database::begin</code> to start one, then pass it anywhere you’d normally pass the database - <code>insert</code>, <code>save</code>, th…</p>"
+    },
+    {
+      "link": "https://mackow.ski/blog/cot-v07-lazily-thorough/",
+      "title": "Cot v0.7: Lazily Thorough",
+      "description": "Following up on our previous announcement , Cot v0.7 is here! This release packs in a wide range of improvements across forms, the ORM, security, and developer ergonomics. Let’s dig in. What’s new? Richer HTML form attributes Forms are central to almost every web app, and in v0.7 we’ve made Cot’s form system more expressive. All the major field types: String , Password , Email , Url , number, and float fields, now expose a much larger set of HTML attributes that you can configure through field o",
+      "date": "2026-07-13",
+      "topics": [],
+      "description_html": "<p>Following up on <a href=\"https://mackow.ski/blog/cot-v06-lazy-underneath/\">our previous announcement</a>, Cot v0.7 is here! This release packs in a wide range of improvements across forms, the ORM, security, and developer ergonomics. Let’s dig in.</p> <h2><a href=\"https://mackow.ski/blog/cot-v07-lazily-thorough/#whats-new\"></a>What’s new?</h2> <h3><a href=\"https://mackow.ski/blog/cot-v07-lazily-thorough/#richer-html-form-attributes\"></a>Richer HTML form attributes</h3> <p>Forms are central to almost every web app, and in v0.7 we’ve made Cot’s form system more expressive. All the major field types: <code>String</code>, <code>Password</code>, <code>Email</code>, <code>Url</code>, number, and float fields, now expose a much larger set of HTML attributes that you can configure through field option…</p>"
+    },
+    {
+      "link": "https://mackow.ski/blog/cot-v06-lazy-underneath/",
+      "title": "Cot v0.6: Lazy Underneath",
+      "description": "Following up on our previous announcement , Cot v0.6 is finally here! This release is all about major “under the hood” improvements that set the stage for a more modular and performant future. Let’s dive into what’s new. What’s new? Introducing cot-core The most significant architectural shift in this release is the extraction of our core logic into a dedicated crate: cot-core . This new foundation handles the essentials—HTTP request handling, error management, extractors, and other fundamental",
+      "date": "2026-03-18",
+      "topics": [
+        "software-releases",
+        "cpu-cores"
+      ],
+      "description_html": "<p>Following up on <a href=\"https://mackow.ski/blog/cot-v05-new-features-for-lazy-web-developers/\">our previous announcement</a>, Cot v0.6 is finally here! This release is all about major “under the hood” improvements that set the stage for a more modular and performant future. Let’s dive into what’s new.</p> <h2><a href=\"https://mackow.ski/blog/cot-v06-lazy-underneath/#whats-new\"></a>What’s new?</h2> <h3><a href=\"https://mackow.ski/blog/cot-v06-lazy-underneath/#introducing-cot-core\"></a>Introducing <code>cot-core</code></h3> <p>The most significant architectural shift in this release is the extraction of our core logic into a dedicated crate: <code>cot-core</code>. This new foundation handles the essentials—HTTP request handling, error management, extractors, and other fundamental bu…</p>"
+    }
+  ]
+}

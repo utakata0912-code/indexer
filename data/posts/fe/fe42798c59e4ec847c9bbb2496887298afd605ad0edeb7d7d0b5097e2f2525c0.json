@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.openroutes.co/atom/",
+  "posts": [
+    {
+      "link": "https://blog.openroutes.co/surface-segments-admin-tools-and-a-leaner-import-story/",
+      "title": "Surface Segments, Admin Tools, and a Leaner Import Story",
+      "description": "This week was about polish and sustainability. We shipped a new surface-type visualization, tightened up the activity detail UI, and experimented with bulk import before deciding to keep OpenRoutes focused on single-activity uploads. Road Surface Visualization Activities now show a surface bar under the elevation chart. It pulls surface tags from OpenStreetMap, groups them into human-friendly categories, and syncs hover state between the map, chart, and surface bar. To keep the app fast and reli",
+      "date": "2026-03-08",
+      "topics": [
+        "terrain",
+        "openstreetmap"
+      ],
+      "description_html": "<p>This week was about polish and sustainability. We shipped a new surface-type visualization, tightened up the activity detail UI, and experimented with bulk import before deciding to keep OpenRoutes focused on single-activity uploads.</p> <h2>Road Surface Visualization</h2><p>Activities now show a surface bar under the elevation chart. It pulls surface tags from OpenStreetMap, groups them into human-friendly categories, and syncs hover state between the map, chart, and surface bar.</p> <p>To keep the app fast and relia…</p>"
+    },
+    {
+      "link": "https://blog.openroutes.co/trail-cache-faster-maps-and-a-new-homepage/",
+      "title": "Trail Cache, Faster Maps, and a New Homepage",
+      "description": "Big batch of updates this week. OpenRoutes now has local trail data, a redesigned homepage, and a proper about page. Here's what changed. Local Trail Cache with Spatial Index The browse map used to hit the Overpass API live every time you panned or zoomed — slow, unreliable, and rate-limited. That's gone now. OpenRoutes fetches IMBA rated trail data from OpenStreetMap and stores it in a local SQLite database with an R-tree spatial index. Trail queries that used to take seconds (or time out entir",
+      "date": "2026-03-02",
+      "topics": [
+        "web-performance",
+        "site-updates",
+        "maps"
+      ],
+      "description_html": "<p>Big batch of updates this week. OpenRoutes now has local trail data, a redesigned homepage, and a proper about page. Here's what changed.</p> <h2>Local Trail Cache with Spatial Index</h2><p>The browse map used to hit the Overpass API live every time you panned or zoomed — slow, unreliable, and rate-limited. That's gone now.</p> <p>OpenRoutes fetches IMBA rated trail data from OpenStreetMap and stores it in a local SQLite database with an R-tree spatial index. Trail queries that used to take seconds (or time out entire…</p>"
+    },
+    {
+      "link": "https://blog.openroutes.co/base-map-rabbit-hole/",
+      "title": "Base Map Rabbit Hole",
+      "description": "I went down a deep rabbit-hole. Even working quite a bit into last night seeing if I wanted to host my own tile-server so I am not dependent on third party tools. I realized it's possible, but not with my current infra. The storage needs for CO alone are 16gb before processing and around 2.5 after, the full US would be well over 100gbs. That and the need for a POWERFUL server makes it a non starter. So what exists out there? Well I can mash together a number of sources together: Open Free Map -",
+      "date": "2025-10-02",
+      "topics": [
+        "self-hosting"
+      ],
+      "description_html": "<p>I went down a deep rabbit-hole. Even working quite a bit into last night seeing if I wanted to host my own tile-server so I am not dependent on third party tools. I realized it's possible, but not with my current infra. The storage needs for CO alone are 16gb before processing and around 2.5 after, the full US would be well over 100gbs. That and the need for a POWERFUL server makes it a non starter.</p> <p><img src=\"https://bear-images.sfo2.cdn.digitaloceanspaces.com/openroutes/02am-1.webp\" alt=\"Screenshot 2025-10-02 at 10\"></p> <p>So what exists out there? Well I can mash together a number of sources together:</p> <ul> <li><a href=\"https://openfreemap.org\">Open Free Map</a> -…</li></ul>"
+    }
+  ]
+}

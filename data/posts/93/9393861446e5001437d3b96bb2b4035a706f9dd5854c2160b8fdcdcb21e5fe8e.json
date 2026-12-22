@@ -1,0 +1,35 @@
+{
+  "url": "https://hexproof.dev/datagrams/index.xml",
+  "posts": [
+    {
+      "link": "https://hexproof.dev/datagrams/build-images-stack-canary/",
+      "title": "Python Wheels Inherit Their Build Image's Hardening",
+      "description": "The same C source gets a stack canary (a guard value checked before a function returns) or not, depending on the image that builds it. chard 0.2.1 read what gcc and clang apply at -O2 with no other flags on 2026-11-29 across 414 configurations: distributions’ own images, containers, Oracle Cloud images, GitHub’s runners, and the build images (manylinux, CI vendors’ images). Code You Build Yourself Gets the Compiler’s Defaults, Not the Distribution’s Flags has the method and what four distributio",
+      "date": "2026-11-30",
+      "topics": [
+        "clang-llvm"
+      ],
+      "description_html": "<p>The same C source gets a stack canary (a guard value checked before a function returns) or not, depending on the image that builds it. <a href=\"https://github.com/hexproofdev/chard\">chard</a> 0.2.1 read what gcc and clang apply at <code>-O2</code> with no other flags on 2026-11-29 across 414 configurations: distributions’ own images, containers, Oracle Cloud images, GitHub’s runners, and the build images (manylinux, CI vendors’ images). <a href=\"https://hexproof.dev/datagrams/datagrams/cc-is-not-the-package-build/\">Code You Build Yourself Gets the Compiler’s Defaults, Not the Distribution’s Flags</a> has the method and what four distributio…</p>"
+    },
+    {
+      "link": "https://hexproof.dev/datagrams/cc-is-not-the-package-build/",
+      "title": "Code You Build Yourself Gets the Compiler's Defaults, Not the Distribution's Flags",
+      "description": "A distribution passes hardening flags when it builds its packages. Almost none of those flags are defaults of the compiler it ships. Code you build yourself in that image, without passing those flags, gets only the toolchain’s defaults. On Debian 13, Fedora 44 and CentOS Stream 10 cloud images with gcc and clang installed, both compilers at -O2 with no hardening flag build a binary with no stack canary, no fortify (bounds-checked libc calls), no stack-clash protection (stack probing) and only pa",
+      "date": "2026-11-30",
+      "topics": [
+        "feature-flags",
+        "clang-llvm",
+        "compilers"
+      ],
+      "description_html": "<p>A distribution passes hardening flags when it builds its packages. Almost none of those flags are defaults of the compiler it ships. Code you build yourself in that image, without passing those flags, gets only the toolchain’s defaults.</p> <p>On Debian 13, Fedora 44 and CentOS Stream 10 cloud images with gcc and clang installed, both compilers at <code>-O2</code> with no hardening flag build a binary with no stack canary, no fortify (bounds-checked libc calls), no stack-clash protection (stack probing) and only pa…</p>"
+    },
+    {
+      "link": "https://hexproof.dev/datagrams/bleichenbacher-oracle-survey/",
+      "title": "Many RSA Libraries Leave the Bleichenbacher Oracle Open",
+      "description": "Companion to An Ok/Err Result Is a Bleichenbacher Oracle . It showed that one library’s Ok / Err decrypt result is a deterministic Bleichenbacher oracle. That Ok / Err reveals the bit : was the PKCS#1 v1.5 padding valid? This post surveys which other implementations leak it. That bit leaks more than one way, and has since Bleichenbacher’s 1998 paper: in the response itself (behavioral, as ROBOT re-found across TLS servers), or through a side channel the code failed to close, by timing ( Marvin )",
+      "date": "2026-06-06",
+      "topics": [],
+      "description_html": "<p>Companion to <a href=\"https://hexproof.dev/datagrams/datagrams/ok-err-is-a-padding-oracle/\">An Ok/Err Result Is a Bleichenbacher Oracle</a>. It showed that one library’s <code>Ok</code>/<code>Err</code> decrypt result is a deterministic <a href=\"https://www.iacr.org/cryptodb/data/paper.php?pubkey=1037\">Bleichenbacher</a> oracle. That <code>Ok</code>/<code>Err</code> reveals <em>the bit</em>: was the PKCS#1 v1.5 padding valid? This post surveys which other implementations leak it.</p> <p>That bit leaks more than one way, and has since Bleichenbacher’s 1998 paper: in the response itself (behavioral, as <a href=\"https://robotattack.org/\">ROBOT</a> re-found across TLS servers), or through a side channel the code failed to close, by timing (<a href=\"https://people.redhat.com/~hkario/marvin/\">Marvin</a>) or by c…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://ondrej.holych.net/feed/",
+  "posts": [
+    {
+      "link": "https://ondrej.holych.net/whats-new-in-gvfs-for-gnome-51/",
+      "title": "What’s new in GVfs for GNOME 51?",
+      "description": "It has been quite a long time since my last post with release news for GVfs. I haven’t had much time for upstream development recently. Furthermore, I was out for health reasons for almost the entire last year, so development has been mostly focused on bug fixes. Still, there are some changes in GVfs 1.62 and 1.60 worth mentioning. Auto-unmount of inactive backends The biggest addition is the auto-unmount feature ( !330 ), which fixes a very old feature request ( #31 ). This feature introduces a",
+      "date": "2026-09-11",
+      "topics": [
+        "software-releases",
+        "software-features"
+      ],
+      "description_html": " <p>It has been quite a long time since my last post with release news for GVfs. I haven’t had much time for upstream development recently. Furthermore, I was out for health reasons for almost the entire last year, so development has been mostly focused on bug fixes. Still, there are some changes in GVfs 1.62 and 1.60 worth mentioning.</p> <h3><strong>Auto-unmount of inactive backends</strong></h3> <p>The biggest addition is the auto-unmount feature (<a href=\"https://gitlab.gnome.org/GNOME/gvfs/-/merge_requests/330\">!330</a>), which fixes a very old feature request (<a href=\"https://gitlab.gnome.org/GNOME/gvfs/-/work_items/31\">#31</a>). This feature introduces a mec…</p>"
+    },
+    {
+      "link": "https://ondrej.holych.net/local-privilege-escalation-in-gvfs/",
+      "title": "Local privilege escalation in GVfs",
+      "description": "A security vulnerability ( #875 ) in the gvfsd-admin daemon that allows local privilege escalation was recently discovered and is tracked as CVE-2026-88924 . What is the issue? The problem relates to how the daemon creates a private D-Bus socket. Previously, the socket was created with root privileges, and then a chown() call was used to change its ownership to the invoking user. Because this happened inside a user-controlled directory, a local attacker could exploit a race condition by quickly",
+      "date": "2026-09-11",
+      "topics": [
+        "security-vulnerabilities",
+        "cve"
+      ],
+      "description_html": " <p>A security vulnerability (<a href=\"https://gitlab.gnome.org/GNOME/gvfs/-/issues/875\">#875</a>) in the <code>gvfsd-admin</code> daemon that allows local privilege escalation was recently discovered and is tracked as <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-88924\">CVE-2026-88924</a>.</p> <h3><strong>What is the issue?</strong></h3> <p>The problem relates to how the daemon creates a private D-Bus socket. Previously, the socket was created with root privileges, and then a <code>chown()</code> call was used to change its ownership to the invoking user. Because this happened inside a user-controlled directory, a local attacker could exploit a race condition by quickly rep…</p>"
+    },
+    {
+      "link": "https://ondrej.holych.net/whats-new-in-gvfs-for-gnome-46/",
+      "title": "What’s new in GVfs for GNOME 46?",
+      "description": "It has been 3 years since my last post with release news for GVfs. This is mainly because previous releases were more or less just bug fixes. In contrast, GVfs 1.54 comes with two new backends. Let’s take a look at them. OneDrive One of the backends adds OneDrive support thanks to Jan-Michael Brummer . This requires setting up a Microsoft 365 account through the Online Accounts panel in the Settings application. Then the OneDrive share can be accessed from the sidebar of the Files application. H",
+      "date": "2024-03-20",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": " <p>It has been 3 years since my last post with release news for GVfs. This is mainly because previous releases were more or less just bug fixes. In contrast, GVfs 1.54 comes with two new backends. Let’s take a look at them.</p> <h3>OneDrive</h3> <p>One of the backends adds OneDrive support thanks to <a href=\"https://gitlab.gnome.org/jbrummer\">Jan-Michael Brummer</a>. This requires setting up a Microsoft 365 account through the Online Accounts panel in the Settings application. Then the OneDrive share can be accessed from the sidebar of the Files application.</p> <img src=\"https://ondrej.holych.net/wp-content/uploads/sites/3/2024/03/onedrive.png\" alt=\"\"> <p><em>Ho…</em></p>"
+    }
+  ]
+}

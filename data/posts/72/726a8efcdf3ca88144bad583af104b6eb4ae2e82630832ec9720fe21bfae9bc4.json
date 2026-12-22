@@ -1,0 +1,37 @@
+{
+  "url": "https://tkareine.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://tkareine.org/articles/estimating-probability-of-faults-causing-inconsistent-state.html",
+      "title": "Estimating the probability of faults causing inconsistent state",
+      "description": "How likely are faults leading to bad states in a distributed system? Specifically, I am interested in faults causing the constituent components of the system to enter states that are inconsistent with each other. I have sometimes estimated the likelihood of such faults with a variation of the Drake equation , which was originally invented for estimating the number of active and communicative civilizations in the galaxy. For example, let’s look at a possible fault in a workflow where microservice",
+      "date": "2026-10-11",
+      "topics": [
+        "reliability",
+        "state-management"
+      ],
+      "description_html": "<p>How likely are faults leading to bad states in a distributed system? Specifically, I am interested in faults causing the constituent components of the system to enter states that are inconsistent with each other. I have sometimes estimated the likelihood of such faults with a variation of the <a href=\"https://en.wikipedia.org/wiki/Drake_equation\">Drake equation</a>, which was originally invented for estimating the number of active and communicative civilizations in the galaxy.</p> <p>For example, let’s look at a possible fault in a workflow where microservices…</p>"
+    },
+    {
+      "link": "https://tkareine.org/articles/exclusive-scheduled-jobs-using-db-locks.html",
+      "title": "Exclusive scheduled jobs using database locks",
+      "description": "Using locks implemented as rows in an SQL database enables running scheduled background jobs in an application, providing a best-effort guarantee that only one application instance at a time runs a particular job. This is one possible solution, and it’s an appealing one because an SQL database usually serves as the primary database for the application – you don’t need any additional infrastructure services. The implementation achieves fault tolerance and is easy to understand and operate, but sa",
+      "date": "2026-03-10",
+      "topics": [
+        "job-queues"
+      ],
+      "description_html": "<p>Using locks implemented as rows in an SQL database enables running scheduled background jobs in an application, providing a best-effort guarantee that only one application instance at a time runs a particular job. This is one possible solution, and it’s an appealing one because an SQL database usually serves as the primary database for the application – you don’t need any additional infrastructure services. The implementation achieves fault tolerance and is easy to understand and operate, but sa…</p>"
+    },
+    {
+      "link": "https://tkareine.org/articles/suppressing-duplicate-requests-in-web-services.html",
+      "title": "Suppressing duplicate requests in web services",
+      "description": "Suppressing duplicate request processing prevents some forms of data corruption, such as data duplication and lost data. Achieving suppression together with client retries effectively establishes exactly-once request processing semantics in the system. 1 In this article, I present an imaginary web service built on the microservice style design, inspect that and its clients together as a system, define the duplicate request processing problem, and the general solution to it. Finally, I’ll show on",
+      "date": "2021-12-24",
+      "topics": [
+        "microservices",
+        "data-duplication"
+      ],
+      "description_html": "<p>Suppressing duplicate request processing prevents some forms of data corruption, such as data duplication and lost data. Achieving suppression together with client retries effectively establishes <em>exactly-once</em> request processing semantics in the system.<a href=\"https://tkareine.org/articles/suppressing-duplicate-requests-in-web-services.html#fn:1\">1</a> In this article, I present an imaginary web service built on the microservice style design, inspect that and its clients together as a system, define the duplicate request processing problem, and the general solution to it. Finally, I’ll show one…</p>"
+    }
+  ]
+}

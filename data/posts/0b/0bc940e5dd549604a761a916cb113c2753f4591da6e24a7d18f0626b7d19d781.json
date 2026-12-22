@@ -1,0 +1,36 @@
+{
+  "url": "https://oro.gay/atom.xml",
+  "posts": [
+    {
+      "link": "https://oro.gay/posts/egl-ext-swap-tearing-hint-has-landed/",
+      "title": "EGL_EXT_swap_tearing_hint Has Landed",
+      "description": "We all know about Wayland and the story of tearing-control-v1 , right? Well, if you don't, Wayland doesn't allow screen tearing. tearing-control-v1 even says \"The default presentation hint is vsync,\" and it's a pretty big thing that Wayland, no matter what, does not tear, unless a client has explicitly said \"yeah, go for it.\" If you needed any more convincing, EGL even documents this for the Wayland platform : Specifying an eglSwapInterval of 0 shall result in unpaced buffer swaps which will be",
+      "date": "2026-11-17",
+      "topics": [
+        "wayland"
+      ],
+      "description_html": "<p>We <em>all</em> know about Wayland and the story of <a href=\"https://wayland.app/protocols/tearing-control-v1\">tearing-control-v1</a>, right? Well, if you don't, Wayland doesn't allow screen tearing. tearing-control-v1 even says \"The default presentation hint is vsync,\" and it's a pretty big thing that Wayland, no matter what, does not tear, unless a client has explicitly said \"yeah, go for it.\"</p> <p>If you needed any more convincing, EGL even <a href=\"https://registry.khronos.org/EGL/extensions/KHR/EGL_KHR_platform_wayland.txt\">documents this for the Wayland platform</a>:</p> <blockquote> <p>Specifying an eglSwapInterval of 0 shall result in unpaced buffer swaps which will be pr…</p></blockquote>"
+    },
+    {
+      "link": "https://oro.gay/posts/i-lost-my-mind-trying-to-bootstrap-rustc-with-mrustc-and-you-will-too/",
+      "title": "I Lost My Mind Trying To Bootstrap rustc With mrustc And You Will Too",
+      "description": "I SPENT THE LAST 10 HOURS TRYING TO BUILD RUSTC AND HOLY FUCK EVERYTHING IS SO OLD AND HACKY AND FUCKED UP THAT I DONT KNOW WHAT JUST HAPPENED BUT NOW YOURE GOING TO GO THROUGH IT WITH ME AGAIN THATS RIGHT IM GOING TO SUFFER THROUGH BUILDING RUSTC FROM SOURCE AGAIN, WITHOUT RUSTC ITSELF, WITHOUT THE ORIGINAL RUST COMPILER, ALL FOR THIS FUNNY INTERNET BLOG POST THAT FIVE PEOPLE WILL READ UHUH BUILDING RUSTC WITHOUT RUSTC AND LOSING MY SANITY AGAIN IN THE PROCESS for the love of god and all that i",
+      "date": "2023-06-24",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>I SPENT THE LAST 10 HOURS TRYING TO BUILD RUSTC AND HOLY FUCK EVERYTHING IS SO OLD AND HACKY AND FUCKED UP THAT I DONT KNOW WHAT JUST HAPPENED BUT NOW YOURE GOING TO GO THROUGH IT WITH ME AGAIN</p> <p>THATS RIGHT</p> <p>IM GOING TO SUFFER THROUGH BUILDING RUSTC FROM SOURCE AGAIN, WITHOUT RUSTC ITSELF, WITHOUT THE ORIGINAL RUST COMPILER, ALL FOR THIS FUNNY INTERNET BLOG POST THAT FIVE PEOPLE WILL READ</p> <p>UHUH</p> <p>BUILDING RUSTC WITHOUT RUSTC AND LOSING MY SANITY AGAIN IN THE PROCESS</p> <p><em>for the love of god and all that i…</em></p>"
+    },
+    {
+      "link": "https://oro.gay/posts/flatpak-an-insecurity-nightmare/",
+      "title": "Flatpak - An Insecurity Nightmare",
+      "description": "Not to be confused with Flatpack . For over 20 years, Linux has been used everywhere, from servers to embedded devices. One area it has been lacking in, however, is the desktop space. Windows and macOS have constantly been keeping Linux out of the market, with gaming primarily being a Windows thing and content creators utilizing macOS. Over the last decade, the Linux desktop has been improving dramatically: Flatpak, Wayland, Portals, PipeWire, and FreeDesktop have all been working to make Linux",
+      "date": "2023-06-15",
+      "topics": [
+        "linux",
+        "desktops"
+      ],
+      "description_html": "<p><em>Not to be confused with <a href=\"https://en.wikipedia.org/wiki/Flatpack\">Flatpack</a>.</em></p> <p>For over 20 years, Linux has been used everywhere, from servers to embedded devices. One area it has been lacking in, however, is the desktop space. Windows and macOS have constantly been keeping Linux out of the market, with gaming primarily being a Windows thing and content creators utilizing macOS.</p> <p>Over the last decade, the Linux desktop has been improving dramatically: Flatpak, Wayland, Portals, PipeWire, and FreeDesktop have all been working to make Linux a…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://oxidt.com/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://oxidt.com/blog/echo-show-8-techo5-own-agents",
+      "title": "My kitchen Echo runs Linux now, and talks to my own agents",
+      "description": "An Echo Show 8 is a good piece of hardware. Four microphones, a decent speaker, an 8-inch touch screen, and it sits in the kitchen where everyone talks anyway. Its software is the problem: it talks to Alexa, and only to Alexa. TECHO5 changes that. It is open firmware for the Echo Show 5 and 8. It replaces Fire OS with a small Alpine Linux image and one Go daemon, and the Echo becomes a voice satellite with its own wake word, touch screen, SSH and A/B updates. No Amazon account. On the second-gen",
+      "date": "2026-12-10",
+      "topics": [
+        "voice-assistants"
+      ],
+      "description_html": "<p>An Echo Show 8 is a good piece of hardware. Four microphones, a decent speaker, an 8-inch touch screen, and it sits in the kitchen where everyone talks anyway. Its software is the problem: it talks to Alexa, and only to Alexa.</p> <p><a href=\"https://github.com/HuskerMinion/techo5\">TECHO5</a> changes that. It is open firmware for the Echo Show 5 and 8. It replaces Fire OS with a small Alpine Linux image and one Go daemon, and the Echo becomes a voice satellite with its own wake word, touch screen, SSH and A/B updates. No Amazon account. On the second-gen…</p>"
+    },
+    {
+      "link": "https://oxidt.com/blog/mcp-events-feedback-webhooks",
+      "title": "One webhook, two specs: MCP events in my feedback tool",
+      "description": "An MCP server answers when it is asked. That is fine for “list the open bugs”, and useless for “tell me when a new bug comes in”. Until now an agent could only poll, and agents are bad at polling. They forget, or they ask every turn and burn context on “nothing new”. MCP events fix that. A client subscribes to an event once, hands the server a webhook URL, and the server posts to it when something happens. SeggWat, my feedback tool, now emits one: feedback.created . In a ChatGPT chat with the Se",
+      "date": "2026-11-24",
+      "topics": [
+        "mcp",
+        "webmcp",
+        "webhooks-websockets"
+      ],
+      "description_html": "<p>An MCP server answers when it is asked. That is fine for “list the open bugs”, and useless for “tell me when a new bug comes in”. Until now an agent could only poll, and agents are bad at polling. They forget, or they ask every turn and burn context on “nothing new”.</p> <p>MCP events fix that. A client subscribes to an event once, hands the server a webhook URL, and the server posts to it when something happens. SeggWat, my feedback tool, now emits one: <code>feedback.created</code>. In a ChatGPT chat with the Seg…</p>"
+    },
+    {
+      "link": "https://oxidt.com/blog/mention-monitor-charges-per-search",
+      "title": "My mention monitor charges per search, not per month",
+      "description": "Every small product eventually wants to know who is talking about it. Someone asks on Reddit whether your tool is worth it. A thread on X gets your pricing wrong. A YouTube review goes up and you hear about it a month later from a customer. The established tools solve this for marketing departments. Octolens starts at $199 a month ($159 billed yearly) and Brand24 at $249, with a dashboard built for someone whose job is the dashboard. For a product with a few hundred users that is five to twenty",
+      "date": "2026-11-01",
+      "topics": [
+        "pricing"
+      ],
+      "description_html": "<p>Every small product eventually wants to know who is talking about it. Someone asks on Reddit whether your tool is worth it. A thread on X gets your pricing wrong. A YouTube review goes up and you hear about it a month later from a customer.</p> <p>The established tools solve this for marketing departments. Octolens starts at $199 a month ($159 billed yearly) and Brand24 at $249, with a dashboard built for someone whose job is the dashboard. For a product with a few hundred users that is five to twenty…</p>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://zaerl.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://zaerl.com/2026/07/18/updating-mojibake-to-unicode-18-0-0/",
+      "title": "Updating Mojibake to Unicode 18.0.0",
+      "description": "I’ve updated Mojibake to Unicode 18. The beta period is over, and I don’t think there’s any need to wait for the latest summer fixes. My library generates all the files automatically, so I’m confident the generator script will not crash in September. New emojis, like the U+1FADD (PICKLE), a meteor, and others, you say. But those are not a problem until you add something. When you change something is the problem. But fortunately, the Unicode standard is pretty backward compatible. Step 1: analysi",
+      "date": "2026-11-30",
+      "topics": [
+        "unicode",
+        "emoji"
+      ],
+      "description_html": " <p>I’ve updated Mojibake to Unicode 18. The beta period is over, and I don’t think there’s any need to wait for the latest summer fixes. My library generates all the files automatically, so I’m confident the generator script will not crash in September.</p> <p>New emojis, like the U+1FADD (PICKLE), a meteor, and others, you say. But those are not a problem until you add something. When you change something is the problem. But fortunately, the Unicode standard is pretty backward compatible.</p> <h2>Step 1: analysi…</h2>"
+    },
+    {
+      "link": "https://zaerl.com/2026/09/25/the-mojibake-library-runs-on-kandelo/",
+      "title": "The Mojibake library runs on Kandelo",
+      "description": "The Mojibake library runs its +4,500,000 unit tests on Linux, macOS, FreeBSD, OpenBSD, NetBSD, Haiku, Windows 11, and, of course, WASM. So it’s time to add support for Kandelo . Kandelo is a POSIX-compatible multi-process kernel for WebAssembly that runs command-line tools, server stacks, and early graphical demos in the browser or Node.js with syscall-level compatibility. So it has everything I need; Mojikake tests use a small subset of C functions. Setup and first test I already have Nix, so n",
+      "date": "2026-11-30",
+      "topics": [],
+      "description_html": " <p>The <a href=\"https://mojibake.zaerl.com/\">Mojibake library</a> runs its +4,500,000 unit tests on Linux, macOS, FreeBSD, OpenBSD, NetBSD, Haiku, Windows 11, and, of course, WASM. So it’s time to add support for <a href=\"https://github.com/Automattic/kandelo\">Kandelo</a>.</p> <blockquote> <p>Kandelo is a POSIX-compatible multi-process kernel for WebAssembly that runs command-line tools, server stacks, and early graphical demos in the browser or Node.js with syscall-level compatibility.</p> </blockquote> <p>So it has everything I need; Mojikake tests use a small subset of C functions.</p> <h2>Setup and first test</h2> <p>I already have Nix, so no…</p>"
+    },
+    {
+      "link": "https://zaerl.com/2026/11/04/moving-mojibake-ci-to-namespace/",
+      "title": "Moving Mojibake CI to Namespace",
+      "description": "GitHub’s service isn’t top-notch these days ( incident history ), right? I moved Mojibake’s CI to Namespace to see how it handles a real, awkward matrix like mine: 27 jobs, four operating systems in QEMU, and big-endian emulation. Jobs ran a quarter faster overall , and the macOS test ran three times faster. Getting the BSD and Haiku VMs to boot took three fixes. Important thing to consider before reading this post: The one thing holding up the whole PR was the Namespace trial plan’s concurrency",
+      "date": "2026-11-30",
+      "topics": [
+        "github"
+      ],
+      "description_html": " <p>GitHub’s service isn’t top-notch these days (<a href=\"https://www.githubstatus.com/history\">incident history</a>), right?</p> <p>I moved Mojibake’s CI to Namespace to see how it handles a real, <strong>awkward matrix</strong> like mine: 27 jobs, four operating systems in QEMU, and big-endian emulation. Jobs ran a <strong>quarter faster overall</strong>, and the macOS test ran <strong>three times faster.</strong> Getting the BSD and Haiku VMs to boot took three fixes.</p> <p>Important thing to consider before reading this post:</p> <ol> <li>The one thing holding up the whole PR was the Namespace <strong>trial plan’s concurrency li…</strong></li></ol>"
+    }
+  ]
+}

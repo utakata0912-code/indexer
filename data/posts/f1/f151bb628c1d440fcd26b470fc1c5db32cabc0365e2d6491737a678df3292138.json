@@ -1,0 +1,36 @@
+{
+  "url": "https://tautik.me/feed/index.xml",
+  "posts": [
+    {
+      "link": "https://tautik.me/near-you/",
+      "title": "geohash vs quadtree vs r-tree - three ways to find what's near you",
+      "description": "every time your phone shows \"5 ubers within a mile\" or yelp pulls up restaurants near your dot on the map, somewhere in the backend a system is solving the same problem: given a point on earth, find all the other points close to it, fast. the naive answer is to scan every row in your database, compute the haversine distance to the query point, and return everything within some radius. this works when you have 100 points. it absolutely melts when you have 100 million. so we use spatial indexes. t",
+      "date": "2026-05-14",
+      "topics": [
+        "geography"
+      ],
+      "description_html": "<p>every time your phone shows \"5 ubers within a mile\" or yelp pulls up restaurants near your dot on the map, somewhere in the backend a system is solving the same problem: given a point on earth, find all the other points close to it, fast.</p> <p>the naive answer is to scan every row in your database, compute the haversine distance to the query point, and return everything within some radius. this works when you have 100 points. it absolutely melts when you have 100 million.</p> <p>so we use spatial indexes. t…</p>"
+    },
+    {
+      "link": "https://tautik.me/cua/",
+      "title": "computer use agent story",
+      "description": "a cua (computer use agent) is just an llm that controls a browser. you give it a task like \"log into some saas dashboard and screenshot the encryption settings\", it takes a screenshot, sends the screenshot to claude with a list of tools ( click , type , scroll ), claude returns a tool call like click(x=420, y=180) , you apply that to the browser, take another screenshot, and loop. that's the whole thing. it's a while not done: screenshot → llm → tool call loop with a real browser on the other en",
+      "date": "2026-05-12",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>a cua (computer use agent) is just an llm that controls a browser. you give it a task like \"log into some saas dashboard and screenshot the encryption settings\", it takes a screenshot, sends the screenshot to claude with a list of tools (<code>click</code>, <code>type</code>, <code>scroll</code>), claude returns a tool call like <code>click(x=420, y=180)</code>, you apply that to the browser, take another screenshot, and loop. that's the whole thing. it's a <code>while not done: screenshot → llm → tool call</code> loop with a real browser on the other end.</p> <p>th…</p>"
+    },
+    {
+      "link": "https://tautik.me/novnc/",
+      "title": "noVNC and websockify",
+      "description": "aight, let's talk about remote desktops and why the web makes everything complicated (but also kinda cool). what you'll take away quick pointers so you know what to look for as you read: vnc is just a protocol over tcp. server captures the screen, client sends input — and only the changed pixels ship. browsers can't open raw tcp connections. sandboxed to http and websockets — that one constraint shapes the whole architecture. websockify is a dumb translator, and that's the point. unwrap websocke",
+      "date": "2026-05-11",
+      "topics": [
+        "remote-desktop",
+        "webhooks-websockets"
+      ],
+      "description_html": "<p>aight, let's talk about remote desktops and why the web makes everything complicated (but also kinda cool).</p> <h2>what you'll take away</h2> <p>quick pointers so you know what to look for as you read:</p> <ul> <li><strong>vnc is just a protocol over tcp.</strong> server captures the screen, client sends input — and only the changed pixels ship.</li> <li><strong>browsers can't open raw tcp connections.</strong> sandboxed to http and websockets — that one constraint shapes the whole architecture.</li> <li><strong>websockify is a dumb translator, and that's the point.</strong> unwrap websocke…</li></ul>"
+    }
+  ]
+}

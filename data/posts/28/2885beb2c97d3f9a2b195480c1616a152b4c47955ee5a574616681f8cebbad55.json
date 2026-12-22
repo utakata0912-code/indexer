@@ -1,0 +1,37 @@
+{
+  "url": "https://mahi-novice.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://mahi-novice.bearblog.dev/november-problem-solving/",
+      "title": "November Problem Solving",
+      "description": "Nov 21: https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/description/ - DP - Raise or Stay",
+      "date": "2026-11-21",
+      "topics": [
+        "arrays"
+      ],
+      "description_html": "<p>Nov 21: <a href=\"https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/description/\">https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/description/</a> - DP - Raise or Stay <br></p> "
+    },
+    {
+      "link": "https://mahi-novice.bearblog.dev/october-problem-solving/",
+      "title": "October Problem Solving",
+      "description": "https://leetcode.com/problems/maximum-subarray/ Already solved this couple of times. But still feels a new. Probably my brain :) Started thinking from scratch and found the original Kadane's algorithm. Keep running sum timeline and stash the max sum when it is bigger than the current max. Reset the running sum when the current number itself is bigger than the running sum when add to it. Because when you add it running sum is going to decrease and not increase so we can reset comfortably as we ha",
+      "date": "2026-10-17",
+      "topics": [
+        "algorithm-problems",
+        "algorithms"
+      ],
+      "description_html": "<p><a href=\"https://leetcode.com/problems/maximum-subarray/\">https://leetcode.com/problems/maximum-subarray/</a></p> <p>Already solved this couple of times. But still feels a new. Probably my brain :)</p> <p>Started thinking from scratch and found the original Kadane's algorithm.</p> <p>Keep running sum timeline and stash the max sum when it is bigger than the current max.</p> <p>Reset the running sum when the current number itself is bigger than the running sum when add to it. Because when you add it running sum is going to decrease and not increase so we can reset comfortably as we ha…</p>"
+    },
+    {
+      "link": "https://mahi-novice.bearblog.dev/september-problem-solving/",
+      "title": "September Problem Solving",
+      "description": "https://leetcode.com/problems/range-sum-query-immutable/description/ Easy sum problem. But for multiple passes, the best way is to have prefix sum array. so that we can do (right + 1) - (left) in one shot. https://leetcode.com/problems/increasing-triplet-subsequence/ Medium problem. I went with recursion and backtracking. But the optimal solution for this is a greedy approach with single pass. we track first and second values pair. mathematical invariant. first is always the lowest value of the",
+      "date": "2026-09-15",
+      "topics": [
+        "algorithm-problems",
+        "arrays"
+      ],
+      "description_html": "<p><a href=\"https://leetcode.com/problems/range-sum-query-immutable/description/\">https://leetcode.com/problems/range-sum-query-immutable/description/</a></p> <p>Easy sum problem. But for multiple passes, the best way is to have prefix sum array. so that we can do (right + 1) - (left) in one shot.</p> <p><a href=\"https://leetcode.com/problems/increasing-triplet-subsequence/\">https://leetcode.com/problems/increasing-triplet-subsequence/</a></p> <p>Medium problem. I went with recursion and backtracking. But the optimal solution for this is a greedy approach with single pass. we track first and second values pair. mathematical invariant. first is always the lowest value of the…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://dial9-rs.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+      "title": "If you use Tokio, you should override the default allocator",
+      "description": "This is a guest post from Matthew Pope. I spend a lot of time telling folks to not use the default allocator, this post captures a lot of the \"why.\" — Russell AI was used to assist with organizing and editing this post, and was especially helpful at criticizing me whenever I contradicted myself. Adding a glossary for folks not familiar with the Rust ecosystem — Russell Glossary: Tokio is an async runtime for the Rust programming language. It's main job is running your code when some async event",
+      "date": "2026-12-03",
+      "topics": [
+        "rust",
+        "memory-management"
+      ],
+      "description_html": "<blockquote> <p>This is a guest post from Matthew Pope. I spend a lot of time telling folks to not use the default allocator, this post captures a lot of the \"why.\" — Russell</p> </blockquote> <blockquote> <p><em>AI was used to assist with organizing and editing this post, and was especially helpful at criticizing me whenever I contradicted myself.</em></p> </blockquote> <blockquote> <p>Adding a glossary for folks not familiar with the Rust ecosystem — Russell</p> </blockquote> <p>Glossary:</p> <ul> <li><a href=\"https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/tokio.rs\"><strong>Tokio</strong></a> is an async runtime for the Rust programming language. It's main job is running your code when some async event…</li></ul>"
+    },
+    {
+      "link": "https://dial9-rs.github.io/blog/principles-for-fast-tokio-applications/",
+      "title": "Principles for fast Tokio applications",
+      "description": "I'm on my way back from RustConf. At the Unconf, we had a productive discussion about debugging and benchmarking async applications. Many interesting insights were shared. I'm attempting to enumerate some of them here, along with some of my own experiences. This is the first draft of what I hope can become a living document of best practices. Feel free to file an issue or open a PR . I'm hoping to also add a sample app in the coming days demonstrating these issues along with what the dial9 trace",
+      "date": "2026-09-13",
+      "topics": [
+        "benchmarks",
+        "rust"
+      ],
+      "description_html": "<blockquote> <p>I'm on my way back from RustConf. At the Unconf, we had a productive discussion about debugging and benchmarking async applications. Many interesting insights were shared. I'm attempting to enumerate some of them here, along with some of my own experiences. This is the first draft of what I hope can become a living document of best practices. Feel free to file an issue or <a href=\"https://github.com/dial9-rs/dial9-rs.github.io/blob/main/content%2Fblog%2Fprinciples-for-fast-tokio-applications.md\">open a PR</a>. I'm hoping to also add a sample app in the coming days demonstrating these issues along with what the dial9 trace…</p></blockquote>"
+    },
+    {
+      "link": "https://dial9-rs.github.io/blog/whats-new-in-dial9-0-5/",
+      "title": "What's new in dial9 0.5?",
+      "description": "dial9 started as a tool to help understand Tokio. But it turns out that if you build a tool that can efficiently record as many events as you need to understand Tokio, you end up building everything you need to be a general-purpose flight recorder . dial9 0.5 makes this vision a reality. You can play around with a demo app here . Migrating from 0.3 to 0.5? See the upgrade guide . If you aren't coming from 0.3 and just want to know what dial9 is: dial9 is a flight recorder that supports the follo",
+      "date": "2026-08-04",
+      "topics": [
+        "telephony"
+      ],
+      "description_html": "<p>dial9 started as a tool to help understand Tokio. But it turns out that if you build a tool that can efficiently record as many events as you need to understand Tokio, you end up building <a href=\"https://dial9-rs.github.io/blog/dial9-a-flight-recorder-for-rust/\">everything you need to be a general-purpose flight recorder</a>. dial9 0.5 makes this vision a reality. <a href=\"https://dial9-tokio-telemetry.netlify.app/viewer.html?trace=demo-trace.bin\">You can play around with a demo app here</a>.</p> <blockquote> <p>Migrating from 0.3 to 0.5? See the <a href=\"https://github.com/dial9-rs/dial9/blob/main/docs/migration-0.3-to-0.5.md\">upgrade guide</a>.</p> </blockquote> <p>If you aren't coming from 0.3 and just want to know what dial9 is: dial9 is a flight recorder that supports the followin…</p>"
+    }
+  ]
+}

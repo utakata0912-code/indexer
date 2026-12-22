@@ -1,0 +1,38 @@
+{
+  "url": "https://vaze-esha.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://vaze-esha.github.io/2026/06/11/ballistic-missiles-and-democratic-vote-shares.html",
+      "title": "Ballistic Missiles and Democratic Vote Shares",
+      "description": "A while back, I was asked to find an exogenous predictor of popular support for Kennedy’s Moonshot program. 1 Specifically, we wanted to isolate the causal effect of public R&D funding on voting outcomes (both Gallup and federal election votes in favour of the Democrats) at the county level. Consider this simple regression to test that effect: \\[\\text{DemVotePct}_{c, t} = \\beta \\, \\text{RDFunds}_{c, t} + \\varepsilon_{c, t}\\] The outcome is county-level vote shares in favour of the Democrats, or",
+      "date": "2026-06-11",
+      "topics": [
+        "us-politics",
+        "elections",
+        "voting"
+      ],
+      "description_html": "<p>A while back, I was asked to find an exogenous predictor of popular support for Kennedy’s Moonshot program.<a href=\"https://vaze-esha.github.io/2026/06/11/ballistic-missiles-and-democratic-vote-shares.html#fn:1\">1</a> Specifically, we wanted to isolate the causal effect of public R&amp;D funding on voting outcomes (both Gallup and federal election votes in favour of the Democrats) at the county level. Consider this simple regression to test that effect:</p> \\[\\text{DemVotePct}_{c, t} = \\beta \\, \\text{RDFunds}_{c, t} + \\varepsilon_{c, t}\\] <p>The outcome is county-level vote shares in favour of the Democrats, or G…</p>"
+    },
+    {
+      "link": "https://vaze-esha.github.io/2026/05/01/optimal-rating-threshold.html",
+      "title": "Is This Book Worth My Time? An Optimal Rating Threshold Approach",
+      "description": "This week at the CETC, I attended M. Murphy ’s talk on optimal review design. This post leans on his paper, “Clicks or Comments? The quality-quantity trade-off of review systems” , to solve a very pedantic problem. It was written across conference sessions, so errors are both highly likely and entirely my own. The Book-Selection Problem I have a decent number of friends who read a lot, and also happen to be tapped into the social-media-literary-scene. For someone who gets most of their books fro",
+      "date": "2026-05-01",
+      "topics": [
+        "reviewing",
+        "reviews"
+      ],
+      "description_html": "<p>This week at the CETC, I attended <a href=\"https://mjhmurphy.github.io/\">M. Murphy</a>’s talk on optimal review design. This post leans on his paper, <a href=\"https://mjhmurphy.github.io/files/pdf/ClicksComments_mjHM.pdf\">“Clicks or Comments? The quality-quantity trade-off of review systems”</a>, to solve a very pedantic problem. It was written across conference sessions, so errors are both highly likely and entirely my own.</p> <h2>The Book-Selection Problem</h2> <p>I have a decent number of friends who read a lot, and also happen to be tapped into the social-media-literary-scene. For someone who gets most of their books from…</p>"
+    },
+    {
+      "link": "https://vaze-esha.github.io/2026/05/01/todo-list.html",
+      "title": "My TODO List",
+      "description": "Instead of using a notebook (or three crumpled receipts), I’ve moved to a TODO setup that lives in my shell config file. Paste the following block in your shell config file: # TODO SCRIPT. use as move_todo line_number move_todo () { local linenum = $1 local date_today = $( date + \"%d/%m\" ) local time_now = $( date + \"%H%M\" ) # Add date header if not already present if ! grep -q \"^ $date_today \" done ; then echo \" $date_today \" >> done fi # Move line with timestamp and checkbox sed -n \" ${ linenu",
+      "date": "2026-05-01",
+      "topics": [
+        "task-management"
+      ],
+      "description_html": "<p>Instead of using a notebook (or three crumpled receipts), I’ve moved to a TODO setup that lives in my shell config file.</p> <ol> <li>Paste the following block in your shell config file:</li> </ol> <pre><code># TODO SCRIPT. use as move_todo line_number\nmove_todo() {\n    local linenum=$1\n    local date_today=$(date +\"%d/%m\")\n    local time_now=$(date +\"%H%M\")\n\n    # Add date header if not already present\n    if ! grep -q \"^$date_today\" done; then\n        echo \"$date_today\" &gt;&gt; done\n    fi\n\n    # Move line with timestamp and checkbox\n    sed -n \"${linenum}p\" todo \\\n        | sed \"s…</code></pre>"
+    }
+  ]
+}

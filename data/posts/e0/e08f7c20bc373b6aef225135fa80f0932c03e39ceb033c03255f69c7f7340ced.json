@@ -1,0 +1,36 @@
+{
+  "url": "https://maximilianocontieri.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://maximilianocontieri.com/ai-coding-tip-046-translate-the-ai-s-alien-language",
+      "title": "AI Coding Tip 046 - Translate the AI's Alien Language",
+      "description": "TL;DR: Make the AI reuse your abstractions, or ask it to translate what it wrote into your words. Common Mistake ❌ You ask the AI for an acceptance test. It doesn't search your project. So it builds its own abstractions inside the test. In its version, everything is rewritten from scratch. Your project already has the needed abstractions. The AI didn't check it and you omitted the direct instruction. The test runs green, and you merge it. Now your code has two kinds of abstractions, a complete o",
+      "date": "2026-12-19",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<blockquote> <p>TL;DR: Make the AI reuse your abstractions, or ask it to translate what it wrote into your words.</p> </blockquote> <h1>Common Mistake ❌</h1> <p>You ask the AI for an acceptance test.</p> <p>It doesn't search your project.</p> <p>So it builds its own abstractions inside the test.</p> <p>In its version, everything is rewritten from scratch.</p> <p>Your project already has the needed abstractions.</p> <p>The AI didn't check it and you omitted the direct instruction.</p> <p>The test runs green, and you merge it.</p> <p>Now your code has two kinds of abstractions, a complete o…</p>"
+    },
+    {
+      "link": "https://maximilianocontieri.com/ai-coding-tip-045-don-t-let-the-ai-repeat-our-billion-dollar-mistake",
+      "title": "AI Coding Tip 045 - Don't Let the AI Repeat Our Billion Dollar Mistake",
+      "description": "TL;DR: Ban the old design mistakes in your harness, because the AI can't plead ignorance. Common Mistake ❌ You ask the AI for a feature and accept whatever comes back. The AI learned from the mistakes code developers made for decades. A lot of that code returns null. It didn't know what else to return. So the AI returns null too. The caller forgets the check. The program crashes far from where the null was born. You can't blame a tired developer this time. Problems Addressed 😔 A null means diffe",
+      "date": "2026-12-12",
+      "topics": [
+        "ai-coding",
+        "bugs"
+      ],
+      "description_html": "<blockquote> <p>TL;DR: Ban the old design mistakes in your harness, because the AI can't plead ignorance.</p> </blockquote> <h1>Common Mistake ❌</h1> <p>You ask the AI for a feature and accept whatever comes back.</p> <p>The AI learned from the mistakes code developers made for decades.</p> <p>A lot of that code returns null.</p> <p>It didn't know what else to return.</p> <p>So the AI returns null too.</p> <p>The caller forgets the check.</p> <p>The program crashes far from where the null was born.</p> <p>You can't blame a tired developer this time.</p> <h1>Problems Addressed 😔</h1> <ul> <li><p>A <a href=\"https://maximilianocontieri.com/code-smell-12-null\">null</a> means diffe…</p></li></ul>"
+    },
+    {
+      "link": "https://maximilianocontieri.com/ai-coding-tip-044-make-your-spec-executable",
+      "title": "AI Coding Tip 044 - Make Your Spec Executable",
+      "description": "TL;DR: Turn each requirement into an executable acceptance test, and let a red test tell the AI it missed the spec. Common Mistake ❌ You write a clean spec in Markdown and hand it to the AI. The AI writes the code. Then you run the system by hand and compare it with the spec, line by line. The AI skipped a line this morning. You miss the same line on Friday afternoon. You automated everything except the checking. Problems Addressed 😔 The AI skips or misreads a line of the spec, and you find out",
+      "date": "2026-12-05",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<blockquote> <p>TL;DR: Turn each requirement into an executable acceptance test, and let a red test tell the AI it missed the spec.</p> </blockquote> <h1>Common Mistake ❌</h1> <p>You write a clean spec in Markdown and hand it to the AI.</p> <p>The AI writes the code.</p> <p>Then you run the system by hand and compare it with the spec, line by line.</p> <p>The AI skipped a line this morning.</p> <p>You miss the same line on Friday afternoon.</p> <p>You automated everything except the checking.</p> <h1>Problems Addressed 😔</h1> <ul> <li><p>The AI skips or misreads a line of the spec, and you find out…</p></li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://ishamf.dev/rss/",
+  "posts": [
+    {
+      "link": "https://ishamf.dev/p/agent-harness-replay/",
+      "title": "How Agent Harnesses Work, With a Replay of a Real Session",
+      "description": "If you ever used an agent harness like Claude Code, Codex, OpenCode, or Pi, there are some things that are unintuitive. Why does your first request already consume thousands of tokens? What are these millions of \"cached tokens\" consumed in just a few minutes? Why does it feel like a session gets more expensive the longer it runs? I think these can be explained by looking at what the agent is doing behind the scenes. Each request represents an API call to the model provider. You can click on the",
+      "date": "2026-09-21",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>If you ever used an agent harness like Claude Code, Codex, OpenCode, or Pi, there are some things that are unintuitive. Why does your first request already consume thousands of tokens? What are these millions of \"cached tokens\" consumed in just a few minutes? Why does it feel like a session gets more expensive the longer it runs?</p><p>I think these can be explained by looking at what the agent is doing behind the scenes. Each request represents an API call to the model provider. You can click on the r…</p>"
+    },
+    {
+      "link": "https://ishamf.dev/p/llm-attention-visualizer/",
+      "title": "LLM Attention Visualization",
+      "description": "One interesting thing about transformer-based large language models are that, during the generation phase, it is able to draw information from any of its previous tokens. But it needs to be selective; if every token affects the generation equally, it won't be very effective. This process needs a mechanism to decide how much a token affects the next token. Turns out, we can visualize this mechanism! You can tap or hover over any of the generated tokens to see the past tokens that affected* the ge",
+      "date": "2026-09-07",
+      "topics": [
+        "llm-tokens",
+        "llms"
+      ],
+      "description_html": "<p>One interesting thing about transformer-based large language models are that, during the generation phase, it is able to draw information from any of its previous tokens. But it needs to be selective; if every token affects the generation equally, it won't be very effective. This process needs a mechanism to decide how much a token affects the next token.</p><p>Turns out, we can visualize this mechanism!</p><p>You can tap or hover over any of the generated tokens to see the past tokens that affected* the gene…</p>"
+    },
+    {
+      "link": "https://ishamf.dev/p/daylight-and-timezone-globe/",
+      "title": "Daylight and Timezone Globe",
+      "description": "When I was building the Daylight and Timezone Map , there was a lot of math involved in rendering the map. I was not 100% sure if I did all the math correctly. Sure, it produces a squiggly day-night line similar to what is shown in other maps that I found, but do they actually represent the correct daylight at that time? I figured there was an easy way to test this. I could draw the same image onto a sphere and see how it looks. Loading... (JavaScript required) Seems like it works! Around half t",
+      "date": "2025-05-04",
+      "topics": [
+        "time-zones",
+        "daylight",
+        "astronomy"
+      ],
+      "description_html": "<p>When I was building the <a href=\"https://ishamf.dev/p/daylight-and-timezone-map/\">Daylight and Timezone Map</a>, there was a lot of math involved in rendering the map. I was not 100% sure if I did all the math correctly. Sure, it produces a squiggly day-night line similar to what is shown in other maps that I found, but do they actually represent the correct daylight at that time?</p><p>I figured there was an easy way to test this. I could draw the same image onto a sphere and see how it looks.</p> <p>Loading... (JavaScript required)</p> <p>Seems like it works! Around half the…</p>"
+    }
+  ]
+}

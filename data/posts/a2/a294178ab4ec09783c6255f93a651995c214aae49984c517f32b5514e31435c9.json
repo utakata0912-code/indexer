@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.hgomez.net/index.xml",
+  "posts": [
+    {
+      "link": "http://blog.hgomez.net/p/stata-0.2.36-and-mistral5-nano-nemochonk-nano-95b-a7b/",
+      "title": "Stata 0.2.36 and Mistral5-Nano-NemoChonk-Nano-95B-A7B",
+      "description": "Strata 0.2.36 came out on December 20, and the whole release is built around one new model: NemoChonk-Nano-95B-A7B , Mistral’s new “Mistral 5 Nano”. After my last post , where I checked Strata’s announced numbers on an RTX 3060, I wanted to see what this model means on a 12 GB card. Mistral 5 Nano: a frontier MoE in a small package NemoChonk-Nano is a Mixture-of-Experts model with 95.2B total parameters and only 6.7B active for each token. It is the first model Mistral jointly pretrained with NV",
+      "date": "2026-12-21",
+      "topics": [
+        "pc-hardware"
+      ],
+      "description_html": "<img src=\"http://blog.hgomez.net/p/stata-0.2.36-and-mistral5-nano-nemochonk-nano-95b-a7b/stata-nemochonk.png\" alt=\"Featured image of post Stata 0.2.36 and Mistral5-Nano-NemoChonk-Nano-95B-A7B\"><p>Strata <a href=\"https://github.com/Niko1221/Strata/releases/tag/v0.2.36\">0.2.36</a> came out on December 20, and the whole release is built around one new model: <a href=\"https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview\">NemoChonk-Nano-95B-A7B</a>, Mistral’s new “Mistral 5 Nano”. After <a href=\"http://blog.hgomez.net/p/strata-0.2.32-verifying-the-announced-performance-on-an-rtx-3060/\">my last post</a>, where I checked Strata’s announced numbers on an RTX 3060, I wanted to see what this model means on a 12 GB card.</p> <h2>Mistral 5 Nano: a frontier MoE in a small package </h2><p>NemoChonk-Nano is a Mixture-of-Experts model with 95.2B total parameters and only 6.7B active for each token. It is the first model Mistral jointly pretrained with NVID…</p>"
+    },
+    {
+      "link": "http://blog.hgomez.net/p/strata-0.2.32-verifying-the-announced-performance-on-an-rtx-3060/",
+      "title": "Strata 0.2.32: verifying the announced performance on an RTX 3060",
+      "description": "Strata 0.2.32 was released a few hours ago, and I wanted to verify the performance figures that were announced. This follows my last post , where I measured around 120 tokens per second on an RTX 3060 with the GSQ-RCO-IQ3_XXS quantization. I did not observe the advertised gains; suspecting an issue with MTP, I used Gemini to verify whether MTP was indeed enabled, and then to confirm whether the performance improvements were real. Verifying MTP (Multi-Token Prediction) in Strata When running MoE",
+      "date": "2026-12-16",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "<img src=\"http://blog.hgomez.net/p/strata-0.2.32-verifying-the-announced-performance-on-an-rtx-3060/strata-logs-20261216.png\" alt=\"Featured image of post Strata 0.2.32: verifying the announced performance on an RTX 3060\"><p>Strata <a href=\"https://github.com/Niko1221/Strata/releases/tag/v0.2.32\">0.2.32</a> was released a few hours ago, and I wanted to verify the performance figures that were announced. This follows <a href=\"http://blog.hgomez.net/p/RTX3060-Strata-Qwen4-35B-A3B/\">my last post</a>, where I measured around 120 tokens per second on an RTX 3060 with the GSQ-RCO-IQ3_XXS quantization.</p> <p>I did not observe the advertised gains; suspecting an issue with MTP, I used Gemini to verify whether MTP was indeed enabled, and then to confirm whether the performance improvements were real.</p> <h2>Verifying MTP (Multi-Token Prediction) in Strata </h2><p>When running MoE m…</p>"
+    },
+    {
+      "link": "http://blog.hgomez.net/p/rtx-3060-strata-qwen4-35b-a3b-local-llm-is-real/",
+      "title": "RTX 3060, Strata, Qwen4-35B-A3B: Local LLM Is Real",
+      "description": "Running a 35B-parameter MoE model on a 12 GB graphics card sounded impossible a couple of years ago. It is not, thanks to Strata Engine and its quantized pack of Qwen4-35B-A3B . What is Strata? Strata is a free, open source inference engine that runs big AI models on consumer hardware, one-click install for Windows, Linux and Mac, supporting Intel, AMD, Nvidia and Apple hardware. No account needed, and everything stays on your machine. The model I tested is Qwen4-35B-A3B, a Mixture-of-Experts mo",
+      "date": "2026-12-10",
+      "topics": [
+        "llms",
+        "pc-hardware"
+      ],
+      "description_html": "<img src=\"http://blog.hgomez.net/p/rtx-3060-strata-qwen4-35b-a3b-local-llm-is-real/strata-qwen.png\" alt=\"Featured image of post RTX 3060, Strata, Qwen4-35B-A3B: Local LLM Is Real\"><p>Running a 35B-parameter MoE model on a 12 GB graphics card sounded impossible a couple of years ago. It is not, thanks to <a href=\"https://github.com/Niko1221/Strata\">Strata Engine</a> and its quantized pack of <a href=\"https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata\">Qwen4-35B-A3B</a>.</p> <h2>What is Strata? </h2><p>Strata is a free, open source inference engine that runs big AI models on consumer hardware, one-click install for Windows, Linux and Mac, supporting Intel, AMD, Nvidia and Apple hardware. No account needed, and everything stays on your machine.</p> <p>The model I tested is Qwen4-35B-A3B, a Mixture-of-Experts mod…</p>"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://veelenga.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://veelenga.github.io/long-running-agent-pipeline-lessons/",
+      "title": "Long-running agent pipelines: five lessons from a real build",
+      "description": "A single agent session handles a task that takes minutes. Stretch the task to hours and the session degrades in three familiar ways: the context window fills up and early instructions fade, the work runs serially because one session does everything, and the model starts filling gaps with hallucinated facts. The usual answer is a multi-agent pipeline, where one coordinator session, the orchestrator, hands narrow jobs to subagents that each start with a fresh context. Whether that works depends le",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://veelenga.github.io/the-ai-inbox/",
+      "title": "The AI inbox: save now, organize later",
+      "description": "Things reach us all day: a link to read later, a thought after a meeting, an email that needs a reply, a bug report. Saving them takes seconds. Organizing them takes minutes, so we skip it, and the pile grows until nothing in it can be found. Getting Things Done already had an answer to this back in 2001, and with AI it’s worth a fresh look. This post shares a setup that works well for me. But first, let’s see why the pile grows at all. The pile that never gets organized Notes are the easiest ca",
+      "date": "2026-09-17",
+      "topics": [
+        "email",
+        "using-ai"
+      ]
+    },
+    {
+      "link": "https://veelenga.github.io/autonomous-agents-that-sleep/",
+      "title": "Autonomous agents that sleep",
+      "description": "The obvious way to build an autonomous agent is a loop: call the model, let it act, check whether the work is done, and go around again until it is. It looks great in a demo, right up until the first time the agent has to wait , whether for a slow CI build, for a human review, or for anything it doesn’t control. A loop has nothing useful to do while it waits, and it can’t be reached while it spins. There’s a better shape. It looks less like a loop and more like sleep: do one short turn, report w",
+      "date": "2026-06-05",
+      "topics": [
+        "ai-agents"
+      ]
+    }
+  ]
+}

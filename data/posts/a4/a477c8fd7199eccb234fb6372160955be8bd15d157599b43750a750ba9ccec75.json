@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.ce9e.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.ce9e.org/posts/2026-09-07-arrow/",
+      "title": "Notes on Arrow's Impossibility Theorem",
+      "description": "Arrow's impossibility theorem has been so worn-out by pretentious youtubers that it is hard to take it seriously anymore. Sure, democracy is mathematically impossible, whatever. At the same time, it is weird that we are still using plurality systems for most elections when their limitations are so well documented. I have gotten into Arrow's theorem a couple of times, but after a while the details get fuzzy. I have never written about it though, so here are some notes hoping that they will help m",
+      "date": "2026-09-07",
+      "topics": [
+        "math-proofs",
+        "democracy",
+        "elections"
+      ],
+      "description_html": " <p><a href=\"https://plato.stanford.edu/entries/arrows-theorem/\">Arrow's impossibility theorem</a> has been so worn-out by pretentious youtubers that it is hard to take it seriously anymore. Sure, democracy is mathematically impossible, whatever. At the same time, it is weird that we are still using plurality systems for most elections when their limitations are so well documented.</p> <p>I have gotten into Arrow's theorem a couple of times, but after a while the details get fuzzy. I have never written about it though, so here are some notes hoping that they will help m…</p>"
+    },
+    {
+      "link": "https://blog.ce9e.org/posts/2026-07-13-trap/",
+      "title": "Using trap for cleanup in shell scripts",
+      "description": "It is great when programming languages offer robust ways to cleanup resources. Python has context managers , rust has the drop trait , go has defer , and shell scripts have trap : tmpdir = \" $( mktemp -d ) \" trap 'rm -rf -- \"$tmpdir\"' EXIT However, I recently realized that this fails if the process is terminated by Ctrl-C . Let's look into that. trap for signal handlers Before we look into trap … EXIT , let's first look into its other use case: registering signal handlers. As a quick refresher,",
+      "date": "2026-07-13",
+      "topics": [
+        "unix-processes",
+        "bash"
+      ],
+      "description_html": " <p>It is great when programming languages offer robust ways to cleanup resources. Python has <a href=\"https://peps.python.org/pep-0343/\">context managers</a>, rust has the <a href=\"https://doc.rust-lang.org/std/ops/trait.Drop.html\">drop trait</a>, go has <a href=\"https://go.dev/blog/defer-panic-and-recover\">defer</a>, and shell scripts have <code>trap</code>:</p> <pre><code><a href=\"https://blog.ce9e.org/posts/2026-07-13-trap/#cb1-1\"></a>tmpdir=\"$(mktemp -d)\"\n<a href=\"https://blog.ce9e.org/posts/2026-07-13-trap/#cb1-2\"></a>trap 'rm -rf -- \"$tmpdir\"' EXIT</code></pre> <p>However, I recently realized that this fails if the process is terminated by <code>Ctrl-C</code>. Let's look into that.</p> <h2>trap for signal handlers</h2> <p>Before we look into <code>trap … EXIT</code>, let's first look into its other use case: registering signal handlers. As a quick refresher, signals on U…</p>"
+    },
+    {
+      "link": "https://blog.ce9e.org/posts/2026-04-19-more-async-loops/",
+      "title": "Three more ways to think about asyncronous loops",
+      "description": "At the core of async programming is the idea that you move all I/O to a central main loop that might look something like this: def main(): while True : events = perform_blocking_io() handle_events(events) While the general structure is always the same, there are a lot of details that can be done differently. I have written about my thoughts on async programming , specifically python's asyncio, before. Recently I sat down and did my own toy implementation . As always, this was a valuable experien",
+      "date": "2026-04-19",
+      "topics": [
+        "async-programming",
+        "asyncio"
+      ],
+      "description_html": " <p>At the core of async programming is the idea that you move all I/O to a central main loop that might look something like this:</p> <pre><code><a href=\"https://blog.ce9e.org/posts/2026-04-19-more-async-loops/#cb1-1\"></a>def main():\n<a href=\"https://blog.ce9e.org/posts/2026-04-19-more-async-loops/#cb1-2\"></a>    while True:\n<a href=\"https://blog.ce9e.org/posts/2026-04-19-more-async-loops/#cb1-3\"></a>        events = perform_blocking_io()\n<a href=\"https://blog.ce9e.org/posts/2026-04-19-more-async-loops/#cb1-4\"></a>        handle_events(events)</code></pre> <p>While the general structure is always the same, there are a lot of details that can be done differently. I have written about <a href=\"https://blog.ce9e.org/posts/2023-01-29-python-async-loops/\">my thoughts on async programming</a>, specifically python's asyncio, before. Recently I sat down and did my own <a href=\"https://github.com/xi/xiio\">toy implementation</a>. As always, this was a valuable experience…</p>"
+    }
+  ]
+}

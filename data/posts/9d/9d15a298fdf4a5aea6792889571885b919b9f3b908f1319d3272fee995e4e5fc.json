@@ -1,0 +1,39 @@
+{
+  "url": "https://denodell.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://denodell.com/blog/chrome-devtools-performance-tracks-for-web-components",
+      "title": "Chrome DevTools Performance Tracks for Web Components",
+      "description": "React and Angular can add useful rows to Chrome DevTools' Performance panel, called \"tracks\", that show how long each of your components takes to render, but there's no equivalent for web components. I built a library called Tuppence that adds those tracks for Lit, Stencil and other custom elements. There's a way you can find out what's making a web page or app slow. Basically, you record what the browser does while you interact with the page, and the result is called a profile . Most browsers l",
+      "date": "2026-12-14",
+      "topics": [
+        "web-performance",
+        "profiling"
+      ],
+      "description_html": "<p><img src=\"https://denodell.com/_astro/chrome-devtools-performance-tracks-for-web-components.Be5fm37a.png\" alt=\"\"></p><p>React and Angular can add useful rows to Chrome DevTools' Performance panel, called \"tracks\", that show how long each of your components takes to render, but there's no equivalent for web components. I built a library called Tuppence that adds those tracks for Lit, Stencil and other custom elements.</p><p>There's a way you can find out what's making a web page or app slow. Basically, you record what the browser does while you interact with the page, and the result is called a <em>profile</em>. Most browsers let…</p>"
+    },
+    {
+      "link": "https://denodell.com/blog/design-systems-should-be-fast-by-default",
+      "title": "Design Systems Should Be Fast by Default",
+      "description": "If a design system’s components are slow to interact with, so are any apps built with them. I timed large dropdowns and checkbox lists in some popular design systems, worked out how to make the slow ones faster, and wrote tests that fail when they’re too slow. Web apps are usually architected and built in layers. The browser is the foundation, often with a framework like React or Lit above that, followed by the company’s shared libraries and design system, and finally the product team’s own code",
+      "date": "2026-10-27",
+      "topics": [
+        "speed",
+        "web-apps",
+        "web-performance"
+      ],
+      "description_html": "<p><img src=\"https://denodell.com/_astro/design-systems-should-be-fast-by-default.BV46fYgK.png\" alt=\"\"></p><p>If a design system’s components are slow to interact with, so are any apps built with them. I timed large dropdowns and checkbox lists in some popular design systems, worked out how to make the slow ones faster, and wrote tests that fail when they’re too slow.</p><p>Web apps are usually architected and built in layers. The browser is the foundation, often with a framework like React or Lit above that, followed by the company’s shared libraries and design system, and finally the product team’s own code…</p>"
+    },
+    {
+      "link": "https://denodell.com/blog/your-spa-is-leaking-memory-soak-test-it",
+      "title": "Your SPA Is Leaking Memory. Soak Test It",
+      "description": "Some teams force-reload their single-page web apps (SPAs) every few hours just to clear the memory the app leaked. A frontend soak test finds the leak instead. Memory leaks are a constant battle for backend teams. A server stays up for weeks, responding to requests the whole time, and if any part of the code running on it has a memory leak, even a small one, that server will eventually run out of memory and crash or restart. So how do these teams know their services won’t end up like this? They",
+      "date": "2026-07-29",
+      "topics": [
+        "memory-management",
+        "backend-performance"
+      ],
+      "description_html": "<p><img src=\"https://denodell.com/_astro/your-spa-is-leaking-memory-soak-test-it.BhDtll7R.png\" alt=\"\"></p><p>Some teams force-reload their single-page web apps (SPAs) every few hours just to clear the memory the app leaked. A frontend soak test finds the leak instead.</p><p>Memory leaks are a constant battle for backend teams. A server stays up for weeks, responding to requests the whole time, and if any part of the code running on it has a memory leak, even a small one, that server will eventually run out of memory and crash or restart. So how do these teams know their services won’t end up like this? They <em>s…</em></p>"
+    }
+  ]
+}

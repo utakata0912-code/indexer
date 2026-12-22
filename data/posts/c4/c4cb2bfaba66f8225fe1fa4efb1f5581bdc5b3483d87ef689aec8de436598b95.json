@@ -1,0 +1,32 @@
+{
+  "url": "https://simonhearne.com/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://simonhearne.com/2026/vector-search-production/",
+      "title": "Vector Search in Production: Lessons from the front line",
+      "description": "About the talk Permalink to this heading # Getting vector search to return good results in a notebook is easy. Getting it into production, and keeping it there, is where projects stall: in S&P Global's 2025 survey , the average company scrapped 46% of its AI proofs of concept before they reached production. So much of this talk is about leaving the PoC with evidence you can trust. This talk follows the production lifecycle in five stages: deciding whether you need vector search, designing the pr",
+      "date": "2026-11-26",
+      "topics": [
+        "ai-business"
+      ]
+    },
+    {
+      "link": "https://simonhearne.com/2026/static-site-search-zilliz/",
+      "title": "Adding site search to static sites using Zilliz Cloud",
+      "description": "Back in 2024 I wrote about adding search to this site with Elasticsearch . It worked well for over two years, but it relied on a shared Elastic Cloud cluster and a public API key baked into the page. I now work at Zilliz , the company behind Milvus , so I had a good reason to rebuild the search on my site. The plan: Create a search index at build time with 11ty Push the index to Milvus after every content change Serve search from a stateless API Make it good: typeahead, full-text and semantic ma",
+      "date": "2026-11-04",
+      "topics": [
+        "search"
+      ]
+    },
+    {
+      "link": "https://simonhearne.com/2026/vector-search-visualised-paris/",
+      "title": "Vector Search, Visualised: Milvus Meetup Paris",
+      "description": "About the talk Permalink to this heading # This is a refined version of my Vector Search, Visualised talk, rebuilt around a single ecommerce example: finding the right dress. A shopper searches for a Maison Lune dress for a summer wedding in Provence. Keyword search finds the brand but misses the occasion, vector search finds the occasion but blurs the brand, and hybrid search finds both. From there, the talk follows that dress-finder from zero to production: how embeddings capture meaning, why",
+      "date": "2026-10-07",
+      "topics": [
+        "search"
+      ]
+    }
+  ]
+}

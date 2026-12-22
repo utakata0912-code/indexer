@@ -1,0 +1,38 @@
+{
+  "url": "https://www.kodziak.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.kodziak.com/blog/agent-ready-repo-testing/",
+      "title": "How to Make Your Repo Agent-Ready for Testing",
+      "description": "An agent-ready repo lets a coding agent prove its own change with one command, read the result, and not get past the check by editing it. For testing that comes down to six things: one command that starts the app, runs the e2e suite and exits; a port that comes from an env var; failures that are fast, quiet and readable; locators by role; the exact commands written in AGENTS.md; and gates the agent cannot talk its way past. I tested this on one small demo app, a one-file Node shop with two produ",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p>An agent-ready repo lets a coding agent prove its own change with one command, read the result, and not get past the check by editing it. For testing that comes down to six things: one command that starts the app, runs the e2e suite and exits; a port that comes from an env var; failures that are fast, quiet and readable; locators by role; the exact commands written in AGENTS.md; and gates the agent cannot talk its way past.</p> <p>I tested this on one small demo app, a one-file Node shop with two produ…</p>"
+    },
+    {
+      "link": "https://www.kodziak.com/blog/claude-code-e2e-testing/",
+      "title": "Claude Code E2E Testing With Playwright: A Setup That Works",
+      "description": "To get Claude Code to do e2e testing properly, give it one command that runs the Playwright suite and exits, write that command into AGENTS.md, and allow exactly that command in the permissions. In my runs, the agents that had it wrote the test first, watched it fail, fixed the app and quoted the passing line. The ones without it mostly did not run the suite. All numbers here come from runs on 16 December 2026, on one small demo app (a one-file Node shop with a cart and a coupon), three runs per",
+      "date": "2026-12-16",
+      "topics": [
+        "testing",
+        "claude-code",
+        "ai-agents"
+      ],
+      "description_html": "<p>To get Claude Code to do e2e testing properly, give it one command that runs the Playwright suite and exits, write that command into AGENTS.md, and allow exactly that command in the permissions. In my runs, the agents that had it wrote the test first, watched it fail, fixed the app and quoted the passing line. The ones without it mostly did not run the suite.</p> <p>All numbers here come from runs on 16 December 2026, on one small demo app (a one-file Node shop with a cart and a coupon), three runs per…</p>"
+    },
+    {
+      "link": "https://www.kodziak.com/blog/playwright-mcp-vs-cli/",
+      "title": "Playwright MCP vs CLI: I Measured Both With Claude Code",
+      "description": "In my runs with Claude Code, Playwright MCP cost slightly less than Playwright CLI for the same browser task, not more. Over 12 runs MCP averaged about $0.06 to $0.07 per task and CLI about $0.08, and all 12 returned the correct answer. So pick on workflow, not on the token story: CLI where the agent has a shell and you want commands a person can rerun, MCP for clients without a shell and for long exploration. Everything below was measured on 16 December 2026 on one small demo app, with three ru",
+      "date": "2026-12-16",
+      "topics": [
+        "mcp",
+        "command-line"
+      ],
+      "description_html": "<p>In my runs with Claude Code, Playwright MCP cost slightly less than Playwright CLI for the same browser task, not more. Over 12 runs MCP averaged about $0.06 to $0.07 per task and CLI about $0.08, and all 12 returned the correct answer. So pick on workflow, not on the token story: CLI where the agent has a shell and you want commands a person can rerun, MCP for clients without a shell and for long exploration.</p> <p>Everything below was measured on 16 December 2026 on one small demo app, with three ru…</p>"
+    }
+  ]
+}

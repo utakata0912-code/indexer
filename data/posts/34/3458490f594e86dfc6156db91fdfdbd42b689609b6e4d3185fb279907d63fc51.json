@@ -1,0 +1,32 @@
+{
+  "url": "https://aabiji.github.io/feed",
+  "posts": [
+    {
+      "link": null,
+      "title": "Notes on RoPE",
+      "description": "Transformers don’t have an inherent notion of order, so positional information needs to be encoded somewhere. Fixed sinusoidal encodings and learned encodings do this by adding a position vector to the input embeddings (Vaswani et al., 2017) . Rotary Position Embedding (RoPE) (Su et al., 2021) instead encodes position directly into the attention score, so that the score between a query at position $m$ and a key at position $n$ depends on their contents and on their offset $n - m$. The following",
+      "date": "2026-11-11",
+      "topics": [
+        "transformers"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Notes on signed distance functions",
+      "description": "Signed Distance Functions are really cool. They’re functions that take a point in space and return the shortest signed distance to the nearest surface. Positive if outside the shape, negative if inside, and zero if exactly on the surface. Using the classic sphere example: $f(x, y, z) = \\sqrt{x^2 + y^2 + z^2} - r$ Where $(x, y, z)$ is the point being tested, and $r$ is the sphere’s radius, centered at (0, 0, 0) for simplicity. Combined with ray marching, SDFs are very powerful rendering tools. In",
+      "date": "2026-02-22",
+      "topics": [
+        "distances"
+      ]
+    },
+    {
+      "link": null,
+      "title": "What do noise functions sound like?",
+      "description": "Lately I’ve been building a voxel game engine, which requires procedurally generated terrain. A nice approach is to break up the terrain into chunks and then sample a noise function to get the height values of the top layer voxels. This has led me to be curious about how different functions work, as well as how they sound like. White noise White noise is the simplest type of noise; it’s quite literally just a sequence of random values. A basic implementation might look like this: float white ()",
+      "date": "2025-11-10",
+      "topics": [
+        "terrain"
+      ]
+    }
+  ]
+}

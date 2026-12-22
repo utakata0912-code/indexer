@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.oxyconit.com/rss/",
+  "posts": [
+    {
+      "link": "https://blog.oxyconit.com/why-deleting-one-rails-record-can-freeze-writes-for-every-tenant/",
+      "title": "Why deleting one Rails record can freeze writes for every tenant",
+      "description": "Deleting a big parent record in Rails is one line of code, and that line decides whether the delete runs unnoticed or blocks writes for every other customer. After this post you will know what dependent: :destroy , dependent: :delete_all , ON DELETE CASCADE , dependent: :destroy_async and soft delete do in Postgres, and which one to pick for a parent with millions of children. Every behavior below was checked on Rails 8 and PostgreSQL 17, so you can repeat the experiments on your own machine. Wh",
+      "date": "2026-12-14",
+      "topics": [
+        "deletion",
+        "ruby-on-rails"
+      ],
+      "description_html": "<img src=\"https://blog.oxyconit.com/content/images/2026/10/cand-cascade-1.png\" alt=\"Why deleting one Rails record can freeze writes for every tenant\"><p>Deleting a big parent record in Rails is one line of code, and that line decides whether the delete runs unnoticed or blocks writes for every other customer. After this post you will know what <code>dependent: :destroy</code>, <code>dependent: :delete_all</code>, <code>ON DELETE CASCADE</code>, <code>dependent: :destroy_async</code> and soft delete do in Postgres, and which one to pick for a parent with millions of children. Every behavior below was checked on Rails 8 and PostgreSQL 17, so you can repeat the experiments on your own machine.</p><h2>What h…</h2>"
+    },
+    {
+      "link": "https://blog.oxyconit.com/ai-hype-vs-roi-what-the-demo-doesnt-show/",
+      "title": "AI hype vs ROI: What the demo doesn't show about AI costs and savings",
+      "description": "Your CEO forwards you a LinkedIn post. A slick screen recording shows an \"AI agent\" that reads supplier invoices from an inbox, books them in the ERP and pings the approver on Slack, all in 40 seconds. The message under it says: \"Can we have this by the end of the quarter?\" You already run a Sidekiq job that pulls PDFs from the accounts payable inbox, and you know what that inbox looks like on a Monday morning. Before you answer, it helps to know why the demo will cost more in your company and h",
+      "date": "2026-12-07",
+      "topics": [
+        "ai-business"
+      ],
+      "description_html": "<img src=\"https://blog.oxyconit.com/content/images/2026/10/ai-hype-roi-15-minutes-to-save-5.png\" alt=\"AI hype vs ROI: What the demo doesn't show about AI costs and savings\"><p>Your CEO forwards you a LinkedIn post. A slick screen recording shows an \"AI agent\" that reads supplier invoices from an inbox, books them in the ERP and pings the approver on Slack, all in 40 seconds. The message under it says: \"Can we have this by the end of the quarter?\"</p><p>You already run a Sidekiq job that pulls PDFs from the accounts payable inbox, and you know what that inbox looks like on a Monday morning. Before you answer, it helps to know why the demo will cost more in your company and ho…</p>"
+    },
+    {
+      "link": "https://blog.oxyconit.com/stylex-vs-tailwind-css-for-ai-agents/",
+      "title": "StyleX vs Tailwind: Why teams are switching in the age of coding agents",
+      "description": "Open the devtools on almost any Meta property and the markup looks like something went badly wrong. Every element carries a pile of classes like x1i10hfl , x1qhh985 , xdj266r , and none of them mean anything to a human. For years the popular reading was that Facebook ships obfuscated Tailwind. It does not. Those classes are the compiled output of StyleX, and the more time you spend with it, the more the strategy makes sense. StyleX has been public since 2023 and it mostly sat in the \"interesting",
+      "date": "2026-11-30",
+      "topics": [
+        "css",
+        "teams"
+      ],
+      "description_html": "<img src=\"https://blog.oxyconit.com/content/images/2026/10/stylex-vs-tailwind-feature-agy.png\" alt=\"StyleX vs Tailwind: Why teams are switching in the age of coding agents\"><p>Open the devtools on almost any Meta property and the markup looks like something went badly wrong. Every element carries a pile of classes like <code>x1i10hfl</code>, <code>x1qhh985</code>, <code>xdj266r</code>, and none of them mean anything to a human. For years the popular reading was that Facebook ships obfuscated Tailwind. It does not. Those classes are the compiled output of StyleX, and the more time you spend with it, the more the strategy makes sense.</p><p>StyleX has been public since 2023 and it mostly sat in the \"interesting, no…</p>"
+    }
+  ]
+}

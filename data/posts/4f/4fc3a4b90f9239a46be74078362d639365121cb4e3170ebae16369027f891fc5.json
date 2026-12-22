@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.runtux.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.runtux.com/posts/2026/12/06-2/",
+      "title": "Apache ITK MPM and PAM Authentication",
+      "description": "The ITK MPM module for the Apache webserver is used to give different virtual hosts different user IDs. But it can also be used to give users a private webspace (with WebDAV enabled so that they can write to the webspace). I'm using it to give each mobile phone user on my home server a space to sync files via WebDAV . When I set this up I never figured out how to authenticate users directly from the pluggable authentication modules PAM – each user already has an account on that machine, so it sh",
+      "date": "2026-12-06",
+      "topics": [
+        "authentication"
+      ],
+      "description_html": "<p>The <a href=\"http://mpm-itk.sesse.net/\">ITK MPM module</a> for the <a href=\"https://httpd.apache.org/\">Apache</a> webserver is used to give different virtual hosts different user IDs. But it can also be used to give users a private webspace (with <a href=\"https://en.wikipedia.org/wiki/WebDAV\">WebDAV</a> enabled so that they can write to the webspace). I'm using it to give each mobile phone user on my home server a space to sync files via <a href=\"https://en.wikipedia.org/wiki/WebDAV\">WebDAV</a>. When I set this up I never figured out how to authenticate users directly from the pluggable authentication modules <a href=\"https://en.wikipedia.org/wiki/Pluggable_Authentication_Module\">PAM</a> – each user already has an account on that machine, so it sho…</p>"
+    },
+    {
+      "link": "https://blog.runtux.com/posts/2026/12/06/",
+      "title": "Unified Push with Conversations",
+      "description": "When you are running applications on your mobile phone that are waiting for events from a server on the internet, these apps usually use some sort of push service . The idea is that you have a single application on the phone that listens on an internet connection (using battery) and wakes up other apps when something interesting happens. A single centralized app is desirable because it uses a lot less battery than each app listening to internet events would need. Programs for such a push service",
+      "date": "2026-12-06",
+      "topics": [
+        "apps",
+        "mobile",
+        "software"
+      ],
+      "description_html": "<p>When you are running applications on your mobile phone that are waiting for events from a server on the internet, these apps usually use some sort of <a href=\"https://en.wikipedia.org/wiki/Push_technology\">push service</a>. The idea is that you have a <em>single</em> application on the phone that listens on an internet connection (using battery) and wakes up other apps when something interesting happens. A single centralized app is desirable because it uses a lot less battery than each app listening to internet events would need.</p> <p>Programs for such a push services…</p>"
+    },
+    {
+      "link": "https://blog.runtux.com/posts/2026/03/31/",
+      "title": "Mininec Resonant Frequency",
+      "description": "For my antenna modeling code pymininec (which is a Python re-implementation of the original Mininec Basic-code) I was researching why the resonant frequency computed by Mininec is always a little too high (so the real resonant frequency is slightly lower than simulated and to get the correct higher resonance frequency, wires need to be cut a little shorter than simulated by Mininec ). This means that when we compute the resonant length for a given frequency, Mininec will compute a slightly longe",
+      "date": "2026-03-31",
+      "topics": [
+        "frequency"
+      ],
+      "description_html": "<p>For my antenna modeling code <a href=\"https://github.com/schlatterbeck/pymininec\">pymininec</a> (which is a Python re-implementation of the original <a href=\"https://github.com/schlatterbeck/MiniNec\">Mininec</a> Basic-code) I was researching why the resonant frequency computed by <a href=\"https://github.com/schlatterbeck/MiniNec\">Mininec</a> is always a little too high (so the real resonant frequency is slightly lower than simulated and to get the correct higher resonance frequency, wires need to be cut a little shorter than simulated by <a href=\"https://github.com/schlatterbeck/MiniNec\">Mininec</a>).</p> <p>This means that when we compute the resonant <em>length</em> for a given frequency, <a href=\"https://github.com/schlatterbeck/MiniNec\">Mininec</a> will compute a slightly longer…</p>"
+    }
+  ]
+}

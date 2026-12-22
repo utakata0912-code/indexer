@@ -1,0 +1,39 @@
+{
+  "url": "https://sahansera.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://sahansera.dev/finding-lm-studio-plugins/",
+      "title": "How to find LM Studio plugins and MCP servers",
+      "description": "You have a model running in LM Studio. Now you want it to search the web, work with files, or trim a video. Where do you find the tool that makes that possible? I’ve built Local AI Tools to help with that step. It’s a free, open-source directory where you can browse native LM Studio plugins and MCP servers, search by capability, and inspect their setup information. You don’t need an account to use it. If you already know the plugin you want, a direct link is fine. This is for the stage before th",
+      "date": "2026-09-13",
+      "topics": [
+        "plugins",
+        "mcp",
+        "tools"
+      ],
+      "description_html": "<p>You have a model running in LM Studio. Now you want it to search the web, work with files, or trim a video. Where do you find the tool that makes that possible?</p> <p>I’ve built <a href=\"https://aitools.sahansera.dev/\">Local AI Tools</a> to help with that step. It’s a free, open-source directory where you can browse native LM Studio plugins and MCP servers, search by capability, and inspect their setup information. You don’t need an account to use it.</p> <p>If you already know the plugin you want, a direct link is fine. This is for the stage before th…</p>"
+    },
+    {
+      "link": "https://sahansera.dev/when-cached-state-isnt-enough-postgresql-aspire/",
+      "title": "When Cached State Isn't Enough: Adding PostgreSQL with .NET Aspire",
+      "description": "In part one , PulseOps hit its first distributed-systems problem. Two API replicas each owned their own cache, so the same service could look healthy through one replica and unhealthy through another. Moving that short-lived status into Redis fixed the ownership boundary: Both replicas now see the same cached status. That solves shared state . It does not solve durable state . If PulseOps creates an incident at 10:32, I still want that incident at 10:42 after a deployment, API restart, cache exp",
+      "date": "2026-09-05",
+      "topics": [
+        "postgresql",
+        "redis"
+      ],
+      "description_html": "<p>In <a href=\"https://sahansera.dev/when-imemorycache-stops-scaling-redis-aspire/\">part one</a>, PulseOps hit its first distributed-systems problem.</p> <p>Two API replicas each owned their own cache, so the same service could look healthy through one replica and unhealthy through another. Moving that short-lived status into Redis fixed the ownership boundary:</p> <p><img alt=\"Two PulseOps API replicas share one Redis cache, so both observe the same short-lived service status.\" src=\"https://sahansera.dev/_astro/shared-redis-state.DGKA9_v0_1TGDy0.webp\"></p> <p>Both replicas now see the same cached status.</p> <p>That solves <strong>shared state</strong>.</p> <p>It does not solve <strong>durable state</strong>.</p> <p>If PulseOps creates an incident at 10:32, I still want that incident at 10:42 after a deployment, API restart, cache expira…</p>"
+    },
+    {
+      "link": "https://sahansera.dev/when-imemorycache-stops-scaling-redis-aspire/",
+      "title": "When IMemoryCache Stops Scaling: Moving to Redis with .NET Aspire",
+      "description": "IMemoryCache is a perfectly good cache until the assumption behind it changes. That assumption is simple: the state belongs to one process. PulseOps starts with one API instance, so keeping recent service-health results in memory is cheap and easy. Then we run a second API instance. Suddenly each process can cache a different answer to the same question. Nothing is wrong with IMemoryCache . The architecture changed underneath it. This is the first post in Building PulseOps , a series where I’m g",
+      "date": "2026-08-25",
+      "topics": [
+        "caching",
+        "redis"
+      ],
+      "description_html": "<p><code>IMemoryCache</code> is a perfectly good cache until the assumption behind it changes.</p> <p>That assumption is simple: the state belongs to one process.</p> <p><a href=\"https://github.com/sahansera/PulseOps\">PulseOps</a> starts with one API instance, so keeping recent service-health results in memory is cheap and easy. Then we run a second API instance. Suddenly each process can cache a different answer to the same question.</p> <p>Nothing is wrong with <code>IMemoryCache</code>. The architecture changed underneath it.</p> <p>This is the first post in <strong><a href=\"https://sahansera.dev/series/building-pulseops/\">Building PulseOps</a></strong>, a series where I’m get…</p>"
+    }
+  ]
+}

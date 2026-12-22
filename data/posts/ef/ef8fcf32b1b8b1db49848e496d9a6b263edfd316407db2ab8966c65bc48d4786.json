@@ -1,0 +1,35 @@
+{
+  "url": "https://yeldirium.de/atom.xml",
+  "posts": [
+    {
+      "link": "https://yeldirium.de/2026/09/20/traefik-block-llm-crawlers/",
+      "title": "Do you hate LLM crawlers? Here's how to block them using traefik",
+      "description": "Earlier today I noticed that three days ago the OpenAI GPTBot crawler started spamming my hosted websites with about 120 requests per minute. Firstly, this is an inacceptable waste of my resources, my electricity and cpu capacity. Secondly I hate the LLM industry with a passion and I absolutely do not want companies like OpenAI to train their products on my work and have them profit off of it. So I decided to block them 🖕 A while ago I did some research into this, but back then the need wasn’t g",
+      "date": "2026-09-20",
+      "topics": [
+        "ad-blocking",
+        "web-crawlers",
+        "bots"
+      ]
+    },
+    {
+      "link": "https://yeldirium.de/2025/10/10/golang-functional-options-pattern/",
+      "title": "GoLang Functional Options Pattern",
+      "description": "Thi Functional Options Pattern allows for the complex configuration of some type. There are several layers of how involved this pattern can get and they are well described in a blog post by Rob Pike . Basic form Use case: Configuring a type with optional options. Let’s say we want to create a server object that requires some options - databaseConnection - and may take some more options - host, port. Since GoLang does not support optional function parameters, but does support variadic arguments,",
+      "date": "2025-10-10",
+      "topics": [
+        "golang",
+        "type-systems"
+      ]
+    },
+    {
+      "link": "https://yeldirium.de/2025/10/09/pre-commit-hooks/",
+      "title": "Discussion of the Benefits and Drawbacks of the Git Pre-Commit Hook",
+      "description": "The Git pre-commit hook is a commonly used tool for automated quality assurance in the contribution process to software projects. It is run by default when a user creates a commit and prevents the commit from being created if it fails, i.e. exits with a non-zero exit code. Setting up a pre-commit hook is as simple as putting a script named pre-commit into the .git/hooks folder. The pre-commit hook can be a powerful tool, since it is the last chance to prevent sensitive information from being tra",
+      "date": "2025-10-09",
+      "topics": [
+        "git"
+      ]
+    }
+  ]
+}

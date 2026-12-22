@@ -1,0 +1,38 @@
+{
+  "url": "https://fnordig.de/feed.xml",
+  "posts": [
+    {
+      "link": "https://fnordig.de/2026/11/25/all-the-programming-languages-i-use",
+      "title": "All the programming languages I use",
+      "description": "I learned, used, touched or read about so many languages over the years that I figured it might be nice to keep a list of the ones I actually used in the past year or so. This list is in no particular order. Rust My main language. The Glean SDK , the project at work, is mainly written in Rust. I also help maintain UniFFI , a multi-language bindings generator for Rust. Lots of other small tooling I built is done in Rust as well as some of the services I host. Kotlin The Glean SDK has bindings to",
+      "date": "2026-11-25",
+      "topics": [
+        "rust",
+        "programming-languages"
+      ],
+      "description_html": "<p>I learned, used, touched or read about so many languages over the years that I figured it might be nice to keep a list of the ones I actually used in the past year or so. This list is in no particular order.</p> <h2>Rust</h2> <p>My main language. The <a href=\"https://github.com/mozilla/glean\">Glean SDK</a>, the project at work, is mainly written in Rust. I also help maintain <a href=\"https://github.com/mozilla/uniffi-rs/\">UniFFI</a>, a multi-language bindings generator for Rust. Lots of other small tooling I built is done in Rust as well as some of the services I host.</p> <h2>Kotlin</h2> <p>The Glean SDK has bindings to al…</p>"
+    },
+    {
+      "link": "https://fnordig.de/2026/10/28/ssh-into-your-github-actions-runner-using-iroh",
+      "title": "SSH into your GitHub Actions runner using iroh",
+      "description": "Sometimes you are stuck rerunning your task on GitHub Actions, ever so slightly modifying the action just to get it running. git commit -m \"Fixed CI\" We all know it. CircleCI comes with a handy \"Rerun job with SSH\" button. GitHub Actions does not have such a feature, so there's plenty of third-party actions that enable some form of external access. Things like action-tmate or even the tailscale GitHub Action allow you to get shell access via SSH. The former goes via a proxy, the latter requires",
+      "date": "2026-10-28",
+      "topics": [
+        "github-actions",
+        "ssh",
+        "git"
+      ],
+      "description_html": "<p>Sometimes you are stuck rerunning your task on GitHub Actions, ever so slightly modifying the action just to get it running.</p> <pre><code>git commit -m \"Fixed CI\"\n</code></pre> <p>We all know it. CircleCI comes with a handy <a href=\"https://circleci.com/docs/guides/execute/ssh-access-jobs/\">\"Rerun job with SSH\"</a> button. GitHub Actions does not have such a feature, so there's plenty of third-party actions that enable some form of external access. Things like <a href=\"https://github.com/mxschmitt/action-tmate\">action-tmate</a> or even the <a href=\"https://github.com/tailscale/github-action/\">tailscale GitHub Action</a> allow you to get shell access via SSH.</p> <p>The former goes via a proxy, the latter requires…</p>"
+    },
+    {
+      "link": "https://fnordig.de/2026/06/16/build-your-project-zig-style",
+      "title": "Build your project Zig-style",
+      "description": "Over the past few nights I've been tinkering with the Zig build system, after it got a bit of a rework lately . I had a plan: Learn a bit more about Zig, learn a bit more about the Zig build system and get a deeper understanding of what Cargo does to build a Rust project. Building Rust projects with something that is not Rust is something I have experience with . With Zig I tinkered around a bit before and I'm keeping an eye on its development. The Zig build system was completely new to me. I wr",
+      "date": "2026-06-16",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Over the past few nights I've been tinkering with the <a href=\"https://ziglang.org/\">Zig</a> build system, after it got <a href=\"https://ziglang.org/devlog/2026/?20260213#2026-05-26\">a bit of a rework lately</a>. I had a plan: Learn a bit more about Zig, learn a bit more about the Zig build system and get a deeper understanding of what <a href=\"https://doc.rust-lang.org/cargo/\">Cargo</a> does to build a Rust project.</p> <p>Building Rust projects with something that is not Rust is something <a href=\"https://fnordig.de/2020/06/19/build-your-project/\">I have experience with</a>. With Zig I tinkered around a bit before and I'm keeping an eye on its development. The Zig build system was completely new to me.</p> I wrot…"
+    }
+  ]
+}

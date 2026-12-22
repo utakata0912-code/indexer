@@ -1,0 +1,35 @@
+{
+  "url": "https://www.spurint.org/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.spurint.org/journal/2026/12/xfce-422pre1-release",
+      "title": "Xfce 4.22 Pre1 Release",
+      "description": "I’m pleased to announce the first preview release of Xfce 4.22. Xfce 4.22 Pre1 is a platform pre-release, which gives early adopters the possibility to test the new release and to check for compatibility. This marks the feature and string freeze for Xfce 4.22. We’ll only be adding bug fixes until 4.22.0 is released, and we won’t change any translatable strings, to avoid giving our translators last-minute work. We expect 4.22.0 to arrive in early February. We’ll write up a detailed overview of th",
+      "date": "2026-12-16",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "<p>I’m pleased to announce the first preview release of Xfce 4.22.</p> <p>Xfce 4.22 Pre1 is a platform pre-release, which gives early adopters the possibility to test the new release and to check for compatibility.</p> <p>This marks the feature and string freeze for Xfce 4.22. We’ll only be adding bug fixes until 4.22.0 is released, and we won’t change any translatable strings, to avoid giving our translators last-minute work.</p> <p>We expect 4.22.0 to arrive in early February. We’ll write up a detailed overview of th…</p>"
+    },
+    {
+      "link": "https://www.spurint.org/journal/2026/12/xfce-422-wallpaper-contest",
+      "title": "Xfce 4.22 Wallpaper Contest",
+      "description": "As with previous major Xfce releases, we’d like to ask the Xfce community to contribute a few wallpapers. Requirements: Format must be a vector SVG file. It should include an (unmodified) Xfce mouse. Please try to stick to the Xfce color palette if possible, to match the overall look of the desktop. The image must be your own original creation, and licensed under CC BY-SA 4.0 . Strip any meta-info from the SVG file itself that refers to the software (FOSS or proprietary) used to create it. To su",
+      "date": "2026-12-16",
+      "topics": [
+        "images"
+      ],
+      "description_html": "<p>As with previous major Xfce releases, we’d like to ask the Xfce community to contribute a few wallpapers.</p> <p>Requirements:</p> <ul> <li>Format must be a vector SVG file.</li> <li>It should include an (unmodified) Xfce mouse.</li> <li>Please try to stick to the <a href=\"https://gitlab.xfce.org/artwork/xfce-color-palette\">Xfce color palette</a> if possible, to match the overall look of the desktop.</li> <li>The image must be your own original creation, and licensed under <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</li> <li>Strip any meta-info from the SVG file itself that refers to the software (FOSS or proprietary) used to create it.</li> </ul> <p>To sub…</p>"
+    },
+    {
+      "link": "https://www.spurint.org/journal/2026/10/c-type-systems-glib-api-design",
+      "title": "C, Type Systems, GLib, and API Design",
+      "description": "I was working on xfce4-session , and encountered a weird segfault that only happened in one particular case: while I was testing some new code in xfwl4 that restarts xfce4-session if it crashes. I tested the feature by manually killing xfce4-session, but then it would actually crash once it restarted (and then get restarted, and crash again, and get restarted, and…). The crash was confusing. In the function that handles when an app wants to register over D-Bus, I’d added code to iterate over the",
+      "date": "2026-10-15",
+      "topics": [
+        "linux-kernel"
+      ],
+      "description_html": "<p>I was working on <a href=\"https://gitlab.xfce.org/xfce/xfce4-session/\">xfce4-session</a>, and encountered a weird segfault that only happened in one particular case: while I was testing some new code in <a href=\"https://gitlab.xfce.org/xfce/xfwl4/\">xfwl4</a> that restarts xfce4-session if it crashes.</p> <p>I tested the feature by manually killing xfce4-session, but then it would actually crash once it restarted (and then get restarted, and crash again, and get restarted, and…). The crash was confusing. In the function that handles when an app wants to register over D-Bus, I’d added code to iterate over the…</p>"
+    }
+  ]
+}

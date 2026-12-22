@@ -1,0 +1,33 @@
+{
+  "url": "https://blog.sdex.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.sdex.dev/Firejail-Android-Studio/",
+      "title": "Configure Firejail for Android Studio to run AI agents safely",
+      "description": "After reading yet another article about an AI agent wiping a home directory, I finally decided to protect myself. A quick search led me to Firejail for VS Code . Since I use Ubuntu, this is a perfect match. The process is quite simple. Install Firejail sudo apt-get update && sudo apt-get install firejail Create the config directory mkdir -p ~/.config/firejail Create the profile file nano ~/.config/firejail/android-studio.profile Configure the profile Paste the following into the file. This white",
+      "date": "2025-12-31",
+      "topics": [
+        "ai-agents",
+        "ai-security"
+      ]
+    },
+    {
+      "link": "https://blog.sdex.dev/Video-Fade-Effect/",
+      "title": "Add a video fade effect on Android using FFmpeg and Media3 transformer (OpenGL texture)",
+      "description": "In this article, we look at two ways of adding video fade-in and fade-out transition effects. A fade is a transition that gradually moves to or from an image to or from black. Fades are often used at the beginning/end of videos but it’s possible to use crossfade effects between scenes. FFmpeg Adding a fade effect is quite simple with FFmpeg fade filter: https://ffmpeg.org/ffmpeg-filters.html#fade We need to set 3 parameters: type (in/out), start time, and duration. Add fade-in to the beginning o",
+      "date": "2024-04-02",
+      "topics": [
+        "videos"
+      ]
+    },
+    {
+      "link": "https://blog.sdex.dev/ExoPlayer-Clipping/",
+      "title": "Play a media segment in a loop with ExoPlayer",
+      "description": "ExoPlayer provides an easy way to play a selected part of a media that also works for live streams. We consider two ways to achieve it. I use ExoPlayer from Media3 , version \"1.1.1\" : implementation ( \"androidx.media3:media3-exoplayer:1.1.1\" ) In order to configure clipping for the media a MediaItem has the clippingConfiguration field: val mediaItem = MediaItem . Builder () . setUri ( VIDEO_URI ) . setClippingConfiguration ( ClippingConfiguration . Builder () . setStartPositionMs ( 0 ) . setEndP",
+      "date": "2023-08-17",
+      "topics": [
+        "web-video"
+      ]
+    }
+  ]
+}

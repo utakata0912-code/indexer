@@ -1,0 +1,32 @@
+{
+  "url": "https://lucaguidi.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://lucaguidi.com/2026/12/21/moon-mchn-v0.4.0-durable-machines-and-root-owned-system-binaries/",
+      "title": "Moon MCHN v0.4.0: durable machines and root-owned system binaries",
+      "description": "Moon MCHN v0.4.0 makes machines (VMs) durable: mchn stop keeps a machine’s disk, and only mchn delete removes it. It also hardens the default image: the system programs now belong to the administrator (root), where before they belonged to the user your code runs as. Both are breaking changes. The upgrade steps are at the end of this post. Durable Machines When I released v0.1.0 , this was the first limitation on my list: “The machines are ephemeral. mchn stop would delete the disk.”",
+      "date": "2026-12-21",
+      "topics": [],
+      "description_html": "<p>Moon MCHN v0.4.0 makes machines (VMs) durable: <code>mchn stop</code> keeps a machine’s disk, and only <code>mchn delete</code> removes it. It also hardens the default image: the system programs now belong to the administrator (root), where before they belonged to the user your code runs as.</p> <p>Both are breaking changes. The upgrade steps are at the end of this post.</p> <h2>Durable Machines</h2> <p>When I released <a href=\"https://lucaguidi.com/2026/11/09/moon-mchn-v0.1.0-native-microvms-for-ai-development/\">v0.1.0</a>, this was the first limitation on my list: “The machines are ephemeral. <code>mchn stop</code> would delete the disk.”</p>"
+    },
+    {
+      "link": "https://lucaguidi.com/2026/12/10/moon-mchn-the-path-towards-post-quantum-encryption/",
+      "title": "Moon MCHN: the path towards post-quantum encryption",
+      "description": "For years, the transition to post-quantum (PQ) encryption was tied to the distant horizon of a large quantum computer. That deadline has now shifted to December 2026: Dec 2. The NSA advises owners of national security systems to “immediately accelerate” their transition to post-quantum algorithms. Dec 3. Cloudflare has moved its target from 2029 to the end of 2027. Dec 5. Anthropic and OpenAI independently discovered cryptographic vulnerabilities while testing unreleased AI models. The NY Times",
+      "date": "2026-12-10",
+      "topics": [
+        "post-quantum",
+        "elliptic-curves"
+      ],
+      "description_html": "<p>For years, the transition to post-quantum (PQ) encryption was tied to the distant horizon of a large quantum computer. That deadline has now shifted to December 2026:</p> <ul> <li><strong>Dec 2.</strong> The NSA advises owners of national security systems to <a href=\"https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/\">“immediately accelerate”</a> their transition to post-quantum algorithms.</li> <li><strong>Dec 3.</strong> Cloudflare has <a href=\"https://thenextweb.com/news/cloudflare-post-quantum-2027-project-quantum-leap\">moved its target</a> from 2029 to the end of 2027.</li> <li><strong>Dec 5.</strong> Anthropic and OpenAI independently discovered cryptographic vulnerabilities while testing unreleased AI models. The NY Times <a href=\"https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185\">…</a></li></ul>"
+    },
+    {
+      "link": "https://lucaguidi.com/2026/12/03/moon-mchn-egress-filter-saturation/",
+      "title": "Moon MCHN: egress filter saturation",
+      "description": "Moon MCHN v0.3.1 fixes a security bug where malicious code in one machine (VM) could block the network connections of the other machines on your computer (host) . With some configurations, the same machine could also reach a server you put in deny . v0.1.0 through v0.3.0 are affected. Upgrade with cargo install moonmchn-cli --locked and then restart the daemon to run the new code. NOTE: mchn daemon stop --force stops every machine too, and a stopped machine loses its disk.",
+      "date": "2026-12-03",
+      "topics": [],
+      "description_html": "<p>Moon MCHN v0.3.1 fixes a security bug where malicious code in <strong>one machine (VM) could block the network connections of the other machines on your computer (host)</strong>. With some configurations, the same machine could also reach a server you put in <code>deny</code>.</p> <p>v0.1.0 through v0.3.0 are affected. Upgrade with <code>cargo install moonmchn-cli --locked</code> and then restart the daemon to run the new code.</p> <p><strong>NOTE:</strong> <code>mchn daemon stop --force</code> stops every machine too, and a stopped machine loses its disk.</p>"
+    }
+  ]
+}

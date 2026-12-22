@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.mansueli.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.mansueli.com/automating-sign-in-with-apple-secret-rotation-on-supabase",
+      "title": "Automating Sign in with Apple Secret Rotation on Supabase",
+      "description": "Most OAuth providers give you a client secret once and let you forget about it. Apple doesn't. Sign in with Apple's client secret is a JWT you sign yourself, and Apple hard-caps its exp claim at 6 months from issuance. Miss the rotation and logins silently start failing for every user on that provider — no warning, just a wall of \"invalid client\" errors from Apple the day the token expires. Supabase's own Sign in with Apple guide is upfront about this: Apple requires you to generate a new secret",
+      "date": "2026-08-10",
+      "topics": [
+        "authentication",
+        "oauth",
+        "apple"
+      ],
+      "description_html": "<p>Most OAuth providers give you a client secret once and let you forget about it. Apple doesn't. <strong>Sign in with Apple's client secret is a JWT you sign yourself, and Apple hard-caps its</strong> <code>exp</code> <strong>claim at 6 months from issuance.</strong> Miss the rotation and logins silently start failing for every user on that provider — no warning, just a wall of \"invalid client\" errors from Apple the day the token expires.</p> <p>Supabase's own <a href=\"https://supabase.com/docs/guides/auth/social-login/auth-apple\">Sign in with Apple guide</a> is upfront about this:</p> <blockquote> <p>Apple requires you to generate a new secret…</p></blockquote>"
+    },
+    {
+      "link": "https://blog.mansueli.com/building-a-persistent-ai-game-master-with-a-react-spa-supabase-and-typescript",
+      "title": "Building a Persistent AI Game Master with a React SPA, Supabase, and TypeScript",
+      "description": "Recently, I launched Vampiro Life , a bespoke AI Storyteller for Vampire: The Masquerade. The biggest engineering challenge was not text generation. It was state continuity. Players can carry a single chronicle across dozens of sessions while NPCs remember relationships, political favors, and previous encounters. A generic AI wrapper can run one good scene. But once players expect long-term consistency for Hunger, Humanity, NPC relationships, and political consequences, prompt-only architecture",
+      "date": "2026-07-29",
+      "topics": [
+        "ai-games"
+      ],
+      "description_html": "<p>Recently, I launched <a href=\"https://vampirolife.com\">Vampiro Life</a>, a bespoke AI Storyteller for Vampire: The Masquerade.</p> <p>The biggest engineering challenge was not text generation. It was state continuity. Players can carry a single chronicle across dozens of sessions while NPCs remember relationships, political favors, and previous encounters.</p> <p>A generic AI wrapper can run one good scene. But once players expect long-term consistency for Hunger, Humanity, NPC relationships, and political consequences, prompt-only architecture b…</p>"
+    },
+    {
+      "link": "https://blog.mansueli.com/building-resumable-websockets-with-supabase-edge-functions-and-postgres",
+      "title": "Building Resumable WebSockets with Supabase Edge Functions and Postgres",
+      "description": "Supabase makes it easy to build realtime applications with Postgres and Edge Functions. But building reliable WebSockets in serverless environments can still be challenging. WebSockets help you build realtime apps such as chat systems, live dashboards, and AI assistants. However, connections can break in serverless environments like Supabase Edge Functions. Connections may drop during reconnects, messages can get lost, duplicate events may appear, and servers can restart without warning. In this",
+      "date": "2026-05-08",
+      "topics": [
+        "webhooks-websockets",
+        "messaging-apps"
+      ],
+      "description_html": "<p><a href=\"https://supabase.com\">Supabase</a> makes it easy to build realtime applications with Postgres and Edge Functions. But building reliable WebSockets in serverless environments can still be challenging.</p> <p>WebSockets help you build realtime apps such as chat systems, live dashboards, and AI assistants. However, connections can break in serverless environments like Supabase Edge Functions. Connections may drop during reconnects, messages can get lost, duplicate events may appear, and servers can restart without warning.</p> <p>In this…</p>"
+    }
+  ]
+}

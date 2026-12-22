@@ -1,0 +1,37 @@
+{
+  "url": "https://desfontain.es/blog/rss",
+  "posts": [
+    {
+      "link": "https://desfontain.es/blog/f-dp.html",
+      "title": "From (ε,δ) to attack risk: Hypothesis testing and f-DP",
+      "description": "T his blog post was co-authored by Bogdan Kulynych and I. It's part of a foundational series on differential privacy . Check out the table of contents to see the other articles! I magine that you need to release a model trained on your organization’s sensitive data. You want to use differential privacy, because you know this is the most reliable and future-proof way to protect the data. Except that your data protection officer requires that re-identification risk due to the model release is at m",
+      "date": "2026-11-01",
+      "topics": [
+        "privacy",
+        "data-privacy"
+      ],
+      "description_html": "<p> This blog post was co-authored by <a href=\"https://kulyny.ch\">Bogdan Kulynych</a> and I. It's part of a foundational <a href=\"https://desfontain.es/blog/friendly-intro-to-differential-privacy.html\">series on differential privacy</a>. Check out the <a href=\"https://desfontain.es/blog/friendly-intro-to-differential-privacy.html\">table of contents</a> to see the other articles! </p> <p><strong>I</strong><strong>magine</strong> that you need to release a model trained on your organization’s sensitive data. You want to use differential privacy, because you know this is the most reliable and future-proof way to protect the data. Except that your data protection officer requires that re-identification risk due to the model release is at most…</p>"
+    },
+    {
+      "link": "https://desfontain.es/blog/type-confusion-bindings.html",
+      "title": "Fun privacy bugs: Type confusion in bindings",
+      "description": "When building a library of differential privacy primitives, you have two options. You can either re-implement all the basic logic, in which case you have to avoid all known pitfalls. Or you can simply write bindings to reuse an existing implementation from another language. PyDP , a Python DP library maintained by OpenMined , chose the second path: the library is a thin wrapper around Google's C++ DP library . In theory, this limits the number of new things that can go wrong. But in practice, yo",
+      "date": "2026-10-26",
+      "topics": [
+        "python",
+        "c++"
+      ],
+      "description_html": "<p><strong>When</strong> building a library of <a href=\"https://desfontain.es/blog/friendly-intro-to-differential-privacy.html\">differential privacy</a> primitives, you have two options. You can either re-implement all the basic logic, in which case you have to avoid all known pitfalls. Or you can simply write <a href=\"https://en.wikipedia.org/wiki/Language_binding\">bindings</a> to reuse an existing implementation from another language.</p> <p><a href=\"https://github.com/OpenMined/PyDP/\">PyDP</a>, a Python DP library maintained by <a href=\"https://openmined.org/\">OpenMined</a>, chose the second path: the library is a thin wrapper around Google's <a href=\"https://github.com/google/differential-privacy/\">C++ DP library</a>. In theory, this limits the number of new things that can go wrong. But in practice, you m…</p>"
+    },
+    {
+      "link": "https://desfontain.es/blog/go-numeric-conversion.html",
+      "title": "Fun privacy bugs: Numeric conversion goes wrong",
+      "description": "Lately , I've been experimenting with using LLMs to find privacy-impacting bugs in differential privacy libraries. Some issues I've found in the process are particularly fun (for some definition of fun), so I thought I'd write up my favorite ones. Here's a first one. Some DP tasks use thresholding : you only publish some statistics if sufficiently many people contributed to it (modulo some randomness). How many people are enough — the threshold value — depends on various parameters. One of these",
+      "date": "2026-10-18",
+      "topics": [
+        "applied-math"
+      ],
+      "description_html": "<p><strong>Lately</strong>, I've been experimenting with using LLMs to find privacy-impacting bugs in <a href=\"https://desfontain.es/blog/friendly-intro-to-differential-privacy.html\">differential privacy</a> libraries. Some issues I've found in the process are particularly fun (for some definition of fun), so I thought I'd write up my favorite ones. Here's a first one.</p> <p>Some DP tasks use <a href=\"https://desfontain.es/blog/almost-differential-privacy.html\">thresholding</a>: you only publish some statistics if sufficiently many people contributed to it (modulo some randomness). How many people are enough — the threshold value — depends on various parameters. One of these p…</p>"
+    }
+  ]
+}

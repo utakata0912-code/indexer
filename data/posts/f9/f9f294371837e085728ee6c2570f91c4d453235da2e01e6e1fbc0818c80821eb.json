@@ -1,0 +1,34 @@
+{
+  "url": "https://tome.one/feeds/atom.xml",
+  "posts": [
+    {
+      "link": "https://tome.one/sandboxing-github-copilot-cli-with-nono-including-the-oauth-login.html",
+      "title": "Sandboxing GitHub Copilot CLI with nono, including the OAuth login",
+      "description": "The problem If you run an AI coding agent in a sandbox, there's one thing that's easy to overlook: the agent's own login token. When you type /login in your coding agent from inside the sandbox, the OAuth token ends up stored in the sandbox. That means that if the agent gets manipulated by a prompt injection, it can read that token and exfiltrate it to an attacker-controlled website. nono has a nice solution to this problem called sandboxed OAuth logins . In this post, I'll show how to set it up",
+      "date": "2026-12-04",
+      "topics": [
+        "ai-security",
+        "oauth",
+        "ai-coding"
+      ]
+    },
+    {
+      "link": "https://tome.one/passkeys-and-security-key-shopping-guide.html",
+      "title": "Passkeys and Security Key Shopping Guide",
+      "description": "User authentication has long been relying on passwords. However, passwords come with a ton of problems. They're hard to remember, they can be reused across websites and services and are sensitive to phishing and data leaks. Also, password policies are a major pain point for users. Password managers solve the \"hard to remember\" piece, but are just a workaround. They're not solving the actual problem. We need to get rid of passwords. Passkeys You probably have heard of Passkeys . They're a new way",
+      "date": "2024-01-03",
+      "topics": [
+        "passwords",
+        "security-keys",
+        "password-managers"
+      ]
+    },
+    {
+      "link": "https://tome.one/new-blog-layout.html",
+      "title": "New blog layout",
+      "description": "You may have noticed that the blog's visual look changed. I spent some time upgrading its looks and built a new Pelican theme based on Tabler . I love Tabler. I have used it to build a prototype recently. It just looks good by default and it comes with a ton of UI components and an extensive SVG icon library. I also added a new \"Projects\" page to showcase a few open source projects I built, such as the recent Fuzzomatic. I also updated the conferences and talks pages to include my latest talks s",
+      "date": "2023-12-18",
+      "topics": []
+    }
+  ]
+}

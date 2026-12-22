@@ -1,0 +1,34 @@
+{
+  "url": "https://konradreiche.com/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://konradreiche.com/blog/zero-tolerance-for-panics-in-production/",
+      "title": "Zero tolerance for panics in production",
+      "description": "In my last post , I wrote how excessive nil checks clutter the code and make it difficult to tell where a value can and cannot be nil, and that you should establish your invariants at the earliest possibility. It’s the same idea behind Alexis King’s essay Parse, don’t validate . A reader on Hacker News asked whether I was assuming I controlled the whole codebase and could dispense with internal boundaries. On Reddit , a commenter was saying that any programming philosophy that assumes some part",
+      "date": "2026-12-15",
+      "topics": [
+        "code-quality",
+        "software"
+      ],
+      "description_html": "<p>In my <a href=\"https://konradreiche.com/blog/excessive-nil-pointer-checks-in-go/\">last post</a>, I wrote how excessive nil checks clutter the code and make it difficult to tell where a value can and cannot be nil, and that you should establish your invariants at the earliest possibility. It’s the same idea behind Alexis King’s essay <a href=\"https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/\">Parse, don’t validate</a>.</p> <p>A reader on <a href=\"https://news.ycombinator.com/item?id=48617638\">Hacker News</a> asked whether I was assuming I controlled the whole codebase and could dispense with internal boundaries. On <a href=\"https://www.reddit.com/r/golang/comments/1vx8uvc/comment/p5sdrlq/\">Reddit</a>, a commenter was saying that any programming philosophy that assumes some part of…</p>"
+    },
+    {
+      "link": "https://konradreiche.com/blog/excessive-nil-pointer-checks-in-go/",
+      "title": "Excessive nil pointer checks in Go",
+      "description": "Let’s talk about nil pointer checks in Go. You want to prevent panics in production, but that doesn’t start with a deferred recover . It starts with defensive programming. Check your inputs, check your bounds, and check pointers for nil before dereferencing them. I’ve started to see more nil checks in Go code. In the right place, they are necessary for writing safe code. In the wrong place, they are a sign that the code has stopped being clear about what can and cannot be nil. I have noticed thi",
+      "date": "2026-06-16",
+      "topics": [
+        "golang"
+      ],
+      "description_html": "<p>Let’s talk about nil pointer checks in Go. You want to prevent panics in production, but that doesn’t start with a deferred <code>recover</code>. It starts with defensive programming. Check your inputs, check your bounds, and check pointers for nil before dereferencing them.</p> <p>I’ve started to see more nil checks in Go code. In the right place, they are necessary for writing safe code. In the wrong place, they are a sign that the code has stopped being clear about what can and cannot be nil. I have noticed this…</p>"
+    },
+    {
+      "link": "https://konradreiche.com/blog/an-introduction-to-pid-controllers/",
+      "title": "An introduction to PID controllers",
+      "description": "I first encountered PID controllers while working with Donovan Baarda on a cache implementation for a GopherCon talk in 2024, where he proposed using one as a feedback mechanism to regulate eviction rate efficiently. PID controllers belong to a broader family of feedback control mechanisms that stabilize systems under changing conditions. With relatively simple rules, they can keep complex systems near a desired target even as load and capacity fluctuate, a property that can translate directly t",
+      "date": "2026-04-07",
+      "topics": [],
+      "description_html": "<p>I first encountered PID controllers while working with <a href=\"https://github.com/dbaarda\">Donovan Baarda</a> on a cache implementation for a <a href=\"https://speakerdeck.com/konradreiche/building-a-highly-concurrent-cache-in-go-a-hitchhikers-guide\">GopherCon</a> talk in 2024, where he proposed using one as a feedback mechanism to regulate eviction rate efficiently.</p> <p>PID controllers belong to a broader family of feedback control mechanisms that stabilize systems under changing conditions. With relatively simple rules, they can keep complex systems near a desired target even as load and capacity fluctuate, a property that can translate directly t…</p>"
+    }
+  ]
+}

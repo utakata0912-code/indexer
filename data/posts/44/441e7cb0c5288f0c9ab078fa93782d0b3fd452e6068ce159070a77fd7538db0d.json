@@ -1,0 +1,39 @@
+{
+  "url": "https://terokarvinen.com/index.xml",
+  "posts": [
+    {
+      "link": "https://terokarvinen.com/add-disk-to-virt-manager/",
+      "title": "Add disk to virt-manager - no partitioning, no preallocation",
+      "description": "No space left on device? Out of disk space on your virtual machine? Add a new disk to virt-manager. You can create a big disk, because only the contents take space on host OS. E.g. create a 1000 GB disk, store a 1 GB, the disk only takes 1 GB on host OS. You don't even need to partition the new disk, making the instructions easier to remember. Prerequisites # ↑ You should be familiar with Linux command line and virt-manager to follow this. Too short version for gurus # ↑ Too short version for gu",
+      "date": "2026-12-11",
+      "topics": [
+        "disk-space",
+        "disk-partitions"
+      ],
+      "description_html": "<p>No space left on device? Out of disk space on your virtual machine? Add a new disk to virt-manager.</p> <p>You can create a big disk, because only the contents take space on host OS. E.g. create a 1000 GB disk, store a 1 GB, the disk only takes 1 GB on host OS.</p> <p>You don't even need to partition the new disk, making the instructions easier to remember.</p> <h2>Prerequisites <a href=\"https://terokarvinen.com/add-disk-to-virt-manager/#prerequisites\">#</a> <a href=\"https://terokarvinen.com/add-disk-to-virt-manager/#\">↑</a></h2> <p>You should be familiar with <a href=\"https://terokarvinen.com/2020/command-line-basics-revisited/\">Linux command line</a> and virt-manager to follow this.</p> <h2>Too short version for gurus <a href=\"https://terokarvinen.com/add-disk-to-virt-manager/#too-short-version-for-gurus\">#</a> <a href=\"https://terokarvinen.com/add-disk-to-virt-manager/#\">↑</a></h2> <p>Too short version for gu…</p>"
+    },
+    {
+      "link": "https://terokarvinen.com/nvidia-driver-and-cuda-on-debian/",
+      "title": "NVidia Driver and CUDA on Debian",
+      "description": "Install NVidia driver to play games. Install CUDA to run local AI and crack passwords. In just 4 commands. Debian Wiki now recommends the approach used here: install NVidia drivers from NVidia. Updated for Debian 13-Trixie. Install NVidia driver # ↑ Make sure you have non-free and contrib in your sources.list . Add NVidia repository, creates a new trust relationship. $ wget https://developer.download.nvidia.com/compute/cuda/repos/debian13/x86_64/cuda-keyring_1.1-1_all.deb $ sudo dpkg - i cuda-ke",
+      "date": "2026-10-31",
+      "topics": [
+        "nvidia",
+        "cuda",
+        "gaming"
+      ],
+      "description_html": "<p>Install NVidia driver to play games. Install CUDA to run local AI and crack passwords. In just 4 commands.</p> <p>Debian Wiki now recommends the approach used here: install NVidia drivers from NVidia.</p> <p>Updated for Debian 13-Trixie.</p> <h2>Install NVidia driver <a href=\"https://terokarvinen.com/nvidia-driver-and-cuda-on-debian/#install-nvidia-driver\">#</a> <a href=\"https://terokarvinen.com/nvidia-driver-and-cuda-on-debian/#\">↑</a></h2> <p>Make sure you have non-free and contrib in your <a href=\"https://terokarvinen.com/nvidia-and-cuda-tricks-on-debian/#sources-list\">sources.list</a>.</p> <p>Add NVidia repository, creates a new trust relationship.</p> <pre><code>$ wget https://developer.download.nvidia.com/compute/cuda/repos/debian13/x86_64/cuda-keyring_1.1-1_all.deb\n$ sudo dpkg -i cuda-keyr…</code></pre>"
+    },
+    {
+      "link": "https://terokarvinen.com/nvidia-and-cuda-tricks-on-debian/",
+      "title": "Tricks for NVidia and CUDA on Debian",
+      "description": "Moved some NVidia and CUDA tricks here, to keep the install instructions to basics. You need to install the drivers first. See NVidia Driver and CUDA on Debian . Coding with CUDA # ↑ You just installed CUDA. 'sudo apt-get install cuda-toolkit'. If you actually want to code with it, you might need additional packages. $ sudo apt-get install g++ freeglut3-dev build-essential libx11-dev libxmu-dev libxi-dev libglu1-mesa-dev libfreeimage-dev libglfw3-dev Test CUDA with hashcat # ↑ You can test CUDA",
+      "date": "2026-10-31",
+      "topics": [
+        "cuda",
+        "nvidia"
+      ],
+      "description_html": "<p>Moved some NVidia and CUDA tricks here, to keep the install instructions to basics.</p> <p>You need to install the drivers first. See <a href=\"https://terokarvinen.com/nvidia-driver-and-cuda-on-debian/\">NVidia Driver and CUDA on Debian</a>.</p> <h2>Coding with CUDA <a href=\"https://terokarvinen.com/nvidia-and-cuda-tricks-on-debian/#coding-with-cuda\">#</a> <a href=\"https://terokarvinen.com/nvidia-and-cuda-tricks-on-debian/#\">↑</a></h2> <p>You just installed CUDA. 'sudo apt-get install cuda-toolkit'. If you actually want to code with it, you might need additional packages.</p> <pre><code>$ sudo apt-get install g++ freeglut3-dev build-essential libx11-dev libxmu-dev libxi-dev libglu1-mesa-dev libfreeimage-dev libglfw3-dev\n</code></pre> <h2>Test CUDA with hashcat <a href=\"https://terokarvinen.com/nvidia-and-cuda-tricks-on-debian/#test-cuda-with-hashcat\">#</a> <a href=\"https://terokarvinen.com/nvidia-and-cuda-tricks-on-debian/#\">↑</a></h2> <p>You can test CUDA w…</p>"
+    }
+  ]
+}

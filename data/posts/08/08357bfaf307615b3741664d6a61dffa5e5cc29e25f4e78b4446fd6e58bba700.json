@@ -1,0 +1,39 @@
+{
+  "url": "https://techfortalk.co.uk/feed/",
+  "posts": [
+    {
+      "link": "https://techfortalk.co.uk/2026/12/09/processes-and-threads-in-action-a-c-perspective/",
+      "title": "Processes and Threads in Action: A C++ Perspective",
+      "description": "In the last two posts, I gave a brief introduction to locking and synchronization. You can read the past posts here: Introduction to Locking and Synchronization Nested Locking, Deadlock and Priority Inversion: What Goes Wrong and How to Avoid It Now we move on to the C++ implementation. But before we start that discussion, it will be useful to cover processes and threads and how they differ. In the next few sections, I will continue discussing related topics and gradually move into the C++ way o",
+      "date": "2026-12-09",
+      "topics": [
+        "concurrency",
+        "multi-threading",
+        "c++"
+      ],
+      "description_html": " <p>In the last two posts, I gave a brief introduction to locking and synchronization. You can read the past posts here: </p> <blockquote><a href=\"https://techfortalk.co.uk/2026/12/01/introduction-to-locking-and-synchronization/\">Introduction to Locking and Synchronization</a></blockquote> <blockquote><a href=\"https://techfortalk.co.uk/2026/12/02/nested-locking-deadlock-and-priority-inversion-what-goes-wrong-and-how-to-avoid-it/\">Nested Locking, Deadlock and Priority Inversion: What Goes Wrong and How to Avoid It</a></blockquote> <p>Now we move on to the C++ implementation. But before we start that discussion, it will be useful to cover processes and threads and how they differ. In the next few sections, I will continue discussing related topics and gradually move into the C++ way o…</p>"
+    },
+    {
+      "link": "https://techfortalk.co.uk/2026/12/02/nested-locking-deadlock-and-priority-inversion-what-goes-wrong-and-how-to-avoid-it/",
+      "title": "Nested Locking, Deadlock and Priority Inversion: What Goes Wrong and How to Avoid It",
+      "description": "In the last post , I explained the fundamentals of locking and synchronization mechanisms. In this post, I will expand on that with a few more concepts, including nested locking, deadlock, and priority inversion. These topics are important for your day-to-day work as well as sometimes in job interviews. Nested Locking Threads may have to take consecutive locks while operating in the critical section. For example, thread 1 takes lock 1, then enters the critical section, then takes lock 2 and so o",
+      "date": "2026-12-02",
+      "topics": [
+        "multi-threading",
+        "concurrency"
+      ],
+      "description_html": " <p>In the last <a href=\"https://techfortalk.co.uk/2026/12/01/introduction-to-locking-and-synchronization/\">post</a>, I explained the fundamentals of locking and synchronization mechanisms. In this post, I will expand on that with a few more concepts, including nested locking, deadlock, and priority inversion. These topics are important for your day-to-day work as well as sometimes in job interviews.</p> <h2>Nested Locking</h2> <ul> <li>Threads may have to take consecutive locks while operating in the critical section.</li> <li>For example, thread 1 takes lock 1, then enters the critical section, then takes lock 2 and so on…</li></ul>"
+    },
+    {
+      "link": "https://techfortalk.co.uk/2026/12/01/introduction-to-locking-and-synchronization/",
+      "title": "Introduction to Locking and Synchronization",
+      "description": "Whether you are a C or C++ programmer or work in another discipline, understanding these concepts is important for your work and deliverables. Locking and synchronization confuse many programmers. In this short post, I’ll explain some of these concepts in simple terms. The race condition A race condition is when two or more threads of execution compete for the same resource, like shared memory, and try to access and modify the memory, and the final result depends on which thread gets there first",
+      "date": "2026-12-01",
+      "topics": [
+        "multi-threading",
+        "concurrency"
+      ],
+      "description_html": " <p>Whether you are a C or C++ programmer or work in another discipline, understanding these concepts is important for your work and deliverables. Locking and synchronization confuse many programmers. In this short post, I’ll explain some of these concepts in simple terms.</p> <h2>The race condition</h2> <ul> <li>A race condition is when two or more threads of execution compete for the same resource, like shared memory, and try to access and modify the memory, and the final result depends on which thread gets there first…</li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://schrottner.at/feed.xml",
+  "posts": [
+    {
+      "link": "https://schrottner.at/2026/12/20/one-runtime-for-every-provider.html?ref=rss",
+      "title": "One Runtime for Every Flag Provider",
+      "description": "I wrote this post with the help of AI, from my proposal for a provider toolkit. Read it as an easy-to-use summary of the idea, which is still taking shape. Every OpenFeature provider re-implements the same runtime: connection handling, retries, change events, staleness, caching and telemetry. Only a few things differ per vendor: how flag data arrives, how it gets evaluated, and where outbound data goes. This is a proposal for a provider toolkit that fixes the runtime once and makes those few par",
+      "date": "2026-12-20",
+      "topics": [
+        "feature-flags",
+        "apis"
+      ],
+      "description_html": "<blockquote> <p>I wrote this post with the help of AI, from my proposal for a provider toolkit. Read it as an easy-to-use summary of the idea, which is still taking shape.</p> </blockquote> <p>Every OpenFeature provider re-implements the same runtime: connection handling, retries, change events, staleness, caching and telemetry. Only a few things differ per vendor: how flag data arrives, how it gets evaluated, and where outbound data goes.</p> <p>This is a proposal for a provider toolkit that fixes the runtime once and makes those few par…</p>"
+    },
+    {
+      "link": "https://schrottner.at/2026/12/18/a-flag-relay-built-from-parts.html?ref=rss",
+      "title": "A Flag Relay Built from Parts",
+      "description": "I wrote this post with the help of AI, from the relay’s README, specification and benchmark runs. Read it as an easy-to-use summary of my work on OpenFeature Relay, and the repository has the full detail. A flag relay syncs flag configuration from somewhere, keeps it, evaluates it and serves it to OpenFeature clients. flagd is one, and so is every vendor’s edge proxy or relay proxy, each built again from scratch. OpenFeature Relay is my attempt to build that process once, from parts. It’s a proo",
+      "date": "2026-12-18",
+      "topics": [
+        "feature-flags"
+      ],
+      "description_html": "<blockquote> <p>I wrote this post with the help of AI, from the relay’s README, specification and benchmark runs. Read it as an easy-to-use summary of my work on OpenFeature Relay, and the repository has the full detail.</p> </blockquote> <p>A flag relay syncs flag configuration from somewhere, keeps it, evaluates it and serves it to OpenFeature clients. flagd is one, and so is every vendor’s edge proxy or relay proxy, each built again from scratch. <a href=\"https://github.com/open-feature-forking/openfeature-relay\">OpenFeature Relay</a> is my attempt to build that process once, from parts.</p> <p>It’s a proo…</p>"
+    },
+    {
+      "link": "https://schrottner.at/2026/12/16/how-flagd-evaluator-got-fast-and-then-small.html?ref=rss",
+      "title": "How flagd-evaluator Got Fast, and Then Small",
+      "description": "I wrote this post with the help of AI, from the pull requests, issues and benchmark runs in the repository. Read it as an easy-to-use summary of my work on flagd-evaluator, and the linked sources have the full detail. Every flagd provider carries its own JSON Logic evaluator, one per language, and they don’t always agree. flagd-evaluator replaces them with one Rust core and thin wrappers for Go, Java, .NET, JavaScript and Python. The first WebAssembly version was about 200 times slower than the",
+      "date": "2026-12-16",
+      "topics": [
+        "feature-flags",
+        "benchmarks",
+        "rust"
+      ],
+      "description_html": "<blockquote> <p>I wrote this post with the help of AI, from the pull requests, issues and benchmark runs in the repository. Read it as an easy-to-use summary of my work on flagd-evaluator, and the linked sources have the full detail.</p> </blockquote> <p>Every flagd provider carries its own JSON Logic evaluator, one per language, and they don’t always agree. <a href=\"https://github.com/open-feature/flagd-evaluator\">flagd-evaluator</a> replaces them with one Rust core and thin wrappers for Go, Java, .NET, JavaScript and Python. The first WebAssembly version was about 200 times slower than the…</p>"
+    }
+  ]
+}

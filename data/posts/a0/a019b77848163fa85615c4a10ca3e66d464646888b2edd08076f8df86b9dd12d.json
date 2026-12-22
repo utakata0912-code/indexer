@@ -1,0 +1,36 @@
+{
+  "url": "https://git-meta.com/blog/feed",
+  "posts": [
+    {
+      "link": "https://git-meta.com/blog/metadata-filters-public-and-private/",
+      "title": "publishing metadata to the right places",
+      "description": "One of the awkward things about metadata is that not all of it wants the same audience. Some metadata is obviously public. Review status, ownership hints, generated documentation notes, compatibility information, provenance for a generated patch. If the repository is public, that metadata can probably travel with it. Some metadata is useful only inside a company. Internal ticket IDs, security scan details, deployment approvals, customer names, private model evaluations, or links to systems that",
+      "date": "2026-05-31",
+      "topics": [
+        "repositories"
+      ],
+      "description_html": "<p>One of the awkward things about metadata is that not all of it wants the same audience.</p> <p>Some metadata is obviously public. Review status, ownership hints, generated documentation notes, compatibility information, provenance for a generated patch. If the repository is public, that metadata can probably travel with it.</p> <p>Some metadata is useful only inside a company. Internal ticket IDs, security scan details, deployment approvals, customer names, private model evaluations, or links to systems that…</p>"
+    },
+    {
+      "link": "https://git-meta.com/blog/large-files-and-object-storage/",
+      "title": "dealing with large values",
+      "description": "Metadata starts out cute and tiny, right up until somebody decides that the value should be an entire agent transcript, a generated report, or some giant attestation blob. That's when your nice little key/value store starts looking like a junk drawer. Most git-meta values are boring in the best possible way. A model name. A review status. A URL. A short string that says something useful about a commit, branch, path, or project. Those values belong directly in SQLite because SQLite is fast, local",
+      "date": "2026-05-29",
+      "topics": [
+        "git",
+        "sqlite"
+      ],
+      "description_html": "<p>Metadata starts out cute and tiny, right up until somebody decides that the value should be an entire agent transcript, a generated report, or some giant attestation blob.</p> <p>That's when your nice little key/value store starts looking like a junk drawer.</p> <p>Most <code>git-meta</code> values are boring in the best possible way. A model name. A review status. A URL. A short string that says something useful about a commit, branch, path, or project. Those values belong directly in SQLite because SQLite is fast, local…</p>"
+    },
+    {
+      "link": "https://git-meta.com/blog/introducing-git-meta/",
+      "title": "introducing git-meta",
+      "description": "The git-meta project is basically another stab at git notes - a way to attach arbitrary metadata to things in Git without needing to rewrite information. If you're familiar with git notes , you know that it allows you to attach a single blob of data to a single Git object (normally a commit) and use Git push/fetch commands to move them around. They are somewhat rarely used because of a number of shortcomings such as: complexity around merging from two contributors the limitation of one value per",
+      "date": "2026-05-29",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>The <code>git-meta</code> project is basically another stab at <code>git notes</code> - a way to attach arbitrary metadata to things in Git without needing to rewrite information.</p> <p>If you're familiar with <code>git notes</code>, you know that it allows you to attach a single blob of data to a single Git object (normally a commit) and use Git push/fetch commands to move them around. They are somewhat rarely used because of a number of shortcomings such as:</p> <ul><li>complexity around merging from two contributors</li><li>the limitation of one value per c…</li></ul>"
+    }
+  ]
+}

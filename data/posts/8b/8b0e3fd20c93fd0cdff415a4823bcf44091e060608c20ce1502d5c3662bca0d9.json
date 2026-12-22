@@ -1,0 +1,34 @@
+{
+  "url": "https://jtsylve.blog/feed",
+  "posts": [
+    {
+      "link": "https://jtsylve.blog/post/2026/06/12/APFS-Speculative-Telemetry",
+      "title": "Speculative Telemetry",
+      "description": "Speculative telemetry is an APFS feature that tracks the lifecycle of speculatively downloaded files: content fetched to local storage before the user explicitly requests it, such as files prefetched by iCloud or the App Store. This post covers the on-disk structures and state machine that enable this tracking. Overview On eligible volumes (Data, Enterprise, or User role), APFS records residency state transitions for speculatively downloaded files: when they are materialized (downloaded), access",
+      "date": "2026-06-15",
+      "topics": [
+        "filesystems"
+      ]
+    },
+    {
+      "link": "https://jtsylve.blog/post/2026/06/11/APFS-Grafting",
+      "title": "Volume Grafting",
+      "description": "Volume grafting is a mechanism introduced in macOS 13 that mounts a disk image’s APFS contents as a subdirectory of an existing volume. This is the technology behind Cryptexes , the cryptographically sealed, graftable disk images used for Rapid Security Responses and system extensions. This post covers the graft lifecycle, constraints, and on-disk metadata. Overview A graft takes an APFS-formatted disk image file that resides on a host volume and mounts its file system tree under a designated di",
+      "date": "2026-06-15",
+      "topics": [
+        "filesystems"
+      ]
+    },
+    {
+      "link": "https://jtsylve.blog/post/2026/06/08/APFS-DECMPFS",
+      "title": "Transparent Compression (DECMPFS)",
+      "description": "APFS supports transparent file compression through the DECMPFS (Decompression File System) framework, shared with HFS+. Compressed files appear normal to applications but store their data in a compressed form on disk, significantly reducing space usage on system volumes. This post covers the on-disk format, compression types, and how to parse compressed files. Overview A compressed file is identified by the UF_COMPRESSED BSD flag set in its inode record . When this flag is present, the file’s ac",
+      "date": "2026-06-15",
+      "topics": [
+        "compression",
+        "files",
+        "binary-encoding"
+      ]
+    }
+  ]
+}

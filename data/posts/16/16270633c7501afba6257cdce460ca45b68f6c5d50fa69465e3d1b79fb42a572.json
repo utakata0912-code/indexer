@@ -1,0 +1,36 @@
+{
+  "url": "https://bryananthonio.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/",
+      "title": "What I Learned from Load Testing vLLM on Colab’s Free T4 GPU",
+      "description": "I recently benchmarked a vLLM server on Colab’s free T4 GPU to learn more about how LLM inference pipelines work. From this experience I learned one key principle: tuning the workload of an inference server requires making a tradeoff between latency and throughput. Contents # Setup Colab Notebook Running the Inference Server Results Takeaways and Future Work Setup # Colab Notebook # All of the relevant code I used for this is in this Colab notebook . Running the Inference Server # In Colab I ran",
+      "date": "2026-11-27",
+      "topics": [
+        "llms",
+        "gpu"
+      ],
+      "description_html": "<p>I recently benchmarked a vLLM server on Colab’s free T4 GPU to learn more about how LLM inference pipelines work.</p> <p>From this experience I learned one key principle: <strong>tuning the workload of an inference server requires making a tradeoff between latency and throughput.</strong></p> <h2>Contents<a href=\"https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/#contents\">#</a></h2> <ul> <li><a href=\"https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/#setup\">Setup</a> <ul> <li><a href=\"https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/#colab-notebook\">Colab Notebook</a></li> <li><a href=\"https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/#running-the-inference-server\">Running the Inference Server</a></li> </ul> </li> <li><a href=\"https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/#results\">Results</a></li> <li><a href=\"https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/#takeaways-and-future-work\">Takeaways and Future Work</a></li> </ul> <h2>Setup<a href=\"https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/#setup\">#</a></h2> <h3>Colab Notebook<a href=\"https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/#colab-notebook\">#</a></h3> <p>All of the relevant code I used for this is in this <a href=\"https://colab.research.google.com/drive/1hNetAa17_QkR_Tl-EQZZOkBNaWTKTFqC?usp=sharing\">Colab notebook</a>.</p> <h3>Running the Inference Server<a href=\"https://bryananthonio.com/blog/what-i-learned-from-load-testing-vllm-on-colabs-free-t4-gpu/#running-the-inference-server\">#</a></h3> <p>In Colab I ran a vL…</p>"
+    },
+    {
+      "link": "https://bryananthonio.com/blog/testing-bm25-against-embeddings-on-49-questions-about-my-blog/",
+      "title": "Testing BM25 Against Embeddings on 49 Questions About My Blog",
+      "description": "I tested 7 retrieval methods on 49 questions about my blog to see which ones ranked relevant posts the highest. Surprisingly, the choice of the algorithm didn’t matter as much as I expected as almost every retriever had the right post in its top 3 rankings for most of the questions. What I found most interesting is that each retriever struggled on questions with a temporal component, where only a newer post had the right answer. Contents # How I Set Up the Evals Github Repo Retrieval Algorithms",
+      "date": "2026-11-25",
+      "topics": [
+        "search"
+      ],
+      "description_html": " <p>I tested 7 retrieval methods on 49 questions about my blog to see which ones ranked relevant posts the highest. Surprisingly, the choice of the algorithm didn’t matter as much as I expected as almost every retriever had the right post in its top 3 rankings for most of the questions.</p> <p>What I found most interesting is that each retriever struggled on questions with a temporal component, where only a newer post had the right answer.</p> <h2>Contents<a href=\"https://bryananthonio.com/blog/testing-bm25-against-embeddings-on-49-questions-about-my-blog/#contents\">#</a></h2> <ul> <li><a href=\"https://bryananthonio.com/blog/testing-bm25-against-embeddings-on-49-questions-about-my-blog/#how-i-set-up-the-evals\">How I Set Up the Evals</a> <ul> <li><a href=\"https://bryananthonio.com/blog/testing-bm25-against-embeddings-on-49-questions-about-my-blog/#github-repo\">Github Repo</a></li> <li><a href=\"https://bryananthonio.com/blog/testing-bm25-against-embeddings-on-49-questions-about-my-blog/#retrieval-algorithms\">Retrieval Algorithms</a></li> <li><a href=\"https://bryananthonio.com/blog/testing-bm25-against-embeddings-on-49-questions-about-my-blog/#corpus\">C…</a></li></ul></li></ul>"
+    },
+    {
+      "link": "https://bryananthonio.com/blog/straight-line-predicts-how-fast-my-laptop-generates-llm-tokens/",
+      "title": "A Straight Line Predicts How Fast My Laptop Generates LLM Tokens",
+      "description": "My previous post ended on a cliffhanger. For the model Qwen2.5-0.5B, I found that the time per output token (TPOT) was roughly 9 ms for different prompt sizes. But I didn’t have an explanation for why. I’ve since learned that in the decode phase for large language model (LLM) inference the primary bottleneck is memory bandwidth, the rate at which the GPU reads LLM model weights from RAM. To explore this, I measured the TPOT of six models of varying sizes on my laptop. Contents # The Memory Bandw",
+      "date": "2026-11-13",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p><a href=\"https://bryananthonio.com/blog/one-reason-input-tokens-are-cheaper-than-output-tokens/\">My previous post</a> ended on a cliffhanger. For the model Qwen2.5-0.5B, I found that the time per output token (TPOT) was roughly 9 ms for different prompt sizes. But I didn’t have an explanation for why.</p> <p>I’ve since learned that in the decode phase for large language model (LLM) inference the primary bottleneck is memory bandwidth, the rate at which the GPU reads LLM model weights from RAM. To explore this, I measured the TPOT of six models of varying sizes on my laptop.</p> <h2>Contents<a href=\"https://bryananthonio.com/blog/straight-line-predicts-how-fast-my-laptop-generates-llm-tokens/#contents\">#</a></h2> <ul> <li><a href=\"https://bryananthonio.com/blog/straight-line-predicts-how-fast-my-laptop-generates-llm-tokens/#the-memory-bandwidth-bottleneck\">The Memory Bandwi…</a></li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "url": "https://nick-fisher.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://hydroxide.dev/articles/blender-bone-weight-normalization/",
+      "title": "Normalizing Vertex Group Weights in Blender",
+      "description": "Yesterday I published a video on YouTube that covers the basics of bone weights and normalization in Blender. The key takeaway is that unless bone envelopes are used, the influence of a bone on a vertex is determined only by the vertex group weights for that vertex. In other words, the distance of a vertex from a bone is irrelevant in bone weight mode . To see for yourself, start with a cube with a single-bone armature. Duplicate it (which also duplicates the armature modifier) and move the dupl",
+      "date": "2026-09-14",
+      "topics": [
+        "llms"
+      ]
+    },
+    {
+      "link": "https://hydroxide.dev/articles/blender-mcp-claude-code/",
+      "title": "Claude Code + Blender MCP",
+      "description": "Blender published an official MCP Add-on a few weeks ago, and I decided to migrate away from the unofficial add-on I'd been using over the past few months. Kudos to the author for the unofficial blender-mcp add-on; I never had any problems, I just feel the official add-on is likely to be better supported going forward. Here's a quick installation guide for Blender 5.1 + Claude Code: Drag & drop the add-on from https://www.blender.org/lab/mcp-server/ into the running Blender window twice (the fir",
+      "date": "2026-05-12",
+      "topics": [
+        "mcp"
+      ]
+    },
+    {
+      "link": "https://hydroxide.dev/articles/32-bit-floating-point-precision-relative-camera-offsets/",
+      "title": "Managing 32-bit floating point precision with relative camera offsets",
+      "description": "Filament vertex shaders expose the getWorldFromModelMatrix() function, which is used to compute the position of the vertex in 'world space': void materialVertex(inout MaterialVertexInputs material) { vec3 position = getPosition().xyz; material.worldPosition.xyz = (getWorldFromModelMatrix() * vec4(position, 1.0f)).xyz; } If your material uses vertexDomain: object , you don't need to explicitly compute this value; this has already been computed internally before materialVertex() is invoked (see in",
+      "date": "2025-12-09",
+      "topics": [
+        "floating-point"
+      ]
+    }
+  ]
+}

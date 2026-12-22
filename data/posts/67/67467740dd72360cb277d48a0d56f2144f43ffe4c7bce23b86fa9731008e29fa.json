@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.kojuro.date/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.kojuro.date/2026/12/2026-12-16-ezio-fuse-bittorrent-raw-disk/",
+      "title": "ezio-fuse: Seed and Restore EZIO Disk Images with Any BitTorrent Client",
+      "description": "In the EZIO post I explained how EZIO moves a raw disk image with BitTorrent and writes each block straight to the partition. That part works well. But it has one limit: any machine that seeds from the raw disk or restores to it must run EZIO. A normal BitTorrent client can handle an EZIO torrent only as files in a directory, not on the raw disk. I have worked on EZIO for nearly nine years, and I will talk about that journey at FOSDEM 2027. Before the talk, I started to revisit some of my origin",
+      "date": "2026-12-16",
+      "topics": [
+        "filesystems",
+        "files"
+      ],
+      "description_html": "<p>In <a href=\"https://blog.kojuro.date/2026/05/2026-05-23-ezio-bittorrent-disk-imaging/\">the EZIO post</a> I explained how EZIO moves a raw disk image with BitTorrent and writes each block straight to the partition. That part works well. But it has one limit: any machine that seeds from the raw disk or restores to it must run EZIO. A normal BitTorrent client can handle an EZIO torrent only as files in a directory, not on the raw disk.</p> <p>I have worked on EZIO for nearly nine years, and I will talk about that journey at FOSDEM 2027. Before the talk, I started to revisit some of my origin…</p>"
+    },
+    {
+      "link": "https://blog.kojuro.date/2026/12/2026-12-12-vyos-cloudflare-warp-handshake-failure/",
+      "title": "VyOS 上 Cloudflare WARP (wgcf) Handshake 失敗排查紀錄",
+      "description": "家裡的 VyOS 用 wgcf 註冊的 Cloudflare WARP 帳號建了一個 WireGuard 介面，只把 Fastly 的流量丟進去。每天凌晨四點 PPPoE 重連之後，WARP 偶爾就再也 Handshake 不回來。這篇紀錄一下這次排查的過程，雖然最後問題消失了，但 Root Cause 其實還沒有確認。",
+      "date": "2026-12-12",
+      "topics": [],
+      "description_html": "<p>家裡的 VyOS 用 wgcf 註冊的 Cloudflare WARP 帳號建了一個 WireGuard 介面，只把 Fastly 的流量丟進去。每天凌晨四點 PPPoE 重連之後，WARP 偶爾就再也 Handshake 不回來。這篇紀錄一下這次排查的過程，雖然最後問題消失了，但 Root Cause 其實還沒有確認。</p>"
+    },
+    {
+      "link": "https://blog.kojuro.date/2026/10/2026-10-27-x99-ch8-resizable-bar-bios-mod/",
+      "title": "Adding Resizable BAR and UEFI Video to a Huananzhi X99-CH8 BIOS",
+      "description": "I have a Huananzhi X99-CH8 board. It is a cheap Chinese server board with an Intel C612 chipset, a Xeon E5 v4 CPU, and an ASPEED AST2400 chip for onboard video. I use it as a home server with an AMD RX 6700 XT. The stock BIOS has two problems. It does not support Resizable BAR. And the onboard video only has a legacy VBIOS, so when I turn off CSM, the screen stays black. I fixed both by adding two drivers to the BIOS image. All files and scripts are on GitHub: huananzhi-x99-ch8-bios-mod .",
+      "date": "2026-10-27",
+      "topics": [
+        "uefi",
+        "hardware",
+        "pc-hardware"
+      ],
+      "description_html": "<p>I have a Huananzhi X99-CH8 board. It is a cheap Chinese server board with an Intel C612 chipset, a Xeon E5 v4 CPU, and an ASPEED AST2400 chip for onboard video. I use it as a home server with an AMD RX 6700 XT.</p> <p>The stock BIOS has two problems. It does not support Resizable BAR. And the onboard video only has a legacy VBIOS, so when I turn off CSM, the screen stays black. I fixed both by adding two drivers to the BIOS image. All files and scripts are on GitHub: <a href=\"https://github.com/tjjh89017/huananzhi-x99-ch8-bios-mod\">huananzhi-x99-ch8-bios-mod</a>.</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://morningfold.dev/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://morningfold.dev/blog/how-morning-fold-reads-the-developer-web",
+      "title": "How Morning Fold reads 160 developer feeds every hour",
+      "description": "Morning Fold is a news reader that reads every new article for you and tells you in two sentences what's in it. I wrote about why I built it elsewhere. This post is about how it works: what happens between a blog post going live somewhere and a two-sentence summary landing in your brief. The short version: one Go binary, PostgreSQL with pgvector, a small model from Anthropic and a local embedding model. No framework, no queue, no microservices. 1. Fetching The library has around 160 hand-picked",
+      "date": "2026-12-08",
+      "topics": [
+        "blogs",
+        "rss"
+      ],
+      "description_html": "<p>Morning Fold is a news reader that reads every new article for you and tells you in two sentences what's in it. I wrote about <a href=\"https://morningfold.dev/about\">why I built it</a> elsewhere. This post is about how it works: what happens between a blog post going live somewhere and a two-sentence summary landing in your brief.</p> <p>The short version: one Go binary, PostgreSQL with pgvector, a small model from Anthropic and a local embedding model. No framework, no queue, no microservices.</p> <h2>1. Fetching</h2> <p>The library has around 160 hand-picked…</p>"
+    },
+    {
+      "link": "https://morningfold.dev/blog/read-your-brief-without-a-mouse",
+      "title": "Read your whole brief without touching the mouse",
+      "description": "I read Morning Fold every morning, and somewhere along the way my right hand stopped going to the mouse. j to the next story, r to mark it read, o when something is worth opening. It's the Gmail and Feedly muscle memory most of us already have, and it makes a brief of thirty stories a few minutes' work. Until today there was one place where it broke. At the end of today's brief, Morning Fold offers to keep going: first with today's stories that didn't make your top list, then with the unread one",
+      "date": "2026-12-07",
+      "topics": [
+        "reading"
+      ],
+      "description_html": "<p>I read Morning Fold every morning, and somewhere along the way my right hand stopped going to the mouse. <code>j</code> to the next story, <code>r</code> to mark it read, <code>o</code> when something is worth opening. It's the Gmail and Feedly muscle memory most of us already have, and it makes a brief of thirty stories a few minutes' work.</p> <p>Until today there was one place where it broke. At the end of today's brief, Morning Fold offers to keep going: first with today's stories that didn't make your top list, then with the unread one…</p>"
+    },
+    {
+      "link": "https://morningfold.dev/blog/primary-sources-over-aggregators",
+      "title": "I wanted to add an AI newsletter. I added NVIDIA and Mistral instead.",
+      "description": "Today I found AlphaSignal , a popular AI newsletter and news site with an RSS feed. I wanted it in the Morning Fold library, so every reader who follows AI would get it. Here's how that went, and why the library got two new sources instead. 403 from the server, 301 from my laptop Adding a source in Morning Fold starts with a quick check that the site is reachable and has a feed. This one failed with 403 Forbidden . Their robots.txt allows everyone, so it wasn't a polite \"no, thanks\". I ran the s",
+      "date": "2026-12-06",
+      "topics": [
+        "website-security",
+        "ai-writing",
+        "rss"
+      ],
+      "description_html": "<p>Today I found <a href=\"https://alphasignal.ai/\">AlphaSignal</a>, a popular AI newsletter and news site with an RSS feed. I wanted it in the Morning Fold library, so every reader who follows AI would get it. Here's how that went, and why the library got two new sources instead.</p> <h2>403 from the server, 301 from my laptop</h2> <p>Adding a source in Morning Fold starts with a quick check that the site is reachable and has a feed. This one failed with <code>403 Forbidden</code>.</p> <p>Their <code>robots.txt</code> allows everyone, so it wasn't a polite \"no, thanks\". I ran the sam…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.farre.se/feed",
+  "posts": [
+    {
+      "link": "https://blog.farre.se/posts/2026/12/08/filing-actionable-gecko-bugs/",
+      "title": "Filing actionable Gecko bug reports",
+      "description": "Most of the times all I need to get started on a Gecko bug is a few lines: open this page, do these things, and compare what happened with what you expected. I can follow along, see the same behavior, and start figuring out why it happens. That’s already a good bug report! The bugs I work on are mostly in DOM and Session History and Navigation. That’s where my examples come from, and much of the advice applies across Gecko. If you’re using Firefox and want to report a broken site, start with How",
+      "date": "2026-12-08",
+      "topics": [
+        "bugs",
+        "firefox"
+      ],
+      "description_html": "<p>Most of the times all I need to get started on a Gecko bug is a few lines: open this page, do these things, and compare what happened with what you expected. I can follow along, see the same behavior, and start figuring out why it happens. That’s already a good bug report!</p> <p>The bugs I work on are mostly in DOM and Session History and Navigation. That’s where my examples come from, and much of the advice applies across Gecko. If you’re using Firefox and want to report a broken site, start with <a href=\"https://support.mozilla.org/en-US/kb/report-breakage-due-blocking\">How…</a></p>"
+    },
+    {
+      "link": "https://blog.farre.se/posts/2026/08/17/tracing-web-specs/",
+      "title": "Tracing algorithms through web specifications",
+      "description": "A bug comes in, or someone shows me a page doing something surprising, and the question is always the same one. Is that what the spec says? Not what we all assume it says, and not what Gecko happens to do, but what the algorithm actually does when you follow it step by step. So I open html.spec.whatwg.org , find the entry point, and start reading. Twenty tabs later I have usually lost the thread. This isn’t an occasional chore. I do it when I’m implementing something new, when I’m working out wh",
+      "date": "2026-08-17",
+      "topics": [
+        "spec-driven-development",
+        "html"
+      ],
+      "description_html": "<p>A bug comes in, or someone shows me a page doing something surprising, and the question is always the same one. Is that what the spec says? Not what we all assume it says, and not what Gecko happens to do, but what the algorithm actually does when you follow it step by step. So I open <a href=\"https://html.spec.whatwg.org/\">html.spec.whatwg.org</a>, find the entry point, and start reading. Twenty tabs later I have usually lost the thread.</p> <p>This isn’t an occasional chore. I do it when I’m implementing something new, when I’m working out whe…</p>"
+    },
+    {
+      "link": "https://blog.farre.se/posts/2026/06/01/session-history-diagrams/",
+      "title": "Session History Diagrams in Firefox DevTools",
+      "description": "I’ve spent a lot of time at Mozilla working on session history, the machinery that keeps track of where you’ve been so the back and forward buttons do something sensible. It’s one of those parts of the browser that sounds simple from the outside and turns out to be anything but. Once you add iframes, nested iframes, and the subtle rules about when a navigation creates a new entry versus replacing the current one, the state you’re reasoning about gets large and hard to hold in your head. For year",
+      "date": "2026-06-01",
+      "topics": [
+        "firefox"
+      ],
+      "description_html": "<p>I’ve spent a lot of time at Mozilla working on session history, the machinery that keeps track of where you’ve been so the back and forward buttons do something sensible. It’s one of those parts of the browser that sounds simple from the outside and turns out to be anything but. Once you add iframes, nested iframes, and the subtle rules about when a navigation creates a new entry versus replacing the current one, the state you’re reasoning about gets large and hard to hold in your head.</p> <p>For year…</p>"
+    }
+  ]
+}

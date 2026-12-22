@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.manchon.xyz/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.manchon.xyz/blog/day24/",
+      "title": "Day 24: Correctness Baseline & Fast In-Memory GROUP BY / ORDER BY",
+      "description": "Fixing 64-bit aggregate outputs, wiring OP_SORT, and designing adaptive direct/hash aggregation and LSB radix sort.",
+      "date": "2026-11-12",
+      "topics": [
+        "sorting",
+        "low-level-programming"
+      ],
+      "description_html": "Fixing 64-bit aggregate outputs, wiring OP_SORT, and designing adaptive direct/hash aggregation and LSB radix sort."
+    },
+    {
+      "link": "https://blog.manchon.xyz/blog/day23/",
+      "title": "Day 23: Can 5,000 Lines of C11 Outrun ClickHouse, DuckDB, and MonetDB? The Benchmark Showdown",
+      "description": "Benchmarking our custom C11 columnar engine against ClickHouse, DuckDB, and MonetDB across 10 million rows. How zero-abstraction SIMD matches 10 parallel CPU cores.",
+      "date": "2026-09-06",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "Benchmarking our custom C11 columnar engine against ClickHouse, DuckDB, and MonetDB across 10 million rows. How zero-abstraction SIMD matches 10 parallel CPU cores."
+    },
+    {
+      "link": "https://blog.manchon.xyz/blog/day22/",
+      "title": "Day 22: The REPL Read Path & Query Planner (Binding SQL SELECT to the Vectorized Pipeline)",
+      "description": "Building a Query Planner and Binder that translates SQL SELECT ASTs into physical operator trees for vectorized execution.",
+      "date": "2026-09-05",
+      "topics": [
+        "data-pipelines",
+        "queries"
+      ],
+      "description_html": "Building a Query Planner and Binder that translates SQL SELECT ASTs into physical operator trees for vectorized execution."
+    }
+  ]
+}

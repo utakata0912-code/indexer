@@ -1,0 +1,37 @@
+{
+  "url": "https://douglascuthbertson.com/index.xml",
+  "posts": [
+    {
+      "link": "https://douglascuthbertson.com/2026/09/sqlite-performance.html",
+      "title": "Sqlite Performance",
+      "description": "This is just a short note about how I learned that SQLite performance can be improved by using the write-ahead log (WAL) instead of the default rollback journal, and one transaction per test suite instead of one per test case. Basically, WAL makes a huge difference. One transaction per test suite instead of one per test case provides an additional improvement, though no where near what WAL does. I originally designed Faultline for testing code written in C. Test results are recorded in an SQLite",
+      "date": "2026-09-02",
+      "topics": [
+        "sqlite",
+        "testing"
+      ],
+      "description_html": "<p>This is just a short note about how I learned that SQLite performance can be improved by using the write-ahead log (WAL) instead of the default rollback journal, and one transaction per test suite instead of one per test case. Basically, WAL makes a huge difference. One transaction per test suite instead of one per test case provides an additional improvement, though no where near what WAL does.</p> <p>I originally designed Faultline for testing code written in C. Test results are recorded in an SQLite…</p>"
+    },
+    {
+      "link": "https://douglascuthbertson.com/2026/03/a-simple-unit-test-framework.html",
+      "title": "A Simple Unit Test Framework",
+      "description": "Over the past few years, I created Basic Unit Test (BUT), the simplest possible unit-test framework for C code that I could think of. I had one important criterion for it, and that was the code for the test driver had to be separate from the code for the test suites. I didn’t want to tie each test suite to a specific driver. I wanted the flexibility to write different drivers, possibly with different features, to be able to load and run the test suites. Contents Overview Test Cases Test Suites E",
+      "date": "2026-03-29",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>Over the past few years, I created <a href=\"https://github.com/dbc60/but\">Basic Unit Test</a> (BUT), the simplest possible unit-test framework for C code that I could think of. I had one important criterion for it, and that was the code for the test driver had to be separate from the code for the test suites. I didn’t want to tie each test suite to a specific driver. I wanted the flexibility to write different drivers, possibly with different features, to be able to load and run the test suites.</p> <h2>Contents</h2> <ul> <li><a href=\"https://douglascuthbertson.com/2026/03/a-simple-unit-test-framework.html#overview\">Overview</a></li> <li><a href=\"https://douglascuthbertson.com/2026/03/a-simple-unit-test-framework.html#test-cases\">Test Cases</a></li> <li><a href=\"https://douglascuthbertson.com/2026/03/a-simple-unit-test-framework.html#test-suites\">Test Suites</a></li> <li><a href=\"https://douglascuthbertson.com/2026/03/a-simple-unit-test-framework.html#exceptions-and-assertions\">E…</a></li></ul>"
+    },
+    {
+      "link": "https://douglascuthbertson.com/2025/01/writing-a-unit-test-framework-in-c.html",
+      "title": "Writing a Unit Test Framework in C",
+      "description": "The C programming language was one of the first programming languages I ever learned (after learning Basic, APL, and Fortran). I haven’t written much in C lately and I miss it, so I decided I needed a project to write C on a regular basis. One of the problems with writing C code is making sure it does what you intend it to do. I’ve made lots of mistakes in the past, and I’d like to reduce their likelihood a little. One way to do that is to test code thoroughly, so a unit-test framework would be",
+      "date": "2025-01-31",
+      "topics": [
+        "c-programming",
+        "testing"
+      ],
+      "description_html": "<p>The C programming language was one of the first programming languages I ever learned (after learning Basic, APL, and Fortran). I haven’t written much in C lately and I miss it, so I decided I needed a project to write C on a regular basis.</p> <p>One of the problems with writing C code is making sure it does what you intend it to do. I’ve made lots of mistakes in the past, and I’d like to reduce their likelihood a little. One way to do that is to test code thoroughly, so a unit-test framework would be…</p>"
+    }
+  ]
+}

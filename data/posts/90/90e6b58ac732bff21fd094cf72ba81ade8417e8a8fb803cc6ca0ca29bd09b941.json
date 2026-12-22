@@ -1,0 +1,37 @@
+{
+  "url": "http://luajit.io/atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "coco: a simple stackless, single-threaded, and header-only C++20 coroutine library",
+      "description": "TL;DR coco is a simple stackless, single-threaded, and header-only C++20 coroutine library that leverages native C++20 coroutines for async/await programming with Go-like channels and waitgroups. https://github.com/kingluo/coco Background Don’t communicate through shared memory, share memory through communication. I have always been impressed by Golang’s CSP programming, which is very expressive and couples different business logic together through channels. In my C++ programming career, I have",
+      "date": "2026-01-02",
+      "topics": [
+        "c++"
+      ],
+      "description_html": "<p><img alt=\"coco\"></p> <p>TL;DR</p> <p>coco is a simple stackless, single-threaded, and header-only C++20 coroutine library that leverages native C++20 coroutines for async/await programming with Go-like channels and waitgroups.</p> <p><a href=\"https://github.com/kingluo/coco\">https://github.com/kingluo/coco</a></p> <h2>Background</h2> <blockquote> <p>Don’t communicate through shared memory, share memory through communication.</p> </blockquote> <p>I have always been impressed by Golang’s <a href=\"https://en.wikipedia.org/wiki/Communicating_sequential_processes\">CSP</a> programming, which is very expressive and couples different business logic together through channels.</p> <p>In my C++ programming career, I have…</p>"
+    },
+    {
+      "link": null,
+      "title": "coco: a simple stackless, single-threaded, and header-only C++11 coroutine library",
+      "description": "TL;DR coco is a simple stackless, single-threaded, and header-only C++11 coroutine library. https://github.com/kingluo/coco Background Don’t communicate through shared memory, share memory through communication. I have always been impressed by Golang’s CSP programming, which is very expressive and couples different business logic together through channels. In my C++ programming career, I have always struggled with callback hell. Usually, more than 5 callbacks are enough to make me confused even",
+      "date": "2024-12-22",
+      "topics": [
+        "c++"
+      ],
+      "description_html": "<p><img alt=\"coco\"></p> <p>TL;DR</p> <p>coco is a simple stackless, single-threaded, and header-only C++11 coroutine library.</p> <p><a href=\"https://github.com/kingluo/coco\">https://github.com/kingluo/coco</a></p> <h2>Background</h2> <blockquote> <p>Don’t communicate through shared memory, share memory through communication.</p> </blockquote> <p>I have always been impressed by Golang’s <a href=\"https://en.wikipedia.org/wiki/Communicating_sequential_processes\">CSP</a> programming, which is very expressive and couples different business logic together through channels.</p> <p>In my C++ programming career, I have always struggled with callback hell. Usually, more than 5 callbacks are enough to make me confused even…</p>"
+    },
+    {
+      "link": null,
+      "title": "envoy asynchronous HTTP filter: lua-resty-ffi vs golang filter",
+      "description": "In Envoy, both lua-resty-ffi ( envoy porting ) and the built-in golang filter allow you to use golang to develop asynchronous business logic through goroutine, but which one performs better? Call flow When the headers of an incoming request get parsed by envoy, an HTTP filter’s decodeHeaders() is called. If decodeHeaders() returns StopIteration , other header filters in the chain will be skipped, but the request body will still be received and move forward to the data phase. When a body chunk (p",
+      "date": "2024-02-04",
+      "topics": [
+        "http",
+        "apis",
+        "golang"
+      ],
+      "description_html": "<p><img alt=\"chaos\"></p> <p>In Envoy, both <a href=\"https://github.com/kingluo/lua-resty-ffi\">lua-resty-ffi</a> (<a href=\"https://github.com/kingluo/envoy/tree/lua-resty-ffi\">envoy porting</a>) and the built-in golang filter allow you to use golang to develop asynchronous business logic through goroutine, but which one performs better?</p> <h2>Call flow</h2> <p>When the headers of an incoming request get parsed by envoy, an HTTP filter’s <code>decodeHeaders()</code> is called. If <code>decodeHeaders()</code> returns <code>StopIteration</code>, other header filters in the chain will be skipped, but the request body will still be received and move forward to the data phase.</p> <p>When a body chunk (part…</p>"
+    }
+  ]
+}

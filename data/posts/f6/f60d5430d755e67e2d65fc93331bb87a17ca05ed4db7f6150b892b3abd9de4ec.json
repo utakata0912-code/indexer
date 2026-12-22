@@ -1,0 +1,35 @@
+{
+  "url": "https://binblog.de/feed/",
+  "posts": [
+    {
+      "link": "https://binblog.de/2026/10/02/meshcore-nach-dem-auspacken/",
+      "title": "Meshcore: Nach dem Auspacken",
+      "description": "Auf den MRMCD 2026 hatte ich mich in einen Vortrag verirrt, in dem LoRa-Meshes vorgestellt wurden. Daraufhin bin ich mit sofortigem und uneingeschränktem Hyperfokus in Meshcore eingestiegen. Yay! Hier einige Themen, auf die ich nun sporadisch angesprochen werde, und zu denen ich mit meinen 3 Wochen Erfahrung gern Auskunft gebe. (Der Post wird mit fortschreitendem Erkenntnisgewinn bearbeitet werden.) Updatehistorie 12.10.2026: ESP32 S3 nicht mehr empfohlen, stattdessen Wio L1. 24.10.2026: Empfehl",
+      "date": "2026-10-02",
+      "topics": [],
+      "description_html": " <p>Auf den <a href=\"https://mrmcd.net\">MRMCD 2026</a> hatte ich mich in einen <a href=\"https://talks.mrmcd.net/2026/talk/URWAFR/\">Vortrag</a> verirrt, in dem LoRa-Meshes vorgestellt wurden. Daraufhin bin ich mit sofortigem und uneingeschränktem Hyperfokus in Meshcore eingestiegen. Yay!</p> <p>Hier einige Themen, auf die ich nun sporadisch angesprochen werde, und zu denen ich mit meinen 3 Wochen Erfahrung gern Auskunft gebe. <img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f61d.png\" alt=\"😝\"> (Der Post wird mit fortschreitendem Erkenntnisgewinn bearbeitet werden.)</p> <p><strong>Updatehistorie </strong></p> <ul> <li>12.10.2026: ESP32 S3 nicht mehr empfohlen, stattdessen Wio L1.</li> <li>24.10.2026: Empfehl…</li></ul>"
+    },
+    {
+      "link": "https://binblog.de/2025/12/10/a-late-stage-intro-to-backups-with-restic/",
+      "title": "A late-stage intro to backups with restic",
+      "description": "Some keep talking about restic being the best personal backup system around, while I had to learn that for others, even experienced Linux and MacOS users, it’s an absolute mystery. Here’s a usage scenario I suggest for restic beginners today. The Repository Location The repository is the location where restic will store the backup data. Let’s not go into local backups or where your particular system mounts removable USB devices. For users with experience on the command line, SFTP will be most ap",
+      "date": "2025-12-10",
+      "topics": [
+        "backups",
+        "file-transfer"
+      ],
+      "description_html": " <p>Some keep talking about <a href=\"https://restic.readthedocs.io/en/stable/\">restic</a> being the best personal backup system around, while I had to learn that for others, even experienced Linux and MacOS users, it’s an absolute mystery.</p> <p>Here’s a usage scenario I suggest for restic beginners today.</p> <p><strong>The Repository Location</strong></p> <p><a href=\"https://restic.readthedocs.io/en/stable/030_preparing_a_new_repo.html\">The repository</a> is the location where restic will store the backup data.</p> <p>Let’s not go into local backups or where your particular system mounts removable USB devices. For users with experience on the command line, SFTP will be most ap…</p>"
+    },
+    {
+      "link": "https://binblog.de/2025/11/20/restic-on-windows-with-rest-server-on-linux/",
+      "title": "Restic (on Windows) with REST-server (on Linux)",
+      "description": "As I was intending to create a nice multi-client configuration for Restic’s REST-server, I found that Debian comes with all I needed. Note that this is a configuration that prioritizes automation and availability and at no point relies on interactive entering of passwords or passphrases or an ssh-/putty agent. You MUST however keep note of a) how to access your backup medium and b) the restic repository passphrase. REST-Server (on Linux) For the BACKUP_DIR configuration in /etc/default/restic-re",
+      "date": "2025-11-20",
+      "topics": [
+        "backups",
+        "ssh"
+      ],
+      "description_html": " <p>As I was intending to create a nice multi-client configuration for Restic’s REST-server, I found that Debian comes with all I needed.</p> <p>Note that this is a configuration that prioritizes automation and availability and at no point relies on interactive entering of passwords or passphrases or an ssh-/putty agent.</p> <p>You MUST however keep note of a) how to access your backup medium and b) the restic repository passphrase.</p> <p><strong>REST-Server (on Linux)</strong></p> <p>For the BACKUP_DIR configuration in <em>/etc/default/restic-re…</em></p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://robert.sesek.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://robert.sesek.com/2026/5/unreliable_time_machine.html",
+      "title": "The Unreliable Time Machine",
+      "description": "Many bytes have been spilled the past few years over macOS’s declining software quality. This piece recounts an aspect of my own experience with this. I have been using Time Machine to backup and restore files since Apple introduced the feature back in 2007 with OS X Leopard. The space-age UI was both cool and convenient for retrieving files. But more importantly, the simplicity of hourly backups with intelligent rotation was a hassle-free experience. Time Machine has saved me numerous times ove",
+      "date": "2026-05-31",
+      "topics": [
+        "backups",
+        "mac"
+      ],
+      "description_html": "<p>Many bytes have been spilled the past few years over macOS’s declining software quality. This piece recounts an aspect of my own experience with this. I have been using Time Machine to backup and restore files since Apple introduced the feature back in 2007 with OS X Leopard. The space-age UI was both cool and convenient for retrieving files. But more importantly, the simplicity of hourly backups with intelligent rotation was a hassle-free experience. Time Machine has saved me numerous times ove…</p>"
+    },
+    {
+      "link": "https://robert.sesek.com/2025/2/tailscale_vanity_domains_and_tls.html",
+      "title": "Tailscale Vanity Domains and TLS",
+      "description": "Over the past year I’ve been moving a lot of my personal infrastructure to connect via Tailscale . This has let me reduce the Internet-accessible attack surface on some of these hosts, in some cases removing all public presence. Many of these hosts serve internal websites (like FreshRSS ), for which I want a TLS certificate. Previously I would use the ACME HTTP-01 challenge type, where you simply host a file on a web server to assert control over the domain. But now, with no public Internet endp",
+      "date": "2025-02-17",
+      "topics": [
+        "tailscale",
+        "tls"
+      ],
+      "description_html": "<p>Over the past year I’ve been moving a lot of my personal infrastructure to connect via <a href=\"https://tailscale.com\">Tailscale</a>. This has let me reduce the Internet-accessible attack surface on some of these hosts, in some cases removing all public presence. Many of these hosts serve internal websites (like <a href=\"https://freshrss.org/\">FreshRSS</a>), for which I want a TLS certificate. Previously I would use the <a href=\"https://letsencrypt.org/docs/challenge-types/#http-01-challenge\">ACME HTTP-01 challenge</a> type, where you simply host a file on a web server to assert control over the domain. But now, with no public Internet endpoi…</p>"
+    },
+    {
+      "link": "https://robert.sesek.com/2023/6/mach_vouchers.html",
+      "title": "An Introduction to Mach Vouchers",
+      "description": "Welcome to the next installment of infrequent deep dives into XNU, the kernel that powers Apple’s operating systems. In this post, I will walk through the Mach voucher subsystem from a software engineering perspective. Ian Beer discusses the Mach voucher system from an exploitation perspective in this post . References herein are from xnu-8020.140.41 and libdispatch-1325.120.2 . Vouchers are immutable kernel key-value stores, represented by a Mach port name (handle). While vouchers are immutable",
+      "date": "2023-06-15",
+      "topics": [
+        "mac"
+      ],
+      "description_html": "<p>Welcome to the next installment of <a href=\"https://robert.sesek.com/2014/1/changes_to_xnu_mach_ipc.html\">infrequent</a> <a href=\"https://robert.sesek.com/2012/1/debugging_mach_ports.html\">deep dives</a> into XNU, the kernel that powers Apple’s operating systems. In this post, I will walk through the Mach voucher subsystem from a software engineering perspective. Ian Beer discusses the Mach voucher system from an exploitation perspective <a href=\"https://googleprojectzero.blogspot.com/2022/04/cve-2021-1782-ios-in-wild-vulnerability.html\">in this post</a>. References herein are from <a href=\"https://github.com/apple-oss-distributions/xnu/tree/xnu-8020.140.41\">xnu-8020.140.41</a> and <a href=\"https://github.com/apple-oss-distributions/libdispatch/tree/libdispatch-1325.120.2\">libdispatch-1325.120.2</a>.</p> <p>Vouchers are immutable kernel key-value stores, represented by a Mach port name (handle). While vouchers are immutable,…</p>"
+    }
+  ]
+}

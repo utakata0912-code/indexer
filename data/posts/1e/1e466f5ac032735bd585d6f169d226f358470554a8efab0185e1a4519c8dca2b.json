@@ -1,0 +1,33 @@
+{
+  "url": "https://akrisanov.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://akrisanov.com/about/",
+      "title": "About",
+      "description": "Published: 2024-01-01 Updated: 2026-09-01 Hi, My name is Andrey Krisanov, and I'm a Staff Software Engineer at Severstal. I build AI infrastructure, ML systems, and distributed systems. A large part of my current work is production LLM serving. I live in Moscow with my wife and son. We're preparing for a major move and the next chapter of our lives. Outside work, I read, take long walks, spend time with my family, travel when I can, and try to stay in shape. My main technical interests are distr",
+      "date": "2026-09-01",
+      "topics": [
+        "building-with-ai"
+      ],
+      "description_html": " <p>Published: 2024-01-01</p> <p>Updated: 2026-09-01</p> <p>Hi,</p> <p>My name is Andrey Krisanov, and I'm a Staff Software Engineer at Severstal. I build AI infrastructure, ML systems, and distributed systems. A large part of my current work is production LLM serving.</p> <p>I live in Moscow with my wife and son. We're preparing for a major move and the next chapter of our lives.</p> <p>Outside work, I read, take long walks, spend time with my family, travel when I can, and try to stay in shape.</p> <p>My main technical interests are distr…</p>"
+    },
+    {
+      "link": "https://akrisanov.com/shelf/",
+      "title": "The shelf",
+      "description": "Published: 2026-08-23 Updated: 2026-08-23",
+      "date": "2026-08-23",
+      "topics": [],
+      "description_html": " <p>Published: 2026-08-23</p> <p>Updated: 2026-08-23</p> "
+    },
+    {
+      "link": "https://akrisanov.com/hidden-costs-of-litellm-health-checks/",
+      "title": "Hidden Costs of LiteLLM's Health Checks",
+      "description": "Published: 2026-08-15 We run LiteLLM as an internal gateway in front of two kinds of models: local vLLM deployments and paid external models. At the time of the incident, the proxy was running LiteLLM 1.82.x with four replicas, Redis for shared state, and background model health checks enabled. The relevant part of the configuration looked like this: g eneral_settings : b ackground_health_checks : true u se_shared_health_check : true h ealth_check_interval : 30 h ealth_check_concurrency : 4 The",
+      "date": "2026-08-15",
+      "topics": [
+        "healthcare"
+      ],
+      "description_html": " <p>Published: 2026-08-15</p> <p>We run LiteLLM as an internal gateway in front of two kinds of models: local vLLM deployments and paid external models. At the time of the incident, the proxy was running LiteLLM 1.82.x with four replicas, Redis for shared state, and background model health checks enabled.</p> <p>The relevant part of the configuration looked like this:</p> <pre><code>general_settings:\n  background_health_checks: true\n  use_shared_health_check: true\n  health_check_interval: 30\n  health_check_concurrency: 4</code></pre> <p>The problem sh…</p>"
+    }
+  ]
+}

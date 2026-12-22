@@ -1,0 +1,36 @@
+{
+  "url": "https://richg42.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://richg42.blogspot.com/2026/12/khronos-astc-specification-table-typo.html",
+      "title": "Khronos ASTC specification table typo impacting HDR CEM 11",
+      "description": "A heads up for anyone authoring ASTC HDR encoders/decoders: An AI audit of my ASTC encoders found an ASTC specification (v1.1 and v1.4) table typo: HDR CEM 11, Table 100, column c, Mode 5 should be 8 bits, not 7. Table 100: https://registry.khronos.org/DataFormat/specs/1.1/dataformat.1.1.html#ASTC Section 23.14.2.4 (Table 23.28, page 278, PDF page 298): https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.pdf Both astcenc and the specification's decoder pseudocode confirm this: https",
+      "date": "2026-12-15",
+      "topics": [
+        "hdr",
+        "encoding-decoding"
+      ],
+      "description_html": "A heads up for anyone authoring ASTC HDR encoders/decoders: An AI audit of my ASTC encoders found an ASTC specification (v1.1 and v1.4) table typo: HDR CEM 11, Table 100, column c, Mode 5 should be 8 bits, not 7.<br>Table 100:<br><a href=\"https://registry.khronos.org/DataFormat/specs/1.1/dataformat.1.1.html#ASTC\">https://registry.khronos.org/DataFormat/specs/1.1/dataformat.1.1.html#ASTC</a><br><br>Section 23.14.2.4 (Table 23.28, page 278, PDF page 298): <a href=\"https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.pdf\">https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.pdf</a><br><br>Both astcenc and the specification's decoder pseudocode confirm this:<a href=\"https://chromium.googlesource.com/external/github.com/ARM-software/astc-encoder/+/refs/heads/main/Source/astcenc_color_quantize.cpp#1431\">https://ch…</a>"
+    },
+    {
+      "link": "https://richg42.blogspot.com/2026/12/independent-verification-of-bc7fs.html",
+      "title": "Independent verification of bc7f's analytical encoding equations by shader.jp",
+      "description": "This is a follow up to my post \"BC7 encoding search problem solved with AI assistance\" . From the independent GPU compute shader BC7 encoding benchmark statistics at shader.jp (bc7f algorithm port by masafumi ): full (all mode/all mode options) BC7 encoding at ~7.12 billion texels/second (RTX 4070). 109× or more faster than DirectXTex Full (within 0.65 dB), and 3.7× faster than Quick with higher PSNR. Many improvements can be made. This is just the start. Main article: https://www.shader.jp/blog",
+      "date": "2026-12-13",
+      "topics": [
+        "low-level-programming"
+      ],
+      "description_html": "This is a follow up to my post <a href=\"https://richg42.blogspot.com/2026/12/bc7-encoding-search-problem-solved-with.html\">\"BC7 encoding search problem solved with AI assistance\"</a>. From the independent GPU compute shader BC7 encoding benchmark statistics at <a href=\"https://www.shader.jp/blog/bc7-analytical-encoding-direct3d12/\">shader.jp</a> (bc7f algorithm port by <a href=\"https://x.com/masafumi\">masafumi</a>): full (all mode/all mode options) BC7 encoding at ~7.12 billion texels/second (RTX 4070). 109× or more faster than DirectXTex Full (within 0.65 dB), and 3.7× faster than Quick with higher PSNR. Many improvements can be made. This is just the start.<br>Main article:<a href=\"https://www.shader.jp/blog/bc7-analytical-encoding-direct3d12/\">https://www.shader.jp/blog/bc7…</a>"
+    },
+    {
+      "link": "https://richg42.blogspot.com/2026/12/bc7-encoding-search-problem-solved-with.html",
+      "title": "BC7 encoding search problem solved with AI assistance",
+      "description": "The expensive BC7 encoding search problem was solved earlier this year with AI assistance (OpenAI). If you write BC7 texture encoders (or ASTC), you can find a full mathematical derivation here: https://subquantumtech.com/bc7f_mathematical_analysis.pdf A longer, more readable analysis: http://subquantumtech.com/Explain_BC7_Math.pdf https://chatgpt.com/share/6b1794e7-b4bc-83e8-978e-a04345ecc8b9 \"The analytical model is essentially a computationally cheap approximation to the expected squared reco",
+      "date": "2026-12-12",
+      "topics": [
+        "encoding-decoding"
+      ],
+      "description_html": "The expensive BC7 encoding search problem was solved earlier this year with AI assistance (OpenAI). If you write BC7 texture encoders (or ASTC), you can find a full mathematical derivation here:<br><a href=\"https://subquantumtech.com/bc7f_mathematical_analysis.pdf\">https://subquantumtech.com/bc7f_mathematical_analysis.pdf</a><br>A longer, more readable analysis:<br><a href=\"http://subquantumtech.com/Explain_BC7_Math.pdf\">http://subquantumtech.com/Explain_BC7_Math.pdf</a><br><a href=\"https://chatgpt.com/share/6b1794e7-b4bc-83e8-978e-a04345ecc8b9\">https://chatgpt.com/share/6b1794e7-b4bc-83e8-978e-a04345ecc8b9</a><br><br> \"The analytical model is essentially a computationally cheap approximation to the expected squared reconstr…"
+    }
+  ]
+}

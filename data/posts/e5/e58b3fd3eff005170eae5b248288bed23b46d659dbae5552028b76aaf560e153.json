@@ -1,0 +1,37 @@
+{
+  "url": "http://www.reasoning.page/feed/",
+  "posts": [
+    {
+      "link": "https://www.reasoning.page/2026/11/26/filesystem-level-fault-injection/",
+      "title": "Filesystem-level fault injection",
+      "description": "https://antithesis.com/blog/2026/nightmare-mode",
+      "date": "2026-11-26",
+      "topics": [
+        "filesystems"
+      ],
+      "description_html": "https://antithesis.com/blog/2026/nightmare-mode"
+    },
+    {
+      "link": "https://www.reasoning.page/2025/04/14/very-busy-expression-analysis/",
+      "title": "Very-busy expression analysis",
+      "description": "An expression e is very busy at a point p if for every path from p , the expression is used before any of the constituent parts of e are redefined. For example: a = 0 b = 0 t = a + b // a + b is very busy, because it is used on the only path (to the definition of w) without being redefined u = a - b v = a * b w = (a + b) * 2 a = 0 b = 0 t = a + b // a + b is not very busy, because we redefine a (= 0) before we use the value u = a - b v = a * b a = 0 w = (a + b) * 2 How can this be computed as a",
+      "date": "2025-04-14",
+      "topics": [
+        "syntax",
+        "arithmetic"
+      ],
+      "description_html": " <p>An expression e is <em>very busy</em> at a point p if for every path from p, the expression is used before any of the constituent parts of e are redefined. For example:</p> <pre><code>a = 0\nb = 0\nt = a + b // a + b is very busy, because it is used on the only path (to the definition of w) without being redefined\nu = a - b\nv = a * b\nw = (a + b) * 2\n</code></pre> <pre><code>a = 0\nb = 0\nt = a + b // a + b is not very busy, because we redefine a (= 0) before we use the value\nu = a - b\nv = a * b\na = 0\nw = (a + b) * 2</code></pre> <p>How can this be computed as a d…</p>"
+    },
+    {
+      "link": "https://www.reasoning.page/2025/02/07/who-invents-things/",
+      "title": "Who invents things?",
+      "description": "(I am reminded of similar — much weightier — arguments that I have read about whether Darwin invented the concept of Evolution, or Einstein of Relativity, or Planck of Quantum Mechanics. On close inspection the person who gets cited is always part of a lengthy and ongoing research program spanning decades, never just “inventing stuff in isolation”. But we are all very inclined to imagine it as so!) Graydon Hoare A little while ago I saw something along these lines in Combinatorial Species and Tr",
+      "date": "2025-02-07",
+      "topics": [
+        "inventions",
+        "evolution"
+      ],
+      "description_html": " <blockquote> <p>(I am reminded of similar — much weightier — arguments that I have read about whether Darwin invented the concept of Evolution, or Einstein of Relativity, or Planck of Quantum Mechanics. On close inspection the person who gets cited is always part of a lengthy and ongoing research program spanning decades, never just “inventing stuff in isolation”. But we are all very inclined to imagine it as so!)</p> <p><a href=\"https://graydon2.dreamwidth.org/315410.html\">Graydon Hoare</a></p> </blockquote> <p>A little while ago I saw something along these lines in <em>Combinatorial Species and Tr…</em></p>"
+    }
+  ]
+}

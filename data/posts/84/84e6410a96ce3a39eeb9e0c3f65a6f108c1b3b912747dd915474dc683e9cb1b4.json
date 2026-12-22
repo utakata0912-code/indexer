@@ -1,0 +1,39 @@
+{
+  "url": "https://openengine.cc/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://openengine.cc/blog/ai-loves-to-produce-slop/",
+      "title": "AI Loves to Produce Slop: Giving Coding Agents an Understanding of Your Codebase",
+      "description": "AI loves to produce slop. Don't get me wrong. AI coding agents are incredible. They can implement features, fix bugs, write tests, and open pull requests faster than ever. But generating code quickly isn't the same thing as maintaining a healthy codebase. We've been experiencing this firsthand while building OpenEngine , an open-source platform for orchestrating AI coding agents. One particularly painful example is a Python file called api.py . At the time of writing, it's 4,776 lines long . Tha",
+      "date": "2026-11-07",
+      "topics": [
+        "ai-coding",
+        "ai-agents",
+        "ai-slop"
+      ],
+      "description_html": "<p>AI loves to produce slop.</p> <p>Don't get me wrong. AI coding agents are incredible. They can implement features, fix bugs, write tests, and open pull requests faster than ever.</p> <p>But generating code quickly isn't the same thing as maintaining a healthy codebase.</p> <p>We've been experiencing this firsthand while building <a href=\"https://github.com/OpenEngine/OpenEngine\">OpenEngine</a>, an open-source platform for orchestrating AI coding agents.</p> <p>One particularly painful example is a Python file called <code>api.py</code>.</p> <p>At the time of writing, it's <strong>4,776 lines long</strong>.</p> <p>That's…</p>"
+    },
+    {
+      "link": "https://openengine.cc/blog/test-the-real-thing/",
+      "title": "Why we test OpenEngine against the real thing, with no mocks",
+      "description": "Every piece of OpenEngine had tests. The CLI had tests, the daemon's auth had tests, the GitHub login had tests. Then we ran the whole thing the way a stranger would, from a clean machine, and oe connect gh failed with oe: authentication required . No test had put those pieces together. None of them ran the CLI against a daemon protected by a service token, and that is exactly how the guide tells you to run it. That is the argument for testing agent software against the real thing, and this post",
+      "date": "2026-10-31",
+      "topics": [
+        "testing",
+        "mocks"
+      ],
+      "description_html": "<p>Every piece of OpenEngine had tests. The CLI had tests, the daemon's auth had tests, the GitHub login had tests. Then we ran the whole thing the way a stranger would, from a clean machine, and <code>oe connect gh</code> failed with <code>oe: authentication required</code>.</p> <p>No test had put those pieces together. None of them ran the CLI against a daemon protected by a service token, and that is exactly how the guide tells you to run it.</p> <p>That is the argument for testing agent software against the real thing, and this post…</p>"
+    },
+    {
+      "link": "https://openengine.cc/blog/continuous-security-review/",
+      "title": "Using OpenEngine to continuously discover security vulnerabilities",
+      "description": "Agent capabilities are outstripping human abilities to keep up with security vulnerabilities and patching. In order to keep up, agents must be continuously penetration testing all software for vulnerabilities. Using OpenEngine, we set a budget and instruct agents to continuously penetration test our software in a loop. One agent investigates the public API surface. A different agent tries to disprove its findings with isolated reproductions. The final step turns confirmed findings into scoped Gi",
+      "date": "2026-10-21",
+      "topics": [
+        "ai-agents",
+        "security-vulnerabilities"
+      ],
+      "description_html": "<p>Agent capabilities are outstripping human abilities to keep up with security vulnerabilities and patching. In order to keep up, agents must be continuously penetration testing all software for vulnerabilities. Using OpenEngine, we set a budget and instruct agents to continuously penetration test our software in a loop.</p> <p>One agent investigates the public API surface. A different agent tries to disprove its findings with isolated reproductions. The final step turns confirmed findings into scoped Gi…</p>"
+    }
+  ]
+}

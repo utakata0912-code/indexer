@@ -1,0 +1,35 @@
+{
+  "url": "https://4comprehension.com/feed/",
+  "posts": [
+    {
+      "link": "https://4comprehension.com/enum-map-serialization/",
+      "title": "The Curious Case of Enum and Map Serialization",
+      "description": "One of Vavr’s users hit a peculiar bug recently: a serialized map containing enum keys, deserialized in another process, appeared to hold the right entries but the map… just could not find them. The root cause turns out to be a subtle property of Java enums that most Java developers are not aware of. Java Native Serialization Before we get to the core issue, let’s recall how Java’s native serialization works. To serialize an object, JVM traverses the object graph and writes each field’s value to",
+      "date": "2026-03-23",
+      "topics": [
+        "serialization",
+        "enums",
+        "java"
+      ],
+      "description_html": "<p>One of <a href=\"https://vavr.io/\">Vavr’s</a> users hit <a href=\"https://github.com/vavr-io/vavr/issues/3011\">a peculiar bug</a> recently: a serialized map containing enum keys, deserialized in another process, appeared to hold the right entries but the map… just could not find them.</p> <p>The root cause turns out to be a subtle property of Java enums that most Java developers are not aware of.</p> <p></p> <h2>Java Native Serialization</h2> <p>Before we get to the core issue, let’s recall how Java’s native serialization works.</p> <p><strong>To serialize an object, JVM traverses the object graph and writes each field’s value to…</strong></p>"
+    },
+    {
+      "link": "https://4comprehension.com/tdocker-tui/",
+      "title": "tdocker: A Terminal UI for Everyday Docker Commands",
+      "description": "Daily Docker loop involves a bunch of operations used over and over again, and everything usually starts with docker ps . You scan the output, find the container you are interested in, copy its ID, and then use one of most popular commands: docker logs -f abc123 docker exec -it abc123 sh docker start/stop/restart abc123 and so on…. Rinse, repeat, dozens of times a day. I tried the most popular existing solutions, but they turned out overwhelming and clunky – overpacked with stuff that I did not",
+      "date": "2026-03-14",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<p>Daily Docker loop involves a bunch of operations used over and over again, and everything usually starts with <code>docker ps</code>.</p> <p></p> <p>You scan the output, find the container you are interested in, copy its ID, and then use one of most popular commands:</p> <ul> <li><em>docker logs -f abc123</em></li> <li><em>docker exec -it abc123 sh</em></li> <li><em>docker start/stop/restart abc123</em></li> <li>and so on….</li> </ul> <p>Rinse, repeat, dozens of times a day.</p> <p>I tried the most popular existing solutions, but they turned out overwhelming and clunky – overpacked with stuff that I did not n…</p>"
+    },
+    {
+      "link": "https://4comprehension.com/java-pid-controller/",
+      "title": "Implementing a PID Controller in Java",
+      "description": "A long time ago, when applying to one of the unicorns, they gave me a take-home exercise that I remember to this day. The task was about writing a controller for a remotely-controlled drone, and its controls were accessible over gRPC. I remember it not just because it was fun, but because I had an eureka moment – in my university, we went through a similar problem, which allowed me to implement the solution right away. That solution was a PID controller. PID Controllers? PID Controllers are one",
+      "date": "2026-02-24",
+      "topics": [],
+      "description_html": "<p>A long time ago, when applying to one of the unicorns, they gave me a take-home exercise that I remember to this day.</p> <p>The task was about writing a controller for a remotely-controlled drone, and its controls were accessible over gRPC.</p> <p>I remember it not just because it was fun, but because I had an eureka moment – in my university, we went through a similar problem, which allowed me to implement the solution right away. That solution was a PID controller.</p> <h2>PID Controllers?</h2> <p>PID Controllers are one…</p>"
+    }
+  ]
+}

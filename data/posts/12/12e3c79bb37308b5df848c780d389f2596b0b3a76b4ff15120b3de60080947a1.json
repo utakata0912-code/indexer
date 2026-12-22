@@ -1,0 +1,40 @@
+{
+  "url": "https://mdleom.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://mdleom.com/blog/2026/07/30/dns-dhcp-logs-openwrt/",
+      "title": "Monitor traffic in OpenWRT using rsyslog",
+      "description": "I have several devices (e.g. vacuum cleaner , home battery ) that I connect them to untrusted network separated from the main network. Recently, I was interested to know the internet domains and ports that they use. In this setup, I log DNS queries to local rsyslog server which then save to an external USB drive. From NAT table I can track the destination ports, so I use cron to take a copy of filtered “/proc/net/nf_conntrack”. From the logs, I use scripts to create a summary of internet connect",
+      "date": "2026-12-15",
+      "topics": [
+        "logging",
+        "openwrt",
+        "networking"
+      ],
+      "description_html": "<p>I have several devices (e.g. <a href=\"https://mdleom.com/microblog/2026/07/30/xiaomi-mijia-mi-robot-vacuum-mop-2-mjst1s-network-requirements/\">vacuum cleaner</a>, <a href=\"https://mdleom.com/microblog/2026/07/31/goodwe-esa-ess-network-requirements/\">home battery</a>) that I connect them to untrusted network separated from the main network. Recently, I was interested to know the internet domains and ports that they use. In this setup, I log DNS queries to local rsyslog server which then save to an external USB drive. From NAT table I can track the destination ports, so I use cron to take a copy of filtered “/proc/net/nf_conntrack”. From the logs, I use <a href=\"https://mdleom.com/blog/2026/07/30/dns-dhcp-logs-openwrt/#monitor-outgoing-connections\">scripts</a> to create a summary of internet connectio…</p>"
+    },
+    {
+      "link": "https://mdleom.com/blog/2026/11/13/acme-openwrt-cloudflared/",
+      "title": "Obtain HTTPS/TLS certificate in OpenWRT using acme.sh and cloudflared",
+      "description": "OpenWRT offers a user-friendly way of getting a valid public CA-signed HTTPS/TLS certificate from ACME-compatible CA (e.g. Lets Encrypt, ZeroSSL, etc), through a user guide and a LuCI app . This enables the router’s web portal ( http://192.168.1.1 ) to be secured with HTTPS without using self-signed CA. While this makes the process of getting a certificate quite trivial, except for DNS-01 validation method, every other methods require opening up an inbound port. Opening up inbound port can be av",
+      "date": "2026-12-12",
+      "topics": [
+        "tls",
+        "https"
+      ],
+      "description_html": "<p>OpenWRT offers a user-friendly way of getting a valid public CA-signed HTTPS/TLS certificate from ACME-compatible CA (e.g. Lets Encrypt, ZeroSSL, etc), through a <a href=\"https://openwrt.org/docs/guide-user/services/tls/acmesh\">user guide</a> and a <a href=\"https://github.com/openwrt/luci/tree/master/applications/luci-app-acme\">LuCI app</a>. This enables the router’s web portal (<code>http://192.168.1.1</code>) to be secured with HTTPS without using self-signed CA. While this makes the process of getting a certificate quite trivial, except for DNS-01 validation method, every other methods require <a href=\"https://github.com/openwrt/packages/blob/401b45e748b543f3f5e20c329e490d049ec5d263/net/acme-acmesh/files/hook.sh#L191\">opening up</a> an inbound port.</p><p>Opening up inbound port can be avoide…</p>"
+    },
+    {
+      "link": "https://mdleom.com/blog/2024/10/12/nts-openwrt/",
+      "title": "Configuring NTS in OpenWRT",
+      "description": "Network Time Security (NTS) is a security extension to the Network Time Protocol (NTP) to provide integrity and authenticity using TLS, and other features . Despite the use of TLS, NTS does not provide confidentiality as the NTP data itself is not encrypted. Other security extension (unrelated to NTP) like DNSSEC also does not provide confidentiality because the DNS data is not encrypted. Even TLS itself is not fully encrypted because Client Hello is still sent in the clear, at least until Encry",
+      "date": "2026-11-05",
+      "topics": [
+        "openwrt",
+        "time-sync",
+        "tls"
+      ],
+      "description_html": "<p>Network Time Security (NTS) is a security extension to the Network Time Protocol (NTP) to provide integrity and authenticity using TLS, and <a href=\"https://datatracker.ietf.org/doc/html/rfc8915#name-objectives\">other features</a>. Despite the use of TLS, NTS does not provide confidentiality as the NTP data itself is not encrypted. Other security extension (unrelated to NTP) like DNSSEC also does not provide confidentiality because the DNS data is not encrypted. Even TLS itself is not fully encrypted because Client Hello is still sent in the clear, at least until <a href=\"https://blog.cloudflare.com/announcing-encrypted-client-hello/\">Encryp…</a></p>"
+    }
+  ]
+}

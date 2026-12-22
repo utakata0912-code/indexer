@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.pdebruin.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.pdebruin.org/ingress-nginx/",
+      "title": "Ingress NGINX: time to migrate",
+      "description": "Two weeks ago I joined the AKS team, and last week I was experimenting with visualizing pods per node. This week I worked on a real challenge: the retirement of Ingress NGINX. Awareness: Kubernetes SIG Network and the Security Response Committee announced the retirement of Ingress NGINX, and upstream maintenance ended in March 2026: no further releases, no bug fixes, and no fixes for security vulnerabilities that may be discovered. Microsoft provides support for critical security patches for the",
+      "date": "2026-10-15",
+      "topics": [
+        "nginx",
+        "kubernetes",
+        "containers"
+      ],
+      "description_html": "<p>Two weeks ago I joined the AKS team, and last week I was experimenting with visualizing pods per node. This week I worked on a real challenge: the retirement of Ingress NGINX.</p> <p>Awareness: Kubernetes SIG Network and the Security Response Committee announced the retirement of Ingress NGINX, and upstream maintenance ended in March 2026: no further releases, no bug fixes, and no fixes for security vulnerabilities that may be discovered. Microsoft provides support for critical security patches for the…</p>"
+    },
+    {
+      "link": "https://blog.pdebruin.org/aks-viz/",
+      "title": "aks-viz: what is on this node?",
+      "description": "On AKS Automatic, a node’s page shows its YAML and events. What I wanted to know was what is on this node, and how full is it? I investigated where to run it: simplest would be creating a web app in a container, but that requires resources in the cluster and configuration of identity and access. Recently AKS Desktop also got an update that I hadden’t looked at yet, so decided to target that. AKS Desktop is built on Headlamp and a plugin uses the signed-in user’s own cluster credentials. The plug",
+      "date": "2026-10-08",
+      "topics": [
+        "compute-clusters"
+      ],
+      "description_html": "<p>On AKS Automatic, a node’s page shows its YAML and events. What I wanted to know was what is on this node, and how full is it?</p> <p>I investigated where to run it: simplest would be creating a web app in a container, but that requires resources in the cluster and configuration of identity and access. Recently AKS Desktop also got an update that I hadden’t looked at yet, so decided to target that.</p> <p>AKS Desktop is built on Headlamp and a plugin uses the signed-in user’s own cluster credentials. The plug…</p>"
+    },
+    {
+      "link": "https://blog.pdebruin.org/aks-pm/",
+      "title": "Joining AKS",
+      "description": "Some news: I am now a product manager on Azure Kubernetes Service (AKS). Containers have been part of my work for many years, and I have blogged about Kubernetes and AKS a couple of times. So in a way this feels like coming back to familiar ground, now from the product side. This week I have been transitioning and ramping up, mostly learning about the team and the technology. For instance, I hadn’t experimented with AKS Automatic yet, which is very interesting. For more info see: Meet AKS Automa",
+      "date": "2026-10-01",
+      "topics": [
+        "kubernetes"
+      ],
+      "description_html": "<p>Some news: I am now a product manager on Azure Kubernetes Service (AKS).</p> <p>Containers have been part of my work for many years, and I have blogged about Kubernetes and AKS a couple of times. So in a way this feels like coming back to familiar ground, now from the product side.</p> <p>This week I have been transitioning and ramping up, mostly learning about the team and the technology. For instance, I hadn’t experimented with AKS Automatic yet, which is very interesting.</p> <p><img src=\"https://blog.pdebruin.org/assets/images/2026-10-02-aks-pm.png\" alt=\"comparison of AKS standard vs automatic\"></p> <p>For more info see:</p> <p><a href=\"https://www.youtube.com/playlist?list=PLc3Ep462vVYsPblJsZGRMugRU6j-eV2uk\">Meet AKS Automa…</a></p>"
+    }
+  ]
+}

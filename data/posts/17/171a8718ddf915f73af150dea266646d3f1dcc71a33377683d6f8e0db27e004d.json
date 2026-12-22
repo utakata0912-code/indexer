@@ -1,0 +1,39 @@
+{
+  "url": "https://nstlopez.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://nstlopez.com/blog/nextjs-react-layers-module-federation/",
+      "title": "How Next.js resolves 'react' and why layers matter for Module Federation",
+      "description": "I wanted to explain why Rspack’s new layer support for Module Federation is so cool. Take a product page in Next.js. The page is a Server Component. The little + button next to the quantity is a Client Component. Both files import React the same way. import * as React from 'react' Which React do you get? We’re on the server, by the way. That still leaves us with two answers. On the first page load, Next.js runs the Server Component and also renders the Client Component to HTML. The button can ca",
+      "date": "2026-12-14",
+      "topics": [
+        "nextjs",
+        "react",
+        "ui-components"
+      ],
+      "description_html": "<p>I wanted to explain why Rspack’s new layer support for Module Federation is so cool.</p> <p>Take a product page in Next.js. The page is a Server Component. The little + button next to the quantity is a Client Component. Both files import React the same way.</p> <pre><code>import * as React from 'react'\n</code></pre> <p>Which React do you get?</p> <p>We’re on the server, by the way. That still leaves us with two answers.</p> <p>On the first page load, Next.js runs the Server Component and also renders the Client Component to HTML.</p> <p>The button can ca…</p>"
+    },
+    {
+      "link": "https://nstlopez.com/blog/my-planetary-datacenter-ii/",
+      "title": "My Planetary Datacenter II: Regions",
+      "description": "Almost two years ago, in part one , I wrote this about my homelab. And in a worst case scenario, migrating can be done with a click of a button . I love how I casually threw that in there and then went on to explain which Wi-Fi access point I bought. I've been tinkering with my Planetary Datacenter for four years now. These days, if my house goes offline, my services automatically restart on a second Proxmox host in another country. They even keep their IPs. Take the little app I use to send peo",
+      "date": "2026-12-12",
+      "topics": [
+        "space-data-centers",
+        "wifi"
+      ],
+      "description_html": "<p>Almost two years ago, in <a href=\"https://nstlopez.com/blog/my-planetary-datacenter/\">part one</a>, I wrote this about my homelab.</p> <blockquote> <p>And in a worst case scenario, migrating can be done with a <em>click of a button</em>.</p> </blockquote> <p>I love how I casually threw that in there and then went on to explain which Wi-Fi access point I bought.</p> <p>I've been tinkering with my <em>Planetary Datacenter</em> for four years now. These days, if my house goes offline, my services automatically restart on a second Proxmox host in another country. They even keep their IPs.</p> <p>Take the little app I use to send peopl…</p>"
+    },
+    {
+      "link": "https://nstlopez.com/blog/botwarden/",
+      "title": "How I Use Bitwarden with Coding Agents",
+      "description": "I can have five worktrees of the same repo on my Mac and the integration tests will only pass in one of them. The one with the .env file. I could copy the file over to the other four. Now, if I change an API key, how many of those files do you think I'll remember to update? I already have the key in Bitwarden. I'd like to be able to ask a coding agent to run the tests in a fresh worktree and have the tests pick it up from there. Kit Langton built 2password to do this with 1Password. I use Bitwar",
+      "date": "2026-12-11",
+      "topics": [
+        "testing",
+        "ai-coding"
+      ],
+      "description_html": "<p>I can have five worktrees of the same repo on my Mac and the integration tests will only pass in one of them.</p> <p>The one with the <code>.env</code> file.</p> <p>I could copy the file over to the other four. Now, if I change an API key, how many of those files do you think I'll remember to update?</p> <p>I already have the key in Bitwarden. I'd like to be able to ask a coding agent to run the tests in a fresh worktree and have the tests pick it up from there.</p> <p><a href=\"https://github.com/kitlangton\">Kit Langton</a> built <a href=\"https://github.com/kitlangton/2password\">2password</a> to do this with 1Password. I use Bitwar…</p>"
+    }
+  ]
+}

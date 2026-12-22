@@ -1,0 +1,40 @@
+{
+  "url": "https://bxt.rs/index.xml",
+  "posts": [
+    {
+      "link": "https://bxt.rs/blog/easy-sandboxing-on-linux-with-bubblewrap/",
+      "title": "Easy Sandboxing on Linux with Bubblewrap",
+      "description": "In these turbulent times, one frequently needs to run some tooling in a sandbox. The goal is mainly to reduce the blast radius: make it so programs within the sandbox cannot damage the host system (e.g. delete or overwrite something unintended), but also, to a lesser extent, to hide most of the filesystem to avoid exfiltrating sensitive data. Recently, Bartosz Taudul (of Tracy fame) showed how to use systemd-nspawn for this purpose. He creates a container configuration, installs a distro inside,",
+      "date": "2026-08-09",
+      "topics": [
+        "sandboxing",
+        "filesystems",
+        "containers"
+      ],
+      "description_html": "<p>In these turbulent times, one frequently needs to run some tooling in a sandbox. The goal is mainly to reduce the blast radius: make it so programs within the sandbox cannot damage the host system (e.g. delete or overwrite something unintended), but also, to a lesser extent, to hide most of the filesystem to avoid exfiltrating sensitive data.</p> <p>Recently, Bartosz Taudul (of <a href=\"https://github.com/wolfpld/tracy\">Tracy</a> fame) <a href=\"https://wolf.nereid.pl/posts/systemd-nspawn/\">showed</a> how to use <a href=\"https://www.freedesktop.org/software/systemd/man/latest/systemd-nspawn.html\">systemd-nspawn</a> for this purpose. He creates a container configuration, installs a distro inside,…</p>"
+    },
+    {
+      "link": "https://bxt.rs/blog/using-fedora-silverblue-for-compositor-development/",
+      "title": "Using Fedora Silverblue for Compositor Development",
+      "description": "I’ve been using Fedora Silverblue on my desktop and laptop for the past, what, five years? Silverblue is Fedora’s main atomic variant, a spiritual counterpart to Fedora Workstation. I also make niri , a scrollable-tiling Wayland compositor. In other words, a core system component that you cannot properly test from inside a container or VM—you really want it directly on the host. So, why would I choose an… immutable distro? How does that even work? Fedora Silverblue makes a frequent occurrence in",
+      "date": "2026-06-05",
+      "topics": [
+        "fedora",
+        "containers",
+        "linux"
+      ],
+      "description_html": "<p>I’ve been using <a href=\"https://fedoraproject.org/atomic-desktops/silverblue/\">Fedora Silverblue</a> on my desktop and laptop for the past, what, five years? Silverblue is Fedora’s main atomic variant, a spiritual counterpart to Fedora Workstation. I also make <a href=\"https://github.com/YaLTeR/niri\">niri</a>, a scrollable-tiling Wayland compositor. In other words, a core system component that you cannot properly test from inside a container or VM—you really want it directly on the host. So, why would I choose an… immutable distro? How does that even work?</p> <a href=\"https://bxt.rs/blog/using-fedora-silverblue-for-compositor-development/blur.png\"> <img src=\"https://bxt.rs/blog/using-fedora-silverblue-for-compositor-development/blur.png\"> </a> <p>Fedora Silverblue makes a frequent occurrence in…</p>"
+    },
+    {
+      "link": "https://bxt.rs/blog/just-how-much-faster-are-the-gnome-46-terminals/",
+      "title": "Just How Much Faster Are the GNOME 46 Terminals?",
+      "description": "VTE (Virtual TErminal library) is the library underpinning various GNOME terminal emulators. It provides a GTK widget that shows a terminal view, which is used in apps like GNOME Terminal , Console , Black Box , Tilix , Terminator , Ptyxis , and others. It also powers embedded terminals in Builder and Workbench . Over the GNOME 46 cycle, VTE has seen a lot of performance improvements. Christian Hergert mentioned some of them in his blog posts about VTE and about his work in GNOME 46 . But how mu",
+      "date": "2024-04-06",
+      "topics": [
+        "terminals",
+        "performance"
+      ],
+      "description_html": "<p><a href=\"https://bxt.rs/blog/just-how-much-faster-are-the-gnome-46-terminals/./header.jpg\"> <img src=\"https://bxt.rs/blog/just-how-much-faster-are-the-gnome-46-terminals/./header.jpg\" alt=\"\"> </a> </p> <p><a href=\"https://gitlab.gnome.org/GNOME/vte\">VTE</a> (Virtual TErminal library) is the library underpinning various GNOME terminal emulators. It provides a GTK widget that shows a terminal view, which is used in apps like <a href=\"https://gitlab.gnome.org/GNOME/gnome-terminal\">GNOME Terminal</a>, <a href=\"https://gitlab.gnome.org/GNOME/console\">Console</a>, <a href=\"https://gitlab.gnome.org/raggesilver/blackbox\">Black Box</a>, <a href=\"https://github.com/gnunn1/tilix\">Tilix</a>, <a href=\"https://github.com/gnome-terminator/terminator\">Terminator</a>, <a href=\"https://gitlab.gnome.org/chergert/ptyxis\">Ptyxis</a>, and others. It also powers embedded terminals in <a href=\"https://gitlab.gnome.org/GNOME/gnome-builder\">Builder</a> and <a href=\"https://github.com/workbenchdev/Workbench\">Workbench</a>.</p> <p>Over the GNOME 46 cycle, VTE has seen a <em>lot</em> of performance improvements. Christian Hergert mentioned some of them in his blog posts <a href=\"https://blogs.gnome.org/chergert/2023/10/03/vte-performance-improvements/\">about VTE</a> and <a href=\"https://blogs.gnome.org/chergert/2024/03/25/gnome-45-46-retrospective/\">about his work in GNOME 46</a>. But how much did t…</p>"
+    }
+  ]
+}

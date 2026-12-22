@@ -1,0 +1,37 @@
+{
+  "url": "https://planetisrocks.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://planetisrocks.blogspot.com/2026/11/it-compiled-it-ran-answer-was-wrong.html",
+      "title": "I Asked LLMs and Fuzzers to Find Compiler Bugs. They Barely Overlapped.",
+      "description": "Earlier this year, for a university security course, I compared two ways of finding bugs in Nim's std/asynchttpserver : a libFuzzer harness and three LLMs reviewing the source. The fuzzer found one real crash, the request line GET / HTTP/ , and the fix was merged as Nim PR #25793 . The models reported 23 findings. None of them was that crash, and two of the three had read the function and called it fine. The conclusion back then was easy: models produce hypotheses, fuzzers produce evidence. I ha",
+      "date": "2026-11-13",
+      "topics": [
+        "linux-kernel",
+        "bugs",
+        "fuzzing"
+      ],
+      "description_html": " <p>Earlier this year, for a university security course, I compared two ways of finding bugs in Nim's <code>std/asynchttpserver</code>: a libFuzzer harness and three LLMs reviewing the source. The fuzzer found one real crash, the request line <code>GET / HTTP/</code>, and the fix was merged as <a href=\"https://github.com/nim-lang/Nim/pull/25793\">Nim PR #25793</a>. The models reported 23 findings. None of them was that crash, and two of the three had read the function and called it fine.</p> <p>The conclusion back then was easy: models produce hypotheses, fuzzers produce evidence.</p> <p>I have…</p>"
+    },
+    {
+      "link": "https://planetisrocks.blogspot.com/2026/07/exploring-gpu-algorithms-with-compute.html",
+      "title": "Exploring GPU Algorithms with compute-sim",
+      "description": "compute-sim started from a practical frustration. The only GPU I had was an old AMD laptop iGPU that AMD's developer tools no longer supported. So I wrote a CPU simulator to experiment with compute shaders instead. The project runs shader-like Nim code on the CPU. It supplies the GLSL pieces used by compute algorithms: invocation IDs, workgroups, subgroups, shared memory, barriers, and atomics. I don't use it to estimate GPU performance. I use it to check an algorithm and to watch a small group",
+      "date": "2026-07-12",
+      "topics": [
+        "gpu"
+      ],
+      "description_html": " <p><a href=\"https://github.com/planetis-m/compute-sim\">compute-sim</a> started from a practical frustration. The only GPU I had was an old AMD laptop iGPU that AMD's developer tools no longer supported. So I wrote a CPU simulator to experiment with compute shaders instead.</p> <p>The project runs shader-like Nim code on the CPU. It supplies the GLSL pieces used by compute algorithms: invocation IDs, workgroups, subgroups, shared memory, barriers, and atomics. I don't use it to estimate GPU performance. I use it to check an algorithm and to watch a small group…</p>"
+    },
+    {
+      "link": "https://planetisrocks.blogspot.com/2023/04/naylib-goes-mobile-porting-to-android.html",
+      "title": "Naylib Goes Mobile: Porting to Android in Just 3 Days!",
+      "description": "Hello there! In this post, I'll share how I managed to port my Nim raylib bindings to Android in just three days. I'll talk about the challenges I faced and the solutions I used to make it happen. To be honest, I had no clue about Android development before starting this project. I just wanted to show off my cool demos to my classmates on my phone. So, after my exams were over and I had a few free days, I got right into it. Background So, I had recently revamped my build system. I dumped the out",
+      "date": "2026-07-11",
+      "topics": [
+        "android"
+      ],
+      "description_html": "<p>Hello there! In this post, I'll share how I managed to port my <a href=\"https://github.com/planetis-m/naylib\">Nim raylib bindings</a> to Android in just three days. I'll talk about the challenges I faced and the solutions I used to make it happen. To be honest, I had no clue about Android development before starting this project. I just wanted to show off my cool demos to my classmates on my phone. So, after my exams were over and I had a few free days, I got right into it.</p> <h3>Background</h3> <p>So, I had recently revamped my build system. I dumped the out…</p>"
+    }
+  ]
+}

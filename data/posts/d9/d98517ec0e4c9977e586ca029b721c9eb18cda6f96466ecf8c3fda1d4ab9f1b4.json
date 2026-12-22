@@ -1,0 +1,39 @@
+{
+  "url": "https://righteousit.com/feed/",
+  "posts": [
+    {
+      "link": "https://righteousit.com/2026/11/03/dealing-with-binary-data-in-the-linux-shell/",
+      "title": "Dealing With Binary Data In The Linux Shell",
+      "description": "My recent foray into the RAID superblock while working on mtt.sh required a great deal of manipulation of binary data. I’ll be the first to admit that the Linux shell is not a great environment for working with this kind of data. But I got through it and I developed a number of tricks that other folks might find useful. “ dd ” is a great tool for extracting binary data, but when the data loads into a shell variable bash has trouble digesting the null bytes. Here is an example of trying to extrac",
+      "date": "2026-11-03",
+      "topics": [
+        "binaries",
+        "binary-encoding",
+        "bytes"
+      ],
+      "description_html": " <p>My recent foray into the <a href=\"https://righteousit.com/2026/10/27/linux-software-raid-superblocks/\">RAID superblock</a> while working on <a href=\"https://righteousit.com/2026/10/20/mtt-sh-mounting-linux-images/\">mtt.sh</a> required a great deal of manipulation of binary data. I’ll be the first to admit that the Linux shell is not a great environment for working with this kind of data. But I got through it and I developed a number of tricks that other folks might find useful.</p> <p>“dd” is a great tool for extracting binary data, but when the data loads into a shell variable bash has trouble digesting the null bytes. Here is an example of trying to extract…</p>"
+    },
+    {
+      "link": "https://righteousit.com/2026/10/27/linux-software-raid-superblocks/",
+      "title": "Linux Software RAID Superblocks",
+      "description": "My recent work on mtt.sh led me down a bit of a rabbit hole as I struggled to understand the file system metadata for Linux software RAID devices. While I don’t claim to have a complete understanding of all metadata fields, it seems useful to document what I learned for anybody else who might need it. The most helpful documentation I found along the way includes: RAID documentation at kernel.org that gives terse information about various on-disk structures Linux RAID source code, specifically md",
+      "date": "2026-10-27",
+      "topics": [
+        "filesystems"
+      ],
+      "description_html": " <p>My recent work on <a href=\"https://righteousit.com/2026/10/20/mtt-sh-mounting-linux-images/\">mtt.sh</a> led me down a bit of a rabbit hole as I struggled to understand the file system metadata for Linux software RAID devices. While I don’t claim to have a complete understanding of all metadata fields, it seems useful to document what I learned for anybody else who might need it.</p> <p>The most helpful documentation I found along the way includes:</p> <ul> <li><a href=\"https://docs.kernel.org/admin-guide/md.html\">RAID documentation</a> at <em>kernel.org</em> that gives terse information about various on-disk structures</li> <li>Linux RAID source code, specifically <a href=\"https://github.com/spotify/linux/blob/master/include/linux/raid/md_p.h\">md…</a></li></ul>"
+    },
+    {
+      "link": "https://righteousit.com/2026/10/20/mtt-sh-mounting-linux-images/",
+      "title": "mtt.sh – Mounting Linux Images",
+      "description": "Commercial forensic tools often struggle with accessing Linux disk images. To be fair, Linux disk images are often an unholy tangle of Linux software RAID, the Linux logical volume manager, and various different file system types that need to be reconstructed into their original layout. Then add virtual disks that may have been grown incrementally by simply adding new segments as needed. It can be a puzzle putting everything back together. When working with teams on Linux investigations, I’m oft",
+      "date": "2026-10-20",
+      "topics": [
+        "container-images",
+        "disk-drives",
+        "linux"
+      ],
+      "description_html": " <p>Commercial forensic tools often struggle with accessing Linux disk images. To be fair, Linux disk images are often an unholy tangle of Linux software RAID, the Linux logical volume manager, and various different file system types that need to be reconstructed into their original layout. Then add virtual disks that may have been grown incrementally by simply adding new segments as needed. It can be a puzzle putting everything back together.</p> <p>When working with teams on Linux investigations, I’m oft…</p>"
+    }
+  ]
+}

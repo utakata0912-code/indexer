@@ -1,0 +1,33 @@
+{
+  "url": "https://danielraffel.me/rss/",
+  "posts": [
+    {
+      "link": "https://danielraffel.me/2026/12/15/how-to-send-email-from-ghost-using-amazon-ses-instead-of-mailgun/",
+      "title": "How to Send Email from Ghost Using Amazon SES Instead of Mailgun",
+      "description": "Ghost supports multiple providers for transactional email, but relies on Mailgun for newsletters. I wanted an inexpensive alternative that could handle both from my self-hosted Ghost site. Amazon SES (Amazon Simple Email Service) was a good fit, offering transactional email, newsletter delivery, and tracking for deliveries, opens, clicks, bounces, and complaints. In 2025, I submitted PRs to add native SES support to Ghost. Since they weren't accepted, I built a patch that I could maintain as Gho",
+      "date": "2026-12-15",
+      "topics": [
+        "email"
+      ],
+      "description_html": " <p><a href=\"https://github.com/TryGhost/Ghost?ref=danielraffel.me\">Ghost</a> supports multiple providers for transactional email, but relies on Mailgun for newsletters. I wanted an inexpensive alternative that could handle both from my self-hosted Ghost site. <a href=\"https://aws.amazon.com/ses/?ref=danielraffel.me\">Amazon SES</a> (Amazon Simple Email Service) was a good fit, offering transactional email, newsletter delivery, and tracking for deliveries, opens, clicks, bounces, and complaints.</p><p>In 2025, I <a href=\"https://github.com/TryGhost/Ghost/pull/25250?ref=danielraffel.me\">submitted PRs</a> to add native SES support to Ghost. Since they weren't accepted, I built a patch that I could maintain as Ghos…</p>"
+    },
+    {
+      "link": "https://danielraffel.me/til/2026/10/02/judge-the-proxy-not-the-wall-clock/",
+      "title": "Judge the Proxy, Not the Wall Clock",
+      "description": "I’m regularly optimizing the software I build, which means I’m also regularly looking for benchmarks that can tell me whether an improvement is actually meaningful. When I’m working with coding agents, though, I’ve noticed that it's easy to be surprisingly sloppy about this. The easy default is often wall-clock time: make a change, run something before and after, and see whether it got faster. The problem is that wall time can be noisy and, more importantly, may not actually measure the mechanis",
+      "date": "2026-10-02",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": " <p>I’m regularly optimizing the software I build, which means I’m also regularly looking for benchmarks that can tell me whether an improvement is actually meaningful.</p><p>When I’m working with coding agents, though, I’ve noticed that it's easy to be surprisingly sloppy about this. The easy default is often wall-clock time: make a change, run something before and after, and see whether it got faster.</p><p>The problem is that wall time can be noisy and, more importantly, may not actually measure the mechanism…</p>"
+    },
+    {
+      "link": "https://danielraffel.me/2026/09/30/sometimes-skip-the-question/",
+      "title": "Sometimes, Skip the Question",
+      "description": "I am quite comfortable asking questions in public, and usually they seem to land pretty well. I know that mostly because people often come up afterward to tell me they appreciated the question or were wondering the same thing. Recently, I had the opposite experience. It was unusual enough that I found myself thinking about what I could have done differently, and it reminded me of two things about asking questions in public. The first is simple: read the room. Sometimes it’s better to just skip t",
+      "date": "2026-09-30",
+      "topics": [],
+      "description_html": " <p>I am quite comfortable asking questions in public, and usually they seem to land pretty well. I know that mostly because people often come up afterward to tell me they appreciated the question or were wondering the same thing.</p><p>Recently, I had the opposite experience. It was unusual enough that I found myself thinking about what I could have done differently, and it reminded me of two things about asking questions in public.</p><p>The first is simple: read the room. Sometimes it’s better to just skip the…</p>"
+    }
+  ]
+}

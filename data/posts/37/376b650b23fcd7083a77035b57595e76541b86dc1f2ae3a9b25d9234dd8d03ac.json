@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.cloudtrooper.net/feed/atom/",
+  "posts": [
+    {
+      "link": "https://blog.cloudtrooper.net/2026/11/02/vwan-simulator-a-digital-twin-for-virtual-wan/",
+      "title": "VWAN simulator: a digital twin for Virtual WAN",
+      "description": "Sometimes it is difficult analyzing the routing behavior of your Azure environment: on one side you have Virtual WAN routing rules, which are defined by settings such as routing intent and hub routing preferences, and on the other you have connectivity technologies such as ExpressRoute, SD-WAN and VPN tunnels with static routing or BGP. Not to mention the added complexity of on-prem networks that might have their own behavior. Normally I used to follow this approach to understand a VWAN configur",
+      "date": "2026-11-02",
+      "topics": [
+        "virtualization",
+        "azure"
+      ],
+      "description_html": " <p>Sometimes it is difficult analyzing the routing behavior of your Azure environment: on one side you have Virtual WAN routing rules, which are defined by settings such as routing intent and hub routing preferences, and on the other you have connectivity technologies such as ExpressRoute, SD-WAN and VPN tunnels with static routing or BGP. Not to mention the added complexity of on-prem networks that might have their own behavior.</p> <p>Normally I used to follow this approach to understand a VWAN configur…</p>"
+    },
+    {
+      "link": "https://blog.cloudtrooper.net/2026/10/27/hub-and-spoke-limits-are-almost-gone/",
+      "title": "Hub and spoke limits are (almost) gone",
+      "description": "Large organizations usually adopt the “ subscription democratization ” principle to organize their cloud resources, since that allows for a cleaner billing structure and an easier way to manage Azure Policy assignments and Role-Based Access Control. The indirect consequence of having many subscriptions is having many virtual networks (VNet) too, which need to be provided with connectivity. The most common pattern to interconnect a large number of Azure virtual networks with each other is the hub",
+      "date": "2026-10-27",
+      "topics": [
+        "azure"
+      ],
+      "description_html": " <p>Large organizations usually adopt the “<a href=\"https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/design-principles#subscription-democratization\">subscription democratization</a>” principle to organize their cloud resources, since that allows for a cleaner billing structure and an easier way to manage Azure Policy assignments and Role-Based Access Control. The indirect consequence of having many subscriptions is having many virtual networks (VNet) too, which need to be provided with connectivity.</p> <p>The most common pattern to interconnect a large number of Azure virtual networks with each other is the hub-a…</p>"
+    },
+    {
+      "link": "https://blog.cloudtrooper.net/2026/10/02/an-unexpected-friendship-subnet-peering-and-advertised-gateway-prefixes/",
+      "title": "An unexpected friendship: subnet peering and advertised gateway prefixes",
+      "description": "You might have read my previous blogs about subnet peering, like this introduction to subnet peering when it was launched and the effect of subnet peering on ExpressRoute routing a bit later. Subnet peering is a technique used in today a number of designs, one of them being the Firewall-as-a-Service (FWaaS) topology in SAP RISE . To put it bluntly, the existing documentation will not help you if you implement this in an ExpressRoute environment. The goal of this post is helping you to stop bangi",
+      "date": "2026-10-02",
+      "topics": [
+        "networking"
+      ],
+      "description_html": " <p>You might have read my previous blogs about subnet peering, like this <a href=\"https://blog.cloudtrooper.net/2024/10/01/azure-subnet-peering/\">introduction to subnet peering </a>when it was launched and <a href=\"https://blog.cloudtrooper.net/2025/12/05/subnet-peering-and-expressroute/\">the effect of subnet peering on ExpressRoute routing</a> a bit later. Subnet peering is a technique used in today a number of designs, one of them being the <a href=\"https://learn.microsoft.com/azure/sap/workloads/rise-integration-network#firewall-as-a-service-and-subnet-peering\">Firewall-as-a-Service (FWaaS) topology in SAP RISE</a>. To put it bluntly, the existing documentation will not help you if you implement this in an ExpressRoute environment. The goal of this post is helping you to stop bangin…</p>"
+    }
+  ]
+}

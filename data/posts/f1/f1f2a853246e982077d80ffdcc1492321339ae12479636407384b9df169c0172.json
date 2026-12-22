@@ -1,0 +1,40 @@
+{
+  "url": "https://ben.sanders.life/feed.xml",
+  "posts": [
+    {
+      "link": "https://bensanders.net/blog/building-bsimg-dot-net-project-log",
+      "title": "Building bsimg.net: Project Log",
+      "description": "Image Credit: Pexels, panumas nikhomkhai I need some projects to work on and write about here. So, this past week I got the idea to stand up a Debian 13 VM and try creating my own CDN of sorts to host images and other assets for this website. Starting Point This idea was inspired by X/Twitter’s pbs.twing.com , a dedicated image-serving subdomain separate from the main site, with on-the-fly size/format selection via query parameters ( ?format=jpg&name=large ). While I don’t currently have on-the-",
+      "date": "2026-09-18",
+      "topics": [
+        "cdn",
+        "images",
+        "self-hosting"
+      ],
+      "description_html": "<p><img src=\"https://pbs.bsimg.net/media/f5/1f/f51f2fe839?format=jpg&amp;name=medium\" alt=\"Image\"> Image Credit: Pexels, panumas nikhomkhai</p> <p>I need some projects to work on and write about here. So, this past week I got the idea to stand up a Debian 13 VM and try creating my own CDN of sorts to host images and other assets for this website.</p> <h2>Starting Point</h2> <p>This idea was inspired by X/Twitter’s <code>pbs.twing.com</code>, a dedicated image-serving subdomain separate from the main site, with on-the-fly size/format selection via query parameters (<code>?format=jpg&amp;name=large</code>).</p> <p>While I don’t currently have on-the-fly…</p>"
+    },
+    {
+      "link": "https://bensanders.net/blog/cgit",
+      "title": "cgit",
+      "description": "Since I’ve moved my website(s) over to a dedicated server I started using I’ve been meaning to configure my own host for git repos. I ran into some trouble getting it to work properly but thanks to Luke Smith’s landchad.net somebody had written an article how to get a basic one working. Turns out the main thing I was missing was this line from my nginx site config file try_files $uri @cgit ; . The error that fixed was a 403 Forbidden error I kept getting when attempting to visit git.sanders.life",
+      "date": "2025-11-28",
+      "topics": [
+        "git",
+        "nginx",
+        "github"
+      ],
+      "description_html": "<p>Since I’ve moved my website(s) over to a dedicated server I started using I’ve been meaning to configure my own host for git repos. I ran into some trouble getting it to work properly but thanks to <a href=\"https://lukesmith.xyz\">Luke Smith’s</a> <a href=\"https://landchad.net\">landchad.net</a> somebody had written an article how to get a basic one working.</p> <p>Turns out the main thing I was missing was this line from my nginx site config file <code>try_files $uri @cgit ;</code>. The error that fixed was a 403 Forbidden error I kept getting when attempting to visit <a href=\"https://git.sanders.life/\">git.sanders.life</a>.</p>…"
+    },
+    {
+      "link": "https://bensanders.net/blog/thoughts-on-georgia-psc",
+      "title": "Thoughts on Georgia PSC",
+      "description": "As I sit here listening to Phillip Defranco and Alex Pearlman’s podcast, which I just discovered, they’re talking about the recent elections we had I’ve got a few thoughts on it, and it got me thinking. We had an election last week and it gave me hope for the midterms. Not only did my home state of Georgia elect two Democrats on to the Public Service Commission for the first time in twenty years but elections across the country progressives and Dems won their elections with huge margins. We stil",
+      "date": "2025-11-11",
+      "topics": [
+        "elections",
+        "midterms"
+      ],
+      "description_html": "<p>As I sit here listening to Phillip Defranco and Alex Pearlman’s podcast, which I just discovered, they’re talking about the recent elections we had I’ve got a few thoughts on it, and it got me thinking.</p> <p>We had an election last week and it gave me hope for the midterms. Not only did my home state of Georgia elect two Democrats on to the Public Service Commission for the first time in twenty years but elections across the country progressives and Dems won their elections with huge margins.</p> <p>We stil…</p>"
+    }
+  ]
+}

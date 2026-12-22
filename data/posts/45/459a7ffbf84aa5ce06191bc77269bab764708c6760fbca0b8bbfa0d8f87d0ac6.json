@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.freesources.org/index.atom",
+  "posts": [
+    {
+      "link": "https://blog.freesources.org//posts/2026/07/zed-xdebug/",
+      "title": "zed-xdebug",
+      "description": "Nextcloud PHP debugging with Xdebug in Zed editor I started to switch from PhpStorm to Zed as IDE recently as Zed is open source and has a much smaller footprint and is more slick than PhpStorm. One thing that I didn't get running immediately was Xdebug integration, so I did a bit of research and asked Claude for help. Here's a quick writeup of how to get it running. I have Zed installed as Flatpak on a Debian Trixie host system. The PHP process runs in a nextcloud-docker-dev Docker container. I",
+      "date": "2026-07-14",
+      "topics": [
+        "zed-editor",
+        "php"
+      ],
+      "description_html": " <h1>Nextcloud PHP debugging with Xdebug in Zed editor</h1> <p>I started to switch from PhpStorm to Zed as IDE recently as Zed is open source and has a much smaller footprint and is more slick than PhpStorm.</p> <p>One thing that I didn't get running immediately was Xdebug integration, so I did a bit of research and asked Claude for help. Here's a quick writeup of how to get it running.</p> <p>I have Zed installed as Flatpak on a Debian Trixie host system.</p> <p>The PHP process runs in a <a href=\"https://github.com/juliusknorr/nextcloud-docker-dev/\">nextcloud-docker-dev</a> Docker container.</p> <h2>I…</h2>"
+    },
+    {
+      "link": "https://blog.freesources.org//posts/2020/08/cryptsetup-suspend/",
+      "title": "cryptsetup-suspend",
+      "description": "Introducing cryptsetup-suspend Today, we're introducing cryptsetup-suspend , whose job is to protect the content of your harddrives while the system is sleeping. TL;DR: You can lock your encrypted harddrives during suspend mode by installing cryptsetup-suspend For cryptsetup-suspend to work properly, at least Linux kernel 5.6 is required We hope that in a bright future, everything will be available out-of-the-box in Debian and it's derivatives Before: After: Table of contents What does this mean",
+      "date": "2020-08-25",
+      "topics": [
+        "disk-encryption",
+        "cryptography"
+      ],
+      "description_html": " <h2>Introducing cryptsetup-suspend</h2> <p>Today, we're introducing <code>cryptsetup-suspend</code>, whose job is to protect the content of your harddrives while the system is sleeping.</p> <p><strong>TL;DR:</strong></p> <ul> <li>You can lock your encrypted harddrives during suspend mode by <a href=\"https://blog.freesources.org//#index6h2\">installing <code>cryptsetup-suspend</code></a></li> <li>For <code>cryptsetup-suspend</code> to work properly, at least Linux kernel 5.6 is required</li> <li>We hope that in a bright future, everything will be available out-of-the-box in Debian and it's derivatives</li> </ul> <p><strong>Before:</strong></p> <p><img src=\"https://blog.freesources.org/images/timeline_old.svg\" alt=\"timeline_old.svg\"></p> <p><strong>After:</strong></p> <p><img src=\"https://blog.freesources.org/images/timeline_new.svg\" alt=\"timeline_new.svg\"></p> <h2>Table of contents</h2> <h2>What does this mean…</h2>"
+    },
+    {
+      "link": "https://blog.freesources.org//posts/2019/12/switch_to_sway/",
+      "title": "switch to sway",
+      "description": "Switching from Gnome to a tiling window manager After having thought about it since \"forever\", I finally decided to switch to a tiling window manager. I went with sway since it runs on wayland and since it seems to be the recommended \"wayland version of i3\", a tiling window manager that many of my tech friends use ;) After a few days of using sway, I'm pretty sure that I won't switch back anytime soon. It feels super convenient to have all windows tiled on the screen and being able to rearrange",
+      "date": "2020-02-03",
+      "topics": [
+        "gui"
+      ],
+      "description_html": " <h1>Switching from Gnome to a tiling window manager</h1> <p>After having thought about it since \"forever\", I finally decided to switch to a tiling window manager. I went with sway since it runs on wayland and since it seems to be the recommended \"wayland version of i3\", a tiling window manager that many of my tech friends use ;)</p> <p>After a few days of using sway, I'm pretty sure that I won't switch back anytime soon. It feels super convenient to have all windows tiled on the screen and being able to rearrange…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "http://funcall.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://funcall.blogspot.com/2026/12/djos-shared-libraries-in-ring-3.html",
+      "title": "DJOS: shared libraries in ring 3",
+      "description": "The big problem of writing an OS is that you want to run existing software on it without rewriting it. For example, I want to be able to fetch web pages over HTTPS. It would be crazy to write an OpenSSL clone in Common Lisp. In fact, I don't even want to recompile OpenSSL. I want to run the existing OpenSSL shared library binary directly. Of course I don't want to load the OpenSSL shared library in the DJOS kernel. It is a C library and you cannot trust those. If OpenSSL lost its lunch, it would",
+      "date": "2026-12-20",
+      "topics": [
+        "software-libraries"
+      ],
+      "description_html": "<p>The big problem of writing an OS is that you want to run existing software on it without rewriting it. For example, I want to be able to fetch web pages over HTTPS. It would be crazy to write an OpenSSL clone in Common Lisp. In fact, I don't even want to recompile OpenSSL. I want to run the existing OpenSSL shared library binary directly.</p> <p>Of course I don't want to load the OpenSSL shared library in the DJOS kernel. It is a C library and you cannot trust those. If OpenSSL lost its lunch, it would…</p>"
+    },
+    {
+      "link": "http://funcall.blogspot.com/2026/12/djos-single-level-store.html",
+      "title": "DJOS: single-level store",
+      "description": "Modern processors have a ridiculously large address space. In theory, a 64-bit address space can address 16 exabytes of memory, but in practice, today's 64-bit processors only support 48-bit virtual addresses (256 terabytes, which is still a lot of memory). Back in the day, several operating systems were designed around a single-level store. You'd map the entire virtual address space of the machine to the entire physical disk. You wouldn't need files or other off-line storage, it was just mapped",
+      "date": "2026-12-17",
+      "topics": [
+        "data-storage"
+      ],
+      "description_html": "<p>Modern processors have a ridiculously large address space. In theory, a 64-bit address space can address 16 exabytes of memory, but in practice, today's 64-bit processors only support 48-bit virtual addresses (256 terabytes, which is still a lot of memory).</p> <p>Back in the day, several operating systems were designed around a single-level store. You'd map the entire virtual address space of the machine to the entire physical disk. You wouldn't need files or other off-line storage, it was just mapped…</p>"
+    },
+    {
+      "link": "http://funcall.blogspot.com/2026/12/will-it-doom.html",
+      "title": "Will it DOOM?",
+      "description": "Arthur Gleckler of course asked if DJOS runs Doom. I downloaded generic Doom and a musl toolchain. I compiled Doom as a statically linked musl ELF executable. I added the executable and a WAD file to the virtual disk and booted DJOS with that disk. From there you can type (run-program \"/data/doomgeneric/doom_djos\" :arguments '(\"/data/doomgeneric/doom_djos\" \"-iwad\" \"/data/doomgeneric/DOOM1.WAD\")) This launches the Doom executable as a ring 3 process. Doom comes up and makes syscalls to get a hold",
+      "date": "2026-12-16",
+      "topics": [
+        "executables"
+      ],
+      "description_html": "<p>Arthur Gleckler of course asked if DJOS runs Doom.</p> <p>I downloaded generic Doom and a musl toolchain. I compiled Doom as a statically linked musl ELF executable. I added the executable and a WAD file to the virtual disk and booted DJOS with that disk.</p> <p>From there you can type</p> <pre>(run-program \"/data/doomgeneric/doom_djos\" :arguments '(\"/data/doomgeneric/doom_djos\" \"-iwad\" \"/data/doomgeneric/DOOM1.WAD\"))</pre> <p>This launches the Doom executable as a ring 3 process. Doom comes up and makes syscalls to get a hold…</p>"
+    }
+  ]
+}

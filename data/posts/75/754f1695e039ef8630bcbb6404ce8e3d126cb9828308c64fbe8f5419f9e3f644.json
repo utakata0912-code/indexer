@@ -1,0 +1,37 @@
+{
+  "url": "https://jamesst.one/rss.xml",
+  "posts": [
+    {
+      "link": "https://jamesst.one/posts/oci-image-static-host",
+      "title": "Serving my blog posts as containers",
+      "description": "I’d always assumed you needed container registry software to docker pull from. TIL: a webserver will do, podman pull ing is just GETs GETs (and some HEADs) : GET /v2/ → 200 (any body) GET /v2/<name>/manifests/<tag|digest> # content-type: the manifest's mediaType, e.g. application/vnd.oci.image.manifest.v1+json GET /v2/<name>/blobs/<digest> # content-type: anything (eg octet-stream ) To serve an image from a webserver you neeed to: Get the image into an OCI layout, either from local podman storag",
+      "date": "2026-12-03",
+      "topics": [
+        "containers",
+        "docker"
+      ],
+      "description_html": "I’d always assumed you needed container registry software to <code>docker pull</code> from. TIL: a webserver will do, <code>podman pull</code>ing is just GETsGETs (and some HEADs): <pre><code>GET /v2/                              → 200 (any body)\nGET /v2/&lt;name&gt;/manifests/&lt;tag|digest&gt; # content-type: the manifest's mediaType, e.g. application/vnd.oci.image.manifest.v1+json\nGET /v2/&lt;name&gt;/blobs/&lt;digest&gt;         # content-type: anything (eg octet-stream )</code></pre> <p>To serve an image from a webserver you neeed to:</p> <ol> <li>Get the image into an OCI layout, either from local podman storage:</li> </ol> <pre><code>…</code></pre>"
+    },
+    {
+      "link": "https://jamesst.one/posts/free-multi-cdn",
+      "title": "A free multi-CDN, jsDelivr style",
+      "description": "jsDelivr does something I have always found neat: it does not use one CDN, it uses several, and for every user it picks whichever one is fastest for them. fastest for them right now. right now, based on RUM. I wanted to see how close I could get to that on free tiers only. Plus the vanity of it is kinda nice. How many people can say their site is served from ~660 340+ Cloudflare, 210+ Gcore and 114 Fastly 340+ Cloudflare , 210+ Gcore and 114 Fastly , as at Nov 2026 data centers globally. The exp",
+      "date": "2026-11-28",
+      "topics": [
+        "cdn"
+      ],
+      "description_html": "<a href=\"https://www.jsdelivr.com/network\">jsDelivr</a> does something I have always found neat: it does not use one CDN, it uses several, and for every user it picks whichever one is fastest for them.fastest for them right now.right now, based on RUM. I wanted to see how close I could get to that on free tiers only. Plus the vanity of it is kinda nice. How many people can say their site is served from ~660340+ Cloudflare, 210+ Gcore and 114 Fastly<a href=\"https://www.cloudflare.com/network/\">340+ Cloudflare</a>, <a href=\"https://gcore.com/cdn\">210+ Gcore</a> and <a href=\"https://www.fastly.com/network-map\">114 Fastly</a>, as at Nov 2026 data centers globally. <p>The experimen…</p>"
+    },
+    {
+      "link": "https://jamesst.one/posts/best-cuisine",
+      "title": "Empirically, Japanese is the best cuisine",
+      "description": "My girlfriend and I have long debated which country has the best cuisine. It’s such a complicated topic that we often break it down by continent. For example: Which country has the best cuisine in Asia? Which country is the best in Europe? In my opinion, these are the two hardest continents to win. Other continents, such as North America, are quite simple. Mexico wins. For Europe I tend to think Italy, although Greek food is pretty amazing too. For Asia there are too many good choices! Because t",
+      "date": "2026-11-26",
+      "topics": [
+        "countries",
+        "asian-food"
+      ],
+      "description_html": "<p>My girlfriend and I have long debated which country has the best cuisine.</p> <p>It’s such a complicated topic that we often break it down by continent. For example: Which country has the best cuisine in Asia? Which country is the best in Europe? In my opinion, these are the two hardest continents to win. Other continents, such as North America, are quite simple. Mexico wins. For Europe I tend to think Italy, although Greek food is pretty amazing too. For Asia there are too many good choices!</p> <p>Because t…</p>"
+    }
+  ]
+}

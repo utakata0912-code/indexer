@@ -1,0 +1,37 @@
+{
+  "url": "https://trippw.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://trippw.com/blog/stop-building-ai-workflows-over-broken-processes",
+      "title": "Stop Building AI Workflows Over Broken Processes",
+      "description": "The Demo That Made Me Uncomfortable At a recent sprint demo, a team showed off a new AI-powered workflow. It works like this: Add a label to a Jira ticket An N8N workflow fires via webhook The ticket description gets fed to an LLM The LLM generates test cases Test cases get posted as a comment on a cloned QA ticket The demo went well. People were impressed. I sat there thinking about all the ways it was going to fail. The Problem Underneath Within minutes of the demo, someone asked the obvious q",
+      "date": "2026-04-01",
+      "topics": [
+        "using-ai",
+        "ai-coding"
+      ],
+      "description_html": "<h2>The Demo That Made Me Uncomfortable</h2> <p>At a recent sprint demo, a team showed off a new AI-powered workflow. It works like this:</p> <ol> <li>Add a label to a Jira ticket</li> <li>An N8N workflow fires via webhook</li> <li>The ticket description gets fed to an LLM</li> <li>The LLM generates test cases</li> <li>Test cases get posted as a comment on a cloned QA ticket</li> </ol> <p>The demo went well. People were impressed. I sat there thinking about all the ways it was going to fail.</p> <h2>The Problem Underneath</h2> <p>Within minutes of the demo, someone asked the obvious q…</p>"
+    },
+    {
+      "link": "https://trippw.com/blog/tests-as-institutional-memory",
+      "title": "Tests as Institutional Memory",
+      "description": "Integration tests aren't just good practice -- they're how teams retain fragile knowledge. People quit, teams are restructured, RIFs happen. Confluence documents lag behind new features. Jira tickets pile up and go stale. Eventually the only person who understood why something works the way it does is gone. Tests can't be broken without blocking development. That forcing function is the point. A passing test suite is a living specification -- not what someone wrote in a doc two years ago, but wh",
+      "date": "2026-03-23",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>Integration tests aren't just good practice -- they're how teams retain fragile knowledge. People quit, teams are restructured, RIFs happen. Confluence documents lag behind new features. Jira tickets pile up and go stale. Eventually the only person who understood why something works the way it does is gone.</p> <p>Tests can't be broken without blocking development. That forcing function is the point. A passing test suite is a living specification -- not what someone wrote in a doc two years ago, but wh…</p>"
+    },
+    {
+      "link": "https://trippw.com/blog/reverse-engineering-legacy-search",
+      "title": "Reverse-Engineering Legacy Search with Integration Tests",
+      "description": "At a previous employer, we had a complex query mechanism using OpenSearch/Elasticsearch for finding certain documents. It contained dense location logic, semantic search, and years of accumulated business rules. Nobody could point me to the original requirements. The merge requests didn't have enough detail to deduce what the actual behavior was supposed to be. The code was the only source of truth, and the code was hard to read. We had unit tests, but they could only verify so much. In C#, the",
+      "date": "2026-02-22",
+      "topics": [
+        "search",
+        "testing"
+      ],
+      "description_html": "<p>At a previous employer, we had a complex query mechanism using OpenSearch/Elasticsearch for finding certain documents. It contained dense location logic, semantic search, and years of accumulated business rules. Nobody could point me to the original requirements. The merge requests didn't have enough detail to deduce what the actual behavior was supposed to be. The code was the only source of truth, and the code was hard to read.</p> <p>We had unit tests, but they could only verify so much. In C#, the…</p>"
+    }
+  ]
+}

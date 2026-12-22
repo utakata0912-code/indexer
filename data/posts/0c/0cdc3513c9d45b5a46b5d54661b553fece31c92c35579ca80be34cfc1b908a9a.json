@@ -1,0 +1,37 @@
+{
+  "url": "https://undying.systems/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://undying.systems/blog/php2shell-freebsd/",
+      "title": "Getting out from under PHP2Shell",
+      "description": "The PHP2Shell disclosure (CVE-2026-109618 and CVE-2026-109619) landed while three sites I run were still sitting on an old Debian Buster box: a phpBB forum, a WordPress site, and a set of PHP endpoints that Second Life scripts talk to. Apache with mod_php 7.4, kept on Buster on purpose for stability. That stability turned into a liability overnight. There is no patched PHP 7.4 for Buster, so the only real fix was to leave. Contain first Before planning anything, I cut down what an attacker could",
+      "date": "2026-10-21",
+      "topics": [
+        "php"
+      ],
+      "description_html": "<p>The PHP2Shell disclosure (CVE-2026-109618 and CVE-2026-109619) landed while three sites I run were still sitting on an old Debian Buster box: a phpBB forum, a WordPress site, and a set of PHP endpoints that Second Life scripts talk to. Apache with <code>mod_php</code> 7.4, kept on Buster on purpose for stability. That stability turned into a liability overnight. There is no patched PHP 7.4 for Buster, so the only real fix was to leave.</p> <h2>Contain first</h2> <p>Before planning anything, I cut down what an attacker could…</p>"
+    },
+    {
+      "link": "https://undying.systems/blog/the-update/",
+      "title": "The Update",
+      "description": "Hello everyone, I've been putting this off for a very long time. Mostly because I didn't know how to say what I wanted to say. So I'll start it off with another thank you. Thank you all so much for supporting me and believing in me enough to help me recover from blindness. A month ago I was told my corneas are stable, so I'm cured. That's some so big, so completely enormous emotionally to me that I can't express it. I was going to go blind, my life was over and it's hard to express that without",
+      "date": "2024-02-17",
+      "topics": [
+        "eyesight",
+        "thank-yous"
+      ],
+      "description_html": "<p>Hello everyone,</p> <p>I've been putting this off for a very long time. Mostly because I didn't know how to say what I wanted to say. So I'll start it off with another thank you. Thank you all so much for supporting me and believing in me enough to help me recover from blindness. A month ago I was told my corneas are stable, so I'm cured. That's some so big, so completely enormous emotionally to me that I can't express it. I was going to go blind, my life was over and it's hard to express that without…</p>"
+    },
+    {
+      "link": "https://undying.systems/blog/zfs-on-linux-experience/",
+      "title": "Switching to ZFS on Linux",
+      "description": "I recently made the transition to ZFS-on-Root on Void Linux as btrfs on root recently gave me some issues and while I did like btrfs the snapshots were less familiar to me than the snapshots I was used to with FreeBSD. I also ran into some filesystem corruption which I was able to solve by booting into a live image and following repair procedures from the documentation, however that left me wanting more, and wanting to switch to an encrypted root install too. While I could do FDE with btrfs and",
+      "date": "2022-02-16",
+      "topics": [
+        "zfs",
+        "btrfs"
+      ],
+      "description_html": "<p>I recently made the transition to ZFS-on-Root on Void Linux as <code>btrfs</code> on root recently gave me some issues and while I did like <code>btrfs</code> the snapshots were less familiar to me than the snapshots I was used to with FreeBSD. I also ran into some filesystem corruption which I was able to solve by booting into a live image and following repair procedures from the documentation, however that left me wanting more, and wanting to switch to an encrypted root install too. While I could do FDE with <code>btrfs</code> and…</p>"
+    }
+  ]
+}

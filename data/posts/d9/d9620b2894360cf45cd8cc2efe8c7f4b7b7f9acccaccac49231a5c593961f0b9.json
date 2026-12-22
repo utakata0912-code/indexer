@@ -1,0 +1,35 @@
+{
+  "url": "https://jeffkemponoracle.com/feed/",
+  "posts": [
+    {
+      "link": "https://jeffkemponoracle.com/2026/11/truncating-a-string-to-n-bytes-using-substrb/",
+      "title": "Truncating a string to N bytes using SUBSTRB",
+      "description": "A VARCHAR2 variable or database column is declared with a certain maximum size, expressed as a number of characters or bytes; a VARCHAR2(100 CHAR ) allows any string up to 100 characters, whereas a VARCHAR2(100 BYTE ) allows any string that can fit within 100 bytes . Both of these will accept single- and multi-byte characters; however they differ in how long a string they will accept. We can create a simple test case – construct a string with 3,999 single-byte characters, followed by a multi-byt",
+      "date": "2026-11-04",
+      "topics": [
+        "strings",
+        "bytes",
+        "unicode"
+      ]
+    },
+    {
+      "link": "https://jeffkemponoracle.com/2026/07/dont-plan-it-document-it/",
+      "title": "Don’t Plan It, Document It",
+      "description": "The latest AI models are remarkably capable; but they’re not perfect. So how do you use AI for coding without letting it go off the rails? First, let’s get a few things out of the way. I do not use AI to write my articles for me. I do use AI for coding – but as a collaborator, not as a “vibe coder”. I personally review and understand every line of code deployed to production. Is it perfect? No. But it is a massive time-saver and accelerator. I use GPT-5.6 extensively for both work and personal c",
+      "date": "2026-07-29",
+      "topics": [
+        "ai-coding",
+        "using-ai"
+      ]
+    },
+    {
+      "link": "https://jeffkemponoracle.com/2025/10/natural-sort-in-sql/",
+      "title": "Natural Sort in SQL",
+      "description": "To sort strings in SQL is fairly straightforward: select * from mytable order by name; This uses the default collation which is at its core based on a character-by-character comparison, which almost always matches what humans would consider to be the “right” order – unless decimal numbers are found, in which case this will sort strings like ‘abc-2000’ before ‘abc-30’. Natural Sort, on the other hand, compares strings using a more complex algorithm that finds embedded decimal numbers and sorts th",
+      "date": "2025-10-27",
+      "topics": [
+        "sorting"
+      ]
+    }
+  ]
+}

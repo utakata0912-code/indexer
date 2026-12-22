@@ -1,0 +1,33 @@
+{
+  "url": "https://blog.kpmckay.io/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://blog.kpmckay.io/2023/04/why-ssds-lie-about-flush.html",
+      "title": "Why SSDs \"Lie\" About Flush",
+      "description": "A Flush command requests that an SSD controller writes any data held in its volatile write cache to the NAND media. The intent is to ensure that all completed writes by the controller are actually persisted to the media. I sometimes hear people complain that SSDs \"lie\" about the Flush command, implying some nefarious, lazy, or outright bad firmware design. The truth is that Flush is quite a pernicious operation for NAND-based SSDs, and SSD designers are forced to balance between honoring Flush a",
+      "date": "2026-07-17",
+      "topics": [
+        "ssds",
+        "storage-writes"
+      ]
+    },
+    {
+      "link": "https://blog.kpmckay.io/2026/05/maxing-random-read-iops-on-datacenter.html",
+      "title": "Maxing Random Read IOPS on a Datacenter SSD with a Single Desktop E-Core",
+      "description": "Sitting under my desk is a three year old system based on an Intel i9-13900KS CPU. This is a consumer CPU with 8 \"performance cores\" and 16 \"efficient cores\" (p-cores and e-cores). It's been a fine personal test system, but with the mix of core types, I've always pinned my benchmarking workloads to the p-cores, leaving the e-cores to whatever else the scheduler had in store for them. I knew that an e-core could not drive as many IOPS as a p-core, but I always wondered about their performance lim",
+      "date": "2026-07-08",
+      "topics": [
+        "cpu-cores"
+      ]
+    },
+    {
+      "link": "https://blog.kpmckay.io/2023/04/nvme-sysfs-helper-script.html",
+      "title": "NVMe & sysfs",
+      "description": "The Linux NVMe driver exports a really useful set of information to sysfs . While there's absolutely no comparison to nvme-cli's capabilities, there are a few nice things about using the information reported by sysfs to do basic inspection of the NVMe drives connected to a system. First, the information is available in user space, so super user privileges are not required. Second, there are no dependencies to download. Lastly, you can get some information that's not available in nvme-cli, or wou",
+      "date": "2026-07-08",
+      "topics": [
+        "neovim"
+      ]
+    }
+  ]
+}

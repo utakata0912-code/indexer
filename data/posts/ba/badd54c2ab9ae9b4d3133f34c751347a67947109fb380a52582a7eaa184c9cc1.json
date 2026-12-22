@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.fka.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.fka.dev/blog/2026-09-19-implementing-computer-use-using-jev-on-macos/",
+      "title": "Implementing Computer-Use Using Jev on macOS",
+      "description": "Jev was released only a few days ago, and there is already a huge hype around it. Vercel says it became the fastest-adopted model in AI Gateway history in its first 24 hours. Honestly, I understand why people are excited. Jev is a decision-making model. It does not generate text at all. You send some state and a list of typed questions. It returns typed answers, probabilities, and confidence values that normal code can use directly. In simple terms, it works like this: state + questions → Jev →",
+      "date": "2026-09-19",
+      "topics": [
+        "llms",
+        "jev"
+      ],
+      "description_html": "<p><a href=\"https://typesafe.ai/blog/introducing-system-one-models-and-jev\">Jev was released</a> only a few days ago, and there is already a huge hype around it. <a href=\"https://vercel.com/blog/ai-gateway-jev-model-launch\">Vercel says</a> it became the fastest-adopted model in AI Gateway history in its first 24 hours.</p> <p>Honestly, I understand why people are excited. Jev is a decision-making model. It does not generate text at all. You send some state and a list of typed questions. It returns typed answers, probabilities, and confidence values that normal code can use directly.</p> <p>In simple terms, it works like this:</p> <pre><code>state + questions → Jev →…</code></pre>"
+    },
+    {
+      "link": "https://blog.fka.dev/blog/2026-09-09-mcp-apps-in-cli-harnesses/",
+      "title": "MCP Apps Should Work in the Terminal Too",
+      "description": "Back in May 2025, I wrote about LLMs generating UIs during a conversation . I had a prototype where the model generated JSON and the client turned it into forms, buttons, and other UI components. That was before elicitation was added to MCP and before MCP Apps was proposed . The post got a lot of attention and discussion on Hacker News and social media . I still think the idea makes sense. Sometimes I want the agent to show me an interface so I can make the choice myself. Since then, I've been b",
+      "date": "2026-09-09",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<p>Back in May 2025, I wrote about <a href=\"https://blog.fka.dev/blog/2025-05-16-beyond-text-only-ai-on-demand-ui-generation-for-better-conversational-experiences/\">LLMs generating UIs during a conversation</a>. I had a prototype where the model generated JSON and the client turned it into forms, buttons, and other UI components. That was before <a href=\"https://modelcontextprotocol.io/specification/2025-06-18/changelog\">elicitation was added to MCP</a> and before <a href=\"https://blog.modelcontextprotocol.io/posts/2025-11-21-mcp-apps/\">MCP Apps was proposed</a>.</p> <p>The post got a lot of attention and discussion on <a href=\"https://news.ycombinator.com/item?id=44003347\">Hacker News</a> and <a href=\"https://www.linkedin.com/posts/fatihkadirakin_beyond-text-only-ai-on-demand-ui-generation-activity-7329073708290019328-12oo\">social media</a>. I still think the idea makes sense. Sometimes I want the agent to show me an interface so I can make the choice myself.</p> <p>Since then, I've been buil…</p>"
+    },
+    {
+      "link": "https://blog.fka.dev/blog/2026-09-03-testing-mcp-tools-and-mcp-apps/",
+      "title": "How I Test MCP Tools and MCP Apps",
+      "description": "An MCP tool can pass normal tests and still fail when an agent tries to use it. The implementation may be correct, but the model may choose the wrong tool. It may send the wrong arguments. The tool description may be too vague. Or the result may contain so much data that the model gets lost. MCP Apps add a few more places where things can break. Now there is a UI resource, an iframe, and a bridge between the app and the host. I think the easiest way to test all of this is to split it into layers",
+      "date": "2026-09-03",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<p>An MCP tool can pass normal tests and still fail when an agent tries to use it.</p> <p>The implementation may be correct, but the model may choose the wrong tool. It may send the wrong arguments. The tool description may be too vague. Or the result may contain so much data that the model gets lost.</p> <p><a href=\"https://blog.fka.dev/blog/2025-11-22-mcp-apps-101-bringing-interactive-uis-to-ai-conversations/\">MCP Apps</a> add a few more places where things can break. Now there is a UI resource, an iframe, and a bridge between the app and the host.</p> <p>I think the easiest way to test all of this is to split it into layers…</p>"
+    }
+  ]
+}

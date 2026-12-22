@@ -1,0 +1,36 @@
+{
+  "url": "https://rust-glancer.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them/",
+      "title": "Expanding proc macros without executing them",
+      "description": "I might be rationalizing/misremembering things, but IIRC it’s exactly around adding proc macros that the thing began to feel unreasonably bulky. Expanding proc macros is slow as we are running real code, we can’t really do normal IDE cheats. (c) matklad ...but what if I told you that we can cheat? And that it is possible to expand procedural macros without executing them? You just have to be a bit mad. So... Look at this bad boy ( don't try to understand it tho ): macro_rules! input { attr ( $ (",
+      "date": "2026-12-11",
+      "topics": [
+        "macros"
+      ],
+      "description_html": "<blockquote> <p>I might be rationalizing/misremembering things, but IIRC it’s exactly around adding proc macros that the thing began to feel unreasonably bulky. Expanding proc macros is slow as we are running real code, we can’t really do normal IDE cheats.</p> </blockquote> <p><a href=\"https://matklad.github.io/2026/08/21/rust-glancer.html\">(c) matklad</a></p> <p>...but what if I told you that we <em>can</em> cheat? And that it <em>is</em> possible to expand procedural macros without executing them?</p> <p>You just have to be a bit mad. So...</p> <p>Look at this bad boy (<em>don't try to understand it tho</em>):</p> <pre><code>macro_rules! input {\n    attr($($args…</code></pre>"
+    },
+    {
+      "link": "https://rust-glancer.github.io/blog/0-5-0/",
+      "title": "Rust Glancer 0.5.0: Matching rust-analyzer performance",
+      "description": "Uh-oh. That is certainly a title I did not expect to ever write. If you're not aware, Rust Glancer is an experimental LSP server for Rust that keeps idle RAM under 100mb. It is built on a simple concept: when we work on a project, we need only a small fraction of indexed workspace data at a time. Thus, we can just offload our indexed data to filesystem, load just what we needed to execute the query, and offload it again. This idea works, and it works well. However, to me it was obvious that it w",
+      "date": "2026-11-24",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Uh-oh. That is certainly a title I did not expect to ever write.</p> <p>If you're not aware, <a href=\"https://github.com/rust-glancer/rust-glancer\">Rust Glancer</a> is an experimental LSP server for Rust that keeps idle RAM under 100mb. It is built on a simple concept: when we work on a project, we need only a small fraction of indexed workspace data at a time. Thus, we can just offload our indexed data to filesystem, load just what we needed to execute the query, and offload it again.</p> <p>This idea works, and it works well. However, <em>to me</em> it was obvious that it w…</p>"
+    },
+    {
+      "link": "https://rust-glancer.github.io/changelog/0-5-0/",
+      "title": "#4: v0.5.0",
+      "description": "Incremental analysis and unsaved edits Moved analysis to Ajika. Startup indexes declarations. Function bodies, const and static initializers, and most associated items are analyzed on demand. The disk cache can reuse unchanged results across edits and restarts. ( #295 , #296 , #297 , #298 , #300 , #301 , #303 , #305 ) Unsaved changes now take effect across open files. Completion can see a method added in another unsaved buffer, and Go to Definition uses the destination’s edited location. ( #306",
+      "date": "2026-11-24",
+      "topics": [
+        "caching",
+        "files"
+      ],
+      "description_html": "<h3>Incremental analysis and unsaved edits</h3> <ul> <li><strong>Moved analysis to Ajika.</strong> Startup indexes declarations. Function bodies, const and static initializers, and most associated items are analyzed on demand. The disk cache can reuse unchanged results across edits and restarts. (<a href=\"https://github.com/rust-glancer/rust-glancer/pull/295\">#295</a>, <a href=\"https://github.com/rust-glancer/rust-glancer/pull/296\">#296</a>, <a href=\"https://github.com/rust-glancer/rust-glancer/pull/297\">#297</a>, <a href=\"https://github.com/rust-glancer/rust-glancer/pull/298\">#298</a>, <a href=\"https://github.com/rust-glancer/rust-glancer/pull/300\">#300</a>, <a href=\"https://github.com/rust-glancer/rust-glancer/pull/301\">#301</a>, <a href=\"https://github.com/rust-glancer/rust-glancer/pull/303\">#303</a>, <a href=\"https://github.com/rust-glancer/rust-glancer/pull/305\">#305</a>)</li> <li>Unsaved changes now take effect across open files. Completion can see a method added in another unsaved buffer, and Go to Definition uses the destination’s edited location. (<a href=\"https://github.com/rust-glancer/rust-glancer/pull/306\">#306</a>, <a href=\"https://github.com/rust-glancer/rust-glancer/pull/308\">#308</a>)</li> <li>Rem…</li></ul>"
+    }
+  ]
+}

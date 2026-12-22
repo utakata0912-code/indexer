@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.nikosbaxevanis.com/feed",
+  "posts": [
+    {
+      "link": "https://blog.nikosbaxevanis.com/2026/12/18/same-prompts-three-macs-480-trials-of-deepseek-v4-1-flash/",
+      "title": "480 Trials of DeepSeek V4.1 Flash",
+      "description": "Part 6 of Same Prompts, Three Macs . I gave DeepSeek V4.1 Flash 1017 this counting problem . Rearrange 1 through 9 so no number stays in place. Multiply each number by its new position, starting at 1. How many arrangements give a sum with remainder 4 on division by 8? After five and a half minutes I got 16,687 . I opened a fresh session. Six minutes later, 16,687 . A third try took six more minutes. Again, 16,687 . The answer was 17,312 . TL;DR Local coding. I installed Flash 1214 Q2_K_S on my M",
+      "date": "2026-12-18",
+      "topics": [
+        "open-source-ai"
+      ],
+      "description_html": "<p><em>Part 6 of <a href=\"https://blog.nikosbaxevanis.com/2026/11/09/same-prompts-three-macs/\">Same Prompts, Three Macs</a>.</em></p> <p>I gave <a href=\"https://huggingface.co/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF\">DeepSeek V4.1 Flash 1017</a> this <a href=\"https://blog.nikosbaxevanis.com/2026/12/18/same-prompts-three-macs-480-trials-of-deepseek-v4-1-flash/#the-twelve-misses\">counting problem</a>. Rearrange 1 through 9 so no number stays in place. Multiply each number by its new position, starting at 1. How many arrangements give a sum with remainder 4 on division by 8?</p> <p>After five and a half minutes I got <strong>16,687</strong>. I opened a fresh session. Six minutes later, <strong>16,687</strong>. A third try took six more minutes. Again, <strong>16,687</strong>. The answer was <strong>17,312</strong>.</p> <p><strong>TL;DR</strong></p> <ul> <li><strong>Local coding.</strong> I installed <a href=\"https://huggingface.co/ggml-org/DeepSeek-V4.1-Flash-1214-GGUF\">Flash 1214 Q2_K_S</a> on my <a href=\"https://www.apple.com/mac-studio/specs/\">M5 Ultr…</a></li></ul>"
+    },
+    {
+      "link": "https://blog.nikosbaxevanis.com/2026/11/09/same-prompts-three-macs/",
+      "title": "Same Prompts, Three Macs",
+      "description": "In the next couple of posts, I’m going to send the same prompts to the same models on three Macs and write down what the numbers say. Follow along and you’ll: see whether a higher-precision model file gets more answers right than a smaller one of the same model see what stacking two Mac Studios, or closing a laptop lid, does to a benchmark see a test that looked reasonable and measured nothing, and the control that showed it This picks up where Restoring the Models on a Clean Mac ended: the mode",
+      "date": "2026-12-18",
+      "topics": [
+        "macbooks",
+        "mac",
+        "llms"
+      ],
+      "description_html": "<p>In the next couple of posts, I’m going to send the same prompts to the same models on three Macs and write down what the numbers say. Follow along and you’ll:</p> <ul> <li>see whether a higher-precision model file gets more answers right than a smaller one of the same model</li> <li>see what stacking two Mac Studios, or closing a laptop lid, does to a benchmark</li> <li>see a test that looked reasonable and measured nothing, and the control that showed it</li> </ul> <p>This picks up where <a href=\"https://blog.nikosbaxevanis.com/2026/10/23/the-restore-is-the-test/\">Restoring the Models on a Clean Mac</a> ended: the mode…</p>"
+    },
+    {
+      "link": "https://blog.nikosbaxevanis.com/2026/12/04/the-vbr-of-model-files/",
+      "title": "The VBR of Model Files",
+      "description": "I run DeepSeek V4.1 Flash 1017 on an M5 Ultra Mac Studio with 256 GB of unified memory, served by llama.cpp , part of the Same Prompts, Three Macs setup. The file that fits the machine is ggml-org’s Q2_K_S . I wanted to know what I gave up to fit it. The file that fits DeepSeek V4.1 Flash is a mixture-of-experts model with 748 billion parameters, but only 16 billion active per token. I tried two files from ggml-org . Q2_K keeps the down projection of the routed experts in MXFP4. Q2_K_S stores it",
+      "date": "2026-12-16",
+      "topics": [
+        "open-source-ai"
+      ],
+      "description_html": "<p>I run <a href=\"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017\">DeepSeek V4.1 Flash 1017</a> on an <a href=\"https://www.apple.com/mac-studio/specs/\">M5 Ultra Mac Studio</a> with 256 GB of unified memory, served by <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a>, part of the <a href=\"https://blog.nikosbaxevanis.com/2026/11/09/same-prompts-three-macs/\">Same Prompts, Three Macs</a> setup. The file that fits the machine is <a href=\"https://huggingface.co/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF\">ggml-org’s Q2_K_S</a>. I wanted to know what I gave up to fit it.</p> <h2>The file that fits</h2> <p>DeepSeek V4.1 Flash is a mixture-of-experts model with 748 billion parameters, but only 16 billion active per token. I tried two files from <a href=\"https://huggingface.co/ggml-org\">ggml-org</a>. Q2_K keeps the down projection of the routed experts in MXFP4. Q2_K_S stores it in…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.zanidrak.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://zanidrak.com/terraform/infrastructure/2026/12/11/terraform-platforms-compared.html",
+      "title": "Terraform platforms compared, December 2026",
+      "description": "As we’re all aware, On 9 December 2026 HashiCorp suspended HCP Terraform after “unauthorized access within the HCP Terraform environment” [1] . The lack of communication from HCP has made me question whether to stick with them so this a table showing HCP Cloud alternatives. If you see anything wrong, please email me. ✅ yes! 🟡 partial, or only on a paid tier. ❌ no, or not in the public docs that I can see. ➖ doesn’t apply (the tool runs inside your own CI). HCP Terraform [3] Atlantis [4] ControlM",
+      "date": "2026-12-11",
+      "topics": [
+        "terraform",
+        "cloud"
+      ],
+      "description_html": " <p>As we’re all aware, On 9 December 2026 HashiCorp suspended HCP Terraform after “unauthorized access within the HCP Terraform environment”[1]. The lack of communication from HCP has made me question whether to stick with them so this a table showing HCP Cloud alternatives.</p> <p>If you see anything wrong, please email me.</p> <ul> <li>✅ yes!</li> <li>🟡 partial, or only on a paid tier.</li> <li>❌ no, or not in the public docs that I can see.</li> <li>➖ doesn’t apply (the tool runs inside your own CI).</li> </ul> <table> <thead> <tr> <th> </th> <th><a href=\"https://www.hashicorp.com/en/products/terraform\">HCP Terraform</a>[3]</th> <th><a href=\"https://www.runatlantis.io/\">Atlantis</a>[4]</th> <th><a href=\"https://controlmonkey.io/\">ControlMonke…</a></th></tr></thead></table>"
+    },
+    {
+      "link": "https://zanidrak.com/llm/performance/2026/12/04/llama-cpp-m6-mac-mini.html",
+      "title": "Doubling llama.cpp generation speed on an M6 Mac mini",
+      "description": "There’s an ongoing trend with optimising llama.cpp binaries for the hardware you’re running it on. Here’s my attempt for my mac mini using Claude Opus 5.5. My takeaway from this is to ensure the full extent of the model is used (in this case Qwen’s MTP, multi-token-prediction) before considering code changes. Using stock llama.cpp ( 115deee8e ), it ran Qwen3.8-27B (IQ4_XS [1] ) at about 8.7 tokens/s on my 24 GB M6 Mac mini. This is quite close to the ~10 tokens/s ceiling set by reading 14.4 GiB",
+      "date": "2026-12-04",
+      "topics": [
+        "llms",
+        "mac"
+      ],
+      "description_html": "<p>There’s an ongoing trend with optimising llama.cpp binaries for the hardware you’re running it on. Here’s my attempt for my mac mini using Claude Opus 5.5. My takeaway from this is to ensure the full extent of the model is used (in this case Qwen’s MTP, multi-token-prediction) before considering code changes.</p> <ul> <li>Using stock llama.cpp (<code>115deee8e</code>), it ran Qwen3.8-27B (IQ4_XS[1]) at about 8.7 tokens/s on my 24 GB M6 Mac mini. This is quite close to the ~10 tokens/s ceiling set by reading 14.4 GiB of w…</li></ul>"
+    },
+    {
+      "link": "https://zanidrak.com/cpp/games/2026/11/22/openblack-sky-debanding.html",
+      "title": "Openblack sky debanding",
+      "description": "The original game’s skybox only has 5 bits per colour channel. This causes some nasty banding to show up in-game. I wanted to fix this in Openblack as an option to toggle for players. There’s a sky pack that smooths the banding without any colours more than half a step away. Debanding is done in two steps, one offline with the assets and one in-game via the sky renderer. In-game skies are made up of multiple assets, a top half and bottom half. They’re joined together in-game, and there’s no visi",
+      "date": "2026-11-22",
+      "topics": [
+        "digital-color",
+        "colors"
+      ],
+      "description_html": "<p>The original game’s skybox only has 5 bits per colour channel. This causes some nasty banding to show up in-game.</p> <p>I wanted to fix this in Openblack as an option to toggle for players. There’s a sky pack that smooths the banding without any colours more than half a step away.</p> <p>Debanding is done in two steps, one offline with the assets and one in-game via the sky renderer.</p> <ul> <li>In-game skies are made up of multiple assets, a top half and bottom half. They’re joined together in-game, and there’s no visi…</li></ul>"
+    }
+  ]
+}

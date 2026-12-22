@@ -1,0 +1,34 @@
+{
+  "url": "https://rihards.com/index.xml",
+  "posts": [
+    {
+      "link": "https://rihards.com/2026/github-actions-rsync-based-deployments-for-hugo/",
+      "title": "GitHub Actions & rsync based deployments for Hugo",
+      "description": "Let’s start with the full GitHub Actions workflow file and then work our way through it step by step. You can also view the file on GitHub as a gist . This will serve as documentation for myself as well (the next time I’ll need it). 1 name : Build & Deploy 2 on : 3 push : 4 branches : [ main ] 5 workflow_dispatch : 6 7 jobs : 8 deploy : 9 runs-on : ubuntu-latest 10 concurrency : 11 group : ${{ github.workflow }}-${{ github.ref }} 12 cancel-in-progress : true 13 14 steps : 15 - uses : actions/che",
+      "date": "2026-11-07",
+      "topics": [
+        "github-actions",
+        "github"
+      ],
+      "description_html": "<p>Let’s start with the full GitHub Actions workflow file and then work our way through it step by step. You can also view the file on <a href=\"https://gist.github.com/rihards/6eb9098f21f04066796d1515dcd7a67c\">GitHub as a gist</a>. This will serve as documentation for myself as well (the next time I’ll need it).</p> <pre><code> 1name: Build &amp; Deploy\n 2on:\n 3 push:\n 4 branches: [ main ]\n 5 workflow_dispatch:\n 6\n 7jobs:\n 8 deploy:\n 9 runs-on: ubuntu-latest\n10 concurrency:\n11 group: ${{ github.workflow }}-${{ github.ref }}\n12 cancel-in-progress: true\n13\n14 steps:\n15 - uses: actions/checkout@v7\n16 with:…</code></pre>"
+    },
+    {
+      "link": "https://rihards.com/2026/decade-of-technology-updates/",
+      "title": "Decade of technology updates",
+      "description": "Recap of the last decade It really hasn’t been ten years since I last updated this site. The now page gets updated a few times a year. But it might as well be ten years since the last proper update. Both content wise and technology wise. Last time I wrote about this, I talked about in the HTTP/2, SSL & Hugo post. Which already is a bit of a hint of what was exciting and new, and what were the big changes back in 2016. Updating my server to support HTTP/2, moving from Jekyll to Hugo, and all the",
+      "date": "2026-11-01",
+      "topics": [],
+      "description_html": "<h3>Recap of the last decade</h3> <p>It really hasn’t been ten years since I last updated this site. The <a href=\"https://rihards.com/now/\">now</a> page gets updated a few times a year. But it might as well be ten years since the last proper update. Both content wise and technology wise.</p> <p>Last time I wrote about this, I talked about in the <a href=\"https://rihards.com/2016/http2-ssl-hugo/\">HTTP/2, SSL &amp; Hugo</a> post. Which already is a bit of a hint of what was exciting and new, and what were the big changes back in 2016. Updating my server to support HTTP/2, moving from Jekyll to Hugo, and all the…</p>"
+    },
+    {
+      "link": "https://rihards.com/contact/",
+      "title": "Contact",
+      "description": "Contact me If you’d like to contact me, you can e-mail me at rihards AT pm.me . Alternatively you can find me on these platforms: Github , Mastodon , and Pixelfed .",
+      "date": "2026-10-31",
+      "topics": [
+        "mastodon"
+      ],
+      "description_html": "<h1>Contact me</h1> <p>If you’d like to contact me, you can e-mail me at <code>rihards AT pm.me</code>.</p> <p>Alternatively you can find me on these platforms: <a href=\"https://github.com/rihards\">Github</a>, <a href=\"https://mementomori.social/@rihards\">Mastodon</a>, and <a href=\"https://metapixl.com/rihards\">Pixelfed</a>.</p>"
+    }
+  ]
+}

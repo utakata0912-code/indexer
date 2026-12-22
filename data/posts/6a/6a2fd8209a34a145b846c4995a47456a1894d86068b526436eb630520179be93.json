@@ -1,0 +1,36 @@
+{
+  "url": "https://allanrbo.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://allanrbo.blogspot.com/2026/09/a-jev-like-wrapper-for-llms-including.html",
+      "title": "A Jev-like wrapper for LLMs, including vision models",
+      "description": "I was intrigued by Jev and the self-hostable projects appearing around it, such as OpenJev and SemIf . Reading about them introduced me to a neat trick: reading an LLM's token probabilities. Apparently this is an old trick for some people. See e.g. OpenAI's logprobs cookbook . But it was new to me. I believe the basic idea is to write a prompt like this: State: My order arrived broken and I want a refund. Question: Which team should handle this? [A] billing [B] shipping [C] returns Answer with t",
+      "date": "2026-09-26",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgslbgarcdEUUkIJWtO6Hzy1tHhrkARR5gWxsFPfsPk02zgLqPXsCoxkEIHa4ymkDB3aF-21KS9F0f4ScH9KVz-iN9GJ6yyTDC4rh8AaPG2QiCbZXDUNkRnRYLl8YDcuC8FsX9mkm-A9sb5s9V86UyC3A_I1Ai19idZYTgW1g8ZBLvwYirK97hZSw/s1369/webcam.jpeg\"><img alt=\"\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgslbgarcdEUUkIJWtO6Hzy1tHhrkARR5gWxsFPfsPk02zgLqPXsCoxkEIHa4ymkDB3aF-21KS9F0f4ScH9KVz-iN9GJ6yyTDC4rh8AaPG2QiCbZXDUNkRnRYLl8YDcuC8FsX9mkm-A9sb5s9V86UyC3A_I1Ai19idZYTgW1g8ZBLvwYirK97hZSw/s1600/webcam.jpeg\"></a> <p>I was intrigued by <a href=\"https://docs.typesafe.ai/introduction\">Jev</a> and the self-hostable projects appearing around it, such as <a href=\"https://huggingface.co/openjev/openjev\">OpenJev</a> and <a href=\"https://github.com/TheoLeeCJ/SemIf-OpenJev\">SemIf</a>. Reading about them introduced me to a neat trick: reading an LLM's token probabilities.</p> <p>Apparently this is an old trick for some people. See e.g. <a href=\"https://developers.openai.com/cookbook/examples/using_logprobs\">OpenAI's logprobs cookbook</a>. But it was new to me.</p> <p>I believe the basic idea is to write a prompt like this:</p> <pre>State: My order arrived broken and I want a refund.\nQuestion: Which team should handle this?\n[A] billing\n[B] shipping\n[C] returns\nAnswer with the…</pre>"
+    },
+    {
+      "link": "https://allanrbo.blogspot.com/2023/03/peer-to-peer-voice-over-ip-call-with.html",
+      "title": "Peer-to-peer voice over IP call with pjsua",
+      "description": "I was recently playing around with some voice over IP (VoIP) applications. SIP is a beast of a complex protocol, and I found surprisingly little good simple information on the web. I found the pjsua CLI app to be the least bad SIP client that works on Linux. Unfortunately a prebuilt version isn't available in Ubuntu's repos as of writing. Luckily, it's pretty easy to compile pjsua: # A few deps off the top of my head, but your configure run may reveal you need more... sudo apt install build-esse",
+      "date": "2023-03-31",
+      "topics": [
+        "telephony",
+        "networking"
+      ],
+      "description_html": "<p>I was recently playing around with some voice over IP (VoIP) applications. SIP is a beast of a complex protocol, and I found surprisingly little good simple information on the web.</p> <p>I found the pjsua CLI app to be the least bad SIP client that works on Linux. Unfortunately a prebuilt version isn't available in Ubuntu's repos as of writing. Luckily, it's pretty easy to compile pjsua:</p> <pre># A few deps off the top of my head, but your configure run may reveal you need more...\nsudo apt install build-esse…</pre>"
+    },
+    {
+      "link": "https://allanrbo.blogspot.com/2017/05/utility-to-remind-you-to-keep-task-diary.html",
+      "title": "Utility to remind you to keep a task diary",
+      "description": "Here's a program that asks you every hour what you are doing, so you end up with a diary at the end of the day. It saves your input to a text file WhatAmIDoing.txt in the same folder you put the exe. The \"ask every hour\" button creates a Windows Scheduled Task. Note that if you move the location of the exe file, you will need to click the \"ask every hour\" button again. https://acoby.com/utils/WhatAmIDoing.exe",
+      "date": "2022-10-27",
+      "topics": [
+        "scheduling"
+      ],
+      "description_html": "Here's a program that asks you every hour what you are doing, so you end up with a diary at the end of the day. It saves your input to a text file WhatAmIDoing.txt in the same folder you put the exe.<br> <br> The \"ask every hour\" button creates a Windows Scheduled Task. Note that if you move the location of the exe file, you will need to click the \"ask every hour\" button again.<br> <br> <a href=\"https://acoby.com/utils/WhatAmIDoing.exe\">https://acoby.com/utils/WhatAmIDoing.exe</a><br> <br> <a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoNtQYrS6bevmtpf9nOa8CSmEeSr3ahOXvMUQ2XzVRIsnMLvl7yfnvy6ssWwGXHxSXf0F89chyphenhyphenye-ZUUTtObZvWuiM7ClE1ytFp6c4dMcXEFUhUXUgvA2sXPSRSELoE7LzgjOYWA/s1600/whatamdoing.png\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoNtQYrS6bevmtpf9nOa8CSmEeSr3ahOXvMUQ2XzVRIsnMLvl7yfnvy6ssWwGXHxSXf0F89chyphenhyphenye-ZUUTtObZvWuiM7ClE1ytFp6c4dMcXEFUhUXUgvA2sXPSRSELoE7LzgjOYWA/s1600/whatamdoing.png\"></a> <br>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://jrmlhermitte.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://jrmlhermitte.github.io/2026/12/04/em-alignment-for-astrophotography.html",
+      "title": "Expectation-Maximization for Astrophotography: Aligning Star-Starved Frames When Stars Disappear",
+      "description": "90 real 30-second exposures (45 minutes total, Canon EOS 700D; raw frames courtesy of Nick Rahne) of M104, the Sombrero Galaxy. Star registration (c) fails when only 1 faint star is visible, whereas Expectation-Maximization (a, b) locks cleanly onto the galaxy itself and even reveals real atmospheric chromatic dispersion fixed in (a). Standard astrophotography stackers need bright stars to align your frames. On this 45-minute capture of M104 (the Sombrero Galaxy) , DeepSkyStacker found 0 stars a",
+      "date": "2026-12-04",
+      "topics": [
+        "astronomy"
+      ],
+      "description_html": " <img src=\"https://jrmlhermitte.github.io/images/2026-12-02-em-m104-comparison.jpg\" alt=\"Four-panel apples-to-apples comparison of 90 real 30-second frames of M104 (the Sombrero Galaxy) captured on a Canon EOS 700D: (a) Final 90-frame EM alignment with synthetic flat and dispersion fix shows a sharp dust lane and core; (b) 90-frame EM without dispersion fix shows atmospheric chromatic dispersion; (c) 90-frame star registration with Winsorized clipping fails with only 1 star detected; (d) 90-frame naive unaligned average smears the galaxy diagonally\"> 90 real 30-second exposures (45 minutes total, Canon EOS 700D; raw frames courtesy of Nick Rahne) of M104, the Sombrero Galaxy. Star registration (c) fails when only 1 faint star is visible, whereas Expectation-Maximization (a, b) locks cleanly onto the galaxy itself and even reveals real atmospheric chromatic dispersion fixed in (a). <p>Standard astrophotography stackers need bright stars to align your frames. On this 45-minute capture of <strong>M104 (the Sombrero Galaxy)</strong>, DeepSkyStacker found <strong><code>0</code> stars</strong> an…</p>"
+    },
+    {
+      "link": "https://jrmlhermitte.github.io/2026/11/27/stacking-without-a-tracker.html",
+      "title": "Stacking Without a Tracker: Guide Stars, Cross-Correlation, and the Alignment Limit",
+      "description": "Same 60 seconds of light on a hazy ring nebula plus one bright guide star: an untracked long exposure trails both ring and star (left), stacking 60 short untracked frames aligned on the bright guide star recovers a sharp ring nearly matching the tracked baseline (middle), and tracking gives the crisp linear baseline (right). TL;DR: Good tracking is obviously the gold standard, so the real question is: what should you do when you don’t have a good tracking system? This post breaks down the physic",
+      "date": "2026-11-27",
+      "topics": [
+        "astronomy"
+      ],
+      "description_html": " <img src=\"https://jrmlhermitte.github.io/images/2026-12-01-tracking-hero-ring.png?v=2\" alt=\"Three-panel comparison of the same 60-second total integration on a hazy ring nebula plus one bright guide star: untracked 1x60s exposure with fixed 12 px drift (ring and star trailed), untracked 60x1s stack aligned by Gaussian fitting on the bright guide star (sharp ring nearly matching the tracked baseline), and tracked 1x60s exposure (crisp double-peaked ring walls)\"> Same 60 seconds of light on a hazy ring nebula plus one bright guide star: an untracked long exposure trails both ring and star (left), stacking 60 short untracked frames aligned on the bright guide star recovers a sharp ring nearly matching the tracked baseline (middle), and tracking gives the crisp linear baseline (right). <p><strong>TL;DR:</strong> Good tracking is obviously the gold standard, so the real question is: <strong>what should you do when you don’t have a good tracking system?</strong> This post breaks down the physic…</p>"
+    },
+    {
+      "link": "https://jrmlhermitte.github.io/2026/11/26/hill-climbing-an-astro-stacker-with-carbon.html",
+      "title": "Evolving My 2020 Astro Stacker: From Simple Shifts to a C++ Engine with Gemini Carbon",
+      "description": "Ring Nebula (M57, Canon EOS 1100D): single raw frame (left), final 19-frame C++ stack (middle), and a cavity stretch revealing the central white dwarf (right). TL;DR: I migrated my slow 2020 Python astro stacker to fast C++ and used Gemini Carbon to iteratively refine the algorithm. Automated hill-climbing added sharp techniques (rotation, Lanczos-3, Winsorized clipping), though visually the stack stayed fairly close to the clean baseline. For the biggest jump, I still needed to push the model t",
+      "date": "2026-11-26",
+      "topics": [
+        "astronomy",
+        "performance"
+      ],
+      "description_html": " <img src=\"https://jrmlhermitte.github.io/images/2026-11-24-astro-stacker-m57-comparison.png\" alt=\"Three-panel comparison of the Ring Nebula M57: single raw frame on the left, final 19-frame C++ stack in the middle, and high-contrast central cavity stretch showing the white dwarf on the right\"> Ring Nebula (M57, Canon EOS 1100D): single raw frame (left), final 19-frame C++ stack (middle), and a cavity stretch revealing the central white dwarf (right). <p><strong>TL;DR:</strong> I migrated my slow 2020 Python astro stacker to fast C++ and used <strong>Gemini Carbon</strong> to iteratively refine the algorithm. Automated hill-climbing added sharp techniques (rotation, Lanczos-3, Winsorized clipping), though visually the stack stayed fairly close to the clean baseline. For the biggest jump, I still needed to push the model t…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://imlzq.com/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Design-Based Vulnerabilities on macOS： Oops, Not a One-Shot Fix",
+      "description": "Preface 0. macOS Userland : Based on Old Apple Bug Bounty 0.1 Userland Root LPE 0.2 General / Full TCC Bypass 0.3 SIP : System Integrity Protection 1. Remote Full TCC Bypass And Persistence 1.1 Threat model 1.2 package_script_service 1.3 Data Vault 1.4 Persistence 1.5 Easter Eggs in My Black Hat USA 2024 Presentation 1.6 How Apple Verifies / Protects the Integrity of An App 1.7 Exploit Steps 1.7.1 Trigger the Signature Verification Silently? 1.7.2 New in macOS 14.0 : gktool 1.7.3 Bypass AppBundl",
+      "date": "2026-05-15",
+      "topics": [
+        "mac",
+        "security-vulnerabilities"
+      ]
+    },
+    {
+      "link": null,
+      "title": "CVE-2025-24103 : General TCC Bypass",
+      "description": "0. CVE-2025-24103 : GuluBadInstallAssistant 1. Detail 1.1 What if we could execute the osinstallersetupd command successfully? 1.2 src 1.3 dst 2. Exploit Step 1: Prepare the malicious file on your own macOS Step 2: Download the malicious file malicious-osinstallersetupd.zip to the victim macOS 3. 14 G ? No, it’s 24M or less 4. Demo 5. Patch : macOS 15.3 6. One more thing 0. CVE-2025-24103 : GuluBadInstallAssistant https://support.apple.com/en-us/122068 Tested on : % sw_vers ; csrutil status Prod",
+      "date": "2025-08-07",
+      "topics": [
+        "cve",
+        "security-vulnerabilities"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Some Experience In Apple Security Bug Program",
+      "description": "Do the research on macOS for around 1 year, share some of my experience in Apple Security Bug Program. Overall, the experience is positive, score: 85/100. Apple does pay big bounties. For macOS vulnerabilities, the bounty amount is less than iOS’s and smaller than what’s listed on their official website. However, even so, the bug bounty for macOS vulnerabilities is significantly higher than that of other OEMs, sometimes more than 10 times higher. I think only Web3 can pay more than Apple. For mo",
+      "date": "2024-11-28",
+      "topics": [
+        "apple",
+        "bugs"
+      ]
+    }
+  ]
+}

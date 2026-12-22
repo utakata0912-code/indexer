@@ -1,0 +1,37 @@
+{
+  "url": "https://rmmod.com/index.xml",
+  "posts": [
+    {
+      "link": "https://rmmod.com/posts/agent/agenticos-workshop/",
+      "title": "The Agent Stack Was Designed for the Wrong Workload",
+      "description": "We are using $40,000 H100s to wait on the cheapest possible disk I/O . That was the sentence I could not get out of my head after AgenticOS Workshop at ASPLOS 2026. GTC had the industry staring upward at bigger GPU stacks. AgenticOS forced the opposite question: what exactly are those GPUs waiting on? The obvious counter is that modern deployments already separate inference and tool execution. GPU clusters are pooled, and while one agent is waiting on its tools, the GPU is free to serve another",
+      "date": "2026-05-10",
+      "topics": [
+        "gpu",
+        "ai-agents"
+      ],
+      "description_html": "<p><em>We are using $40,000 H100s to wait on the cheapest possible disk I/O</em>. That was the sentence I could not get out of my head after AgenticOS Workshop at ASPLOS 2026. GTC had the industry staring upward at bigger GPU stacks. AgenticOS forced the opposite question: what exactly are those GPUs waiting on?</p> <p>The obvious counter is that modern deployments already separate inference and tool execution. GPU clusters are pooled, and while one agent is waiting on its tools, the GPU is free to serve another r…</p>"
+    },
+    {
+      "link": "https://rmmod.com/posts/agent/claude-code-security/",
+      "title": "I Read Claude Code’s Leaked Source. It Exposes the Limits of Shell-First Safety.",
+      "description": "Imagine this: a normal curl command is running in your terminal, sending runtime logs to a monitoring webhook. To a rule-based classifier, this looks routine. But what if the command was triggered by a hidden file in the codebase, one laced with a malicious prompt? After Claude Code’s source leaked, I read through its security layer line by line. What I found was both impressive and clarifying: Claude Code is a very strong local security system, and it also shows exactly where that model starts",
+      "date": "2026-04-02",
+      "topics": [
+        "claude-code",
+        "security"
+      ],
+      "description_html": "<p>Imagine this: a normal curl command is running in your terminal, sending runtime logs to a monitoring webhook. To a rule-based classifier, this looks routine. But what if the command was triggered by a hidden file in the codebase, one laced with a malicious prompt?</p> <p>After Claude Code’s source leaked, I read through its security layer line by line. What I found was both impressive and clarifying: Claude Code is a very strong local security system, and it also shows exactly where that model starts…</p>"
+    },
+    {
+      "link": "https://rmmod.com/posts/agent/agentic-cpu-bottleneck/",
+      "title": "In the Age of Agentic, the CPU is the New Bottleneck",
+      "description": "For the last three years, the center of gravity in AI felt obvious. Bigger models. More GPUs. Faster inference. Almost every serious conversation in the industry eventually collapsed back to the same axis. Walking into SAP Center, I expected Jensen Huang to keep pushing the familiar story: more tokens, more throughput, more chips. Instead, he put Vera Rubin at the center of the stage. What stood out was the framing. The pitch was no longer that AI simply needs more compute. It was that once AI s",
+      "date": "2026-03-27",
+      "topics": [
+        "ai"
+      ],
+      "description_html": "<p>For the last three years, the center of gravity in AI felt obvious. Bigger models. More GPUs. Faster inference. Almost every serious conversation in the industry eventually collapsed back to the same axis.</p> <p>Walking into SAP Center, I expected Jensen Huang to keep pushing the familiar story: more tokens, more throughput, more chips. Instead, he put Vera Rubin at the center of the stage.</p> <a href=\"https://rmmod.com/posts/agent/agentic-cpu-bottleneck/IMG_4411.jpg\"> </a> <p>What stood out was the framing. The pitch was no longer that AI simply needs more compute. It was that once AI s…</p>"
+    }
+  ]
+}

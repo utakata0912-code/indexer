@@ -1,0 +1,34 @@
+{
+  "url": "https://unlimited3d.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://unlimited3d.wordpress.com/2026/08/10/why-draw-why/",
+      "title": "Why DRAW? Why?!",
+      "description": "Just a couple of unpopular thoughts on why Draw Harness is a good tool for testing OCCT . Some users conclude that test scripts in Tcl is just a legacy of the past, with more advanced tools could do the same job better nowadays, like GTest or using a Python wrapper. Draw Harness solves the problem of testing from a different perspective. I’ve already made an article about DRAW some time ago, but let’s pass through its tasks one by one. Replication of C++ API Tcl commands in Draw Harness do not r",
+      "date": "2026-08-10",
+      "topics": [
+        "ai-agents",
+        "c++",
+        "testing"
+      ]
+    },
+    {
+      "link": "https://unlimited3d.wordpress.com/2026/07/22/invisible-troublemakers-in-b-rep/",
+      "title": "Invisible troublemakers in B-Rep",
+      "description": "Sometimes TopoDS_Shape might look pretty fine in the 3D viewer, while actually it does not. Dealing with toleranced B-Rep might be tricky due to the issues hidden by these invisible tolerances. This post provides some guidance on how to make tolerances visible in OCCT. OCCT topology defines three levels of tolerances: TopoDS_Vertex is virtually covered by an invisible sphere where the tolerance value defines the radius of this sphere; TopoDS_Edge is covered by a tube along its 3D curve, where th",
+      "date": "2026-07-22",
+      "topics": [
+        "geometry"
+      ]
+    },
+    {
+      "link": "https://unlimited3d.wordpress.com/2026/07/15/visuals-visuals-visuals/",
+      "title": "Visuals, Visuals, Visuals!",
+      "description": "Developers that tried to create a window with an OpenGL context on their own have to pass the color+depth+stencil buffers bitness to methods like eglChooseConfig() / ChoosePixelFormat() / glXChooseFBConfig() , which is most likely a 32-bit RGBA + 24-bit depth + 8-bit stencil configuration. But if you take a deeper look at DescribePixelFormat() / glXGetFBConfigAttrib() , you’ll have a chance to briefly touch on the long history of computer graphics. Recently I’ve spent some time on improving wgli",
+      "date": "2026-07-15",
+      "topics": [
+        "graphics-programming"
+      ]
+    }
+  ]
+}

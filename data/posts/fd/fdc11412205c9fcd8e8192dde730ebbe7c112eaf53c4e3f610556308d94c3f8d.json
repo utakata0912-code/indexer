@@ -1,0 +1,35 @@
+{
+  "url": "https://www.even.li/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.even.li/posts/2026-03-07-use-exact-versions/",
+      "title": "Use Exact Versions in package.json",
+      "description": "Should you write: { \"dependencies\" : { \"better-auth\" : \"^1.4.20\" } } or { \"dependencies\" : { \"better-auth\" : \"1.4.20\" } } in your package.json? The specific version is pinned in package-lock.json, so it seems both ways achieve the same result: npm ci always installs the same version. However, with the caret version range, the version in package-lock.json doesn’t need to match the version in package.json 1 . Concretely, if you use caret version ranges, tools such as Dependabot and npm audit fix w",
+      "date": "2026-03-07",
+      "topics": [
+        "package-managers",
+        "npm",
+        "dependency-management"
+      ]
+    },
+    {
+      "link": "https://www.even.li/posts/2026-03-03-deploy-github-actions-without-storing-secrets-using-oidc/",
+      "title": "Deploy from GitHub Actions without Storing Secrets (Using OIDC)",
+      "description": "A deployment action typically looks like this, with a stored GitHub secret: jobs : deploy : steps : - run : | curl -XPOST \"https://yourserver/deploy\" \\ -H \"Authorization: Bearer ${{ secrets.DEPLOY_API_TOKEN }}\" \\ --data-urlencode service=abcd \\ --data-urlencode commit=${{ github.sha }} A better way is to use OIDC, which is supported by GitHub Actions and is surprisingly easy to use. It works in 4 steps: Add the id-token: write permission to the workflow. GitHub Actions will provide a token and a",
+      "date": "2026-03-03",
+      "topics": [
+        "github-actions"
+      ]
+    },
+    {
+      "link": "https://www.even.li/posts/2026-03-02-convenient-nodejs-24-features/",
+      "title": "Node.js 24 Features That Improve Developer Experience",
+      "description": "What we want to do Run TypeScript files directly: node index.ts Use ES Modules and Top Level awaits: import { transform } from \"./transform.ts\" ; import { readFile } from \"fs/promises\" ; const f = await readFile ( \"./file\" ); await transform (f); Run tests: node --test Restart the process when the source files change: node --watch index.ts Read .env files without dotenv. Read command-line arguments. How to do it Typescript, ES Modules and Top Level awaits Create a package.json that looks like th",
+      "date": "2026-03-02",
+      "topics": [
+        "typescript",
+        "javascript"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://sammyrulez.github.io/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.r6i.it/dungeondraft-mcp-bridge-fixes.html",
+      "title": "Driving Dungeondraft with an MCP server (and the bugs hiding in its save button)",
+      "description": "Dungeondraft is a map editor for tabletop RPG battlemaps. dungeondraft-mcp (my fork of brann-dev/dungeondraft-mcp ) lets an LLM such as Claude drive a running Dungeondraft: draw rooms, cut doors, paint terrain, place furniture, then take a screenshot and check its own work. How it works Dungeondraft has no API server, so the project comes in two halves that talk over a localhost socket: The mod opens a TCP_Server inside Dungeondraft and polls it on every frame from the mod's update(delta) hook.",
+      "date": "2026-10-17",
+      "topics": [
+        "dungeons",
+        "mcp"
+      ],
+      "description_html": "<p><a href=\"https://dungeondraft.net/\">Dungeondraft</a> is a map editor for tabletop RPG battlemaps. <a href=\"https://github.com/sammyrulez/dungeondraft-mcp\">dungeondraft-mcp</a> (my fork of <a href=\"https://github.com/brann-dev/dungeondraft-mcp\">brann-dev/dungeondraft-mcp</a>) lets an LLM such as Claude drive a <strong>running</strong> Dungeondraft: draw rooms, cut doors, paint terrain, place furniture, then take a screenshot and check its own work.</p> <p><img alt=\"A top-down Dungeondraft battlemap of a two-storey inn: common room with a long table and a fireplace, kitchen, bedrooms, a circular rug, and cobbled streets with neighbouring rooftops around it\" src=\"https://blog.r6i.it/images/acero_primavera.png\"></p> <h2>How it works</h2> <p>Dungeondraft has no API server, so the project comes in two halves that talk over a localhost socket:</p> <p><a href=\"https://blog.r6i.it/images/dungeondraft-mcp-architecture.png\"><img src=\"https://blog.r6i.it/images/dungeondraft-mcp-architecture.png\" alt=\"Vertical flow: Claude / MCP client talks to the Python MCP server (FastMCP, one @mcp.tool() per capability) over MCP stdio; the server talks to the GDScript mod running inside Dungeondraft (Godot 3.4.2) with newline-delimited JSON over TCP 127.0.0.1:8787; the mod drives the open map through modding API calls\"></a></p> <ul> <li>The <strong>mod</strong> opens a <code>TCP_Server</code> inside Dungeondraft and polls it on every frame from the mod's <code>update(delta)</code> hook. E…</li></ul>"
+    },
+    {
+      "link": "https://blog.r6i.it/dirigista-letting-agents-delegate-judgment.html",
+      "title": "Dirigista: Stop Asking Your Agent to Judge, Start Asking It to Delegate",
+      "description": "Every agent I have built ends up doing the same thing, sooner or later: making small judgments about text. Is this support ticket about billing or about a bug? How angry is this customer? Does this paragraph actually answer the question? Is this claim true according to the document I was given? We usually let the big model handle these inline. It is right there, it is smart, it costs nothing extra to ask. And it answers — always, fluently, with total confidence. That last part is the problem. A",
+      "date": "2026-10-11",
+      "topics": [
+        "llms",
+        "ai-agents"
+      ],
+      "description_html": "<p>Every agent I have built ends up doing the same thing, sooner or later: making small judgments about text. Is this support ticket about billing or about a bug? How angry is this customer? Does this paragraph actually answer the question? Is this claim true according to the document I was given?</p> <p>We usually let the big model handle these inline. It is right there, it is smart, it costs nothing extra to ask. And it answers — always, fluently, with total confidence. That last part is the problem.</p> <p>A…</p>"
+    },
+    {
+      "link": "https://blog.r6i.it/typesafe-jev-vs-agentic-loop.html",
+      "title": "Typed Judgments or Agentic Loops? Benchmarking Jev Against a GPT Agent",
+      "description": "I spent last week replacing an agentic pipeline with something that isn't an agent at all, and then measuring what I had actually traded away. The task is product classification: take a product description, walk down a category taxonomy (Amazon, Shopify), and land on a leaf node. The old pipeline was the shape everybody builds in 2025. An LLM agent on gpt-5.2 descends the tree by calling tools, one level at a time, keeping the conversation history. A second LLM acts as a judge on the final path:",
+      "date": "2026-09-21",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I spent last week replacing an agentic pipeline with something that isn't an agent at all, and then measuring what I had actually traded away. The task is product classification: take a product description, walk down a category taxonomy (Amazon, Shopify), and land on a leaf node.</p> <p>The old pipeline was the shape everybody builds in 2025. An LLM agent on <code>gpt-5.2</code> descends the tree by calling tools, one level at a time, keeping the conversation history. A second LLM acts as a judge on the final path:…</p>"
+    }
+  ]
+}

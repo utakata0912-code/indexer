@@ -1,0 +1,38 @@
+{
+  "url": "https://k1024.org/index.atom",
+  "posts": [
+    {
+      "link": "https://k1024.org/posts/2026/2026-12-19-debian-ai-assisted-packaging-workflow/",
+      "title": "Debian: my AI-assisted packaging workflow",
+      "description": "I mentioned in a previous post that I’m going to describe the model I settled on for my Debian packaging, so here it is. Of course, at the speeds today, this might get partially or entirely obsolete by March 2027, but for now it works. Pre-2026 Classically, what I did was roughly: the base machine is Debian stable I run schroot chroots, and switch into them for the actual build I use qemu-based autopkgtest environments iterate on new versions until lintian in pedantic mode is happy heavily use E",
+      "date": "2026-12-19",
+      "topics": [
+        "package-managers",
+        "debian"
+      ],
+      "description_html": "<p>I mentioned in a <a href=\"https://k1024.org/posts/2026/2026-12-13-a-productive-week/\">previous post</a> that I’m going to describe the model I settled on for my Debian packaging, so here it is.</p> <p>Of course, at the speeds today, this might get partially or entirely obsolete by March 2027, but for now it works.</p> <h2>Pre-2026</h2> <p>Classically, what I did was roughly:</p> <ul> <li>the base machine is Debian stable</li> <li>I run <code>schroot</code> chroots, and switch into them for the actual build</li> <li>I use qemu-based <code>autopkgtest</code> environments</li> <li>iterate on new versions until <code>lintian</code> in pedantic mode is happy</li> <li>heavily use E…</li></ul>"
+    },
+    {
+      "link": "https://k1024.org/posts/2026/2026-12-15-introducing-wan6-loopguard/",
+      "title": "Introducing wan6-loopguard",
+      "description": "If you want to skip the thrilling story, go directly to https://github.com/iustin/wan6-loopguard ! Or if you don’t use PPPoE or other point-to-point (NOARP) interfaces, skip the post :) Otherwise, read on! Firewall noise For a few months now, my firewall logs had been showing something unexpected. Why I have firewall logs, and why I pay attention to them, is a different story, but I do, and seeing something that clearly shows a misconfiguration: Nov 26 13:23:14 router kernel: firewall IN=ppp0 OU",
+      "date": "2026-12-15",
+      "topics": [
+        "firewalls",
+        "network-troubleshooting"
+      ],
+      "description_html": "<p>If you want to skip the thrilling story, go directly to <a href=\"https://github.com/iustin/wan6-loopguard\">https://github.com/iustin/wan6-loopguard</a>! Or if you don’t use PPPoE or other point-to-point (NOARP) interfaces, skip the post :) Otherwise, read on!</p> <h2>Firewall noise</h2> <p>For a few months now, my firewall logs had been showing something unexpected. Why I have firewall logs, and why I pay attention to them, is a different story, but I do, and seeing something that clearly shows a misconfiguration:</p> <pre><code><a href=\"https://k1024.org/posts/2026/2026-12-15-introducing-wan6-loopguard/#cb1-1\"></a>Nov 26 13:23:14 router kernel: firewall IN=ppp0 OUT…</code></pre>"
+    },
+    {
+      "link": "https://k1024.org/posts/2026/2026-12-13-a-productive-week/",
+      "title": "A productive week",
+      "description": "This week has been a productive one, and finally on more than just Corydalis. Upstream work My workflow continues to be mainly Claude working in their cloud, with Gemini (Antigravity) reviewing PRs. I tried GitHub Copilot again as the month turned over, but it is extremely expensive - by their own calculations (not sure if the link is stable), an average price for a “balanced” review is 1.50 USD. That is beyond expensive, and it’s not even good. A third of the things it flags, for Corydalis, are",
+      "date": "2026-12-13",
+      "topics": [
+        "workflows",
+        "reviewing"
+      ],
+      "description_html": "<p>This week has been a productive one, and finally on more than just Corydalis.</p> <h2>Upstream work</h2> <p>My workflow continues to be mainly Claude working in their cloud, with Gemini (Antigravity) reviewing PRs.</p> <p>I tried GitHub Copilot again as the month turned over, but it is extremely expensive - by their <a href=\"https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-consumption\">own calculations</a> (not sure if the link is stable), an average price for a “balanced” review is 1.50 USD. That is beyond expensive, and it’s not even good. A third of the things it flags, for Corydalis, are…</p>"
+    }
+  ]
+}

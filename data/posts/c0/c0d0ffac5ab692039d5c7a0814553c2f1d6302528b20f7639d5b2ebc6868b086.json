@@ -1,0 +1,37 @@
+{
+  "url": "https://clojure-diary.gitlab.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://clojure-diary.gitlab.io/2026/09/12/def-is-not-a-function-it-s-not-even-a-macro.html",
+      "title": "def Is Not a Function. It’s Not Even a Macro.",
+      "description": "Every so often a question comes along that seems too basic to be interesting, and turns out to be exactly the opposite. “Is def a function or a macro?” is one of those questions. The honest answer is: neither. And once you sit with why , you end up staring straight at the floor Clojure is built on. The trap of the obvious answer If you’ve been writing Clojure for a while, your instinct probably says “macro.” After all, def looks like it’s doing something at compile time — it takes a raw symbol,",
+      "date": "2026-09-12",
+      "topics": [
+        "macros",
+        "clojure",
+        "functions"
+      ],
+      "description_html": "<p>Every so often a question comes along that seems too basic to be interesting, and turns out to be exactly the opposite. “Is <code>def</code> a function or a macro?” is one of those questions. The honest answer is: neither. And once you sit with <em>why</em>, you end up staring straight at the floor Clojure is built on.</p> <h2>The trap of the obvious answer</h2> <p>If you’ve been writing Clojure for a while, your instinct probably says “macro.” After all, <code>def</code> looks like it’s doing something at compile time — it takes a raw symbol, <code>x</code>…</p>"
+    },
+    {
+      "link": "https://clojure-diary.gitlab.io/2026/08/22/cljrs-first-steps.html",
+      "title": "cljrs - first steps",
+      "description": "Notes Installs cljrs ( needs Rust to be installed first ) $ cargo install cljrs Start repl $ cljrs repl Run a .cljrs file $ cljrs run somefile.cljrs Start nrepl $ cljrs nrepl Clojurust project structure myproj/ ├── cljrs.edn └── src/ └── myproj/ └── core.cljrs Start nrepl $ cljrs nrepl Compile project $ cljrs compile --src-path ./src --main cljrs-project.core --out ./target/hello_cljrs_project cljrs Data Science With Rust Code cljrs first steps Clojure Rust Project",
+      "date": "2026-08-22",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <p><strong>Notes</strong></p> <p>Installs cljrs (<a href=\"https://rustup.rs/\">needs Rust to be installed first</a>)</p> <pre><code>$ cargo install cljrs\n</code></pre> <p>Start repl</p> <pre><code>$ cljrs repl\n</code></pre> <p>Run a <code>.cljrs</code> file</p> <pre><code>$ cljrs run somefile.cljrs\n</code></pre> <p>Start nrepl</p> <pre><code>$ cljrs nrepl\n</code></pre> <p>Clojurust project structure</p> <pre><code>myproj/\n├── cljrs.edn\n└── src/\n    └── myproj/\n        └── core.cljrs\n</code></pre> <p>Start nrepl</p> <pre><code>$ cljrs nrepl\n</code></pre> <p>Compile project</p> <pre><code>$ cljrs compile --src-path ./src --main cljrs-project.core --out ./target/hello_cljrs_project\n</code></pre> <ul> <li><a href=\"https://clj.rs/\">cljrs</a></li> <li><a href=\"https://towardsdatascience.com/rust-the-next-big-thing-in-data-science-319a03305883/\">Data Science With Rust</a></li> </ul> <p><strong>Code</strong></p> <ul> <li><a href=\"https://gitlab.com/clojure-diary/code/cljrs_first_steps\">cljrs first steps</a></li> <li><a href=\"https://gitlab.com/clojure-diary/code/cljrs_poject\">Clojure Rust Project</a></li> </ul>"
+    },
+    {
+      "link": "https://clojure-diary.gitlab.io/2026/08/20/clojure-vs-rust-waiting-for-clj-rs.html",
+      "title": "Clojure Vs Rust - Waiting for clj.rs",
+      "description": "Notes Clojure Vs Rust - Waitiing for https://clj.rs Special case The problem .jar loading unloading thousands of times GNU Parallel https://www.gnu.org/software/parallel/ If there way to spawn lot of threads in Clojure / Java? No idea Maybe my ignorance GraalVM Oracle I hate it Litigation, not a tech company Who like lawsuites once when one is succesful? Rust ups No memory leaks Fast More compute per watt Saves time downs Complex code Not at all terse Checks data for dimensions So many columns i",
+      "date": "2026-08-20",
+      "topics": [
+        "clojure"
+      ],
+      "description_html": " <p><strong>Notes</strong></p> <ul> <li>Clojure Vs Rust - Waitiing for <a href=\"https://clj.rs\">https://clj.rs</a> <ul> <li>Special case <ul> <li>The problem <ul> <li><img src=\"https://archive.org/download/waiting-for-clj.rs/Waiting%20for%20clj.rs.svg\" alt=\"\"></li> </ul> </li> </ul> </li> <li>.jar <ul> <li>loading</li> <li>unloading</li> <li>thousands of times</li> <li>GNU Parallel https://www.gnu.org/software/parallel/</li> <li>If there way to spawn lot of threads in Clojure / Java? <ul> <li>No idea</li> <li>Maybe my ignorance</li> </ul> </li> </ul> </li> <li>GraalVM <ul> <li>Oracle <ul> <li>I hate it</li> <li>Litigation, not a tech company <ul> <li>Who like lawsuites once when one is succesful?</li> </ul> </li> </ul> </li> </ul> </li> <li>Rust <ul> <li>ups <ul> <li>No memory leaks</li> <li>Fast</li> <li>More compute per watt</li> <li>Saves time</li> </ul> </li> <li>downs <ul> <li>Complex code</li> <li>Not at all terse</li> <li>Checks data for dimensions <ul> <li>So many columns i…</li></ul></li></ul></li></ul></li></ul></li></ul>"
+    }
+  ]
+}

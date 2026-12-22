@@ -1,0 +1,36 @@
+{
+  "url": "https://www.mikestreety.co.uk/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.mikestreety.co.uk/blog/changing-a-gitlab-ci-job-image-based-on-a-previous-job/",
+      "title": "Changing a Gitlab CI job image based on a previous job",
+      "description": "We wanted to determine the image for a job which runs as part of a pipeline off a value calculated in an earlier job. We have a shared CI library at Liquid Light which includes jobs for running Playwright tests. This has a pinned image in the CI library but the local versions of Playwright installed in a project could differ. If they didn't match, the CI spent about 45 seconds downloading the relevant browsers before running the job. The fix was to let each project's pipeline choose its own imag",
+      "date": "2026-12-14",
+      "topics": [
+        "pipelines"
+      ],
+      "description_html": " We wanted to determine the image for a job which runs as part of a pipeline off a value calculated in an earlier job. We have a shared CI library at Liquid Light which includes jobs for running Playwright tests. This has a pinned image in the CI library but the local versions of Playwright installed in a project could differ. If they didn't match, the CI spent about 45 seconds downloading the relevant browsers before running the job. The fix was to let each project's pipeline choose its own imag…"
+    },
+    {
+      "link": "https://www.mikestreety.co.uk/blog/testing-your-site-with-steeplejack/",
+      "title": "Testing your site with Steeplejack",
+      "description": "I've always had a bit of a thing for security, SEO, performance and all the tools that promise to make your site better. Whenever a new one popped up in my feed, I'd immediately throw my website at it and try to chase the best score (I'm aware this says more about me than the tools). The trouble was, none of them ever quite did what I wanted. They were either built by bigger companies as a shop window for their suite of enterprise tooling, too narrowly focused on one area, or so vague with their",
+      "date": "2026-12-03",
+      "topics": [
+        "websites",
+        "rss"
+      ],
+      "description_html": " I've always had a bit of a thing for security, SEO, performance and all the tools that promise to make your site better. Whenever a new one popped up in my feed, I'd immediately throw my website at it and try to chase the best score (I'm aware this says more about me than the tools). The trouble was, none of them ever quite did what I wanted. They were either built by bigger companies as a shop window for their suite of enterprise tooling, too narrowly focused on one area, or so vague with their…"
+    },
+    {
+      "link": "https://www.mikestreety.co.uk/blog/rolling-out-a-self-hosted-infisical/",
+      "title": "Rolling out a self-hosted Infisical",
+      "description": "Back in July I compared Bitwarden Secrets Manager to Infisical [https://www.mikestreety.co.uk/blog/comparing-bitwarden-secrets-manager-to-infisical/]. Since then we've been running a self-hosted version of Infisical which, after a bit of setup, has been quietly providing our secrets ever since. Before committing to anything, we had a couple of requirements for whatever secrets manager we picked: * It shouldn't add mountains of setup or extra commands for our developers * Client servers shouldn't",
+      "date": "2026-10-27",
+      "topics": [
+        "secrets-management"
+      ],
+      "description_html": " Back in July I compared Bitwarden Secrets Manager to Infisical [https://www.mikestreety.co.uk/blog/comparing-bitwarden-secrets-manager-to-infisical/]. Since then we've been running a self-hosted version of Infisical which, after a bit of setup, has been quietly providing our secrets ever since. Before committing to anything, we had a couple of requirements for whatever secrets manager we picked: * It shouldn't add mountains of setup or extra commands for our developers * Client servers shouldn't…"
+    }
+  ]
+}

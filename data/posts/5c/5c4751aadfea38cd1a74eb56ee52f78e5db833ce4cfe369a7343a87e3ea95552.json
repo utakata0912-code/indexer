@@ -1,0 +1,39 @@
+{
+  "url": "https://www.niladicpodcast.com/feed.atom",
+  "posts": [
+    {
+      "link": "https://www.niladicpodcast.com/2026/05/23/how-to-setup-ubuntu-26.04-btrfs/",
+      "title": "How to Setup Ubuntu 26.04 with Btrfs",
+      "description": "Ubuntu 26.04 LTS was released a month ago and it comes with Linux kernel version 7.0 which was also release a month ago. https://en.wikipedia.org/wiki/Linux_kernel_version_history Let's evaluate if Ubuntu is a good recommendation for someone looking for an alternative to Windows. On paper it is a great recommendation: Data corruption repair (Btrfs/ZFS) Immune to Windows malware Immune to phone scams Can't install three different antiviruses at the same time and make the computer slow No forced d",
+      "date": "2026-06-01",
+      "topics": [
+        "btrfs",
+        "ubuntu",
+        "linux"
+      ],
+      "description_html": "<p>Ubuntu 26.04 LTS was released a month ago and it comes with Linux kernel version 7.0 which was also release a month ago. <a href=\"https://en.wikipedia.org/wiki/Linux_kernel_version_history\">https://en.wikipedia.org/wiki/Linux_kernel_version_history</a></p> <p>Let's evaluate if Ubuntu is a good recommendation for someone looking for an alternative to Windows.</p> <p>On paper it is a great recommendation:</p> <ul> <li>Data corruption repair (Btrfs/ZFS)</li> <li>Immune to Windows malware</li> <li>Immune to phone scams</li> <li>Can't install three different antiviruses at the same time and make the computer slow</li> <li>No forced d…</li></ul>"
+    },
+    {
+      "link": "https://www.niladicpodcast.com/2018/01/10/setup-a-local-sftp-server-for-development/",
+      "title": "Setup a local SFTP server for development",
+      "description": "OpenSSH comes with an SFTP server. First install OpenSSH Server. sudo apt install openssh-server Create sftponly group. sudo groupadd sftponly Create a directory for SFTP files. The ChrootDirectory set in sshd_config must be owned by root and only writable by root . sudo mkdir /sftp/ sudo chown root:sftponly /sftp/ sudo chmod 2755 /sftp/ # The leading 2 is for g+s If the ChrootDirectory is not owned by root you will get the following error: packet_write_wait: Connection to 127.0.0.1 port 22: Bro",
+      "date": "2026-05-23",
+      "topics": [
+        "ssh"
+      ],
+      "description_html": "<p>OpenSSH comes with an SFTP server. First install OpenSSH Server.</p> <pre><code>sudo apt install openssh-server\n</code></pre> <p>Create <code>sftponly</code> group.</p> <pre><code>sudo groupadd sftponly\n</code></pre> <p>Create a directory for SFTP files. The <code>ChrootDirectory</code> set in <code>sshd_config</code> must be owned by <code>root</code> and only writable by <code>root</code>.</p> <pre><code>sudo mkdir /sftp/\nsudo chown root:sftponly /sftp/\nsudo chmod 2755 /sftp/\n# The leading 2 is for g+s\n</code></pre> <p>If the <code>ChrootDirectory</code> is not owned by <code>root</code> you will get the following error:</p> <pre><code>packet_write_wait: Connection to 127.0.0.1 port 22: Brok…</code></pre>"
+    },
+    {
+      "link": "https://www.niladicpodcast.com/2016/05/15/how-to-setup-lets-encrypt-with-nginx/",
+      "title": "How to Setup Let's Encrypt with nginx",
+      "description": "Let's Encrypt is a service to get free HTTPS certificates and automate renewing them. This is a guide to setting up Let's Encrypt when using nginx as a reverse proxy. Let's say you have a service running on localhost on a port other than 80 (ex. 8080). Nginx will listen on port 80 and transfer traffic to the service or services only available internally. If you would like to use a domain or a subdomain to access the service then add a DNS record for the server's IP address. To get a certificate",
+      "date": "2026-04-07",
+      "topics": [
+        "nginx",
+        "tls",
+        "dns"
+      ],
+      "description_html": "<p><a href=\"https://letsencrypt.org/\">Let's Encrypt</a> is a service to get free HTTPS certificates and automate renewing them. This is a guide to setting up Let's Encrypt when using <code>nginx</code> as a reverse proxy.</p> <p>Let's say you have a service running on localhost on a port other than 80 (ex. 8080).</p> <p>Nginx will listen on port 80 and transfer traffic to the service or services only available internally.</p> <p>If you would like to use a domain or a subdomain to access the service then add a DNS record for the server's IP address.</p> <p>To get a certificate…</p>"
+    }
+  ]
+}

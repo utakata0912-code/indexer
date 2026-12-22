@@ -1,0 +1,36 @@
+{
+  "url": "https://talfus-laddus.de/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://talfus-laddus.de/blog/2026-10-03-haproxy-rate-limit/",
+      "title": "Protecting a service against spam",
+      "description": "I run web apps for myself and my friends on a server. To protect them against spam by bots (e.g., rogue AI agents), I decided to rate-limit write operations. On the server HAProxy, sits as a reverse-proxy in front of those web apps. From now on, I will use HAProxy` to deny write requests from one IP address if any of the following conditions apply: more than 20 requests in a 30 seconds window more than 60 requests in a 1 hour window more than 200 requests in a 24 hour window I based my configura",
+      "date": "2026-10-03",
+      "topics": [
+        "rate-limiting"
+      ],
+      "description_html": " <p>I run web apps for myself and my friends on a server. To protect them against spam by bots (e.g., rogue AI agents), I decided to rate-limit write operations. On the server HAProxy, sits as a reverse-proxy in front of those web apps. From now on, I will use HAProxy` to deny write requests from one IP address if any of the following conditions apply:</p><ul><li>more than 20 requests in a 30 seconds window</li><li>more than 60 requests in a 1 hour window</li><li>more than 200 requests in a 24 hour window</li></ul><p>I based my configuration…</p>"
+    },
+    {
+      "link": "https://talfus-laddus.de/blog/2026-10-02-tipi-living/",
+      "title": "Tipi Living",
+      "description": "Once upon a time I lived every season in a tipi. I built it myself and with a lot of help from friends. The structure of a tipi is given by wooden poles. They should be light and they should be straight. I chose Douglas fir, which grows in abundance where I live. After strong wind storms a lot of young trees were lying around in the forests. Luckily the forester allowed me to take some of the trees out of the forest. He even showed me around the place. Nowadays the cover of a tipi is made out of",
+      "date": "2026-10-02",
+      "topics": [
+        "forests"
+      ],
+      "description_html": " <p>Once upon a time I lived every season in a tipi. I built it myself and with a lot of help from friends.</p> <p>The <em>structure</em> of a tipi is given by wooden poles. They should be light and they should be straight. I chose Douglas fir, which grows in abundance where I live. After strong wind storms a lot of young trees were lying around in the forests. Luckily the forester allowed me to take some of the trees out of the forest. He even showed me around the place.</p><p>Nowadays the <em>cover</em> of a tipi is made out of…</p>"
+    },
+    {
+      "link": "https://talfus-laddus.de/blog/2026-09-24-zine/",
+      "title": "Migration of this Website from Zola to Zine",
+      "description": "It is kind of weird: this website feels like a new one to me - one which is freshly overhauled. But you cannot see it; only the inner workings were touched. In the past, the static site generator (SSG) that built this website was Zola . Zola is great and I enjoyed using it! For templating HTML, Zola comes with a templating engine similar to Jinja2 and the like. Writing HTML templates was always a bit tedious, messy and error-prone, since tooling such as linters, formatters and syntax highlightin",
+      "date": "2026-09-18",
+      "topics": [
+        "website-redesign",
+        "static-site-generators"
+      ],
+      "description_html": " <p>It is kind of weird: this website feels like a new one to me - one which is freshly overhauled. But you cannot see it; only the inner workings were touched.</p><p>In the past, the static site generator (SSG) that built this website was <a href=\"https://www.getzola.org/\">Zola</a>. Zola is great and I enjoyed using it! For templating HTML, Zola comes with a templating engine similar to Jinja2 and the like. Writing HTML templates was always a bit tedious, messy and error-prone, since tooling such as linters, formatters and syntax highlighting…</p>"
+    }
+  ]
+}

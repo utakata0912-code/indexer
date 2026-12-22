@@ -1,0 +1,34 @@
+{
+  "url": "https://nsinenko.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://nsinenko.com/rails/ai-agents/architecture/2026/06/26/building-ai-agents-ruby-gemini-interactions-api/",
+      "title": "Gemini API in Ruby: Interactions Client Notes",
+      "description": "I wanted the smallest Gemini agent I would be willing to put inside a Rails app. Not a chatbot demo, but the shape I would keep after the first week: one client, one parser, a tool registry, stored interaction IDs, and enough database state to understand what happened after the request is gone. For this kind of Gemini feature, the useful primitive is the Interactions API . A plain content generation call gives you a response. An interaction gives you the whole turn: user input, model output, too",
+      "date": "2026-07-26",
+      "topics": [
+        "gemini"
+      ]
+    },
+    {
+      "link": "https://nsinenko.com/rails/ai-agents/background-jobs/2026/06/15/solid-queue-ai-agents-background-jobs/",
+      "title": "Running AI Agents as Background Jobs with Solid Queue",
+      "description": "The first version of an agent job usually looks harmless. A controller creates an AgentRun , enqueues AgentRunJob , and the job calls the model until it has an answer. That is enough for a demo. The awkward part starts once the agent can do anything useful. It may call the model three or four times. It may run a tool between calls. It may draft an email, update a CRM record, fetch data from an API, or ask a human before doing the last step. Now the job is slow, the retries spend money, and a sec",
+      "date": "2026-07-26",
+      "topics": [
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://nsinenko.com/rails/background-jobs/architecture/2026/02/17/solid-queue-vs-sidekiq-vs-goodjob-rails/",
+      "title": "Solid Queue vs Sidekiq vs GoodJob for Rails Jobs",
+      "description": "Solid Queue is the default I would start with for ordinary Rails 8 jobs. Choose Sidekiq when sustained throughput, Redis-level pickup latency, or Sidekiq's paid features are real product requirements. Choose GoodJob when you want PostgreSQL-backed jobs but need lower pickup latency, batches, or uniqueness sooner than Solid Queue gives them. All three can sit behind Active Job, but switching later still means checking retries, recurring jobs, concurrency rules, and dashboards. Solid Queue becomin",
+      "date": "2026-07-26",
+      "topics": [
+        "queues",
+        "postgresql",
+        "job-queues"
+      ]
+    }
+  ]
+}

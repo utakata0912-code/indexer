@@ -1,0 +1,36 @@
+{
+  "url": "https://knrdl.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://knrdl.github.io/posts/minimal-podman-setup/",
+      "title": "Minimal setup for a rootless Podman host",
+      "description": "Install Podman sudo apt install podman podman-compose Compose can be called as podman-compose with autocomplete. Allow binding to privileged ports (<1024) echo \"net.ipv4.ip_unprivileged_port_start=1\" > /etc/sysctl.d/100-podman.conf /usr/sbin/sysctl --system # apply setting Start containers after reboot without user login loginctl enable-linger $USER Pull images from Docker Hub without explicit docker.io prefix Add to ~/.config/containers/registries.conf : unqualified-search-registries = [\"docker",
+      "date": "2025-12-25",
+      "topics": [
+        "containers",
+        "docker"
+      ]
+    },
+    {
+      "link": "https://knrdl.github.io/posts/poor-mans-waf/",
+      "title": "The poor man's WAF",
+      "description": "Every internet connected server is subject to automated scans and probes from various parties. On web servers they typically try to find exploitable installations by calling e.g. ///wordpress/wp-admin/setup-config.php?step=1 . Another annoyance are web scrapers farming content for AI bot training and often enough ignoring therefore the robots.txt. These requests form a constant background noise which we don’t have to listen to. If you run a small home server only for friends and family you can c",
+      "date": "2025-01-26",
+      "topics": [
+        "security",
+        "bots"
+      ]
+    },
+    {
+      "link": "https://knrdl.github.io/posts/pinephone-edge-server/",
+      "title": "PinePhone as edge server in a remote network",
+      "description": "The straight forward way to access a remote network is to setup a VPN connection with the router. If that’s not possible, a separate device is required to act as VPN client. A smartphone is particularly suitable for this as it is always on, small, has a low power consumption and makes it easy to configure a wifi connection with the network. The PinePhone is especially suitable for the job as it can host a standard Linux environment which is not messed up like Android. On the PinePhone we need ve",
+      "date": "2024-12-20",
+      "topics": [
+        "telephony",
+        "home-networking",
+        "vpn"
+      ]
+    }
+  ]
+}

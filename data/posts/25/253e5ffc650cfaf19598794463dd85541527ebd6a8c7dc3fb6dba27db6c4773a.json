@@ -1,0 +1,36 @@
+{
+  "url": "https://techinsights.manisuec.com/index.xml",
+  "posts": [
+    {
+      "link": "https://techinsights.manisuec.com/general/indirect-prompt-injection/",
+      "title": "Indirect Prompt Injection: A Backend Defense Guide",
+      "description": "Ask most security teams about prompt injection and you get a version of the same answer: they have a guardrail, they red-team the model, they trained it to refuse. Every one of those defenses points at the prompt. The attacks have moved to the backend. Language models could be tricked in 2024 too. What has changed since is where the tricking happens. Attackers relocated to the data plane, the layer behind the prompt where the model ingests documents, calls tools, browses the web, executes code,",
+      "date": "2026-12-16",
+      "topics": [
+        "ai-security",
+        "security"
+      ],
+      "description_html": "<p>Ask most security teams about prompt injection and you get a version of the same answer: they have a guardrail, they red-team the model, they trained it to refuse. Every one of those defenses points at the prompt. The attacks have moved to the backend.</p> <p><img src=\"https://res.cloudinary.com/dkiurfsjm/image/upload/v1797488982/hero-a-blueprint_pweogq.jpg\" alt=\"prompt injection attack\"></p> <p>Language models could be tricked in 2024 too. What has changed since is where the tricking happens. Attackers relocated to the data plane, the layer behind the prompt where the model ingests documents, calls tools, browses the web, executes code,…</p>"
+    },
+    {
+      "link": "https://techinsights.manisuec.com/mongodb/mongoose-cursor-lean-streaming/",
+      "title": "Mongoose cursor() with lean(): Stream Large Collections",
+      "description": "The classic way this goes wrong is a nightly export or backfill. It runs fine for months, then one night it dies with JavaScript heap out of memory . Nobody changed the code. The collection just grew past what await Order.find({}) can hold in one array. The fix is two method calls and a loop. Chain .lean().cursor() on the query and iterate it with for await...of , and the job reads the same collection in a few hundred megabytes instead of a gigabyte. Everything below was run on Mongoose 9.13.4 (",
+      "date": "2026-12-14",
+      "topics": [
+        "mongodb"
+      ],
+      "description_html": "<p>The classic way this goes wrong is a nightly export or backfill. It runs fine for months, then one night it dies with <code>JavaScript heap out of memory</code>. Nobody changed the code. The collection just grew past what <code>await Order.find({})</code> can hold in one array.</p> <p>The fix is two method calls and a loop. Chain <code>.lean().cursor()</code> on the query and iterate it with <code>for await...of</code>, and the job reads the same collection in a few hundred megabytes instead of a gigabyte.</p> <p><img src=\"https://res.cloudinary.com/dkiurfsjm/image/upload/v1796897814/mongoose_sub_document_mfghr2.png\" alt=\"mongoose cursor lean streaming\"></p> <p>Everything below was run on Mongoose 9.13.4 (dr…</p>"
+    },
+    {
+      "link": "https://techinsights.manisuec.com/mongodb/mongoose-subdocument-id-false/",
+      "title": "Mongoose Subdocument _id: false: Defaults and Gotchas",
+      "description": "Save a Place with a geo: { lat, lng } field and a list of tags, then look at the stored document. The coordinates have their own _id . So does every tag. Nobody asked for those ObjectIds, and on a document that is really just a name and a few points they can outweigh the data. The fix is one line, and it is easy to put in the wrong place. Pass { _id: false } as the options argument of the child schema: javascript Copy const geoSchema = new Schema ({ lat : Number , lng : Number }, { _id : false }",
+      "date": "2026-12-09",
+      "topics": [
+        "ruby-on-rails"
+      ],
+      "description_html": "<p>Save a <code>Place</code> with a <code>geo: { lat, lng }</code> field and a list of tags, then look at the stored document. The coordinates have their own <code>_id</code>. So does every tag. Nobody asked for those ObjectIds, and on a document that is really just a name and a few points they can outweigh the data.</p> <p><img src=\"https://res.cloudinary.com/dkiurfsjm/image/upload/v1796897814/mongoose_sub_document_mfghr2.png\" alt=\"mongoose subdocument _id\"></p> <p>The fix is one line, and it is easy to put in the wrong place. Pass <code>{ _id: false }</code> as the options argument of the child schema:</p> javascript Copy <pre><code>const geoSchema = new Schema({ lat: Number, lng: Number }, { _id: false });</code></pre> <p>Eve…</p>"
+    }
+  ]
+}

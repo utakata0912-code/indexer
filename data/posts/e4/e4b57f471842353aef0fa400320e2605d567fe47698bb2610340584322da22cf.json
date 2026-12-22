@@ -1,0 +1,39 @@
+{
+  "url": "https://datasystemreviews.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://datasystemreviews.com/cloudflare-d1-relational-data-cache.html",
+      "title": "Cloudflare D1 as a cache for globally distributed Django apps",
+      "description": "In this article, I show that Cloudflare D1 can be used to create a globally distributed, eventually consistent data cache for Python applications. To summarize, I was able to increase a Django server's request throughput by 554% and decrease it's latency by 87%: Cloudflare D1 Django app latency Full-size image ↗ Cloudflare D1 Django app throughput Full-size image ↗ Those tests were conducted in the following test situation: Django server and users are in Australia. Central authoritative database",
+      "date": "2026-10-19",
+      "topics": [
+        "cloudflare"
+      ],
+      "description_html": "<p>In this article, I show that <a href=\"https://developers.cloudflare.com/d1/\">Cloudflare D1</a> can be used to create a globally distributed, eventually consistent data cache for Python applications.</p> <p>To summarize, I was able to increase a Django server's request throughput by 554% and decrease it's latency by 87%:</p> <p><a href=\"https://cdn.datasystemreviews.com/assets/img/uploads/ec191da6-0fde-49b1-8168-e524fa1bc854.png\"><img src=\"https://cdn.datasystemreviews.com/assets/img/uploads/ec191da6-0fde-49b1-8168-e524fa1bc854.png\" alt=\"Cloudflare D1 Django app latency\"></a>Cloudflare D1 Django app latency<a href=\"https://cdn.datasystemreviews.com/assets/img/uploads/ec191da6-0fde-49b1-8168-e524fa1bc854.png\">Full-size image ↗</a></p> <p><a href=\"https://cdn.datasystemreviews.com/assets/img/uploads/b900ccb6-e2d5-4160-a044-5a749d8949bf.png\"><img src=\"https://cdn.datasystemreviews.com/assets/img/uploads/b900ccb6-e2d5-4160-a044-5a749d8949bf.png\" alt=\"Cloudflare D1 Django app throughput\"></a>Cloudflare D1 Django app throughput<a href=\"https://cdn.datasystemreviews.com/assets/img/uploads/b900ccb6-e2d5-4160-a044-5a749d8949bf.png\">Full-size image ↗</a></p> <p>Those tests were conducted in the following test situation:</p> <ul> <li>Django server and users are in Australia.</li> <li>Central authoritative database i…</li></ul>"
+    },
+    {
+      "link": "https://datasystemreviews.com/columnar-vs-row-storage.html",
+      "title": "Columnar VS Row Storage In Databases",
+      "description": "Row VS column storage visualization Full-size image ↗ Whenever you hear a table or database called \"row oriented\", \"columnar\", or basically any terminology suggesting that it is written via rows or columns, they are specifying the way that the database stores data. If you think about a spinning hard drive, or even an array holding an SSD's memory addresses, both are ultimately one dimensional. At some point, all of our data has to be laid out in a linear order. If we write it in a row-oriented f",
+      "date": "2026-04-15",
+      "topics": [
+        "databases",
+        "data",
+        "database-tables"
+      ],
+      "description_html": "<p><a href=\"https://cdn.datasystemreviews.com/assets/img/row-vs-column-storage/row-vs-column-storage.png\"><img src=\"https://cdn.datasystemreviews.com/assets/img/row-vs-column-storage/row-vs-column-storage.png\" alt=\"Row VS column storage visualization\"></a>Row VS column storage visualization<a href=\"https://cdn.datasystemreviews.com/assets/img/row-vs-column-storage/row-vs-column-storage.png\">Full-size image ↗</a></p> <p>Whenever you hear a table or database called \"row oriented\", \"columnar\", or basically any terminology suggesting that it is written via rows or columns, they are specifying the way that the database stores data.</p> <p>If you think about a spinning hard drive, or even an array holding an SSD's memory addresses, both are ultimately one dimensional. At some point, all of our data has to be laid out in a linear order. If we write it in a row-oriented fa…</p>"
+    },
+    {
+      "link": "https://datasystemreviews.com/fastest-open-source-databases.html",
+      "title": "Fastest Open-Source Databases",
+      "description": "Fastest open-source databases Full-size image ↗ PostgreSQL, MySQL, and MariaDB are the most popular open-source relational databases. This article compares the performance of these systems using Reserva , a custom benchmarking tool I created to simulate a high volume digital payments system. My tests show that PostgreSQL is the fastest of the bunch. PostgreSQL is 55% faster than MariaDB in my custom Reserva benchmark. PostgreSQL is 474% faster than MySQL in my custom Reserva benchmark. MariaDB i",
+      "date": "2024-11-09",
+      "topics": [
+        "mysql",
+        "databases",
+        "database-performance"
+      ],
+      "description_html": "<p><a href=\"https://cdn.datasystemreviews.com/assets/img/fastest-open-source-databases/fastest-open-source-databases-reserva-benchmark.png\"><img src=\"https://cdn.datasystemreviews.com/assets/img/fastest-open-source-databases/fastest-open-source-databases-reserva-benchmark.png\" alt=\"Fastest open-source databases\"></a>Fastest open-source databases<a href=\"https://cdn.datasystemreviews.com/assets/img/fastest-open-source-databases/fastest-open-source-databases-reserva-benchmark.png\">Full-size image ↗</a></p> <p>PostgreSQL, MySQL, and MariaDB are the most popular open-source relational databases. This article compares the performance of these systems using <a href=\"https://github.com/calmitchell617/reserva\">Reserva</a>, a custom benchmarking tool I created to simulate a high volume digital payments system.</p> <p>My tests show that PostgreSQL is the fastest of the bunch.</p> <ul> <li>PostgreSQL is 55% faster than MariaDB in my custom Reserva benchmark.</li> <li>PostgreSQL is 474% faster than MySQL in my custom Reserva benchmark.</li> <li>MariaDB is…</li></ul>"
+    }
+  ]
+}

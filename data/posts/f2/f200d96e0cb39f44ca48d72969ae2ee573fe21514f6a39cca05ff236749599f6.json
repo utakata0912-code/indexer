@@ -1,0 +1,35 @@
+{
+  "url": "https://fossjon.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://fossjon.wordpress.com/2026/12/07/sv-practically-predicting-the-future/",
+      "title": "SV Practically Predicting The Future",
+      "description": "My life has basically become a mix between Office Space and Groundhog Day…",
+      "date": "2026-12-08",
+      "topics": [
+        "predictions"
+      ],
+      "description_html": "My life has basically become a mix between Office Space and Groundhog Day…"
+    },
+    {
+      "link": "https://fossjon.wordpress.com/2026/12/05/compile-openssl-openssh-on-macos/",
+      "title": "Compile OpenSSL + OpenSSH On MacOS",
+      "description": "So right now between MacOS and Ubuntu LTS and Ubuntu Latest – SSH PQ keys are a bit of a mess. MacOS and Ubuntu Latest have the postfix @openssh.com appended to the key type name which is rejected by Ubuntu LTS and now OpenSSH has removed that postfix in the latest source code. And to make matters worse, the MLDSA 44 key should really be upgrade to 87 which I believe I read that OpenSSH is also trying to work on now. Anyway, to compile the latest OpenSSH on MacOS to get the latest key types for",
+      "date": "2026-12-06",
+      "topics": [
+        "ssh"
+      ],
+      "description_html": " <p>So right now between MacOS and Ubuntu LTS and Ubuntu Latest – SSH PQ keys are a bit of a mess. MacOS and Ubuntu Latest have the postfix @openssh.com appended to the key type name which is rejected by Ubuntu LTS and now OpenSSH has removed that postfix in the latest source code. And to make matters worse, the MLDSA 44 key should really be upgrade to 87 which I believe I read that OpenSSH is also trying to work on now.</p> <p>Anyway, to compile the latest OpenSSH on MacOS to get the latest key types for…</p>"
+    },
+    {
+      "link": "https://fossjon.wordpress.com/2026/12/04/ssh-pq/",
+      "title": "SSH PQ",
+      "description": "# ~/.ssh/config # ssh-keygen -t mldsa44-ed25519 -f ~/.ssh/id_mldsa -C \"no comment\" Host * IdentityFile ~/.ssh/id_mldsa.pem KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com PubkeyAcceptedKeyTypes +*mldsa*",
+      "date": "2026-12-05",
+      "topics": [
+        "ssh"
+      ],
+      "description_html": " <pre><code>\n# ~/.ssh/config\n# ssh-keygen -t mldsa44-ed25519 -f ~/.ssh/id_mldsa -C \"no comment\"\nHost *\n    IdentityFile ~/.ssh/id_mldsa.pem\n    KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com\n    PubkeyAcceptedKeyTypes +*mldsa*\n\n</code></pre> "
+    }
+  ]
+}

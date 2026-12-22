@@ -1,0 +1,36 @@
+{
+  "url": "https://ciuculescu.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://ciuculescu.com/posts/2026-12-15-claude-code-983-commits-0-paying-users/",
+      "title": "983 Commits With Claude Code and 0 Paying Users",
+      "description": "In eight weeks of evenings, Claude Code and I shipped 983 commits and 307 merged pull requests to Job Radar, a Next.js and Claude app that ranks remote developer jobs for each person. On December 9 I froze it with 0 paying users . Not because people said no: nobody was asked . The plan was to invite five developers a workday from November 13; the invitations never started, and 265 more commits did. This series is what I’d keep and what went wrong, starting with the most expensive lesson. What di",
+      "date": "2026-12-14",
+      "topics": [
+        "commit-stats",
+        "claude-code"
+      ],
+      "description_html": "<p>In eight weeks of evenings, Claude Code and I shipped <strong>983 commits and 307 merged pull requests</strong> to Job Radar, a Next.js and Claude app that ranks remote developer jobs for each person. On December 9 I froze it with <strong>0 paying users</strong>. Not because people said no: <strong>nobody was asked</strong>. The plan was to invite five developers a workday from November 13; the invitations never started, and 265 more commits did. This series is what I’d keep and what went wrong, starting with the most expensive lesson.</p> <h2>What did…</h2>"
+    },
+    {
+      "link": "https://ciuculescu.com/posts/2026-12-06-graceful-degradation-tiers-nextjs/",
+      "title": "Graceful Degradation in Tiers for a Next.js App",
+      "description": "Graceful degradation means deciding, layer by layer, what the app does when the layer below it is slow, missing or out of budget, so a visitor gets a smaller app instead of an error page. My job dashboard, Job Radar , runs on Vercel Hobby, Neon’s free tier and GitHub Actions, and it degrades in five tiers: the CDN, a shared data cache, parts that fail alone, a demo mode without a database, and a guard that slows background work before a quota runs out . Here is each tier as it runs today, what i",
+      "date": "2026-12-05",
+      "topics": [
+        "nextjs"
+      ],
+      "description_html": "<p>Graceful degradation means deciding, layer by layer, what the app does when the layer below it is slow, missing or out of budget, so a visitor gets a smaller app instead of an error page. My job dashboard, <a href=\"https://jobs.ciuculescu.com\">Job Radar</a>, runs on Vercel Hobby, Neon’s free tier and GitHub Actions, and it degrades in five tiers: <strong>the CDN, a shared data cache, parts that fail alone, a demo mode without a database, and a guard that slows background work before a quota runs out</strong>. Here is each tier as it runs today, what it…</p>"
+    },
+    {
+      "link": "https://ciuculescu.com/posts/2026-11-28-ai-crawlers-vercel-hobby-cpu/",
+      "title": "AI Crawlers Were Eating My Vercel Hobby CPU",
+      "description": "A crawler walking every job page of a server-rendered Next.js site costs real function CPU on Vercel Hobby, and Hobby gives you 4 hours a month. I stopped the one that ignored the rules with a Vercel Firewall rule on its JA4 TLS fingerprint , which refused 6,900 of its requests in a day before any function ran. The polite AI and scraper bots got their own Disallow: / group in robots.txt , so Google and Bing still see the job pages. Here is how I found them with Hobby’s one hour of logs, and the",
+      "date": "2026-11-27",
+      "topics": [
+        "web-crawlers"
+      ],
+      "description_html": "<p>A crawler walking every job page of a server-rendered Next.js site costs real function CPU on Vercel Hobby, and Hobby gives you 4 hours a month. I stopped the one that ignored the rules with a <strong>Vercel Firewall rule on its JA4 TLS fingerprint</strong>, which refused 6,900 of its requests in a day before any function ran. The polite AI and scraper bots got their <strong>own <code>Disallow: /</code> group in robots.txt</strong>, so Google and Bing still see the job pages. Here is how I found them with Hobby’s one hour of logs, and the co…</p>"
+    }
+  ]
+}

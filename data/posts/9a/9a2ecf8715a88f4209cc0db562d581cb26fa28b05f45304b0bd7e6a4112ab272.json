@@ -1,0 +1,37 @@
+{
+  "url": "https://moritzhamann.com/feed.xml",
+  "posts": [
+    {
+      "link": "http://moritzhamann.com/blog/2026-07-26-box-drawing-glyphs-on-android.html",
+      "title": "Fixing miss-aligned monospace text in Android browsers",
+      "description": "I've recently tried to render some ASCII diagrams like the one below in a <pre> tag in HTML. While it looked fine in Neovim and in the MacOS and iOS browsers, I've noticed that on Android the boxes were slightly misaligned. │ ┌────▼─────┐ │ Phase 1 │ └────┬─────┘ │ ┌────▼─────┐ │ Phase 2 │ └────┬─────┘ │ ▼ Original : the diagram above should not align on Android devices │ ┌────▼─────┐ │ Phase 1 │ └────┬─────┘ │ ┌────▼─────┐ │ Phase 2 │ └────┬─────┘ │ ▼ Fixed : the diagram above should correctly",
+      "date": "2026-07-27",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": " <p>I've recently tried to render some ASCII diagrams like the one below in a <code>&lt;pre&gt;</code> tag in HTML. While it looked fine in Neovim and in the MacOS and iOS browsers, I've noticed that on Android the boxes were slightly misaligned. </p> <pre><code>\n     │\n┌────▼─────┐\n│  Phase 1 │\n└────┬─────┘\n     │\n┌────▼─────┐\n│  Phase 2 │\n└────┬─────┘\n     │\n     ▼     \n\n</code></pre> <p><em>Original</em>: the diagram above should <strong>not</strong> align on Android devices</p> <pre><code>     │\n┌────▼─────┐\n│  Phase 1 │\n└────┬─────┘\n     │\n┌────▼─────┐\n│  Phase 2 │\n└────┬─────┘\n     │\n     ▼     \n</code></pre> <p><em>Fixed</em>: the diagram above should <strong>correctly</strong> al…</p>"
+    },
+    {
+      "link": "http://moritzhamann.com/blog/2024-12-18-ocamllsp-in-neovim.html",
+      "title": "Neovim: Tips and tricks for OCaml's LSP server",
+      "description": "When developing OCaml projects in Neovim, the OCaml language server ( ocamllsp ) can be of great help. It should just work out of the box, however there are few tweaks you can do in order to improve your developer experience even more. First things first: Setting everything up I'm assuming you have a working OCaml and opam environment. If not, follow the steps on the official \"Getting Started\" page first. After that, let's make sure all the necessary packages are installed: $ opam install ocaml-",
+      "date": "2024-12-18",
+      "topics": [
+        "ocaml",
+        "neovim"
+      ],
+      "description_html": "<p>When developing OCaml projects in Neovim, the OCaml language server (<a href=\"https://github.com/ocaml/ocaml-lsp\">ocamllsp</a>) can be of great help. It should just work out of the box, however there are few tweaks you can do in order to improve your developer experience even more.</p> <h2>First things first: Setting everything up</h2> <p>I'm assuming you have a working OCaml and opam environment. If not, follow the steps on the official <a href=\"https://ocaml.org/install\">\"Getting Started\"</a> page first.</p> <p>After that, let's make sure all the necessary packages are installed:</p> <pre><code>$ opam install ocaml-ls…</code></pre>"
+    },
+    {
+      "link": "http://moritzhamann.com/blog/2024-10-27-logging-in-neovim.html",
+      "title": "Neovim: Logging utilities",
+      "description": "When writing a Neovim configuration or plugin, it sometimes can become annoying when trying to debug an issue. The available debug utilities are either print() or vim.notify() . In both cases (by default vim.notify() is the same as print() ), the log messes are written to :messages , which does not allow to further select or process the printed text (as far as I'm aware). Setup However, thanks to the flexibility of Neovim we can write our own logging function, which writes the output to a tempor",
+      "date": "2024-10-27",
+      "topics": [
+        "logging",
+        "neovim"
+      ],
+      "description_html": "<p>When writing a Neovim configuration or plugin, it sometimes can become annoying when trying to debug an issue. The available debug utilities are either <code>print()</code> or <code>vim.notify()</code>. In both cases (by default <code>vim.notify()</code> is the same as <code>print()</code>), the log messes are written to <code>:messages</code>, which does not allow to further select or process the printed text (as far as I'm aware).</p> <h2>Setup</h2> <p>However, thanks to the flexibility of Neovim we can write our own logging function, which writes the output to a temporary…</p>"
+    }
+  ]
+}

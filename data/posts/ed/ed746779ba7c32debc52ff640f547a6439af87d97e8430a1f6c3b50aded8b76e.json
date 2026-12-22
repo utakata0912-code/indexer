@@ -1,0 +1,35 @@
+{
+  "url": "https://causality.blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://causality.blog/essays/what-async-promised/",
+      "title": "What Async Promised and What it Delivered",
+      "description": "OS threads carry overhead: an operating system thread reserves virtual address space for its stack and takes on the order of tens of microseconds to create on modern Linux. (edit Apr 27: The original “roughly a millisecond”, and “megabyte of stack space” conflated virtual reservation with physical memory commitment. Thanks to ibraheemdev, jemfinch, eklitzke on HN) Context switches happen in kernel space and burn CPU cycles, and O(n) readiness polling (select, poll) add up at scale. A server hand",
+      "date": "2026-04-21",
+      "topics": [
+        "multi-threading",
+        "async-programming",
+        "concurrency"
+      ]
+    },
+    {
+      "link": "https://causality.blog/essays/the-isolation-trap/",
+      "title": "The Isolation Trap",
+      "description": "We’re continuing to look at the state of concurrency in programming languages and identifying what’s wrong with it. As a reminder, in Message Passing Is Shared Mutable State I argued that Go’s channels are shared mutable state with extra steps. But you may think Go’s channels aren’t true message passing. The honor for “best case for message passing” probably falls to Erlang. So let’s look at Erlang. The Best Case The actor model has been a signficantly influential idea in concurrent programming",
+      "date": "2026-03-09",
+      "topics": [
+        "concurrency",
+        "golang"
+      ]
+    },
+    {
+      "link": "https://causality.blog/essays/message-passing-is-shared-mutable-state/",
+      "title": "Message Passing Is Shared Mutable State",
+      "description": "Something about the way we write concurrent programs has always felt wrong to me. When I pick up a new language and look at its concurrency model I get the same uneasy feeling. The APIs change, the terminology changes, but the underlying patterns look strangely familiar. Maybe you’ve felt this too. The tools get better, the abstractions get nicer, but the core problem never seems to go away. Any software developer who has tackled concurrency in a serious project has the battle scars of dealing w",
+      "date": "2026-02-20",
+      "topics": [
+        "concurrency"
+      ]
+    }
+  ]
+}

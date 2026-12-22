@@ -1,0 +1,38 @@
+{
+  "url": "https://madelinecaples.hashnode.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://madelinecaples.hashnode.dev/vue-hydration-mismatches",
+      "title": "Vue Hydration Mismatches",
+      "description": "Intro: What does SSR do & what problem does it solve? SSR (Server Side Rendering) generates the full HTML of a page on the server before sending it to the browser. This prevents slow initial page loads and poor SEO (Search Engine Optimization). SSR improves on the alternative rendering model: Client Side Rendering (CSR). In this model, the browser first loads a blank page which gets filled once the bundled JavaScript arrives. This hurts SEO because server side crawlers have no server-generated H",
+      "date": "2026-08-12",
+      "topics": [
+        "frontend"
+      ],
+      "description_html": "<h2>Intro: What does SSR do &amp; what problem does it solve?</h2> <p>SSR (Server Side Rendering) generates the full HTML of a page on the server before sending it to the browser. This prevents slow initial page loads and poor SEO (Search Engine Optimization). SSR improves on the alternative rendering model: Client Side Rendering (CSR). In this model, the browser first loads a blank page which gets filled once the bundled JavaScript arrives. This hurts SEO because server side crawlers have no server-generated H…</p>"
+    },
+    {
+      "link": "https://madelinecaples.hashnode.dev/learning-at-ruby-conf-a-workflow-for-ai-assisted-study",
+      "title": "Learning at Ruby Conf: A Workflow For AI Assisted Study",
+      "description": "This week I have had the delightful pleasure of attending my first Ruby Conf in Las Vegas, Nevada. At the conference there was much discussion, amongst speakers and attendees alike, on the future of Ruby and developer work with the fast adoption rate of AI. This question has been a personal and professional one for me as well, as I’ve reflected on the place AI has taken in my own learning flow. Since AI can write working code from a single prompt, I'd like to suggest in this article that the fut",
+      "date": "2026-07-19",
+      "topics": [
+        "using-ai",
+        "ai-coding"
+      ],
+      "description_html": "<p>This week I have had the delightful pleasure of attending my first Ruby Conf in Las Vegas, Nevada. At the conference there was much discussion, amongst speakers and attendees alike, on the future of Ruby and developer work with the fast adoption rate of AI. This question has been a personal and professional one for me as well, as I’ve reflected on the place AI has taken in my own learning flow.</p> <p>Since AI can write working code from a single prompt, I'd like to suggest in this article that the fut…</p>"
+    },
+    {
+      "link": "https://madelinecaples.hashnode.dev/javascript-essentials-the-temporal-dead-zone",
+      "title": "Javascript Essentials: the Temporal Dead Zone",
+      "description": "Introducing the TDZ Is the title of this article from a Star Trek episode? In fact, the Temporal Dead Zone (TDZ) is a term used to describe what happens to a variable that is hoisted but not initialized during the creation phase by the Javascript engine. Let's look at the following code: let x = 1; function mySuperCoolFunction() { console.log(x); let x = 2; } mySuperCoolFunction(); Here's the question - what will calling mySuperCoolFunction log, and why? 1 2 error In order to understand the answ",
+      "date": "2026-07-01",
+      "topics": [
+        "variable-scope",
+        "javascript",
+        "programming-languages"
+      ],
+      "description_html": "<h2>Introducing the TDZ</h2> <p>Is the title of this article from a Star Trek episode? In fact, the Temporal Dead Zone (TDZ) is a term used to describe what happens to a variable that is hoisted but not initialized during the creation phase by the Javascript engine.</p> <p>Let's look at the following code:</p> <pre><code>let x = 1; \n\nfunction mySuperCoolFunction() {\n    console.log(x); \n    let x = 2; \n}\n\nmySuperCoolFunction(); \n</code></pre> <p>Here's the question - what will calling <code>mySuperCoolFunction</code> log, and why?</p> <ul> <li><p>1</p> </li> <li><p>2</p> </li> <li><p>error</p> </li> </ul> <p>In order to understand the answ…</p>"
+    }
+  ]
+}

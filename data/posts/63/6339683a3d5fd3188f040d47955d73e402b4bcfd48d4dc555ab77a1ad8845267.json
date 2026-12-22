@@ -1,0 +1,39 @@
+{
+  "url": "https://vxlang.org/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://vxlang.org/blog/a-private-field-is-all-a-capability-needs.html",
+      "title": "A private field is all a capability needs",
+      "description": "In Vx, a function can open a file only when its caller passes it a &Files, so no code may make a Files out of nothing. Until now, each capability type in std declared invariant true to get that rule, because only a type with an invariant was safe from mlir! blocks and safe extern functions. Now a private field is enough (#5515). Code that cannot set a field of a struct cannot make the struct: not with a struct literal, not with an mlir! block, even in unsafe, and not through a safe extern functi",
+      "date": "2026-12-20",
+      "topics": [
+        "c++",
+        "structs"
+      ],
+      "description_html": "In Vx, a function can open a file only when its caller passes it a &amp;Files, so no code may make a Files out of nothing. Until now, each capability type in std declared invariant true to get that rule, because only a type with an invariant was safe from mlir! blocks and safe extern functions. Now a private field is enough (#5515). Code that cannot set a field of a struct cannot make the struct: not with a struct literal, not with an mlir! block, even in unsafe, and not through a safe extern functi…"
+    },
+    {
+      "link": "https://vxlang.org/blog/why-we-want-post-quantum-cryptography-in-vx.html",
+      "title": "Why we want post-quantum cryptography in Vx",
+      "description": "Shor's algorithm will break RSA and elliptic-curve cryptography on a large quantum computer, and an attacker can record traffic today and decrypt it later. NIST published ML-KEM, ML-DSA and SLH-DSA in 2024, OpenSSH 10.0 uses a hybrid ML-KEM key exchange by default, and IR 8547 deprecates RSA and elliptic curves after 2030. Grover's algorithm gives search only a square-root speedup, so SAT stays exponential as far as anyone knows, and a quantum search gives no certificate for an unsat answer. Pos",
+      "date": "2026-12-05",
+      "topics": [
+        "post-quantum",
+        "elliptic-curves",
+        "quantum"
+      ],
+      "description_html": "Shor's algorithm will break RSA and elliptic-curve cryptography on a large quantum computer, and an attacker can record traffic today and decrypt it later. NIST published ML-KEM, ML-DSA and SLH-DSA in 2024, OpenSSH 10.0 uses a hybrid ML-KEM key exchange by default, and IR 8547 deprecates RSA and elliptic curves after 2030. Grover's algorithm gives search only a square-root speedup, so SAT stays exponential as far as anyone knows, and a quantum search gives no certificate for an unsat answer. Pos…"
+    },
+    {
+      "link": "https://vxlang.org/blog/supply-chain-safety-in-the-compiler.html",
+      "title": "Supply-chain safety in the compiler",
+      "description": "Adding a third-party package in C++, Rust, Go or Python hands that package power at run time, and in C++, Rust and Python at build time too. Build scripts and procedural macros run native code on your machine during compilation, and at run time even safe Rust with #[forbid(unsafe_code)] can read environment secrets, open files, connect sockets, and start child processes. Vx closes both paths inside the compiler. Token macros keep their own file's privileges (#4214), and comptime runs inside vxc'",
+      "date": "2026-12-03",
+      "topics": [
+        "rust",
+        "supply-chain-security"
+      ],
+      "description_html": "Adding a third-party package in C++, Rust, Go or Python hands that package power at run time, and in C++, Rust and Python at build time too. Build scripts and procedural macros run native code on your machine during compilation, and at run time even safe Rust with #[forbid(unsafe_code)] can read environment secrets, open files, connect sockets, and start child processes. Vx closes both paths inside the compiler. Token macros keep their own file's privileges (#4214), and comptime runs inside vxc'…"
+    }
+  ]
+}

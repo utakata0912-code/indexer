@@ -1,0 +1,16 @@
+{
+  "url": "https://skel84.github.io/allocdb/blog/rss.xml",
+  "posts": [
+    {
+      "link": "https://skel84.github.io/allocdb/blog/allocdb-launch",
+      "title": "Building AllocDB: A Deterministic, Jepsen-Verified Resource Database via AI-Human Co-engineering",
+      "description": "The Problem Handling \"one resource, one winner\" (like concert tickets or GPU slots) is deceptively hard. Most systems use Postgres row-locks or Redis TTLs, which often leak or double-allocate during network partitions or primary failovers. The Solution: AllocDB AllocDB is a specialized database built in Rust, engineered specifically for resource allocation under high contention. It is a replicated state machine where Same Snapshot + Same WAL == Same State . Core Engineering Principles: TigerStyl",
+      "date": "2026-03-15",
+      "topics": [
+        "concurrency",
+        "memory-management"
+      ],
+      "description_html": "<p><strong>The Problem</strong> Handling \"one resource, one winner\" (like concert tickets or GPU slots) is deceptively hard. Most systems use Postgres row-locks or Redis TTLs, which often leak or double-allocate during network partitions or primary failovers.</p> <p><strong>The Solution: AllocDB</strong> AllocDB is a specialized database built in Rust, engineered specifically for resource allocation under high contention. It is a replicated state machine where <strong>Same Snapshot + Same WAL == Same State</strong>.</p> <p><strong>Core Engineering Principles:</strong></p> <ul> <li> <p><strong>TigerStyle…</strong></p></li></ul>"
+    }
+  ]
+}

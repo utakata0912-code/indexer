@@ -1,0 +1,34 @@
+{
+  "url": "https://jongalentine.com/feed/",
+  "posts": [
+    {
+      "link": "https://jongalentine.com/2026/01/02/from-manual-steps-to-one-command-automating-and-verifying-the-pathwild-data-pipeline/",
+      "title": "From Manual Steps to One Command: Automating and Verifying the PathWild Data Pipeline",
+      "description": "In my previous post , I documented how I built a sophisticated absence generation system that transformed presence-only GPS collar data into balanced training datasets. The system successfully generated over 400,000 samples across multiple datasets using different strategies and parallel processing. But running the complete workflow—from raw GPS data to training-ready features—required executing six separate scripts in the correct order, remembering command-line arguments, and manually verifying",
+      "date": "2026-01-02",
+      "topics": [
+        "testing",
+        "data-pipelines",
+        "workflows"
+      ]
+    },
+    {
+      "link": "https://jongalentine.com/2025/12/30/from-presence-to-balanced-training-data-generating-absence-points-for-pathwild/",
+      "title": "From Presence to Balanced Training Data: Generating Absence Points for PathWild",
+      "description": "In my previous post , I documented how I transformed raw GPS telemetry data from three elk tracking studies into structured training datasets. I ended with 4,650 points from South Bighorn, 94,591 from Southern GYE, and 104,913 from National Elk Refuge—all representing locations where elk were actually present. But for a binary classification model, presence data alone isn’t enough. I needed absence data: locations where elk were NOT present. This post details how I built a sophisticated absence",
+      "date": "2025-12-31",
+      "topics": []
+    },
+    {
+      "link": "https://jongalentine.com/2025/12/28/from-gps-collars-to-training-data-building-pathwilds-elk-location-dataset/",
+      "title": "From GPS Collars to Training Data: Building PathWild’s Elk Location Dataset",
+      "description": "How I transformed raw GPS telemetry data into a machine learning-ready training set for a general-purpose elk location prediction model—and how I’ll validate it on my upcoming hunt The Problem When I started building PathWild , an AI-powered platform for predicting wildlife locations, I had a clear goal: create a general-purpose model that could predict elk locations across Wyoming based on environmental conditions, terrain, and temporal factors. To validate the model, I plan to use it for my up",
+      "date": "2025-12-28",
+      "topics": [
+        "geolocation",
+        "machine-learning",
+        "gps"
+      ]
+    }
+  ]
+}

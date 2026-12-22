@@ -1,0 +1,37 @@
+{
+  "url": "https://edgl.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://edgl.dev/blog/creating-a-kernel-p4/",
+      "title": "Creating an x86_64 kernel in Rust: Part 4",
+      "description": "The frame allocator from Part 3 hands out physical frames, but the kernel can't touch one until something maps it to a virtual address. That mapping is the last piece missing before alloc works, so by the end of this part Vec , Box and String all do something useful. Writing an OS in Rust covers this ground too, in Paging Implementation and Heap Allocation , and it's the thing to read if you want an allocator written from scratch. This part is on limine and its higher half mapping instead of the",
+      "date": "2026-08-10",
+      "topics": [
+        "rust",
+        "memory-management"
+      ],
+      "description_html": "<p>The frame allocator from Part 3 hands out physical frames, but the kernel can't touch one until something maps it to a virtual address. That mapping is the last piece missing before <code>alloc</code> works, so by the end of this part <code>Vec</code>, <code>Box</code> and <code>String</code> all do something useful.</p> <p><a href=\"https://os.phil-opp.com/\">Writing an OS in Rust</a> covers this ground too, in <a href=\"https://os.phil-opp.com/paging-implementation/\">Paging Implementation</a> and <a href=\"https://os.phil-opp.com/heap-allocation/\">Heap Allocation</a>, and it's the thing to read if you want an allocator written from scratch. This part is on limine and its higher half mapping instead of the <code>b…</code></p>"
+    },
+    {
+      "link": "https://edgl.dev/blog/creating-a-kernel-p3/",
+      "title": "Creating an x86_64 kernel in Rust: Part 3",
+      "description": "Next we will add a frame allocator, needed to do proper memory mapping which will result in us having the ability to add a heap allocator for our kernel. Allowing us to use Rust's alloc crate, giving us access to Vec and more. To implement a frame allocator, we need to get a memory map, this map gives us the information of what regions of memory are usable by the kernel. Some regions of memory may be reserved by the bootloader, ACPI, or simply bad memory due to hardware damage. What the frame al",
+      "date": "2026-08-10",
+      "topics": [
+        "memory-management",
+        "rust"
+      ],
+      "description_html": "<p>Next we will add a frame allocator, needed to do proper memory mapping which will result in us having the ability to add a heap allocator for our kernel. Allowing us to use Rust's <code>alloc</code> crate, giving us access to <code>Vec</code> and more.</p> <p>To implement a frame allocator, we need to get a memory map, this map gives us the information of what regions of memory are usable by the kernel. Some regions of memory may be reserved by the bootloader, ACPI, or simply bad memory due to hardware damage.</p> <p>We will also need…</p>"
+    },
+    {
+      "link": "https://edgl.dev/blog/bal-in-ethrex/",
+      "title": "How Block Access Lists are implemented in ethrex",
+      "description": "A Block Access List is a structured, per-block record of every account and storage slot touched during execution, with the post-execution values. The top-level shape is List[AccountChanges] , one entry per touched address. It lives in two places: a new block_access_list_hash field in the block header ( keccak256(rlp.encode(bal)) ), and the BAL itself transmitted alongside the block via the Engine API. A BAL exists because of what it lets a validator do: prefetch state without speculating, execut",
+      "date": "2026-05-23",
+      "topics": [
+        "concurrency"
+      ],
+      "description_html": "<p>A <a href=\"https://eips.ethereum.org/EIPS/eip-7928\">Block Access List</a> is a structured, per-block record of every account and storage slot touched during execution, with the post-execution values. The top-level shape is <code>List[AccountChanges]</code>, one entry per touched address. It lives in two places: a new <code>block_access_list_hash</code> field in the block header (<code>keccak256(rlp.encode(bal))</code>), and the BAL itself transmitted alongside the block via the Engine API.</p> <p>A BAL exists because of what it lets a validator do: prefetch state without speculating, execute t…</p>"
+    }
+  ]
+}

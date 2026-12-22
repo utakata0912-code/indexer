@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.attacks.ai/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.attacks.ai/introducing-shard",
+      "title": "Shard: Every Finding Says How Far It Is Proven",
+      "description": "The posts on this blog so far are Lucent research on other people's code. This post is about Shard, the product, which you point at your own repository. TL;DR: Shard reads your GitHub repository and flags each flaw with its file, line and reason. Every finding carries a grade for how far it is proven. You pay per scan in Shard Tokens, with no seats and no subscription. It is in private preview; request early access . A finding you can't check is noise Read any public thread about code scanners a",
+      "date": "2026-12-06",
+      "topics": [
+        "provenance"
+      ],
+      "description_html": "<p>The posts on this blog so far are Lucent research on other people's code. This post is about Shard, the product, which you point at your own repository.</p> <blockquote> <p><strong>TL;DR:</strong> Shard reads your GitHub repository and flags each flaw with its file, line and reason. Every finding carries a grade for how far it is proven. You pay per scan in Shard Tokens, with no seats and no subscription. It is in private preview; <a href=\"https://blog.attacks.ai/shard\">request early access</a>.</p> </blockquote> <h2>A finding you can't check is noise</h2> <p>Read any public thread about code scanners an…</p>"
+    },
+    {
+      "link": "https://blog.attacks.ai/lucent-on-comfyui",
+      "title": "One Bug Made the Cut: Lucent on ComfyUI",
+      "description": "I aimed the hunter from the last post at something bigger and more popular than hermes-agent : ComfyUI , together with its companion ComfyUI-Manager . If you have not run it, ComfyUI is a node-graph editor for image and video generation: you wire nodes into a workflow (load a checkpoint, encode a prompt, sample, decode, save) and a local server executes the graph. It became the power-user's interface for Stable Diffusion and the open image and video models that followed, the tool people reach fo",
+      "date": "2026-08-11",
+      "topics": [
+        "ai-agents",
+        "images"
+      ],
+      "description_html": "<p>I aimed the hunter from the last post at something bigger and more popular than <a href=\"https://github.com/NousResearch/hermes-agent\">hermes-agent</a>: <a href=\"https://github.com/Comfy-Org/ComfyUI\"><strong>ComfyUI</strong></a>, together with its companion <a href=\"https://github.com/ltdrdata/ComfyUI-Manager\"><strong>ComfyUI-Manager</strong></a>. If you have not run it, ComfyUI is a node-graph editor for image and video generation: you wire nodes into a workflow (load a checkpoint, encode a prompt, sample, decode, save) and a local server executes the graph. It became the power-user's interface for Stable Diffusion and the open image and video models that followed, the tool people reach for w…</p>"
+    },
+    {
+      "link": "https://blog.attacks.ai/reading-any-file-in-comfyui",
+      "title": "One More Round: Reading Any File in ComfyUI",
+      "description": "The first ComfyUI writeup ended with one filed bug and a tidy \"it's well-built.\" That bothered me. A node-graph engine that runs untrusted workflow files through an unauthenticated executor rarely has exactly one real bug. It has the one you found before you got tired. So I kept the hunter grinding for several more rounds. Round four was a ten-hunter sweep over the surface the first pass under-covered. Round five narrowed to five investigators on the lower-probability gaps, and four came back em",
+      "date": "2026-08-11",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": "<p>The first <a href=\"https://github.com/Comfy-Org/ComfyUI\">ComfyUI</a> writeup ended with one filed bug and a tidy \"it's well-built.\" That bothered me. A node-graph engine that runs untrusted workflow files through an unauthenticated executor rarely has exactly one real bug. It has the one you found before you got tired. So I kept the hunter grinding for several more rounds.</p> <p>Round four was a ten-hunter sweep over the surface the first pass under-covered. Round five narrowed to five investigators on the lower-probability gaps, and four came back em…</p>"
+    }
+  ]
+}

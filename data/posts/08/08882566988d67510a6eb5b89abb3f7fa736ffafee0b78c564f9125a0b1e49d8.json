@@ -1,0 +1,39 @@
+{
+  "url": "https://kokosa.dev/feed",
+  "posts": [
+    {
+      "link": "https://kokosa.dev/blog/2026/dotfly/",
+      "title": "dotFly - a fruit fly’s brain, simulated in C#",
+      "description": "What you see above is a fruit fly flying around a living room, trying to follow a smell cloud, landing on a sugar bowl and extending its proboscis to eat. Which way to turn away from an obstacle, whether the smell is getting stronger or fading, which side the wind blows from, or whether the thing it landed on tastes of sugar is controlled by a complete central nervous system of a real fruit fly - 166,700 neurons and 24.9 million synapses, wired exactly as an electron microscope found them - simu",
+      "date": "2026-09-22",
+      "topics": [
+        "neuroscience",
+        "insects",
+        "physiology"
+      ],
+      "description_html": " <p>What you see above is a fruit fly flying around a living room, trying to follow a smell cloud, landing on a sugar bowl and extending its proboscis to eat. Which way to turn away from an obstacle, whether the smell is getting stronger or fading, which side the wind blows from, or whether the thing it landed on tastes of sugar is controlled by a <strong>complete central nervous system of a real fruit fly</strong> - 166,700 neurons and 24.9 million synapses, wired exactly as an electron microscope found them - simu…</p>"
+    },
+    {
+      "link": "https://kokosa.dev/blog/2026/zero-gc/",
+      "title": "ZeroGC: an allocate-only garbage collector for .NET",
+      "description": "A word on runtimelab first. ZeroGC lives on a feature branch of dotnet/runtimelab , the .NET team’s playground “for experimentation and exploring new ideas that may or may not make it into the main dotnet/runtime repo” . Everything there - including this project - should be treated as unsupported by Microsoft. Nothing in this post implies any kind of production-grade support, and it is not a direction of .NET development. Even if I am part of .NET team, it’s a personal experiment. Treat it as on",
+      "date": "2026-08-05",
+      "topics": [
+        "dotnet",
+        "microsoft"
+      ],
+      "description_html": "<blockquote> <p><strong>A word on <code>runtimelab</code> first.</strong> ZeroGC lives on a feature branch of <a href=\"https://github.com/dotnet/runtimelab\"><code>dotnet/runtimelab</code></a>, the .NET team’s playground <em>“for experimentation and exploring new ideas that may or may not make it into the main <code>dotnet/runtime</code> repo”</em>. Everything there - including this project - should be treated as unsupported by Microsoft. Nothing in this post implies any kind of production-grade support, and it is not a direction of .NET development. Even if I am part of .NET team, it’s a personal experiment. Treat it as one.</p>…</blockquote>"
+    },
+    {
+      "link": "https://kokosa.dev/blog/2026/dotllm/",
+      "title": "Introducing dotLLM - Building an LLM Inference Engine in C#",
+      "description": "If you’ve been building .NET applications and wanted to run LLMs locally, your options have been… limited. You could wrap llama.cpp through LLamaSharp , deal with ONNX Runtime , or orchestrate calls to external Python services. None of these are fully satisfying if you want to run LLM inference purely in .NET. So I built my own. Over the past two months I’ve been building dotLLM - a ground-up, high-performance LLM inference engine written natively in C#/.NET 10. Not a wrapper. Not bindings. A fu",
+      "date": "2026-04-14",
+      "topics": [
+        "llms",
+        "ai-coding"
+      ],
+      "description_html": " <img src=\"https://kokosa.dev/assets/img/dotllm-hero.gif\"> <p>If you’ve been building .NET applications and wanted to run LLMs locally, your options have been… limited. You could wrap <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a> through <a href=\"https://github.com/SciSharp/LLamaSharp\">LLamaSharp</a>, deal with <a href=\"https://onnxruntime.ai/docs/get-started/with-csharp.html\">ONNX Runtime</a>, or orchestrate calls to external Python services. None of these are fully satisfying if you want to run LLM inference purely in .NET.</p> <p>So I built my own.</p> <p>Over the past two months I’ve been building <a href=\"https://dotllm.dev/\">dotLLM</a> - a ground-up, high-performance LLM inference engine written natively in C#/.NET 10. Not a wrapper. Not bindings. A full…</p>"
+    }
+  ]
+}

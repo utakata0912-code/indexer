@@ -1,0 +1,36 @@
+{
+  "url": "https://alexanderzeitler.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://alexanderzeitler.com/articles/waybar-worldclock-a-simple-world-clock-for-waybar/",
+      "title": "waybar-worldclock - a simple world clock for Waybar",
+      "description": "If you use Waybar on your Linux desktop (for example with Omarchy ), you might want to see the time in different timezones without opening a browser or running extra apps. waybar-worldclock is a small utility that shows your local time in the bar and displays world times in the tooltip when you hover over it. Installation git clone https://github.com/alexzeitler/waybar-worldclock.git cd waybar-worldclock ./install This copies the worldclock script to ~/.local/bin/ and creates a default config at",
+      "date": "2026-04-03",
+      "topics": [
+        "time-zones",
+        "clocks"
+      ]
+    },
+    {
+      "link": "https://alexanderzeitler.com/articles/chrome-devtools-mcp-with-claude-code-on-linux-wayland/",
+      "title": "Setting up Chrome DevTools MCP with Claude Code on Linux (Wayland)",
+      "description": "If you are using Claude Code and want it to interact with a real browser - navigating pages, taking screenshots, clicking elements - the Chrome DevTools MCP server is the way to go. On Linux with Wayland, getting this to work requires a few extra steps. Here is what I learned. The problem The Chrome DevTools MCP server uses Puppeteer under the hood. When you add it to your Claude Code config in ~/.claude.json like this: { \"mcpServers\" : { \"chrome-devtools-npx\" : { \"type\" : \"stdio\" , \"command\" :",
+      "date": "2026-04-01",
+      "topics": [
+        "chrome",
+        "web-development"
+      ]
+    },
+    {
+      "link": "https://alexanderzeitler.com/articles/rails-diff-mcp-server-for-rails-version-diffs/",
+      "title": "Rails Diff MCP - an MCP server for Rails version diffs",
+      "description": "The problem Upgrading a Rails app from one version to the next means figuring out what changed in the default rails new output. You end up tabbing between RailsDiff in the browser, copying file names, and pasting diffs back into your editor. If you are using an AI agent to help with the upgrade, it cannot access that information on its own - you become the middleman. What Rails Diff MCP does Rails Diff MCP is an MCP server that gives your AI agent direct access to Rails version diffs. The data c",
+      "date": "2026-04-01",
+      "topics": [
+        "mcp",
+        "ruby",
+        "version-control"
+      ]
+    }
+  ]
+}

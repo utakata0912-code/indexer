@@ -1,0 +1,33 @@
+{
+  "url": "https://gtowey.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://gtowey.blogspot.com/2026/07/why-are-databases-so-hard.html",
+      "title": "Why are databases so hard?",
+      "description": "You've probably all experienced it; another outage and the database is the root cause. Why are databases such a frequent cause of problems in most tech stacks? Why can't we seem to solve these problems industry-wide? Are database engineers and database admins just bad at their jobs? Over my career as a database reliability engineer, I've come to a conclusion which I don't see repeated often: All practical implementations have to balance the opposing concerns of correctness vs. performance & avai",
+      "date": "2026-07-29",
+      "topics": [
+        "databases",
+        "reliability"
+      ]
+    },
+    {
+      "link": "https://gtowey.blogspot.com/2026/07/is-human-writing-obsolete-in-age-of-llms.html",
+      "title": "Is human writing obsolete in the age of LLMs?",
+      "description": "No. [1] [1] This is a tongue-in-cheek attempt to demonstrate what a human can do that an LLM cannot; choose when a sarcastic one-word entry into a complicated philosophical discussion is appropriate and valid. Even if you could prompt this kind of ultra-terse summary from an LLM, there would be no point. The prompt would take more work than the output here, and this one-word statement is only meaningful in the context of knowing that there is a human intelligence behind it. Readers can form opin",
+      "date": "2026-07-28",
+      "topics": [
+        "ai-writing"
+      ]
+    },
+    {
+      "link": "https://gtowey.blogspot.com/2017/12/how-scary-is-enabling-semi-sync.html",
+      "title": "How Scary is Enabling Semi-Sync Replication?",
+      "description": "Semi-sync Replication is a plugin available for mysql which allows you to create more durable replication topologies. For instance you can ensure that in the event of a master crash that at least one of your replicas has all transaction currently written to the master so that when you promote, you know you're not missing any data. That's a huge simplification. What's the downside? Write speed. If a transaction on your master have to wait until a replica acknowledges it has that transaction, then",
+      "date": "2017-12-07",
+      "topics": [
+        "database-replication"
+      ]
+    }
+  ]
+}

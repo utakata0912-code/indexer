@@ -1,0 +1,36 @@
+{
+  "url": "https://mattiebee.io/feed.rss",
+  "posts": [
+    {
+      "link": "https://mattiebee.io/validating-ntrboot-boot9strap/",
+      "title": "Validating ntrboot on a boot9strapped 3DS",
+      "description": "I have been hacking around on a New Nintendo 3DS for a bit now. And, since these things are worth a li'l bit right now, and I am mucking about in its system software, I wanted a brick recovery route. All of my Nintendo 3DS systems have the boot9strap / Luma3DS setup, as recommended by 3DS Hacks Guide . Which is great--as long as nothing mucks about with the firmware partition of the NAND , boot9strap will jump over to my SD card and boot from there. Hard to break. Unless you're overwriting boot9",
+      "date": "2026-12-20",
+      "topics": [
+        "bootloaders"
+      ],
+      "description_html": "<p>I have been hacking around on a <a href=\"https://en.wikipedia.org/wiki/New_Nintendo_3DS\">New Nintendo 3DS</a> for a bit now. And, since these things are worth a li'l bit right now, and I am mucking about in its system software, I wanted a brick recovery route.</p> <p>All of my Nintendo 3DS systems have the <a href=\"https://github.com/SciresM/boot9strap\">boot9strap</a>/<a href=\"https://github.com/LumaTeam/Luma3DS\">Luma3DS</a> setup, as recommended by <a href=\"https://3ds.hacks.guide\">3DS Hacks Guide</a>. Which is great--as long as nothing mucks about with the firmware partition of the <a href=\"https://www.3dbrew.org/wiki/Flash_Filesystem#NAND_structure\">NAND</a>, boot9strap will jump over to my SD card and boot from there. Hard to break.</p> <p>Unless you're overwriting boot9stra…</p>"
+    },
+    {
+      "link": "https://mattiebee.io/new-terminal-color-scheme/",
+      "title": "My new terminal color scheme",
+      "description": "I've been poking at this one for a good while. Finally decided to release it. tl;dr: Go download it! The Mitis Iris color scheme, as released today. I discovered Root Loops a long while back (in Internet years). I became enamored with two things: The produced schemes could be really comforting and pleasant to look at. The produced schemes looked great with software assuming an 8- or 16-color palette. Like mine ! So I built one, using somewhat soft colors, and thought \"this is great\". Ham Vocke ,",
+      "date": "2026-09-12",
+      "topics": [
+        "colors"
+      ],
+      "description_html": "<p>I've been poking at this one for a good while. Finally decided to release it.</p> <p>tl;dr: <a href=\"https://mattiebee.dev/mitis-iris\">Go download it!</a></p> <img src=\"https://mattiebee.io/images/mitis-iris-screenshot.png\"> The Mitis Iris color scheme, as released today. <p>I discovered <a href=\"https://rootloops.sh/\">Root Loops</a> a long while back (in Internet years). I became enamored with two things:</p> <ol> <li> <p>The produced schemes could be really comforting and pleasant to look at.</p> </li> <li> <p>The produced schemes looked great with software assuming an 8- or 16-color palette. Like <a href=\"https://mattiebee.dev/dye\">mine</a>!</p> </li> </ol> <p>So I built one, using somewhat soft colors, and thought \"this is great\".</p> <p><a href=\"https://hamvocke.com/\">Ham Vocke</a>, c…</p>"
+    },
+    {
+      "link": "https://mattiebee.io/fix-gpg-with-pty/",
+      "title": "Fix gpg with a pty",
+      "description": "I discovered one weird trick the other day for fixing GnuPG . I sign my Git commits with my OpenPGP key . Which is great, but can be a real pain if I'm logged in to one account and using su . When GnuPG goes to ask for my passphrase, it uses some variation of pinentry . pinentry really wants the tty , and if it can't write to it, it generally blows up. The secret is to allocate a new tty, a pty . ( Setting GPG_TTY is helpful, but doesn't fix the problem--when I'm su-ing, I can't read from the tt",
+      "date": "2026-09-12",
+      "topics": [
+        "pgp",
+        "credentials"
+      ],
+      "description_html": "<p>I discovered one weird trick the other day for fixing <a href=\"https://www.gnupg.org/\">GnuPG</a>.</p> <p>I <a href=\"https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work\">sign my Git commits</a> with <a href=\"https://keys.openpgp.org/vks/v1/by-fingerprint/72A7E40011D65FEA8CDE61C77ED79DFFDC048E53\">my OpenPGP key</a>. Which is great, but can be a real pain if I'm logged in to one account and using <a>su</a>.</p> <p>When GnuPG goes to ask for my passphrase, it uses some variation of <a href=\"https://www.gnupg.org/related_software/pinentry/index.html\">pinentry</a>. pinentry really wants the <a href=\"https://en.wikipedia.org/wiki/Tty_(Unix)\">tty</a>, and if it can't write to it, it generally blows up.</p> <p>The secret is to allocate a <em>new</em> tty, a <a href=\"https://en.wikipedia.org/wiki/Pseudoterminal\">pty</a>. (<a href=\"https://www.gnupg.org/documentation/manuals/gnupg/Common-Problems.html\">Setting <code>GPG_TTY</code></a> is helpful, but doesn't fix the problem--when I'm su-ing, I can't read from the tty--it's…</p>"
+    }
+  ]
+}

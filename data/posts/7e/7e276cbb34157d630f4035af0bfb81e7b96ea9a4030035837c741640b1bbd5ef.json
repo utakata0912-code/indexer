@@ -1,0 +1,38 @@
+{
+  "url": "https://nibblestew.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://nibblestew.blogspot.com/2026/11/welcome-to-soviet-union-20-comrade.html",
+      "title": "Welcome to Soviet Union 2.0, comrade",
+      "description": "I have a former coworker who was born in the Soviet Union at a very specific time in history. He was just old enough to see the system from the inside and grasp how it works (or, more specifically, did not work) but young enough that it did not consume him. He got out fairly quickly after the collapse and is nowadays doing computer related work in \"the west\", as it were. Having seen both sides of the world order he had quite an interesting view on why the Soviet Union eventually crashed and how",
+      "date": "2026-11-22",
+      "topics": [
+        "soviet-union"
+      ],
+      "description_html": "<p>I have a former coworker who was born in the Soviet Union at a very specific time in history. He was just old enough to see the system from the inside and grasp how it works (or, more specifically, did not work) but young enough that it did not consume him. He got out fairly quickly after the collapse and is nowadays doing computer related work in \"the west\", as it were. Having seen both sides of the world order he had quite an interesting view on why the Soviet Union eventually crashed and how…</p>"
+    },
+    {
+      "link": "https://nibblestew.blogspot.com/2026/10/a-slightly-better-threadpoolexecutor-in.html",
+      "title": "A slightly better ThreadPoolExecutor in Pystd through types",
+      "description": "In the previous post we looked at a simple multithreaded task executor that behaves roughly like its Python standard library counterpart . The biggest missing feature was being able to return values from run tasks via future objects. In a fully dynamic language like Python this is fairly straightforward, whereas in a language with static typing, such as C++, things are trickier. The simplest solution is merely to make your Executor class a template, parameterized by the function you want to run.",
+      "date": "2026-10-30",
+      "topics": [
+        "python",
+        "multi-threading"
+      ],
+      "description_html": "<p>In the previous post we looked at a simple multithreaded task executor that behaves roughly like its Python standard library <a href=\"https://docs.python.org/3/library/concurrent.futures.html#threadpoolexecutor\">counterpart</a>. The biggest missing feature was being able to return values from run tasks via future objects. In a fully dynamic language like Python this is fairly straightforward, whereas in a language with static typing, such as C++, things are trickier.</p><p>The simplest solution is merely to make your Executor class a template, parameterized by the function you want to run. T…</p>"
+    },
+    {
+      "link": "https://nibblestew.blogspot.com/2026/10/implementing-simple-version-of.html",
+      "title": "Implementing a simple version of ThreadPoolExecutor in Pystd",
+      "description": "One of my favourite things in the Python standard library is the ThreadPoolExecutor . It is a very simple way to run a bunch of tasks in parallel, such as converting or repacking a whole bunch of image files from one format to another. You write a pure function that takes two arguments, the input and output file names, and does the conversion. Then you submit a bunch of tasks (basically function and argument pairs) and the executor runs them with maximal parallelism. I decided to implement this",
+      "date": "2026-10-15",
+      "topics": [
+        "multi-threading",
+        "parallel-computing",
+        "python"
+      ],
+      "description_html": "<p>One of my favourite things in the Python standard library is the <a href=\"https://docs.python.org/3/library/concurrent.futures.html#threadpoolexecutor\">ThreadPoolExecutor</a>. It is a very simple way to run a bunch of tasks in parallel, such as converting or repacking a whole bunch of image files from one format to another. You write a pure function that takes two arguments, the input and output file names, and does the conversion. Then you submit a bunch of tasks (basically function and argument pairs) and the executor runs them with maximal parallelism.</p><p>I decided to implement this in…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://lambdafoo.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://lambdafoo.com/posts/2026-11-15-curry-mode.html",
+      "title": "curry: a modern Emacs mode for Haskell",
+      "description": "curry: a modern Emacs mode for Haskell November 15, 2026 Back in April I wrote about a month of Elisp and finished by mentioning that, having experienced neocaml (a modern Emacs mode for OCaml), I'd started writing a tree-sitter powered Emacs package for Haskell. That package is curry-mode , and I'm releasing version 0.1.0 . curry-mode is a major mode for Haskell built on Emacs's built-in tree-sitter support. It provides font-locking (Emacs-speak for syntax highlighting), indentation, navigation",
+      "date": "2026-11-15",
+      "topics": [
+        "haskell"
+      ],
+      "description_html": " <h1>curry: a modern Emacs mode for Haskell</h1> November 15, 2026<p>Back in April I wrote about <a href=\"https://lambdafoo.com/posts/2026-04-23-a-month-of-elisp.html\">a month of Elisp</a> and finished by mentioning that, having experienced <a href=\"https://github.com/bbatsov/neocaml\">neocaml</a> (a modern Emacs mode for OCaml), I'd started writing a tree-sitter powered Emacs package for Haskell. That package is <a href=\"https://github.com/tmcgilchrist/curry-mode\">curry-mode</a>, and I'm releasing <a href=\"https://github.com/tmcgilchrist/curry-mode/releases/tag/v0.1.0\">version 0.1.0</a>.</p> <p>curry-mode is a major mode for Haskell built on Emacs's built-in tree-sitter support. It provides font-locking (Emacs-speak for syntax highlighting), indentation, navigation, i…</p>"
+    },
+    {
+      "link": "https://lambdafoo.com/posts/2026-09-14-more-trees-more-neocaml.html",
+      "title": "More tree-sitter, more neocaml, more elisp",
+      "description": "More tree-sitter, more neocaml, more elisp September 14, 2026 Back in April I wrote about spending a month on elisp where I created tree-sitter grammars for the OCaml mini-languages (think dune, opam and odoc) and used them to improve OCaml support in Emacs. The last few weeks I've been working on more of the same. I dug myself out of a hole after the OCaml Workshop and found some time to work on Emacs and elisp. Here's what I worked on. Parsing the .mld files people actually write odoc is the O",
+      "date": "2026-09-14",
+      "topics": [
+        "ocaml"
+      ],
+      "description_html": " <h1>More tree-sitter, more neocaml, more elisp</h1> September 14, 2026<p>Back in April I wrote about spending <a href=\"https://lambdafoo.com/posts/2026-04-23-a-month-of-elisp.html\">a month on elisp</a> where I created tree-sitter grammars for the OCaml mini-languages (think dune, opam and odoc) and used them to improve OCaml support in Emacs. The last few weeks I've been working on more of the same. I dug myself out of a hole after the OCaml Workshop and found some time to work on Emacs and elisp. Here's what I worked on.</p> <h2><a href=\"https://lambdafoo.com/posts/2026-09-14-more-trees-more-neocaml.html#parsing-the-mld-files-people-actually-write\"></a>Parsing the .mld files people actually write</h2> <p>odoc is the OC…</p>"
+    },
+    {
+      "link": "https://lambdafoo.com/posts/2026-05-01-qcheck-deriving-ocaml.html",
+      "title": "Deriving QCheck Generators for External Types in OCaml",
+      "description": "Deriving QCheck Generators for External Types in OCaml May 1, 2026 Recently I've been working on durin , a DWARF library for OCaml. I won't go into the details here but I wanted to share a property testing technique I've been using in durin. The DWARF spec is huge (version 5 is just short of 500 pages) and includes many large variant types that can be combined in different ways. To test the serialisation and deserialisation code I'm using property testing, and in particular a technique I picked",
+      "date": "2026-05-01",
+      "topics": [
+        "ocaml",
+        "compilers"
+      ],
+      "description_html": " <h1>Deriving QCheck Generators for External Types in OCaml</h1> May 1, 2026<p>Recently I've been working on <a href=\"https://github.com/tmcgilchrist/durin\">durin</a>, a DWARF library for OCaml. I won't go into the details here but I wanted to share a property testing technique I've been using in durin.</p> <p>The <a href=\"https://dwarfstd.org\">DWARF spec</a> is huge (version 5 is just short of 500 pages) and includes many large variant types that can be combined in different ways. To test the serialisation and deserialisation code I'm using property testing, and in particular a technique I picked up…</p>"
+    }
+  ]
+}

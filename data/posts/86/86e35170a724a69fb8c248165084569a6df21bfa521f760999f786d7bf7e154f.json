@@ -1,0 +1,36 @@
+{
+  "url": "https://gms.tf/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://gms.tf/wlclipsync.html",
+      "title": "Synchronizing Clipboards across two Wayland Compositors",
+      "description": "Recently, I started running a Wayland compositor inside another Wayland compositor and needed to copy-and-paste stuff between them, which doesn't work out of the box. I figured I need something that synchronizes the selections ('clipboards') of the two compositors, but I couldn't find an existing solution. I thus created wlclipsync to solve this task. Motivation ¶ Running a Wayland compositor nested inside another is great for testing purposes and special setups. For example, say you want to eva",
+      "date": "2026-10-19",
+      "topics": [
+        "copy-paste",
+        "wayland"
+      ],
+      "description_html": "<p>Recently, I started running a <a href=\"https://en.wikipedia.org/wiki/Wayland_%28protocol%29\">Wayland</a> compositor inside another Wayland compositor and needed to copy-and-paste stuff between them, which doesn't work out of the box.</p> <p>I figured I need something that synchronizes the selections ('clipboards') of the two compositors, but I couldn't find an existing solution.</p> <p>I thus created <a href=\"https://codeberg.org/gms/wlclipsync\">wlclipsync</a> to solve this task.</p> <h2>Motivation<a href=\"https://gms.tf/wlclipsync.html#motivation\">¶</a></h2> <p>Running a Wayland compositor nested inside another is great for testing purposes and special setups.</p> <p>For example, say you want to eval…</p>"
+    },
+    {
+      "link": "https://gms.tf/fosdem-2026.html",
+      "title": "FOSDEM 2026 Talks",
+      "description": "After having sampled the FOSDEM 2026 talks, these are my top five recommendations. On challenges implementing White Rabbit time synchronisation and why most FPGA kits aren't sufficient: White Rabbit for the masses: distributed coherent SDR on generic FPGA boards Interesting details on non-satellite time distribution signals such as DCF77 : Very low frequency (VLF) time and frequency transfer signal analysis using KiwiSDR recordings RISC-V design pain points from a CPU builder's point of view: RI",
+      "date": "2026-10-11",
+      "topics": [
+        "fpgas"
+      ],
+      "description_html": "<p>After having sampled the <a href=\"https://en.wikipedia.org/wiki/FOSDEM\">FOSDEM</a> 2026 talks, these are my top five recommendations.</p> <ol> <li>On challenges implementing <a href=\"https://en.wikipedia.org/wiki/White_Rabbit_Project\">White Rabbit</a> time synchronisation and why most FPGA kits aren't sufficient:<br> <a href=\"https://archive.fosdem.org/2026/schedule/event/QF8G9W-white_rabbit_for_the_masses_distributed_coherent_sdr_on_generic_fpga_boards/\">White Rabbit for the masses: distributed coherent SDR on generic FPGA boards</a></li> <li>Interesting details on non-satellite time distribution signals such as <a href=\"https://en.wikipedia.org/wiki/DCF77\">DCF77</a>:<br> <a href=\"https://archive.fosdem.org/2026/schedule/event/ELCVLE-very_low_frequency_vlf_time_and_frequency_transfer_signal_analysis_using_kiwisdr/\">Very low frequency (VLF) time and frequency transfer signal analysis using KiwiSDR recordings</a></li> <li>RISC-V design pain points from a CPU builder's point of view:<br> <a href=\"https://archive.fosdem.org/2026/schedule/event/X8TLY9-mistakes-in-riscv/\">RIS…</a></li></ol>"
+    },
+    {
+      "link": "https://gms.tf/datamash-meson.html",
+      "title": "Better Datamash Build Story with Meson",
+      "description": "This article is a small case study on introducing the Meson build tool into a legacy Autotools and Gnulib centric code base, i.e. the GNU Datamash project. With Meson, the result builds twice as fast and configures one order of magnitude faster while only requiring a few hundred lines of Meson build files. As as side-effect of this experiment the size of the executables is halved. On Datamash On Meson Motivation Configure Build Code Size On Gnulib Source Overhead Test Suite Side Effects See also",
+      "date": "2026-03-29",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "<p>This article is a small case study on introducing the <a href=\"https://en.wikipedia.org/wiki/Meson_(software)\">Meson</a> build tool into a legacy <a href=\"https://en.wikipedia.org/wiki/GNU_Autotools\">Autotools</a> and <a href=\"https://en.wikipedia.org/wiki/Gnulib\">Gnulib</a> centric code base, i.e. the <a href=\"https://www.gnu.org/software/datamash/\">GNU Datamash</a> project. With Meson, the <a href=\"https://opencommit.eu/gms/datamash/commits/branch/main\">result</a> builds twice as fast and configures one order of magnitude faster while only requiring a few hundred lines of Meson build files. As as side-effect of this experiment the size of the executables is halved.</p> <ul> <li><a href=\"https://gms.tf/datamash-meson.html#on-datamash\">On Datamash</a></li> <li><a href=\"https://gms.tf/datamash-meson.html#on-meson\">On Meson</a></li> <li><a href=\"https://gms.tf/datamash-meson.html#motivation\">Motivation</a></li> <li><a href=\"https://gms.tf/datamash-meson.html#configure\">Configure</a></li> <li><a href=\"https://gms.tf/datamash-meson.html#build\">Build</a></li> <li><a href=\"https://gms.tf/datamash-meson.html#code-size\">Code Size</a></li> <li><a href=\"https://gms.tf/datamash-meson.html#on-gnulib\">On Gnulib</a></li> <li><a href=\"https://gms.tf/datamash-meson.html#source-overhead\">Source Overhead</a></li> <li><a href=\"https://gms.tf/datamash-meson.html#test-suite\">Test Suite</a></li> <li><a href=\"https://gms.tf/datamash-meson.html#side-effects\">Side Effects</a></li> <li><a href=\"https://gms.tf/datamash-meson.html#see-also\">See also</a></li>…</ul>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://stereobooster.com/index.xml",
+  "posts": [
+    {
+      "link": "https://stereobooster.com/posts/test-pyramid-define-unit/",
+      "title": "The test pyramid is a fiction until you define 'unit'",
+      "description": "The test pyramid says: write mostly unit tests, fewer integration tests, a few end-to-end tests. That instruction means something only if “unit test” does. It has at least five definitions in circulation, and they disagree. Count one suite under two of them and you can get a pyramid and a diamond from the same tests. So “do we follow the pyramid?” has no answer until a team picks a definition. And the problem the pyramid was meant to solve, a slow and flaky suite, doesn’t need the pyramid at all",
+      "date": "2026-11-04",
+      "topics": [
+        "ancient-egypt",
+        "testing"
+      ],
+      "description_html": "<p>The test pyramid says: write mostly unit tests, fewer integration tests, a few end-to-end tests. That instruction means something only if “unit test” does. It has at least five definitions in circulation, and they disagree. Count one suite under two of them and you can get a pyramid and a diamond from the same tests.</p> <p>So “do we follow the pyramid?” has no answer until a team picks a definition. And the problem the pyramid was meant to solve, a slow and flaky suite, doesn’t need the pyramid at all…</p>"
+    },
+    {
+      "link": "https://quality.stereobooster.com/",
+      "title": "Software quality",
+      "description": "A field guide to knowing whether your software works.",
+      "date": "2026-08-29",
+      "topics": [
+        "software"
+      ],
+      "description_html": "A field guide to knowing whether your software works."
+    },
+    {
+      "link": "https://stereobooster.com/posts/playwright-and-pollyjs/",
+      "title": "Playwright and PollyJS",
+      "description": "Integration of Playwright and PollyJS. Idea : Ability to create snapshots for network the same way as Playwright provides snapshots and screenshots. By default it will capture snapshot once on the initial run and replay after. Later one would need to use special command to update snapshots: npx playwright test --update-snapshots Key code to aproximate this behavious is: const info = test . info (); let mode : MODE ; let recordIfMissing = true ; switch ( info . config . updateSnapshots ) { case '",
+      "date": "2026-01-04",
+      "topics": [
+        "npm"
+      ],
+      "description_html": "<p>Integration of Playwright and PollyJS.</p> <p><strong>Idea</strong>: Ability to create snapshots for network the same way as Playwright provides snapshots and screenshots. By default it will capture snapshot once on the initial run and replay after.</p> <p>Later one would need to use special command to update snapshots:</p> <pre><code>npx playwright test --update-snapshots\n</code></pre><p>Key code to aproximate this behavious is:</p> <pre><code>const info = test.info();\n\nlet mode: MODE;\nlet recordIfMissing = true;\nswitch (info.config.updateSnapshots) {\n case 'all':\n case 'c…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://www.vincent.frl/rss/",
+  "posts": [
+    {
+      "link": "https://www.vincent.frl/metal-gpu-acceleration-for-cuda-q/",
+      "title": "Metal GPU acceleration for CUDA-Q",
+      "description": "In April 2025 I wrote about QAOA with Classiq and NVIDIA's CUDA-Q . Back then Classiq couldn't export CUDA-Q kernels, so I translated the QASM by hand. That's history: Classiq now exports CUDA-Q kernels directly with qprog_to_cudaq_kernel . Esperanza Cuenca Gomez from NVIDIA and I wrote about what that makes possible in Quantum Computing for Finance: How High-Level Quantum Programming and GPU Acceleration Are Changing the Game . It covers portfolio optimization with QAOA and option pricing with",
+      "date": "2026-11-13",
+      "topics": [
+        "cuda",
+        "nvidia",
+        "gpu"
+      ]
+    },
+    {
+      "link": "https://www.vincent.frl/ai-programming-your-quantum-algorithms/",
+      "title": "AI programming your quantum algorithms",
+      "description": "Programming classical computers can already be extremely challenging, but programming a quantum computer may be even more difficult. Luckily, Classiq already makes this a lot easier by abstracting away a lot of the low-level gate-based programming that is typically needed. But it can still be challenging, that is why Classiq now supports AI programming agents to support your development. Let's see how to set it up VS Code. This is just a way to use it there are multiple. Step 1 - Environment set",
+      "date": "2025-08-29",
+      "topics": [
+        "quantum"
+      ]
+    },
+    {
+      "link": "https://www.vincent.frl/qaoa-with-classiq-nvidia/",
+      "title": "QAOA with Classiq & NVIDIA's CUDA-Q",
+      "description": "After visiting GTC, I was amazed by how powerful NVIDIA GPUs were for Quantum computing applications and how strong the CUDA-Q offering is. Except for a high-level programming language, CUDA-Q has many of the components to run (hybrid-)quantum algorithms efficiently on hardware and simulators. So, how would it look if we combined the high-level language and compiler of Classiq together with CUDA-Q for efficient execution? For this use case I will take the QAOA algorithm. Classiq has shown that t",
+      "date": "2025-04-14",
+      "topics": [
+        "cuda",
+        "nvidia"
+      ]
+    }
+  ]
+}

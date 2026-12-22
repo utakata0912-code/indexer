@@ -1,0 +1,31 @@
+{
+  "url": "https://elkraneo.com/rss/",
+  "posts": [
+    {
+      "link": "https://elkraneo.com/realitybox3d/",
+      "title": "RealityBox3D",
+      "description": "TL;DR: RealityBox3D runs Box3D inside RealityKit using components named after RealityKit's own physics conventions: B3PhysicsBodyComponent where you would write PhysicsBodyComponent , B3CollisionComponent , B3PhysicsRevoluteJoint , entity.b3.applyLinearImpulse , and so on... Erin Catto announced Box3D some months ago as the 3D fork of Box2D. Box3D brings some interesting features that are not currently exposed in RealityKit, such as substeps, continuous collision for bullets, rolling resistance,",
+      "date": "2026-11-11",
+      "topics": [
+        "3d-graphics"
+      ]
+    },
+    {
+      "link": "https://elkraneo.com/realitysdfphysics/",
+      "title": "RealitySDFPhysics",
+      "description": "Real-Time Collision Handling for Signed Distance Fields via Caching and Importance Sampling is Chris Giles and Sheldon Andrews' PG 2026 paper: every rigid body is a signed distance field (SDF), so gears, spikes, chairs, and concave objects collide with much more precision without being cut into convex pieces. RealityKit's physics only lets moving bodies have convex shapes ( mesh colliders are static only), so we ported the reference implementation to see it running in RealityKit. In the RealityK",
+      "date": "2026-10-23",
+      "topics": [
+        "physics",
+        "geometry"
+      ]
+    },
+    {
+      "link": "https://elkraneo.com/selection-effects-realitykit/",
+      "title": "Selection Effects for RealityKit",
+      "description": "TL;DR: a consolidated way of expressing selections, entity.components.set(SelectionEffectComponent()) , extensible effects, and a RealityKit crash workaround. Context: RealityKit Outline Selection : three passes, one PostProcessEffect , which became an SPM package, the original PostProcessOutline effect, and extended to give ARView support (after Richard Hasson's feedback). A library that worked across our projects, but using it felt off: you kept a renderer in @State , subscribed to every frame",
+      "date": "2026-10-21",
+      "topics": []
+    }
+  ]
+}

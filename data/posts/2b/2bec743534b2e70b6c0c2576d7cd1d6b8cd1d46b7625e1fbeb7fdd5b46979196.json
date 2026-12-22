@@ -1,0 +1,34 @@
+{
+  "url": "https://blog.kimiblock.top/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.kimiblock.top/2026/11/22/i18n-in-portable/",
+      "title": "Translating Portable | A Kraftland Short",
+      "description": "Portable has largely been English (Great Britain) only. While this worked fine when it was a niche project and did not have any “User Interface”, things have changed when we introduced “Dynamic Permissions”: We are introducing GNU gettext for localising Portable. This article will walk through basic principles of GNU gettext and how to translate Portable. Text Domain A text domain is several dedicated translation files stored on disk for each language. There are several file types that are worth",
+      "date": "2026-11-22",
+      "topics": [
+        "translation",
+        "programming-languages"
+      ]
+    },
+    {
+      "link": "https://blog.kimiblock.top/2026/10/30/incident-oct-23/",
+      "title": "Incident Report. 23 October, 2026",
+      "description": "Incident Overview On 23th October, 2026, the Kraftland core server experienced boot issues after a kernel upgrade. This blog covers the timeline and aftermath analysis about this incident. Timeline Due to recent security concerns, we decided to upgrade the Linux kernel. At 2026-10-23 22:15, we updated the whole server OS via pacman -Syu and called reboot afterwards. At 22:20, after waiting for several minutes and not getting an SSH shell, we noticed that something was wrong. The server has been",
+      "date": "2026-10-30",
+      "topics": [
+        "linux-kernel",
+        "booting"
+      ]
+    },
+    {
+      "link": "https://blog.kimiblock.top/2026/10/19/next-generation-logging/",
+      "title": "Next generation asynchronous logging",
+      "description": "From the very beginning of Portable, logging is always a four-tiered simple idea: We assemble a formatted String with a designated log level to dictate the importance of this message, call a specific function to send this data over standard output or error. It’s quite simple in the old bash days , both in terms of caller and worker: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 function pecho () { if [[ \" $1 \" = \"debug\" ]] && [[ \" ${PORTABLE_LOGGING} \" = \"debug\" ]]; then echo \"[Debug] $2 \" & elif [[",
+      "date": "2026-10-19",
+      "topics": [
+        "logging"
+      ]
+    }
+  ]
+}

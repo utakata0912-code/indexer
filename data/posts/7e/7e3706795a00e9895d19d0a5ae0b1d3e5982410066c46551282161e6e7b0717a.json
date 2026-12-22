@@ -1,0 +1,38 @@
+{
+  "url": "https://www.johnmaguire.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.johnmaguire.me/blog/ipv6-is-not-insecure-because-it-lacks-nat/",
+      "title": "IPv6 is not insecure because it lacks a NAT",
+      "description": "I recently saw a discussion where someone argued that IPv4 is more secure than IPv6 because \"the NAT-by-default of IPv4 effectively means that I get the benefit of a default-deny security strategy.\" This is a common misconception that I think is worth addressing. The fundamental issue here is conflating NAT (Network Address Translation) with security. NAT isn't actually a security feature—it's an address conservation mechanism that became necessary because we ran out of IPv4 addresses. (Although",
+      "date": "2026-01-20",
+      "topics": [
+        "ipv6",
+        "ip-addresses"
+      ],
+      "description_html": "<p>I recently saw a discussion where someone argued that IPv4 is more secure than IPv6 because \"the NAT-by-default of IPv4 effectively means that I get the benefit of a default-deny security strategy.\" This is a common misconception that I think is worth addressing.</p> <p>The fundamental issue here is conflating NAT (Network Address Translation) with security. NAT isn't actually a security feature—it's an address conservation mechanism that became necessary because we ran out of IPv4 addresses. (Although…</p>"
+    },
+    {
+      "link": "https://www.johnmaguire.me/blog/uncrop-ricoh-gr-iii-photos/",
+      "title": "How to uncrop Ricoh GR III, IIIx, and IV photos",
+      "description": "If you own a Ricoh GR camera then you may know about crop mode—a mode which allows you to treat the built-in lens a bit as though you had three lenses of different focal lengths by cropping the sensor's image in to one of two predefined fields of view. This can be a big help when framing a shot you plan to crop anyway, but occasionally I've found myself wishing I could recover a wider field of view than the crop mode captured. This is possible! The GR always records data from across the entire s",
+      "date": "2025-02-25",
+      "topics": [
+        "image-processing",
+        "photography"
+      ],
+      "description_html": "<p>If you own a Ricoh GR camera then you may know about crop mode—a mode which allows you to treat the built-in lens a bit as though you had three lenses of different focal lengths by cropping the sensor's image in to one of two predefined fields of view.</p> <p>This can be a big help when framing a shot you plan to crop anyway, but occasionally I've found myself wishing I could recover a wider field of view than the crop mode captured. This is possible!</p> <p>The GR always records data from across the entire s…</p>"
+    },
+    {
+      "link": "https://www.johnmaguire.me/blog/camera-connection-issues-with-android-vpns/",
+      "title": "Why Android apps can't talk to your camera when you're connected to a VPN",
+      "description": "TL;DR: When connected to a VPN app, such as Nebula, WireGuard, or Tailscale, apps designed to download photos from a camera (or otherwise interact with offline WiFi networks) may be unable to access the device's network. Some VPN apps offer the ability to exclude those apps from the VPN—otherwise, the only workaround is to temporarily disconnect from the VPN when using them. As a software engineer working on mesh overlay networks (aka VPNs) I typically have a VPN connected on my Android phone—a",
+      "date": "2025-01-09",
+      "topics": [
+        "vpn",
+        "cameras"
+      ],
+      "description_html": "<p><strong>TL;DR:</strong> When connected to a VPN app, such as Nebula, WireGuard, or Tailscale, apps designed to download photos from a camera (or otherwise interact with offline WiFi networks) may be unable to access the device's network. Some VPN apps offer the ability to exclude those apps from the VPN—otherwise, the only workaround is to temporarily disconnect from the VPN when using them.</p> <p>As a software engineer working on <a href=\"https://defined.net\">mesh overlay networks</a> (aka VPNs) I typically have a VPN connected on my Android phone—a…</p>"
+    }
+  ]
+}

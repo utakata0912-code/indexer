@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.iodev.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.iodev.org/blog/pinna-voice-satellite-os-echo/",
+      "title": "Pinna: a local voice satellite OS for the Echo and Echo Dot (2nd gen)",
+      "description": "Pinna is an open-source operating system for the Amazon Echo (2nd gen) and Echo Dot (2nd gen). It turns them into voice satellites that detect the wake word on the device and send requests to Home Assistant, or answer them on their own with the speech services and language model you pick. Version 0.5.0 came out today. The code is on GitHub under the MIT license, and the docs are at getpinna.dev . It follows from the last three Echo posts. My Echo Dot 2 ran emOS and EchoMuse , the full-size Echo",
+      "date": "2026-11-21",
+      "topics": [
+        "voice-interfaces"
+      ],
+      "description_html": "<p>Pinna is an open-source operating system for the Amazon Echo (2nd gen) and Echo Dot (2nd gen). It turns them into voice satellites that detect the wake word on the device and send requests to Home Assistant, or answer them on their own with the speech services and language model you pick. Version 0.5.0 came out today. The code is on <a href=\"https://github.com/elsbrock/pinna\">GitHub</a> under the MIT license, and the docs are at <a href=\"https://getpinna.dev/\">getpinna.dev</a>.</p> <p>It follows from the last three Echo posts. My Echo Dot 2 <a href=\"https://blog.iodev.org/blog/echo-dot-echomuse-home-assistant/\">ran emOS and EchoMuse</a>, the full-size Echo <a href=\"https://blog.iodev.org/blog/install-libreecho-amazon-echo-2nd-gen/\">ra…</a></p>"
+    },
+    {
+      "link": "https://blog.iodev.org/blog/libreecho-home-assistant-voice-latency/",
+      "title": "End-to-end Assist pipeline streaming TTS on LibreEcho",
+      "description": "My Echo 2nd Gen runs LibreEcho and works as a Home Assistant voice satellite through the ESPHome integration, and its replies were slow. Home Assistant’s history for 11-13 November shows the satellite in processing for 4.8-12 s and then in responding for 5-11 s, one after the other. The Assist pipeline can stream a reply end to end once the conversation agent starts producing tokens. Getting that stream all the way to the speaker took fixes in four places: the satellite, the Wi-Fi driver, the au",
+      "date": "2026-11-14",
+      "topics": [
+        "voice-assistants"
+      ],
+      "description_html": "<p>My Echo 2nd Gen runs LibreEcho and works as a Home Assistant voice satellite through the ESPHome integration, and its replies were slow. Home Assistant’s history for 11-13 November shows the satellite in <code>processing</code> for 4.8-12 s and then in <code>responding</code> for 5-11 s, one after the other. The Assist pipeline can stream a reply end to end once the conversation agent starts producing tokens. Getting that stream all the way to the speaker took fixes in four places: the satellite, the Wi-Fi driver, the au…</p>"
+    },
+    {
+      "link": "https://blog.iodev.org/blog/install-libreecho-amazon-echo-2nd-gen/",
+      "title": "Install LibreEcho on an Amazon Echo 2nd Gen",
+      "description": "The Echo Dot 2 conversion went well, so I bought a cheap used Echo 2nd Gen on Kleinanzeigen. It now runs LibreEcho , a standalone Linux system with a web interface for setup and control. This is the full-size 2017 Echo, model XC56PY, codename radar . The Dot in the previous post is biscuit . The Echo needs USB contacts under its base, and the unlock payloads differ between the two models. I used firebreak 1.0.0 to unlock it, then installed LibreEcho 0.14.5. The LibreEcho installation guide cover",
+      "date": "2026-11-08",
+      "topics": [
+        "software-installation"
+      ],
+      "description_html": "<p>The <a href=\"https://blog.iodev.org/blog/echo-dot-echomuse-home-assistant/\">Echo Dot 2 conversion</a> went well, so I bought a cheap used Echo 2nd Gen on Kleinanzeigen. It now runs <a href=\"https://github.com/aslater3/LibreEcho\">LibreEcho</a>, a standalone Linux system with a web interface for setup and control.</p> <p>This is the full-size 2017 Echo, model XC56PY, codename <code>radar</code>. The Dot in the previous post is <code>biscuit</code>. The Echo needs USB contacts under its base, and the unlock payloads differ between the two models.</p> <p>I used firebreak 1.0.0 to unlock it, then installed LibreEcho 0.14.5. The <a href=\"https://github.com/aslater3/LibreEcho/blob/radar-puffin-v0.14.5/docs/install/README.md\">LibreEcho installation guide</a> covers t…</p>"
+    }
+  ]
+}

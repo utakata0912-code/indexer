@@ -1,0 +1,34 @@
+{
+  "url": "https://ki-editor.org/blog/rss",
+  "posts": [
+    {
+      "link": "https://ki-editor.org/blog/loosening-definitions",
+      "title": "Loosening Definitions",
+      "description": "Ki is a terminal text editor which uses a special \"Selection Mode\" to define a small number of powerful, easily memorable, and extremely ergonomic keybindings. In Selection Mode your left hand switches which objects you're currently navigating by, be that letters, words, lines or elements within the programming language the file you're editing is written in. Meanwhile your right hand moves the cursor between the specified objects via an expanded variation of the ijkl movement scheme. Ki also use",
+      "date": "2026-04-19",
+      "topics": [
+        "text-editing"
+      ],
+      "description_html": "<p>Ki is a terminal text editor which uses a special \"Selection Mode\" to define a small number of powerful, easily memorable, and extremely ergonomic keybindings. In Selection Mode your left hand switches which objects you're currently navigating by, be that letters, words, lines or elements within the programming language the file you're editing is written in. Meanwhile your right hand moves the cursor between the specified objects via an expanded variation of the ijkl movement scheme. Ki also use…</p>"
+    },
+    {
+      "link": "https://ki-editor.org/blog/evoluation-of-delete",
+      "title": "Evolution of Delete",
+      "description": "In this article, I'll discuss how the Delete operation went through several revisions before arriving at its current behavior. Version 1: Selection mode-specific In the initial version, Delete already worked quite differently from how it works in other modal editors like Vim/Kakoune. In Vim/Kakoune, once a selection is deleted, the new selection collapses into a single-character selection. For example (assuming [ and ] represent the boundaries of a selection): foo [bar] spam After Delete, the re",
+      "date": "2026-01-10",
+      "topics": [
+        "deletion",
+        "spam"
+      ],
+      "description_html": "<p>In this article, I'll discuss how the Delete operation went through several revisions before arriving at its current behavior.</p> <h2>Version 1: Selection mode-specific<a href=\"https://ki-editor.org/blog/evoluation-of-delete#version-1-selection-mode-specific\">​</a></h2> <p>In the initial version, Delete already worked quite differently from how it works in other modal editors like Vim/Kakoune.</p> <p>In Vim/Kakoune, once a selection is deleted, the new selection collapses into a single-character selection.</p> <p>For example (assuming <code>[</code> and <code>]</code> represent the boundaries of a selection):</p> <pre><code>foo [bar] spam<br></code></pre> <p>After Delete, the r…</p>"
+    },
+    {
+      "link": "https://ki-editor.org/blog/documentation-migration",
+      "title": "Documentation Migration",
+      "description": "Ki's documentation has migrated from Rust MD Book to Docusaurus to incorporate interactive tutorials.",
+      "date": "2024-09-20",
+      "topics": [],
+      "description_html": "Ki's documentation has migrated from Rust MD Book to Docusaurus to incorporate interactive tutorials."
+    }
+  ]
+}

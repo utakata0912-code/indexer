@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.famzah.net/feed/",
+  "posts": [
+    {
+      "link": "https://blog.famzah.net/2026/04/02/how-to-limit-the-download-speed-of-a-docker-container/",
+      "title": "How to Limit the Download Speed of a Docker Container",
+      "description": "TL;DR: if a container uses the usual Docker bridge networking , you can often limit its download speed from the host with tc and a TBF qdisc . The useful detail is that the container is typically connected through a veth pair , so traffic that is incoming (download) for the container is outgoing (upload) on the host-side veth . Limiting upload is trivial because Linux shapes egress directly. Limiting download is more awkward, because the packets are already arriving from the outside world and yo",
+      "date": "2026-04-02",
+      "topics": [
+        "docker",
+        "rate-limiting"
+      ],
+      "description_html": " <p><strong>TL;DR:</strong> if a container uses the usual <a href=\"https://docs.docker.com/engine/network/\">Docker bridge networking</a>, you can often limit its download speed from the host with <a href=\"https://man7.org/linux/man-pages/man8/tc-tbf.8.html\"><code>tc</code> and a TBF qdisc</a>. The useful detail is that the container is typically connected through a <a href=\"https://man7.org/linux/man-pages/man4/veth.4.html\"><code>veth</code> pair</a>, so traffic that is incoming (download) for the container is outgoing (upload) on the host-side <code>veth</code>.</p> <p>Limiting <em>upload</em> is trivial because Linux shapes egress directly. Limiting <em>download</em> is more awkward, because the packets are already arriving from the outside world and you ca…</p>"
+    },
+    {
+      "link": "https://blog.famzah.net/2026/03/29/speed-up-ssh-connections-by-splitting-known_hosts-per-host/",
+      "title": "Speed up SSH connections by splitting known_hosts per host",
+      "description": "For a while, my mpssh runs were getting slow. I use it daily against about 1400 Linux hosts, and a trivial true command across 999 parallel SSH sessions had drifted to roughly two minutes. During the run, my desktop would get a sharp CPU spike, and the mpssh executions started interfering with interactive work. I started wondering whether newer OpenSSH packages, the growing host count, or even ssh-agent were to blame. It turned out that the biggest win was splitting my 2.1 MB ~/.ssh/known_hosts",
+      "date": "2026-03-29",
+      "topics": [
+        "ssh"
+      ],
+      "description_html": " <p>For a while, my <a href=\"https://github.com/famzah/mpssh-py\">mpssh</a> runs were getting slow. I use it daily against about 1400 Linux hosts, and a trivial <code>true</code> command across 999 parallel SSH sessions had drifted to roughly two minutes. During the run, my desktop would get a sharp CPU spike, and the mpssh executions started interfering with interactive work. I started wondering whether newer OpenSSH packages, the growing host count, or even <code>ssh-agent</code> were to blame.</p> <p>It turned out that the biggest win was splitting my 2.1 MB <code>~/.ssh/known_hosts</code>…</p>"
+    },
+    {
+      "link": "https://blog.famzah.net/2025/11/23/fix-lcp-issues-caused-by-cookiebot-on-mobile/",
+      "title": "Fix LCP issues caused by Cookiebot on Mobile",
+      "description": "Recently we added Cookiebot to our corporate website for better GDPR and privacy compliance. Immediately after that, the PageSpeed Insights Performance score for Mobile dropped from Good (green) to Needs Improvement (orange). The Desktop score was not affected at all. Digging into the details, the Largest Contentful Paint (LCP) metric was suddenly marked as Poor (red). The strange part: in reality, the website still felt just as fast as before — including the Cookiebot banner. Everything appeare",
+      "date": "2025-11-23",
+      "topics": [
+        "cookies",
+        "web-performance",
+        "performance"
+      ],
+      "description_html": " <p>Recently we added <a href=\"https://www.cookiebot.com/\">Cookiebot</a> to our corporate website for better GDPR and privacy compliance. Immediately after that, the <a href=\"https://pagespeed.web.dev/\">PageSpeed Insights</a> <strong>Performance</strong> score for <strong>Mobile</strong> dropped from <em>Good</em> (green) to <em>Needs Improvement</em> (orange). The <strong>Desktop</strong> score was not affected at all.</p> <p>Digging into the details, the <strong>Largest Contentful Paint (LCP)</strong> metric was suddenly marked as <em>Poor</em> (red).</p> <p>The strange part: in reality, the website still felt just as fast as before — including the Cookiebot banner. Everything appeare…</p>"
+    }
+  ]
+}

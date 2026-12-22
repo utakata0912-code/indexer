@@ -1,0 +1,34 @@
+{
+  "url": "https://brie.rocks/atom/",
+  "posts": [
+    {
+      "link": "https://brie.rocks/2025-book-club-selections/",
+      "title": "2025 Book Club Selections",
+      "description": "In 2025, I led an IRL book club. These are the books we read in 2025: ✨ We Solve Murders by Richard Osman No Country for Old Men by Cormac McCarthy Calculating Stars by Mary Robinette Kowal ✨ Foundryside by Robert Jackson Bennett A Flicker in the Dark by Stacy Willingham The Catcher in the Rye by J. D. Salinger ✨ The President is Missing by Bill Clinton and James Patterson Billy Summers by Stephen King An Absolutely Remarkable Thing by Hank Green ✨ The City of Brass by S. A. Chakraborty Somethin",
+      "date": "2026-01-11",
+      "topics": [
+        "reading"
+      ],
+      "description_html": "<p>In 2025, I led an IRL book club. These are the books we read in 2025:</p> <ul> <li>✨ We Solve Murders by Richard Osman</li> <li>No Country for Old Men by Cormac McCarthy</li> <li>Calculating Stars by Mary Robinette Kowal</li> <li>✨ Foundryside by Robert Jackson Bennett</li> <li>A Flicker in the Dark by Stacy Willingham</li> <li>The Catcher in the Rye by J. D. Salinger</li> <li>✨ The President is Missing by Bill Clinton and James Patterson</li> <li>Billy Summers by Stephen King</li> <li>An Absolutely Remarkable Thing by Hank Green</li> <li>✨ The City of Brass by S. A. Chakraborty</li> <li>Somethin…</li></ul>"
+    },
+    {
+      "link": "https://brie.rocks/configuring-remote-access-in-jellyfin-when-using-tailscale/",
+      "title": "Configuring remote access in Jellyfin when using Tailscale",
+      "description": "I'm using Tailscale on many of the devices in my home network, including the Raspberry Pi 5 that runs my Jellyfin server. In order to access Jellyfin via the IP assigned via Tailscale, I... Browse to localhost:8096/web/#/dashboard/networking ( Dashboard > Networking ) Add the IP addresses or netmask needed to cover the Jellyfin clients Save 📚 Related Links Jellyfin Troubleshooting Solved: remote access issues post from the Jellyfin forum Networking section of the Jellyfin post-install docs Reddi",
+      "date": "2025-07-05",
+      "topics": [
+        "tailscale",
+        "jellyfin"
+      ],
+      "description_html": "<p>I'm using <a href=\"https://tailscale.com/\">Tailscale</a> on many of the devices in my home network, including the Raspberry Pi 5 that runs my Jellyfin server. In order to access Jellyfin via the IP assigned via Tailscale, I...</p> <ol> <li>Browse to <code>localhost:8096/web/#/dashboard/networking</code> (<strong>Dashboard</strong> &gt; <strong>Networking</strong>)</li> <li>Add the IP addresses or netmask needed to cover the Jellyfin clients</li> <li><strong>Save</strong></li> </ol> <h2>📚 Related Links</h2><ul> <li><a href=\"https://jellyfin.org/docs/general/administration/troubleshooting/\">Jellyfin Troubleshooting</a></li> <li><a href=\"https://forum.jellyfin.org/t-solved-remote-access-issues\">Solved: remote access issues</a> post from the Jellyfin forum</li> <li><a href=\"https://jellyfin.org/docs/general/post-install/networking/\">Networking</a> section of the Jellyfin post-install docs</li> <li><a href=\"https://old.reddit.com/r/jellyfin/comments/xetfw4/noob_friendly_guide_to_enable_remote_access_to/\">Reddit…</a></li></ul>"
+    },
+    {
+      "link": "https://brie.rocks/sbom-generation/",
+      "title": "📦 Generating SPDX and CycloneDX SBOMs",
+      "description": "📋 Setup uv venv source .venv/bin/activate uv pip install setuptools uv run --with sbom4python sbom4python -h ✨ Usage uv run --with sbom4python sbom4python -r requirements.txt \\ --format json -o pastebin-bisque-pipeglow.json \\ --graph plz && cat plz | dot -T png -o pastebin-bisque-pipeglow.png The sbom4python tool defaults to generating SBOMs in SPDX format. Pass --sbom cyclonedx for the CycloneDX format intead. uv run --with sbom4python sbom4python -r requirements.txt \\ --format yaml -o pastebin",
+      "date": "2025-04-18",
+      "topics": [],
+      "description_html": "<h2>📋 Setup</h2><pre>uv venv\nsource .venv/bin/activate\nuv pip install setuptools\nuv run --with sbom4python sbom4python -h\n</pre> <h2>✨ Usage</h2><pre>uv run --with sbom4python sbom4python -r requirements.txt \\ \n  --format json  -o pastebin-bisque-pipeglow.json \\\n   --graph plz &amp;&amp; cat plz | dot -T png  -o pastebin-bisque-pipeglow.png\n</pre> <p>The <code>sbom4python</code> tool defaults to generating SBOMs in SPDX format. Pass <code>--sbom cyclonedx</code> for the CycloneDX format intead.</p> <pre>uv run --with sbom4python sbom4python -r requirements.txt \\\n  --format yaml  -o pastebin-b…</pre>"
+    }
+  ]
+}

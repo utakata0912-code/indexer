@@ -1,0 +1,37 @@
+{
+  "url": "http://odi.ch/weblog/atom.php",
+  "posts": [
+    {
+      "link": "http://www.odi.ch/weblog/posting.php?posting=763",
+      "title": "[Code] greetd with tuigreet",
+      "description": "The old SDDM display manager was the only thing still running X11 on my Gentoo. And I never got its Wayland support working. It's a bit odd to require X11 to run Wayland though. So I replaced it with something much simpler: greetd and tuigreet The Gentoo wiki has an article for the basic setup. The only thing not working was shutdown and reboot from tuigreet. I fixed that by using loginctl and a polkit rule that allows the greetd user to do that. /etc/greetd/config.toml: command = \"tuigreet --se",
+      "date": "2026-11-22",
+      "topics": [
+        "wayland"
+      ],
+      "description_html": "The old <a href=\"https://github.com/sddm/sddm\">SDDM</a> display manager was the only thing still running X11 on my Gentoo. And I never got its Wayland support working. It's a bit odd to require X11 to run Wayland though.<br> <br> So I replaced it with something much simpler: <a href=\"https://git.sr.ht/~kennylevinsen/greetd\">greetd</a> and <a href=\"https://github.com/tuigreet/tuigreet\">tuigreet</a><br> <br> The Gentoo wiki has an <a href=\"https://wiki.gentoo.org/wiki/Greetd\">article</a> for the basic setup.<br> <br> The only thing not working was shutdown and reboot from tuigreet.<br> <br> I fixed that by using loginctl and a polkit rule that allows the greetd user to do that.<br> <br> /etc/greetd/config.toml: <pre>command = \"tuigreet --se…</pre>"
+    },
+    {
+      "link": "http://www.odi.ch/weblog/posting.php?posting=762",
+      "title": "[Reviews] Restic is my favorite backup tool",
+      "description": "Restic deserves a shoutout. Only recently I have discovered this outstanding backup solution. It's simplicity is ingenious. It allowed my to replace my 10 year old Bacula solution in just 15 minutes! Now I have a reliable automate backup with no clicky UI, no central database that uses minimal resources. The coolest feature is its git-like storage. Files are only stored once. There is no need to distinguish between full, incremental or differential backups. Every backup is a full backup, but sto",
+      "date": "2026-05-03",
+      "topics": [
+        "backups",
+        "data-storage",
+        "files"
+      ],
+      "description_html": "<a href=\"https://restic.net/\">Restic</a> deserves a shoutout. Only recently I have discovered this outstanding backup solution. It's simplicity is ingenious. It allowed my to replace my 10 year old <a href=\"https://www.bacula.org/\">Bacula</a> solution in just 15 minutes! Now I have a reliable automate backup with no clicky UI, no central database that uses minimal resources.<br> <br> The coolest feature is its git-like storage. Files are only stored once. There is no need to distinguish between full, incremental or differential backups. Every backup is a full backup, but sto…"
+    },
+    {
+      "link": "http://www.odi.ch/weblog/posting.php?posting=761",
+      "title": "[Code] Creating a kernel source diff",
+      "description": "When you roll your own kernel and frequently update it to the current stable version from git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable.git , then this script may be helpful. It creates the diff from the currently running kernel version to the latest stable one. You can easily apply it to your build source tree with: patch -p1 <~/patch.diff #!/bin/bash REPO=~/code/linux-stable OUT=~/patch.diff cd \"${REPO}\" || exit 1 [ -d .git ] || { echo \"${REPO} is not a git repo\" >&2 exit 1",
+      "date": "2022-06-09",
+      "topics": [
+        "linux-kernel"
+      ],
+      "description_html": "When you roll your own kernel and frequently update it to the current stable version from <code>git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable.git</code>, then this script may be helpful. It creates the diff from the currently running kernel version to the latest stable one. You can easily apply it to your build source tree with: <code>patch -p1 &lt;~/patch.diff</code><br> <pre>#!/bin/bash\nREPO=~/code/linux-stable\nOUT=~/patch.diff\ncd \"${REPO}\" || exit 1\n[ -d .git ] || {\n  echo \"${REPO} is not a git repo\" &gt;&amp;2\n  exit 1…</pre>"
+    }
+  ]
+}

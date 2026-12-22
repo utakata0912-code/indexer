@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.urbansedlar.com/feed",
+  "posts": [
+    {
+      "link": "https://blog.urbansedlar.com/archives/49907",
+      "title": "Eclipse 2026",
+      "description": "I remember the 1999 eclipse – those were different times. Information was scarce (for a kid, at least) and equipment was hard to come by. I still tried though – equipped with my father’s Praktica camera, a 200mm lens and a DIY mylar filter, but I managed to miss the totality by a couple of kilometers. This year was the first time since 1999 that it happened in the continental Europe again. But, aptly for the current times, it also felt like an instant meal, with last minute orders of glasses and",
+      "date": "2026-08-16",
+      "topics": [
+        "solar-eclipses"
+      ],
+      "description_html": " <p>I remember the 1999 eclipse – those were different times. Information was scarce (for a kid, at least) and equipment was hard to come by. I still tried though – equipped with my father’s Praktica camera, a 200mm lens and a DIY mylar filter, but I managed to miss the totality by a couple of kilometers. </p> <p>This year was the first time since 1999 that it happened in the continental Europe again.</p> <img src=\"https://blog.urbansedlar.com/wp-content/uploads/2026/08/Screenshot-2026-08-16-at-23.14.15-1024x699.png\" alt=\"\"> <p>But, aptly for the current times, it also felt like an instant meal, with last minute orders of glasses and…</p>"
+    },
+    {
+      "link": "https://blog.urbansedlar.com/archives/49880",
+      "title": "Cisco AnyConnect with TouchID on MacOS",
+      "description": "Quite annoying that AnyConnect doesn’t support TouchID on MacOS, so you need to type in your password every time. But there’s a fix: AnyConnect also has a command-line version, the util is located in /opt/cisco/anyconnect/bin/vpn It is interactive, so upon invoking you must enter your username and password This can be done by piping the username and password to the vpn utility To prevent having your password in plaintext, you can use the command-line password manager pass that saves secrets in e",
+      "date": "2023-02-08",
+      "topics": [
+        "vpn"
+      ],
+      "description_html": " <p>Quite annoying that AnyConnect doesn’t support TouchID on MacOS, so you need to type in your password every time. But there’s a fix:</p> <ul><li>AnyConnect also has a command-line version, the util is located in <code>/opt/cisco/anyconnect/bin/vpn</code></li><li>It is interactive, so upon invoking you must enter your username and password</li><li>This can be done by piping the username and password to the <code>vpn</code> utility</li><li>To prevent having your password in plaintext, you can use the command-line password manager <code>pass</code> that saves secrets in encr…</li></ul>"
+    },
+    {
+      "link": "https://blog.urbansedlar.com/archives/49854",
+      "title": "Cassandra auto-expiring data",
+      "description": "Just found a beautiful feature of Cassandra — a single update that: performs an upsert (insert or update), so there’s no need to check for existing data ensures items are unique — because we’re using a set { … } and takes care of individual item expiration: each item is valid only 2 weeks, after that it is removed, and when there are no more items left, the row is removed as well UPDATE covid_contact_tracing USING TTL 1209600 SET people_met = people_met + {'alice','charlie'} WHERE user = 'bob';",
+      "date": "2020-04-28",
+      "topics": [
+        "data-duplication"
+      ],
+      "description_html": "<p>Just found a beautiful feature of Cassandra — a single update that:</p> <ul> <li>performs an upsert (insert or update), so there’s no need to check for existing data</li> <li>ensures items are unique — because we’re using a set { … }</li> <li>and takes care of individual item expiration: each item is valid only 2 weeks, after that it is removed, and when there are no more items left, the row is removed as well</li> </ul> <blockquote> <pre>UPDATE covid_contact_tracing USING TTL 1209600 \nSET people_met = people_met + {'alice','charlie'}\nWHERE user = 'bob';</pre> </blockquote> <p>…</p>"
+    }
+  ]
+}

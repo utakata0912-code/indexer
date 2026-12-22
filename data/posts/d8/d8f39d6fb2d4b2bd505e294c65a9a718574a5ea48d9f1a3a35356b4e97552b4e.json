@@ -1,0 +1,35 @@
+{
+  "url": "https://e-mats.org/feed/",
+  "posts": [
+    {
+      "link": "https://e-mats.org/2026/03/only-applying-wtforms-validations-if-another-field-has-a-specific-value/",
+      "title": "Only applying WTForms validations if another field has a specific value",
+      "description": "When you have a WTForms field that have a radio button that can change between different field types, you might want to only apply certain validators if the field has a specific value (for example to swap between types of users, types of cars, etc.). This is a custom validator that stops validation if a specific field doesn’t have the assumed value – and can also require the field to be present (so that the field can’t just be left empty even if the other field is present). def validator_require",
+      "date": "2026-03-30",
+      "topics": [],
+      "description_html": " <p>When you have a WTForms field that have a radio button that can change between different field types, you might want to only apply certain validators if the field has a specific value (for example to swap between types of users, types of cars, etc.).</p> <p>This is a custom validator that stops validation if a specific field doesn’t have the assumed value – and can also require the field to be present (so that the field can’t just be left empty even if the other field is present).</p> <pre><code>def validator_require…</code></pre>"
+    },
+    {
+      "link": "https://e-mats.org/2026/02/checking-out-a-private-submodule-in-a-github-action-pipeline-with-a-limited-deploy-key/",
+      "title": "Checking out a private submodule in a GitHub Action pipeline with a limited deploy key",
+      "description": "I prefer to have any authentication identifiers be as narrow as possible when they’re defined in a pipeline or similar, and this proved to be a challenge when it comes to private git submodules inside a GitHub Action pipeline. A common way to solve this is by defining a personal access token (a PAT), but this has a severe limitation: it needs access to both the project you’re deploying and the external submodule. But why does that matter? Because it means that you can’t configure the PAT under a",
+      "date": "2026-02-16",
+      "topics": [
+        "github-actions",
+        "credentials",
+        "git"
+      ],
+      "description_html": " <p>I prefer to have any authentication identifiers be as narrow as possible when they’re defined in a pipeline or similar, and this proved to be a challenge when it comes to private git submodules inside a GitHub Action pipeline.</p> <p>A common way to solve this is by defining a personal access token (a PAT), but this has a severe limitation: it needs access to both the project you’re deploying and the external submodule. But why does that matter? Because it means that you can’t configure the PAT under a…</p>"
+    },
+    {
+      "link": "https://e-mats.org/2025/11/django-initial-or-submitted-values-in-manual-form-rendering/",
+      "title": "django: initial or submitted values in manual Form rendering",
+      "description": "After defining a form with initial values, we want the values to be shown to the user – but we don’t want to use Django’s built-in form rendering (.. for various reasons) – when using django templates. So if no data has been submitted, we want to get the initial value defined for the form to show to the user, but if data has been submitted, we want to show the value submitted instead. The first iteration was something like this: ExportForm(self.request.GET, initial={ 'start_datetime': utcnow(),",
+      "date": "2025-11-03",
+      "topics": [
+        "django"
+      ],
+      "description_html": " <p>After defining a form with initial values, we want the values to be shown to the user – but we don’t want to use Django’s built-in form rendering (.. for various reasons) – when using django templates.</p> <p>So if no data has been submitted, we want to get the initial value defined for the form to show to the user, but if data has been submitted, we want to show the value submitted instead.</p> <p>The first iteration was something like this:</p> <pre><code>ExportForm(self.request.GET, initial={\n    'start_datetime': utcnow(),…</code></pre>"
+    }
+  ]
+}

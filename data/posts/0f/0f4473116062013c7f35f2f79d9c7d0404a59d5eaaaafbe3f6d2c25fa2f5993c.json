@@ -1,0 +1,34 @@
+{
+  "url": "https://www.ludicon.com/castano/blog/feed/",
+  "posts": [
+    {
+      "link": "https://www.ludicon.com/castano/blog/2026/12/spark-1-5/",
+      "title": "Spark 1.5",
+      "description": "I’m excited to announce the release of Spark 1.5. This is a maintenance release focused on codec refinements, more robust behavior across mobile GPUs, better documentation, and support for two new platforms. Spark is a library of real-time GPU texture codecs. It lets you ship or generate textures in whatever form suits your application, and compress them on the device to the formats the GPU supports natively, saving memory and bandwidth. What’s new in Spark 1.5: New platforms: Nintendo Switch an",
+      "date": "2026-12-10",
+      "topics": [
+        "apache-spark"
+      ]
+    },
+    {
+      "link": "https://www.ludicon.com/castano/blog/2026/10/4-years-of-ludicon/",
+      "title": "Four years of Ludicon",
+      "description": "Last weekend marked the four-year anniversary of Ludicon. I started Ludicon because I believed that working independently would let me do my best work. Building software on my own, I can move fast, take risks, and focus on problems others don’t consider practical, or slow down and go deep into rabbit holes without having to justify myself. I’m happy with the quality of the work I’ve produced, excited about what is yet to come, but disappointed with its commercial success so far. In retrospect, 2",
+      "date": "2026-10-10",
+      "topics": [
+        "side-projects"
+      ]
+    },
+    {
+      "link": "https://www.ludicon.com/castano/blog/2026/09/encoding-render-targets-for-free-with-tile-shaders/",
+      "title": "Encoding Render Targets for Free with Tile Shaders",
+      "description": "The Spark codecs are often bandwidth-bound. The codec usually reads an uncompressed RGBA8 texture and outputs a block-compressed texture that, depending on the format, is 2–8 times smaller. Reading the input is what dominates bandwidth. When bandwidth-bound, execution stalls waiting for input data, while the GPU tries to hide that latency by overlapping loads for some blocks with computation on others. Mobile GPUs render one tile at a time and keep its data in on-chip memory to save bandwidth an",
+      "date": "2026-09-25",
+      "topics": [
+        "gpu",
+        "rendering",
+        "performance"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://blog.karmacomputing.co.uk/rss/",
+  "posts": [
+    {
+      "link": "https://blog.karmacomputing.co.uk/distributed-erlang-basics-how-do-i-ping-other-nodes/",
+      "title": "Distributed Erlang Basics - how do I ping other nodes?",
+      "description": "Books tend to leave this fun bit out. The goal is to use Erlang how it's intended, as a distributed, concurrent system. Making the easy things hard, and the hard things possible. My goal is to quickly setup n nodes (we'll do two here) and have Erlang ping them sucessfully. To simulate that, here's my /etc/hosts file: 127.0.0.1 a.com 127.0.0.1 b.com 127.0.0.1 c.com File: /etc/hosts Now, assuming you've read the \"Useful reading\" you know that the erl command accepts a -name argument, which refers",
+      "date": "2026-06-07",
+      "topics": []
+    },
+    {
+      "link": "https://blog.karmacomputing.co.uk/nvidia-smi-failed-to-initialize-nvml-driver-library-version-mismatch-nvml-library-version-535-247/",
+      "title": "nvidia-smi Failed to initialize NVML: Driver/library version mismatch NVML library version: 535.247",
+      "description": "Alternative title: \"Help I upgraded my Debian/Ubuntu Linux server and now my expensive GPU does not work, at all, why is that? Also I don't want to reboot. How can I fix this without rebooting?\" Faced with the following error: $ nvidia-smi Failed to initialize NVML: Driver/library version mismatch NVML library version: 535.247\" Short answer: You may have inadvertently, during your routine installation of updates/patched ( apt get upgrade etc) your Nvidia kernel module drivers in the process. The",
+      "date": "2026-01-16",
+      "topics": [
+        "nvidia"
+      ]
+    },
+    {
+      "link": "https://blog.karmacomputing.co.uk/qemu-system-x86-creating-an-idempotent-vm-with-ssh-enabled-via-cloud-init-and-qemu-monitor-enabled-over-tcp/",
+      "title": "qemu-system-x86 Creating an idempotent VM with SSH enabled via cloud-init and qemu monitor enabled over tcp",
+      "description": "GitHub - chrisjsimpson/qemu-system-x86_64-bootstrap-me-an-ubuntu-vm-idempotent Contribute to chrisjsimpson/qemu-system-x86_64-bootstrap-me-an-ubuntu-vm-idempotent development by creating an account on GitHub. GitHub chrisjsimpson The above repo is the result of needing/wanting to be able to quickly bootstrap an Ubuntu VM in an idempotent way. This is especially useful for validating setups/bootstraps of lower level hardware , and not having to remember every time all the various (powerful) invoc",
+      "date": "2026-01-05",
+      "topics": [
+        "virtualization",
+        "ssh"
+      ]
+    }
+  ]
+}

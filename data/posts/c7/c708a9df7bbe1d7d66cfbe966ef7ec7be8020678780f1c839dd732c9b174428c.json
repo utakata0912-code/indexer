@@ -1,0 +1,38 @@
+{
+  "url": "https://kylestratis.com/index.xml",
+  "posts": [
+    {
+      "link": "https://kylestratis.com/posts/decapitated-why-the-future-of-the-web-is-headless/",
+      "title": "Decapitated: Why The Future of the Web is Headless",
+      "description": "In the late 2000s and early 2010s, every business big and small convinced itself that it needed a mobile app. Some made sense: banking and airline apps, for instance. Some made less sense, like local dry cleaners and dentists. These ended up withering on the vine: users didn’t want 50 single-purpose destinations to sort through, they wanted to access their services in the surfaces they already used daily. Since 2024, vendors have been rolling out AI agents with the same fervor. Now every website",
+      "date": "2026-12-11",
+      "topics": [
+        "the-web",
+        "ai-agents"
+      ],
+      "description_html": "<p>In the late 2000s and early 2010s, every business big and small convinced itself that it needed a mobile app. Some made sense: banking and airline apps, for instance. Some made less sense, like local dry cleaners and dentists. These ended up withering on the vine: users didn’t want 50 single-purpose destinations to sort through, they wanted to access their services in the surfaces they already used daily.</p> <p>Since 2024, vendors have been rolling out AI agents with the same fervor. Now every website…</p>"
+    },
+    {
+      "link": "https://kylestratis.com/notes/building-docker-images-on-m1-mac-for-other-platforms/",
+      "title": "Building Docker Images on M1 Mac for Other Platforms",
+      "description": "In order to build Docker images for Lambda functions with CDK on ARM or other non-Intel platforms, but want the Lambda to be on an x86_64 platform, use the platform parameter with the from_image_asset() function. _lambda . DockerImage_function( ... code = _lambda . DockerImageCode . from_image_asset( directory = \"./lambda\" , file = \"./myservice/Dockerfile\" , platform = ecr_assets . Platform . LINUX_AMD64, ), ... ) ecr_assets is a CDK package that also needs to be imported from the main aws_cdk p",
+      "date": "2026-09-19",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<p>In order to build Docker images for Lambda functions with CDK on ARM or other non-Intel platforms, but want the Lambda to be on an x86_64 platform, use the <code>platform</code> parameter with the <code>from_image_asset()</code> function.</p> <pre><code>_lambda.DockerImage_function(\n    ...\n    code=_lambda.DockerImageCode.from_image_asset(  \n        directory=\"./lambda\",  \n        file=\"./myservice/Dockerfile\",  \n        platform=ecr_assets.Platform.LINUX_AMD64,  \n    ),\n    ...\n)\n</code></pre><p><code>ecr_assets</code> is a CDK package that also needs to be imported from the main <code>aws_cdk</code> package.</p>"
+    },
+    {
+      "link": "https://kylestratis.com/notes/strategies-for-mocking-aws-services-for-testing/",
+      "title": "Strategies for Mocking AWS Services for Testing",
+      "description": "Stubber Boto3 comes with the Stubber class, but it doesn’t work well for all calls. In those cases Moto Moto is a Python package that allows for easy mocking of AWS services. The canonical way to do this is to use the @mock_<service> decorator outside of your test function and call boto3 functions there. Moto will detect and intercept the boto3 calls. Code example from the Moto documentation: import boto3 from moto import mock_s3 from mymodule import MyModel @mock_s3 def test_my_model_save : con",
+      "date": "2026-09-19",
+      "topics": [
+        "aws",
+        "mocks",
+        "testing"
+      ],
+      "description_html": "<h2>Stubber</h2> <p>Boto3 comes with the <code>Stubber</code> class, but it doesn’t work well for all calls. In those cases</p> <h2>Moto</h2> <p>Moto is a Python package that allows for easy mocking of AWS services. The canonical way to do this is to use the <code>@mock_&lt;service&gt;</code> decorator outside of your test function and call <code>boto3</code> functions there. Moto will detect and intercept the <code>boto3</code> calls. Code example from the Moto documentation:</p> <pre><code>import boto3\nfrom moto import mock_s3\nfrom mymodule import MyModel\n\n@mock_s3\ndef test_my_model_save:\n conn…</code></pre>"
+    }
+  ]
+}

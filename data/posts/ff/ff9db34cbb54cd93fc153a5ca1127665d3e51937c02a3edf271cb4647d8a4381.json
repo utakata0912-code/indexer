@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.hardill.me.uk/feed/",
+  "posts": [
+    {
+      "link": "https://blog.hardill.me.uk/2026/12/03/email-migration/",
+      "title": "Email Migration",
+      "description": "I’ve been doing some much needed maintenance, it was finally time to move my mail server from Raspbian 10 Buster to something in active support. I’ve made the jump to Raspbian 13 Trixie and in the process also upgrading Postfix, Dovecot and Spamassassin Challenges Most of the move was pretty smooth by I hit 2 different issues I’m going to write up here, mainly for myself so I remember how I fixed them, but they may also be useful to others. NetworkManager vs NFS booting My mail server is one of",
+      "date": "2026-12-03",
+      "topics": [
+        "migrations",
+        "email"
+      ],
+      "description_html": " <p>I’ve been doing some much needed maintenance, it was finally time to move my mail server from Raspbian 10 Buster to something in active support.</p> <p>I’ve made the jump to Raspbian 13 Trixie and in the process also upgrading Postfix, Dovecot and Spamassassin</p> <h2>Challenges</h2> <p>Most of the move was pretty smooth by I hit 2 different issues I’m going to write up here, mainly for myself so I remember how I fixed them, but they may also be useful to others.</p> <h3>NetworkManager vs NFS booting</h3> <p>My mail server is one of…</p>"
+    },
+    {
+      "link": "https://blog.hardill.me.uk/2026/11/26/quick-docker-port-hack/",
+      "title": "Quick Docker Port Hack",
+      "description": "I have a docker compose file that contains a bunch of containers that make up an application. Most of the application is exposed by a Nginx reverse proxy so the only 2 ports exposed are 80 and 443 for HTTP(S) and includes being able to pass MQTT over Websockets. This works well most of the time, but if I want to debug something in the MQTT broker I need to access it’s web console. I don’t expose the web console port either directly or via the Nginx proxy as I don’t want to present any larger att",
+      "date": "2026-11-26",
+      "topics": [
+        "docker",
+        "network-ports",
+        "proxies"
+      ],
+      "description_html": " <p>I have a docker compose file that contains a bunch of containers that make up an application. Most of the application is exposed by a Nginx reverse proxy so the only 2 ports exposed are <code>80</code> and <code>443</code> for HTTP(S) and includes being able to pass MQTT over Websockets.</p> <p>This works well most of the time, but if I want to debug something in the MQTT broker I need to access it’s web console. I don’t expose the web console port either directly or via the Nginx proxy as I don’t want to present any larger att…</p>"
+    },
+    {
+      "link": "https://blog.hardill.me.uk/2026/11/15/one-syslog-to-rule-them-all/",
+      "title": "One Syslog To Rule Them All",
+      "description": "While playing with my new Thread Border Router I needed to capture it’s logs to send to the support team, luckily it came with built in remote Syslog support. To get the logs I needed I installed rsyslog on one of my Raspberry Pis and configured it to accept remote log messages by first uncommenting the following lines to make it listen for external connections # provides UDP syslog reception module(load=\"imudp\") input(type=\"imudp\" port=\"514\") # provides TCP syslog reception module(load=\"imtcp\")",
+      "date": "2026-11-15",
+      "topics": [
+        "logging"
+      ],
+      "description_html": " <p>While playing with my new <a href=\"https://blog.hardill.me.uk/2026/11/01/pulling-on-a-thread/\">Thread Border Router</a> I needed to capture it’s logs to send to the support team, luckily it came with built in remote Syslog support.</p> <p>To get the logs I needed I installed <code>rsyslog</code> on one of my Raspberry Pis and configured it to accept remote log messages by first uncommenting the following lines to make it listen for external connections</p> <pre># provides UDP syslog reception\nmodule(load=\"imudp\")\ninput(type=\"imudp\" port=\"514\")\n\n# provides TCP syslog reception\nmodule(load=\"imtcp\")…</pre>"
+    }
+  ]
+}

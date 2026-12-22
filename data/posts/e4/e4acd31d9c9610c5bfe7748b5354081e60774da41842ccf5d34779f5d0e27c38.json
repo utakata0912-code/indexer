@@ -1,0 +1,31 @@
+{
+  "url": "https://tomjn.com/feed/",
+  "posts": [
+    {
+      "link": "https://tomjn.com/2026/10/18/2026-theme-refresh/",
+      "title": "2026 Theme Refresh",
+      "description": "Surprise! I refreshed the site! I wanted to tighten things up, the old classic tomjn.com theme had gotten clunky as consecutive years took their toll. My priorities for the site have also changed significantly. I don’t need a talks post type anymore, or an archive of projects. Similarly with the rise of AI the value of individual frequent blog posts has crashed. I considered early on what co-writing with an AI regular posts would do, but realised quickly that aside from writing quality what woul",
+      "date": "2026-10-18",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": " <p>Surprise! I refreshed the site!</p> <p>I wanted to tighten things up, the old classic tomjn.com theme had gotten clunky as consecutive years took their toll.</p> <p>My priorities for the site have also changed significantly. I don’t need a talks post type anymore, or an archive of projects.</p> <p>Similarly with the rise of AI the value of individual frequent blog posts has crashed. I considered early on what co-writing with an AI regular posts would do, but realised quickly that aside from writing quality what woul…</p>"
+    },
+    {
+      "link": "https://tomjn.com/2024/02/29/filtering-blocks-when-allowed_block_types_all-is-a-boolean/",
+      "title": "Filtering Blocks When allowed_block_types_all is a boolean",
+      "description": "If you’re trying to filter which blocks are allowed in the WordPress block editor using allowed_block_types_all but the value is true/false it’s difficult to know what to do. I’ll cover every use case here: add_action( 'allowed_block_types_all', function( $blocks, \\WP_Block_Editor_Context $context ) { // what if $blocks is true/false? return $blocks; }, 10, 2 ); If It’s false This means no blocks are allowed. If you want to remove blocks then you don’t need to do anything and can return early. I",
+      "date": "2024-02-29",
+      "topics": [],
+      "description_html": " <p>If you’re trying to filter which blocks are allowed in the WordPress block editor using <code>allowed_block_types_all</code> but the value is true/false it’s difficult to know what to do. I’ll cover every use case here:</p> <pre><code>add_action( 'allowed_block_types_all', function( $blocks, \\WP_Block_Editor_Context $context ) {<br>\t// what if $blocks is true/false?<br>\treturn $blocks;<br>}, 10, 2 );</code></pre> <h2>If It’s <code>false</code></h2> <p>This means no blocks are allowed.</p> <ul> <li>If you want to remove blocks then you don’t need to do anything and can return early.</li> <li>If…</li></ul>"
+    },
+    {
+      "link": "https://tomjn.com/2021/04/05/turning-off-reusable-blocks/",
+      "title": "Turning Off Reusable Blocks",
+      "description": "Reusable blocks are great! But they can be a problem. Sadly there is no neat off button, but we can get very close. Why remove them? On a shared site with user created content, reusable blocks could be modified and manipulated maliciously. It might also be a moderation concern, with users creating lewd content in reusable blocks that then appear in the UI. Removing The Reusable Blocks Tab Gutenberg adds a reusable blocks tab to the inserter that looks like this: After some digging, it appears th",
+      "date": "2021-04-05",
+      "topics": [],
+      "description_html": " <p>Reusable blocks are great! But they can be a problem. Sadly there is no neat off button, but we can get very close.</p> <p>Why remove them? On a shared site with user created content, reusable blocks could be modified and manipulated maliciously. It might also be a moderation concern, with users creating lewd content in reusable blocks that then appear in the UI.</p> <img src=\"https://tomjn.com/wp-content/uploads/2021/04/Screenshot-2021-04-05-at-18.24.12.png\" alt=\"\"> <img src=\"https://tomjn.com/wp-content/uploads/2021/04/Screenshot-2021-04-05-at-18.29.42-1024x918.png\" alt=\"\"> <h3>Removing The Reusable Blocks Tab</h3> <p>Gutenberg adds a reusable blocks tab to the inserter that looks like this:</p> <img src=\"https://tomjn.com/wp-content/uploads/2021/04/Screenshot-2021-02-12-at-14.29.02-1024x958.png\" alt=\"\"> <p>After some digging, it appears th…</p>"
+    }
+  ]
+}

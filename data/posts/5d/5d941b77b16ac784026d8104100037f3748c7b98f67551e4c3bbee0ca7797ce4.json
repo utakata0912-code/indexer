@@ -1,0 +1,37 @@
+{
+  "url": "https://lynn.github.io/feed",
+  "posts": [
+    {
+      "link": "https://lynn.github.io/blog/pico-timers/",
+      "title": "Setting timers in simple games (feat. the frame rule)",
+      "description": "Lately I’ve been reading the disassembled source code to Super Mario Bros. , and I learned that, in its code, events are scheduled for the future in much the same way I do it when making a quick game-jam game in Lua, such as o moku e mun . It’s so simple it’s barely a system! But I like how understandable-yet-flexible it is. I’ll describe it in Lua, for use in a PICO-8 or Picotron game. It’s two lines of code! Read ‘em and weep. Timers in PICO-8 First, define a table T . I’d like to add some Lua",
+      "date": "2026-07-24",
+      "topics": [
+        "timers"
+      ],
+      "description_html": "<p>Lately I’ve been reading <a href=\"https://6502disassembly.com/nes-smb/SuperMarioBros.html\">the disassembled source code to Super Mario Bros.</a>, and I learned that, in its code, events are scheduled for the future in much the same way I do it when making a quick game-jam game in Lua, such as <a href=\"https://rose.systems/omokuemun/\">o moku e mun</a>.</p> <p>It’s so simple it’s barely a system! But I like how understandable-yet-flexible it is. I’ll describe it in Lua, for use in a PICO-8 or Picotron game. It’s two lines of code! Read ‘em and weep.</p> <h2>Timers in PICO-8</h2> <p>First, define a table <code>T</code>. I’d like to add some Lua ma…</p>"
+    },
+    {
+      "link": "https://lynn.github.io/blog/discord-server-folders/",
+      "title": "TOMLing my Discord servers",
+      "description": "I am in far too many Discord servers. I wanted to organize the folders they’re grouped in. This is really annoying to do in Discord itself, because it only lets you drag and drop them around one at a time in the left sidebar. So I did a little bit of messing around in Firefox’s Developer Tools to extract and reinsert my folder data. I’m not sure if I saved time doing all this. It would have been faster to move 80 little circles around, if a bit mind-numbing. On the plus side, I learned a thing o",
+      "date": "2026-07-23",
+      "topics": [
+        "discord",
+        "folders",
+        "firefox"
+      ],
+      "description_html": " <p>I am in far too many Discord servers. I wanted to organize the folders they’re grouped in. This is really annoying to do in Discord itself, because it only lets you drag and drop them around one at a time in the left sidebar. So I did a little bit of messing around in Firefox’s Developer Tools to extract and reinsert my folder data.</p> <p>I’m not sure if I saved time doing all this. It would have been faster to move 80 little circles around, if a bit mind-numbing. On the plus side, I learned a thing o…</p>"
+    },
+    {
+      "link": "https://lynn.github.io/blog/lahc/",
+      "title": "Late acceptance hill-climbing, a snake with a camera",
+      "description": "It’s a Saturday morning, and suddenly I wonder: what’s the most compressible list of eight distinct 8-letter English words? Let’s write some Python code. import random , re , zlib words = open ( \"/usr/share/dict/words\" ). read (). split () words = [ w for w in words if re . match ( \"^[a-z]{8}$\" , w )] N = 8 def compress ( w ): return zlib . compress ( \" \" . join ( w ). encode ( \"utf-8\" ), level = 9 ) w = random . sample ( words , N ) print ( len ( compress ( w ))) # How small can this get? Minim",
+      "date": "2026-06-13",
+      "topics": [
+        "word-games"
+      ],
+      "description_html": " <p>It’s a Saturday morning, and suddenly I wonder: what’s the most compressible list of eight distinct 8-letter English words? Let’s write some <a href=\"https://www.python.org/\">Python</a> code.</p> <pre><code>import random, re, zlib\n\nwords = open(\"/usr/share/dict/words\").read().split()\nwords = [w for w in words if re.match(\"^[a-z]{8}$\", w)]\nN = 8\n\ndef compress(w):\n    return zlib.compress(\" \".join(w).encode(\"utf-8\"), level=9)\n\nw = random.sample(words, N)\nprint(len(compress(w)))  # How small can this get?\n</code></pre> <p>Minimizing the “cost function” <code>len(compress(w))</code> is an…</p>"
+    }
+  ]
+}

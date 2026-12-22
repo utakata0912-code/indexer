@@ -1,0 +1,37 @@
+{
+  "url": "https://owen.cafe/index.xml",
+  "posts": [
+    {
+      "link": "https://owen.cafe/posts/stumpalo/",
+      "title": "A faster bump allocator for rust",
+      "description": "Say hello to stumpalo. Stumpalo is a bump allocator. Stumpalo has scoped stack support. Stumpalo is extremely fast. Stumpalo has a logo, created very hastily. Stumpalo’s logo is stumpy: Speed You’re probably using a bump allocator because you want raw allocation throughput. Let’s see how fast stumpalo is, compared to other libraries. operation stumpalo blink bumpalo alloc_u8 ✅ 1.00x 🔴 2.14x 🟠 1.54x alloc_u16 ✅ 1.00x 🔴 2.46x 🟥 2.54x alloc_u32 ✅ 1.00x 🟥 3.36x 🟥 3.34x alloc_u64 ✅ 1.00x 🟥 3.35x 🟥 3.",
+      "date": "2026-06-02",
+      "topics": [
+        "rust",
+        "benchmarks"
+      ],
+      "description_html": "<p><a href=\"https://codeberg.org/414owen/stumpalo\"><img alt=\"Badge\" src=\"https://img.shields.io/badge/codeberg-repo-blue?logo=codeberg&amp;logoColor=white\"></a> <a href=\"https://docs.rs/stumpalo/\"><img alt=\"Badge\" src=\"https://img.shields.io/docsrs/stumpalo?logo=wikibooks\"></a> <a href=\"https://crates.io/crates/stumpalo\"><img alt=\"Badge\" src=\"https://img.shields.io/crates/v/stumpalo.svg?logo=rust\"></a> <a href=\"https://lobste.rs/s/vta6wp/faster_bump_allocator_for_rust\"></a></p> <p>Say hello to stumpalo.</p> <p>Stumpalo is a bump allocator.</p> <p>Stumpalo has scoped stack support.</p> <p>Stumpalo is extremely fast.</p> <p>Stumpalo has a logo, created very hastily.</p> <p>Stumpalo’s logo is stumpy:</p> <h2>Speed</h2> <p>You’re probably using a bump allocator because you want raw allocation throughput.</p> <p>Let’s see how fast stumpalo is, compared to other libraries.</p> <table> <thead> <tr> <th>operation</th> <th>stumpalo</th> <th>blink</th> <th>bumpalo</th> </tr> </thead> <tbody> <tr> <td>alloc_u8</td> <td>✅ 1.00x</td> <td>🔴 2.14x</td> <td>🟠 1.54x</td> </tr> <tr> <td>alloc_u16</td> <td>✅ 1.00x</td> <td>🔴 2.46x</td> <td>🟥 2.54x</td> </tr> <tr> <td>alloc_u32</td> <td>✅ 1.00x</td> <td>🟥 3.36x</td> <td>🟥 3.34x</td> </tr> <tr> <td>alloc_u64</td> <td>✅ 1.00x</td> <td>🟥 3.35x</td> <td>🟥 3.…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://owen.cafe/tools/lambda-repl/",
+      "title": "Lambda REPL",
+      "description": "(\\a.aa)\\ba.ca Key: param free variable bound variable",
+      "date": "2026-03-14",
+      "topics": [
+        "aws-lambda"
+      ],
+      "description_html": " (\\a.aa)\\ba.ca <b>Key:</b> <ul> <li>param</li> <li>free variable</li> <li>bound variable</li> </ul> <br> "
+    },
+    {
+      "link": "https://owen.cafe/posts/struct-sizes/",
+      "title": "Quantifying pass-by-value overhead",
+      "description": "Should you pass data by value, or by reference? When you’re a certain kind of perfectionist, the kind that prevents you from being productive, this is a question that might plague you every time you write a function. I’ve heard a few opinions on this, floating around. I’ve heard “stack-to-stack copies are super cheap” , but.. how cheap are they? Fine, I’ll write a benchmark. Can’t take too long. 3… 2… (several months pass) 1… 🪄 And that’s how I ended up writing a graphing library 1 , and a bench",
+      "date": "2025-10-17",
+      "topics": [
+        "benchmarks",
+        "performance"
+      ],
+      "description_html": "<p>Should you pass data by value, or by reference?</p> <p>When you’re a certain kind of perfectionist, the kind that prevents you from being productive, this is a question that might plague you every time you write a function.</p> <p>I’ve heard a few opinions on this, floating around. I’ve heard <em>“stack-to-stack copies are super cheap”</em>, but.. how cheap are they?</p> <p>Fine, I’ll write a benchmark. Can’t take too long.</p> <p>3… 2… (several months pass) 1… 🪄</p> <p>And that’s how I ended up writing a graphing library<a href=\"https://owen.cafe/posts/struct-sizes/#fn:1\">1</a>, and a benchmar…</p>"
+    }
+  ]
+}

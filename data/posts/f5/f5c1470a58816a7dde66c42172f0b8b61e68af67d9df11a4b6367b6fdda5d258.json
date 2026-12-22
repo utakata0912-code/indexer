@@ -1,0 +1,36 @@
+{
+  "url": "https://lifeofpenguin.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://lifeofpenguin.blogspot.com/2026/12/plan-9-idle-timer.html",
+      "title": "Plan 9: Idle Timer",
+      "description": "Lock screen on idle term% aux/idlefs term% echo 5 screenlock > /mnt/idle/ctl term% echo 0 screenlock > /mnt/idle/ctl Keeping /mnt/idle/inhibit open will prevent the idle commands from triggering. Bonus: Place a plan 9 format image in $home/lib/profile.bit to be displayed in the lock screen. Note: /lib/bunny.bit has negative min offsets . So viewing it with page will only show a black screen. Code https://gitlab.com/atamariya/plan9front/-/blob/front/sys/src/cmd/aux/idlefs.c https://gitlab.com/ata",
+      "date": "2026-12-10",
+      "topics": [
+        "timers"
+      ],
+      "description_html": "<p></p> <p></p><p>Lock screen on idle </p>term% <b>aux/idlefs</b><br>term% echo 5 screenlock &gt; <b>/mnt/idle/ctl</b><br>term% echo <b>0</b> screenlock &gt; /mnt/idle/ctl <p></p><p></p><p>Keeping <b>/mnt/idle/inhibit</b> open will prevent the idle commands from triggering.</p><p><b> </b></p><p><b>Bonus:</b> Place a plan 9 format image in $home/lib/profile.bit to be displayed in the lock screen.</p><p><b>Note:</b> /lib/bunny.bit has <b>negative min offsets</b>. So viewing it with page will only show a black screen.</p><p> </p><h4>Code</h4><ul><li><a href=\"https://gitlab.com/atamariya/plan9front/-/blob/front/sys/src/cmd/aux/idlefs.c\">https://gitlab.com/atamariya/plan9front/-/blob/front/sys/src/cmd/aux/idlefs.c</a> </li><li><a href=\"https://gitlab.com/atamariya/plan9front/-/blob/front/sys/src/cmd/screenlock.c\">https://gitlab.com/atamariy…</a></li></ul>"
+    },
+    {
+      "link": "https://lifeofpenguin.blogspot.com/2026/12/plan-9-lightuning-fingerprint-reader.html",
+      "title": "Plan 9: LighTuning Fingerprint Reader",
+      "description": "LighTuning Fingerprint Reader working in Plan 9 on ASUS Vivobook. It uses EgisTec Match-on-Chip (MOC) fingerprint sensor. $ lsusb Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub Bus 001 Device 002: ID 1c7a:0586 LighTuning Technology Inc. ETU905A88-E Usage: nusb/fprint [-d] devid info | list | enroll [label] | verify | delete id | clear Code https://gitlab.com/atamariya/plan9front/-/blob/front/sys/src/cmd/nusb/fprint/egis.c References libfprint",
+      "date": "2026-12-06",
+      "topics": [
+        "usb"
+      ],
+      "description_html": "<p></p><br>LighTuning Fingerprint Reader working in Plan 9 on ASUS Vivobook. It uses EgisTec Match-on-Chip (MOC) fingerprint sensor.<p></p>$ lsusb<br>Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub<br>Bus 001 Device 002: ID 1c7a:0586 <b>LighTuning Technology Inc.</b> ETU905A88-E <p></p><p><b>Usage:</b></p>nusb/fprint [-d] devid info | list | enroll [label] | verify | delete id | clear<br> <p></p><p></p><p> </p><h4>Code</h4><ul><li><a href=\"https://gitlab.com/atamariya/plan9front/-/blob/front/sys/src/cmd/nusb/fprint/egis.c\">https://gitlab.com/atamariya/plan9front/-/blob/front/sys/src/cmd/nusb/fprint/egis.c</a> </li></ul><p> </p><h4>References</h4><ol><li><a href=\"https://gitlab.freedesktop.org/libfprint/libfprint/-/tree/master\">libfprint</a></li></ol><p> </p>"
+    },
+    {
+      "link": "https://lifeofpenguin.blogspot.com/2026/11/plan-9-data-visualization.html",
+      "title": "Plan 9: Data Visualization",
+      "description": "Visualize data using graph and plot. Graph generates plot commands from the input data. Plot renders the image. graph < data | plot # data 1 2 3 4 2 3 5 4 3 4 4 6 Data is X followed by Y. Use -t for column major data. Type Command Notes Image Line graph -o 3 -p rgb -k 'cpu,mem,disk' -X 'time (s)' -Y load <data | plot -o n gives n lines. Bar graph -T bar -o 3 -k 'cpu,mem,disk' <data | plot -o n gives n grouped bars per x. Histogram graph -T hist -n 12 <data | plot One value per line. Default is 1",
+      "date": "2026-11-30",
+      "topics": [
+        "visualization",
+        "charts"
+      ],
+      "description_html": "<p></p><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-IRghCHjT8aG4p-Fn-TbtRCiMcOR9413_N8stNjU6BzbqL76ihZwogSR1BXwIbPA6Yd6eCK6BV2LI7Tex6-52bLnoBWfCCs3ATevNHkaoclUWq-1mVhyphenhyphenvFOMf3InAjXnH97w0pMXRClRvFXqJvYkQYM1mehWRzoOWMet32wDHiLxpJOD8drzPgCHjX4Q/s1264/image_1baa6e04.jpg\"><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-IRghCHjT8aG4p-Fn-TbtRCiMcOR9413_N8stNjU6BzbqL76ihZwogSR1BXwIbPA6Yd6eCK6BV2LI7Tex6-52bLnoBWfCCs3ATevNHkaoclUWq-1mVhyphenhyphenvFOMf3InAjXnH97w0pMXRClRvFXqJvYkQYM1mehWRzoOWMet32wDHiLxpJOD8drzPgCHjX4Q/s320/image_1baa6e04.jpg\"></a> <p></p><p>Visualize data using graph and plot. Graph generates plot commands from the input data. Plot renders the image.</p>graph &lt; data | plot # data<br> 1 2 3 4<br> 2 3 5 4<br> 3 4 4 6 <p>Data is X followed by Y. Use -t for column major data.</p><p> </p> <table> <thead> <tr> <th>Type</th> <th>Command</th> <th>Notes</th> <th>Image</th> </tr> </thead> <tbody> <tr> <td>Line</td> <td><code>graph -o 3 -p rgb -k 'cpu,mem,disk' -X 'time (s)' -Y load &lt;data | plot<br><br></code></td> <td><code>-o n</code> gives n lines.</td> <td><img alt=\"Line graph\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgd2jlYG8mBzvvuf8Q8OjKaybEaGaiEo3TJvKaPFnUEaR_h7f_Sp017eL1SD7fuQ8d_qnMKxLxR-iXE3gcxByfRuJwsdpUpon6InsYYOGtYBbdywai-9r5NfFmVmtlDdXgRohxJmM9f0gsuoQGm-x7aMz6Cs0tN73Qig7hAmjdt3N64LwK9NNAqaqVm1K0/s320/line.png\"></td> </tr> <tr> <td>Bar</td> <td><code>graph -T bar -o 3 -k 'cpu,mem,disk' &lt;data | plot<br><br></code></td> <td><code>-o n</code> gives n grouped bars per x.</td> <td><img src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1mXrZghvw7395pMiS8e8_OWT_KaJ7-zhRW2AL5iAy5OD-7y_ZG8ZcwwRghOjeqZOQODcckrrdCyk4vhkX78w06X3-txT9xeNkPPL8w2kkfMeEi31_N_rh724kH0DDivETRj7Bc-aCu4GWp4rAQ_TayWmicRovlLQZpqr9rW42nrERJOWd1tBq9soSjuw/s320/bar.png\"></td> </tr> <tr> <td>Histogram</td> <td><code>graph -T hist -n 12 &lt;data | plot</code></td> <td>One value per line. Default is 10…</td></tr></tbody></table>"
+    }
+  ]
+}

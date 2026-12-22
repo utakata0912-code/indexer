@@ -1,0 +1,33 @@
+{
+  "url": "https://brehaut.net/feeds/everything.atom",
+  "posts": [
+    {
+      "link": "https://brehaut.net/blog/2026/sveltekit_query_live",
+      "title": "Svelte Kit query.live first thoughts",
+      "description": "With Svelte Kit 3 entering Release Candidate a couple of weeks ago, it seemed like a good time to finally start exploring the Remote Functions support that the Svelte team have been previewing since last year. I’ve got a hobby project in mind that I’d like to use it for, a dice roller for the Burning Wheel RPG , and query.live looks like a good place to start. Until now doing something like this with Svelte has been a bit of a pain in the ass as there was no first class support for WebSockets or",
+      "date": "2026-08-23",
+      "topics": [
+        "svg",
+        "webhooks-websockets"
+      ]
+    },
+    {
+      "link": "https://brehaut.net/blog/2026/jj_user_aliases",
+      "title": "User Aliases in jj logs",
+      "description": "Here’s a quick bit of jj config that streamlines the log lines. I use this for my immediate team, and for dependabot, to make my logs more glancable, while leaving commits from irregular contributors louder: [ template-aliases ] 'user_alias(signature)' = '''config('user-aliases.\"' ++ signature.email() ++ '\"')''' 'format_short_signature(signature)' = '''label( 'author', if (signature.email() == config('user.email').as_string(), config('user-aliases.me').as_string(), if (user_alias(signature), use",
+      "date": "2026-08-07",
+      "topics": [
+        "logging"
+      ]
+    },
+    {
+      "link": "https://brehaut.net/blog/2026/prolog_list_rotation",
+      "title": "List rotation in Prolog",
+      "description": "I’m still dipping into logic programming intermittently. I’m still a tourist. Today I had reason to want to rotate a list – that is, take some number of items from the front, and append them to the back – and I couldn’t find a suitable predicate in the standard libray. My initial attempts to write the predicate myself were bad (leaning on functional and procedural definitions), and in googling I could only find other unsatisfying solutions. list_rotation_list ( List , N , Rot ) :- length ( Front",
+      "date": "2026-08-07",
+      "topics": [
+        "rotation"
+      ]
+    }
+  ]
+}

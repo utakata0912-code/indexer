@@ -1,0 +1,38 @@
+{
+  "url": "https://swiftbysundell.com/feed.rss",
+  "posts": [
+    {
+      "link": "https://www.swiftbysundell.com/articles/swift-statements-as-expressions",
+      "title": "The power and limitations of using Swift statements as expressions",
+      "description": "Since Swift 5.9, it’s possible to use Swift’s if and switch statements as expressions, meaning that the results of such statements can be assigned to variables and properties, and returned from functions and closures. That might seem like a small convenience feature in isolation, but it can really help improve readability and reduce unnecessary verbosity in certain situations. So let’s explore how this language feature works, how it can be used, and also how it currently (as of Swift 6.4) cannot",
+      "date": "2026-11-30",
+      "topics": [
+        "swift"
+      ],
+      "description_html": "<p>Since Swift 5.9, it’s possible to use Swift’s <code>if</code> and <code>switch</code> statements as expressions, meaning that the results of such statements can be assigned to variables and properties, and returned from functions and closures. That might seem like a small convenience feature in isolation, but it can really help improve readability and reduce unnecessary verbosity in certain situations.</p><p>So let’s explore how this language feature works, how it can be used, and also how it currently (as of Swift 6.4) <em>cannot</em>…</p>"
+    },
+    {
+      "link": "https://www.swiftbysundell.com/articles/interesting-ways-of-using-swift-optionals",
+      "title": "Interesting ways of using Swift optionals",
+      "description": "The concept of optionals has been a core part of Swift since the very beginning, and it’s incredibly rare to come across a Swift code base that doesn’t use optional values one way or another. However, despite both being so commonly used, and conceptually simple (an optional either contains a value, or it doesn’t), optionals have quite a few interesting features that go quite far beyond simple unwrapping using statements like if let or guard let . So let’s explore some of those features, shall we",
+      "date": "2026-10-30",
+      "topics": [
+        "swift",
+        "conditionals"
+      ],
+      "description_html": "<p>The concept of optionals has been a core part of Swift since the very beginning, and it’s incredibly rare to come across a Swift code base that doesn’t use optional values one way or another.</p><p>However, despite both being so commonly used, and conceptually simple (an optional either contains a value, or it doesn’t), optionals have quite a few interesting features that go quite far beyond simple unwrapping using statements like <code>if let</code> or <code>guard let</code>. So let’s explore some of those features, shall we?</p><h2>T…</h2>"
+    },
+    {
+      "link": "https://www.swiftbysundell.com/articles/using-swifts-some-keyword-beyond-swiftui",
+      "title": "Using Swift’s ‘some’ keyword beyond SwiftUI",
+      "description": "Developers who have worked with Apple’s SwiftUI framework have likely encountered the some keyword in the context of defining custom views, where it’s typically used to enable the generic View protocol to be referenced as a type when declaring a view’s body : struct ContentView: View { var body: some View { Text ( \"Hello, world!\" ) . padding () . foregroundStyle (. blue ) . font (. headline ) } } When using the some keyword, the compiler will infer the underlying concrete type that’s actually be",
+      "date": "2026-09-30",
+      "topics": [
+        "swift",
+        "swiftui",
+        "type-systems"
+      ],
+      "description_html": "<p>Developers who have worked with Apple’s SwiftUI framework have likely encountered the <code>some</code> keyword in the context of defining custom views, where it’s typically used to enable the generic <code>View</code> protocol to be referenced as a type when declaring a view’s <code>body</code>:</p><pre><code>struct ContentView: View {\n    var body: some View {\n        Text(\"Hello, world!\")\n            .padding()\n            .foregroundStyle(.blue)\n            .font(.headline)\n    }\n}</code></pre><p>When using the <code>some</code> keyword, the compiler will infer the underlying concrete type that’s actually being returned, wh…</p>"
+    }
+  ]
+}

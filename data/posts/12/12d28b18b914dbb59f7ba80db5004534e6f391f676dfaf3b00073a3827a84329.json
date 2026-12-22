@@ -1,0 +1,31 @@
+{
+  "url": "https://postwave.blog/rss",
+  "posts": [
+    {
+      "link": "https://postwave.blog/posts/postwave-015-released",
+      "title": "Postwave 0.1.5 Released",
+      "description": "Postwave 0.1.5 has just been released with a few updates and a new frozen_slug feature. Frozen Slugs When you run postwave build your post filenames (which control the post slugs) get updated based on the title. If you would like to use a slug that is not related to the post title you can now include a frozen_slug: use-this-slug field in the post header. For example: title: A New Title! date: 2022-01-01 tags: frozen_slug: keep-this-slug The filename will remain 2022-01-01-keep-this-slug.md after",
+      "date": "2026-01-21",
+      "topics": [],
+      "description_html": " <p>Postwave 0.1.5 has just been released with a few updates and a new <code>frozen_slug</code> feature.</p> <h2>Frozen Slugs</h2> <p>When you run <code>postwave build</code> your post filenames (which control the post slugs) get updated based on the title. If you would like to use a slug that is not related to the post title you can now include a <code>frozen_slug: use-this-slug</code> field in the post header.</p> <p>For example:</p> <pre><code>title: A New Title!\ndate: 2022-01-01\ntags:\nfrozen_slug: keep-this-slug\n</code></pre> <p>The filename will remain <code>2022-01-01-keep-this-slug.md</code> after…</p>"
+    },
+    {
+      "link": "https://postwave.blog/posts/q--a",
+      "title": "Q & A",
+      "description": "What happens if I use the same post title on the same day? postwave build will handle this just fine. It will rename your files yyyy-mm-dd-title.md and yyyy-mm-dd-title-1.md . What happens if I use non alphanumeric characters in my post title? You tell me Can Postwave generate an RSS feed? It sure can ! Will updating the post title update the slug (and path) for the post? Yep, so be careful if you're worried about an update breaking links to an old post. If you want to freeze the slug you can us",
+      "date": "2025-09-10",
+      "topics": [
+        "rss"
+      ],
+      "description_html": " <p><strong>What happens if I use the same post title on the same day?</strong></p> <p><code>postwave build</code> will handle this just fine. It will rename your files <code>yyyy-mm-dd-title.md</code> and <code>yyyy-mm-dd-title-1.md</code>.</p> <p><strong>What happens if I use non alphanumeric characters in my post title?</strong></p> <p><a href=\"https://postwave.blog/posts/q--a\">You tell me</a></p> <p><strong>Can Postwave generate an RSS feed?</strong></p> <p>It <a href=\"https://postwave.blog/rss\">sure can</a>!</p> <p><strong>Will updating the post title update the slug (and path) for the post?</strong></p> <p>Yep, so be careful if you're worried about an update breaking links to an old post.</p> <p>If you want to freeze the slug you can use…</p>"
+    },
+    {
+      "link": "https://postwave.blog/posts/how-to-display-posts",
+      "title": "How To Display Posts",
+      "description": "Now that you've written some posts you can display them on your site by using Postwave's built in Ruby client. Start By Including the Client In Your Project require 'postwave/client' Then Create a Postwave Client postwave_client = Postwave::Client.new(\"path/to/config/postwave.yaml\") If you'd like to preload all the posts: postwave_client = Postwave::Client.new(\"path/to/config/postwave.yaml\", preload: true) You Can Get a Single Post Pass in the stub (the filename without the date and '.md') for t",
+      "date": "2025-03-13",
+      "topics": [],
+      "description_html": " <p>Now that you've <a href=\"https://postwave.blog/posts/how-to-write-posts\">written some posts</a> you can display them on your site by using Postwave's built in Ruby client.</p> <p><strong>Start By Including the Client In Your Project</strong></p> <pre><code>require 'postwave/client'\n</code></pre> <p><strong>Then Create a Postwave Client</strong></p> <pre><code>postwave_client = Postwave::Client.new(\"path/to/config/postwave.yaml\")\n</code></pre> <p>If you'd like to preload all the posts:</p> <pre><code>postwave_client = Postwave::Client.new(\"path/to/config/postwave.yaml\", preload: true)\n</code></pre> <p><strong>You Can Get a Single Post</strong></p> <p>Pass in the stub (the filename without the date and '.md') for t…</p>"
+    }
+  ]
+}

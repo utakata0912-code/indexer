@@ -1,0 +1,37 @@
+{
+  "url": "https://savyasacheejha.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://savyasacheejha.com/posts/many-service-instances/",
+      "title": "Arbitrarily many service instances on nixos",
+      "description": "One of the randomest things I've done is to run multiple instances of a specific daemon for a few friends on my nixos server. They're all ghost blogs , which means that I need to spin up a new one for each person. I've got a custom ghost package pulling in the source as a flake input which means I don't have to think too much about updating it. Photo by Nadiia Ganzhyi on Unsplash Now, packaging ghost is not really a big problem. Sure, it's got a few gotchas, but packaging in nixpkgs tends to be",
+      "date": "2026-12-08",
+      "topics": [
+        "nix",
+        "ghosts"
+      ],
+      "description_html": "<p>One of the randomest things I've done is to run multiple instances of a specific daemon for a few friends on my nixos server. They're all <a href=\"https://ghost.org\">ghost blogs</a>, which means that I need to spin up a new one for each person. I've got a custom ghost package pulling in the source as a flake input which means I don't have to think too much about updating it.</p> <img src=\"https://savyasacheejha.com/processed_images/cover.54d229503bb16909.jpg\" alt=\"Wooden letter tiles scattered across a dark table, four of them lined up to spell BLOG.\"> <a href=\"https://unsplash.com/photos/cfE5i6sHCFA\">Photo by Nadiia Ganzhyi on Unsplash</a> <p>Now, packaging ghost is not really a big problem. Sure, it's got a few gotchas, but packaging in <code>nixpkgs</code> tends to be q…</p>"
+    },
+    {
+      "link": "https://savyasacheejha.com/posts/after-network-target/",
+      "title": "After=network.target is a shutdown directive",
+      "description": "One of the most interesting things about performing deep dives in nixpkgs is being able to see where people actually cargo cult options as opposed to reasoning them out. One of the most interesting places to observe that is service definitions. systemd is the one true init system on nixos, meant to be easier to use and more performant compared to traditional init systems, but a bit of (quick and dirty) statistical analysis finds you some very subtle ways in which people perceive its workings. Ph",
+      "date": "2026-11-29",
+      "topics": [
+        "systemd"
+      ],
+      "description_html": "<p>One of the most interesting things about performing deep dives in <code>nixpkgs</code> is being able to see where people actually cargo cult options as opposed to reasoning them out. One of the most interesting places to observe that is service definitions. <code>systemd</code> is the one true init system on nixos, meant to be easier to use and more performant compared to traditional init systems, but a bit of (quick and dirty) statistical analysis finds you some very subtle ways in which people perceive its workings.</p> <img src=\"https://savyasacheejha.com/processed_images/cover.722018d7624d3fac.jpg\" alt=\"Ethernet cables, lit blue, plugged into a rack-mounted network switch, its console port and status lights glowing in the dark.\"> <a href=\"https://unsplash.com/photos/dyUp7WPu5q4\">Ph…</a>"
+    },
+    {
+      "link": "https://savyasacheejha.com/posts/a-paste-y-journey/",
+      "title": "A paste-y journey - finding a pastebin candidate to use",
+      "description": "I maintain the privatebin package and module in nixpkgs . I added the package, the module, the tests, and have kept up with changes for quite a while now. I use another service on my own server, though. Photo by Patrick Perkins on Unsplash § Why a pastebin? The reason behind a private pastebin is simple. I'd like to share stuff with my friends (for example a draft blog post), sometimes with strangers (log outputs), and sometimes with my parents, who need nothing more than a link to click. I also",
+      "date": "2026-11-22",
+      "topics": [
+        "copy-paste",
+        "nix"
+      ],
+      "description_html": "<p>I maintain the <a href=\"https://privatebin.info\">privatebin</a> package and module in <a href=\"https://github.com/NixOS/nixpkgs\">nixpkgs</a>. I added the package, the module, the tests, and have kept up with changes for quite a while now. I use another service on my own server, though.</p> <img src=\"https://savyasacheejha.com/processed_images/cover.6872e774e7164b46.jpg\" alt=\"Pink, yellow and red sticky notes pinned to a grey board, the nearest ones handwritten, the rest blurred into the distance.\"> <a href=\"https://unsplash.com/photos/ETRPjvb0KM0\">Photo by Patrick Perkins on Unsplash</a> <h2><a href=\"https://savyasacheejha.com/posts/a-paste-y-journey/#why-a-pastebin\">§</a> Why a pastebin?</h2> <p>The reason behind a private pastebin is simple. I'd like to share stuff with my friends (for example a draft blog post), sometimes with strangers (log outputs), and sometimes with my parents, who need nothing more than a link to click. I also…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "http://0x80.pl/feed.xml",
+  "posts": [
+    {
+      "link": "http://0x80.pl/notesen/2026-01-08-imperfect-rust.html",
+      "title": "Rust is perfectly imperfect",
+      "description": "My sampling of the real world is performed via X, formerly Twitter. And as of the end of 2025, it appears that Rust is the most hated language ever. I noticed that the C and C++ programmers constitute the majority of Rust critics. Despite the critics, Rust is having its momentum — more and more companies are adopting Rust, trying to create new pieces of software using it or just rewriting their software. There are also sporadic opposite moves, that is getting back to C or C++. I was thinking abo",
+      "date": "2026-01-08",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <img alt=\"2026-01-08-imperfect-rust/2Q6A1876_small.jpg\" src=\"http://0x80.pl/notesen/2026-01-08-imperfect-rust/2Q6A1876_small.jpg\"> <p>My sampling of the real world is performed via X, formerly Twitter. And as of the end of 2025, it appears that Rust is the most hated language ever. I noticed that the C and C++ programmers constitute the majority of Rust critics.</p> <p>Despite the critics, Rust is having its momentum — more and more companies are adopting Rust, trying to create new pieces of software using it or just rewriting their software. There are also sporadic opposite moves, that is getting back to C or C++.</p> <p>I was thinking abo…</p>"
+    },
+    {
+      "link": "http://0x80.pl/notesen/2025-02-02-utf32-change-case.html",
+      "title": "Change case of UTF-32-encoded strings",
+      "description": "Introduction Changing letters case is something that appear handy in many situations, for instance input normalization, parsing, and other text-related tasks. When we are dealing with ASCII, such conversion is straightforward. We check if a character code lies in the range 'a' .. 'z' (or 'A' .. 'Z') and when its true, we toggle the 5th bit (0x20). But in the case of Unicode-encoded strings it is not that simple. There are many code points having upper- or lowercase counterparts, and they are not",
+      "date": "2025-02-02",
+      "topics": [
+        "unicode",
+        "spelling",
+        "symbols"
+      ],
+      "description_html": " <h1>Introduction</h1> <p>Changing letters case is something that appear handy in many situations, for instance input normalization, parsing, and other text-related tasks.</p> <p>When we are dealing with ASCII, such conversion is straightforward. We check if a character code lies in the range 'a' .. 'z' (or 'A' .. 'Z') and when its true, we toggle the 5th bit (0x20).</p> <p>But in the case of <a href=\"https://home.unicode.org/\">Unicode-encoded</a> strings it is not that simple. There are many code points having upper- or lowercase counterparts, and they are not…</p>"
+    },
+    {
+      "link": "http://0x80.pl/notesen/2025-01-21-loongarch64-highlights.html",
+      "title": "LoongArch64 subjective higlights",
+      "description": "Introduction I get back to work on simdutf recently, and noticed that the library gained support for LoongArch64 . This is a custom design and custom ISA by Loongson from China. They provide documentation for scalar ISA, but not for the vector extension. Despite that, GCC, binutils, QEMU and other tools already support the ISA. To our luck, Jiajie Chen did an impressive work of reverse engineering the vector stuff and published results online as The Unofficial LoongArch Intrinsics Guide . LoongA",
+      "date": "2025-01-19",
+      "topics": [
+        "cpu-architectures",
+        "low-level-programming"
+      ],
+      "description_html": " <h1>Introduction</h1> <p>I get back to work on <a href=\"https://github.com/simdutf/simdutf\">simdutf</a> recently, and noticed that the library gained support for <a href=\"http://en.wikipedia.org/wiki/Loongson\">LoongArch64</a>. This is a custom design and <strong>custom ISA</strong> by Loongson from China. They provide documentation for scalar ISA, but not for the vector extension. Despite that, GCC, binutils, QEMU and other tools already support the ISA. To our luck, <strong>Jiajie Chen</strong> did an impressive work of reverse engineering the vector stuff and published results online as <a href=\"https://jia.je/unofficial-loongarch-intrinsics-guide/\">The Unofficial LoongArch Intrinsics Guide</a>.</p> <p>LoongArc…</p>"
+    }
+  ]
+}

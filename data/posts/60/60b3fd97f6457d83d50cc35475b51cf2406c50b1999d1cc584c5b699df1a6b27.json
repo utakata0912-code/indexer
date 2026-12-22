@@ -1,0 +1,38 @@
+{
+  "url": "https://adrianlshaw.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://adrianlshaw.com/LLM",
+      "title": "Local LLM benchmark results",
+      "description": "Setup and models M1 Max: 21 GPU cores, 8 performance CPU cores, 2 efficiency CPU cores. The chip has a theoretical memory bandwidth of 400 GB/s. LM Studio is used for everything. OMLX on occasion just to see if did better on the MTP variant of Qwen. Which models do I test? Qwen 3.6 is the gold standard for coding, which produces good results but is also slow because it’s a dense model. Gemma 4 26B A4B QAT is interesting because it’s one of the first out there using Quantization-Aware Training. O",
+      "date": "2026-07-26",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<h2>Setup and models</h2> <p>M1 Max: 21 GPU cores, 8 performance CPU cores, 2 efficiency CPU cores. The chip has a theoretical memory bandwidth of 400 GB/s.</p> <p>LM Studio is used for everything. OMLX on occasion just to see if did better on the MTP variant of Qwen.</p> <p>Which models do I test?</p> <ul> <li>Qwen 3.6 is the gold standard for coding, which produces good results but is also slow because it’s a dense model.</li> <li>Gemma 4 26B A4B QAT is interesting because it’s one of the first out there using Quantization-Aware Training.</li> <li>O…</li></ul>"
+    },
+    {
+      "link": "https://adrianlshaw.com/windows-containers",
+      "title": "Windows containers pitfalls",
+      "description": "I’ve had enough of the hassle of manually tuning Windows development environments and dealing with their brittle nature. Lately, I’ve had no choice but to use Windows to build some software, and the environment can make or break a piece of software. So, I decided to automate the pain. Docker supports “Windows Containers.” Unlike Linux containers which use OS-level namespaces and cgroups, Windows containers come in two flavours: process isolation (similar to Linux containers, but only available o",
+      "date": "2025-12-08",
+      "topics": [
+        "containers",
+        "docker"
+      ],
+      "description_html": "<p>I’ve had enough of the hassle of manually tuning Windows development environments and dealing with their brittle nature. Lately, I’ve had no choice but to use Windows to build some software, and the environment can make or break a piece of software.</p> <p>So, I decided to automate the pain. Docker supports “Windows Containers.” Unlike Linux containers which use OS-level namespaces and cgroups, Windows containers come in two flavours: process isolation (similar to Linux containers, but only available o…</p>"
+    },
+    {
+      "link": "https://adrianlshaw.com/Making-Windows-Bearable",
+      "title": "Making windows bearable",
+      "description": "Sometimes you have no choice but to use Windows. Whether it’s for work, gaming, or that one piece of software that only runs on Microsoft’s platform, we’ve all been there. After years of macOS, going back to Windows feels like I keep bumping my head against something, where everything is almost familiar, but slightly off. Here’s my survival guide for making Windows feel less hostile. CPU Performance: ThrottleStop Before anything else, make sure your hardware is actually performing. Many laptops",
+      "date": "2025-12-07",
+      "topics": [
+        "windows",
+        "microsoft",
+        "mac"
+      ],
+      "description_html": "<p>Sometimes you have no choice but to use Windows. Whether it’s for work, gaming, or that one piece of software that only runs on Microsoft’s platform, we’ve all been there. After years of macOS, going back to Windows feels like I keep bumping my head against something, where everything is <em>almost</em> familiar, but slightly off.</p> <p>Here’s my survival guide for making Windows feel less hostile.</p> <h2>CPU Performance: ThrottleStop</h2> <p>Before anything else, make sure your hardware is actually performing. Many laptops…</p>"
+    }
+  ]
+}

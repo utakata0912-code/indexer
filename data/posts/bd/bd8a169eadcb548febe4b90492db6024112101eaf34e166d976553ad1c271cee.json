@@ -1,0 +1,33 @@
+{
+  "url": "https://proandroiddev.com/feed",
+  "posts": [
+    {
+      "link": "https://proandroiddev.com/jetpack-compose-lifecycle-enter-recompose-leave-91f40d49fe08?source=rss----c72404660798---4",
+      "title": "Jetpack Compose Lifecycle: Enter, Recompose, Leave",
+      "description": "If you understand these three words, most of Compose’s “weird” behavior starts to make sense. A bug every beginner writes Here’s a simple counter: @Composable fun Counter() { var count by mutableStateOf(0) Button(onClick = { count++ }) { Text(\"Count: $count\") } } You tap the button. The number stays at 0. Nothing looks wrong, so why doesn’t it work? The answer is the Compose lifecycle. It’s much simpler than the Activity lifecycle you may already know. The whole lifecycle in one picture not on s",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*G_eQZ_ezISfL6PPgEW12oQ.png\"><p><em>If you understand these three words, most of Compose’s “weird” behavior starts to make sense.</em></p><h3>A bug every beginner writes</h3><p>Here’s a simple counter:</p><pre>@Composable<br>fun Counter() {<br>    var count by mutableStateOf(0)<br>    Button(onClick = { count++ }) {<br>        Text(\"Count: $count\")<br>    }<br>}</pre><p>You tap the button. The number stays at 0.</p><p>Nothing looks wrong, so why doesn’t it work? The answer is the Compose lifecycle. It’s much simpler than the Activity lifecycle you may already know.</p><h3>The whole lifecycle in one picture</h3><pre>not on screen  --E…</pre>"
+    },
+    {
+      "link": "https://proandroiddev.com/debugging-android-performance-with-perfetto-and-coroutines-start-with-the-trace-9f56194c7289?source=rss----c72404660798---4",
+      "title": "Debugging Android performance with Perfetto and Coroutines: Start with the trace",
+      "description": "Introduction: measure before you change anything You receive a performance report: the home screen takes two seconds to appear, or the UI drops frames while scrolling. It is tempting to open Android Studio and look for unnecessary recompositions in Jetpack Compose, but that starts with a familiar explanation and may lead you to optimize the wrong thing. A more reliable diagnosis begins with a different question: what was actually happening on the device when the problem occurred? A trace can rev",
+      "date": "2026-12-19",
+      "topics": [
+        "android"
+      ],
+      "description_html": "<img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*i1eeAW6WwBmzqL_ZEUrGXQ.png\"><h3>Introduction: measure before you change anything</h3><p>You receive a performance report: the home screen takes two seconds to appear, or the UI drops frames while scrolling. It is tempting to open Android Studio and look for unnecessary recompositions in Jetpack Compose, but that starts with a familiar explanation and may lead you to optimize the wrong thing. A more reliable diagnosis begins with a different question: <strong>what was actually happening on the device when the problem occurred?</strong></p><p>A trace can revea…</p>"
+    },
+    {
+      "link": "https://proandroiddev.com/every-app-has-a-first-time-problem-heres-how-i-test-mine-7352468bd3ef?source=rss----c72404660798---4",
+      "title": "Every app has a “first time” problem. Here’s how I test mine",
+      "description": "How I retest one-time screens without clearing app data Photo by JJ Ying on Unsplash Testing a flow users only see once “Onboarding behaviour doesn’t match the defined business rules” I know the onboarding flow. The problem is that my test device has already been through it. To see it again, I have to clear the app’s data, sign back in, complete 2FA, and navigate back to the flow. Then I have to do it all again for the next test. A lot of work for one screen to appear. And the next test sends us",
+      "date": "2026-12-13",
+      "topics": [
+        "apps"
+      ],
+      "description_html": "<h3>How I retest one-time screens without clearing app data</h3><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*BmtHkmK5zjHkdQTS\">Photo by <a href=\"https://unsplash.com/@jjying?utm_source=medium&amp;utm_medium=referral\">JJ Ying</a> on <a href=\"https://unsplash.com?utm_source=medium&amp;utm_medium=referral\">Unsplash</a><h3>Testing a flow users only see once</h3><blockquote>“Onboarding behaviour doesn’t match the defined business rules”</blockquote><p>I know the onboarding flow. The problem is that my test device has already been through it. To see it again, I have to clear the app’s data, sign back in, complete 2FA, and navigate back to the flow. Then I have to do it all again for the next test.</p><p>A lot of work for one screen to appear. And the next test sends us back…</p>"
+    }
+  ]
+}

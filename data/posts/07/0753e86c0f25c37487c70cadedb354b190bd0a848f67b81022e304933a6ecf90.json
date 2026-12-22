@@ -1,0 +1,39 @@
+{
+  "url": "https://sleeplessbeastie.eu/index.xml",
+  "posts": [
+    {
+      "link": "https://sleeplessbeastie.eu/2026/12/15/how-to-create-packages-mirror/",
+      "title": "How to create packages mirror",
+      "description": "Create a local Debian Trixie packages mirror using ftpsync to reduce bandwidth usage, speed up package installation, and provide offline access to packages. Note that ftpsync mirrors the entire Debian archive, including older releases and unstable. This configuration uses an exclude filter to limit translations to Polish and English only, but all suites will be mirrored, not just Trixie. Update package index. $ sudo apt update Hit:1 http://deb.debian.org/debian trixie InRelease Hit:2 http://secu",
+      "date": "2026-12-15",
+      "topics": [
+        "debian",
+        "package-managers",
+        "packaging"
+      ],
+      "description_html": "<p>Create a local Debian Trixie packages mirror using <em>ftpsync</em> to reduce bandwidth usage, speed up package installation, and provide offline access to packages.</p> Note that <em>ftpsync</em> mirrors the entire Debian archive, including older releases and unstable. This configuration uses an exclude filter to limit translations to Polish and English only, but all suites will be mirrored, not just Trixie. <p>Update package index.</p> <pre>$ sudo apt update\n</pre> <pre>Hit:1 http://deb.debian.org/debian trixie InRelease\nHit:2 http://secu…</pre>"
+    },
+    {
+      "link": "https://sleeplessbeastie.eu/2026/12/08/how-to-fix-the-pycharm-suid-sandbox-helper-error-on-linux/",
+      "title": "How to fix the PyCharm SUID sandbox helper error on Linux",
+      "description": "Fix the PyCharm SUID sandbox helper error on Linux. Try to execute PyCharm. $ bin/pycharm.sh CompileCommand: exclude com/intellij/openapi/vfs/impl/FilePartNodeRoot.trieDescend bool exclude = true 2026-05-21 12:55:57,927 [ 1028] WARN - #c.i.c.ComponentStoreImpl - Duplicated scheme Light - old: Light, new Light 2026-05-21 12:55:58,388 [ 1489] WARN - #c.i.o.a.ActionStub - ActionGroup should be registered using <group> tag: id=\"WelcomeScreen.CreateDirectoryProject\" class=\"com.jetbrains.python.newPro",
+      "date": "2026-12-08",
+      "topics": [
+        "security-vulnerabilities",
+        "bugs"
+      ],
+      "description_html": "<p>Fix the PyCharm SUID sandbox helper error on Linux.</p> <p>Try to execute PyCharm.</p> <pre>$ bin/pycharm.sh \n</pre> <pre>CompileCommand: exclude com/intellij/openapi/vfs/impl/FilePartNodeRoot.trieDescend bool exclude = true\n2026-05-21 12:55:57,927 [   1028]   WARN - #c.i.c.ComponentStoreImpl - Duplicated scheme Light - old: Light, new Light\n2026-05-21 12:55:58,388 [   1489]   WARN - #c.i.o.a.ActionStub - ActionGroup should be registered using &lt;group&gt; tag: id=\"WelcomeScreen.CreateDirectoryProject\" class=\"com.jetbrains.python.newPro…</pre>"
+    },
+    {
+      "link": "https://sleeplessbeastie.eu/2026/12/01/how-to-interactively-execute-command-output-line-by-line/",
+      "title": "How to interactively execute command output line by line",
+      "description": "Use a shell script to generate commands and confirm each one before executing it. Generate commands using a shell script. I am using shell script that will output command needed to prepare blog post after it is no longer a draft. $ ./scripts/hg_move.sh mv \"content/posts/2026/draft-1779027833.md\" \"content/posts/2026/2026-09-15-how-to-inspect-package-changelog.md\" Read each line and confirm before executing it. $ ./scripts/hg_move.sh | while read line; do echo \"$line\" read -p \"^-- Execute? [y/N] \"",
+      "date": "2026-12-01",
+      "topics": [
+        "command-line",
+        "file-paths"
+      ],
+      "description_html": "<p>Use a shell script to generate commands and confirm each one before executing it.</p> <p>Generate commands using a shell script.</p> I am using shell script that will output command needed to prepare blog post after it is no longer a draft. <pre>$ ./scripts/hg_move.sh \n</pre> <pre>mv \"content/posts/2026/draft-1779027833.md\" \"content/posts/2026/2026-09-15-how-to-inspect-package-changelog.md\"\n</pre> <p>Read each line and confirm before executing it.</p> <pre>$ ./scripts/hg_move.sh | while read line; do\n    echo \"$line\"\n    read -p \"^-- Execute? [y/N] \"…</pre>"
+    }
+  ]
+}

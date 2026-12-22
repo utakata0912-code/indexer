@@ -1,0 +1,38 @@
+{
+  "url": "https://felix86.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://felix86.com/felix86-26-12/",
+      "title": "felix86 26.12",
+      "description": "Even more optimizations! Cross-instruction optimizations Our individual instruction handlers, at least on the integer side, are pretty well optimized at this point. However, there are many optimization opportunities across multiple instructions due to the differences in architectures that we are now starting to take advantage of. Optimizing away zero-extensions Emulating the integer x86 instructions on RISC-V with great performance is much harder than emulating them on AArch64. One of the many r",
+      "date": "2026-12-01",
+      "topics": [
+        "cpus",
+        "compilers",
+        "performance"
+      ],
+      "description_html": "<p>Even more optimizations!</p> <h1>Cross-instruction optimizations</h1> <p>Our individual instruction handlers, at least on the integer side, are pretty well optimized at this point. However, there are many optimization opportunities across multiple instructions due to the differences in architectures that we are now starting to take advantage of.</p> <h2>Optimizing away zero-extensions</h2> <p>Emulating the integer x86 instructions on RISC-V with great performance is much harder than emulating them on AArch64. One of the many r…</p>"
+    },
+    {
+      "link": "https://felix86.com/felix86-26-11/",
+      "title": "felix86 26.11",
+      "description": "This month we worked on some optimizations and a couple accuracy improvements. Superblocks Until now, felix86 would end each block on conditional jump instructions like JZ or JA . Each conditional jump would look something like this: beqz condition, label_false label_true: j block_true label_false: j block_false Conditions would then be constructed from the flags. However, on RISC-V there’s no flags, and these sorts of comparisons can happen directly in the branch instruction. This way, an instr",
+      "date": "2026-11-01",
+      "topics": [
+        "risc-v",
+        "compilers"
+      ],
+      "description_html": "<p>This month we worked on some optimizations and a couple accuracy improvements.</p> <h1>Superblocks</h1> <p>Until now, felix86 would end each block on conditional jump instructions like <code>JZ</code> or <code>JA</code>. Each conditional jump would look something like this:</p> <pre><code>beqz condition, label_false\nlabel_true:\nj block_true\nlabel_false:\nj block_false\n</code></pre> <p>Conditions would then be constructed from the flags. However, on RISC-V there’s no flags, and these sorts of comparisons can happen directly in the branch instruction. This way, an instru…</p>"
+    },
+    {
+      "link": "https://felix86.com/felix86-26-10/",
+      "title": "felix86 26.10",
+      "description": "This month we got a bunch of games working, and landed some pretty neat optimizations. Titles include Battle.net, EA, and even Denuvo games! Felix and Pebbles building a robot to handle instruction latency measurements Art by JD LONG Gaming Here’s a freshly captured video of some games on this new version! Return stack buffer optimization Our address cache keeps indirect translations really fast, and it has existed for a while. However, there are two interesting observations: All indirect transl",
+      "date": "2026-10-01",
+      "topics": [
+        "performance"
+      ],
+      "description_html": "<p>This month we got a bunch of games working, and landed some pretty neat optimizations. Titles include Battle.net, EA, and even Denuvo games!</p> <a href=\"https://felix86.com/images/felix86Lab.png\"> <img src=\"https://felix86.com/images/felix86Lab_small.png\" alt=\"Felix and Pebbles in a lab, building a robot\"> </a> Felix and Pebbles building a robot to handle <a href=\"https://felix86.com/felix86-26-10/#automatic-latency-and-throughput-measurements\">instruction latency measurements</a> Art by <a href=\"https://x.com/JDlong0529\">JD LONG</a> <h1>Gaming</h1> <p>Here’s a freshly captured video of some games on this new version!</p> <h1>Return stack buffer optimization</h1> <p>Our <a href=\"https://felix86.com/docs/general/glossary/#a\">address cache</a> keeps indirect translations really fast, and it has existed for a while.</p> <p>However, there are two interesting observations:</p> <ul> <li>All indirect transl…</li></ul>"
+    }
+  ]
+}

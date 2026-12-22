@@ -1,0 +1,39 @@
+{
+  "url": "https://developernote.com/feed/",
+  "posts": [
+    {
+      "link": "https://developernote.com/2026/11/adding-a-second-ip-address-to-an-existing-amneziavpn-xray-server/",
+      "title": "Adding a second IP address to an existing AmneziaVPN XRay server",
+      "description": "I added a second public IP address to the VPS that was already running AmneziaVPN with XRay. On Windows, I added a separate profile for the new address and used AmneziaVPN to discover the XRay service already running on the VPS. This let me keep the original profile and its existing VPN keys. Add the new address in AmneziaVPN Once the second public IP was assigned to the same VPS, I used the existing SSH credentials to add it in AmneziaVPN. Disconnect the VPN, click the + button in AmneziaVPN, a",
+      "date": "2026-11-23",
+      "topics": [
+        "vpn"
+      ],
+      "description_html": " <p>I added a second public IP address to the VPS that was already running AmneziaVPN with XRay. On Windows, I added a separate profile for the new address and used AmneziaVPN to discover the XRay service already running on the VPS. This let me keep the original profile and its existing VPN keys.</p> <a href=\"https://developernote.com/wp-content/uploads/2026/11/amnezia-guide-redacted-17151.png\"><img src=\"https://developernote.com/wp-content/uploads/2026/11/amnezia-guide-redacted-17151.png\" alt=\"\"></a> <a href=\"https://developernote.com/wp-content/uploads/2026/11/amnezia-guide-redacted-17150.png\"><img src=\"https://developernote.com/wp-content/uploads/2026/11/amnezia-guide-redacted-17150.png\" alt=\"\"></a> <h2>Add the new address in AmneziaVPN</h2> <p>Once the second public IP was assigned to the same VPS, I used the existing SSH credentials to add it in AmneziaVPN.</p> <ol> <li>Disconnect the VPN, click the <strong>+</strong> button in AmneziaVPN, a…</li></ol>"
+    },
+    {
+      "link": "https://developernote.com/2026/11/where-android-permissions-come-from-in-a-qt-application/",
+      "title": "Where Android permissions come from in a Qt application",
+      "description": "While preparing a release of my Qt-based Lines game for RuStore, I was asked to explain why the app requested WRITE_EXTERNAL_STORAGE . The game saves its state in its own data directory, so this permission was unexpected. It was absent from my source manifest but present in the generated Android package. I traced the permissions through Qt deployment and Gradle manifest merging. Here is what my build contains, where the declarations originate, and how to exclude an unnecessary permission without",
+      "date": "2026-11-20",
+      "topics": [
+        "permissions",
+        "apps",
+        "android"
+      ],
+      "description_html": " <p>While preparing a release of my Qt-based Lines game for RuStore, I was asked to explain why the app requested <code>WRITE_EXTERNAL_STORAGE</code>. The game saves its state in its own data directory, so this permission was unexpected. It was absent from my source manifest but present in the generated Android package.</p> <p>I traced the permissions through Qt deployment and Gradle manifest merging. Here is what my build contains, where the declarations originate, and how to exclude an unnecessary permission without…</p>"
+    },
+    {
+      "link": "https://developernote.com/2026/11/prevent-windows-update-restarts-while-signed-in-powershell/",
+      "title": "Preventing Windows Update Restarts While Signed In with PowerShell",
+      "description": "I wanted to prevent Windows Update from automatically restarting my PC while I was signed in. On this Windows 11 Pro machine, I used PowerShell to check and configure two Windows Update policy values. This records the configuration we applied and verified in the registry. We have not yet tested it against an actual update-triggered restart. Check the current settings The following command can run in a regular PowerShell window: Get-ItemProperty 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsU",
+      "date": "2026-11-11",
+      "topics": [
+        "microsoft-accounts",
+        "powershell",
+        "windows"
+      ],
+      "description_html": " <p>I wanted to prevent Windows Update from automatically restarting my PC while I was signed in. On this Windows 11 Pro machine, I used PowerShell to check and configure two Windows Update policy values.</p> <p>This records the configuration we applied and verified in the registry. We have not yet tested it against an actual update-triggered restart.</p> <img src=\"https://developernote.com/wp-content/uploads/2026/11/windows-update-restart-a15fdd64.png\" alt=\"A Windows computer with update arrows and a pause symbol.\"> <h2>Check the current settings</h2> <p>The following command can run in a regular PowerShell window:</p> <pre>Get-ItemProperty 'HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsU…</pre>"
+    }
+  ]
+}

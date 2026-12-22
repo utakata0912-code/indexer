@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.antosubash.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.antosubash.com/posts/simplemodule-first-module",
+      "title": "Your First SimpleModule Module: a Table, an Endpoint and a React Page",
+      "description": "What we're building Part 1 covered what a SimpleModule module is. This part builds one: a bookmarks module with its own table, a REST API, a React page and tests. I ran every command below against a fresh app on SimpleModule 0.0.47, and the outputs are copied from that run. You need Python 3.12 or later, uv and Node. Start from a fresh app uvx --from simple_module_cli@latest smpy new bookshelf -y cd bookshelf -y accepts the defaults: SQLite, no multi-tenancy, and the standard preset ( auth , use",
+      "date": "2026-11-17",
+      "topics": [
+        "python",
+        "react",
+        "module-imports"
+      ],
+      "description_html": "<p><img src=\"https://raw.githubusercontent.com/antosubash/images/main/assets/posts/python/simplemodule-first-module/cover.png\" alt=\"A bookmarks module with its table, migration, API, page and test, plugged into a host app\"></p> <h2>What we're building</h2> <p><a href=\"https://blog.antosubash.com/posts/introducing-simplemodule-python\">Part 1</a> covered what a SimpleModule module is. This part builds one: a <code>bookmarks</code> module with its own table, a REST API, a React page and tests. I ran every command below against a fresh app on SimpleModule 0.0.47, and the outputs are copied from that run.</p> <p>You need Python 3.12 or later, uv and Node.</p> <h2>Start from a fresh app</h2> <pre><code>uvx --from simple_module_cli@latest smpy new bookshelf -y\ncd bookshelf</code></pre> <p><code>-y</code> accepts the defaults: SQLite, no multi-tenancy, and the <code>standard</code> preset (<code>auth</code>, <code>users</code>…</p>"
+    },
+    {
+      "link": "https://blog.antosubash.com/posts/introducing-simplemodule-python",
+      "title": "Introducing SimpleModule: A Modular Monolith Framework for Python, Built on FastAPI and Inertia",
+      "description": "The problem Most Python web apps I see go one of two ways. Either everything lives in one package and the boundaries blur within a year, or the team splits into services early and spends its time on API clients, contracts between services and deployments. I wanted the middle: features that live in their own packages with their own data, but ship as one app with one process and one database. SimpleModule does that. It's a modular monolith framework for Python, built on FastAPI and Inertia, and I",
+      "date": "2026-11-08",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p><img src=\"https://raw.githubusercontent.com/antosubash/images/main/assets/posts/python/introducing-simplemodule-python/cover.png\" alt=\"A host application with module blocks plugged into it, each holding a table, an endpoint and a page\"></p> <h2>The problem</h2> <p>Most Python web apps I see go one of two ways. Either everything lives in one package and the boundaries blur within a year, or the team splits into services early and spends its time on API clients, contracts between services and deployments.</p> <p>I wanted the middle: features that live in their own packages with their own data, but ship as one app with one process and one database. <a href=\"https://github.com/antosubash/simple_module_python\">SimpleModule</a> does that. It's a modular monolith framework for Python, built on FastAPI and Inertia, and I…</p>"
+    },
+    {
+      "link": "https://blog.antosubash.com/posts/parallel-ai-agents-crashed-my-workstation",
+      "title": "When Parallel Coding Agents Crash Your Workstation",
+      "description": "I run a lot of coding agents at once: ten or so Claude Code sessions in one terminal, plus Codex jobs and a background issue worker, on a workstation with 24 cores and 60 GiB of RAM. In under three weeks it crashed on two consecutive days, and two slower problems ate memory and broke the browser. None of the agents did anything wrong on its own. The problem was what they did together, and what they left behind. Here's what ate the machine, how I found out, and the five guardrails that have kept",
+      "date": "2026-11-07",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p><img src=\"https://raw.githubusercontent.com/antosubash/images/main/assets/posts/ai-skills/parallel-ai-agents-crashed-my-workstation/cover.png\" alt=\"Three lanes of processes (orphaned workers, pytest workers, MCP servers) wait at a gate labelled headroom before reaching a RAM gauge that stays below its limit\"></p> <p>I run a lot of coding agents at once: ten or so Claude Code sessions in one terminal, plus Codex jobs and a background issue worker, on a workstation with 24 cores and 60 GiB of RAM. In under three weeks it crashed on two consecutive days, and two slower problems ate memory and broke the browser. None of the agents did anything wrong on its own. The problem was what they did together, and what they left behind.</p> <p>Here's what ate the machine, how I found out, and the five guardrails that have kept…</p>"
+    }
+  ]
+}

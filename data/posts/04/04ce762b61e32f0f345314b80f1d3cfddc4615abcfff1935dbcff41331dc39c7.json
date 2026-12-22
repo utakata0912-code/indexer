@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.poleprediction.com/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.poleprediction.com/posts/elm-never-html-map/",
+      "title": "Elm's Never type and Html.map",
+      "description": "I’ve written before regarding the conflict between using Elm’s Html.lazy and extensible records. Today I wish to highlight a similar mild conflict between Elm’s Never type and Html types that forces an unnecessary Html.map . To explain this though I may as well briefly explain the Never type in Elm, and how it is used in the context of the Html type. So I will start with that, and then I’ll show why the type system forces us to call Html.map in a situation where it’s not at all necessary.",
+      "date": "2026-10-20",
+      "topics": [
+        "elm-language",
+        "html"
+      ],
+      "description_html": "<p>I’ve <a href=\"https://blog.poleprediction.com/posts/extensible-records-and-html-lazy/\">written before</a> regarding the conflict between using Elm’s <code>Html.lazy</code> and extensible records. Today I wish to highlight a similar mild conflict between Elm’s <code>Never</code> type and <code>Html</code> types that forces an unnecessary <code>Html.map</code>. To explain this though I may as well briefly explain the <code>Never</code> type in Elm, and how it is used in the context of the <code>Html</code> type. So I will start with that, and then I’ll show why the type system forces us to call <code>Html.map</code> in a situation where it’s not at all necessary.</p>"
+    },
+    {
+      "link": "https://blog.poleprediction.com/posts/link-elm-has-a-new-compiler/",
+      "title": "Link: Elm has a new compiler written in Rust",
+      "description": "Martin from Spottt has written an article about their new Elm compiler written in Rust . The article details the reason for their decision to rewrite the Elm compiler in Rust, basically build times: Elm 0.19.2 made builds much faster for many projects, but not for ours: our application is probably an outlier for the Haskell compiler. I wonder if they have the same issue that we had at Pakk, which I realise now I never blogged about before. Our issue was the use of large record types. The Elm com",
+      "date": "2026-10-05",
+      "topics": [
+        "elm-language",
+        "rust"
+      ],
+      "description_html": "<p>Martin from <a href=\"https://spottt.fr/\">Spottt</a> has written an <a href=\"https://medium.com/@martin_42380/an-ai-agent-rewrote-the-elm-compiler-in-rust-in-five-days-0a2ffc3a1cef\">article about their new Elm compiler written in Rust</a>.</p> <p>The article details the reason for their decision to rewrite the Elm compiler in Rust, basically build times:</p> <blockquote> <p>Elm 0.19.2 made builds much faster for many projects, but not for ours: our application is probably an outlier for the Haskell compiler.</p> </blockquote> <p>I wonder if they have the same issue that we had at Pakk, which I realise now I never blogged about before. Our issue was the use of large record types. The Elm comp…</p>"
+    },
+    {
+      "link": "https://blog.poleprediction.com/posts/link-side-effects-in-conditionals/",
+      "title": "Link: Keep if-clauses side-effect free",
+      "description": "Interesting small post from teamten concerning keeping side-effects out of if-clauses . I think this post is getting at something important, but I’m not quite sure the framing is exactly correct. Here is the main point: Avoid writing if clauses that have side effects: if (enqueueMessage(message)) { ... } The only function of an if statement is to test whether a condition is true. It’s not for executing code as a side-effect of the test. One problem with using the return value directly, as in the",
+      "date": "2026-10-02",
+      "topics": [
+        "conditionals"
+      ],
+      "description_html": "<p>Interesting small post from teamten concerning <a href=\"https://www.teamten.com/lawrence/programming/keep-if-clauses-side-effect-free.html\">keeping side-effects out of if-clauses</a>. I think this post is getting at something important, but I’m not <em>quite</em> sure the framing is exactly correct. Here is the main point:</p> <blockquote> <p>Avoid writing if clauses that have side effects:</p> <pre><code>if (enqueueMessage(message)) {\n    ...\n}\n</code></pre><p>The only function of an if statement is to test whether a condition is true. It’s not for executing code as a side-effect of the test. One problem with using the return value directly, as in the…</p></blockquote>"
+    }
+  ]
+}

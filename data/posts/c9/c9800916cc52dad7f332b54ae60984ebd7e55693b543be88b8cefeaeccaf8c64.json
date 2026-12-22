@@ -1,0 +1,37 @@
+{
+  "url": "https://shankhs.com/feed/",
+  "posts": [
+    {
+      "link": "https://shankhs.com/how-to-remap-ctrlc-to-copy-in-alacritty-without-losing-sigint/",
+      "title": "How to Remap Ctrl+C to Copy in Alacritty (Without Losing SIGINT)",
+      "description": "Alacritty is a fast, lightweight terminal emulator written in Rust. It uses the computer’s GPU to render text smoothly, and the configuration goes in a single text file ( alacritty.toml ). I used the linuxjunkies guide to configure my alacritty keybindings. One thing I miss the most is the normal behavior of CTRL+C to copy and CTRL+V to paste. The alacritty configuration file is not very beginner friendly and I couldn’t find how to send signal s. When I finally failed, I decided to send chars in",
+      "date": "2026-12-06",
+      "topics": [
+        "keybindings",
+        "copy-paste"
+      ],
+      "description_html": " <p><a href=\"https://alacritty.org/\">Alacritty</a> is a fast, lightweight terminal emulator written in Rust. It uses the computer’s GPU to render text smoothly, and the configuration goes in a single text file (<code>alacritty.toml</code>).</p> <p>I used the <a href=\"https://linuxjunkies.org/guides/configure-alacritty#set-a-theme\">linuxjunkies guide</a> to configure my alacritty keybindings. One thing I miss the most is the normal behavior of CTRL+C to copy and CTRL+V to paste. The alacritty configuration file is not very beginner friendly and I couldn’t find how to send <code>signal</code>s. When I finally failed, I decided to send <code>chars</code> inste…</p>"
+    },
+    {
+      "link": "https://shankhs.com/use-cmake-to-build-and-run-cross-platform-win32-and-linux-code-part-1/",
+      "title": "Use CMake to build and run cross-platform (WIN32 and LINUX) code. (Part 1)",
+      "description": "CMake is a build configuration tool. In other words, CMake generates Makefile s. This post gives an example on how to configure CMake (the actual content of CMakeLists.txt) to build and run C++ code in Windows as well as in Linux. Here it goes: cmake_minimum_required(VERSION 3.22.1) # Enable Hot Reload for MSVC compilers if supported. if (POLICY CMP0141) cmake_policy(SET CMP0141 NEW) set(CMAKE_MSVC_DEBUG_INFORMATION_FORMAT \"$<IF:$<AND:$<C_COMPILER_ID:MSVC>,$<CXX_COMPILER_ID:MSVC>>,$<$<CONFIG:Deb",
+      "date": "2024-03-07",
+      "topics": [
+        "build-systems"
+      ],
+      "description_html": " <p><a href=\"https://cmake.org/cmake/help/latest/guide/tutorial/index.html\">CMake</a> is a build configuration tool. In other words, CMake generates <code>Makefile</code>s. This post gives an example on how to configure CMake (the actual content of CMakeLists.txt) to build and run C++ code in Windows as well as in Linux. Here it goes:</p> <pre><code>cmake_minimum_required(VERSION 3.22.1)\n\n# Enable Hot Reload for MSVC compilers if supported.\nif (POLICY CMP0141)\n  cmake_policy(SET CMP0141 NEW)\n  set(CMAKE_MSVC_DEBUG_INFORMATION_FORMAT \"$&lt;IF:$&lt;AND:$&lt;C_COMPILER_ID:MSVC&gt;,$&lt;CXX_COMPILER_ID:MSVC&gt;&gt;,$&lt;$&lt;CONFIG:Debu…</code></pre>"
+    },
+    {
+      "link": "https://shankhs.com/how-to-assess-your-level-of-preparation-for-the-tech-interviews/",
+      "title": "How to assess your level of preparation for the tech interviews",
+      "description": "PREPARATION. PREPARATION. PREPARATION. Preparation is the key to be successful in any interview and land that job or internship that you always wanted. When you decide you need a job, the first thing you do is evaluate your preparation level. Self-assessment can be tricky. Sometimes we are over confident, and sometimes we are under confident. Knowing what you know is the key. Before we proceed further, I am assuming that you are well familiar with Computer Science fundamentals and can at least s",
+      "date": "2017-08-01",
+      "topics": [
+        "job-interviews",
+        "exams"
+      ],
+      "description_html": "<p><img src=\"https://i0.wp.com/shankhs.com/wp-content/uploads/2017/06/one_does_not_simply_interview.jpg?resize=568%2C335\" alt=\"\"></p> <p>PREPARATION. PREPARATION. PREPARATION. Preparation is the key to be successful in any interview and land that job or internship that you always wanted. When you decide you need a job, the first thing you do is evaluate your preparation level. Self-assessment can be tricky. Sometimes we are over confident, and sometimes we are under confident. Knowing what you know is the key. Before we proceed further, I am assuming that you are well familiar with Computer Science fundamentals and can at least s…</p>"
+    }
+  ]
+}

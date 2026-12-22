@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.duy.dev/rss/",
+  "posts": [
+    {
+      "link": "https://blog.duy.dev/multi-tenant-llm-gateway-policy-contract/",
+      "title": "A Multi-Tenant LLM Gateway Needs More Than Model Routing",
+      "description": "A customer support product starts with one model and one API key. Later, one customer requires regional processing, another buys a larger context window, and a third wants strict monthly spend limits. Adding a second provider makes the route table longer. It does not resolve those differences. A useful LLM gateway makes a constrained execution decision for every request: which configured deployment may process this data, under which capability and spending limits, for how long? Its correctness i",
+      "date": "2026-12-18",
+      "topics": [
+        "networking"
+      ],
+      "description_html": " <img src=\"https://storage.ghost.io/c/d9/39/d939cba5-d137-436b-bb41-c33150068850/content/images/2026/10/standalone-15-covers-149e38b6c9.png\" alt=\"A Multi-Tenant LLM Gateway Needs More Than Model Routing\"><p>A customer support product starts with one model and one API key. Later, one customer requires regional processing, another buys a larger context window, and a third wants strict monthly spend limits. Adding a second provider makes the route table longer. It does not resolve those differences.</p> <p>A useful LLM gateway makes a constrained execution decision for every request: which configured deployment may process this data, under which capability and spending limits, for how long? Its correctness i…</p>"
+    },
+    {
+      "link": "https://blog.duy.dev/soft-deletes-need-a-retention-contract/",
+      "title": "Soft Deletes Need a Retention Contract",
+      "description": "A user deletes a project, the interface removes it from the list, and support restores it a week later. That seems straightforward until the project name has been reused, a background worker continues sending notifications, or an export still includes the deleted rows. A timestamp named deleted_at does not define those behaviors. Soft deletion is a lifecycle decision: retain an object while changing which operations may observe or modify it. Retention is a second decision: how long the retained",
+      "date": "2026-12-11",
+      "topics": [
+        "deletion"
+      ],
+      "description_html": " <img src=\"https://storage.ghost.io/c/d9/39/d939cba5-d137-436b-bb41-c33150068850/content/images/2026/10/standalone-09-covers-ef50f3ce55.png\" alt=\"Soft Deletes Need a Retention Contract\"><p>A user deletes a project, the interface removes it from the list, and support restores it a week later. That seems straightforward until the project name has been reused, a background worker continues sending notifications, or an export still includes the deleted rows. A timestamp named deleted_at does not define those behaviors.</p> <p>Soft deletion is a lifecycle decision: retain an object while changing which operations may observe or modify it. Retention is a second decision: how long the retained…</p>"
+    },
+    {
+      "link": "https://blog.duy.dev/api-retries-need-a-retry-budget/",
+      "title": "API Retries Need a Retry Budget",
+      "description": "A dependency becomes slow, so each caller retries twice. Its caller also retries twice. One user action can now produce nine downstream attempts, exactly when the dependency has the least capacity to handle them. Each retry policy looks modest in isolation. Together they make the incident worse. A retry budget limits the extra work the system is willing to create. It complements idempotency: an idempotent operation can still overload a service if repeated often enough. Designing retries means ch",
+      "date": "2026-12-04",
+      "topics": [
+        "retries"
+      ],
+      "description_html": " <img src=\"https://storage.ghost.io/c/d9/39/d939cba5-d137-436b-bb41-c33150068850/content/images/2026/10/standalone-08-covers-502e5e4b12.png\" alt=\"API Retries Need a Retry Budget\"><p>A dependency becomes slow, so each caller retries twice. Its caller also retries twice. One user action can now produce nine downstream attempts, exactly when the dependency has the least capacity to handle them. Each retry policy looks modest in isolation. Together they make the incident worse.</p> <p>A retry budget limits the extra work the system is willing to create. It complements idempotency: an idempotent operation can still overload a service if repeated often enough. Designing retries means ch…</p>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://copyninja.in/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://copyninja.in/blog/mkosi-bios-cloud.html",
+      "title": "Adding BIOS and Other Architecture support for debian-cloud-mkosi",
+      "description": "In my previous blog post I mentioned that the tooling was mostly interested in using UEFI based images only and hence did not consider supporting legacy BIOS based boot. I received a mail from Noah Meyerhans , member of Debian Cloud team about an open merge request adding mkosi build support for Debian Cloud Images. The merge request does not completely replace entire image build process using mkosi, it only replaces rootfs build with mkosi. The reason which I grasped from the MR on why not full",
+      "date": "2026-11-29",
+      "topics": [
+        "uefi",
+        "bootloaders",
+        "debian"
+      ],
+      "description_html": "<p>In my previous <a href=\"https://copyninja.in/blog/debian-cloud-mkosi.html\">blog post</a> I mentioned that the tooling was mostly interested in using UEFI based images only and hence did not consider supporting legacy BIOS based boot. I received a mail from <em>Noah Meyerhans</em>, member of Debian Cloud team about an open <a href=\"https://salsa.debian.org/cloud-team/debian-cloud-images/-/merge_requests/495\">merge request</a> adding mkosi build support for Debian Cloud Images. The merge request does not completely replace entire image build process using mkosi, it only replaces rootfs build with mkosi. The reason which I grasped from the MR on why not full…</p>"
+    },
+    {
+      "link": "https://copyninja.in/blog/debian-cloud-mkosi.html",
+      "title": "Experiment: Debian Cloud/VM Images using mkosi",
+      "description": "Debian's Cloud Images for various public cloud platforms and VM environments are built using a tool called debian-cloud-images , an in-house utility developed and maintained by the Debian Cloud Team . What? The debian-cloud-images tooling uses FAI (Fully Automatic Installation) to create custom VM images for public clouds like GCP , Azure , and AWS , along with the genericcloud class. I wanted to convert this into a fully declarative, mkosi-based image build where the entire image is described u",
+      "date": "2026-11-10",
+      "topics": [
+        "container-images",
+        "images"
+      ],
+      "description_html": "<p>Debian's <a href=\"https://cloud.debian.org/images/cloud/\">Cloud Images</a> for various public cloud platforms and VM environments are built using a tool called <a href=\"https://tracker.debian.org/pkg/debian-cloud-images\">debian-cloud-images</a>, an in-house utility developed and maintained by the <em>Debian Cloud Team</em>.</p> <h2>What?</h2> <p>The <em>debian-cloud-images</em> tooling uses FAI (Fully Automatic Installation) to create custom VM images for public clouds like <em>GCP</em>, <em>Azure</em>, and <em>AWS</em>, along with the <em>genericcloud</em> class. I wanted to convert this into a fully declarative, mkosi-based image build where the entire image is described using…</p>"
+    },
+    {
+      "link": "https://copyninja.in/blog/debvulns-needrestart.html",
+      "title": "Releasing debvulns with needrestart and kernel vulnerability handling",
+      "description": "After quite some time, I picked up debvulns again to implement what I mentioned in my previous post : exporting reboot required status and identifying services that need a restart. Additionally, I wanted to ensure kernel vulnerabilities are not marked as fixed unless the running kernel matches or exceeds the fixed version. Both features are now live in version 0.2.4 (intermediate release 0.2.3 only included the needrestart functionality). Why needrestart? When you update packages on a system, se",
+      "date": "2026-11-01",
+      "topics": [
+        "linux-kernel"
+      ],
+      "description_html": "<p>After quite some time, I picked up debvulns again to implement what I mentioned in my <a href=\"https://copyninja.in/blog/debvulns-exporter-newversion.html\">previous post</a>: exporting reboot required status and identifying services that need a restart. Additionally, I wanted to ensure kernel vulnerabilities are not marked as fixed unless the running kernel matches or exceeds the fixed version. Both features are now live in version 0.2.4 (intermediate release 0.2.3 only included the needrestart functionality).</p> <h2>Why needrestart?</h2> <p>When you update packages on a system, sec…</p>"
+    }
+  ]
+}

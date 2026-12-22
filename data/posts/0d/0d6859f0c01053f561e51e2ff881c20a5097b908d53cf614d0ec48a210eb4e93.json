@@ -1,0 +1,33 @@
+{
+  "url": "https://yatsushi.com/index.xml",
+  "posts": [
+    {
+      "link": "https://yatsushi.com/blog/bazel-skyframe-explained/",
+      "title": "Bazel Skyframe explained",
+      "description": "The term “Skyframe” comes up often as you dig deeper into Bazel internals. However, the available explanations are pretty confusing and I found myself re-reading the Skyframe documentation multiple times. I’ve looked around the source code just enough to get the essence of it, so this post summarizes what I’ve learned. We’ll explore what Skyframe is and how it’s implemented (at a very high level). Basic Bazel knowledge is assumed. For the sake of simplicity, we’ll just walk through the local mac",
+      "date": "2026-05-06",
+      "topics": [
+        "bazel"
+      ],
+      "description_html": " <p>The term “Skyframe” comes up often as you dig deeper into Bazel internals. However, the available explanations are pretty confusing and I found myself re-reading the <a href=\"https://bazel.build/reference/skyframe\">Skyframe documentation</a> multiple times. I’ve looked around the source code just enough to get the essence of it, so this post summarizes what I’ve learned.</p> <p>We’ll explore what Skyframe is and how it’s implemented (at a very high level). Basic Bazel knowledge is assumed. For the sake of simplicity, we’ll just walk through the local mac…</p>"
+    },
+    {
+      "link": "https://yatsushi.com/blog/cypress-vs-playwright/",
+      "title": "Cypress vs Playwright: Architecture deep dive",
+      "description": "While researching the differences between Cypress and Playwright, I was surprised by the lack of articles covering their architectures. Most of the articles were either not in-depth enough or slightly outdated. This is my attempt to document what I learned. We’ll cover Cypress first, then Playwright, then compare both in terms of performance and flakiness. Cypress architecture Cypress has three major components (based on v15.13.0 ):",
+      "date": "2026-04-10",
+      "topics": [],
+      "description_html": " <p>While researching the differences between Cypress and Playwright, I was surprised by the lack of articles covering their architectures. Most of the articles were either not in-depth enough or slightly outdated. This is my attempt to document what I learned. We’ll cover Cypress first, then Playwright, then compare both in terms of performance and flakiness.</p> <h1>Cypress architecture</h1> <p><img src=\"https://yatsushi.com/images/2026-04-10-cypress/cypress-architecture_hu_1cdd6d97a8cf0a2b.webp\" alt=\"cypress architecture\"></p> <p>Cypress has three major components (based on <code>v15.13.0</code>):</p>"
+    },
+    {
+      "link": "https://yatsushi.com/blog/python-pty-spawn-demystified/",
+      "title": "Python's pty.spawn() demystified",
+      "description": "When I saw pty.spawn() for the first time, I thought “ok so it starts a new process in a new PTY. Easy.” The implementation, however, was far from simple. For example in this simple gist : $ python3 py_pty_simple.py [PARENT] Spawning child in PTY... [CHILD] Running in PTY, press Ctrl+C... ^C [CHILD] Caught SIGINT, exiting... [PARENT] pty.spawn() returned, press Ctrl+C... ^C [PARENT] Caught SIGINT, exiting... A couple of things weren’t immediately clear: How does the child process able to receive",
+      "date": "2025-10-06",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>When I saw <a href=\"https://docs.python.org/3/library/pty.html#pty.spawn\"><code>pty.spawn()</code></a> for the first time, I thought “ok so it starts a new process in a new PTY. Easy.” The implementation, however, was far from simple. For example in this <a href=\"https://gist.github.com/jumbosushi/bd9bd0b440536acca7469235de94f56a\">simple gist</a>:</p> <pre><code>$ python3 py_pty_simple.py\n[PARENT] Spawning child in PTY...\n[CHILD] Running in PTY, press Ctrl+C...\n^C\n[CHILD] Caught SIGINT, exiting...\n[PARENT] pty.spawn() returned, press Ctrl+C...\n^C\n[PARENT] Caught SIGINT, exiting...\n</code></pre><p>A couple of things weren’t immediately clear:</p> <ul> <li>How does the child process able to receive…</li></ul>"
+    }
+  ]
+}

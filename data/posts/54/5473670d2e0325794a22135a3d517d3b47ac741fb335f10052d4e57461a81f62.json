@@ -1,0 +1,32 @@
+{
+  "url": "https://www.janbambas.cz/feed/atom/",
+  "posts": [
+    {
+      "link": "https://www.janbambas.cz/low-latency-data-orineted-design-hacking-statistics-food-for-brain/",
+      "title": "Low-Latency, Data-Orineted Design, Hacking, Statistics: food for brain",
+      "description": "https://www.youtube.com/watch?v=SzjJfKHygaQ https://cacm.acm.org/research/the-tail-at-scale/ https://www.youtube.com/watch?v=KKbgulTp3FE https://www.felixcloutier.com/x86/rdtscp https://stackoverflow.com/questions/40409297/does-lock-xchg-have-the-same-behavior-as-mfence https://stackoverflow.com/questions/27627969/why-is-or-isnt-sfence-lfence-equivalent-to-mfence/50322404#50322404 https://stackoverflow.com/questions/20316124/does-it-make-any-sense-to-use-the-lfence-instruction-on-x86-x86-64-proc",
+      "date": "2026-06-04",
+      "topics": []
+    },
+    {
+      "link": "https://www.janbambas.cz/visual-studio-code-auto-complete-displays-mdn-reference-for-css-and-html-tags/",
+      "title": "Visual Studio Code auto-complete displays MDN reference for CSS and HTML tags",
+      "description": "Mozilla Developer Network (now MDN Web Docs ) is great, probably the best Web development reference site from them all. And therefor even Microsoft defaults to us now in Visual Studio Code. Snippet from they Release Notes for 1.38.0: Languages MDN Reference for HTML and CSS VS Code now displays a URL pointing to the relevant MDN Reference in completion and hover of HTML & CSS entities: We thank the MDN documentation team for their effort in curating mdn-data / mdn-browser-compat-data and making",
+      "date": "2024-06-15",
+      "topics": [
+        "autocomplete",
+        "visual-studio-code"
+      ]
+    },
+    {
+      "link": "https://www.janbambas.cz/illusion-atomic-reference-counting/",
+      "title": "Illusion of atomic reference counting",
+      "description": "Regardless if an object's reference counter is atomic, there is one major problem when a single RefPtr holding it is being re-assigned and read concurrently. Here I'll explain on a simple example. Note that all the time we are in a method of a single object, Type has ThreadSafeAutoRefCnt reference counter, when talking Mozilla code-base terms: RefPtr<Type>; local = mMember; // mMember is RefPtr<mType>, holding an object And another piece of code then, on a different thread: mMember = new Type();",
+      "date": "2024-04-22",
+      "topics": [
+        "concurrency",
+        "multi-threading"
+      ]
+    }
+  ]
+}

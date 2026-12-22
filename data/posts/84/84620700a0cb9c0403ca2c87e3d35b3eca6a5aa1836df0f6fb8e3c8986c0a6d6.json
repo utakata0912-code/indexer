@@ -1,0 +1,37 @@
+{
+  "url": "https://forketyfork.github.io/feed",
+  "posts": [
+    {
+      "link": "https://forketyfork.github.io/blog/2026/12/17/generative-ui-vs-opinionated-ui-for-code-review/",
+      "title": "Generative UI vs. Opinionated UI for Code Review",
+      "description": "Generative UI has one serious flaw: users tend to get used to a specific UI and don't like when it morphs right under their fingers so that they need to find their way around it afresh every time. Photo by Clay Banks on Unsplash . But opinionated UI is so limiting, I hear you say. Let the agent decide what it wants to show and how, let's give it a freeform canvas to present the user with interactive components, and let everyone build their own UI! Each team, each person has their own code review",
+      "date": "2026-12-17",
+      "topics": [
+        "ui",
+        "code-review"
+      ],
+      "description_html": "<p>Generative UI has one serious flaw: users tend to get used to a specific UI and don't like when it morphs right under their fingers so that they need to find their way around it afresh every time.</p> <img src=\"https://forketyfork.github.io/img/generative-ui-vs-opinionated-ui/cover.jpg\" alt=\"Sunlight crossing the repeating rails of a concrete spiral staircase\"> Photo by <a href=\"https://unsplash.com/photos/a-spiral-staircase-in-a-concrete-building-Se7dq0EK5E8\">Clay Banks on Unsplash</a>. <p>But opinionated UI is so limiting, I hear you say. Let the agent decide what it wants to show and how, let's give it a freeform canvas to present the user with interactive components, and let everyone build their own UI! Each team, each person has their own code review…</p>"
+    },
+    {
+      "link": "https://forketyfork.github.io/blog/2026/02/03/teaching-my-static-analyzer-to-catch-the-bug-it-missed/",
+      "title": "Teaching My Static Analyzer to Catch the Bug It Missed",
+      "description": "I found a stack use-after-return bug in Architect today. Then I taught zwanzig , my Zig static analyzer, to catch it. The crash Cmd+clicking links in the terminal would occasionally crash the app: EXC_BAD_ACCESS / SIGSEGV KERN_INVALID_ADDRESS at 0x0000000000000010 The crash happened in _platform_memmove called from process.Child.spawn . Classic memory corruption - the stack trace points at libc internals and tells you nothing useful. The bug Here’s the problematic code (simplified): fn openUrl (",
+      "date": "2026-02-03",
+      "topics": [
+        "static-analysis"
+      ],
+      "description_html": "<p>I found a stack use-after-return bug in <a href=\"https://github.com/forketyfork/architect\">Architect</a> today. Then I taught <a href=\"https://github.com/forketyfork/zwanzig\">zwanzig</a>, my Zig static analyzer, to catch it.</p> <h2>The crash</h2> <p>Cmd+clicking links in the terminal would occasionally crash the app:</p> <pre><code>EXC_BAD_ACCESS / SIGSEGV\nKERN_INVALID_ADDRESS at 0x0000000000000010\n</code></pre> <p>The crash happened in <code>_platform_memmove</code> called from <code>process.Child.spawn</code>. Classic memory corruption - the stack trace points at libc internals and tells you nothing useful.</p> <h2>The bug</h2> <p>Here’s the problematic code (simplified):</p> <pre><code>fn openUrl(all…</code></pre>"
+    },
+    {
+      "link": "https://forketyfork.github.io/blog/2026/01/21/running-4-ai-coding-agents-at-once-the-terminal-i-built-to-keep-up/",
+      "title": "Running 9 AI Coding Agents at Once: The Terminal I Built to Keep Up",
+      "description": "I run multiple AI coding agents simultaneously because I often need to work on several tasks at once. One agent implements a feature, another does a code review, another improves my dev setup, yet another helps me keep my Obsidian notes up to date. The problems I’ve faced: I kept forgetting that I’d spawned an agent to work on some task, only to find out at the end of the day that it had been waiting for my approval for hours. I tried to use git worktrees to parallelize tasks, but they’re cumber",
+      "date": "2026-01-21",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>I run multiple AI coding agents simultaneously because I often need to work on several tasks at once. One agent implements a feature, another does a code review, another improves my dev setup, yet another helps me keep my Obsidian notes up to date.</p> <p>The problems I’ve faced:</p> <ul> <li>I kept forgetting that I’d spawned an agent to work on some task, only to find out at the end of the day that it had been waiting for my approval for hours.</li> <li>I tried to use git worktrees to parallelize tasks, but they’re cumber…</li></ul>"
+    }
+  ]
+}

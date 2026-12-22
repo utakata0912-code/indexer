@@ -1,0 +1,37 @@
+{
+  "url": "https://jbachorik.github.io/feed",
+  "posts": [
+    {
+      "link": "https://jbachorik.github.io/posts/btrace-3-production-attach",
+      "title": "Attaching to a Production JVM Without Sweating",
+      "description": "“Attach an agent to the production JVM” is a sentence that should make you nervous. The launch post spent four bullet points on why BTrace 3.0 is safe to point at production. This is the long version, and it answers four questions in the order you would ask them at 2 a.m.: Who is allowed to attach to this JVM? Can I find out whether it will work without touching anything? How much is a probe allowed to cost once it is in? What is left behind when I leave? Who is allowed to attach The 2.x situati",
+      "date": "2026-12-17",
+      "topics": [
+        "java",
+        "ai-agents"
+      ],
+      "description_html": "<p>“Attach an agent to the production JVM” is a sentence that should make you nervous. The <a href=\"https://jbachorik.github.io/posts/btrace-3-0-0\">launch post</a> spent four bullet points on why BTrace 3.0 is safe to point at production. This is the long version, and it answers four questions in the order you would ask them at 2 a.m.:</p> <ol> <li>Who is allowed to attach to this JVM?</li> <li>Can I find out whether it will work without touching anything?</li> <li>How much is a probe allowed to cost once it is in?</li> <li>What is left behind when I leave?</li> </ol> <h2>Who is allowed to attach</h2> <p>The 2.x situati…</p>"
+    },
+    {
+      "link": "https://jbachorik.github.io/posts/btrace-3-0-0-released",
+      "title": "BTrace 3.0.0 Is Out",
+      "description": "BTrace 3.0.0 is released. It is the first major release since 2.2.6 in November 2024, and the final version of what went out as two release candidates over the last month. If you have not met BTrace: it attaches to a running JVM, weaves a small, verified probe into the methods you ask about, and takes it out again when you are done. No restart, no redeploy. In 3.0 the probe can be one line: jbang io.btrace:btrace:3.0.0 -n 'OrderService::* @return if duration>200ms { print method, duration }' '~O",
+      "date": "2026-12-16",
+      "topics": [
+        "syscall-tracing"
+      ],
+      "description_html": "<p>BTrace 3.0.0 is released. It is the first major release since 2.2.6 in November 2024, and the final version of what went out as two release candidates over the last month.</p> <p>If you have not met BTrace: it attaches to a running JVM, weaves a small, verified probe into the methods you ask about, and takes it out again when you are done. No restart, no redeploy. In 3.0 the probe can be one line:</p> <pre><code>jbang io.btrace:btrace:3.0.0 -n 'OrderService::* @return if duration&gt;200ms { print method, duration }' '~O…</code></pre>"
+    },
+    {
+      "link": "https://jbachorik.github.io/posts/btrace-3-0-0",
+      "title": "BTrace 3.0: Trace a Running JVM in One Line. No Restart, No Redeploy.",
+      "description": "Your service is slow in production. The profiler says the time goes somewhere under checkout . You cannot restart it, you cannot redeploy it, and the method you care about has no logging. jbang io.btrace:btrace:3.0.0-RC1 -n 'com.myapp.*::* @return if duration>100ms { print method, duration }' '~myapp' That attaches to the running JVM and prints every method in com.myapp that takes longer than 100 ms. When you press Ctrl-C the probe is removed and the bytecode goes back to what it was. No agent f",
+      "date": "2026-11-29",
+      "topics": [
+        "syscall-tracing",
+        "java"
+      ],
+      "description_html": "<p>Your service is slow in production. The profiler says the time goes somewhere under <code>checkout</code>. You cannot restart it, you cannot redeploy it, and the method you care about has no logging.</p> <pre><code>jbang io.btrace:btrace:3.0.0-RC1 -n 'com.myapp.*::* @return if duration&gt;100ms { print method, duration }' '~myapp'\n</code></pre> <p>That attaches to the running JVM and prints every method in <code>com.myapp</code> that takes longer than 100 ms. When you press Ctrl-C the probe is removed and the bytecode goes back to what it was. No agent fl…</p>"
+    }
+  ]
+}

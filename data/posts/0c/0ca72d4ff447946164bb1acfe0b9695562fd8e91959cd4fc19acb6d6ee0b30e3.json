@@ -1,0 +1,37 @@
+{
+  "url": "https://jmmv.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://jmmv.dev/2026/12/standalone-make-jobserver.html",
+      "title": "Taming an explosion of parallel builds",
+      "description": "A standalone jobserver implementation for all build systems. Every build system out there benefits from multiple cores and comes with a way to limit parallelism so as not to overwhelm those cores. The simplest form of this feature comes from old trusty Make: you run make -j8 and Make will spawn up to eight concurrent jobs (commands) at a time. But here is the problem: Make-based builds are often recursive. The top-level make -j8 descends into subprojects that run make -j8 again. Recursive Make i",
+      "date": "2026-12-08",
+      "topics": [
+        "build-times",
+        "build-systems"
+      ],
+      "description_html": "<p><em>A standalone jobserver implementation for all build systems.</em></p> <p>Every build system out there benefits from multiple cores and comes with a way to limit parallelism so as not to overwhelm those cores. The simplest form of this feature comes from old trusty Make: you run <code>make -j8</code> and Make will spawn up to eight concurrent jobs (commands) at a time.</p> <p>But here is the problem: Make-based builds are often recursive. The top-level <code>make -j8</code> descends into subprojects that run <code>make -j8</code> again. <a href=\"https://accu.org/journals/overload/14/71/miller_2004/\">Recursive Make i…</a></p>"
+    },
+    {
+      "link": "https://jmmv.dev/2026/11/entering-the-geminispace.html",
+      "title": "Entering the Geminispace",
+      "description": "On May 1st, 2020, Project Gemini made the rounds for the first time via a Hacker News discussion thread . I remember seeing the announcement back then, barely a month after the Covid 19 worldwide lockdown, and thinking it was a cool gimmick. But that was that. However, I’ve recently been seeing a few gemini:// links here and there as footers in hand-crafted blogs, and I nerd-snipped myself to export this blog as a Gemini capsule that you can find at gemini://capsule.jmmv.dev/ . The process has b",
+      "date": "2026-11-25",
+      "topics": [
+        "gemini"
+      ],
+      "description_html": "<p>On May 1st, 2020, <a href=\"https://geminiprotocol.net/\">Project Gemini</a> made the rounds for the first time via a <a href=\"https://news.ycombinator.com/item?id=23042424\">Hacker News discussion thread</a>. I remember seeing the announcement back then, barely a month after the Covid 19 worldwide lockdown, and thinking it was a cool gimmick. But that was that.</p> <p>However, I’ve recently been seeing a few <code>gemini://</code> links here and there as footers in hand-crafted blogs, and I nerd-snipped myself to export this blog as a Gemini capsule that you can find at <a>gemini://capsule.jmmv.dev/</a>. The process has bee…</p>"
+    },
+    {
+      "link": "https://jmmv.dev/2026/11/engflow-cache-and-carry.html",
+      "title": "Remote EngFlow caching meets an old G4",
+      "description": "During BazelCon 2026 in early October, the fine folks at EngFlow gave me a very cool piece of swag: a Cache & Carry box or, in other words, a portable remote cache for Bazel builds. The only ask was for me to post a photo on social media, which I’d have gladly done, but… that seemed like too low a price for a nice piece of hardware. So I promised I would write an article instead. The article is late, though, as I have been busy getting ZKeys out the door and trying to find a good idea for what t",
+      "date": "2026-11-16",
+      "topics": [
+        "bazel",
+        "caching"
+      ],
+      "description_html": "<p>During BazelCon 2026 in early October, the fine folks at EngFlow gave me a very cool piece of swag: a <a href=\"https://docs.engflow.com/myengflow/cache-carry.html\">Cache &amp; Carry</a> box or, in other words, a portable remote cache for Bazel builds. The only ask was for me to post a photo on social media, which I’d have gladly done, but… that seemed like too low a price for a nice piece of hardware. So I promised I would write an article instead.</p> <p>The article is late, though, as I have been busy <a href=\"https://jmmv.dev/2026/11/zkeys-intro.html\">getting ZKeys out the door</a> and trying to find a good idea for what t…</p>"
+    }
+  ]
+}

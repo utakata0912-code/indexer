@@ -1,0 +1,35 @@
+{
+  "url": "https://www.jxsh.io/atom/",
+  "posts": [
+    {
+      "link": "https://www.jxsh.io/generating-test-datasets-with-effect/",
+      "title": "Generating Test Datasets with Effect",
+      "description": "You have written a prompt. It is, by your own estimation, a very good prompt. You tested it once, it produced a lovely answer, and you are now considering shipping it to production. Please sit down. We need to talk. Building reliable applications on Claude rests on two disciplines, and you have so far practiced only one of them: Prompt engineering. Prompt engineering is your toolkit. It's the process of writing better prompts. Multishot prompting, structuring with XML tags, and a host of other b",
+      "date": "2026-09-07",
+      "topics": [
+        "prompt-engineering",
+        "testing"
+      ],
+      "description_html": "<p>You have written a prompt. It is, by your own estimation, a very good prompt. You tested it once, it produced a lovely answer, and you are now considering shipping it to production.</p> <p>Please sit down. We need to talk.</p> <p>Building reliable applications on Claude rests on two disciplines, and you have so far practiced only one of them: Prompt engineering.</p> <p>Prompt engineering is your toolkit. It's the process of writing better prompts. Multishot prompting, structuring with XML tags, and a host of other b…</p>"
+    },
+    {
+      "link": "https://www.jxsh.io/structured-data-with-effect/",
+      "title": "Structured Data with Effect",
+      "description": "Suppose we are building a web app that generates AWS EventBridge rules. A user types a description of the events they want to capture, clicks Generate, and somewhere in our program, LanguageModel.generateText fetches clean JSON for them to copy and use immediately. We wire the button, deploy, and admire our work. What could possibly go wrong? The Problem with Default Responses Claude, you see, wants to be helpful. Ask it for JSON, and it does not hand you JSON. It hands you a small presentation",
+      "date": "2026-08-27",
+      "topics": [
+        "json",
+        "data-modeling"
+      ],
+      "description_html": "<p>Suppose we are building a web app that generates AWS EventBridge rules. A user types a description of the events they want to capture, clicks Generate, and somewhere in our program, <code>LanguageModel.generateText</code> fetches clean JSON for them to copy and use immediately.</p> <p>We wire the button, deploy, and admire our work. What could possibly go wrong?</p> <h2>The Problem with Default Responses</h2><p>Claude, you see, wants to be helpful. Ask it for JSON, and it does not hand you JSON. It hands you a small presentation <em>a…</em></p>"
+    },
+    {
+      "link": "https://www.jxsh.io/response-streaming-with-effect/",
+      "title": "Response Streaming with Effect",
+      "description": "A user submits a question, and somewhere in our program LanguageModel.generateText sets off to fetch the answer. The errand takes ten, twenty, maybe thirty seconds. By second twenty, the user has mentally drafted a one-star review. The answer, when it lands, is superb. But nobody cares anymore. The Problem with Standard Responses LanguageModel.generateText returns an effect that succeeds with the complete response. One value, delivered once, at the end. Until the final token is generated, our pr",
+      "date": "2026-08-25",
+      "topics": [],
+      "description_html": "<p>A user submits a question, and somewhere in our program <code>LanguageModel.generateText</code> sets off to fetch the answer. The errand takes ten, twenty, maybe thirty seconds.</p> <p>By second twenty, the user has mentally drafted a one-star review.</p> <p>The answer, when it lands, is superb. But nobody cares anymore.</p> <h2>The Problem with Standard Responses</h2><p><code>LanguageModel.generateText</code> returns an effect that succeeds with the <em>complete</em> response. One value, delivered once, at the end. Until the final token is generated, our pro…</p>"
+    }
+  ]
+}

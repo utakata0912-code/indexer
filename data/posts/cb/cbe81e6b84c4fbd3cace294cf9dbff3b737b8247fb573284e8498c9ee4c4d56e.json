@@ -1,0 +1,40 @@
+{
+  "url": "https://svnscha.de/atom.xml",
+  "posts": [
+    {
+      "link": "https://svnscha.de/posts/mcp-windbg-1-6-0-release/",
+      "title": "🚀 New Release: mcp-windbg 1.6.0",
+      "description": "mcp-windbg 1.6.0 is out. It finishes the remote-debugging work from the last two releases, adds a log of everything a debugger session prints, and closes every issue that was still open. It also corrects something I got wrong in the 1.5.0 post . Four people contributed reports or code to this one: @xiaozhu1337 , @robster7674 , @Oscar-Williams and @LongpanZhou . Attaching No Longer Stops a Running Target 1.5.1 made open_cdb_remote work against a debug server whose target is already running. It th",
+      "date": "2026-10-24",
+      "topics": [
+        "mcp",
+        "debugging",
+        "bugs"
+      ],
+      "description_html": "<p><strong>mcp-windbg</strong> 1.6.0 is out. It finishes the remote-debugging work from the last two releases, adds a log of everything a debugger session prints, and closes every issue that was still open. It also corrects something I got wrong in the <a href=\"https://svnscha.de/posts/mcp-windbg-1-5-0-release/\">1.5.0 post</a>.</p> <p>Four people contributed reports or code to this one: <a href=\"https://github.com/xiaozhu1337\">@xiaozhu1337</a>, <a href=\"https://github.com/robster7674\">@robster7674</a>, <a href=\"https://github.com/Oscar-Williams\">@Oscar-Williams</a> and <a href=\"https://github.com/LongpanZhou\">@LongpanZhou</a>.</p> <h2>Attaching No Longer Stops a Running Target</h2> <p><a href=\"https://svnscha.de/posts/mcp-windbg-1-5-1-release/\">1.5.1</a> made <code>open_cdb_remote</code> work against a debug server whose target is already running. It then b…</p>"
+    },
+    {
+      "link": "https://svnscha.de/posts/claude-agent-sdk-crash-triage/",
+      "title": "Getting started with the Claude Agent SDK and mcp-windbg",
+      "description": "A crash dump arrives. Is this a new failure or a repeat? Someone has to open it, investigate, and compare it with previous reports. That's a complete job we can give an agent, without prompting it through every step. I'll use my mcp-windbg project to show how. We'll build a small workflow that watches a folder, investigates dumps, and saves validated results with Markdown history. The goal is to understand the pieces well enough to adapt them to whatever keeps waiting for you. An issue tracker c",
+      "date": "2026-10-14",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>A crash dump arrives. Is this a new failure or a repeat? Someone has to open it, investigate, and compare it with previous reports. That's a complete job we can give an agent, without prompting it through every step.</p> <p>I'll use my <a href=\"https://github.com/svnscha/mcp-windbg\">mcp-windbg</a> project to show how. We'll build a small workflow that watches a folder, investigates dumps, and saves validated results with Markdown history. The goal is to understand the pieces well enough to adapt them to whatever keeps waiting for you.</p> <p>An issue tracker c…</p>"
+    },
+    {
+      "link": "https://svnscha.de/posts/mcp-windbg-1-5-1-release/",
+      "title": "🚀 New Release: mcp-windbg 1.5.1",
+      "description": "mcp-windbg 1.5.1 is out, one day after 1.5.0. Two things are new: a single mcp-windbg.exe you can download and point a client at, with no Python on the machine, and a fix for the one issue I left open in the 1.5.0 post : connecting to a debug server whose target is already running. A Standalone mcp-windbg.exe Until now, running the server meant Python 3.10 and pip , or uv for the Claude Code plugin. That is fine on a developer machine. It is less fine on the box where the crash actually happens:",
+      "date": "2026-10-10",
+      "topics": [
+        "mcp",
+        "python",
+        "reverse-engineering"
+      ],
+      "description_html": "<p><strong>mcp-windbg</strong> 1.5.1 is out, one day after 1.5.0. Two things are new: a single <code>mcp-windbg.exe</code> you can download and point a client at, with no Python on the machine, and a fix for the one issue I left open in the <a href=\"https://svnscha.de/posts/mcp-windbg-1-5-0-release/\">1.5.0 post</a>: connecting to a debug server whose target is already running.</p> <h2>A Standalone mcp-windbg.exe</h2> <p>Until now, running the server meant Python 3.10 and <code>pip</code>, or <code>uv</code> for the Claude Code plugin. That is fine on a developer machine. It is less fine on the box where the crash actually happens: a…</p>"
+    }
+  ]
+}

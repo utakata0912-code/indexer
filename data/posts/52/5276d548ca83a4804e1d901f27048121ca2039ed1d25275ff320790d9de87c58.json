@@ -1,0 +1,36 @@
+{
+  "url": "https://interplayoflight.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://interplayoflight.wordpress.com/2026/02/21/adventures-in-neural-rendering-part-2-cooperative-vectors/",
+      "title": "Adventures in Neural Rendering part 2: Cooperative vectors",
+      "description": "In the previous blog post we discussed a few potential neural network (MLP) applications in rendering and one of the conclusions was that although easy to implement, inference cost can be quite high, especially for larger networks which makes a compute shader implementation of it impractical in many cases. For that reason, specialised hardware has been part of GPUs for a few years already, designed to accelerate such operations. Nvidia for example calls this Tensor cores and has been part of the",
+      "date": "2026-02-21",
+      "topics": [
+        "gpu",
+        "rendering",
+        "shaders"
+      ]
+    },
+    {
+      "link": "https://interplayoflight.wordpress.com/2026/02/10/adventures-in-neural-rendering/",
+      "title": "Adventures in Neural Rendering",
+      "description": "In recent years, neural networks have started to find their way into many areas of rendering. While antialiasing and upscaling are probably the most well‑known uses, they’re far from the only ones—texture compression, material representation, and indirect lighting are all active areas of research and development. I recently started tinkering with neural networks, experimenting with small multilayer perceptrons (MLPs) as a way to encode data in the context of rendering. This post outlines the pro",
+      "date": "2026-02-10",
+      "topics": [
+        "machine-learning",
+        "computer-graphics"
+      ]
+    },
+    {
+      "link": "https://interplayoflight.wordpress.com/2025/11/23/spatial-hashing-for-raytraced-ambient-occlusion/",
+      "title": "Spatial hashing for raytraced ambient occlusion",
+      "description": "Subdividing a 3D space into cells or voxels and using positional and/or directional information to directly index into it is a popular method to store and access local data, typically using 3D textures. This has been the basis of many global illumination algorithms, it is been used to store light lists , specular probes and decals that affect a world position as well as volumetric fog . Although it offers very fast access to the data, this approach has the disadvantage of sometimes requiring lar",
+      "date": "2025-11-23",
+      "topics": [
+        "ray-tracing",
+        "computer-graphics"
+      ]
+    }
+  ]
+}

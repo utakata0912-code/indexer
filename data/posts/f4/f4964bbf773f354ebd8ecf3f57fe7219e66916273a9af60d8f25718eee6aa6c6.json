@@ -1,0 +1,36 @@
+{
+  "url": "https://feeding.cloud.geek.nz/index.rss",
+  "posts": [
+    {
+      "link": "https://feeding.cloud.geek.nz/posts/tailscale-bash-prompt/",
+      "title": "Tailscale bash prompt",
+      "description": "I've been using Tailscale both at work and at home for a few years. Since I'm logged into both tailnets at once and tailscale switch between them, I changed my bash prompt to quickly show me which one I'm currently on. This is the function I defined in my ~/.bashrc : # Prompt includes currently active tailnet __maybe_tailnet_ps1 () { [ -S /run/tailscale/tailscaled.sock ] || return 0 case \"$(tailscale status --json --peers=false | jq -r .CurrentTailnet.Name)\" in fmarier*) printf '[fm]' ;; tailsca",
+      "date": "2026-11-15",
+      "topics": [
+        "tailscale"
+      ],
+      "description_html": "<p>I've been using Tailscale both at work and at home for a few years. Since I'm logged into both tailnets at once and <code>tailscale switch</code> between them, I changed my bash prompt to quickly show me which one I'm currently on.</p> <p>This is the function I defined in my <code>~/.bashrc</code>:</p> <pre><code># Prompt includes currently active tailnet\n__maybe_tailnet_ps1 () {\n    [ -S /run/tailscale/tailscaled.sock ] || return 0\n    case \"$(tailscale status --json --peers=false | jq -r .CurrentTailnet.Name)\" in\n        fmarier*)      printf '[fm]' ;;\n        tailscal…</code></pre>"
+    },
+    {
+      "link": "https://feeding.cloud.geek.nz/posts/upgrading-from-ubuntu-jammy-to-noble/",
+      "title": "Upgrading from Ubuntu 22.04 jammy to 24.04 noble",
+      "description": "I recently performed an overdue Ubuntu 24.04 upgrade on a few machines and as with past upgrades , I had to fix a few things after the fact. As usual, I keep any backports of packages I make for myself in my noble PPA . AppArmor fix for Brave Beta & Nightly I had to modify the brave AppArmor profile in /etc/apparmor.d/brave in order to enable proper sandboxing in Brave Beta & Nightly . Network problems Surprisingly, .local resolution is still broken and I had to use my work-around from the Ubunt",
+      "date": "2026-01-03",
+      "topics": [
+        "ubuntu",
+        "package-managers"
+      ],
+      "description_html": "<p>I recently performed an overdue Ubuntu 24.04 upgrade on a few machines and as with <a href=\"https://feeding.cloud.geek.nz/posts/upgrading-from-ubuntu-bionic-to-focal/\">past</a> <a href=\"https://feeding.cloud.geek.nz/posts/upgrading-from-ubuntu-focal-to-jammy/\">upgrades</a>, I had to fix a few things after the fact.</p> <p>As usual, I keep any backports of packages I make for myself in my <a href=\"https://launchpad.net/~fmarier/+archive/ubuntu/ppa?field.series_filter=noble\">noble PPA</a>.</p> <h2>AppArmor fix for Brave Beta &amp; Nightly</h2> <p>I had to modify the <code>brave</code> AppArmor profile in <code>/etc/apparmor.d/brave</code> in order to <a href=\"https://gitlab.com/apparmor/apparmor/-/merge_requests/1776\">enable proper sandboxing in Brave Beta &amp; Nightly</a>.</p> <h2>Network problems</h2> <p>Surprisingly, <code>.local</code> resolution is still broken and I had to use my <a href=\"https://feeding.cloud.geek.nz/posts/upgrading-from-ubuntu-bionic-to-focal/#Network_problems\">work-around from the Ubuntu b…</a></p>"
+    },
+    {
+      "link": "https://feeding.cloud.geek.nz/posts/lxc-setup-on-debian-forky/",
+      "title": "LXC setup on Debian forky",
+      "description": "Similar to what I wrote for Ubuntu 18.04 , here is how to setup an LXC container on Debian forky. Installing the required packages Start by installing the necessary packages on the host: apt install lxc libvirt-clients debootstrap Network setup Ensure the veth kernel module is loaded by adding the following to /etc/modules-load.d/lxc-local.conf : veth and then loading it manually for now: modprobe veth Enable IPv4 forwarding by putting this in /etc/sysctl.d/lxc-local.conf : net.ipv4.ip_forward=1",
+      "date": "2025-12-22",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": "<p>Similar to what I <a href=\"https://feeding.cloud.geek.nz/posts/fedora31-lxc-setup-on-ubuntu-bionic/\">wrote for Ubuntu 18.04</a>, here is how to setup an LXC container on Debian forky.</p> <h2>Installing the required packages</h2> <p>Start by installing the necessary packages on the host:</p> <pre><code>apt install lxc libvirt-clients debootstrap\n</code></pre> <h2>Network setup</h2> <p>Ensure the <code>veth</code> kernel module is loaded by adding the following to <code>/etc/modules-load.d/lxc-local.conf</code>:</p> <pre><code>veth\n</code></pre> <p>and then loading it manually for now:</p> <pre><code>modprobe veth\n</code></pre> <p>Enable IPv4 forwarding by putting this in <code>/etc/sysctl.d/lxc-local.conf</code>:</p> <pre><code>net.ipv4.ip_forward=1\n</code></pre> <p>an…</p>"
+    }
+  ]
+}

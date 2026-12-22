@@ -1,0 +1,34 @@
+{
+  "url": "https://kichik.com/feed/",
+  "posts": [
+    {
+      "link": "https://kichik.com/2026/05/17/overengineering-security-for-fun-and-no-profit/",
+      "title": "Overengineering Security for Fun and no Profit",
+      "description": "Confronted with lack of budget for proper security tooling, I decided to just create my own. We occasionally ran Prowler manually. The results were mostly ignored. There was no ownership tracking, no history, no breakdown by account or team, and no good way to correlate findings over time. Basically the standard “we technically do security scans” setup. So I built something myself. The actual application itself is honestly not that interesting. It’s mostly a CRUD app written in Go and HTMX. It h",
+      "date": "2026-05-17",
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "link": "https://kichik.com/2026/05/13/lazy-secret-rotation-with-cdk/",
+      "title": "Lazy Secret Rotation with CDK",
+      "description": "A few years ago, I needed periodic rotation for MongoDB Atlas API keys. We had a pretty well established CDK project with linting, cdk-nag , diffs on PRs, automatic deployments on merge to main, the works. Everything was reasonably locked down with least privilege, backups, automatically rotating secrets, hardened containers, and the kitchen sink. So obviously when adding MongoDB Atlas to the mix, I wanted to apply the same principles and build secure automated deployment with CDK. Luckily for m",
+      "date": "2026-05-13",
+      "topics": [
+        "mongodb",
+        "sdks"
+      ]
+    },
+    {
+      "link": "https://kichik.com/2024/09/23/make-aws-deployments-fun-again/",
+      "title": "Make AWS Deployments Fun Again",
+      "description": "I have worked on a bunch of different AWS projects over the past few years. I focus on deployment and automation. Naturally CDK became quite a powerful tool for me. While every project was different, some requirements kept repeating. Me being me, I created some open-source tools to help me with those repeating requirements so I can write less code in my next project. Self-Hosted Runners for GitHub Actions AWS has CodeBuild, CodePipeline, and even CodeCommit ( for now ). But most projects I worke",
+      "date": "2024-09-23",
+      "topics": [
+        "aws",
+        "github-actions"
+      ]
+    }
+  ]
+}

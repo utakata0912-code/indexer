@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.changs.co.uk/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.changs.co.uk/python-315-features-that-didnt-make-the-headlines.html",
+      "title": "Python 3.15: features that didn't make the headlines",
+      "description": "It's that time of the year again, a new version of Python is just around the corner. With the Python 3.15.0b1 feature freeze, we know what's coming to Python later this year. There are so many big features coming including lazy imports and the tachyon profiler which I previously covered . Last year, I really enjoyed investigating the smaller features of Python 3.14. I found that many of those features were just as interesting as the big PEPs and deserve a lot more attention. This year the situat",
+      "date": "2026-05-12",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>It's that time of the year again, a new version of Python is just around the corner. With the <a href=\"https://docs.python.org/3.15/whatsnew/3.15.html\">Python 3.15.0b1</a> feature freeze, we know what's coming to Python later this year. There are so many big features coming including <a href=\"https://docs.python.org/3.15/whatsnew/3.15.html#whatsnew315-lazy-imports\">lazy imports</a> and the <a href=\"https://docs.python.org/3.15/whatsnew/3.15.html#whatsnew315-sampling-profiler\">tachyon profiler</a> which I <a href=\"https://blog.changs.co.uk/benchmarking-free-threading-performance-with-tachyon.html\">previously covered</a>.</p> <p>Last year, I really enjoyed <a href=\"https://blog.changs.co.uk/python-314-3-smaller-features.html\">investigating</a> the smaller features of Python 3.14. I found that many of those features were just as interesting as the big PEPs and deserve a lot more attention. This year the situati…</p>"
+    },
+    {
+      "link": "https://blog.changs.co.uk/you-can-kind-of-run-django-in-subinterpreters.html",
+      "title": "You can (kind of) run Django in subinterpreters",
+      "description": "In November of 2023 cpython core developer Anthony Shaw wrote about sub-interpreters in his post: Running Python Parallel Applications with Sub Interpreters , where he previewed the ongoing development for subinterpreters and highlighted his attempt to run web applications in a subinterpreter. Anthony concluded his post having adapted hypercorn to run with subinterpreters and managing to run FastAPI and Flask applications. He notably couldn't run Django due to the standard library's own datetime",
+      "date": "2026-04-25",
+      "topics": [
+        "python",
+        "django"
+      ],
+      "description_html": "<p>In November of 2023 cpython core developer Anthony Shaw wrote about sub-interpreters in his post: <a href=\"https://tonybaloney.github.io/posts/sub-interpreter-web-workers.html\">Running Python Parallel Applications with Sub Interpreters</a>, where he previewed the ongoing development for subinterpreters and highlighted his attempt to run web applications in a subinterpreter.</p> <p>Anthony concluded his post having adapted <a href=\"https://github.com/pgjones/hypercorn\">hypercorn</a> to run with subinterpreters and managing to run FastAPI and Flask applications. He notably couldn't run Django due to the standard library's own <code>datetime</code>…</p>"
+    },
+    {
+      "link": "https://blog.changs.co.uk/dont-make-python-code-decisions-based-on-whitespace.html",
+      "title": "Don't make Python code decisions based on whitespace",
+      "description": "I recently saw Trey Hunner's take blog post on 'switch case' like statements in Python. He makes a lot of good points and it's definitely worth a read. What I want to talk about is his last point Using a dictionary instead of switch-case: Sometimes you can replace long if statements with dictionaries This is the idea of replacing something like: def get_status_message ( code ): if code == 200 : return \"OK\" elif code == 201 : return \"Created\" elif code == 400 : return \"Bad Request\" elif code == 4",
+      "date": "2026-03-14",
+      "topics": [
+        "python"
+      ],
+      "description_html": "<p>I recently saw Trey Hunner's take <a href=\"https://www.pythonmorsels.com/switch-case-in-python/\">blog post</a> on 'switch case' like statements in Python. He makes a lot of good points and it's definitely worth a read.</p> <p>What I want to talk about is his last point</p> <blockquote> <p>Using a dictionary instead of switch-case: Sometimes you can replace long if statements with dictionaries</p> </blockquote> <p>This is the idea of replacing something like: </p> <pre><code>def get_status_message(code):\n    if code == 200:\n        return \"OK\"\n    elif code == 201:\n        return \"Created\"\n    elif code == 400:\n        return \"Bad Request\"\n    elif code == 401:\n        re…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://rivit.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://rivit.dev/posts/heroes-of-might-and-magic-3-online-lobby-adventures/",
+      "title": "Heroes of Might and Magic 3 online lobby adventures",
+      "description": "I’ve played Heroes of Might and Magic 3 with the HD and HOTA mods for years and always wondered how its online lobby actually works - how accounts, rooms, and chat go over the wire. So I loaded HD_HOTA.dll (the DLL implementing the whole lobby client) into IDA and dug in. A good chunk of the analysis was done with the help of AI. This post is a short, security-focused summary of what came out of it. Everything - the write-ups and byte-exact packet layouts, the annotated IDA database, and a from-",
+      "date": "2026-11-21",
+      "topics": [
+        "gaming",
+        "multiplayer-games"
+      ],
+      "description_html": "<p>I’ve played Heroes of Might and Magic 3 with the <a href=\"https://sites.google.com/site/heroes3hd/\">HD</a> and <a href=\"https://h3hota.com/en/download\">HOTA</a> mods for years and always wondered how its online lobby actually works - how accounts, rooms, and chat go over the wire. So I loaded <code>HD_HOTA.dll</code> (the DLL implementing the whole lobby client) into <a href=\"https://hex-rays.com/ida-pro\">IDA</a> and dug in. A good chunk of the analysis was done with the help of AI. This post is a short, security-focused summary of what came out of it. Everything - the write-ups and byte-exact packet layouts, the annotated IDA database, and a from-…</p>"
+    },
+    {
+      "link": "https://rivit.dev/posts/open-sourcing-community-ctf-challenges/",
+      "title": "Open-sourcing community CTF challenges",
+      "description": "I open-sourced a set of community CTF challenges I created for CTFlearn . The collection is intentionally pragmatic: small, self-contained puzzles you can run locally (Docker is provided), iterate on, and learn from. What is in the repository The repository contains 20+ challenges across four categories: pwn: the largest category — small networked binaries and local pwn problems covering memory corruption, information leaks, non-standard allocators, and ROP-style exploitation. reversing: reverse",
+      "date": "2026-04-13",
+      "topics": [
+        "ctf"
+      ],
+      "description_html": "<p>I <a href=\"https://github.com/rivit98/ctf-challenges/tree/master/community\">open-sourced</a> a set of community CTF challenges I created for <a href=\"https://ctflearn.com/\">CTFlearn</a>. The collection is intentionally pragmatic: small, self-contained puzzles you can run locally (Docker is provided), iterate on, and learn from.</p> <h2> <a href=\"https://rivit.dev/posts/open-sourcing-community-ctf-challenges/#what-is-in-the-repository\"></a>What is in the repository</h2><p>The repository contains 20+ challenges across four categories:</p> <ul> <li>pwn: the largest category — small networked binaries and local pwn problems covering memory corruption, information leaks, non-standard allocators, and ROP-style exploitation.</li> <li>reversing: reverse-e…</li></ul>"
+    },
+    {
+      "link": "https://rivit.dev/posts/fuzzing-libfyaml/",
+      "title": "Fuzzing libfyaml",
+      "description": "I spent some time fuzzing libfyaml , a feature-rich YAML parser/emitter written in C. The first campaign ended with 68 reported bugs, all of which were fixed by the maintainer. I kept going after that, and the approach changed a lot - see the update at the end of the article. Target libfyaml is a YAML library that supports YAML 1.2. It provides a pretty extensive API - parsing, emitting, path expressions, document manipulation, a reflection/type system, and more. It’s written in C, which makes i",
+      "date": "2026-04-01",
+      "topics": [
+        "fuzzing",
+        "yaml",
+        "parsing"
+      ],
+      "description_html": "<p>I spent some time fuzzing <a href=\"https://github.com/pantoniou/libfyaml\">libfyaml</a>, a feature-rich YAML parser/emitter written in C. The first campaign ended with 68 reported bugs, all of which were fixed by the maintainer. I kept going after that, and the approach changed a lot - see the update at the end of the article.</p> <h2> <a href=\"https://rivit.dev/posts/fuzzing-libfyaml/#target\"></a>Target</h2><p>libfyaml is a YAML library that supports YAML 1.2. It provides a pretty extensive API - parsing, emitting, path expressions, document manipulation, a reflection/type system, and more. It’s written in C, which makes it…</p>"
+    }
+  ]
+}

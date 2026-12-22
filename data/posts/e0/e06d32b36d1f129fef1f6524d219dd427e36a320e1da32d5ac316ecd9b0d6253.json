@@ -1,0 +1,37 @@
+{
+  "url": "http://jrmeyer.github.io/feed",
+  "posts": [
+    {
+      "link": "http://jrmeyer.github.io/misc/2026/07/30/what-happened-to-coqui.html",
+      "title": "What happened to Coqui?",
+      "description": "I wrote this in January 2024, a few weeks after we shut down Coqui, prompted by some questions from TechCrunch. Posting it now unedited. When we shut down Coqui, there was an overwhelming wave of support. To be honest, I didn’t expect it. It meant a lot to me and to the team. Thank you to everyone who offered kind words. But there wasn’t just support - there was also shock. A lot of people asking, “what happened?” Coqui was the most successful generative voice AI startup in open-source. How coul",
+      "date": "2026-07-30",
+      "topics": [],
+      "description_html": "<p><br><br></p> <p><em>I wrote this in January 2024, a few weeks after we shut down Coqui, prompted by some questions from TechCrunch. Posting it now unedited.</em></p> <p><br></p> <p>When we shut down Coqui, there was an overwhelming wave of support. To be honest, I didn’t expect it. It meant a lot to me and to the team. Thank you to everyone who offered kind words.</p> <p>But there wasn’t just support - there was also shock. A lot of people asking, “what happened?”</p> <p>Coqui was the most successful generative voice AI startup in open-source. How coul…</p>"
+    },
+    {
+      "link": "http://jrmeyer.github.io/misc/2026/03/09/ghostty-image-mcp.html",
+      "title": "Displaying Images in Claude Code",
+      "description": "Introduction In my last post I mentioned that Ghostty can display images inline in the terminal. I wanted to do this with Claude Code , but it won’t work out of the box. The problem is Claude Code doesn’t have a built-in way to send images to the terminal. So I built an MCP server that does it. Why MCP? An MCP (Model Context Protocol) server is the right tool here because Claude Code needs to write raw bytes directly to the terminal, NOT text. The key is in the Kitty graphics protocol escape seq",
+      "date": "2026-03-09",
+      "topics": [
+        "claude-code",
+        "mcp",
+        "images"
+      ],
+      "description_html": "<p><br><br></p> <img src=\"http://jrmeyer.github.io/misc/figs/ghostty-image-mcp-1.png\"> <img src=\"http://jrmeyer.github.io/misc/figs/ghostty-image-mcp-2.png\"> <img src=\"http://jrmeyer.github.io/misc/figs/ghostty-image-mcp-3.png\"> <p><br></p> <h2>Introduction</h2> <p>In my <a href=\"http://jrmeyer.github.io/misc/2026/02/21/ghostty-watercolors.html\">last post</a> I mentioned that Ghostty can display images inline in the terminal. I wanted to do this with <a href=\"https://docs.anthropic.com/en/docs/claude-code\">Claude Code</a>, but it won’t work out of the box.</p> <p>The problem is Claude Code doesn’t have a built-in way to send images to the terminal. So I built an <a href=\"https://github.com/JRMeyer/ghostty-image-mcp\">MCP server</a> that does it.</p> <p><br></p> <h2>Why MCP?</h2> <p>An MCP (Model Context Protocol) server is the right tool here because Claude Code needs to write raw bytes directly to the terminal, NOT text. The key is in the <a href=\"https://sw.kovidgoyal.net/kitty/graphics-protocol/\">Kitty graphics protocol</a> escape sequ…</p>"
+    },
+    {
+      "link": "http://jrmeyer.github.io/misc/2026/02/21/ghostty-watercolors.html",
+      "title": "Watercolor Shaders for Ghostty",
+      "description": "Introduction I spend most of my time in the terminal. When I tried out Ghostty this week, I didn’t expect to switch from macOS Terminal – I didn’t have a lot of complaints before. But then I zoomed in and out on the text without the window resizing, and I decided to try it as a daily driver. Then I found you can display images right in the terminal. This was huge for me. I ssh into servers a lot and work on code there with Claude, which is great at generating diagrams and charts. Over ssh with m",
+      "date": "2026-02-21",
+      "topics": [
+        "terminals",
+        "shaders",
+        "mac"
+      ],
+      "description_html": "<p><br><br></p> <img src=\"http://jrmeyer.github.io/misc/figs/wet-on-wet.png\"> <p><br></p> <h2>Introduction</h2> <p>I spend most of my time in the terminal. When I tried out <a href=\"https://ghostty.org\">Ghostty</a> this week, I didn’t expect to switch from macOS Terminal – I didn’t have a lot of complaints before. But then I zoomed in and out on the text without the window resizing, and I decided to try it as a daily driver.</p> <p>Then I found you can display images right in the terminal. This was huge for me. I ssh into servers a lot and work on code there with Claude, which is great at generating diagrams and charts. Over ssh with m…</p>"
+    }
+  ]
+}

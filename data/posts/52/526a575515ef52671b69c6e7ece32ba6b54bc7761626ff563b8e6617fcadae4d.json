@@ -1,0 +1,35 @@
+{
+  "url": "https://vcsjones.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://vcsjones.dev/ml-dsa-ruby-openssl/",
+      "title": "ML-DSA with ruby/openssl",
+      "description": "Ruby’s openssl gem is more or less the de facto source of cryptography in Ruby. It supports largely unopinionated bindings on top of OpenSSL’s EVP_PKEY . While ruby/openssl has many helpers for classical algorithms like RSA and ECDSA, its generic bindings on top of EVP_PKEY make most ML-DSA functionality available. Since ruby/openssl provides Ruby bindings on top of OpenSSL, using ML-DSA requires building the gem against OpenSSL 3.5 or later. Version 3.2 of the ruby/openssl gem is also required",
+      "date": "2026-07-10",
+      "topics": [
+        "public-key-crypto",
+        "ruby"
+      ]
+    },
+    {
+      "link": "https://vcsjones.dev/one-shot-crypto/",
+      "title": ".NET's Cryptographic One-Shots",
+      "description": "Over the past few releases in .NET, formerly .NET Core, there has been progress on making cryptographic primitives like AES, SHA, etc. better for developers to use. “Better” is an interesting point of conversation with cryptographic API design. To a developer, better may mean more throughput, less allocations, or a simply less cumbersome API. To a framework or library author, it means thinking about how developers will use, or mis-use, an API. Let’s look at AES encryption as it was in the .NET F",
+      "date": "2021-12-30",
+      "topics": [
+        "cryptography",
+        "dotnet"
+      ]
+    },
+    {
+      "link": "https://vcsjones.dev/stackalloc/",
+      "title": "Dos and Don'ts of stackalloc",
+      "description": "In .NET Core 2.1 a small but well-received feature was the ability to “safely” allocate a segment of data on the stack, using stackalloc , when used with Span<T> . Before Span<T> , stackalloc required being in an unsafe context: unsafe { byte * data = stackalloc byte [ 256 ]; } The use of unsafe , along with the little number of APIs in .NET that could work with pointers, was enough to deter a lot of people from using it. As a result, it remained a relatively niche feature. The introduction of S",
+      "date": "2020-02-24",
+      "topics": [
+        "pointers",
+        "memory-management"
+      ]
+    }
+  ]
+}

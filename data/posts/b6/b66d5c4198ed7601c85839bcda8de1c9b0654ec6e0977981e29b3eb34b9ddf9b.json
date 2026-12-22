@@ -1,0 +1,37 @@
+{
+  "url": "https://jhuleatt.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://jhuleatt.com/firebase-auth-in-react-19-suspense-use-and-usesyncexternalstore/",
+      "title": "Firebase Auth with React 19: `Suspense`, `use()`, and `useSyncExternalStore()`",
+      "description": "There's a new React quickstart for Firebase Auth ! It instructs you to put a single AuthProvider at the root of your app with Context, and track a loading flag and a user object using useState and useEffect . That's a great general solution. If you want to skip the Context provider, you will probably look for a standalone hook. Ask your coding agent for a useUser hook, and it might write something like this: // A typical useUser hook. // We'll improve it in this post. function useUser () { const",
+      "date": "2026-12-14",
+      "topics": [
+        "authentication",
+        "ui-components"
+      ],
+      "description_html": "<p>There's a new <a href=\"https://firebase.google.com/docs/auth/web/get-started-react\">React quickstart for Firebase Auth</a>! It instructs you to put a single <code>AuthProvider</code> at the root of your app with Context, and track a <code>loading</code> flag and a user object using <code>useState</code> and <code>useEffect</code>. That's a great general solution.</p> <p>If you want to skip the Context provider, you will probably look for a standalone hook. Ask your coding agent for a <code>useUser</code> hook, and it might write something like this:</p> <pre>// A typical useUser hook.\n// We'll improve it in this post.\nfunction useUser() {\n  const [l…</pre>"
+    },
+    {
+      "link": "https://jhuleatt.com/avoid-a-flash-of-unauthenticated-ui-with-firebase-auth-and-react-router/",
+      "title": "Avoid a flash of unauthenticated UI with Firebase Auth and React Router",
+      "description": "If you're using Firebase Auth in a React app, you probably have a hook like this: import { useState , useEffect } from \"react\" ; import { getAuth , onAuthStateChanged } from \"firebase/auth\" ; const auth = getAuth (); export function useUser () { const [ user , setUser ] = useState ( auth . currentUser ); useEffect (() => onAuthStateChanged ( auth , setUser ), []); return user ; } However, that hook has a big problem: it will nearly always return null immediately, resulting in a flash of unauthen",
+      "date": "2026-11-20",
+      "topics": [
+        "ui-components",
+        "authentication"
+      ],
+      "description_html": "<p>If you're using Firebase Auth in a React app, you probably have a hook like this:</p> <pre>import { useState, useEffect } from \"react\";\nimport { getAuth, onAuthStateChanged } from \"firebase/auth\";\n\nconst auth = getAuth();\n\nexport function useUser() {\n  const [user, setUser] = useState(auth.currentUser);\n  useEffect(() =&gt; onAuthStateChanged(auth, setUser), []);\n  return user;\n}\n</pre> <p>However, that hook has a big problem: it will nearly always return <code>null</code> immediately, resulting in a flash of unauthenticated UI before it…</p>"
+    },
+    {
+      "link": "https://jhuleatt.com/solid-v2-firebase/",
+      "title": "Solid v2 and Firebase",
+      "description": "Framework support for Suspense -like async isn't new (here's a talk about Suspense I presented in 2019), but for streaming databases like Firestore, it has been tricky to integrate with framework-native async. That's why I was so excited to hear about first-class support for streaming data in the Solid v2 release candidate announcement. I built a to-do list app with Firestore and Firebase Auth to find out what it's like to integrate Firestore's onSnapshot and Auth's onAuthStateChanged listeners",
+      "date": "2026-08-31",
+      "topics": [
+        "async-programming"
+      ],
+      "description_html": "<p>Framework support for <a href=\"https://react.dev/reference/react/Suspense\"><code>Suspense</code>-like async</a> isn't new (here's a <a href=\"https://www.youtube.com/watch?v=DS5Nggms4x0\">talk about Suspense</a> I presented in 2019), but for streaming databases like Firestore, it has been tricky to integrate with framework-native async.</p> <p>That's why I was so excited to hear about first-class support for streaming data in the Solid v2 release candidate announcement. I built a to-do list app with Firestore and Firebase Auth to find out what it's like to integrate Firestore's <code>onSnapshot</code> and Auth's <code>onAuthStateChanged</code> listeners w…</p>"
+    }
+  ]
+}

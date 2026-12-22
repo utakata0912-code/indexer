@@ -1,0 +1,33 @@
+{
+  "url": "https://nicolasfella.de/posts/atom.xml",
+  "posts": [
+    {
+      "link": "https://nicolasfella.de/posts/smoke-tests-for-fun-and-profit/?utm_source=atom_feed",
+      "title": "Smoke tests for fun and profit",
+      "description": "Smoking is bad for you. Testing software is good for you though. A while ago I wrote about detecting memory leaks in KDE CI . That works beautifully, and has already lead to real-world improvements, but it assumes that CI actually runs some code, usually a unit test. While some KDE projects have fairly good test coverage, others do not so much. Particularly UI code isn’t very easy to usefully unit-test. More complex forms of testig like Selenium exist for UI testing, but doing it well is a signi",
+      "date": "2026-05-19",
+      "topics": [
+        "testing",
+        "smoking"
+      ]
+    },
+    {
+      "link": "https://nicolasfella.de/posts/installing-qt-metatypes/?utm_source=atom_feed",
+      "title": "Installing Qt metatypes files",
+      "description": "If you have been on invent.kde.org lately you might have seen some merge requests about “Install Qt metatypes” and wondered what that’s all about. When defining QML types in C++ the buildsytem tries to capture as much information about the type as possible, so that tools like qmllint, qmlls, and the QML compiler know about what API the type provides. If that information cannot be gathered the code will still work fine at runtime, but the development experience will be degraded. Normally, when al",
+      "date": "2026-05-06",
+      "topics": [
+        "build-systems"
+      ]
+    },
+    {
+      "link": "https://nicolasfella.de/posts/detecting-leaks-in-kde-ci/?utm_source=atom_feed",
+      "title": "Detecting Memory Leaks in KDE CI",
+      "description": "Leaking memory is impolite. It’s messy, it can suggest logic bugs, and thanks to AI grifters RAM is expensive. Unfortunately C++ makes it rather easy to leak memory. Fortunately we have tools to find such leaks. One such tool is Leak Sanitizer (LSAN) from the Address Sanitizer (ASAN) family. It’s using compiler-based instrumentation for the code to reports any leaks after the program terminates. KDE’s CI infrastructed has ASAN enabled for a while. However the leak sanitizer part was explicitly d",
+      "date": "2026-01-23",
+      "topics": [
+        "memory-management"
+      ]
+    }
+  ]
+}

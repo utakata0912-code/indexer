@@ -1,0 +1,37 @@
+{
+  "url": "https://codon.org.uk/~mjg59/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/",
+      "title": "What do we do with keys?",
+      "description": "This week the NSA released a statement that has been variously interpreted as “All cryptography is broken”, “Everything is fine”, or “It depends”. I am not a cryptographer, and nothing that I’m going to say here should be relied upon in any way, and if you want to ask questions about cryptography then you should be talking to someone qualified and not me. Anyway. Let’s concentrate on what the NSA release does say. Record which algorithms each system uses for key establishment, signatures,and cer",
+      "date": "2026-12-04",
+      "topics": [
+        "cryptography"
+      ],
+      "description_html": "<p>This week the NSA released <a href=\"https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF\">a statement</a> that has been variously interpreted as “All cryptography is broken”, “Everything is fine”, or “It depends”. I am not a cryptographer, and nothing that I’m going to say here should be relied upon in any way, and if you want to ask questions about cryptography then you should be talking to someone qualified and not me. Anyway.</p> <p>Let’s concentrate on what the NSA release <em>does</em> say.</p> <blockquote> <p>Record which algorithms each system uses for key establishment, signatures,and cer…</p></blockquote>"
+    },
+    {
+      "link": "https://codon.org.uk/~mjg59/blog/p/getting-google-cast-on-my-soundbar/",
+      "title": "Getting Google Cast on my Soundbar",
+      "description": "I have a Samsung Q800A soundbar. It ships with built-in support for the Apple Airplay protocol, but I’m not really an Apple kind of guy so that’s never been particularly helpful for me. So, instead, I have a Chromecast Audio plugged into it via TOSLINK, and that works fine - except for the fact that there’s no way to explicitly pick TOSLINK as the audio input. Instead, there’s a “Digital In” option that refers to both the optical in and eARC input from a TV. Not inherently a problem, given I’m u",
+      "date": "2026-10-30",
+      "topics": [
+        "audio",
+        "audio-equipment",
+        "audio-problems"
+      ],
+      "description_html": "<p>I have a Samsung Q800A soundbar. It ships with built-in support for the Apple Airplay protocol, but I’m not really an Apple kind of guy so that’s never been particularly helpful for me. So, instead, I have a Chromecast Audio plugged into it via TOSLINK, and that works fine - except for the fact that there’s no way to explicitly pick TOSLINK as the audio input. Instead, there’s a “Digital In” option that refers to both the optical in and eARC input from a TV. Not inherently a problem, given I’m u…</p>"
+    },
+    {
+      "link": "https://codon.org.uk/~mjg59/blog/p/epics-eac2-v2-seems-fairly-easily-bypassable/",
+      "title": "Epic's EAC2 v2 seems fairly easily bypassable",
+      "description": "Epic just announced the upcoming version 2 of their Linux implementation of Easy Anti-Cheat. It’s based on using the Linux eBPF security module to monitor what’s happening, and then a bunch of extra infrastructure to make sure this can’t be bypassed. The core part of this is requiring secure boot be enabled (ensuring that modified kernels can’t be used), using measured boot to verify that secure boot is enabled and which keys are used (to prevent you from just signing your own modified kernel),",
+      "date": "2026-10-15",
+      "topics": [
+        "secure-boot"
+      ],
+      "description_html": "<p>Epic just <a href=\"https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2\">announced</a> the upcoming version 2 of their Linux implementation of Easy Anti-Cheat. It’s based on using the <a href=\"https://docs.kernel.org/bpf/prog_lsm.html\">Linux eBPF security module</a> to monitor what’s happening, and then a bunch of extra infrastructure to make sure this can’t be bypassed. The core part of this is requiring secure boot be enabled (ensuring that modified kernels can’t be used), using measured boot to verify that secure boot is enabled and which keys are used (to prevent you from just signing your own modified kernel),…</p>"
+    }
+  ]
+}

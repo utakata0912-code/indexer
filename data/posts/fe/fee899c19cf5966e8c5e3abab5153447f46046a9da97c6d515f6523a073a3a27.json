@@ -1,0 +1,38 @@
+{
+  "url": "https://uplab.pro/feed/",
+  "posts": [
+    {
+      "link": "https://uplab.pro/2026/04/uniedc-painless-direct-connection-to-any-linux-edge-device/?utm_source=rss&utm_medium=rss&utm_campaign=uniedc-painless-direct-connection-to-any-linux-edge-device",
+      "title": "UniEDC: Painless direct connection to any Linux edge device",
+      "description": "Tired of carrying a router just to SSH into your device? Me too. If you work with edge devices like Nvidia Jetson, Raspberry Pi, or the new Nvidia Spark, you know the struggle. You want a fast, reliable connection to your laptop for development and debugging. Wi-Fi isn’t always convenient. Carrying a dedicated switch or router is bulky. My suggestion is quite simple: Laptop <-> USB-C Cable <-> USB-C to Ethernet Adapter <-> Ethernet to USB-C Adapter <-> Device . But then the software nightmare be",
+      "date": "2026-04-01",
+      "topics": [
+        "networking",
+        "ethernet"
+      ],
+      "description_html": " <p><strong>Tired of carrying a router just to SSH into your device? Me too.</strong></p> <p>If you work with edge devices like Nvidia Jetson, Raspberry Pi, or the new Nvidia Spark, you know the struggle. You want a fast, reliable connection to your laptop for development and debugging.</p> <p>Wi-Fi isn’t always convenient. Carrying a dedicated switch or router is bulky.</p> <p>My suggestion is quite simple: <strong>Laptop &lt;-&gt; USB-C Cable &lt;-&gt; USB-C to Ethernet Adapter &lt;-&gt; Ethernet to USB-C Adapter &lt;-&gt; Device</strong>.</p> <p>But then the software nightmare beg…</p>"
+    },
+    {
+      "link": "https://uplab.pro/2025/02/raid-on-raspberry-pi-with-compute-blade/?utm_source=rss&utm_medium=rss&utm_campaign=raid-on-raspberry-pi-with-compute-blade",
+      "title": "Raid on Raspberry Pi with Compute Blade",
+      "description": "Goal: Use two NVMe drives in RAID 1 for the root filesystem \"/\" to increase reliability SD card (or eMMC) is used only for booting “ /boot/firmware “ 1. Install OS and Required Utilities • Install the OS on the SD card or eMMC • Start the system and wait for a full boot, shutdown • Install 2 NVMe disks via the Twins adapter on the Compute Blade, boot • Connect via SSH and execute: Bash Copy sudo apt update && sudo apt install -y mdadm initramfs-tools • ( Raspberry Pi CM5 optional) enable PCIe 3.",
+      "date": "2025-02-11",
+      "topics": [
+        "disk-partitions"
+      ],
+      "description_html": " <img src=\"https://uplab.pro/wp-content/uploads/2025/02/image-16-1024x771.jpg\" alt=\"\"> <p></p> <h3>Goal:</h3> <ul> <li>Use <strong>two NVMe drives in RAID 1</strong> for the root filesystem <code>\"/\"</code> to increase reliability</li> <li><strong>SD card (or eMMC)</strong> is used only for booting “<code>/boot/firmware</code>“</li> </ul> <p></p> <h3>1. Install OS and Required Utilities</h3> <p><strong>•</strong> Install the OS on the SD card or eMMC</p> <p><strong>•</strong> Start the system and wait for a full boot, shutdown</p> <p><strong>•</strong> Install 2 NVMe disks via the Twins adapter on the Compute Blade, boot</p> <p><strong>•</strong> Connect via SSH and execute:</p> BashCopy<pre><code>sudo apt update &amp;&amp; sudo apt install -y mdadm initramfs-tools</code></pre> <p></p> <p><strong>•</strong> (<strong>Raspberry Pi CM5 </strong>optional) enable PCIe 3.0 in <strong>…</strong></p>"
+    },
+    {
+      "link": "https://uplab.pro/2024/12/compute-blade-auto-reboot-in-case-of-problems/?utm_source=rss&utm_medium=rss&utm_campaign=compute-blade-auto-reboot-in-case-of-problems",
+      "title": "Compute Blade Auto-Reboot in case of problems",
+      "description": "Not everyone knows that the Raspberry Pi CPU has a built-in Watchdog . It’s basically a time bomb that will reboot the CPU if its timer is not reset. And the operating system, in case of normal operation, sends a reset command every preset time interval. It’s just a great solution and surprisingly easy and flexible to customize. How to set up 0. Not a required step, can be fact-checked after. Check that the watchdog is available, this can be done with the command ls -la /dev/watchdog* crw-------",
+      "date": "2024-12-24",
+      "topics": [
+        "restarts",
+        "monitoring",
+        "timers"
+      ],
+      "description_html": " <img src=\"https://uplab.pro/wp-content/uploads/2024/12/PXL_20241223_213442183.PORTRAIT-1024x771.jpg\" alt=\"\"> <p></p> <p>Not everyone knows that the Raspberry Pi CPU has a built-in <a href=\"https://en.wikipedia.org/wiki/Watchdog_timer\">Watchdog</a>.</p> <p>It’s basically a time bomb that will reboot the CPU if its timer is not reset.<br>And the operating system, in case of normal operation, sends a reset command every preset time interval. It’s just a great solution and surprisingly easy and flexible to customize.</p> <h2>How to set up</h2> <h3><strong>0.</strong> Not a required step, can be fact-checked after.</h3> <p>Check that the watchdog is available, this can be done with the command</p> <p><strong>ls -la /dev/watchdog*</strong></p> <pre><code>crw------- 1…</code></pre>"
+    }
+  ]
+}

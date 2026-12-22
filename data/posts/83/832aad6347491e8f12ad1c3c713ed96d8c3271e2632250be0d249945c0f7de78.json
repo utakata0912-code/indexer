@@ -1,0 +1,40 @@
+{
+  "url": "https://www.growse.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.growse.com/2026/05/02/screw-you-realtek.html",
+      "title": "Screw you Realtek",
+      "description": "So I’ve got three nodes in my homelab k8s cluster (celebrated its 7’th birthday the other day 🎈 ) that are lovely little lenovo M75 boxes. They’re cheap, reasonably powerful, not too old, and make great k8s nodes for light workloads. The big problem, however, is that they have Realtek RTL8111/8168/8211/8411 NICs in them, which are not good. The problems begin A few months ago, I was troubleshooting soft-hangs, and the internet suggested that the in-kernel r8169 driver did not behave very well un",
+      "date": "2026-05-02",
+      "topics": [
+        "wifi",
+        "ethernet",
+        "hardware-troubleshooting"
+      ],
+      "description_html": "<p>So I’ve got three nodes in my homelab k8s cluster (celebrated its 7’th birthday the other day 🎈 ) that are lovely little lenovo M75 boxes. They’re cheap, reasonably powerful, not too old, and make great k8s nodes for light workloads. The big problem, however, is that they have Realtek RTL8111/8168/8211/8411 NICs in them, which are <em>not</em> good.</p> <h2>The problems begin</h2> <p>A few months ago, I was troubleshooting soft-hangs, and the internet suggested that the in-kernel r8169 driver did not behave very well un…</p>"
+    },
+    {
+      "link": "https://www.growse.com/2025/09/07/polyglotism.html",
+      "title": "Practising Polyglotism",
+      "description": "Tools as Identity Programmers love tools. They love them so much, they become part of many people’s identity. I’m a rust programmer. I’m a Java person. This has always struck me as a little weird. You don’t hear (for example) wood- or metal-workers saying “Oh, yeah, I’m a hammer guy”. If you were to try and imagine frequently-discussed topics in software engineering supplanted into other contexts, it’d become clear quite how insane software engineering looks to outsiders. Alice: If you want to j",
+      "date": "2025-09-07",
+      "topics": [
+        "tools",
+        "rust",
+        "software-engineering"
+      ],
+      "description_html": "<h2>Tools as Identity</h2> <p>Programmers <em>love</em> tools. They love them so much, they become part of many people’s identity.</p> <blockquote> <p>I’m a rust programmer.</p> </blockquote> <blockquote> <p>I’m a Java person.</p> </blockquote> <p>This has always struck me as a <em>little</em> weird. You don’t hear (for example) wood- or metal-workers saying “Oh, yeah, I’m a hammer guy”.</p> <p>If you were to try and imagine frequently-discussed topics in software engineering supplanted into other contexts, it’d become clear quite how insane software engineering looks to outsiders.</p> <blockquote> <p>Alice: If you want to j…</p></blockquote>"
+    },
+    {
+      "link": "https://www.growse.com/2024/11/23/config-files-should-be-immutable.html",
+      "title": "Config files should be immutable",
+      "description": "Eurgh I’ll be brief, and opinionated. There’s typically two types of system configuration. Startup config One is (usually) read at startup and contains a bunch of keys/values (or some other structure) that instructs the software on how to behave. Things like “where’s my database?” and “what verbosity should I log as?” etc. A bunch of conventions have arisen on how to supply this data - there’s environment variables (bad for secrets), process arguments , and configuration files . If you’ve got a",
+      "date": "2024-11-23",
+      "topics": [
+        "configuration",
+        "environment-variables"
+      ],
+      "description_html": "<h2>Eurgh</h2> <p>I’ll be brief, and opinionated.</p> <p>There’s typically two types of system configuration.</p> <h3>Startup config</h3> <p>One is (usually) read at startup and contains a bunch of keys/values (or some other structure) that instructs the software on how to behave. Things like “where’s my database?” and “what verbosity should I log as?” etc.</p> <p>A bunch of conventions have arisen on how to supply this data - there’s <em>environment variables</em> (bad for secrets), <em>process arguments</em>, and <em>configuration files</em>. If you’ve got a ve…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://www.jonolick.com/2/feed",
+  "posts": [
+    {
+      "link": "https://www.jonolick.com/home/lz-rdo-lands-in-arms-astc-encoder",
+      "title": "LZ-RDO lands in ARM's astc-encoder",
+      "description": "My rate-distortion optimization work for ASTC is now in ARM's astc-encoder (PR #781) . Fabian \"ryg\" Giesen took my original implementation, added a round of optimizations and improvements, and landed it. If you ship ASTC textures inside Oodle, zlib, zstd, LZ4 or LZMA-compressed packages, your downloads can now get smaller with one command-line flag. The problem: ASTC looks like noise to LZ ASTC is a fixed-rate format. Every block is exactly 128 bits, whether it's 4x4 or 12x12. On the GPU that's",
+      "date": "2026-11-17",
+      "topics": [
+        "compression",
+        "low-level-programming"
+      ],
+      "description_html": "My rate-distortion optimization work for ASTC is now in <a href=\"https://github.com/ARM-software/astc-encoder/commit/5d00dcd2b0c8e8be1cb19e38174f988ae510fc16\">ARM's astc-encoder (PR #781)</a>. Fabian \"ryg\" Giesen took my original implementation, added a round of optimizations and improvements, and landed it. If you ship ASTC textures inside Oodle, zlib, zstd, LZ4 or LZMA-compressed packages, your downloads can now get smaller with one command-line flag. <h2>​The problem: ASTC looks like noise to LZ<br></h2> ​ASTC is a fixed-rate format. Every block is exactly 128 bits, whether it's 4x4 or 12x12. On the GPU that's…"
+    },
+    {
+      "link": "https://www.jonolick.com/home/scale-invariant-feature-transform-sift-single-file-library",
+      "title": "Scale Invariant Feature Transform (SIFT) Single File Library",
+      "description": "The Scale Invariant Feature Transform (SIFT) algorithm has been a cornerstone in computer vision for tasks like feature detection, object recognition, and image stitching. With its patents now expired, SIFT is freely available for use in any project, making it an essential tool for developers and researchers alike. What is SIFT? SIFT is a feature detection algorithm developed to identify and describe local features in images. It is particularly powerful because it is: * Scale-Invariant: Features",
+      "date": "2025-01-28",
+      "topics": [
+        "computer-vision"
+      ],
+      "description_html": "The Scale Invariant Feature Transform (SIFT) algorithm has been a cornerstone in computer vision for tasks like feature detection, object recognition, and image stitching. With its patents now expired, SIFT is freely available for use in any project, making it an essential tool for developers and researchers alike. <h2>What is SIFT?</h2> SIFT is a feature detection algorithm developed to identify and describe local features in images. It is particularly powerful because it is:<br><br>* Scale-Invariant: Features…"
+    },
+    {
+      "link": "https://www.jonolick.com/home/ediz-a-critical-look-at-a-simplistic-image-upscaling-approach",
+      "title": "EDIZ: A Critical Look at a Simplistic Image Upscaling Approach",
+      "description": "In the ever-evolving field of digital image processing, new algorithms for image upscaling are constantly emerging. One such method, EDIZ (Error Diffusion Image Zooming), proposed by Saryazdi et al., claims to offer a simple yet effective approach to image enlargement. However, as with any new technique, it's crucial to examine its merits and limitations critically. As always, you will find an example implementation in the bottom. The Basic Premise EDIZ is based on the idea of using error inform",
+      "date": "2024-09-02",
+      "topics": [
+        "image-processing"
+      ],
+      "description_html": "In the ever-evolving field of digital image processing, new algorithms for image upscaling are constantly emerging. One such method, EDIZ (Error Diffusion Image Zooming), proposed by Saryazdi et al., claims to offer a simple yet effective approach to image enlargement. However, as with any new technique, it's crucial to examine its merits and limitations critically. As always, you will find an example implementation in the bottom. <br><br>The Basic Premise<br><br>EDIZ is based on the idea of using error informa…"
+    }
+  ]
+}

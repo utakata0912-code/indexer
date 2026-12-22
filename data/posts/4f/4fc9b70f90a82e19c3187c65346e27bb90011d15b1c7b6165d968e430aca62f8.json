@@ -1,0 +1,35 @@
+{
+  "url": "https://carlo.zancanaro.id.au/feed.xml",
+  "posts": [
+    {
+      "link": "https://carlo.zancanaro.id.au/posts/splash-issta-2026.html",
+      "title": "SPLASH/ISSTA 2026",
+      "description": "I have just returned from SPLASH 2026, which was colocated with ISSTA in Oakland, California. This was my first academic conference, and I thought it might be worth writing down some initial thoughts from the experience. Talking to people is nice I really enjoyed meeting lots of people working on lots of different things, although I seemed to have an uncanny ability to start conversations with people working on property based testing and/or fuzzing. I was happy with that, because I love property",
+      "date": "2026-10-13",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<p>I have just returned from SPLASH 2026, which was colocated with ISSTA in Oakland, California. This was my first academic conference, and I thought it might be worth writing down some initial thoughts from the experience.</p> <h2>Talking to people is nice</h2> <p>I really enjoyed meeting lots of people working on lots of different things, although I seemed to have an uncanny ability to start conversations with people working on property based testing and/or fuzzing. I was happy with that, because I love property…</p>"
+    },
+    {
+      "link": "https://carlo.zancanaro.id.au/posts/forgejo-agit-and-pull-request-templates.html",
+      "title": "Forgejo, AGit, and Pull Request Templates",
+      "description": "I've raised a few PRs against the Guix Codeberg repository recently, and each time I've done so with Forgejo's AGit workflow . This workflow is pretty nice, and allows me to raise a PR entirely from within Emacs. To do that, I've been using this code in my Emacs config to add an extra option to the magit-push transient to use the AGit flow to push to the upstream branch: (transient-define-suffix magit-push-current-agit (source target args) :if #'magit-get-current-branch :description (lambda () (",
+      "date": "2026-02-21",
+      "topics": [
+        "forgejo"
+      ],
+      "description_html": "<p>I've raised a few PRs against <a href=\"https://codeberg.org/guix/guix\">the Guix Codeberg repository</a> recently, and each time I've done so with <a href=\"https://forgejo.org/docs/latest/user/agit-support/\">Forgejo's AGit workflow</a>. This workflow is pretty nice, and allows me to raise a PR entirely from within Emacs. To do that, I've been using this code in my Emacs config to add an extra option to the <code>magit-push</code> transient to use the AGit flow to push to the upstream branch:</p> <pre><code>(transient-define-suffix magit-push-current-agit (source target args)\n  :if #'magit-get-current-branch\n  :description (lambda () (c…</code></pre>"
+    },
+    {
+      "link": "https://carlo.zancanaro.id.au/posts/setting-up-cuirass-locally.html",
+      "title": "Setting Up Cuirass Locally",
+      "description": "Recently I've been trying to get a PR merged with some fixes for Lua . I thought this would be a pretty straightforward thing to merge, but it turns out that modifying the Lua packages leads to 990 packages needing to be rebuilt. This is more than the 300 limit for a merge to master , so instead of merging my changes directly Andreas has kindly pushed them to a lua-team branch and queued it up behind go-team , gnome-team , and rust-team . While I'm waiting for that, I have some more drastic chan",
+      "date": "2026-02-15",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>Recently I've been trying to get <a href=\"https://codeberg.org/guix/guix/pulls/2796\">a PR merged with some fixes for Lua</a>. I thought this would be a pretty straightforward thing to merge, but it turns out that modifying the Lua packages leads to 990 packages needing to be rebuilt. This is more than the 300 limit for a merge to <code>master</code>, so instead of merging my changes directly Andreas has kindly pushed them to a <code>lua-team</code> branch and queued it up behind <code>go-team</code>, <code>gnome-team</code>, and <code>rust-team</code>.</p> <p>While I'm waiting for that, I have some more drastic changes t…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://klatz.co/feed.xml",
+  "posts": [
+    {
+      "link": "https://klatz.co/blog/security-week-2026/",
+      "title": "Security Week 2026",
+      "description": "Busy week. Bryan came to me at like 11pm mentioning that Go had rotated a CA. eMudhra — a certificate authority whose private keys turned out to be the number 4. I’ve heard a few theories - they misinterpreted P-384 or P-256, they might’ve been trained on a different HSM. PHP2Shell — Data race to a UAF. Discussed years ago but thought non-exploitable. Discovered by Calif and then Amy. Brotli2Shell — NodeJS brotli bug. LiteLLM — Supply chain attack. Again. GitLab RCE — Present for a decade. GoAhe",
+      "date": "2026-11-04",
+      "topics": [
+        "public-key-crypto"
+      ],
+      "description_html": "<p>Busy week. Bryan came to me at like 11pm mentioning that Go had rotated a CA.</p> <ul> <li><strong>eMudhra</strong> — a certificate authority whose private keys turned out to be the number 4. I’ve heard a few theories - they misinterpreted P-384 or P-256, they might’ve been trained on a different HSM.</li> <li><strong>PHP2Shell</strong> — Data race to a UAF. Discussed years ago but thought non-exploitable. Discovered by Calif and then Amy.</li> <li><strong>Brotli2Shell</strong> — NodeJS brotli bug.</li> <li><strong>LiteLLM</strong> — Supply chain attack. Again.</li> <li><strong>GitLab RCE</strong> — Present for a decade.</li> <li><strong>GoAhe…</strong></li></ul>"
+    },
+    {
+      "link": "https://klatz.co/blog/lean-bug-notes/",
+      "title": "Lean Bug Notes",
+      "description": "https://blog.trailofbits.com/2026/09/09/a-proof-of-fermats-last-theorem-that-fits-the-margin/ https://github.com/leanprover/lean4/issues/10475 https://github.com/leanprover/lean4/issues/10511 https://leanprover.zulipchat.com/#narrow/channel/270676-lean4/topic/Counterexample.20to.20the.20Lean.20Conjecture.20.28Soundness.20Bug.29/with/613492055 Kernel soundness bug #14576 and the follow-up bug hunt, from Leo de Moura’s postmortems ( #14576 , bug hunt ): https://github.com/leanprover/lean4/issues/1",
+      "date": "2026-10-11",
+      "topics": [
+        "bugs",
+        "math-proofs"
+      ],
+      "description_html": "<ul> <li><a href=\"https://blog.trailofbits.com/2026/09/09/a-proof-of-fermats-last-theorem-that-fits-the-margin/\">https://blog.trailofbits.com/2026/09/09/a-proof-of-fermats-last-theorem-that-fits-the-margin/</a></li> <li><a href=\"https://github.com/leanprover/lean4/issues/10475\">https://github.com/leanprover/lean4/issues/10475</a></li> <li><a href=\"https://github.com/leanprover/lean4/issues/10511\">https://github.com/leanprover/lean4/issues/10511</a></li> <li><a href=\"https://leanprover.zulipchat.com/#narrow/channel/270676-lean4/topic/Counterexample.20to.20the.20Lean.20Conjecture.20.28Soundness.20Bug.29/with/613492055\">https://leanprover.zulipchat.com/#narrow/channel/270676-lean4/topic/Counterexample.20to.20the.20Lean.20Conjecture.20.28Soundness.20Bug.29/with/613492055</a></li> </ul> <p>Kernel soundness bug #14576 and the follow-up bug hunt, from Leo de Moura’s postmortems (<a href=\"https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/\">#14576</a>, <a href=\"https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/\">bug hunt</a>):</p> <ul> <li><a href=\"https://github.com/leanprover/lean4/issues/14576\">https://github.com/leanprover/lean4/issues/1457…</a></li></ul>"
+    },
+    {
+      "link": "https://klatz.co/blog/lean-partiality-and-eml/",
+      "title": "Lean partiality and EML",
+      "description": "I got very curious about the EML paper . The idea there is eml(x,y) = exp(x) - ln(y), and trees of this and the constant 1 can implement ~36 of the elementary functions sin(x) etc. It’s a bit like boolean logic gates for elementary functions. I tried implementing it in Lean but ran into a limitation wherein Lean requires total functions, and some math functions are partial (e.g. ln(0) = 0 in Lean). I’m still not sure if it’s possible to implement the ideas from this paper in Lean Someone impleme",
+      "date": "2026-10-11",
+      "topics": [
+        "lean-prover",
+        "functions"
+      ],
+      "description_html": "<p>I got very curious about the <a href=\"https://arxiv.org/abs/2603.21852\">EML paper</a>.</p> <p>The idea there is eml(x,y) = exp(x) - ln(y), and trees of this and the constant 1 can implement ~36 of the elementary functions sin(x) etc. It’s a bit like boolean logic gates for elementary functions.</p> <p>I tried implementing it in Lean but ran into a limitation wherein Lean requires total functions, and some math functions are partial (e.g. ln(0) = 0 in Lean). I’m still not sure if it’s possible to implement the ideas from this paper in Lean Someone implemen…</p>"
+    }
+  ]
+}

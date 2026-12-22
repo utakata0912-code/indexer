@@ -1,0 +1,38 @@
+{
+  "url": "https://zamundaaa.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://zamundaaa.github.io/wayland/2026/12/18/fixing-multi-gpu-2.html",
+      "title": "Fixing Multi-GPU performance, part 2",
+      "description": "Last time, in part 1 , I described how we moved multi-gpu copies from apps to the compositor, to allow skipping those copies whenever possible… with the very big caveat that skipping the copies wasn’t possible all that often. Many things, like HDR or even just playing games in windowed mode would thus cause a big performance downgrade. I also mentioned that I’m working on fixing that, and that work is merged now! How compositing worked so far KWin had support for multiple graphics cards for a lo",
+      "date": "2026-12-18",
+      "topics": [
+        "gpu",
+        "pc-hardware"
+      ],
+      "description_html": "<p>Last time, <a href=\"https://zamundaaa.github.io/wayland/2026/07/31/fixing-multi-gpu.html\">in part 1</a>, I described how we moved multi-gpu copies from apps to the compositor, to allow skipping those copies whenever possible… with the very big caveat that skipping the copies wasn’t possible all that often.</p> <p>Many things, like HDR or even just playing games in windowed mode would thus cause a big performance downgrade. I also mentioned that I’m working on fixing that, and that work is merged now!</p> <h1>How compositing worked so far</h1> <p>KWin had support for multiple graphics cards for a lon…</p>"
+    },
+    {
+      "link": "https://zamundaaa.github.io/kde/2026/11/27/how-to-bug-report.html",
+      "title": "How to: Make a useful bug report",
+      "description": "My initial motivation for writing this was a need to vent about LLM-generated bug reports… but that doesn’t really help anyone, so let’s see how we can do better instead! This is primarily about KDE bug reports, but it applies pretty universally outside of KDE, too. Where does the bug report go? Before anything else, it’s important to mention that if you get this wrong, it’s not a big deal! Maintainers are generally happy to tell you where to file the bug report instead if necessary, or even cre",
+      "date": "2026-11-27",
+      "topics": [
+        "bugs",
+        "kde"
+      ],
+      "description_html": "<p>My initial motivation for writing this was a need to vent about LLM-generated bug reports… but that doesn’t really help anyone, so let’s see how we can do better instead!</p> <p>This is primarily about KDE bug reports, but it applies pretty universally outside of KDE, too.</p> <h1>Where does the bug report go?</h1> <p>Before anything else, it’s important to mention that if you get this wrong, it’s not a big deal! Maintainers are generally happy to tell you where to file the bug report instead if necessary, or even cre…</p>"
+    },
+    {
+      "link": "https://zamundaaa.github.io/wayland/2026/07/31/fixing-multi-gpu.html",
+      "title": "Fixing Multi-GPU performance, part 1",
+      "description": "Performance on “secondary” GPUs has historically been suboptimal on Linux, especially with external GPUs. Let’s take a look at why it’s slow, and how we’re finally fixing it. How Multi-GPU even works To know how things work with multiple GPUs, we first need to look at how applications present images in single GPU systems. With Wayland, the linux-dmabuf protocol is used for sharing images from applications to the compositor. The compositor advertises which GPU it’s using, and a list of drm format",
+      "date": "2026-07-31",
+      "topics": [
+        "gpu",
+        "performance"
+      ],
+      "description_html": "<p>Performance on “secondary” GPUs has historically been suboptimal on Linux, especially with external GPUs. Let’s take a look at why it’s slow, and how we’re finally fixing it.</p> <h1>How Multi-GPU even works</h1> <p>To know how things work with multiple GPUs, we first need to look at how applications present images in single GPU systems.</p> <p>With Wayland, the linux-dmabuf protocol is used for sharing images from applications to the compositor. The compositor advertises which GPU it’s using, and a list of drm format…</p>"
+    }
+  ]
+}

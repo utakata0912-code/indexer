@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.khubla.com/feed",
+  "posts": [
+    {
+      "link": "https://blog.khubla.com/os-dev/rcc-retargetable-c-compiler",
+      "title": "rcc – Retargetable C Compiler",
+      "description": "I’ve recently been doing projects such as porting CP/M-86 to C, and the porting MP/M to C. I decided to take a look at UnixV0 and TOPS-10 the same way and quickly discovered that I would like to have a compiler that consumes C and emits… whatever back-end instruction set I want. So I decided, with the help of the LLM’s to write rcc ( RCC on Github ) If you want to just use the binaries they are here: Windows Linux OSX The structure of RCC is simple. It consumes as “pretty close to complete” dial",
+      "date": "2026-11-14",
+      "topics": [
+        "c-programming",
+        "executables",
+        "compilers"
+      ],
+      "description_html": " <p>I’ve recently been doing projects such as porting <a href=\"https://blog.khubla.com/os-dev/cp-m-on-i386-part-2\">CP/M-86 </a>to C, and the porting <a href=\"https://blog.khubla.com/os-dev/mp-m-on-i386\">MP/M</a> to C. I decided to take a look at <a href=\"https://github.com/DoctorWkt/pdp7-unix\">UnixV0</a> and <a href=\"https://en.wikipedia.org/wiki/TOPS-10\">TOPS-10</a> the same way and quickly discovered that I would like to have a compiler that consumes C and emits… whatever back-end instruction set I want. So I decided, with the help of the LLM’s to write rcc (<a href=\"https://github.com/teverett/rcc\">RCC on Github</a>)</p> <p>If you want to just use the binaries they are here:</p> <ul> <li><a href=\"https://github.com/teverett/rcc/actions/runs/43598339322/artifacts/14115416695\">Windows</a></li> <li><a href=\"https://github.com/teverett/rcc/actions/runs/43598339322/artifacts/14115074971\">Linux</a></li> <li><a href=\"https://github.com/teverett/rcc/actions/runs/43598339322/artifacts/14115199450\">OSX</a></li> </ul> <p>The structure of RCC is simple. It consumes as “pretty close to complete” dialec…</p>"
+    },
+    {
+      "link": "https://blog.khubla.com/os-dev/mp-m-on-i386",
+      "title": "MP/M on i386",
+      "description": "Following on the work to port CP/M to C , I decided to take on MP/M from 1979, since it has multi-user capability. With Claude’s help this was a 2-stage process: Create modern 32-bit assembler for i386 that does the same as the original 8-bit 8086 assembler. This involves upgrading the assembler to the modern CPU semantics including code segments and data segments. Create C code that compiles to, as close as possible, the assembler from step 1. The net result is C code that compiles to 32-bit re",
+      "date": "2026-10-27",
+      "topics": [
+        "cpu-architectures",
+        "cpus",
+        "assembly-language"
+      ],
+      "description_html": " <p>Following on the work to port <a href=\"https://blog.khubla.com/os-dev/cp-m-on-i386-part-2\">CP/M to C</a>, I decided to take on <a href=\"https://en.wikipedia.org/wiki/MP/M\">MP/M</a> from 1979, since it has multi-user capability. With <a href=\"https://claude.ai\">Claude’s</a> help this was a 2-stage process:</p> <ol> <li>Create modern 32-bit assembler for i386 that does the same as the original 8-bit 8086 assembler. This involves upgrading the assembler to the modern CPU semantics including code segments and data segments.</li> <li>Create C code that compiles to, as close as possible, the assembler from step 1.</li> </ol> <p>The net result is C code that compiles to 32-bit rea…</p>"
+    },
+    {
+      "link": "https://blog.khubla.com/os-dev/cp-m-on-i386-part-2",
+      "title": "CP/M on i386 part 2",
+      "description": "Part 1 here . Well, i discovered that none of the CP/M commands that are .com files were present. So we now have: ED.COM STAT.COM BASICBAS.COM DUMP.COM SUBMIT.COM BASICINT.COM LOAD.COM MAC.COM DEMO.BAS PIP.COM BASIC.COM All of the .COM’s were “back-ported” from the original assembler code to C so that they can now be compiled for different platforms. BASICBAS.COM, BASICINT.COM and BASIC.COM are the original Basic-e from 1976, “back-ported” from PL/M to C. Here it is, working, on i386. The source",
+      "date": "2026-10-26",
+      "topics": [],
+      "description_html": " <p>Part 1 <a href=\"https://blog.khubla.com/os-dev/cp-m-on-i386\">here</a>.</p> <p>Well, i discovered that none of the CP/M commands that are .com files were present. So we now have:</p> <ul> <li>ED.COM</li> <li>STAT.COM</li> <li>BASICBAS.COM</li> <li>DUMP.COM</li> <li>SUBMIT.COM</li> <li>BASICINT.COM</li> <li>LOAD.COM</li> <li>MAC.COM</li> <li>DEMO.BAS</li> <li>PIP.COM</li> <li>BASIC.COM</li> </ul> <p>All of the .COM’s were “back-ported” from the original assembler code to C so that they can now be compiled for different platforms. BASICBAS.COM, BASICINT.COM and BASIC.COM are the original <a href=\"https://en.wikipedia.org/wiki/CBASIC\">Basic-e</a> from 1976, “back-ported” from PL/M to C.</p> <p>Here it is, working, on i386.</p> <a href=\"https://blog.khubla.com/wp-content/uploads/2026/10/Screenshot-2026-10-26-at-9.34.51-AM.png\"><img src=\"https://blog.khubla.com/wp-content/uploads/2026/10/Screenshot-2026-10-26-at-9.34.51-AM-1024x573.png\" alt=\"\"></a> <p>The source…</p>"
+    }
+  ]
+}

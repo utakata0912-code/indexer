@@ -1,0 +1,36 @@
+{
+  "url": "http://plasmasturm.org/feed",
+  "posts": [
+    {
+      "link": null,
+      "title": "Working around freebsd-update’s lack of /etc merging",
+      "description": "For a time, I could not just run freebsd-update normally, because it would just bail out with an error due to some of my local changes in /etc (namely in my case to /etc/ssh/sshd_config). The error handling has since improved, but patch-level updates still won’t merge changes to files in /etc. This meant figuring out how to work around this with a manually operated 3-way merge around freebsd-update. Currently I no longer need this workaround; evidently, there is no longer a patch that touches th",
+      "date": "2026-10-04",
+      "topics": [
+        "bsd",
+        "software-patches"
+      ],
+      "description_html": " <p>For a time, I could not just run <a href=\"https://docs.freebsd.org/en/books/handbook/cutting-edge/#updating-upgrading-freebsdupdate\">freebsd-update</a> normally, because it would just bail out with an error due to some of my local changes in <code>/etc</code> (namely in my case to <code>/etc/ssh/sshd_config</code>). The error handling has since improved, but <a href=\"https://man.freebsd.org/cgi/man.cgi?manpath=FreeBSD+15.1-RELEASE+and+Ports.quarterly&amp;query=freebsd-update#BUGS\">patch-level updates still won’t merge changes to files in <code>/etc</code></a>. This meant figuring out how to work around this with a manually operated 3-way merge around <code>freebsd-update</code>.</p> <p>Currently I no longer need this workaround; evidently, there is no longer a patch that touches th…</p>"
+    },
+    {
+      "link": null,
+      "title": "It’s all in the name",
+      "description": "Daniel Stenberg: Mythos finds a curl vulnerability Yes, as in singular one. […] My personal conclusion can however not end up with anything else than that the big hype around this model so far was primarily marketing. I see no evidence that this setup finds issues to any particular higher or more advanced degree than the other tools have done before Mythos. Maybe this model is a little bit better, but even if it is, it is not better to a degree that seems to make a significant dent in code analy",
+      "date": "2026-05-19",
+      "topics": [
+        "curl"
+      ],
+      "description_html": " <p><a href=\"https://daniel.haxx.se/blog/2026/05/11/mythos-finds-a-curl-vulnerability/\">Daniel Stenberg</a>:</p> <blockquote> <h4>Mythos finds a curl vulnerability</h4> <p>Yes, as in singular <em>one</em>.</p> <p>[…]</p> <p>My personal conclusion can however not end up with anything else than that the big hype around this model so far was primarily marketing. I see no evidence that this setup finds issues to any particular higher or more advanced degree than the other tools have done before Mythos. Maybe this model is a little bit better, but even if it is, it is not better to a degree that seems to make a significant dent in code analy…</p></blockquote>"
+    },
+    {
+      "link": null,
+      "title": "Supplying Git a commit message prepared ahead of time",
+      "description": "Say you want to write script that will set up the next Git commit for you without creating it – just stage some content and prepare a commit message. The next bare git commit should automatically populate the editor with that message, without any flags passed to it, nor any Git configuration changes, and without affecting any subsequent invocations of git commit. The staging part is obvious… but where do you put the commit message? The answer, which appears to be undocumented, turns out to be .g",
+      "date": "2025-03-31",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p>Say you want to write script that will set up the next Git commit for you without creating it – just stage some content and prepare a commit message. The next bare <code>git commit</code> should automatically populate the editor with that message, without any flags passed to it, nor any Git configuration changes, and without affecting any subsequent invocations of <code>git commit</code>. The staging part is obvious… but where do you put the commit message?</p> <p>The answer, which appears to be undocumented, turns out to be <code>.g…</code></p>"
+    }
+  ]
+}

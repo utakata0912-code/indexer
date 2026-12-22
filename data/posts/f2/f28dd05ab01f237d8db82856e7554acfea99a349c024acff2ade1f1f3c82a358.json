@@ -1,0 +1,38 @@
+{
+  "url": "https://clouatre.ca/rss.xml",
+  "posts": [
+    {
+      "link": "https://clouatre.ca/posts/verify-x402-endpoints/",
+      "title": "Verifying x402 Endpoints: The 5-Check Buyer Recipe",
+      "description": "Buyer-side verification surfaced all 4 hostile-seller failure modes, 3 caught by preflight checks and the replay blocked by chain state, and flagged 1 of 3 third-party endpoints. The recipe’s first three checks run before any signature exists, so probing a hostile or broken seller costs a request, not money; the last two verify settlement after it. The evidence for the happy path is one confirmed settlement: 0.01 USDC on Base mainnet, verified end to end and reproduced in full below (Table 2). T",
+      "date": "2026-12-19",
+      "topics": [
+        "payments",
+        "verification"
+      ],
+      "description_html": "<p>Buyer-side verification surfaced all 4 hostile-seller failure modes, 3 caught by preflight checks and the replay blocked by chain state, and flagged 1 of 3 third-party endpoints. The recipe’s first three checks run before any signature exists, so probing a hostile or broken seller costs a request, not money; the last two verify settlement after it. The evidence for the happy path is one confirmed settlement: 0.01 USDC on Base mainnet, verified end to end and reproduced in full below (Table 2).</p> <p>T…</p>"
+    },
+    {
+      "link": "https://clouatre.ca/posts/pay-per-call-margins-treasury/",
+      "title": "Pay-Per-Call APIs: $0.005 Calls, Measured Treasury Costs",
+      "description": "Twelve sealed off-ramp conversions, sized from $1 to $100, measured the treasury question directly: converting USDC, a dollar-pegged stablecoin, to fiat cost exactly the advertised rate on two independent rails, $0.00 on the issuer rail and the quoted 0.20% on the exchange. Every figure is traceable to on-chain transfer hashes or exchange records ( Clouatre, 2026 ). Pay-per-call APIs change the profit-and-loss (P&L) mechanics of a digital business in three places: unit economics, revenue recogni",
+      "date": "2026-12-19",
+      "topics": [
+        "currency",
+        "pricing"
+      ],
+      "description_html": "<p>Twelve sealed off-ramp conversions, sized from $1 to $100, measured the treasury question directly: converting USDC, a dollar-pegged stablecoin, to fiat cost exactly the advertised rate on two independent rails, $0.00 on the issuer rail and the quoted 0.20% on the exchange. Every figure is traceable to on-chain transfer hashes or exchange records (<a href=\"https://doi.org/10.5281/zenodo.23927458\">Clouatre, 2026</a>).</p> <p>Pay-per-call APIs change the profit-and-loss (P&amp;L) mechanics of a digital business in three places: unit economics, revenue recogniti…</p>"
+    },
+    {
+      "link": "https://clouatre.ca/posts/agent-payments-x402/",
+      "title": "x402 on Cloudflare Workers: AI Agents Pay Per Call in USDC",
+      "description": "Agents pay per call on this site with zero account infrastructure, settled in USDC (USD Coin, a dollar-pegged stablecoin) on Base and Solana. Live endpoints include POST /v1/resume-eval ($0.005, resume scoring), POST /v1/agent-readiness ($0.05, domain readiness audit), and POST /v1/judge ($0.005, typed decision-model judging with Ed25519 attestation). Deterministic checks and Cloudflare’s clef-2 decision model split evaluation scoring; outputs are probabilistic and degrade to explicit warnings o",
+      "date": "2026-12-19",
+      "topics": [
+        "cloudflare",
+        "ai-agents"
+      ],
+      "description_html": "<p>Agents pay per call on this site with zero account infrastructure, settled in USDC (USD Coin, a dollar-pegged stablecoin) on Base and Solana. Live endpoints include <code>POST /v1/resume-eval</code> ($0.005, resume scoring), <code>POST /v1/agent-readiness</code> ($0.05, domain readiness audit), and <code>POST /v1/judge</code> ($0.005, typed decision-model judging with Ed25519 attestation). Deterministic checks and Cloudflare’s <code>clef-2</code> decision model split evaluation scoring; outputs are probabilistic and degrade to explicit warnings o…</p>"
+    }
+  ]
+}

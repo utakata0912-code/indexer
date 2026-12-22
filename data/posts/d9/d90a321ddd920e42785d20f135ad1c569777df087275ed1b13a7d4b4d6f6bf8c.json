@@ -1,0 +1,38 @@
+{
+  "url": "https://antfu.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://antfu.me/posts/pluggable-extensible-playful-devtools",
+      "title": "Pluggable, Extensible, and Playful DevTools",
+      "description": "[[toc]] Over the years, I have built quite a few DevTools: {UnoCSS Inspector}, {Vite Plugin Inspect}, {Vitest UI}, {Nuxt DevTools}, {ESLint Config Inspector}, and {Node Modules Inspector}, among others. They look quite different, but fundamentally they all try to do the same thing: make implicit state visible. Instead of guessing why a CSS utility was generated, how a module was transformed, or which configuration applies to a file, we can see the process directly and interact with it. Despite t",
+      "date": "2026-09-16",
+      "topics": [
+        "tools",
+        "devops"
+      ],
+      "description_html": "<p>[[toc]]</p> <p>Over the years, I have built quite a few DevTools: {UnoCSS Inspector}, {Vite Plugin Inspect}, {Vitest UI}, {Nuxt DevTools}, {ESLint Config Inspector}, and {Node Modules Inspector}, among others.</p> <p>They look quite different, but fundamentally they all try to do the same thing: make implicit state visible. Instead of guessing why a CSS utility was generated, how a module was transformed, or which configuration applies to a file, we can see the process directly and interact with it.</p> <p>Despite t…</p>"
+    },
+    {
+      "link": "https://antfu.me/posts/ecosystem-sponsorship-forwarding",
+      "title": "Ecosystem Sponsorship Forwarding",
+      "description": "[[toc]] [!NOTE] This is a living post. New redistributions will be added periodically. In 2024, I started the Initiative on Sponsorship Forwarding to help funding flow beyond the most visible projects and maintainers. The idea is simple: you sponsor my work and the tools you benefit from, and I redistribute the funds to the dependencies, infrastructure, and contributors that make that work possible. The fund is on Open Collective , and all redistributions are completely transparent. You can see",
+      "date": "2026-08-25",
+      "topics": [
+        "fundraising",
+        "grants"
+      ],
+      "description_html": "<p>[[toc]]</p> <blockquote> <p>[!NOTE]<br> This is a living post. New redistributions will be added periodically.</p> </blockquote> <p>In 2024, I started the <a href=\"https://antfu.me/posts/sponsorship-forwarding\">Initiative on Sponsorship Forwarding</a> to help funding flow beyond the most visible projects and maintainers. The idea is simple: you sponsor my work and the tools you benefit from, and I redistribute the funds to the dependencies, infrastructure, and contributors that make that work possible.</p> <p>The fund is on <a href=\"https://opencollective.com/\">Open Collective</a>, and all redistributions are completely transparent. You can see t…</p>"
+    },
+    {
+      "link": "https://antfu.me/posts/categorize-deps",
+      "title": "Categorize Your Dependencies",
+      "description": "When building a project, it's very likely that we will install third-party packages from npm to offload some tasks. On that topic, we know there are two major types of dependencies: dependencies (prod) and devDependencies (dev). In our package.json , it might look something like this: { \"name\": \"my-cool-vue-components\", \"dependencies\": { \"vue\": \"^3.5.15\" }, \"devDependencies\": { \"eslint\": \"^9.15.0\" } } The main difference is that devDependencies are only needed during the build or development pha",
+      "date": "2025-04-28",
+      "topics": [
+        "npm",
+        "dependency-management"
+      ],
+      "description_html": "<p>When building a project, it's very likely that we will install third-party packages from npm to offload some tasks. On that topic, we know there are two major types of dependencies: <code>dependencies</code> (prod) and <code>devDependencies</code> (dev). In our <code>package.json</code>, it might look something like this:</p> <pre><code>{\n  \"name\": \"my-cool-vue-components\",\n  \"dependencies\": {\n    \"vue\": \"^3.5.15\"\n  },\n  \"devDependencies\": {\n    \"eslint\": \"^9.15.0\"\n  }\n}\n</code></pre> <p>The main difference is that <a href=\"https://github.com/npm/npm/blob/2e3776bf5676bc24fec6239a3420f377fe98acde/doc/files/package.json.md#devdependencies\"><code>devDependencies</code></a> are only needed during the build or development phas…</p>"
+    }
+  ]
+}

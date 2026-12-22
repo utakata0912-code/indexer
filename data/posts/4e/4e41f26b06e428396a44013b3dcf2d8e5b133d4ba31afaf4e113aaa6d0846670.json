@@ -1,0 +1,35 @@
+{
+  "url": "https://www.tejusparikh.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://tejusparikh.com/2026/cox-cleantech-accelerator.html",
+      "title": "Reflections on the Cox Cleantech Accelerator",
+      "description": "Getting accepted into the Spring ‘26 cohort for the Cox Cleantech Accelerator (powered by gener8tor) was a definite turning point for LCOE.ai where I’m the co-founder and CTO. We’d been at it for 2+ years and needed more definitive signal that we were on the correct path. Being one of the 300+ applicants from around the world that got into one of the 5 open slots is certainly some signal. But, like most things for us, it wasn’t straight forward. We were actually ranked #6 but one of the original",
+      "date": "2026-06-30",
+      "topics": [],
+      "description_html": "<p>Getting accepted into the Spring ‘26 cohort for the Cox Cleantech Accelerator (powered by gener8tor) was a definite turning point for LCOE.ai where I’m the co-founder and CTO. We’d been at it for 2+ years and needed more definitive signal that we were on the correct path. Being one of the 300+ applicants from around the world that got into one of the 5 open slots is certainly some signal. But, like most things for us, it wasn’t straight forward. We were actually ranked #6 but one of the original…</p>"
+    },
+    {
+      "link": "https://tejusparikh.com/2026/using-concurrent-ruby-for-a-1-5-x-speedup.html",
+      "title": "Using concurrent-ruby for a 1.5x real-world speedup",
+      "description": "Recently we fully onboarded a new customer that strained our our current architectural approach of doing all batch processing within an AWS Lambda by pushing up against the 15 minute hard limit. The fully managed aspect of AWS Lambda is very appealing to a company of our size so I’m loathe to switch to a different runner to bypass this limitation. The process in question is written in Ruby and looks for new files in S3, does some standard translation and augmentation, then loads the result into",
+      "date": "2026-03-08",
+      "topics": [
+        "ruby",
+        "aws-lambda"
+      ],
+      "description_html": "<p>Recently we fully onboarded a new customer that strained our our current architectural approach of doing all batch processing within an AWS Lambda by pushing up against the 15 minute hard limit. The fully managed aspect of AWS Lambda is very appealing to a company of our size so I’m loathe to switch to a different runner to bypass this limitation.</p> <p>The process in question is written in Ruby and looks for new files in S3, does some standard translation and augmentation, then loads the result into…</p>"
+    },
+    {
+      "link": "https://tejusparikh.com/2025/serverless-sveltekit-in-aws-lambda.html",
+      "title": "Serveless SvelteKit in AWS Lambda (and all of my frustrations about the process)",
+      "description": "We do not do hard things to grow ourselves or gain knowledge, we do them because we thought it would be easy. – JFK’s speechwriter (early draft, maybe) I thought I had a simple plan. I had an SvelteKit SPA that I wanted to deploy as a containerized Node app. It’s not a 24/7 service, I don’t have the personpower or cash to run a Kubernetes cluster, so an AWS Lambda sounded like an ideal choice. I figured I should be able to hire a contractor to help with containerization, change adapter-static to",
+      "date": "2025-06-28",
+      "topics": [
+        "aws-lambda",
+        "kubernetes"
+      ],
+      "description_html": "<blockquote> <p>We do not do hard things to grow ourselves or gain knowledge, we do them because we thought it would be easy. – JFK’s speechwriter (early draft, maybe)</p> </blockquote> <p>I thought I had a simple plan. I had an <a href=\"https://svelte.dev\">SvelteKit</a> SPA that I wanted to deploy as a containerized Node app. It’s not a 24/7 service, I don’t have the personpower or cash to run a Kubernetes cluster, so an AWS Lambda sounded like an ideal choice. I figured I should be able to hire a contractor to help with containerization, change <code>adapter-static</code> to…</p>"
+    }
+  ]
+}

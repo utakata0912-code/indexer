@@ -1,0 +1,38 @@
+{
+  "url": "https://arunma.com/index.xml",
+  "posts": [
+    {
+      "link": "https://arunma.com/parquet-modular-footer-and-iceberg-v4/",
+      "title": "How a Reader Finds the Stats: Parquet's Modular Footer and Iceberg v4",
+      "description": "In every data platform there is a query that filters on one column of a very wide table and spends longer planning than reading the data itself. I bumped into two proposals in my feed this week that go after it: a Parquet footer split and an Iceberg v4 stats change. After a bit more digging, I realised that these proposals don’t just address the read delays in wide tables; they also cover a wide variety of other problems (see the “Not only wide tables” section below). What’s in a footer Every Pa",
+      "date": "2026-11-14",
+      "topics": [
+        "data-processing",
+        "parquet"
+      ],
+      "description_html": "<p>In every data platform there is a query that filters on one column of a very wide table and spends longer planning than reading the data itself.</p> <p>I bumped into two proposals in my feed this week that go after it:</p> <ol> <li>a Parquet footer split and</li> <li>an Iceberg v4 stats change.</li> </ol> <p>After a bit more digging, I realised that these proposals don’t just address the read delays in wide tables; they also cover a wide variety of other problems (see the “Not only wide tables” section below).</p> <h2>What’s in a footer </h2><p>Every Pa…</p>"
+    },
+    {
+      "link": "https://arunma.com/constrained-decoding-how-we-actually-get-structure-out-of-llms/",
+      "title": "Constrained Decoding: How We Actually Get Structure Out of LLMs",
+      "description": "Somewhere in every codebase that shipped an LLM feature before mid-2024, there is a function that looks like this: 1 2 3 4 5 6 7 8 9 10 11 12 13 def extract_json ( text ): try : return json . loads ( text ) except json . JSONDecodeError : pass # remove the fence m = re . search ( r \"```(?:json)?\\s*(.*?)\\s*```\" , text , re . S ) ... # remove the prefix eg. \"Sure! Here's the JSON:\" ... # remove the trailing comma ... # yikes! I give up, let's retry Mine had three levels and a retry counter. I was",
+      "date": "2026-09-16",
+      "topics": [
+        "json",
+        "llm-inference"
+      ],
+      "description_html": "<p>Somewhere in every codebase that shipped an LLM feature before mid-2024, there is a function that looks like this:</p> <table><tbody><tr><td> <pre><code> 1\n 2\n 3\n 4\n 5\n 6\n 7\n 8\n 9\n10\n11\n12\n13\n</code></pre></td> <td> <pre><code>def extract_json(text):\n try:\n return json.loads(text)\n except json.JSONDecodeError:\n pass\n # remove the fence\n m = re.search(r\"```(?:json)?\\s*(.*?)\\s*```\", text, re.S)\n ...\n # remove the prefix eg. \"Sure! Here's the JSON:\"\n ...\n # remove the trailing comma\n ...\n # yikes! I give up, let's retry\n</code></pre></td></tr></tbody></table> <p>Mine had three levels and a retry counter. I was not proud of it, but I…</p>"
+    },
+    {
+      "link": "https://arunma.com/fine-tuning-a-4b-model-into-your-own-persona-part-2-training-eval-ship/",
+      "title": "Fine-Tuning a 4B Model Into Your Own Persona, Part 2: Training, Eval, Ship",
+      "description": "Part 1 ended with train.jsonl , val.jsonl and a passes_all percentage. The passes_all percentage is our ceiling , the best score we can hope for from the model trained on that corpus. This post is the rest: LoRA SFT on Qwen3-4B, evaluating against the same five binary questions, iterating manually with hand-corrections and converting to GGUF for easier local inference. Code is in the same repo: github.com/arunma/learn-you-an-sft . We need a GPU now. 48 GB VRAM is the comfortable target — A6000,",
+      "date": "2026-05-26",
+      "topics": [
+        "machine-learning",
+        "llms"
+      ],
+      "description_html": "<p><a href=\"https://arunma.com/fine-tuning-a-4b-model-into-your-own-persona-part-1-the-data/\">Part 1</a> ended with <code>train.jsonl</code>, <code>val.jsonl</code> and a <code>passes_all</code> percentage. The <code>passes_all</code> percentage is our <strong>ceiling</strong>, the best score we can hope for from the model trained on that corpus.</p> <p>This post is the rest: <strong>LoRA SFT on Qwen3-4B, evaluating against the same five binary questions, iterating manually with hand-corrections and converting to GGUF for easier local inference.</strong></p> <p>Code is in the same repo: <a href=\"https://github.com/arunma/learn-you-an-sft\">github.com/arunma/learn-you-an-sft</a>.</p> <p>We need a GPU now. 48 GB VRAM is the comfortable target — A6000, RTX…</p>"
+    }
+  ]
+}

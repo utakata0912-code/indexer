@@ -1,0 +1,36 @@
+{
+  "url": "https://tanx.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://tanx.net/2026/08/24/dreamlisp-v1-2-binary-installer-package-for-macos",
+      "title": "DreamLisp v1.2 binary installer package for macOS",
+      "description": "I have successfully created a signed macOS pkg installer file for DreamLisp binary. It includes the dlisp binary and DreamLisp.framework files. It installs the binary to /usr/local/bin and the framework to /usr/local/Frameworks folder. The pkg file is 411 KB. It is signed and notorized using my Apple Developer certificate. The installer is available from GitHub, DreamLisp-v1.2.pkg . After installation run dlisp in the Terminal for the DreamLisp REPL. NB : The binary is from a release build on my",
+      "date": "2026-08-24",
+      "topics": [
+        "executables",
+        "software-installation",
+        "packaging"
+      ]
+    },
+    {
+      "link": "https://tanx.net/2026/08/16/code-data-manual-schema-migration",
+      "title": "Core Data manual schema migration",
+      "description": "Core Data does automatic schema migration for certain schema changes which are simple and straightforward. For other scenarios we will have to do manual schema migration. In this post we will see how to perform manual schema migration. I will demonstrate this taking example of the schema migration I had done for my app API Tester Pro (API Zen). In the first version of the model I have two properties in the EWorkspace entity. One is syncDisabled which is a date field and another is isSyncEnabled",
+      "date": "2026-08-16",
+      "topics": [
+        "migrations",
+        "entity-framework"
+      ]
+    },
+    {
+      "link": "https://tanx.net/2026/07/19/port-opening-in-syrotech-fiber-modem",
+      "title": "Port opening in syrotech fiber modem",
+      "description": "Below are the steps to follow to port open in a syrotech fiber modem. Here we will open port 80. Login to the router (192.168.1.1). Go to Application > Advance NAT > Virtual Server . Click Add . For the Server IP Address add the local server IP address. In my case it is 192.168.1.33 . For Please select a service , select Web Server (HTTP) . Now there will be an entry in the below section. Click Enable in that first row and click Save/Apply . Next, go to Management > Device Manage and click Commi",
+      "date": "2026-07-19",
+      "topics": [
+        "network-ports",
+        "network-configuration"
+      ]
+    }
+  ]
+}

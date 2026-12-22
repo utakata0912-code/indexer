@@ -1,0 +1,39 @@
+{
+  "url": "https://thelazysre.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://thelazysre.com/posts/inside-my-homelab-a-visual-map-of-two-nodes-and-a-lot-of-self-hosted-services/",
+      "title": "Inside My Homelab: A Visual Map of Two Nodes and a Lot of Self-Hosted Services",
+      "description": "I have written about rebalancing my Proxmox cluster, upgrading Immich, and the slightly paranoid backup setup behind my photos. What I have never done is draw the whole thing in one place. People ask what actually runs in a homelab, and the honest answer is usually a rambling tour of containers. So I made a map instead. It shows the whole setup at a glance: how traffic gets in, which node does what, where the data lives, and where everything goes if a disk or a power supply decides to have a bad",
+      "date": "2026-12-19",
+      "topics": [
+        "homelab",
+        "maps"
+      ],
+      "description_html": "<p>I have written about rebalancing my Proxmox cluster, upgrading Immich, and the slightly paranoid backup setup behind my photos. What I have never done is draw the whole thing in one place.</p> <p>People ask what actually runs in a homelab, and the honest answer is usually a rambling tour of containers. So I made a map instead. It shows the whole setup at a glance: how traffic gets in, which node does what, where the data lives, and where everything goes if a disk or a power supply decides to have a bad…</p>"
+    },
+    {
+      "link": "https://thelazysre.com/posts/self-hosting-without-losing-my-photos-the-backup-setup-behind-my-immich-library/",
+      "title": "Self-Hosting Without Losing My Photos: The Backup Setup Behind My Immich Library",
+      "description": "A reverse proxy outage is a weekend problem. Losing your family photos is not. That difference is why my photo library gets more backup paranoia than the rest of my homelab combined. If the proxy container dies, I fix it or go without a few conveniences for an afternoon. If the photo library disappears, there is no rebuild script and no container restart that brings the last ten years of pictures back. Self-hosting gave me ownership of those files, which is great, but it also moved the responsib",
+      "date": "2026-12-19",
+      "topics": [
+        "photo-storage",
+        "photo-management",
+        "backups"
+      ],
+      "description_html": "<p>A reverse proxy outage is a weekend problem. Losing your family photos is not.</p> <p>That difference is why my photo library gets more backup paranoia than the rest of my homelab combined. If the proxy container dies, I fix it or go without a few conveniences for an afternoon. If the photo library disappears, there is no rebuild script and no container restart that brings the last ten years of pictures back. Self-hosting gave me ownership of those files, which is great, but it also moved the responsib…</p>"
+    },
+    {
+      "link": "https://thelazysre.com/posts/upgrading-immich-to-v4-and-postgresql-19-without-losing-my-photo-library/",
+      "title": "Upgrading Immich to v4.0.0 and PostgreSQL 19 Without Losing My Photo Library",
+      "description": "If my reverse proxy dies, I grumble and fix it. If my Immich library disappears, I do not have a rebuild script for a decade of family photos. It holds roughly 20,000 photos and videos, along with the albums, faces, edits, and metadata rows that make a folder full of files feel like a photo library instead of an expensive disk full of JPEGs. So when Immich v4.0.0 landed with a major PostgreSQL migration, I did not smash docker compose pull and hope for the best. The upgrade itself ended up being",
+      "date": "2026-12-19",
+      "topics": [
+        "postgresql",
+        "photo-management"
+      ],
+      "description_html": "<p>If my reverse proxy dies, I grumble and fix it. If my Immich library disappears, I do not have a rebuild script for a decade of family photos. It holds roughly 20,000 photos and videos, along with the albums, faces, edits, and metadata rows that make a folder full of files feel like a photo library instead of an expensive disk full of JPEGs.</p> <p>So when Immich v4.0.0 landed with a major PostgreSQL migration, I did not smash <code>docker compose pull</code> and hope for the best. The upgrade itself ended up being…</p>"
+    }
+  ]
+}

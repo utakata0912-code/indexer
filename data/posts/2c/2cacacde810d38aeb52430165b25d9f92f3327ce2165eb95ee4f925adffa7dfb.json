@@ -1,0 +1,38 @@
+{
+  "url": "https://rob-ferguson.me/rss/",
+  "posts": [
+    {
+      "link": "https://rob-ferguson.me/running-local-llms-over-thunderbolt/",
+      "title": "Running Local LLMs Over Thunderbolt",
+      "description": "Developing agentic workflows locally puts sustained pressure on memory, thermals, and iteration speed. Once your editor, local repositories, containers, and test runners are active on your laptop, keeping large quantised model weights in memory on the exact same machine quickly becomes a bottleneck. Splitting the workload across two Macs gives each machine a clear role: Inference host: A 64GB Mac mini ( 192.168.2.1 ) running headless and serving models via Ollama . Development workstation: A 32G",
+      "date": "2026-12-12",
+      "topics": [
+        "mac",
+        "llms",
+        "macbooks"
+      ],
+      "description_html": "<img src=\"https://rob-ferguson.me/content/images/2026/12/network-diagram.webp\" alt=\"Running Local LLMs Over Thunderbolt\"><p>Developing agentic workflows locally puts sustained pressure on memory, thermals, and iteration speed. Once your editor, local repositories, containers, and test runners are active on your laptop, keeping large quantised model weights in memory on the exact same machine quickly becomes a bottleneck.</p> <p>Splitting the workload across two Macs gives each machine a clear role:</p> <ul> <li><strong>Inference host:</strong> A <strong>64GB Mac mini</strong> (<code>192.168.2.1</code>) running headless and serving models via <a href=\"https://docs.ollama.com/faq?ref=rob-ferguson.me\">Ollama</a>.</li> <li><strong>Development workstation:</strong> A <strong>32GB M…</strong></li></ul>"
+    },
+    {
+      "link": "https://rob-ferguson.me/create-a-pragmatic-generative-ai-adoption-strategy/",
+      "title": "Create a pragmatic Generative AI adoption strategy",
+      "description": "Leadership advocacy, structured training, and local champions within teams are the fundamental components of a pragmatic Generative AI adoption strategy. Leadership advocacy: Lead from the front, supporting and promoting the adoption of Generative AI. Structured training: What is Generative AI and what can it do for me? Local champions: Team members who champion the role of Generative AI tools in the SDLC. Resources AWS docs: What is Generative AI? Google blog: Ask a Techspert: What is generativ",
+      "date": "2025-11-02",
+      "topics": [
+        "ai-business",
+        "ai"
+      ],
+      "description_html": "<p>Leadership advocacy, structured training, and local champions within teams are the fundamental components of a pragmatic Generative AI adoption strategy.</p> <p>Leadership advocacy: Lead from the front, supporting and promoting the adoption of Generative AI.</p> <p>Structured training: What is Generative AI and what can it do for me?</p> <p>Local champions: Team members who champion the role of Generative AI tools in the SDLC.</p> <h5>Resources</h5> <ul> <li>AWS docs: <a href=\"https://aws.amazon.com/what-is/generative-ai/?ref=rob-ferguson.me\">What is Generative AI?</a></li> <li>Google blog: <a href=\"https://blog.google/inside-google/googlers/ask-a-techspert/what-is-generative-ai/?ref=rob-ferguson.me\">Ask a Techspert: What is generativ…</a></li></ul>"
+    },
+    {
+      "link": "https://rob-ferguson.me/hapi-fhir-mcp-server/",
+      "title": "HAPI FHIR MCP Server",
+      "description": "Introduction HAPI FHIR is an open source implementation of the HL7 FHIR standard for healthcare interoperability. Model Context Protocol The HAPI FHIR JPA Server Starter Project includes a MCP (Model Context Protocol) Server. Claude for Desktop Claude for Desktop is a popular MCP Client. We can configure Claude for Desktop to use HAPI FHIR's MCP server by updating its configuration file. For example: \"mcpServers\": { \"hapi\": { \"command\": \"npx\", \"args\": [ \"mcp-remote@latest\", \"http://localhost:808",
+      "date": "2025-10-14",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<h3>Introduction</h3> <img src=\"https://rob-ferguson.me/content/images/2025/10/search-and-tools-1.png\" alt=\"HAPI FHIR MCP Server\"><p><a href=\"https://hapifhir.io/?ref=rob-ferguson.me\">HAPI FHIR</a> is an open source implementation of the HL7 FHIR standard for healthcare interoperability.</p> <h4>Model Context Protocol</h4> <p>The <a href=\"https://github.com/Robinyo/hapi-fhir-jpaserver-starter?ref=rob-ferguson.me\">HAPI FHIR JPA Server Starter Project</a> includes a MCP (Model Context Protocol) Server.</p> <h4>Claude for Desktop</h4> <p><a href=\"https://claude.ai/download?ref=rob-ferguson.me\">Claude for Desktop</a> is a popular MCP Client.</p> <p>We can configure Claude for Desktop to use HAPI FHIR's MCP server by updating its configuration file.</p> <p>For example:</p> <pre><code>\"mcpServers\": {\n  \"hapi\": {\n    \"command\": \"npx\",\n      \"args\": [\n        \"mcp-remote@latest\",\n        \"http://localhost:808…</code></pre>"
+    }
+  ]
+}

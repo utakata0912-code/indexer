@@ -1,0 +1,38 @@
+{
+  "url": "https://haulos.com/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://haulos.com/blog/firmware-engineering-with-claude/",
+      "title": "Firmware Engineering With Claude",
+      "description": "Background Varjo XR-4 contains two chips, which we call vision processors ; these connect to the bulk of the headset sensors, such as video see-through (VST) cameras, tracking cameras, and the IMU. Vision processors handle certain preprocessing steps on the sensor feeds and relay them over USB to the host PC. Because XR composition and the tracking algorithms run on the PC, that USB streaming is bandwidth-intensive and latency-critical. Varjo XR-4 (2026 Model) in a typical XR flight trainer. © V",
+      "date": "2026-09-27",
+      "topics": [
+        "hardware",
+        "computer-vision"
+      ],
+      "description_html": "<h2>Background</h2> <p>Varjo XR-4 contains two chips, which we call <em>vision processors</em>; these connect to the bulk of the headset sensors, such as video see-through (VST) cameras, tracking cameras, and the IMU. Vision processors handle certain preprocessing steps on the sensor feeds and relay them over USB to the host PC. Because XR composition and the tracking algorithms run on the PC, that USB streaming is bandwidth-intensive and latency-critical.</p> <img alt=\"Varjo XR-4 (2026 Model) in a typical XR flight trainer. © Varjo\" src=\"https://haulos.com/blog/firmware-engineering-with-claude/firmware-engineering-with-claude-xr-4-flight-trainer.jpg\">Varjo XR-4 (2026 Model) in a typical XR flight trainer. © Va…"
+    },
+    {
+      "link": "https://haulos.com/blog/do-not-give-your-agent-github-access/",
+      "title": "Why You (Probably) Should Not Give Your Agent GitHub Access",
+      "description": "Giving Claude Code, Codex, or Gemini CLI direct access to your source code repository and CI is tempting, and it can enable some really useful agentic workflows. This is also straightforward: set GH_TOKEN in the environment and point out to the agent that it can use the gh CLI. Soon you’ll see the agent figuring out why your flaky CI pipeline failed yet again. If you are doing this in an enterprise environment, or to a private repository containing sensitive information, you may take some steps",
+      "date": "2026-04-15",
+      "topics": [
+        "github",
+        "credentials",
+        "ai-agents"
+      ],
+      "description_html": "<p>Giving Claude Code, Codex, or Gemini CLI direct access to your source code repository and CI is tempting, and it can enable some really useful agentic workflows. This is also straightforward: set <code>GH_TOKEN</code> in the environment and point out to the agent that it can use the <code>gh</code> CLI. Soon you’ll see the agent figuring out why your flaky CI pipeline failed yet again.</p> <p>If you are doing this in an enterprise environment, or to a private repository containing sensitive information, you may take some steps…</p>"
+    },
+    {
+      "link": "https://haulos.com/blog/scheduled-tasks-in-airut/",
+      "title": "Scheduled Tasks in Airut",
+      "description": "Last weekend I added scheduled tasks to Airut . Tasks are configured in Airut’s server settings and allow running Claude Code within the Airut sandbox on a schedule. Two modes are supported: Prompt mode: The task starts an Airut conversation with the given prompt. This maps very cleanly to Airut’s model; instead of emailing the agent every day to, for example, check if CI is passing, you can configure this conversation to auto-start on a schedule. Command mode: In this mode Airut runs a command",
+      "date": "2026-04-12",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "<p>Last weekend I added scheduled tasks to <a href=\"https://airut.org\">Airut</a>. Tasks are configured in Airut’s server settings and allow running Claude Code within the Airut sandbox on a schedule. Two modes are supported:</p> <ol> <li><strong>Prompt mode:</strong> The task starts an Airut conversation with the given prompt. This maps very cleanly to Airut’s model; instead of emailing the agent every day to, for example, check if CI is passing, you can configure this conversation to auto-start on a schedule.</li> <li><strong>Command mode:</strong> In this mode Airut runs a command w…</li></ol>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://techmytalk.com/feed/",
+  "posts": [
+    {
+      "link": "https://techmytalk.com/2026/11/17/how-to-choose-chunk-sizes-and-rank-retrieved-chunks/",
+      "title": "How to Choose Chunk Sizes and Rank Retrieved Chunks",
+      "description": "In the last post I said: retrieve first, then generate. A reader asked the obvious next question — how do you choose the chunk size, and how do you decide which retrieved chunks actually reach the model? This post is the answer I promised. There is no single right chunk size. There is a default that works, a way to tell when it is wrong, and a ranking step that matters more than most people think. Why chunk size matters Chunking is the step where your documents get cut into pieces, each piece ge",
+      "date": "2026-11-17",
+      "topics": [
+        "file-sizes"
+      ],
+      "description_html": "<p>In the last post I said: retrieve first, then generate. A reader asked the obvious next question — how do you choose the chunk size, and how do you decide which retrieved chunks actually reach the model? This post is the answer I promised.</p> <p>There is no single right chunk size. There is a default that works, a way to tell when it is wrong, and a ranking step that matters more than most people think.</p> <h2>Why chunk size matters</h2> <p>Chunking is the step where your documents get cut into pieces, each piece ge…</p>"
+    },
+    {
+      "link": "https://techmytalk.com/2026/11/16/hybrid-search-reranking-the-production-default-for-rag/",
+      "title": "Hybrid Search + Reranking: the Production Default for RAG",
+      "description": "In the first post, I introduced retrieval-augmented generation: retrieve first, then generate. That works well until retrieval itself becomes the bottleneck. In production, the most common failure is not the language model. It is the retriever returning the wrong passages, or missing the right one entirely. This post is about the retrieval pipeline most production RAG systems actually run: keyword search and vector search side by side, fused with Reciprocal Rank Fusion, then reranked with a cros",
+      "date": "2026-11-16",
+      "topics": [
+        "search"
+      ],
+      "description_html": "<p>In the first post, I introduced retrieval-augmented generation: retrieve first, then generate. That works well until retrieval itself becomes the bottleneck. In production, the most common failure is not the language model. It is the retriever returning the wrong passages, or missing the right one entirely. This post is about the retrieval pipeline most production RAG systems actually run: keyword search and vector search side by side, fused with Reciprocal Rank Fusion, then reranked with a cros…</p>"
+    },
+    {
+      "link": "https://techmytalk.com/2026/11/13/what-is-rag-a-practical-introduction-for-engineers/",
+      "title": "What is RAG? A Practical Introduction for Engineers",
+      "description": "After a long break, I am writing again on TechMyTalk — this time about the technology I work on every day: Retrieval-Augmented Generation, or RAG. What is RAG? A large language model (LLM) is good at language, but it does not know your company’s documents, your tickets, or your runbooks. RAG fixes that. Instead of asking the model to answer from memory alone, you first retrieve the relevant documents, then give them to the model along with the question. The model answers from your documents, not",
+      "date": "2026-11-13",
+      "topics": [
+        "search",
+        "llms"
+      ],
+      "description_html": " <p>After a long break, I am writing again on TechMyTalk — this time about the technology I work on every day: Retrieval-Augmented Generation, or RAG.</p> <h2>What is RAG?</h2> <p>A large language model (LLM) is good at language, but it does not know your company’s documents, your tickets, or your runbooks. RAG fixes that. Instead of asking the model to answer from memory alone, you first retrieve the relevant documents, then give them to the model along with the question. The model answers from your documents, not…</p>"
+    }
+  ]
+}

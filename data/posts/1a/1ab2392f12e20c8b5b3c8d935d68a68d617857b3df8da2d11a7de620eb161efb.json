@@ -1,0 +1,38 @@
+{
+  "url": "https://timkellogg.me/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://timkellogg.me/blog/2026/12/10/zap",
+      "title": "ZAP! Maintaining stable context size through forgetting",
+      "description": "I hacked inkling-2-mini and added a zap function that deletes memory. Then I trained a LoRA to learn how to work with it. Now I have a Dots/Muse/GrokBot that uses any normal coding agent UI. Each session can live for months or years. It’s pretty simple. Give the model a tool to manage it’s own memory. Read a file, pull the good stuff out, forget the rest. I’m not the first person to come up with this idea. Context Language Models (CLMs) manage their own context by treating it as an editable file",
+      "date": "2026-12-10",
+      "topics": [
+        "context-windows",
+        "memory-management"
+      ],
+      "description_html": "<p>I hacked <a href=\"https://thinkingmachines.ai/news/inkling-2-mini/\">inkling-2-mini</a> and added a <code>zap</code> function that deletes memory. Then I trained a LoRA to learn how to work with it. Now I have a Dots/Muse/GrokBot that uses any normal coding agent UI. Each session can live for months or years.</p> <p>It’s pretty simple. Give the model a tool to manage it’s own memory. Read a file, pull the good stuff out, forget the rest.</p> <p>I’m not the first person to come up with this idea. <a href=\"https://github.com/facebookresearch/context-language-models\">Context Language Models (CLMs)</a> manage their own context by treating it as an editable file…</p>"
+    },
+    {
+      "link": "https://timkellogg.me/blog/2026/12/04/qwen4-ngram-memory",
+      "title": "Qwen4’s 35B is really about 55B",
+      "description": "Qwen’s new 35B has another 20.5 billion parameters in a lookup table. The table can live in main memory outside the GPU, or even on an SSD . The model fetches a handful of rows at a time and feeds what it finds into attention. Qwen’s lookup follows the same idea that DeepSeek demonstrated with Engram . Short token sequences tell the model where to find learned information in a separate table. This is Karpathy’s vision of the cognitive core . It separates arcane knowledge from core reasoning. If",
+      "date": "2026-12-04",
+      "topics": [
+        "llms"
+      ],
+      "description_html": " <p><strong><a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Qwen’s new 35B</a> has another 20.5 billion parameters in a lookup table. The table can live in main memory outside the GPU, or even <a href=\"https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF\">on an SSD</a>.</strong> The model fetches a handful of rows at a time and feeds what it finds into attention.</p> <p>Qwen’s lookup follows the same idea that <a href=\"https://arxiv.org/abs/2601.07372\">DeepSeek demonstrated with Engram</a>. Short token sequences tell the model where to find learned information in a separate table.</p> <p>This is <a href=\"https://www.dwarkesh.com/p/andrej-karpathy\">Karpathy’s vision of the <em>cognitive core</em></a>. It separates arcane knowledge from core reasoning. If we…</p>"
+    },
+    {
+      "link": "https://timkellogg.me/blog/2026/11/11/knowlege-graphs",
+      "title": "Knowledge Graphs",
+      "description": "Not gonna lie, I hate knowledge graphs . Not long ago, this post would have been about why they’re terrible (and they are, there’s truth in this). But I’ve come to realize that there’s some very good reasons to use knowledge graphs in AI. I’ll walk you through my arc, maybe you can appreciate them too. What’s a KG? A knowledge graph (KG) is a special type of graph database where the nodes are entities (nouns) and the edges are relationships . Typically both the entities & relationships also can",
+      "date": "2026-11-11",
+      "topics": [
+        "graphs",
+        "knowledge",
+        "graphql"
+      ],
+      "description_html": "<p>Not gonna lie, I hate <strong>knowledge graphs</strong>. Not long ago, this post would have been about why they’re terrible (and they are, there’s truth in this). But I’ve come to realize that there’s some very <strong>good reasons</strong> to use knowledge graphs in AI. I’ll walk you through my arc, maybe you can appreciate them too.</p> <h2>What’s a KG?</h2> <p>A knowledge graph (KG) is a special type of graph database where the nodes are <strong>entities</strong> (nouns) and the edges are <strong>relationships</strong>. Typically both the entities &amp; relationships also can ha…</p>"
+    }
+  ]
+}

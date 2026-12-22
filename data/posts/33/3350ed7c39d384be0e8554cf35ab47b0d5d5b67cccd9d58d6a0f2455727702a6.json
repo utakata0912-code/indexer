@@ -1,0 +1,36 @@
+{
+  "url": "https://fredrickb.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://fredrickb.com/2026/12/14/upgrading-proxmox-to-9-3-in-the-homelab/",
+      "title": "Upgrading the Proxmox cluster to 9.3 in the homelab",
+      "description": "Upgraded the Proxmox cluster from 9.2 to 9.3 in the homelab. My thoughts thus far. New features The new Access Log to get an overview of all API-calls is a nice addition: Same for the APT history log: I noticed this part from the changelog: Setup the management network on a bond or VLAN during installation. The GUI, TUI, and automated installers now provide options to set up the management network on a bond, on a VLAN, or on both. I have a section in my own Proxmox installation docs because this",
+      "date": "2026-12-14",
+      "topics": [
+        "proxmox"
+      ],
+      "description_html": "<p>Upgraded the Proxmox cluster from 9.2 to <a href=\"https://pve.proxmox.com/wiki/Roadmap#Proxmox_VE_9.3\">9.3</a> in the homelab. My thoughts thus far.</p> <h2>New features</h2> <p>The new Access Log to get an overview of all API-calls is a nice addition:</p> <a href=\"https://fredrickb.com/img/posts/upgrading-proxmox-to-9-3-in-the-homelab/access_log_screenshot.png\"> <img src=\"https://fredrickb.com/img/posts/upgrading-proxmox-to-9-3-in-the-homelab/access_log_screenshot.png\" alt=\"Screenshot of the new Proxmox access log\"> </a> <p>Same for the APT history log:</p> <a href=\"https://fredrickb.com/img/posts/upgrading-proxmox-to-9-3-in-the-homelab/apt_history_log_screenshot_1.png\"> <img src=\"https://fredrickb.com/img/posts/upgrading-proxmox-to-9-3-in-the-homelab/apt_history_log_screenshot_1.png\" alt=\"Screenshot of the new Proxmox apt history log\"> </a> <a href=\"https://fredrickb.com/img/posts/upgrading-proxmox-to-9-3-in-the-homelab/apt_history_log_screenshot_2.png\"> <img src=\"https://fredrickb.com/img/posts/upgrading-proxmox-to-9-3-in-the-homelab/apt_history_log_screenshot_2.png\" alt=\"Screenshot of the new Proxmox apt history log\"> </a> <p>I noticed this part from the changelog:</p> <blockquote> <p>Setup the management network on a bond or VLAN during installation.</p> <ul> <li>The GUI, TUI, and automated installers now provide options to set up the management network on a bond, on a VLAN, or on both.</li> </ul> </blockquote> <p>I have a section in my own Proxmox installation docs because this…</p>"
+    },
+    {
+      "link": "https://fredrickb.com/2026/10/21/upgrading-k3s-nodes-to-ubuntu-26-04-testing-debian-13-worker-nodes/",
+      "title": "Upgrading K3s nodes to Ubuntu 26.04, testing Debian 13 worker nodes",
+      "description": "It was about time to upgrade K3s nodes from Ubuntu 24.04 to Ubuntu 26.04. I’ve also wanted to test out using Debian 13 as K3s nodes for some time. Using Ansible to automate provisioning of cloud-init VM templates in Proxmox might still be one of the best investments I’ve made. This is the only change required in the role to have Ubuntu 26.04 and Debian 13 available: iso_images_to_download : ... - filename : debian-13-generic-amd64.qcow2 url : https://cloud.debian.org/images/cloud/trixie/latest/d",
+      "date": "2026-10-21",
+      "topics": [
+        "kde",
+        "proxmox"
+      ],
+      "description_html": "<p>It was about time to upgrade K3s nodes from Ubuntu 24.04 to Ubuntu 26.04. I’ve also wanted to test out using Debian 13 as K3s nodes for some time.</p> <p>Using Ansible to automate provisioning of cloud-init VM templates in Proxmox might still be one of the best investments I’ve made. This is the only change required in the role to have Ubuntu 26.04 and Debian 13 available:</p> <pre><code>iso_images_to_download:\n...\n- filename: debian-13-generic-amd64.qcow2\n  url: https://cloud.debian.org/images/cloud/trixie/latest/debi…</code></pre>"
+    },
+    {
+      "link": "https://fredrickb.com/2026/09/19/setting-up-falco-in-the-homelab/",
+      "title": "Setting up Falco in the homelab",
+      "description": "I’ve had a note in my backlog since 02.07.2023 with the title: “Setup Falco on K3s cluster when supported”. Over 3 years later its been setup and is now running in the homelab. Compared to the last time I tried setting it up (of which I just remember that something didn’t work), it now worked out of the box using the official Helm chart . One of the issues that I had to fix early on was tuning the kernel parameters which caused the falco daemonset to crash on one worker node: failed to create fs",
+      "date": "2026-09-19",
+      "topics": [
+        "compute-clusters"
+      ],
+      "description_html": "<p>I’ve had a note in my backlog since 02.07.2023 with the title: “Setup Falco on K3s cluster when supported”. Over 3 years later its been setup and is now running in the homelab. Compared to the last time I tried setting it up (of which I just remember that <em>something</em> didn’t work), it now worked out of the box using the official <a href=\"https://github.com/falcosecurity/charts\">Helm chart</a>.</p> <p>One of the issues that I had to fix early on was tuning the kernel parameters which caused the <code>falco</code> daemonset to crash on one worker node:</p> <pre><code>failed to create fsn…</code></pre>"
+    }
+  ]
+}

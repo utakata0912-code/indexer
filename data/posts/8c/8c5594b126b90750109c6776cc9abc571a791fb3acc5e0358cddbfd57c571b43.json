@@ -1,0 +1,34 @@
+{
+  "url": "https://literarymachin.es/atom.xml",
+  "posts": [
+    {
+      "link": "https://literarymachin.es/singlefile/",
+      "title": "Lightweight web archiving with SingleFile",
+      "description": "Web archiving tools today are mature, and easy enough for anybody to curate their own copy of web pages. The simplest approach is ArchiveWeb.page , a Chrome extension that records the web as you browse, and ReplayWeb.page , a web page that plays your recordings back later. One step up in complexity (which means learning the basics of containerized applications) there are Browsertrix Crawler and Browsertrix . For Browsertrix you don't need a full Kubernetes cluster: k3s on a local computer is eno",
+      "date": "2026-11-16",
+      "topics": [
+        "archiving"
+      ]
+    },
+    {
+      "link": "https://literarymachin.es/swiiifz/",
+      "title": "swiiifz: IIIF from a zip, served by a Service Worker",
+      "description": "I have always been a bit obsessed with serving static web content that is portable , cheap , maintenance-free , and easy to distribute and mirror . My reasons are practical. I often work on non-profit projects in my spare time, with little or no budget. The web is also changing fast: hosting and server prices are rising, and crawlers are devouring resources, making it harder to keep dynamic applications running. There is a political side too. The governance of the web is fragile, and content can",
+      "date": "2026-10-08",
+      "topics": [
+        "static-sites",
+        "the-web"
+      ]
+    },
+    {
+      "link": "https://literarymachin.es/mkiiif/",
+      "title": "mkiiif, yet another static IIIF generator",
+      "description": "I revisited an old Go package I've been using over the past few years to build IIIF manifests — nothing fancy, just some glue around structs and JSON. From that I built a new CLI, mkiiif , to generate IIIF manifests from static images (tiled or not). There are plenty of similar tools out there ( iiif-tiler , tile-iiif , biiif , ...) but none quite matched the CLI ergonomics I needed for my daily workflow. I moved the library to this new repository atomotic/iiif . The tool mkiiif can be installed",
+      "date": "2026-03-19",
+      "topics": [
+        "container-images",
+        "golang"
+      ]
+    }
+  ]
+}

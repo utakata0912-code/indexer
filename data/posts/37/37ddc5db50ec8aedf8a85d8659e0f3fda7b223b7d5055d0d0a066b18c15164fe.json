@@ -1,0 +1,35 @@
+{
+  "url": "https://grahamenos.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://grahamenos.com/zoomable-serpent-ski/",
+      "title": "Zoomable Serpent Ski",
+      "description": "As you wish As a friend of mine pointed out, a fractal is more fun if you can zoom in on it! Rather than handle dragging & zooming myself, I’ll reach for Konva . A little longer this time, even with the help of Konva’s infinite canvas ( edit: Apologies, I can’t seem to get pinch & zoom on mobile working, so this is only with the mouse wheel {for now?} ): const STAGE = new Konva. Stage ({ container: \"chaos\" , width: window.innerWidth, height: window.innerHeight, draggable: true , }); Konva.hitOnD",
+      "date": "2026-10-20",
+      "topics": [
+        "fractals"
+      ],
+      "description_html": "<h1>As you wish</h1> <p>As a <a href=\"https://www.linkedin.com/in/jamesquantum/\">friend of mine</a> pointed out, a <a href=\"https://grahamenos.com/mulligan-serpent-ski/\">fractal</a> is more fun if you can zoom in on it! Rather than handle dragging &amp; zooming myself, I’ll reach for <a href=\"https://konvajs.org/\">Konva</a>. A little longer this time, even with the help of <a href=\"https://konvajs.org/docs/sandbox/Infinite_Canvas.html\">Konva’s infinite canvas</a> (<em>edit: Apologies, I can’t seem to get</em> <a href=\"https://konvajs.org/docs/sandbox/Multi-touch_Scale_Stage.html\"><em>pinch &amp; zoom on mobile</em></a> <em>working, so this is only with the mouse wheel {for now?}</em>):</p> <pre><code>const STAGE = new Konva.Stage({\n\tcontainer: \"chaos\",\n\twidth: window.innerWidth,\n\theight: window.innerHeight,\n\tdraggable: true,\n});\nKonva.hitOnDragEnab…</code></pre>"
+    },
+    {
+      "link": "https://grahamenos.com/mulligan-serpent-ski/",
+      "title": "Serpent Ski Mulligan",
+      "description": "Gotta go fast The approach I used last time isn’t very efficient, since it repeatedly appends new SVG elements. Here’s a speedier approach, via drawing on a canvas 2D context: Start/Stop Reset Sierpiński Triangle via the Chaos Game The code is shorter, too: const CTX = document. getElementById ( \"chaos\" ). getContext ( \"2d\" ); CTX .fillStyle = \"#027f8d\" ; const [ XS , YS ] = (( b ) => { const w = CTX .canvas.width; const s = 0.75 * w; const h = (s * Math. sqrt ( 3 )) / 2 ; return [ [b + 0 , b +",
+      "date": "2026-10-19",
+      "topics": [
+        "svg"
+      ],
+      "description_html": "<h1>Gotta go fast</h1> <p>The approach I used <a href=\"https://grahamenos.com/serpent-ski/\">last time</a> isn’t very efficient, since it repeatedly appends new SVG elements. Here’s a speedier approach, via drawing on a <code>canvas</code> 2D context:</p> Start/Stop Reset Sierpiński Triangle via the Chaos Game <p>The code is shorter, too:</p> <pre><code>const CTX = document.getElementById(\"chaos\").getContext(\"2d\");\nCTX.fillStyle = \"#027f8d\";\nconst [XS, YS] = ((b) =&gt; {\n\tconst w = CTX.canvas.width;\n\tconst s = 0.75 * w;\n\tconst h = (s * Math.sqrt(3)) / 2;\n\treturn [\n\t\t[b + 0, b + s / 2, b + s],\n\t\t[b + h,…</code></pre>"
+    },
+    {
+      "link": "https://grahamenos.com/serpent-ski/",
+      "title": "Serpent Ski",
+      "description": "Sierpiński Triangle via Chaos Short one today, as my new job is keeping me busy. Here’s something fun: Start with an equilateral triangle. Pick a random point inside that triangle. Pick one of the three vertices and move halfway towards it. Make a mark. Repeat 3 & 4. You end up with the Sierpiński Triangle by way of the awesomely-named Chaos Game . Demo Borrowing how to calculate a random point inside a triangle from this reference (remember when people used StackOverflow instead of LLMs?), here",
+      "date": "2026-10-15",
+      "topics": [
+        "geometry"
+      ],
+      "description_html": "<h1>Sierpiński Triangle via Chaos</h1> <p>Short one today, as my <a href=\"https://ionq.com/\">new job</a> is keeping me busy. Here’s something fun:</p> <ol> <li>Start with an equilateral triangle.</li> <li>Pick a random point inside that triangle.</li> <li>Pick one of the three vertices and move halfway towards it.</li> <li>Make a mark.</li> <li>Repeat 3 &amp; 4.</li> </ol> <p>You end up with the Sierpiński Triangle by way of the awesomely-named <a href=\"https://en.wikipedia.org/wiki/Chaos_game\">Chaos Game</a>.</p> <h1>Demo</h1> <p>Borrowing how to calculate a random point inside a triangle from <a href=\"https://stackoverflow.com/questions/19654251\">this reference</a> (remember when people used StackOverflow instead of LLMs?), here’…</p>"
+    }
+  ]
+}

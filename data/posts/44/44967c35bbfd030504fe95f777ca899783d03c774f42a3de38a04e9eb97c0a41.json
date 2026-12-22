@@ -1,0 +1,37 @@
+{
+  "url": "https://deferworks.org/rss.xml",
+  "posts": [
+    {
+      "link": "https://deferworks.org/posts/can-you-fsync/",
+      "title": "Can You Even fsync Correctly",
+      "description": "Eons ago when I was still yet a young one I was taught how to create and write text into a file. # include < stdio.h > int main ( ) { FILE * fp = fopen ( \" data.txt \" , \" w \" ) ; fprintf ( fp , \" Hello World ! \" ) ; fclose ( fp ) ; } The code was simple and the logic clear, there’s a function somewhere called fopen that I can give a filename to and I can print into this file the same way I print into stdout via printf and then I close the file. Young me had no worries, no knowledge of OS entrail",
+      "date": "2026-11-04",
+      "topics": [
+        "print-statements",
+        "file-handling"
+      ],
+      "description_html": "<p>Eons ago when I was still yet a young one I was taught how to create and write text into a file.</p> <pre><code>#include &lt;stdio.h&gt;\n\nint main() {\n  FILE *fp = fopen(\"data.txt\", \"w\");\n  fprintf(fp, \"Hello World !\");\n\n  fclose(fp);\n}</code></pre> <p>The code was simple and the logic clear, there’s a function somewhere called <code>fopen</code> that I can give a filename to and I can print into this file the same way I print into <code>stdout</code> via <code>printf</code> and then I close the file.</p> <p>Young me had no worries, no knowledge of OS entrails such as page caches or <code>i…</code></p>"
+    },
+    {
+      "link": "https://deferworks.org/posts/join-ordering-part-2/",
+      "title": "DPsize, DPsub and DPccp",
+      "description": "This is Part 2 of the join ordering series, if you haven’t read Part 1 start there. We ended Part 1 with the core problem, the data structures we need and what an optimal algorithm looks like, one that spends constant time per csg-cmp-pair without enumerating the world. In this part we are going to cover three variants of the same underlying idea, all three are from the VLDB 2006 paper. They all fill the same DP table ( DpTable from Part 1) with the cheapest plan producing ⋈S for every connected",
+      "date": "2026-10-25",
+      "topics": [
+        "sql-joins",
+        "algorithm-problems"
+      ],
+      "description_html": "<p><em>This is Part 2 of the join ordering series, if you haven’t read <a href=\"https://deferworks.org/posts/join-ordering/\">Part 1</a> start there.</em></p> <p>We ended Part 1 with the core problem, the data structures we need and what an optimal algorithm looks like, one that spends constant time per <a href=\"https://deferworks.org/posts/join-ordering/#the-csg-cmp-pair\">csg-cmp-pair</a> without enumerating the world. In this part we are going to cover three variants of the same underlying idea, all three are from the VLDB 2006 paper. They all fill the same DP table (<code>DpTable</code> from Part 1) with the cheapest plan producing ⋈S for every connected…</p>"
+    },
+    {
+      "link": "https://deferworks.org/posts/join-ordering/",
+      "title": "The Shape of the Search Space",
+      "description": "I think I should preface this one with an apology, it’s a bit long. Other than that I hope you enjoy it. Preface Around spring of last year I spent some of my time following the CMU OPTIMIZE! course on query optimization. Not all the lectures ended up being filmed because of Andy’s illness but the ones that were are possibly the best I’ve seen, not only because there isn’t really another course on the subject anywhere except TUM’s, but also because it felt like someone turned on the wipers while",
+      "date": "2026-09-29",
+      "topics": [
+        "lectures"
+      ],
+      "description_html": "<p><em>I think I should preface this one with an apology, it’s a bit long. Other than that I hope you enjoy it.</em></p> <h2>Preface</h2> <p>Around spring of last year I spent some of my time following the CMU <a href=\"https://15799.courses.cs.cmu.edu/spring2025/\">OPTIMIZE!</a> course on query optimization. Not all the lectures ended up being filmed because of <a href=\"https://bsky.app/profile/andypavlo.bsky.social/post/3lsvwhx2ixk2v\">Andy’s illness</a> but the ones that were are possibly the best I’ve seen, not only because there isn’t really another course on the subject anywhere except TUM’s, but also because it felt like someone turned on the wipers while…</p>"
+    }
+  ]
+}

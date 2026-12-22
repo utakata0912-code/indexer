@@ -1,0 +1,16 @@
+{
+  "url": "https://loomui.dev/blog/index.xml",
+  "posts": [
+    {
+      "link": "https://loomui.dev/blog/introducing-loom/",
+      "title": "INTRODUCING LOOM",
+      "description": "After four months in the making, I’m really excited to announce loom. The first signal-based component framework in Go, that can be used for the Web, the Terminal, and more. func Counter () Node { count, setCount := Signal ( 0 ) go func () { for { time. Sleep (time.Second / 30 ) setCount ( count () + 1 ) } }() return P ( Text ( \"Count: \" ), BindText (count)) } What is loom? Loom is a component framework. It’s similar to modern versions of SolidJS or SvelteJS, but in Go and with a few twists: 1)",
+      "date": "2026-03-15",
+      "topics": [
+        "golang",
+        "javascript"
+      ],
+      "description_html": " <p>After four months in the making, I’m really excited to announce loom. <br> The first signal-based component framework in Go, that can be used for the Web, the Terminal, and more.</p> <pre><code>func Counter() Node {\n\tcount, setCount := Signal(0)\n\n    go func() {\n        for {\n            time.Sleep(time.Second / 30)\n            setCount(count() + 1)\n        }\n    }()\n\n\treturn P(Text(\"Count: \"), BindText(count))\n}</code></pre> <br> <h3>What is loom? <a href=\"https://loomui.dev/blog/introducing-loom/#what-is-loom\"></a></h3><p>Loom is a component framework.<br> It’s similar to modern versions of SolidJS or SvelteJS, but in Go and with a few twists:</p> <br> <p><strong>1) Markup is just Go…</strong></p>"
+    }
+  ]
+}

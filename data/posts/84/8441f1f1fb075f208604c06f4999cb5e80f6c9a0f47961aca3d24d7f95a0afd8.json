@@ -1,0 +1,35 @@
+{
+  "url": "https://jonaskemper.com/atom/",
+  "posts": [
+    {
+      "link": "https://jonaskemper.com/why-design-patterns-matter-even-more-in-the-age-of-vibe-coding/",
+      "title": "Why Design Patterns Matter Even More in the Age of Vibe Coding",
+      "description": "AI systems now make it possible to regenerate entire components with a single request. This shift turns traditional coding into something far more fluid, where rewriting becomes cheaper than refactoring, and iteration happens at high speed. In this environment, design patterns take on renewed importance. Patterns give structure to a process that can otherwise drift into chaos. When code is disposable, the architecture is what persists. Patterns provide the conceptual scaffolding that keeps teams",
+      "date": "2026-05-12",
+      "topics": [
+        "vibe-coding",
+        "design-systems"
+      ],
+      "description_html": "<p>AI systems now make it possible to regenerate entire components with a single request. This shift turns traditional coding into something far more fluid, where rewriting becomes cheaper than refactoring, and iteration happens at high speed. In this environment, design patterns take on renewed importance.</p> <p>Patterns give structure to a process that can otherwise drift into chaos. When code is disposable, the architecture is what persists. Patterns provide the conceptual scaffolding that keeps teams…</p>"
+    },
+    {
+      "link": "https://jonaskemper.com/design-patterns-with-python-examples-part-4/",
+      "title": "Design Patterns with Python Examples - Part 4",
+      "description": "Overview: The Observer pattern defines a one-to-many relationship where changes in one object trigger updates in others. Example Use Case: A stock market ticker that notifies multiple observers (apps, dashboards) of price updates. class Subject : def __init__ ( self ): self . _observers = [] def attach ( self , observer ): self . _observers . append ( observer ) def detach ( self , observer ): self . _observers . remove ( observer ) def notify ( self , data ): for observer in self . _observers :",
+      "date": "2026-04-21",
+      "topics": [
+        "python",
+        "event-driven-architecture"
+      ],
+      "description_html": "<p><strong>Overview:</strong> The Observer pattern defines a one-to-many relationship where changes in one object trigger updates in others.</p> <p><strong>Example Use Case:</strong> A stock market ticker that notifies multiple observers (apps, dashboards) of price updates.</p> <pre>class Subject:\n    def __init__(self):\n        self._observers = []\n\n    def attach(self, observer):\n        self._observers.append(observer)\n\n    def detach(self, observer):\n        self._observers.remove(observer)\n\n    def notify(self, data):\n        for observer in self._observers:\n            observer.update(data)\n\nclass StockO…</pre>"
+    },
+    {
+      "link": "https://jonaskemper.com/design-patterns-with-python-examples-part-3/",
+      "title": "Design Patterns with Python Examples - Part 3 - The Facade Pattern in Python",
+      "description": "Overview: The Facade pattern provides a simplified interface to a complex subsystem, hiding underlying complexity. Example Use Case: A home theater system that wraps multiple components (projector, speakers, lights) under a single interface. class Projector : def on ( self ): print ( \"Projector on\" ) def off ( self ): print ( \"Projector off\" ) class Lights : def dim ( self ): print ( \"Lights dimmed\" ) def on ( self ): print ( \"Lights on\" ) class Speakers : def play_sound ( self ): print ( \"Speak",
+      "date": "2026-03-17",
+      "topics": [],
+      "description_html": "<p><strong>Overview:</strong> The Facade pattern provides a simplified interface to a complex subsystem, hiding underlying complexity.</p> <p><strong>Example Use Case:</strong> A home theater system that wraps multiple components (projector, speakers, lights) under a single interface.</p> <pre>class Projector:\n    def on(self): print(\"Projector on\")\n    def off(self): print(\"Projector off\")\n\nclass Lights:\n    def dim(self): print(\"Lights dimmed\")\n    def on(self): print(\"Lights on\")\n\nclass Speakers:\n    def play_sound(self): print(\"Speakers playing sound\")\n\nclass HomeTh…</pre>"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://gergelykalman.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://gergelykalman.com/CVE-2024-40842-xprotectremediatordubrobber-infoleak-on-macos.html",
+      "title": "XProtectRemediatorDubRobber infoleak on macOS (CVE-2024-40842)",
+      "description": "JBO reached out to me, and as it turns out we have collided on the bug I was about to publish, so I won't be doing that until this is cleared up. Instead of that, I will post about a few other things that were already fixed by Apple. The first one of these is an info-leak in XProtectRemediatorDubRobber . This is a fairly trivial (and lame) bug, but it's ideal for a quick blogpost so here it is. Background XProtectRemediatorDubRobber as the name suggests is the remediator binary for the DubRobber",
+      "date": "2026-07-10",
+      "topics": [
+        "bugs"
+      ]
+    },
+    {
+      "link": "https://gergelykalman.com/state-of-the-apple-security-bounty-program.html",
+      "title": "State of the Apple Security Bounty program",
+      "description": "UPDATE: JBO reached out to me, and as it turns out we have collided on the bug I was about to publish, so I won't be doing that until this is cleared up. However, I will publish about some others bugs, so stay tuned. Introduction I really meant to write a new post about a bug for you guys today, but while doing that I ended up discussing TCC and that led me on a tangent about the \"recent\" changes to the ASB. This is something I wanted to talk about for a while, but I've been busy and waiting for",
+      "date": "2026-07-09",
+      "topics": [
+        "apple"
+      ]
+    },
+    {
+      "link": "https://gergelykalman.com/corrections-regarding-rename.html",
+      "title": "Corrections regarding rename()",
+      "description": "While researching the filesystem training I came across a particularly bad example I have given in my talks and slides about how rename() works, and I felt it's prudent that I own up to this mistake and publish the correction. TL;DR: My provided example of rename(\"./a\", \"./b\") is NOT racy. It is a special case of rename() that is actually (sort of) secure, more on that below. Absolute path rename() s are unaffected: (like rename(\"/Users/test/tmp/a\", \"/Users/test/tmp/b\") ). Relative path renames",
+      "date": "2025-03-23",
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://runtimenotes.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://runtimenotes.com/blog/deepseek-v4-1-flash-1214-on-one-gb10-benchmarks-and-recipe/",
+      "title": "DeepSeek-V4.1-Flash-1214 on one GB10: benchmarks and recipe",
+      "description": "Part 1 explains the engine I use to run DeepSeek-V4.1-Flash-1214 on my GB10 and how I optimized its inference. Here are the benchmarks and the scripts to run it yourself. A single request runs at: 56 tok/s on coding prompts with 4,000 tokens of context. 60 tok/s when editing a source file. 26 tok/s on prose. Four requests at once reach 66 tok/s in total. The 2-bit weights cost about three points on hard multiple-choice questions with thinking off. On math, code and tool calls I couldn’t measure",
+      "date": "2026-12-19",
+      "topics": [
+        "open-source-ai",
+        "llm-tokens",
+        "benchmarks"
+      ],
+      "description_html": "<p><a href=\"https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/\">Part 1</a> explains the engine I use to run <a href=\"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\">DeepSeek-V4.1-Flash-1214</a> on my <a href=\"https://runtimenotes.com/blog/building-a-home-ai-lab-on-nvidia-gb10/\">GB10</a> and how I optimized its inference. Here are the benchmarks and the <a href=\"https://github.com/runtimenoteslabs/DeepSeek-V4.1-Flash-1214-1x-DGX-Spark\">scripts</a> to run it yourself.</p> <p>A single request runs at:</p> <ul> <li>56 tok/s on coding prompts with 4,000 tokens of context.</li> <li>60 tok/s when editing a source file.</li> <li>26 tok/s on prose.</li> </ul> <p>Four requests at once reach 66 tok/s in total. The <a href=\"https://huggingface.co/BobClawblaw/DeepSeek-V4.1-Flash-1214-EXL3-2.0bpw-dense6bpw-mcg\">2-bit weights</a> cost about three points on hard multiple-choice questions with thinking off. On math, code and tool calls I couldn’t measure…</p>"
+    },
+    {
+      "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "title": "Optimizing DeepSeek-V4.1-Flash-1214 inference on a single GB10",
+      "description": "DeepSeek released V4.1-Flash-1214 in mid-December under the MIT license. It’s the same size as the October version and a lot better at agent work: on DeepSeek’s own numbers, Terminal-Bench 4.1 went from 39.2 to 61.1. Within days there were recipes for running it on DGX Sparks. One of them, fly9i’s spark-engine , ran the 510 GB model on two or three Sparks. It kept the most used parts in memory and loaded the rest from the SSD. I have one GB10 with 128 GB of memory and wanted to do the same on it",
+      "date": "2026-12-19",
+      "topics": [
+        "open-source-ai"
+      ],
+      "description_html": "<p>DeepSeek released <a href=\"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\">V4.1-Flash-1214</a> in mid-December under the MIT license. It’s the same size as the October version and a lot better at agent work: on DeepSeek’s own numbers, Terminal-Bench 4.1 went from 39.2 to 61.1. Within days there were recipes for running it on DGX Sparks.</p> <p>One of them, fly9i’s <a href=\"https://github.com/fly9i/spark-engine\">spark-engine</a>, ran the 510 GB model on two or three Sparks. It kept the most used parts in memory and loaded the rest from the SSD.</p> <p>I have one <a href=\"https://runtimenotes.com/blog/building-a-home-ai-lab-on-nvidia-gb10/\">GB10</a> with 128 GB of memory and wanted to do the same on it.…</p>"
+    },
+    {
+      "link": "https://runtimenotes.com/projects/deepseek-on-one-dgx-spark/",
+      "title": "DeepSeek on one DGX Spark",
+      "description": "This is the engine I use to run DeepSeek-V4.1-Flash-1214 on a single GB10 with 128 GB of memory. It’s a fork of fly9i’s spark-engine , changed to run on one machine with 2-bit experts. 37.3 tok/s for a single request, up from 12.4 with DeepSeek’s original 4-bit weights. 66 tok/s in total for four requests at once. 92.9% on GPQA Diamond with thinking on. The engine drawn as a stack of seven parts Seven slabs drawn one above the other, with an arrow from the bottom to the top for the order of the",
+      "date": "2026-12-19",
+      "topics": [
+        "open-source-ai",
+        "performance"
+      ],
+      "description_html": "<p>This is the engine I use to run <a href=\"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\">DeepSeek-V4.1-Flash-1214</a> on a single <a href=\"https://runtimenotes.com/blog/building-a-home-ai-lab-on-nvidia-gb10/\">GB10</a> with 128 GB of memory. It’s a fork of fly9i’s <a href=\"https://github.com/fly9i/spark-engine\">spark-engine</a>, changed to run on one machine with 2-bit experts.</p> <ul> <li>37.3 tok/s for a single request, up from 12.4 with DeepSeek’s original 4-bit weights.</li> <li>66 tok/s in total for four requests at once.</li> <li>92.9% on GPQA Diamond with thinking on.</li> </ul> "
+    }
+  ]
+}

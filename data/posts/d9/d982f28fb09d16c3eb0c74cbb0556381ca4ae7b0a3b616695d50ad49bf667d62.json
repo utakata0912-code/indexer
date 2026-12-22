@@ -1,0 +1,35 @@
+{
+  "url": "https://nrposner.com/rss/",
+  "posts": [
+    {
+      "link": "https://nrposner.com/blog/querying-json-streams-with-a-gpu/",
+      "title": "Querying JSON Streams With A GPU",
+      "description": "It's been nearly half a year since I last wrote publicly about crowley , my experiments in high-performance JSON stream querying. A few quick updates: Most of the speculations in May's post came to fruition, including the 'dual-stream' system, which since became the 'pipelined' execution mode I found that you can reliably query JSON streams at over 2GB/s on a single thread, and each additional thread you add can buy you around 1GB/s, up to a limit around 5GB/s with three extra threads. This opti",
+      "date": "2026-11-09",
+      "topics": [
+        "database-performance"
+      ],
+      "description_html": "<p>It's been nearly half a year since I last <a href=\"https://nrposner.com/blog/crowleys-three-axes-of-json-querying/\">wrote publicly</a> about <code>crowley</code>, my experiments in high-performance JSON stream querying. A few quick updates:</p> <ul> <li>Most of the speculations in May's post came to fruition, including the 'dual-stream' system, which since became the 'pipelined' execution mode</li> <li>I found that you can reliably query JSON streams at over 2GB/s on a single thread, and each additional thread you add can buy you around 1GB/s, up to a limit around 5GB/s with three extra threads. This optim…</li></ul>"
+    },
+    {
+      "link": "https://nrposner.com/blog/i-will-suplex-you-if-you-use-the-passive-voice/",
+      "title": "I Will Suplex You If You Use The Passive Voice",
+      "description": "At the University of Chicago, one of the most famous and beloved classes I had the privilege to take ( now sadly defunct ) was 'Academic and Professional Writing', better known as the Little Red Schoolhouse (LRS). LRS taught writing in the academic context as a specialized form of communication requiring constant consideration of the audience and their needs, rather than your own desire to fill a page with words. You can still watch one of the most valuable lectures in that series here . Our ins",
+      "date": "2026-10-19",
+      "topics": [
+        "writing"
+      ],
+      "description_html": "<p>At the University of Chicago, one of the most famous and beloved classes I had the privilege to take (<a href=\"https://chicagomaroon.com/49026/viewpoints/op-ed/r-i-p-lrs/\">now sadly defunct</a>) was 'Academic and Professional Writing', better known as the Little Red Schoolhouse (LRS). LRS taught writing in the academic context as a specialized form of communication requiring constant consideration of the audience and their needs, rather than your own desire to fill a page with words. You can still watch one of the most valuable lectures in that series <a href=\"https://www.youtube.com/watch?v=vtIzMaLkCaM\">here</a>.</p> <p>Our instru…</p>"
+    },
+    {
+      "link": "https://nrposner.com/blog/more-adventures-in-astropy/",
+      "title": "More Adventures in AstroPy",
+      "description": "Or, The Perils of General-Purpose Code Quick one today: I've had occasion to look in on a brown dwarf spectroscopy codebase and examine it for potential optimizations. The main problem highlighted up front lay in the interpolation code, which was running into issues with heterogenous spectra ranges, and the maintainer wanted to work on a method to cleanly separate extrapolation in unsupported regions from well-supported interpolation. This is more of a correctness issue than a performance issue,",
+      "date": "2026-09-25",
+      "topics": [
+        "benchmarks"
+      ],
+      "description_html": "<h2>Or, The Perils of General-Purpose Code</h2> <p>Quick one today: I've had occasion to look in on a brown dwarf spectroscopy codebase and examine it for potential optimizations. </p> <p>The main problem highlighted up front lay in the interpolation code, which was running into issues with heterogenous spectra ranges, and the maintainer wanted to work on a method to cleanly separate extrapolation in unsupported regions from well-supported interpolation. </p> <p>This is more of a correctness issue than a performance issue,…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://gnugat.github.io/feed/atom.xml",
+  "posts": [
+    {
+      "link": "https://gnugat.github.io/2026/12/16/symfony-php-faster-than-laravel-rust.html",
+      "title": "Symfony PHP faster than Laravel Rust",
+      "description": "On the 1st of December Laravel announced Laravel Rust , and on the 2nd of December Laravel Go . Taylor Otwell, Laravel's creator, explained why on Twitter: \"Even if PHP (and I still love PHP!) were as fast as Rust, it's broadly not taken seriously as a tech stack choice by the industry and that will not change .\" see tweet on twitter \"Laravel Rust and Go are not only about speed they are about languages that have a bright future .\" see tweet on twitter The PHP community is aware of the language'",
+      "date": "2026-12-16",
+      "topics": [
+        "laravel",
+        "php"
+      ],
+      "description_html": "<p>On the 1st of December <a href=\"https://laravel.com/blog/introducing-laravel-for-rust\">Laravel announced Laravel Rust</a>, and on the 2nd of December <a href=\"https://laravel.com/blog/introducing-laravel-for-go\">Laravel Go</a>.</p> <p>Taylor Otwell, Laravel's creator, explained why on Twitter:</p> <blockquote> <p>\"Even if PHP (and I still love PHP!) were as fast as Rust, it's broadly not taken seriously as a tech stack choice by the industry <strong>and that will not change</strong>.\" <br> <a href=\"https://x.com/taylorotwell/status/2128592605017788715\">see tweet on twitter</a></p> <p>\"Laravel Rust and Go are not only about speed they are about <em>languages that have a bright future</em>.\" <br> <a href=\"https://x.com/taylorotwell/status/2130285164559503526\">see tweet on twitter</a></p> </blockquote> <p>The PHP community is aware of the language's re…</p>"
+    },
+    {
+      "link": "https://gnugat.github.io/2026/12/09/blazingly-phpast-symfony-82.html",
+      "title": "Blazingly PHPast Symfony 8.2",
+      "description": "In Blazingly PHPast Symfony 8.1 , we submited an idiomatic Symfony app to a challenge where we try to handle as many users as possible, on a \"cheap\" $12 server (1 VCPU, 2 GB RAM, SQLite database). Our app uses Symfony 8.1, Doctrine DBAL (the ORM wasn't necessary, and slowed us down), and FrankenPHP (with both worker mode, and classic mode which is equivalent to PHP-FPM). We've profiled the app so thoroughly that the OPcodes started doing curtseys just in case we were peeking. Turns out ~50% of t",
+      "date": "2026-12-09",
+      "topics": [
+        "php"
+      ],
+      "description_html": "<p>In <a href=\"https://gnugat.github.io/2026/11/06/blazingly-phpast-symfony-81.html\">Blazingly PHPast Symfony 8.1</a>, we submited an idiomatic Symfony app to a challenge where we try to handle as many users as possible, on a \"cheap\" $12 server (1 VCPU, 2 GB RAM, SQLite database).</p> <p>Our app uses Symfony 8.1, Doctrine DBAL (the ORM wasn't necessary, and slowed us down), and FrankenPHP (with both worker mode, and classic mode which is equivalent to PHP-FPM).</p> <p>We've profiled the app so thoroughly that the OPcodes started doing curtseys just in case we were peeking.</p> <p>Turns out ~50% of th…</p>"
+    },
+    {
+      "link": "https://gnugat.github.io/2026/11/06/blazingly-phpast-symfony-81.html",
+      "title": "Blazingly PHPast Symfony 8.1",
+      "description": "Arjay McCandless , an ex Amazon Backend Engineer, published an interesting challenge: How Many Users Can a $12 Server Handle? Which Programming Language Can Handle the Most Users on a $12 Server? I Asked Expert Programmers to Max Out a $12 Server I really like his down to earth and realistic approach, but I don't find the final scores representative: Arjay : plz submit some real world app Go dev : batches 250 INSERT per commit in a single goroutine (53k users) Fortran dev : validates JWTs in the",
+      "date": "2026-11-06",
+      "topics": [
+        "php",
+        "scalability"
+      ],
+      "description_html": "<p><a href=\"https://www.youtube.com/@arjay_the_dev\">Arjay McCandless</a>, an ex Amazon Backend Engineer, published an interesting challenge:</p> <ul> <li><a href=\"https://www.youtube.com/watch?v=GFtFIxrAjIs\">How Many Users Can a $12 Server Handle?</a></li> <li><a href=\"https://www.youtube.com/watch?v=sQXFhh_PiG4\">Which Programming Language Can Handle the Most Users on a $12 Server?</a></li> <li><a href=\"https://www.youtube.com/watch?v=QGWKCaglSBI\">I Asked Expert Programmers to Max Out a $12 Server</a></li> </ul> <p>I really like his down to earth and realistic approach, but I don't find the final scores representative:</p> <blockquote> <p><strong>Arjay</strong>: plz submit some real world app<br> <br> <strong>Go dev</strong>: <em>batches 250 <code>INSERT</code> per commit in a single goroutine</em> (53k users)<br> <strong>Fortran dev</strong>: <em>validates JWTs in the dat…</em></p></blockquote>"
+    }
+  ]
+}

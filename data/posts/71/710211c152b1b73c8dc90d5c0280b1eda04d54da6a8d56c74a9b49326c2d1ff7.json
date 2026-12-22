@@ -1,0 +1,34 @@
+{
+  "url": "https://oppi.li/posts/index.rss",
+  "posts": [
+    {
+      "link": "https://oppi.li/posts/disposable_ci/",
+      "title": "Your CI should be disposable",
+      "description": "Your CI should have one job: scheduling. It should decide when to do the thing. Your builds itself, should be controlled by you. Use Docker, Nix, a Makefile or what have you. The ideal workflow file looks like this: steps: name: Do the thing run: nix build .# This way, you can always run your CI locally, its just one command after all. Don't use CI as a way to install packages, compilers, shared libraries, toolchains. Do use it to schedule builds. The next time GitHub Actions goes down, you'll s",
+      "date": "2026-08-18",
+      "topics": [
+        "ci-cd",
+        "docker"
+      ]
+    },
+    {
+      "link": "https://oppi.li/posts/we_need_a_federation_of_forges/",
+      "title": "We Need a Federation of Forges",
+      "description": "Crossposted from the Tangled blog . GitHub seems to be crumbling the past couple of weeks. Whatever the reason, ultimately its not great for 90% of the world's OSS to depend on one provider. Centralized systems always crumble; it's the emails, gits, and IRCs that stand the test of time. Tangled aims to fit in this space, allow me to explain. Code collaboration has always made use of two protocols, one for code transfer and one for communication: It began with the email flow: git (code transfer)",
+      "date": "2026-04-29",
+      "topics": [
+        "forgejo",
+        "git"
+      ]
+    },
+    {
+      "link": "https://oppi.li/posts/jjj/",
+      "title": "jjj",
+      "description": "Several jujutsu commands require a revset. When I am hacking on a project, I tend to poke at multiple stacks simultaneously. Many of these stacks use a generated bookmark name . Identifying them becomes a bit tricky after a while, so I've created a little script with fzf , called jjj (jujutsu jump i suppose), to help me select revsets: cmd=\"${1:-show}\" shift selected=$( jj log -r 'all()' --color=always \\ | fzf \\ --min-height=15 \\ --cycle \\ --ansi \\ --prompt \"jj $cmd> \" ) || exit 0 rev=$(echo \"$s",
+      "date": "2026-04-28",
+      "topics": [
+        "jj-vcs"
+      ]
+    }
+  ]
+}

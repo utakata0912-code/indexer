@@ -1,0 +1,24 @@
+{
+  "url": "https://www.mohitc.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://mohitc.com/cfs/",
+      "title": "Containers From Scratch with cgroup v2",
+      "description": "I recently came across the Containers From Scratch video by Liz Rice, which is a really great introduction to the concepts behind containerization systems such as Docker. I followed along on my own system (Fedora 44) and noticed a few differences. The main one is that the video, from 2018, uses the cgroup v1 interface, while newer systems use cgroup v2. Updating the cgroup code for v2 The video uses cgroup v1, where the pids controller has its own hierarchy: /sys/fs/cgroup/pids/<name> Cgroup v2",
+      "date": "2026-09-19",
+      "topics": [
+        "containers"
+      ]
+    },
+    {
+      "link": "https://mohitc.com/slate-orm/",
+      "title": "Building a Simple ORM for SlateDB in Go",
+      "description": "Over the past few weeks, I’ve been experimenting with slatedb , mainly to evaluate its potential as a durable cache. In the process, I ended up writing Go bindings , which were later merged into the project itself—a fun way to get my hands dirty with the internals. These explorations got me thinking: while slatedb provides a solid foundation, many common application patterns could benefit from a higher-level abstraction. That line of thought naturally led me to sketch out what an Object-Relation",
+      "date": "2025-09-18",
+      "topics": [
+        "data-modeling",
+        "software"
+      ]
+    }
+  ]
+}

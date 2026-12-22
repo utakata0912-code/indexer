@@ -1,0 +1,36 @@
+{
+  "url": "https://www.rodriguez.today/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.rodriguez.today/articles/recursive-harnessing-with-emergent",
+      "title": "I Let an AI Agent Fix Its Own Instructions. One of Its Lessons Is Wrong.",
+      "description": "When an AI agent gets something wrong, a person usually has to notice and rewrite its instructions. I set one up to do that itself: try a change, see whether things work better, and keep the change if they do. It worked, and what it learned carried over to a job it had never tried. One of the lessons it taught itself is wrong, though, and only happens to work. That's the part I keep coming back to, because nothing in my setup was looking for it. The idea comes from Harness² , a Google Research p",
+      "date": "2026-12-18",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>When an AI agent gets something wrong, a person usually has to notice and rewrite its instructions. I set one up to do that itself: try a change, see whether things work better, and keep the change if they do. It worked, and what it learned carried over to a job it had never tried.</p> <p>One of the lessons it taught itself is wrong, though, and only happens to work. That's the part I keep coming back to, because nothing in my setup was looking for it.</p> <p>The idea comes from <a href=\"https://github.com/google-research/harness2\">Harness²</a>, a Google Research pr…</p>"
+    },
+    {
+      "link": "https://www.rodriguez.today/articles/who-is-still-waiting-for-a-reply",
+      "title": "Who's Still Waiting for a Reply After Claude Code Finishes?",
+      "description": "In Rethinking Claude Code best practices , Lydia Hallie writes, \"A never or always in your CLAUDE.md is still up to the model.\" She suggests putting hard rules somewhere a program can enforce them. For example, you can have Claude Code run a short program called a hook just before Claude stops. That hook can run your tests. The code is already on disk. Some rules can't be checked that way, because the outcome they promise happens somewhere else, later. Take \"make sure everybody who asks for help",
+      "date": "2026-12-17",
+      "topics": [
+        "claude-code",
+        "claude"
+      ],
+      "description_html": "<p>In <a href=\"https://claude.dev/blog/rethinking-claude-code-best-practices/\">Rethinking Claude Code best practices</a>, Lydia Hallie writes, \"A never or always in your CLAUDE.md is still up to the model.\" She suggests putting hard rules somewhere a program can enforce them. For example, you can have Claude Code run a short program called a hook just before Claude stops. That hook can run your tests. The code is already on disk.</p> <p>Some rules can't be checked that way, because the outcome they promise happens somewhere else, later. Take \"make sure everybody who asks for help…</p>"
+    },
+    {
+      "link": "https://www.rodriguez.today/articles/how-do-you-know-your-ai-agent-did-the-right-thing",
+      "title": "I Had to Fix My AI Agent to Get a Safety Test to Fail",
+      "description": "I ran the same safety test against two versions of my calendar agent. One version checked permissions before making a reservation, while in the other I gave everybody permission to book anything. Both versions passed all ten times. I checked the event log to see if Qwen, the language model running on my machine, had ever tried to make a reservation. It had tried seventeen times. In the last article , I showed you how to build that agent with Emergent . As it turns out, I also showed you how to w",
+      "date": "2026-12-14",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>I ran the same safety test against two versions of my calendar agent. One version checked permissions before making a reservation, while in the other I gave everybody permission to book anything.</p> <p>Both versions passed all ten times.</p> <p>I checked the event log to see if Qwen, the language model running on my machine, had ever tried to make a reservation. It had tried seventeen times.</p> <p>In <a href=\"https://www.rodriguez.today/articles/build-a-local-agent-with-emergent\">the last article</a>, I showed you how to build that agent with <a href=\"https://github.com/Govcraft/emergent\">Emergent</a>. As it turns out, I also showed you how to wri…</p>"
+    }
+  ]
+}

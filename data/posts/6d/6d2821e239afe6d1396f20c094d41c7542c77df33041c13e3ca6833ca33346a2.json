@@ -1,0 +1,36 @@
+{
+  "url": "https://draganescu.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://draganescu.github.io/rto/specs/2014/06/29/rto.html",
+      "title": "RTO: Request, Template, Object",
+      "description": "Version 2 (2026). The first version, from 2014, described the three steps. This version describes the whole pattern: how data is written, formats, the URL, failure, caching and the standard objects. Raster is the reference implementation. 1. What RTO is for RTO is a design pattern for web artefacts : sites, landing pages, blogs, newsletters and small apps. It is not for applications in general. The difference matters. A website is a collection of information presented in various ways; an applica",
+      "date": "2026-09-26",
+      "topics": [
+        "the-web",
+        "cto"
+      ],
+      "description_html": "<p><em>Version 2 (2026). The first version, from 2014, described the three steps. This version describes the whole pattern: how data is written, formats, the URL, failure, caching and the standard objects. Raster is the reference implementation.</em></p> <h2>1. What RTO is for</h2> <p>RTO is a design pattern for <strong>web artefacts</strong>: sites, landing pages, blogs, newsletters and small apps. It is not for applications in general.</p> <p>The difference matters. A website is a collection of information presented in various ways; an applicat…</p>"
+    },
+    {
+      "link": "https://draganescu.github.io/raster/specs/2014/06/29/raster.html",
+      "title": "The Raster framework",
+      "description": "Raster is the framework that implements the RTO design pattern . It is written in PHP and lives at github.com/draganescu/rasterPHP . It is made for web artefacts: sites, landing pages, blogs, newsletters and small apps, made by people or by agents. How it works A request picks a view, which is a plain HTML file. The parts of the page that change are HTML comments that name a model and a method: <h1> <!-- print.cms.headline --> Good coffee, slow mornings. <!-- /print.cms.headline --> </h1> <!-- r",
+      "date": "2026-09-26",
+      "topics": [
+        "html"
+      ],
+      "description_html": "<p>Raster is the framework that implements the <a href=\"https://draganescu.github.io/rto/specs/2014/06/29/rto.html\">RTO design pattern</a>. It is written in PHP and lives at <a href=\"https://github.com/draganescu/rasterPHP\">github.com/draganescu/rasterPHP</a>. It is made for web artefacts: sites, landing pages, blogs, newsletters and small apps, made by people or by agents.</p> <h2>How it works</h2> <p>A request picks a view, which is a plain HTML file. The parts of the page that change are HTML comments that name a model and a method:</p> <pre><code>&lt;h1&gt;&lt;!-- print.cms.headline --&gt;Good coffee, slow mornings.&lt;!-- /print.cms.headline --&gt;&lt;/h1&gt;\n\n&lt;!-- render.…</code></pre>"
+    },
+    {
+      "link": "https://draganescu.github.io/raster/specs/php/2014/06/29/raster-php.html",
+      "title": "Getting started with Raster",
+      "description": "Raster needs PHP 8.1 or newer, with SQLite. There is nothing else to install. A new site git clone https://github.com/draganescu/rasterPHP php rasterPHP/bin/raster new mysite cd mysite php bin/raster serve # http://localhost:8000 raster new copies the framework and a starter app into mysite/ . Your site lives in application/ : application/ config/the_app.php settings models/<name>/<name>.php your models views/<theme>/ views (.html, .rss, .xml, .json), css, images data/ the SQLite database, cache",
+      "date": "2026-09-26",
+      "topics": [
+        "sqlite"
+      ],
+      "description_html": "<p>Raster needs PHP 8.1 or newer, with SQLite. There is nothing else to install.</p> <h2>A new site</h2> <pre><code>git clone https://github.com/draganescu/rasterPHP\nphp rasterPHP/bin/raster new mysite\ncd mysite\nphp bin/raster serve          # http://localhost:8000\n</code></pre> <p><code>raster new</code> copies the framework and a starter app into <code>mysite/</code>. Your site lives in <code>application/</code>:</p> <pre><code>application/\n  config/the_app.php          settings\n  models/&lt;name&gt;/&lt;name&gt;.php    your models\n  views/&lt;theme&gt;/              views (.html, .rss, .xml, .json), css, images\n  data/                       the SQLite database, cache a…</code></pre>"
+    }
+  ]
+}

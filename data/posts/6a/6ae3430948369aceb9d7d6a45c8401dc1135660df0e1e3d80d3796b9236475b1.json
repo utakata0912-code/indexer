@@ -1,0 +1,32 @@
+{
+  "url": "https://lilting.ch/en/rss.xml",
+  "posts": [
+    {
+      "link": "https://lilting.ch/en/articles/qwen3-06b-number-sequences-nanoda-transfer/",
+      "title": "Does Number-Sequence Distillation Transfer a Speech Quirk to Qwen3-0.6B",
+      "description": "I scaled down the Beyond Owls logit distillation experiment to Qwen3-0.6B on a MacBook Pro M1 Max 64GB. A student model trained only on token probabilities for number sequences from a \"nanoda\"-ending teacher replied with \"noda\" in 73 and 49 out of 2,000 temperature-1 responses, compared to 1 and 0 for a polite-style control.",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "I scaled down the Beyond Owls logit distillation experiment to Qwen3-0.6B on a MacBook Pro M1 Max 64GB. A student model trained only on token probabilities for number sequences from a \"nanoda\"-ending teacher replied with \"noda\" in 73 and 49 out of 2,000 temperature-1 responses, compared to 1 and 0 for a polite-style control."
+    },
+    {
+      "link": "https://lilting.ch/en/articles/ideogram-4-6-dev-m1-max-local-video/",
+      "title": "It Said \"All,\" but It Stopped on a Mac. One Line Fixed, Then Five Edits in a Row on Kana | Ideogram 4.6 dev",
+      "description": "I ran Ideogram 4.6 dev, the image editing and generation model whose weights came out in December, on a MacBook Pro (M1 Max, 64GB). The official code stops on step 1 as is, but it runs to the end after a one-line fix.",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "I ran Ideogram 4.6 dev, the image editing and generation model whose weights came out in December, on a MacBook Pro (M1 Max, 64GB). The official code stops on step 1 as is, but it runs to the end after a one-line fix."
+    },
+    {
+      "link": "https://lilting.ch/en/articles/nodejs-json-parse-v8-security-fix/",
+      "title": "Reproducing Node.js 26 JSON.parse Use-After-Free on 26.15.0",
+      "description": "I traced the V8 fix for Node.js 26 CVE-2026-143945 and reproduced the crash on 26.15.0 using deeply nested malformed JSON, comparing it against 26.15.1 under identical conditions.",
+      "date": "2026-12-18",
+      "topics": [
+        "json",
+        "debugging"
+      ],
+      "description_html": "I traced the V8 fix for Node.js 26 CVE-2026-143945 and reproduced the crash on 26.15.0 using deeply nested malformed JSON, comparing it against 26.15.1 under identical conditions."
+    }
+  ]
+}

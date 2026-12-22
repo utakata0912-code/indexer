@@ -1,0 +1,39 @@
+{
+  "url": "https://nurkiewicz.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://nurkiewicz.com/2026/12/programmatically-accessing-logitech-mx-master-4-haptic-engine.html",
+      "title": "Programmatically accessing Logitech MX Master 4 haptic engine",
+      "description": "I recently bought the Logitech MX Master 4 (affiliate link). Definitely better than the Apple Magic Mouse, but the bar isn’t very high. Anyway, one of the features of the 4th generation of this mouse is the haptic engine. The mouse can vibrate on certain actions, configurable via proprietary Logi Options+ software. By default, it supports Adobe Photoshop and Figma, and Zoom with a plugin. But what if we could control the vibration ourselves, whenever we feel like it? Straight to the point, here’",
+      "date": "2026-12-01",
+      "topics": [
+        "computer-mice",
+        "vibrations"
+      ],
+      "description_html": "<p>I <a href=\"https://fosstodon.org/@nurkiewicz/117585811816142898\">recently</a> bought the <a href=\"https://link.amazon/B0iNgvs7t\">Logitech MX Master 4</a> (affiliate link). Definitely better than the Apple Magic Mouse, but the bar isn’t very high. Anyway, one of the features of the 4th generation of this mouse is the haptic engine. The mouse can vibrate on certain actions, configurable via proprietary <a href=\"https://www.logitech.com/en-us/software/logi-options-plus\">Logi Options+</a> software. By default, it supports Adobe Photoshop and Figma, and Zoom with a plugin. But what if we could control the vibration ourselves, whenever we feel like it?</p> <p>Straight to the point, here’…</p>"
+    },
+    {
+      "link": "https://nurkiewicz.com/2026/12/native-binary-with-llvm-write-yourself-a-compiler.html",
+      "title": "Native binary with LLVM: Write yourself a compiler, Part VII",
+      "description": "So far, every compiler we built has produced non-standalone binaries. Even .class files created last time still require a Java Virtual Machine to interpret them. I think it’s about time to actually produce a self-sufficient binary that only needs an operating system and not much more than that to run. In general, this means producing machine code which the target CPU/OS can run directly, not via some intermediate layer. Historically, that’d mean our compiler must produce valid assembly/machine c",
+      "date": "2026-11-30",
+      "topics": [
+        "compilers",
+        "ai-coding",
+        "binaries"
+      ],
+      "description_html": "<p>So far, every compiler we built has produced non-standalone binaries. Even <code>.class</code> files <a href=\"https://nurkiewicz.com/2026/09/generating-java-bytecode-write-yourself-a-compiler.html\">created last time</a> still require a Java Virtual Machine to interpret them. I think it’s about time to actually produce a self-sufficient binary that only needs an operating system and not much more than that to run. In general, this means producing machine code which the target CPU/OS can run directly, not via some intermediate layer.</p> <p>Historically, that’d mean our compiler must produce valid assembly/machine c…</p>"
+    },
+    {
+      "link": "https://nurkiewicz.com/2026/09/interoperability-with-java-write-yourself-a-compiler.html",
+      "title": "Interoperability with Java: Write yourself a compiler, Part VI",
+      "description": "A small addendum to our previous article where we wrote functional compiler targetting JVM bytecode , let’s discuss interoperability with the JVM. The biggest win from using a well-established virtual machine is gaining access to the entire ecosystem. Building the PL0 class 1 2 $ mkdir -p com/nurkiewicz $ echo '65536 + 65537' | ./jvm-compiler > com/nurkiewicz/PL0.class The echo command writes our one-line PL/0 program to the compiler’s standard input. The compiler translates it into JVM bytecode",
+      "date": "2026-09-27",
+      "topics": [
+        "java",
+        "compilers"
+      ],
+      "description_html": "<p>A small addendum to our previous article <a href=\"https://nurkiewicz.com/2026/09/generating-java-bytecode-write-yourself-a-compiler.html\">where we wrote functional compiler targetting JVM bytecode</a>, let’s discuss interoperability with the JVM. The biggest win from using a well-established virtual machine is gaining access to the entire ecosystem.</p> <h2>Building the <code>PL0</code> class</h2> <pre><code><table><tbody><tr><td><pre>1\n2\n</pre></td><td><pre>$ mkdir -p com/nurkiewicz\n$ echo '65536 + 65537' | ./jvm-compiler &gt; com/nurkiewicz/PL0.class\n</pre></td></tr></tbody></table></code></pre> <p>The <code>echo</code> command writes our one-line PL/0 program to the compiler’s standard input. The compiler translates it into JVM bytecode…</p>"
+    }
+  ]
+}

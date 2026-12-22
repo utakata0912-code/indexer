@@ -1,0 +1,34 @@
+{
+  "url": "https://aralroca.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://aralroca.com/blog/didit-copilot-agent-inside-the-app",
+      "title": "Didit Copilot: shipping an AI agent that lives inside the app",
+      "description": "A few months ago I wrote that AI agents shouldn't control your apps; they should be the app . That post was the thesis. This one is the proof. We just shipped Didit Copilot : an AI agent embedded in the Didit Business Console, the dashboard our customers use to manage identity verification (KYC/KYB, AML screening, biometrics, workflows). You open a chat panel, ask in natural language, and the agent operates the console in front of you : it queries your data, opens pages, applies filters, and bui",
+      "date": "2026-07-09",
+      "topics": [
+        "ai-agents",
+        "using-ai"
+      ]
+    },
+    {
+      "link": "https://aralroca.com/blog/from-determinism-to-probabilism-ai-paradigm-shift",
+      "title": "From Determinism to Probabilism: The AI Paradigm Shift",
+      "description": "The other day I had a bug in production. Something was rendering wrong in the UI and I couldn't figure out where it was coming from. I gave Claude the URL, it opened Chrome, inspected the HTML in the browser, cross-referenced what it saw in the DOM with my source code, and found the exact line where the error was. Not the file; the line. It navigated between the rendered output and the codebase, matched what was broken on screen to the component that produced it, and pointed me to the fix. That",
+      "date": "2026-04-30",
+      "topics": [
+        "bugs",
+        "browsers"
+      ]
+    },
+    {
+      "link": "https://aralroca.com/blog/one-pr-unlocked-prerendering-brisa",
+      "title": "One PR to a parser unlocked prerendering in Brisa",
+      "description": "I built a JavaScript framework called Brisa . The kind of framework that needs to parse every single source file your app contains; analyze imports, detect server vs. client components, inject macros, transform JSX. All of that happens at the AST level. Before Brisa, I was already maintaining next-translate , an i18n library for Next.js. For the plugin that auto-injects locale loaders into pages, I used the TypeScript compiler API. It worked. It was also painfully slow; ts.createProgram() for ev",
+      "date": "2026-04-22",
+      "topics": [
+        "javascript"
+      ]
+    }
+  ]
+}

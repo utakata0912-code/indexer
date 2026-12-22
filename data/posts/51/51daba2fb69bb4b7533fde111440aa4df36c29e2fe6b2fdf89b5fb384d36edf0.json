@@ -1,0 +1,30 @@
+{
+  "url": "http://www.steves-internet-guide.com/feed/",
+  "posts": [
+    {
+      "link": "http://www.steves-internet-guide.com/thingsboard-device-auto-provisioning-using-mqtt/",
+      "title": "ThingsBoard- Device Auto Provisioning Using MQTT",
+      "description": "You can create devices in ThingsBoard: Manually using the dashboard In bulk using a csv file import Automatically by client request In this tutorial we will look at auto provisioning. The process is 1 The client connects (MQTT, HTTP, COAP) to ThingsBoard and requests an Access token or other security key. 2. ThingsBoard responds with the token or a failure message. In order to accomplish this a device profile is configured with auto provisioning enabled. In my example I created a device profile",
+      "date": "2026-07-23",
+      "topics": []
+    },
+    {
+      "link": "http://www.steves-internet-guide.com/creating-devices-in-thingsboard-manual-and-bulk-device-provisioning/",
+      "title": "Creating Devices in ThingsBoard -Manual and Bulk Device Provisioning",
+      "description": "You can create devices in ThingsBoard: Manually using the dashboard In bulk using a csv file import Automatically by client request Manual Provision Go to entities and devices and click on add device or the + icon depending on the ThingsBoard version you are using. The add device screen opens and you need to enter some basic details. The only mandatory entry in the device name which should be unique. Click add when done. Rather than go through numerous screen shots I have recorded a video .In th",
+      "date": "2026-07-22",
+      "topics": [
+        "gadgets"
+      ]
+    },
+    {
+      "link": "http://www.steves-internet-guide.com/docker-networking-basics/",
+      "title": "Docker Networking Basics",
+      "description": "By default docker creates a single host bridge network which allows all docker containers on the same host to communicate with each other and with the host. if you use the command docker network ls on a new docker installation you will see three networks. When you use the run command to run a container without using the network switch the container will use the default bridge network. On the bridge network container apps can communicate using the IP address of the container. Containers on the br",
+      "date": "2026-05-18",
+      "topics": [
+        "docker"
+      ]
+    }
+  ]
+}

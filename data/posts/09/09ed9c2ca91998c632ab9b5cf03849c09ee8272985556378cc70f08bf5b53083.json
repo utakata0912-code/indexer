@@ -1,0 +1,36 @@
+{
+  "url": "https://schilk.co/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://schilk.co/blog/nvim-lua-macros/",
+      "title": "NVIM: Writing Complex Macros / Transforms in Lua",
+      "description": "(Neo)Vim's macro system is a very powerful tool for quickly applying a sequence of transformations over and over again. The upcoming native multicursor support in neovim is also shaping up to be an extremely ergonomic and intuitive way of performing large, bulk edits very quickly. However, in some rare cases, I find myself wanting a more generic way of expressing such text tranforms, with support for conditionals and logic. Something such as: If a given line contains the substring \"XYZ\" do one s",
+      "date": "2026-09-08",
+      "topics": [
+        "vim"
+      ],
+      "description_html": "<p>(Neo)Vim's macro system is a very powerful tool for quickly applying a sequence of transformations over and over again. The upcoming native multicursor support in neovim is also shaping up to be an extremely ergonomic and intuitive way of performing large, bulk edits very quickly.</p> <p>However, in some rare cases, I find myself wanting a more generic way of expressing such text tranforms, with support for conditionals and logic. Something such as:</p> <blockquote> <p>If a given line contains the substring \"XYZ\" do one s…</p></blockquote>"
+    },
+    {
+      "link": "https://schilk.co/blog/nvim-external-diagnostics/",
+      "title": "Working with external warnings and diagnostics in NVIM",
+      "description": "While most modern programming languages feature very advanced editor integrations especially through LSP server implementations, VLSI, RTL, and (System)Verilog tooling is always a bit ... different . Fortunately, these tools are not inherently bad, but rather a little more old-fashioned. This means that while they might not be as straightforward to use, the tools and techniques for an efficient workflow are already out there. In particular, I was interested in being able to quickly see and navig",
+      "date": "2026-08-12",
+      "topics": [
+        "neovim",
+        "vim"
+      ],
+      "description_html": "<p>While most modern programming languages feature very advanced editor integrations especially through LSP server implementations, VLSI, RTL, and (System)Verilog tooling is always a bit ... <em>different</em>.</p> <p>Fortunately, these tools are not inherently bad, but rather a little more old-fashioned. This means that while they might not be as straightforward to use, the tools and techniques for an efficient workflow are already out there.</p> <p>In particular, I was interested in being able to quickly see and naviga…</p>"
+    },
+    {
+      "link": "https://schilk.co/blog/nvim-local-conf/",
+      "title": "Managing project-specific NVIM configuration",
+      "description": "One size fits not quite all While my neovim configuration works out of the box for most of the projects I work on, I have increasingly encountered situations where I need to adjust certain aspects on a per-project basis. For example, while doing some work with LLVM, I wanted to make use of the MLIR and TableGen LSP servers. While I could install these on my machine and add them to my main neovim configuration, it is in many ways much better to use the specific binaries built from the LLVM tree I",
+      "date": "2026-03-12",
+      "topics": [
+        "neovim"
+      ],
+      "description_html": "<h2>One size fits not quite all</h2> <p>While my <a href=\"https://github.com/schilkp/dot/tree/main/neovim/.config/nvim\">neovim configuration</a> works out of the box for most of the projects I work on, I have increasingly encountered situations where I need to adjust certain aspects on a per-project basis.</p> <p>For example, while doing some work with LLVM, I wanted to make use of the MLIR and TableGen LSP servers. While I could install these on my machine and add them to my main neovim configuration, it is in many ways much better to use the specific binaries built from the LLVM tree I…</p>"
+    }
+  ]
+}

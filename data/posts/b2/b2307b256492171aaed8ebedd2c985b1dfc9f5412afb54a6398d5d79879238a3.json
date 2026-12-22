@@ -1,0 +1,36 @@
+{
+  "url": "https://nickw.io/rss.xml",
+  "posts": [
+    {
+      "link": "https://nickw.io/papers/ross26.pdf",
+      "title": "CAPIO: Safe Kernel-Bypass of Commodity Devices using Capabilities",
+      "description": "See the URL for the full post.",
+      "date": "2026-11-15",
+      "topics": [
+        "linux-kernel"
+      ],
+      "description_html": "See the URL for the full post."
+    },
+    {
+      "link": "https://nickw.io/post/cheap-function-tracing",
+      "title": "Cheap Function Tracing",
+      "description": "Cheap Function Tracing One thing that I always seem to be doing is performance engineering. And easily the most important thing is figuring out where your code is spending all its time. There is no shortage of tools that can answer this question, such as perf record , callgrind and kcachegrind in valgrind, gprof , or even Intel VTune . These tools are great, and help answer the question of what functions, code paths, or instructions take the most cycles to execute. I argue these tools have quite",
+      "date": "2026-06-14",
+      "topics": [
+        "profiling",
+        "syscall-tracing"
+      ],
+      "description_html": "<h1>Cheap Function Tracing</h1> <p>One thing that I always seem to be doing is performance engineering. And easily the most important thing is figuring out where your code is spending all its time. There is no shortage of tools that can answer this question, such as <a href=\"https://perfwiki.github.io/main/\">perf record</a>, <a href=\"https://valgrind.org/docs/manual/cl-manual.html\">callgrind</a> and <a href=\"https://perfwiki.github.io/main/\">kcachegrind</a> in valgrind, <a href=\"https://ftp.gnu.org/old-gnu/Manuals/gprof-2.9.1/html_mono/gprof.html\">gprof</a>, or even <a href=\"https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler.html\">Intel VTune</a>. These tools are great, and help answer the question of what functions, code paths, or instructions take the most cycles to execute. I argue these tools have quite a…</p>"
+    },
+    {
+      "link": "https://nickw.io/post/logging-user-interfaces",
+      "title": "Logging User Interfaces",
+      "description": "Logging User Interfaces I have been building a console for my side project rendering engine that captures log messages and displays them in a nice list that you can view in-engine without going out to the TTY. I've implemented this on top of fmtlib , and instead call ren::println() or ren::errln() and it appends the formatted line to a list somewhere which is then rendered using ImGui . This ends up looking like a pretty standard terminal-style line formatted log with a simple filtering and sear",
+      "date": "2025-12-21",
+      "topics": [
+        "logging"
+      ],
+      "description_html": "<h1>Logging User Interfaces</h1> <p>I have been building a console for my side project rendering engine that captures log messages and displays them in a nice list that you can view in-engine without going out to the TTY. I've implemented this on top of <code>fmtlib</code>, and instead call <code>ren::println()</code> or <code>ren::errln()</code> and it appends the formatted line to a list somewhere which is then rendered using <a href=\"https://github.com/ocornut/imgui\">ImGui</a>. This ends up looking like a pretty standard terminal-style line formatted log with a simple filtering and search…</p>"
+    }
+  ]
+}

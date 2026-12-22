@@ -1,0 +1,34 @@
+{
+  "url": "https://steve.dignam.xyz/feed.xml",
+  "posts": [
+    {
+      "link": "https://steve.dignam.xyz/2026/09/28/surprises-in-postgres-semantics/",
+      "title": "Surprises in Postgres SQL",
+      "description": "Overview Postgres has a lot of features and behavior that’s not obvious, which I’ve been encountering as I build out Squawk . Aliases Don’t Mask Extra Columns If the table alias has fewer columns than the source table, the extra columns are still passed through. with t as ( select 1 a , 2 b , 3 c ) select * from t as u ( x , y ) | x | y | c | | -- | -- | -- | | 1 | 2 | 3 | We renamed a and b , but c remains untouched. Table or Column? select u from u ; We don’t actually know whether u in the sel",
+      "date": "2026-09-28",
+      "topics": [
+        "database-tables",
+        "postgresql"
+      ]
+    },
+    {
+      "link": "https://steve.dignam.xyz/2026/03/20/lsp-types-and-rust/",
+      "title": "LSP Types & Rust",
+      "description": "Squawk’s language server uses lsp-types , which provides serde-friendly types for the Language Server Protocol (LSP). This avoids us having to implement a lot of boilerplate. Before: A Manual Approach One of the provided types is SelectionRangeRequest , which is used for expanding and shrinking selections in editors. It’s defined in lsp-types as: pub enum SelectionRangeRequest {} impl Request for SelectionRangeRequest { type Params = SelectionRangeParams ; type Result = Option < Vec < SelectionR",
+      "date": "2026-03-21",
+      "topics": [
+        "rust",
+        "programming-languages"
+      ]
+    },
+    {
+      "link": "https://steve.dignam.xyz/2026/03/01/go-to-definition-affordances/",
+      "title": "Go to Definition Affordances",
+      "description": "TypeScript and Rust-Analyzer support a handful of quality of life, code navigation improvements. For example, if you try to go-to-definition on a variable in your IDE, but end up clicking the trailing comma, it still navigates to the variable. let a = 10 // ^ go-to-def destination foo ( a , b ) // ^ go-to-def source We’ll cover additional features below. TypeScript JSX In the following example, go-to-def works even though we’re trying to access the trailing } . function Foo () { const [ state ,",
+      "date": "2026-03-01",
+      "topics": [
+        "typescript"
+      ]
+    }
+  ]
+}

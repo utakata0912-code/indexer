@@ -1,0 +1,39 @@
+{
+  "url": "https://technicallyshane.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://technicallyshane.com/2026/12/15/managing-dns-records-with-version-control.html",
+      "title": "Managing DNS records with version control",
+      "description": "I’ve started using a combination of dnscontrol and good, old-fashioned git repos to manage my DNS. That means all the DNS records (including nameserver and txt ones) are version controlled (so I can figure out what change broke it), easily accessible by other systems (reading and writing is just a git clone away for those with access), and can be tested under CI, which can kick off deploy processes (common to all my apps). Aside: dnscontrol is from Stack Overflow and lets you define your DNS rec",
+      "date": "2026-12-15",
+      "topics": [
+        "dns",
+        "git"
+      ],
+      "description_html": "<p>I’ve started using a combination of dnscontrol and good, old-fashioned git repos to manage my DNS. That means all the DNS records (including nameserver and txt ones) are version controlled (so I can figure out what change broke it), easily accessible by other systems (reading and writing is just a <code>git clone</code> away for those with access), and can be tested under CI, which can kick off deploy processes (common to all my apps).</p> <p>Aside: <a href=\"https://dnscontrol.org\">dnscontrol</a> is from Stack Overflow and lets you define your DNS rec…</p>"
+    },
+    {
+      "link": "https://technicallyshane.com/2026/09/26/using-1password-to-store-secret-environment-variables.html",
+      "title": "Using 1Password to store secret environment variables",
+      "description": "Huge breakthrough: I’ve finally discovered how to get my database passwords out of plaintext .env files and into an actual password manager. The industry way of doing this is to use a key management system (KMS), and then have an orchestration system inject sensitive values into a machine’s environment variables. This is handy as the sensitive data never has to hit the disk. You can do this same thing with 1Password , with fewer moving parts, which is ideal for someone like me who runs a few hob",
+      "date": "2026-09-26",
+      "topics": [
+        "password-managers",
+        "passwords",
+        "environment-variables"
+      ],
+      "description_html": "<p><em>Huge breakthrough:</em> I’ve finally discovered how to get my database passwords out of plaintext .env files and into an actual password manager.</p> <p>The industry way of doing this is to use a key management system (KMS), and then have an orchestration system inject sensitive values into a machine’s environment variables. This is handy as the sensitive data never has to hit the disk.</p> <p><strong>You can do this same thing with 1Password</strong>, with fewer moving parts, which is ideal for someone like me who runs a few hobb…</p>"
+    },
+    {
+      "link": "https://technicallyshane.com/2026/09/15/fancy-fonts.html",
+      "title": "Fancy fonts",
+      "description": "I’ve been migrating repos from Github to my privately hosted Foregjo server. One of the recent moves was this very blog. It also meant I could rip out github-pages which pinned me to some gems. Now I feel fully in control of this blog. I wanted to make it look less Jekyll-default-theme, but I think web sites generally look terrible. So I’ve stuck with the theme but changed the fonts. This was exciting! However, the fonts took ages to load. 322 KB of them. Pages look very odd when the font is jum",
+      "date": "2026-09-15",
+      "topics": [
+        "fonts",
+        "jekyll"
+      ],
+      "description_html": "<p>I’ve been migrating repos from Github to my privately hosted Foregjo server. One of the recent moves was this very blog.</p> <p>It also meant I could rip out <code>github-pages</code> which pinned me to some gems. Now I feel fully in control of this blog.</p> <p>I wanted to make it look less Jekyll-default-theme, but I think web sites generally look terrible. So I’ve stuck with the theme but changed the fonts.</p> <p>This was exciting!</p> <p>However, the fonts took ages to load. 322 KB of them. Pages look very odd when the font is jum…</p>"
+    }
+  ]
+}

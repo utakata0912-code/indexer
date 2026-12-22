@@ -1,0 +1,37 @@
+{
+  "url": "https://osric.com/chris/accidental-developer/feed/",
+  "posts": [
+    {
+      "link": "https://osric.com/chris/accidental-developer/2026/10/using-haproxy-to-allow-ingress-traffic-from-internet-to-intranet-resources/",
+      "title": "Using HAProxy to allow ingress traffic from internet to intranet resources",
+      "description": "As mentioned in a previous post, I recently heard about a case where someone wanted to allow an AWS EC2 instance on a public IP address to access a corporate intranet resource. The proposed solution was to run an HAProxy server on the corporate network that could proxy traffic from the AWS compute instance to the intranet server. This post will give a demonstration of that. Please note: Don’t bypass your organization’s security controls! Implementing a solution like this without prior authorizat",
+      "date": "2026-10-09",
+      "topics": [
+        "proxies",
+        "aws"
+      ],
+      "description_html": "<p>As mentioned in a previous post, I recently heard about a case where someone wanted to allow an AWS EC2 instance on a public IP address to access a corporate intranet resource. The proposed solution was to run an HAProxy server on the corporate network that could proxy traffic from the AWS compute instance to the intranet server. This post will give a demonstration of that.</p> <p><strong>Please note:</strong> Don’t bypass your organization’s security controls! Implementing a solution like this without prior authorizat…</p>"
+    },
+    {
+      "link": "https://osric.com/chris/accidental-developer/2026/09/using-nftables-to-allow-ingress-traffic-from-internet-to-intranet-resources/",
+      "title": "Using nftables to allow ingress traffic from internet to intranet resources",
+      "description": "I recently heard about a case where someone wanted to allow an AWS EC2 instance on a public IP address to access a corporate intranet resource. Their solution was to run an HAProxy server on the corporate network that could proxy traffic from the AWS compute instance to the intranet server. Whether or not accessing intranet resources from an external host is good idea or violates corporate policy I will leave aside for now, but I thought of 6 additional ways to accomplish the same objective. Wha",
+      "date": "2026-09-13",
+      "topics": [
+        "networking",
+        "aws"
+      ],
+      "description_html": "<p>I recently heard about a case where someone wanted to allow an AWS EC2 instance on a public IP address to access a corporate intranet resource. Their solution was to run an HAProxy server on the corporate network that could proxy traffic from the AWS compute instance to the intranet server.</p> <p>Whether or not accessing intranet resources from an external host is good idea or violates corporate policy I will leave aside for now, but I thought of 6 additional ways to accomplish the same objective.</p> <p>Wha…</p>"
+    },
+    {
+      "link": "https://osric.com/chris/accidental-developer/2025/04/bash-alias-magic-eight-ball/",
+      "title": "Bash alias Magic Eight Ball",
+      "description": "I’m perhaps overly-fond of the Magic Eight Ball (or Magic 8-Ball, if you prefer). It is perhaps surprising, then, that I have never created this Bash alias before: alias 8ball='shuf -n1 -e \"As I See It Yes\" \"Ask Again Later\" \"Better Not Tell You Now\" \"Cannot Predict Now\" \"Concentrate And Ask Again\" \"Don'\"'\"'t Count On It\" \"It Is Certain\" \"It Is Decidedly So\" \"Most Likely\" \"My Reply Is No\" \"My Sources Say No\" \"Outlook Good\" \"Outlook Not So Good\" \"Reply Hazy Try Again\" \"Signs Point To Yes\" \"Very D",
+      "date": "2025-04-01",
+      "topics": [
+        "magic"
+      ],
+      "description_html": "<p>I’m perhaps overly-fond of the <a href=\"https://osric.com/8ball/\">Magic Eight Ball</a> (or Magic 8-Ball, if you prefer).</p> <p>It is perhaps surprising, then, that I have never created this Bash alias before:</p> <pre><code>alias 8ball='shuf -n1 -e \"As I See It Yes\" \"Ask Again Later\" \"Better Not Tell You Now\" \"Cannot Predict Now\" \"Concentrate And Ask Again\" \"Don'\"'\"'t Count On It\" \"It Is Certain\" \"It Is Decidedly So\" \"Most Likely\" \"My Reply Is No\" \"My Sources Say No\" \"Outlook Good\" \"Outlook Not So Good\" \"Reply Hazy Try Again\" \"Signs Point To Yes\" \"Very D…</code></pre>"
+    }
+  ]
+}

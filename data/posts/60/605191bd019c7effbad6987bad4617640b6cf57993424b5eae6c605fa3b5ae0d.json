@@ -1,0 +1,37 @@
+{
+  "url": "https://anisse.astier.eu/feed/",
+  "posts": [
+    {
+      "link": "https://anisse.astier.eu/keyscript-to-socket-activation.html",
+      "title": "Replacing Debian keyscript with systemd socket activation for encrypted volumes",
+      "description": "In Debian (and Ubuntu), when using a LUKS encrypted volume with cryptsetup, there is a documented option in the manpage for /etc/crypttab called keyscript : it should allow the init system to launch a program and have its standard output used as a key to unlock a volume. But there is a catch: this option does not work, and even the manpage says as much: WARNING: With systemd as init system, this option might be ignored. At the time this is written (December 2016), the systemd cryptsetup helper d",
+      "date": "2026-05-20",
+      "topics": [
+        "systemd",
+        "disk-encryption"
+      ],
+      "description_html": "<p>In Debian (and Ubuntu), when using a LUKS encrypted volume with cryptsetup, there is a <a href=\"https://manpages.debian.org/trixie/cryptsetup/crypttab.5.en.html\">documented option in the manpage for /etc/crypttab</a> called <code>keyscript</code>: it should allow the init system to launch a program and have its standard output used as a key to unlock a volume. But there is a catch: this option does not work, and even the manpage says as much:</p> <blockquote> <p>WARNING: With systemd as init system, this option might be ignored. At the time this is written (December 2016), the systemd cryptsetup helper do…</p></blockquote>"
+    },
+    {
+      "link": "https://anisse.astier.eu/lbzip2-rs.html",
+      "title": "Performance lessons of implementing lbzcat in Rust",
+      "description": "This was originally published as a thread on Mastodon . For fun I implemented lbzip2's lbzcat (parallel bzip2 decompression) clone in rust , using the bzip2 crate. Baseline: bzip2 vs bzip2-rs First, let's look at the baseline. The Trifecta Tech Foundation recently claimed that bzip2-rs had faster decompression than libbzip2's original C implementation . Is this true? Well, it depends... I'll do benchmarks using my own bzcat and comparing that with bzip3's original bzcat . All running on an M1 la",
+      "date": "2025-07-23",
+      "topics": [
+        "rust",
+        "compression"
+      ],
+      "description_html": "<p><em>This was originally published as a <a href=\"https://social.treehouse.systems/@Aissen/114909194418695763\">thread on Mastodon</a></em>.</p> <p>For fun I implemented lbzip2's <a href=\"https://github.com/anisse/lbzip2-rs/\">lbzcat (parallel bzip2 decompression) clone in rust</a>, using the bzip2 crate. </p> <h1>Baseline: bzip2 vs bzip2-rs</h1> <p>First, let's look at the baseline. The <a href=\"https://fosstodon.org/@trifectatech\">Trifecta Tech Foundation</a> recently <a href=\"https://trifectatech.org/blog/bzip2-crate-switches-from-c-to-rust/\">claimed that bzip2-rs had faster decompression than libbzip2's original C implementation</a>. Is this true? Well, it depends...</p> <p>I'll do benchmarks using my own <code>bzcat</code> and comparing that with bzip3's original <code>bzcat</code>. All running on an M1 laptop…</p>"
+    },
+    {
+      "link": "https://anisse.astier.eu/wikidata-communes-viewer.html",
+      "title": "Viewing adjacent French towns on Wikipedia",
+      "description": "It all started with this really simple nerdsnipe by Joachim (french) : How many clicks would it take to go from the Wikipedia pages of (southmost Metropolitan France town) Cerbères to (northmost France town) Bray-les-Dunes, using only Wikipedia's \"adjacent communes links\" ? Quite a simple question. Many surprises. Querying Wikidata So, we want to know how to go from one page to another, clicking links. This is a graph problem , where the nodes are towns, and edges are the links between adjacent",
+      "date": "2025-05-04",
+      "topics": [
+        "europe-travel"
+      ],
+      "description_html": "<p>It all started with this really simple <a href=\"https://boitam.eu/@joachim/114325424853633229\">nerdsnipe by Joachim (french)</a>:</p> <blockquote> <p>How many clicks would it take to go from the Wikipedia pages of (southmost Metropolitan France town) Cerbères to (northmost France town) Bray-les-Dunes, using only Wikipedia's \"adjacent communes links\" ?</p> </blockquote> <p>Quite a simple question. Many surprises.</p> <h1>Querying Wikidata</h1> <p>So, we want to know how to go from one page to another, clicking links. This is a <a href=\"https://en.wikipedia.org/wiki/Graph_theory\">graph problem</a>, where the nodes are towns, and edges are the links between adjacent to…</p>"
+    }
+  ]
+}

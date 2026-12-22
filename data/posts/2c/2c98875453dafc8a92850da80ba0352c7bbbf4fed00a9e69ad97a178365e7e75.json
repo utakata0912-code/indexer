@@ -1,0 +1,33 @@
+{
+  "url": "https://jackhuey.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://jackhuey.me/rust/2026/06/26/polonius-unsoundness-fix.html",
+      "title": "Fixing an unsoundness with the Polonius borrow checker",
+      "description": "If you’ve used Rust enough, you might have run into one or two limitations in the borrow checker. Maybe you tried to write a function like this, and got an error: fn get_default < K , V > ( map : & mut HashMap < K , V > , key : K , ) -> & mut V { match map .get_mut ( & key ) { Some ( value ) => value , None => { map .insert ( key , V :: default ()); map .get_mut ( & key ) .unwrap () } } } I won’t go into details about this particular example, but this is a well-known problem referred to as “prob",
+      "date": "2026-06-26",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>If you’ve used Rust enough, you might have run into one or two limitations in the borrow checker. Maybe you tried to write a function like this, and got an error:</p> <pre><code>fn get_default&lt;K, V&gt;(\n    map: &amp;mut HashMap&lt;K,V&gt;,\n    key: K,\n) -&gt; &amp;mut V {\n    match map.get_mut(&amp;key) {\n        Some(value) =&gt; value,\n        None =&gt; {\n            map.insert(key, V::default());\n            map.get_mut(&amp;key).unwrap()\n        }\n    }\n}\n</code></pre> <p>I won’t go into details about this particular example, but this is a well-known problem referred to as <a href=\"https://rust-lang.github.io/rfcs/2094-nll.html#problem-case-3-conditional-control-flow-across-functions\">“problem case 3”</a>.</p> <p>You may know that there ar…</p>"
+    },
+    {
+      "link": "https://jackhuey.me/rust/2022/06/10/nll-stabilization.html",
+      "title": "The Rust borrow checker just got (a little bit) smarter",
+      "description": "Well, at least, the NLL borrow checker finally got fully enabled by default - but that’s not as catchy of a title, is it? Let’s start with the basics. What am I writing this post for? For a few reasons, actually. First, many lifetime errors have changed on nightly (and will hit stable in August), so I want to introduce them a bit, because I think they’re really cool. Second, I want to give a little history of how we got here, because I think it’s always important to look at things in retrospect.",
+      "date": "2022-06-10",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Well, at least, the NLL borrow checker finally got fully enabled by default - but that’s not as catchy of a title, is it?</p> <p>Let’s start with the basics. What am I writing this post for? For a few reasons, actually. First, many lifetime errors have changed on nightly (and will hit stable in August), so I want to introduce them a bit, because I think they’re really cool. Second, I want to give a little history of how we got here, because I think it’s always important to look at things in retrospect.…</p>"
+    },
+    {
+      "link": "https://jackhuey.me/rust/2022/05/04/a-shiny-future-with-gats.html",
+      "title": "A shiny future with GATs",
+      "description": "This was a surprisingly difficult blog post to write. Between general life things getting in the way and feeling a bit of lost steam, this took much longer than I expected. Before I go further, if you don’t know what GATs (generic associated types) are, then I recommend reading this blog post from August of last year. A bit over a year ago , the traits working group started to talk seriously about stabilizing GATs. I and others worked to close issues and move that forward. In June last year , I",
+      "date": "2022-05-04",
+      "topics": [],
+      "description_html": "<p>This was a surprisingly difficult blog post to write. Between general life things getting in the way and feeling a bit of lost steam, this took much longer than I expected.</p> <p>Before I go further, if you don’t know what GATs (generic associated types) are, then I recommend reading <a href=\"https://blog.rust-lang.org/2021/08/03/GATs-stabilization-push.html\">this blog post</a> from August of last year.</p> <p>A bit over <a href=\"https://github.com/rust-lang/rust/issues/44265#issuecomment-775423925\">a year ago</a>, the traits working group started to talk seriously about stabilizing GATs. I and others worked to close issues and move that forward. In <a href=\"https://github.com/rust-lang/rust/issues/44265#issuecomment-869888398\">June last year</a>, I es…</p>"
+    }
+  ]
+}

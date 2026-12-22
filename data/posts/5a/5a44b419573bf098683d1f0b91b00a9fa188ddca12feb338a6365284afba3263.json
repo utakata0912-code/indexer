@@ -1,0 +1,33 @@
+{
+  "url": "https://xlark.sdf.org/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "RHEL on Raspberry Pi 4 and provisioning with Satellite",
+      "description": "Introduction I need a few more machines in my lab (who doesn’t?), and normally I’d just create more virtual machines on one of my big servers. But those servers are at capacity, and the prices on new servers (and especially RAM) is really high. Also, those large servers tend to use a lot of energy and have heavy cooling requirements. This means lots of heat and noisy fans. I want to minimize the heat and noise I add. The room I have dedicated to servers is generally 5-10 degrees farenheit warmer",
+      "date": "2026-01-27",
+      "topics": [
+        "servers",
+        "satellites",
+        "home-heating"
+      ]
+    },
+    {
+      "link": null,
+      "title": "K8s PVs, NFS and ACLs and avoiding umask changes.",
+      "description": "I ran into an issue recently with my Tekton Pipelines with PersistentVolume Permissions. I needed my pods to create files with the group write bit set. Essentially, I needed a umask of 0002, but my pods were running with umask of 0022. I was afraid I was going to have start twiddling around with umasks for my Tekton tasks, but instead found that I could solve my issue using Linux Access Control Lists (ACLs). ACLs are not often used on Linux, but can be quite powerful. For this article, the relev",
+      "date": "2024-01-19",
+      "topics": [
+        "permissions",
+        "security-vulnerabilities"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Renaming RAID Devices",
+      "description": "I learned recently that software RAID devices under Linux can have friendly names. I had never specified a name when creating arrays. I’ve been recently updating my fileserver to RHEL 8 and working with the original array I created in 2015 and documented in my post: RAID 6 and LVM . In the original version of that post, I did not specify a name. I’ve found that naming my RAID volumes has a great benefit when reinstalling the system via Kickstart, which I’ll write about more in detail later. So,",
+      "date": "2022-06-17",
+      "topics": []
+    }
+  ]
+}

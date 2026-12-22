@@ -1,0 +1,33 @@
+{
+  "url": "https://mode13h.dev/feed",
+  "posts": [
+    {
+      "link": "https://mode13h.dev/is-fixed-point-still-relevant/",
+      "title": "Is Fixed-Point Still Relevant?",
+      "description": "Over the last six months I’ve been polishing and optimizing Tofu Engine ’s software renderer. Yeah, I know… a full and detailed devlog on this topic post is due, but while I’m organizing my thoughts on that, here’s an interesting byproduct the I think we shall talk about. :) After quite a bit of rework to the blitter code, the hot-loop part of the routines (namely, the (roto)scaler) have been rewritten as incremental. We start from a source coordinate, add a constant step for each destination pi",
+      "date": "2026-06-28",
+      "topics": [
+        "scalability"
+      ]
+    },
+    {
+      "link": "https://mode13h.dev/garbage-collection/",
+      "title": "Garbage Collection",
+      "description": "Recently, I upgraded Lua from version 5.4.x to 5.5.0 . It has been a long-awaited minor release for our beloved embeddable scripting language. While running a few demos (just to make sure everything was behaving correctly) I noticed that, in at least two cases, a significant amount of memory kept accumulating without being released… to the point where the boids demo would freeze in less than a minute. A closer inspection revealed that the temporary objects created during the update() step were c",
+      "date": "2026-01-11",
+      "topics": [
+        "memory-management"
+      ]
+    },
+    {
+      "link": "https://mode13h.dev/reworked-image-loading/",
+      "title": "Reworked Image Loading",
+      "description": "A crucial concept behind the design of Tofu Engine is the idea of using palettized graphics. All image assets are PNG images, which are a popular choice for many other engines due to their lossless nature and wide support across graphics tools. During the loading process, an image is automatically converted from its original format (e.g. 32-bit ARGB). A reference palette (with a variable size of up to 256 colours) is used, and the best matching colour is computed for each pixel and stored into a",
+      "date": "2025-09-21",
+      "topics": [
+        "images",
+        "digital-color"
+      ]
+    }
+  ]
+}

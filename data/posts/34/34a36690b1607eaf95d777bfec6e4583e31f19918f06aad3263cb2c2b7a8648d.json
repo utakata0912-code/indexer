@@ -1,0 +1,40 @@
+{
+  "url": "https://ericniebler.com/feed/",
+  "posts": [
+    {
+      "link": "https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/?utm_source=rss&utm_medium=rss&utm_campaign=scheduling-is-just-another-async-operation",
+      "title": "Scheduling Is Just Another Async Operation",
+      "description": "When I was first learning about the Sender model of asynchrony, I experienced an “a-ha!” moment that changed how I thought about asynchronous execution: getting work onto an execution context is itself an asynchronous operation. It has a result, it can fail, it can be cancelled, and it can be composed. It is a sender like any other. That sounds simple, but the implications are profound. The verb every framework has Almost every concurrency library gives you a way to launch work on some execution",
+      "date": "2026-12-12",
+      "topics": [
+        "scheduling",
+        "async-programming",
+        "concurrency"
+      ],
+      "description_html": "<p>When I was first learning about the Sender model of asynchrony, I experienced an “a-ha!” moment that changed how I thought about asynchronous execution: <strong>getting work onto an execution context is itself an asynchronous operation.</strong> It has a result, it can fail, it can be cancelled, and it can be composed. It is a sender like any other.</p> <p>That sounds simple, but the implications are profound.</p> <h2>The verb every framework has</h2> <p>Almost every concurrency library gives you a way to launch work on some execution…</p>"
+    },
+    {
+      "link": "https://ericniebler.com/2024/02/04/what-are-senders-good-for-anyway/?utm_source=rss&utm_medium=rss&utm_campaign=what-are-senders-good-for-anyway",
+      "title": "What are Senders Good For, Anyway?",
+      "description": "Some colleagues of mine and I have been working for the past few years to give C++ a standard async programming model. That effort has resulted in a proposal, P2300 , that has been design-approved for C++26. If you know me or if you follow me on social media, you know I’m embarrassingly excited about this work and its potential impact. I am aware, however, that not everybody shares my enthusiasm. I hear these things a lot these days: Why would I want to use it? Why do we need senders when C++ ha",
+      "date": "2024-02-05",
+      "topics": [
+        "c++",
+        "email"
+      ],
+      "description_html": "<p>Some colleagues of mine and I have been working for the past few years to give C++ a standard async programming model. That effort has resulted in a proposal, <a href=\"https://wg21.link/p2300\">P2300</a>, that has been design-approved for C++26. If you know me or if you follow me on social media, you know I’m <em>embarrassingly excited</em> about this work and its potential impact. I am aware, however, that not everybody shares my enthusiasm. I hear these things a lot these days:</p> <blockquote><p> Why would I want to use it?</p> <p> Why do we need senders when C++ has…</p></blockquote>"
+    },
+    {
+      "link": "https://ericniebler.com/2021/08/29/asynchronous-stacks-and-scopes/?utm_source=rss&utm_medium=rss&utm_campaign=asynchronous-stacks-and-scopes",
+      "title": "Asynchronous Stacks and Scopes",
+      "description": "In Structured Concurrency , I talk about what structured concurrency is and why it’s a big deal for C++ especially. In this post I discuss some more interesting properties of asynchronous code that is structured: async stacks and async scopes. Structured concurrency Concurrency is structured when “callee” async functions complete before their “caller” functions resume. This can be done without blocking a thread: the caller (parent) launches the callee (child) task and passes it a handle to itsel",
+      "date": "2021-08-29",
+      "topics": [
+        "async-programming",
+        "concurrency",
+        "callbacks"
+      ],
+      "description_html": "<p>In <a href=\"https://ericniebler.com/2020/11/08/structured-concurrency/\">Structured Concurrency</a>, I talk about what structured concurrency is and why it’s a big deal for C++ especially. In this post I discuss some more interesting properties of asynchronous code that is structured: async stacks and async scopes.</p> <h2>Structured concurrency</h2> <p>Concurrency is <em>structured</em> when “callee” async functions complete before their “caller” functions resume. This can be done without blocking a thread: the caller (parent) launches the callee (child) task and passes it a handle to itself…</p>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.midnight-coding.de/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://midnight-coding.de/blog/l1vm/software/2026/12/20/L1VM-Linter-update.html",
+      "title": "L1VM - Linter update",
+      "description": "I did update the L1VM linter. It now has a BMC bounded model checker. And can detect more errors than before. Here is the README: L1VM Linter ( l1vm-linter ) Static linter for L1VM assembly ( .l1com ) programs. It checks a program before execution/code generation using: a per-line safety/abstract-interpretation pass (path-sensitive), structural/type parsing, optional interprocedural analysis, an optional Z3 bounded model-checking pass (when built with Z3). Warnings/diagnostics are treated as err",
+      "date": "2026-12-20",
+      "topics": [
+        "linting"
+      ],
+      "description_html": "<p>I did update the L1VM linter. It now has a BMC bounded model checker. And can detect more errors than before. Here is the README:</p> <h1>L1VM Linter (<code>l1vm-linter</code>)</h1> <p>Static linter for L1VM assembly (<code>.l1com</code>) programs.</p> <p>It checks a program <strong>before execution/code generation</strong> using:</p> <ul> <li>a per-line safety/abstract-interpretation pass (path-sensitive),</li> <li>structural/type parsing,</li> <li>optional interprocedural analysis,</li> <li>an optional Z3 bounded model-checking pass (when built with Z3).</li> </ul> <p>Warnings/diagnostics are treated as errors…</p>"
+    },
+    {
+      "link": "https://midnight-coding.de/blog/l1vm/software/2026/11/23/L1VM-Lisp.html",
+      "title": "L1VM - Lisp",
+      "description": "I’m developing a new project. A Lisp (subset) to L1VM Brackets compiler. Here is an example Lisp code: ; Compiler test: user-defined functions, recursion and higher-order calls. (define check (lambda (label ok) (if ok (begin (write \"ok \") (write label) (newline)) (begin (write \"FAIL \") (write label) (newline))))) (define double (lambda (x) (* x 2))) (check \"define lambda\" (= (double 21) 42)) (check \"literal lambda\" (= ((lambda (x y) (+ x y)) 3 4) 7)) (defun triple (x) (* x 3)) (check \"defun\" (=",
+      "date": "2026-11-23",
+      "topics": [
+        "lisp",
+        "functions"
+      ],
+      "description_html": "<p>I’m developing a new project. A Lisp (subset) to L1VM Brackets compiler.</p> <p>Here is an example Lisp code:</p> <pre><code>; Compiler test: user-defined functions, recursion and higher-order calls.\n\n(define check (lambda (label ok)\n  (if ok\n      (begin (write \"ok   \") (write label) (newline))\n      (begin (write \"FAIL \") (write label) (newline)))))\n\n(define double (lambda (x) (* x 2)))\n(check \"define lambda\"  (= (double 21) 42))\n\n(check \"literal lambda\" (= ((lambda (x y) (+ x y)) 3 4) 7))\n\n(defun triple (x) (* x 3))\n(check \"defun\"          (=…</code></pre>"
+    },
+    {
+      "link": "https://midnight-coding.de/blog/l1vm/software/2026/11/03/L1VM-optimize.html",
+      "title": "L1VM - optimize",
+      "description": "I did develop an assembly code optimizer. It was created with the help of AI. The speedups on the tested code are high. So this can have an impact on execution speed. $ ./l1vm-optimize l1vm-optimize [-O0|-O1|-O2|-O4|-O5|-O6|-O7|-O8|Oz] <assembly> <optimized-assembly> optimizes the L1VM assembly file '<assembly>.l1asm' and writes the result to '<optimized-assembly>.l1asm'. -O0 no optimization -O1 loop and peephole optimizations (default) -O2 additionally promote function local variables to regist",
+      "date": "2026-11-03",
+      "topics": [
+        "optimization",
+        "assembly-language"
+      ],
+      "description_html": "<p>I did develop an assembly code optimizer. It was created with the help of AI. The speedups on the tested code are high. So this can have an impact on execution speed.</p> <pre><code>$ ./l1vm-optimize\n    l1vm-optimize [-O0|-O1|-O2|-O4|-O5|-O6|-O7|-O8|Oz] &lt;assembly&gt; &lt;optimized-assembly&gt;\n\n    optimizes the L1VM assembly file '&lt;assembly&gt;.l1asm' and writes\n    the result to '&lt;optimized-assembly&gt;.l1asm'.\n\n    -O0  no optimization\n    -O1  loop and peephole optimizations (default)\n    -O2  additionally promote function local variables to regist…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://riadnewitch.bearblog.dev/feed/",
+  "posts": [
+    {
+      "link": "https://riadnewitch.bearblog.dev/30daysjs-18-tally-string-times-with-reduce/",
+      "title": "30daysJS-18 - Tally String Times with Reduce",
+      "description": "思路： 把字符串转为数字； 数字转为秒钟 秒钟重新计算小时分钟秒钟 数据处理： 获取节点伪数组，转为真数组； 使用 map 方法遍历真数组，返回元素节点的 dataset.time 属性值，组成新数组； 使用 map 方法遍历新数组，将每个属性值 使用 split() 方法分割成 [min,sec] 形式构成的数组； 对数组进行遍历，将 parseFloat() 当作回调函数使用，将字符串转成数字，返回数字组成的数组； 解构赋值：将数组内的两个元素分别赋值给 mins 和 secs 使用两个新变量计算总秒数，返回总秒数值，构成秒数值组成的新数组； 使用 reduce 方法遍历秒数值构成的新数组，计算所有元素累积在一起的值总秒数，最终返回一个数字。 处理数字，计算小时，分钟，秒钟时间。 <!DOCTYPE html> < html lang = \"en\" > < head > < meta charset = \"UTF-8\" > < title > Videos </ title > < link rel = \"icon\" href = \"https://fav.farm/✅\" /> <",
+      "date": "2026-02-13",
+      "topics": []
+    },
+    {
+      "link": "https://riadnewitch.bearblog.dev/30daysjs-16-mouse-shadow/",
+      "title": "30daysJS-16 - Mouse Shadow",
+      "description": "这个就更是纯数学了。 问题 核心坑点： 事件冒泡； offset是上级和下级之间的距离关系； 偏移量函数； text-shadow可以设定多个值。 核心思路： 我鼠标无论移动到哪，实际上改变的都是映射到偏移量正方形里点的坐标系。 问题一：事件冒泡+offset hero . addEventListener ( 'mousemove' , shadow ); let { offsetX : x , offsetY : y } = e ; if ( this !== e . target ) { x = x + e . target . offsetLeft ; y = y + e . target . offsetTop ; } this始终指向是事件绑定（也就是发生时）的Node节点对象，而e.target指向的是引发事件的那个嵌套层级最深的元素，二者不一定相等，导致二者的上级元素也不一定相等。 offset相关指的是上级和下级之间的距离关系，这可能就会出现x,y返回的是e.target和某一元素内部的距离，我们想要的是目标点和视口的距离关系，所以需要保证无论e.target在哪，返",
+      "date": "2026-02-05",
+      "topics": []
+    },
+    {
+      "link": "https://riadnewitch.bearblog.dev/30daysjs-15-localstorage/",
+      "title": "30daysJS-15 - LocalStorage",
+      "description": "这个练习的要求是： 输入文本， 点击按钮添加入指定区域； 点击todo单项，可以改变图片，表示完成或者未完成； 能够存入本地数据，刷新后依旧能显示之前写的todo。 我的写法 我之前练习的时候写过一个有本地保存功能的todo，所以这个不难。 所以我按照以前思路先写了一遍，这次试着多分解成几个函数，写完瞟了一眼老师答案感觉要遭，怎么这么短，不过我也明白原因，我之前写得非常命令式，添加就写“点击→创建→修改DOM→修改本地数据”，DOM和数据都混在一起了，于是就进行了修改，最终思路： 用户事件只会进行数据修改，所有修改数据先统计入本地储存，再用本地存储统一生成todo。 也就是看起来是用户操作了DOM，实际上在中间进行了一层转手，用户操作只调整了本地数据，本地数据生成DOM这点是不会受到用户操作影响的。 结果： const addItems = document . querySelector ( \".add-items\" ) ! ; const itemsList = document . querySelector ( \".plates\" ) ! ; const items = JSO",
+      "date": "2026-02-04",
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://lightfoot.dev/rss/",
+  "posts": [
+    {
+      "link": "https://lightfoot.dev/direct-i-o-for-cassandra-compaction-cutting-p99-read-latency-by-5x/",
+      "title": "Direct I/O for Cassandra Compaction: Cutting p99 Read Latency by 5x",
+      "description": "A patch I contributed to Apache Cassandra 6 cuts p99 read latency by 5x during compaction. Compaction pollutes the page cache with data the application knows is throwaway, but the kernel does not. Compaction is unavoidable, the price Cassandra pays for fast writes. Data isn't sorted on the way in; it's sorted later, in the background, by merging files on disk. Reducing compaction throughput or increasing node memory can dampen the effect on tail query latencies. The first costs throughput, the s",
+      "date": "2026-05-05",
+      "topics": [
+        "latency",
+        "databases",
+        "database-performance"
+      ],
+      "description_html": "<p>A <a href=\"https://github.com/apache/cassandra/pull/4178?ref=lightfoot.dev\">patch</a> I contributed to Apache Cassandra 6 cuts p99 read latency by 5x during compaction.</p><p>Compaction pollutes the page cache with data the application knows is throwaway, but the kernel does not. Compaction is unavoidable, the price Cassandra pays for fast writes. Data isn't sorted on the way in; it's sorted later, in the background, by merging files on disk.</p><p>Reducing compaction throughput or increasing node memory can dampen the effect on tail query latencies. The first costs throughput, the sec…</p>"
+    },
+    {
+      "link": "https://lightfoot.dev/fintech-devcon-2025/",
+      "title": "Fintech Devcon 2025",
+      "description": "It wasn't only my first time presenting at a conference, but my first ever conference. Fintech Devcon is a three-day conference targeted at builders in the Fintech industry - hosted by Moov , it is the ' only event created by developers, for developers '. The Conference Located in the Sheraton Downtown Hotel in Denver, the conference was of considerable size. Spread across six different rooms, there were four smaller classroom-esque rooms, one significantly larger room known as windows , and fin",
+      "date": "2025-09-28",
+      "topics": [
+        "conferences"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/93/e3/93e3c2e8-2be6-4ef4-a91b-93168acae047/content/images/2025/08/ftdc_blog_header.png\" alt=\"Fintech Devcon 2025\"><p>It wasn't only my first time <strong>presenting</strong> at a conference, but my first <strong>ever</strong> conference.</p><p>Fintech Devcon is a three-day conference targeted at builders in the Fintech industry - hosted by <em>Moov</em>, it is the '<em>only event created by developers, for developers</em>'.</p><p><strong><em>The Conference</em></strong></p><p>Located in the Sheraton Downtown Hotel in Denver, the conference was of considerable size. Spread across six different rooms, there were four smaller classroom-esque rooms, one significantly larger room known as <em>windows</em>, and finally th…</p>"
+    },
+    {
+      "link": "https://lightfoot.dev/why-arent-you-idempotent/",
+      "title": "Why Aren't You Idempotent?",
+      "description": "Idempotency doesn't get the attention it deserves. It enables a distributed system to be both resilient and performant . If, like us, you’re building low-latency APIs and face significant penalties for breaching SLAs, this article may be worth your time. What is idempotency? Idempotency is the quality of an action that, no matter how many times you repeat it, achieves the same outcome as doing it just once. For API endpoints, this means that if the same HTTP request is processed multiple times,",
+      "date": "2025-01-19",
+      "topics": [
+        "distributed-systems",
+        "apis"
+      ],
+      "description_html": "<img src=\"https://storage.ghost.io/c/93/e3/93e3c2e8-2be6-4ef4-a91b-93168acae047/content/images/2025/01/header_small-copy.png\" alt=\"Why Aren't You Idempotent?\"><p><strong>Idempotency </strong>doesn't get the attention it deserves. </p><p>It enables a distributed system to be both <strong>resilient</strong> and <strong>performant</strong>. </p><p>If, like us, you’re building low-latency APIs and face significant penalties for breaching SLAs, this article may be worth your time.</p><h3><em>What is idempotency?</em></h3><p>Idempotency is the quality of an action that, no matter how many times you repeat it, achieves the same outcome as doing it just once. For API endpoints, this means that if the same HTTP request is processed multiple times, the…</p>"
+    }
+  ]
+}

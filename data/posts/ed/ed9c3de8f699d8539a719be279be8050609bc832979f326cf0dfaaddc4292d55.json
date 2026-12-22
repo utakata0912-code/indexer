@@ -1,0 +1,34 @@
+{
+  "url": "https://jezenthomas.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://jezenthomas.com/2026/07/nix-overrides-that-expire-themselves/",
+      "title": "Nix Overrides That Expire Themselves",
+      "description": "I recently published yesod-form-1.7.10 to Hackage. My project gets all of its dependencies from nixpkgs, and nixpkgs gradually adopts Haskell packages from Hackage. That means that there’s some time between when the package lands in nixpkgs, and when I need to use the package in my project, which is right now. You can write an override in your flake.nix to get the newer package you need, but what happens when you eventually bump the nixpkgs version and the override is made redundant? There’s not",
+      "date": "2026-07-30",
+      "topics": [
+        "nix",
+        "package-managers"
+      ],
+      "description_html": "<p>I recently published <code>yesod-form-1.7.10</code> to Hackage. My project gets all of its dependencies from nixpkgs, and nixpkgs gradually adopts Haskell packages from Hackage. That means that there’s some time between when the package lands in nixpkgs, and when I need to use the package in my project, which is right now.</p> <p>You can write an override in your <code>flake.nix</code> to get the newer package you need, but what happens when you eventually bump the nixpkgs version and the override is made redundant? There’s not…</p>"
+    },
+    {
+      "link": "https://jezenthomas.com/2026/07/announcing-doccharm/",
+      "title": "Announcing DocCharm",
+      "description": "At Supercede, our Zendesk help center kept falling behind the product. Every release changed some behaviour that was documented somewhere, and updating the articles was nobody’s job in particular, so it happened late or not at all. So, I built DocCharm . It keeps a help center current automatically by watching pull requests as they land in your GitHub repository. When a change affects something your documentation describes, it suggests updates to the relevant articles — or drafts entirely new on",
+      "date": "2026-07-21",
+      "topics": [
+        "documentation"
+      ],
+      "description_html": "<p>At Supercede, our Zendesk help center kept falling behind the product. Every release changed some behaviour that was documented somewhere, and updating the articles was nobody’s job in particular, so it happened late or not at all.</p> <p>So, I built <a href=\"https://doccharm.com/\">DocCharm</a>. It keeps a help center current automatically by watching pull requests as they land in your GitHub repository. When a change affects something your documentation describes, it suggests updates to the relevant articles — or drafts entirely new one…</p>"
+    },
+    {
+      "link": "https://jezenthomas.com/2026/06/new-business-monitor-and-company-query-are-closed/",
+      "title": "NewBusinessMonitor is Closed",
+      "description": "If you’ve landed here, you were probably looking for NewBusinessMonitor ( newbusinessmonitor.co.uk ) or its later incarnation, CompanyQuery ( companyquery.co.uk ). Both are now closed, and the old addresses redirect to this page. For a few years I ran these as a hobby business. The original idea was simple: let people search for UK companies within a given radius of a postcode. From there it grew to let you filter by SIC code, by company status — active, dissolved, and so on — and the whole data",
+      "date": "2026-06-07",
+      "topics": [],
+      "description_html": "<p>If you’ve landed here, you were probably looking for NewBusinessMonitor (<code>newbusinessmonitor.co.uk</code>) or its later incarnation, CompanyQuery (<code>companyquery.co.uk</code>). Both are now closed, and the old addresses redirect to this page.</p> <p>For a few years I ran these as a hobby business. The original idea was simple: let people search for UK companies within a given radius of a postcode. From there it grew to let you filter by SIC code, by company status — active, dissolved, and so on — and the whole dataset…</p>"
+    }
+  ]
+}

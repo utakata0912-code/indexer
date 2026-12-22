@@ -1,0 +1,38 @@
+{
+  "url": "https://gjolly.fr/index.xml",
+  "posts": [
+    {
+      "link": "https://gjolly.fr/blog/nixos-measured-boot/",
+      "title": "Measured boot on my personal laptop",
+      "description": "I wrote this post myself and used AI to verify my claims and check the grammar and syntax. Ever since I started working on a TPM-backed full disk encryption (FDE) solution for Ubuntu on Azure a few years ago, I’ve always wanted to apply the same setup on my local machine. As described in my other post , measured boot allows you to record boot events one by one as they happen in append-only registers that live inside a TPM. These registers can then be used to seal and unseal secrets.",
+      "date": "2026-12-20",
+      "topics": [
+        "bootloaders",
+        "disk-encryption"
+      ],
+      "description_html": "<p><em>I wrote this post myself and used AI to verify my claims and check the grammar and syntax.</em></p> <p>Ever since I started working on a TPM-backed full disk encryption (FDE) solution for Ubuntu on Azure a few years ago, I’ve always wanted to apply the same setup on my local machine.</p> <p>As described in <a href=\"https://gjolly.fr/blog/measured-boot/\">my other post</a>, measured boot allows you to record boot events one by one as they happen in append-only registers that live inside a TPM. These registers can then be used to seal and unseal secrets.</p>"
+    },
+    {
+      "link": "https://gjolly.fr/blog/measured-boot/",
+      "title": "Measured Boot",
+      "description": "I wrote this post myself and used AI to check the grammar and syntax. I want to clarify what secure boot and measured boot are. I often find that people do not understand secure boot at all. They tend to hear “secure” and think, “This is what I need.” Who doesn’t want their system to be secure, after all? Then come all these stories about TPMs. Remember? The thing that prevented older PCs from upgrading to Windows 11 because it was now mandatory. Some very technical individual might have heard o",
+      "date": "2026-11-29",
+      "topics": [
+        "secure-boot",
+        "security",
+        "bootloaders"
+      ],
+      "description_html": "<p><em>I wrote this post myself and used AI to check the grammar and syntax.</em></p> <p>I want to clarify what secure boot and measured boot are. I often find that people do not understand secure boot at all. They tend to hear “secure” and think, “This is what I need.” Who doesn’t want their system to be secure, after all?</p> <p>Then come all these stories about TPMs. Remember? The thing that prevented older PCs from upgrading to Windows 11 because it was now mandatory. Some very technical individual might have heard o…</p>"
+    },
+    {
+      "link": "https://gjolly.fr/blog/usb-cable-bottleneck/",
+      "title": "Troubleshooting USB speed issues with Claude Code",
+      "description": "Why I boot Linux from a USB-attached NVMe I run a small home server on a Mini-ITX desktop that I also use as my gaming machine on Windows. The motherboard, an ASRock B550M-ITX/ac, has a single PCIe slot occupied by the GPU and one obvious M.2 slot already taken by the Windows drive. When I wanted to run Linux on the same machine for LLM inference (Ollama, Open WebUI, that sort of thing), I had to find another way.",
+      "date": "2026-04-30",
+      "topics": [
+        "pc-hardware"
+      ],
+      "description_html": "<h2>Why I boot Linux from a USB-attached NVMe</h2> <p>I run a small home server on a Mini-ITX desktop that I also use as my gaming machine on Windows. The motherboard, an ASRock B550M-ITX/ac, has a single PCIe slot occupied by the GPU and one obvious M.2 slot already taken by the Windows drive. When I wanted to run Linux on the same machine for LLM inference (Ollama, Open WebUI, that sort of thing), I had to find another way.</p>"
+    }
+  ]
+}

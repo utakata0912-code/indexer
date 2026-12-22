@@ -1,0 +1,37 @@
+{
+  "url": "https://albedolab.hashnode.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://blog.albedoweb.com/fault-testing-four-multi-agent-systems",
+      "title": "Fault-testing four multi-agent systems: three real problems",
+      "description": "All run records, logs and the code to rerun the tests are in the fault-lab repository . The record behind each finding is listed in \"Run records\" at the end. I injected the failures every distributed system has to survive (crashes, hangs, late messages) into four popular systems that run teams of AI coding agents, and found three problems. Problem System What broke Runs Status 1 Hermes Agent, kanban A timeout ends the worker, but not the processes it started outside its process group 3/3 Reporte",
+      "date": "2026-12-17",
+      "topics": [
+        "ai-agents",
+        "reliability"
+      ],
+      "description_html": "<blockquote> <p>All run records, logs and the code to rerun the tests are in the <a href=\"https://github.com/albedoweb/fault-lab/tree/harness\">fault-lab repository</a>. The record behind each finding is listed in \"Run records\" at the end.</p> </blockquote> <p>I injected the failures every distributed system has to survive (crashes, hangs, late messages) into four popular systems that run teams of AI coding agents, and found three problems.</p> <table> <thead> <tr> <th>Problem</th> <th>System</th> <th>What broke</th> <th>Runs</th> <th>Status</th> </tr> </thead> <tbody><tr> <td>1</td> <td>Hermes Agent, kanban</td> <td>A timeout ends the worker, but not the processes it started outside its process group</td> <td>3/3</td> <td>Reported…</td></tr></tbody></table>"
+    },
+    {
+      "link": "https://blog.albedoweb.com/split-one-coding-task-across-1-3-6-12-workers",
+      "title": "What it cost to split one coding task across 1, 3, 6 and 12 workers",
+      "description": "When you give a coding task to a team of agents, you cut it into parts, and each part goes to its own agent session. I call a part a node. Every extra node adds a boundary: a new session that has to read the code again and hand its work on to the next one. This article measures what that costs on one real task, cut for 1, 3, 6 and 12 workers. In short I took one real coding task and cut it into a graph of 1, 3, 6 and 12 worker nodes. The task, the models, the acceptance and the script that leads",
+      "date": "2026-12-03",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>When you give a coding task to a team of agents, you cut it into parts, and each part goes to its own agent session. I call a part a node. Every extra node adds a boundary: a new session that has to read the code again and hand its work on to the next one. This article measures what that costs on one real task, cut for 1, 3, 6 and 12 workers.</p> <h2>In short</h2> <p>I took one real coding task and cut it into a graph of 1, 3, 6 and 12 worker nodes. The task, the models, the acceptance and the script that leads…</p>"
+    },
+    {
+      "link": "https://blog.albedoweb.com/what-it-took-for-five-coding-agents-to-beat-one",
+      "title": "What it took for five coding agents to beat one",
+      "description": "For the past few weeks I have been testing multi-agent setups on real development work. In this round I gave one task from my browser game to three setups: one agent alone, five agents on a plan I wrote, and five agents on a plan that a lead model wrote for them. Each setup ran the task six times, and the same hidden tests judged them all. The short version: if you split a coding task between several agents, what decides whether you gain time is what each agent is told to check. One agent alone",
+      "date": "2026-11-22",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>For the past few weeks I have been testing multi-agent setups on real development work. In this round I gave one task from my browser game to three setups: one agent alone, five agents on a plan I wrote, and five agents on a plan that a lead model wrote for them. Each setup ran the task six times, and the same hidden tests judged them all.</p> <p>The short version: if you split a coding task between several agents, what decides whether you gain time is what each agent is told to check. One agent alone…</p>"
+    }
+  ]
+}

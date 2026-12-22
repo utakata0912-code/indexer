@@ -1,0 +1,38 @@
+{
+  "url": "https://martinhicks.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://martinhicks.dev/articles/dynamodb-vector-search-filters",
+      "title": "The rules for DynamoDB vector search's new filters",
+      "description": "When DynamoDB's vector search launched in August, its inline filters took = and nothing else. You could ask for category = :c but not price < :p , so anything more meant asking for a bigger TopK and filtering in your own code. On 20th November AWS added the rest : < , <= , > , >= and BETWEEN on number attributes, IN , attribute_exists and attribute_not_exists , and AND , OR and NOT to combine them. I checked what they accept and refuse against DynamoDB in eu-west-2 and us-west-2 between 30th Nov",
+      "date": "2026-12-08",
+      "topics": [
+        "search"
+      ],
+      "description_html": "<p>When DynamoDB's vector search launched in August, its inline filters took <code>=</code> and nothing else. You could ask for <code>category = :c</code> but not <code>price &lt; :p</code>, so anything more meant asking for a bigger <code>TopK</code> and filtering in your own code.</p> <p>On 20th November AWS <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/dynamodb-vector-filters/\">added the rest</a>: <code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code>, <code>&gt;=</code> and <code>BETWEEN</code> on number attributes, <code>IN</code>, <code>attribute_exists</code> and <code>attribute_not_exists</code>, and <code>AND</code>, <code>OR</code> and <code>NOT</code> to combine them. I checked what they accept and refuse against DynamoDB in eu-west-2 and us-west-2 between 30th November an…</p>"
+    },
+    {
+      "link": "https://martinhicks.dev/articles/dynamodb-bulk-put-items-locally",
+      "title": "Testing DynamoDB bulk put items without S3",
+      "description": "Until 5th November, loading a big file of items into a DynamoDB table that already existed meant writing your own loader. Import from S3 only creates new tables, so it was a script or a Lambda looping over BatchWriteItem and handling the retries. AWS's new bulk put items does that job. StartBulkPutItems takes a bucket and a prefix, writes every record into the table in the background, and leaves a report of anything it refused. A load like that is something you'd want to run a few times before t",
+      "date": "2026-12-07",
+      "topics": [
+        "s3-storage",
+        "databases",
+        "aws"
+      ],
+      "description_html": "<p>Until 5th November, loading a big file of items into a DynamoDB table that already existed meant writing your own loader. Import from S3 only creates new tables, so it was a script or a Lambda looping over BatchWriteItem and handling the retries. AWS's new <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-dynamodb-now-supports-bulk-put-items/\">bulk put items</a> does that job. StartBulkPutItems takes a bucket and a prefix, writes every record into the table in the background, and leaves a report of anything it refused.</p> <p>A load like that is something you'd want to run a few times before t…</p>"
+    },
+    {
+      "link": "https://martinhicks.dev/articles/dynoxide-190-release-notes",
+      "title": "Dynoxide 1.9.0 release notes",
+      "description": "Dynoxide 1.9.0 runs three of the DynamoDB features AWS shipped in the run-up to re:Invent: bulk put items, the new vector search filters, and stream reads from a point in time. Backups and point-in-time restore work now as well, along with the last few operations that used to get UnknownOperationException . Read the upgrade notes before you install it. The database file moves to a new schema version the first time 1.9.0 writes to it, and older releases can't open it after that. Bulk put items AW",
+      "date": "2026-12-05",
+      "topics": [
+        "databases",
+        "aws"
+      ],
+      "description_html": "<p>Dynoxide 1.9.0 runs three of the DynamoDB features AWS shipped in the run-up to re:Invent: bulk put items, the new vector search filters, and stream reads from a point in time. Backups and point-in-time restore work now as well, along with the last few operations that used to get <code>UnknownOperationException</code>.</p> <p><a href=\"https://martinhicks.dev/articles/dynoxide-190-release-notes#upgrading\">Read the upgrade notes</a> before you install it. The database file moves to a new schema version the first time 1.9.0 writes to it, and older releases can't open it after that.</p> <h2>Bulk put items</h2> <p>AWS…</p>"
+    }
+  ]
+}

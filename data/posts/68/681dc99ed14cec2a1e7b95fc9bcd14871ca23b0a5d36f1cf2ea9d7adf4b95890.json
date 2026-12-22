@@ -1,0 +1,33 @@
+{
+  "url": "https://www.jfgeyelin.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.jfgeyelin.com/2026/08/announcing-pewpew-and-pewpew-2-remasters.html",
+      "title": "Announcing PewPew and PewPew 2 Remasters",
+      "description": "PP (PewPew) and PP2 (PewPew 2) haven't been compatible with modern devices for a couple of years now as I focused on PPL (PewPew Live), but the persistent stream of emails and comments from folks wanting to play them made me want to re-release them. A re-release was almost ready (thanks SKPG!), but then it occurred that maybe we shouldn't take the easy road of \"simply\" shipping a new build of the game. PewPew was written back in 2009 (17 years ago...), when phones had at most 60Hz displays, no c",
+      "date": "2026-08-16",
+      "topics": [
+        "gaming"
+      ]
+    },
+    {
+      "link": "https://www.jfgeyelin.com/2025/05/unexpected-gotchas-in-making-game.html",
+      "title": "Unexpected Gotchas in Making a Game Deterministic",
+      "description": "When aiming for a fully deterministic program, it is common knowledge that you have to deterministically seed your random number generators, be careful about multithreading, and the floating point computations. In this post I want to highlight a few less commonly mentioned pitfalls I encountered when making my game deterministic. Foreshadowing My game targets iOS/Android/Linux/Windows/WebAssembly, meaning it must remain deterministic across: different compilers and compiler options. different st",
+      "date": "2025-05-04",
+      "topics": [
+        "random-numbers",
+        "determinism"
+      ]
+    },
+    {
+      "link": "https://www.jfgeyelin.com/2024/02/pewpew-lives-look-in-nutshell.html",
+      "title": "PewPew Live's look in a nutshell",
+      "description": "Occasionally someone will asked how I obtained the PPL look. In a nutshell: Draw everything with lines, including the text and the various icons. It's a lot of work, but besides looking unique it creates a consistent appearance which is a thing that a lot of indie games struggle with. The lines are screen-space projected lines with miter joins. Draw the lines with additive rendering. This means that if a red and green line overlap, the overlap will be yellow. There are a few things not drawn wit",
+      "date": "2025-05-04",
+      "topics": [
+        "drawing-tools"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://walnut356.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://walnut356.github.io/posts/gsoc-retrospective/",
+      "title": "GSoC Retrospective",
+      "description": "This will be a more informal brain-dump of my thoughts on how my GSoC project went. This was written around the same time as the more formal Final Report (i.e. before I've recieved my final evaluation), but I did wait to do a final pass and proofread until after the final evaluation. During the mentor's evaluation period, I took the first real break I've taken since around March or April, mostly so I could look at literally any other code at all. I've been tinkering with an RTS engine I've had o",
+      "date": "2026-10-05",
+      "topics": [],
+      "description_html": "<p>This will be a more informal brain-dump of my thoughts on how my GSoC project went. This was written around the same time as the more formal <a href=\"https://walnut356.github.io/posts/gsoc-2026-final-report/\">Final Report</a> (i.e. before I've recieved my final evaluation), but I did wait to do a final pass and proofread until after the final evaluation. During the mentor's evaluation period, I took the first real break I've taken since around March or April, mostly so I could look at literally any other code at all. I've been tinkering with an RTS engine I've had o…</p>"
+    },
+    {
+      "link": "https://walnut356.github.io/posts/gsoc-2026-final-report/",
+      "title": "GSoC 2026 Final Report",
+      "description": "Overview # Rust's debugging experience is a common pain point. The existing debugger plugins that help visualize data were/are somewhat buggy and unreliable. Some efforts were made to improve the situation, but a key blocker was the poor state of the tests/debuginfo test suite. It was difficult to control for ambient tools, updates to debuggers would frequently break existing tests. Over time, more and more tests were disabled, and CI runners stopped testing on entire combinations of platforms a",
+      "date": "2026-09-20",
+      "topics": [
+        "debugging",
+        "rust"
+      ],
+      "description_html": "<h1>Overview<a href=\"https://walnut356.github.io/posts/gsoc-2026-final-report/#overview\">#</a> </h1> <p>Rust's debugging experience is a common pain point. The existing debugger plugins that help visualize data were/are somewhat buggy and unreliable. Some efforts were made to improve the situation, but a key blocker was the poor state of the <code>tests/debuginfo</code> test suite. It was difficult to control for ambient tools, updates to debuggers would frequently break existing tests. Over time, more and more tests were disabled, and CI runners stopped testing on entire combinations of platforms an…</p>"
+    },
+    {
+      "link": "https://walnut356.github.io/posts/debuginfo-test-rework-1/",
+      "title": "GSoC Debuginfo Test Rework: Data",
+      "description": "As I mentioned in my previous post, I started a Google Summer of Code project to (more or less) dig tests/debuginfo out of tech debt. The original plan was to create and entirely new test suite. Tests would slowly be translated over, and then the old test suite would be removed. There was a bit more complexity with this option, between the plumbing for the new test suite, and the coordination between the two. There was also the matter of preserving the behavior of the tests that do more than jus",
+      "date": "2026-05-30",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>As I mentioned in my previous post, I started a Google Summer of Code project to (more or less) dig <code>tests/debuginfo</code> out of tech debt.</p> <p>The original plan was to create and entirely new test suite. Tests would slowly be translated over, and then the old test suite would be removed. There was a bit more complexity with this option, between the plumbing for the new test suite, and the coordination between the two. There was also the matter of preserving the behavior of the tests that do more than jus…</p>"
+    }
+  ]
+}

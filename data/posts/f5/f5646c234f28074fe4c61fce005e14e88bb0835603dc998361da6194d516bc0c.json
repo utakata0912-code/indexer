@@ -1,0 +1,38 @@
+{
+  "url": "https://petros-papatheodorou.dev/writing/atom.xml",
+  "posts": [
+    {
+      "link": "https://petros-papatheodorou.dev/writing/nak/introducing-nak/",
+      "title": "Introducing NAK (nak://): Rebuilding web apps from the wire up",
+      "description": "The modern web is a clusterfuck of legacy systems piled on top of a 1990s document format . Let's finally do something about it. Projects like Ladybird and Servo have a noble goal, but in the grand scheme of things a new browser engine is beside the point. Even the cleanest implementation from scratch is still trapped inside the same web specifications. The web cannot be fixed, period. It needs to be torn down to the foundations and built again. This is not another manifesto or idea dump. It is",
+      "date": "2026-12-15",
+      "topics": [
+        "the-web",
+        "web-apps",
+        "software"
+      ],
+      "description_html": "<p>The modern web is a clusterfuck of <a href=\"https://petros-papatheodorou.dev/writing/nak/who-crippled-the-modern-web/\">legacy systems piled on top of a 1990s document format</a>. Let's finally do something about it.</p> <p>Projects like Ladybird and Servo have a noble goal, but in the grand scheme of things a new browser engine is beside the point. Even the cleanest implementation from scratch is still trapped inside the same web specifications.</p> <p>The web cannot be fixed, period. It needs to be torn down to the foundations and built again.</p> <p>This is not another manifesto or idea dump. It is <a href=\"https://github.com/nak-labs/nak/releases/latest\">r…</a></p>"
+    },
+    {
+      "link": "https://petros-papatheodorou.dev/writing/nak/who-crippled-the-modern-web/",
+      "title": "Who Crippled the Modern Web? A Whodunit Down the Stack",
+      "description": "That is a weird thing to say. Crippled? By almost every surface metric, the web looks like it is thriving. More web applications are now deployed every day than ever, its pool of developers keeps growing, now including non-developers in the era of AI, and even 3D applications and games are being developed directly for the browser as WebAssembly and WebGPU mature. It is important to point out that the web earned its dominance for genuinely good reasons. You click a link and software starts runnin",
+      "date": "2026-12-15",
+      "topics": [
+        "the-web",
+        "web-apps"
+      ],
+      "description_html": "<p>That is a weird thing to say. <em>Crippled?</em> By almost every surface metric, the web looks like it is thriving. More web applications are now deployed every day than ever, its pool of developers keeps growing, now including non-developers in the era of AI, and even 3D applications and games are being developed directly for the browser as WebAssembly and WebGPU mature.</p> <p>It is important to point out that the web earned its dominance for genuinely good reasons. You click a link and software starts runnin…</p>"
+    },
+    {
+      "link": "https://petros-papatheodorou.dev/writing/cq-lerp/",
+      "title": "Reinventing CSS progress() with container queries",
+      "description": "A friend of mine, Stavros Lazaris , released a CSS framework called Zeus. I installed it to see what he had built, and one idea in there led me to build an npm package before I realized the CSS spec already covered half of it. The idea # Zeus has a fluid engine. Every spacing and type token is a clamp() that scales between a min and a max as the container grows. The part that got me is the unit: it keys on cqi , the container query inline unit, with container-type: inline-size on body . Tokens f",
+      "date": "2026-11-16",
+      "topics": [
+        "css"
+      ],
+      "description_html": "<p>A friend of mine, <a href=\"https://www.zeuscss.com/\">Stavros Lazaris</a>, released a CSS framework called Zeus. I installed it to see what he had built, and one idea in there led me to build an npm package before I realized the CSS spec already covered half of it.</p> <h2>The idea<a href=\"https://petros-papatheodorou.dev/writing/cq-lerp/#the-idea\">#</a> </h2> <p>Zeus has a fluid engine. Every spacing and type token is a <code>clamp()</code> that scales between a min and a max as the container grows. The part that got me is the unit: it keys on <code>cqi</code>, the container query inline unit, with <code>container-type: inline-size</code> on <code>body</code>. Tokens follo…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://donsz.nl/rss.xml",
+  "posts": [
+    {
+      "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "title": "Optimizing Rustc's next trait solver",
+      "description": "Optimizing Rustc's next trait solver Press for table of Contents The next rust trait solver, a large subsystem of the rust compiler that we've been trying to replace, will finally land in rust 1.102.0. In the last stages, before stabilizing it, its performance was a major blocker. But what is \"a trait solver\"? And why is its performance a problem? My goal for this blog post is to answer those questions in a way where you don't need any prior knowledge. I think discussions of the trait solver can",
+      "date": "2026-11-25",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <h1> Optimizing Rustc's next trait solver </h1> Press for table of Contents <p>The next rust trait solver, a large subsystem of the rust compiler that we've been trying to replace, will finally land in rust 1.102.0. In the last stages, before stabilizing it, its performance was a major blocker. But what is \"a trait solver\"? And why is its performance a problem? My goal for this blog post is to answer those questions in a way where you don't need <em>any</em> prior knowledge. I think discussions of the trait solver can…</p>"
+    },
+    {
+      "link": "https://donsz.nl/blog/new-solver-performance",
+      "title": "Optimizing the new trait solver",
+      "description": "Optimizing the new trait solver Press for table of Contents This is a more detailed writeup of all the changes we made in the past months to optimize the performance of the next trait solver. Basically, anything that didn't fit in the blog post on https://blog.rust-lang.org/2026/08/21/enabling-next-solver-on-nightly/ . In April, we started tracking the performance of the new solver better by adding more benchmarks to our performance benchmarking infrastructure that used the new solver. Important",
+      "date": "2026-08-07",
+      "topics": [
+        "rust",
+        "benchmarks"
+      ],
+      "description_html": " <h1> Optimizing the new trait solver </h1> Press for table of Contents <p>This is a more detailed writeup of all the changes we made in the past months to optimize the performance of the next trait solver. Basically, anything that didn't fit in the blog post on <a href=\"https://blog.rust-lang.org/2026/08/21/enabling-next-solver-on-nightly/\">https://blog.rust-lang.org/2026/08/21/enabling-next-solver-on-nightly/</a>.</p> <p>In April, we started tracking the performance of the new solver better by adding more benchmarks to our <a href=\"https://perf.rust-lang.org\">performance benchmarking infrastructure</a> that used the new solver. Importantl…</p>"
+    },
+    {
+      "link": "https://donsz.nl/blog/externally-implementable-items",
+      "title": "It's the people that matter",
+      "description": "It's the people that matter Press for table of Contents Over the past two years, I've been involved with designing and implementing a new feature of rustc, called \"externally implementable items\". This is not a finished feature, though if you'd like you can try it on nightly already! This is the story of how externally implementable items were invented, implemented, and how some day they might be stabilized. I'm sure that is interesting to some of those who read this. That's not the main thing t",
+      "date": "2026-03-16",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <h1> It's the people that matter </h1> Press for table of Contents <p>Over the past two years, I've been involved with designing and implementing a new feature of rustc, called \"externally implementable items\". This is not a finished feature, though if you'd like you can try it on nightly already! This is the story of how externally implementable items were invented, implemented, and how some day they might be stabilized. I'm sure that is interesting to some of those who read this.</p> <p>That's not the main thing t…</p>"
+    }
+  ]
+}

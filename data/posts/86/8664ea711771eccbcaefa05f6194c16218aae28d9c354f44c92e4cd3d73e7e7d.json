@@ -1,0 +1,38 @@
+{
+  "url": "https://alexreinking.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://alexreinking.com/blog/im-joining-google.html",
+      "title": "I'm joining Google!",
+      "description": "I have some exciting career news to share: I'm joining Google's AI Edge Performance team as a Staff Software Engineer, working on YNNPACK and Slinky ! If you haven't heard of them before, YNNPACK is Google's next-generation neural network inference engine (succeeding XNNPACK ), and Slinky is the Halide -inspired loop scheduling and dataflow runtime at its core. Where XNNPACK traditionally optimized whole operators one by one (across a large combinatorial space), YNNPACK schedules low-level micro",
+      "date": "2026-11-16",
+      "topics": [
+        "google",
+        "ai-business"
+      ],
+      "description_html": "<p>I have some exciting career news to share: I'm joining Google's AI Edge Performance team as a Staff Software Engineer, working on <a href=\"https://github.com/google/XNNPACK/tree/main/ynnpack\">YNNPACK</a> and <a href=\"https://github.com/dsharlet/slinky\">Slinky</a>!</p> <p>If you haven't heard of them before, YNNPACK is Google's next-generation neural network inference engine (succeeding <a href=\"https://github.com/google/XNNPACK\">XNNPACK</a>), and Slinky is the <a href=\"https://halide-lang.org\">Halide</a>-inspired loop scheduling and dataflow runtime at its core. Where XNNPACK traditionally optimized whole operators one by one (across a large combinatorial space), YNNPACK schedules low-level microker…</p>"
+    },
+    {
+      "link": "https://alexreinking.com/papers/meta-build-systems-as-logic-programs.html",
+      "title": "Meta Build Systems as Logic Programs",
+      "description": "Meta build systems such as CMake, Meson and Bazel derive command graphs from project descriptions, user choices and machine facts. Imperative scripts, search paths and special cases make routine decisions interact poorly: search order can choose compatible packages without an explicit project choice, packagers must patch author flag preferences, and cross-builds need annotations or nested build trees for tools run during the build. Our central insight is to express configuration as relational in",
+      "date": "2026-11-13",
+      "topics": [
+        "programming",
+        "build-times",
+        "build-systems"
+      ],
+      "description_html": "<p>Meta build systems such as CMake, Meson and Bazel derive command graphs from project descriptions, user choices and machine facts. Imperative scripts, search paths and special cases make routine decisions interact poorly: search order can choose compatible packages without an explicit project choice, packagers must patch author flag preferences, and cross-builds need annotations or nested build trees for tools run during the build.</p> <p>Our central insight is to express configuration as relational in…</p>"
+    },
+    {
+      "link": "https://alexreinking.com/papers/user-schedulable-approximations-for-quantized-tensor-programs.html",
+      "title": "User-Schedulable Approximations for Quantized Tensor Programs",
+      "description": "Quantization lets language models run on edge devices, but it sharply increases the number of tensor kernels a library must maintain: every weight format must be paired with every activation format on every instruction set and GPU, with an encoder and a decoder that agree on the stored bytes. In GGML, the tensor library used by llama.cpp, these kernels are written by hand, and only 8 of the 54 weight-activation pairs it runs on our Arm CPU have a tiled matrix-multiplication kernel. We extend Hal",
+      "date": "2026-11-13",
+      "topics": [
+        "compilers"
+      ],
+      "description_html": "<p>Quantization lets language models run on edge devices, but it sharply increases the number of tensor kernels a library must maintain: every weight format must be paired with every activation format on every instruction set and GPU, with an encoder and a decoder that agree on the stored bytes. In GGML, the tensor library used by llama.cpp, these kernels are written by hand, and only 8 of the 54 weight-activation pairs it runs on our Arm CPU have a tiled matrix-multiplication kernel.</p> <p>We extend Hal…</p>"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "url": "https://blog.ryuslash.org/feed/atom?with=emacs",
+  "posts": [
+    {
+      "link": "http://blog.ryuslash.org/archives/2026/12/16/diminish-delight",
+      "title": "Diminish & Delight",
+      "description": "I've been using the diminish Emacs package for years, and I have this little snippet in my config: (with-eval-after-load 'isearch (diminish 'isearch-mode (propertize \" \" 'display `(image :type svg :file ,(expand-file-name \"search.svg\" oni-gui-icons-dir) :ascent center :margin (5 . 0) :height 16)))) (with-eval-after-load 'autorevert (diminish 'auto-revert-mode (propertize \" \" 'display `(image :type svg :file ,(expand-file-name \"recycle.svg\" oni-gui-icons-dir) :ascent center :margin (5 . 0) :heigh",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p> I've been using the <a href=\"https://github.com/myrjola/diminish.el\">diminish</a> Emacs package for years, and I have this little snippet in my config: </p> <pre><code>(with-eval-after-load 'isearch\n  (diminish 'isearch-mode (propertize \" \" 'display `(image :type svg :file ,(expand-file-name \"search.svg\" oni-gui-icons-dir) :ascent center :margin (5 . 0) :height 16))))\n(with-eval-after-load 'autorevert\n  (diminish 'auto-revert-mode (propertize \" \" 'display `(image :type svg :file ,(expand-file-name \"recycle.svg\" oni-gui-icons-dir) :ascent center :margin (5 . 0) :heigh…</code></pre>"
+    },
+    {
+      "link": "http://blog.ryuslash.org/archives/2025/03/13/emacs-hack-showing-a-random-note-from-my-org-roam-database",
+      "title": "Emacs Hack: Showing a Random Note From My Org Roam Database",
+      "description": "I use org-roam for my note taking (at the moment, but it's quite volatile) and to make sure I don't just write something and forget about it I thought it would be nice to add an item to my emacs-dashboard that adds a link to a random note every time I load it (which is usually once per day). I wrote about my hack to show a random EmacsWiki page just the other day and this one is basically the same, but simpler because no asynchronous fetching of a URL is going on. This is all local: 1: (defun on",
+      "date": "2025-03-13",
+      "topics": [],
+      "description_html": "<p> I use <a href=\"https://github.com/org-roam/org-roam\">org-roam</a> for my note taking (at the moment, but it's quite volatile) and to make sure I don't just write something and forget about it I thought it would be nice to add an item to my <a href=\"https://github.com/emacs-dashboard/emacs-dashboard\">emacs-dashboard</a> that adds a link to a random note every time I load it (which is usually once per day). </p><p> I wrote about my hack to <a>show a random EmacsWiki page</a> just the other day and this one is basically the same, but simpler because no asynchronous fetching of a URL is going on. This is all local: </p> <pre> 1: (defun on…</pre>"
+    },
+    {
+      "link": "http://blog.ryuslash.org/archives/2025/03/11/emacs-hack-showing-a-random-emacswiki-page-in-my-dashboard",
+      "title": "Emacs Hack: Showing a Random EmacsWiki Page in My Dashboard",
+      "description": "I really enjoy reading the EmacsWiki. It helped me a lot when I first started using Emacs. It's a great resource with so much information. Since it's been so important to me I figured I should look at some pages and if there was anything I could update, contribute. To help with this I wanted to show a random page on my Emacs Dashboard. Thankfully the EmacsWiki has a nice function for this: Random Page. I've incorporated this into a widget for my dashboard: (defun oni-dashboard-insert-random-wiki",
+      "date": "2025-03-11",
+      "topics": [],
+      "description_html": "<p> I really enjoy reading the <a href=\"https://www.emacswiki.org\">EmacsWiki</a>. It helped me a lot when I first started using Emacs. It's a great resource with so much information. </p><p> Since it's been so important to me I figured I should look at some pages and if there was anything I could update, contribute. To help with this I wanted to show a random page on my <a href=\"https://github.com/emacs-dashboard/emacs-dashboard\">Emacs Dashboard</a>. Thankfully the EmacsWiki has a nice function for this: <a href=\"https://www.emacswiki.org/emacs?action=random\">Random Page</a>. </p><p> I've incorporated this into a widget for my dashboard: </p> <pre>(defun oni-dashboard-insert-random-wiki…</pre>"
+    }
+  ]
+}

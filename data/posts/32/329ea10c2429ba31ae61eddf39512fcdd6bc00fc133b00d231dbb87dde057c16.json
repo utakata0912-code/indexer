@@ -1,0 +1,38 @@
+{
+  "url": "https://engineeringatscale.substack.com/feed",
+  "posts": [
+    {
+      "link": "https://engineeringatscale.substack.com/p/cache-stampede-distributed-locking",
+      "title": "Cache Stampede Prevention: Distributed Locking, Pub/Sub, and Request Coalescing",
+      "description": "Distributed Caching is a double-edged sword. On one hand, it gives you excellent performance at scale and protects your storage layer. But when the cached value expires, it can bring down the system through a domino effect known as Cache stampede . In this article, we will understand cache stampede and its relevance in building scalable and reliable systems. We will look at ways to prevent it and the pros, cons, and alternatives for each. By the end, you will understand how to build reliable sys",
+      "date": "2026-06-08",
+      "topics": [
+        "caching",
+        "distributed-systems"
+      ],
+      "description_html": "<p>Distributed Caching is a double-edged sword. On one hand, it gives you excellent performance at scale and protects your storage layer. But when the cached value expires, it can bring down the system through a domino effect known as <strong>Cache stampede</strong>.</p><p>In this article, we will understand cache stampede and its relevance in building scalable and reliable systems. We will look at ways to prevent it and the pros, cons, and alternatives for each. By the end, you will understand how to build reliable syste…</p>"
+    },
+    {
+      "link": "https://engineeringatscale.substack.com/p/redis-distributed-locks-explained",
+      "title": "Redis Locks: Working, Failure Modes and Real-World Examples",
+      "description": "How do reservation systems prevent thousands of concurrent users from booking the same seat? 🤔 Building such a system is challenging since it needs to handle high throughput, co-ordinate multiple actions (booking, payment, notification, etc) and prevent double booking. At its core, the problem is - To guarantee mutual exclusion while accessing a shared resource in a distributed system . Engineers solve this problem using a well known pattern - Distributed lock . The pattern safeguards the underl",
+      "date": "2026-05-31",
+      "topics": [
+        "distributed-systems",
+        "concurrency"
+      ],
+      "description_html": "<p>How do reservation systems prevent thousands of concurrent users from booking the same seat? 🤔</p><p>Building such a system is challenging since it needs to handle high throughput, co-ordinate multiple actions (booking, payment, notification, etc) and prevent double booking.</p><p> At its core, the problem is - <em>To guarantee mutual exclusion while accessing a shared resource in a distributed system</em>. Engineers solve this problem using a well known pattern - <strong>Distributed lock</strong>. </p><p>The pattern safeguards the underlyin…</p>"
+    },
+    {
+      "link": "https://engineeringatscale.substack.com/p/when-to-use-blob-storage-vs-database",
+      "title": "How Distributed Systems Store Files: Databases, Object Storage, and the Trade-offs",
+      "description": "What’s the right approach for storing a file? Should you store it in a database or in a blob storage service like S3? 🤔 A few years ago, I ran into this exact question while designing a file upload service. After weighing the trade-offs, I chose object storage for scalability and cost. But that decision isn’t always obvious. Are there cases where storing files directly in the database is actually the better choice? 🤔 In this article, we’ll break down both the approaches, explore their trade-offs",
+      "date": "2026-03-22",
+      "topics": [
+        "data-storage",
+        "files"
+      ],
+      "description_html": "<p>What’s the right approach for storing a file? Should you store it in a database or in a blob storage service like S3? 🤔</p><p>A few years ago, I ran into this exact question while designing a file upload service. After weighing the trade-offs, I chose object storage for scalability and cost.</p><p>But that decision isn’t always obvious.</p><p>Are there cases where storing files directly in the database is actually the better choice? 🤔</p><p>In this article, we’ll break down both the approaches, explore their trade-offs, an…</p>"
+    }
+  ]
+}

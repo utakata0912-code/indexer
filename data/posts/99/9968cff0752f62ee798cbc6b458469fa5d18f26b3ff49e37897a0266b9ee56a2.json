@@ -1,0 +1,34 @@
+{
+  "url": "https://sbaronda.com/feed.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "A 10x speedup from one sysctl - Garage on a 1 vCPU VM",
+      "description": "The previous post was about uploads into Garage . This one is about reading back out of it, and it's a better story, because the answer had nothing to do with Garage at all. The workload: a small log viewer that points DuckDB at a bucket of vector -written JSON — about 6,600 objects averaging 1.4 KB, 28 MB total — and materializes them into a local DuckDB table. The Garage node is a 1 vCPU, 512 MB VM on the LAN, roughly 1–2 ms round-trip away. Ingest took 132 seconds to move 28 MB across a fast",
+      "date": "2026-07-26",
+      "topics": [
+        "virtualization"
+      ],
+      "description_html": "<p>The <a>previous post</a> was about uploads into <a href=\"https://garagehq.deuxfleurs.fr/\">Garage</a>. This one is about reading back out of it, and it's a better story, because the answer had nothing to do with Garage at all.</p> <p>The workload: a small log viewer that points DuckDB at a bucket of <code>vector</code>-written JSON — about 6,600 objects averaging 1.4 KB, 28 MB total — and materializes them into a local DuckDB table. The Garage node is a <strong>1 vCPU, 512 MB</strong> VM on the LAN, roughly 1–2 ms round-trip away.</p> <p>Ingest took <strong>132 seconds</strong> to move 28 MB across a fast LA…</p>"
+    },
+    {
+      "link": null,
+      "title": "Garage + nginx-proxy - a self-hosted S3 gotcha",
+      "description": "This blog deploys straight from GitLab CI now: middleman build produces a static site, then aws s3 sync pushes it to a bucket. Nothing exotic, except the \"S3\" on the other end isn't AWS — it's Garage , a lightweight, self-hosted, S3-compatible object store I run at home. It sits on a small Tailscale network, with a gateway node exposing the S3 API and S3 website endpoints behind a shared nginxproxy/nginx-proxy reverse proxy that also fronts a handful of other services. It's worked well, but gett",
+      "date": "2026-07-25",
+      "topics": [
+        "s3-storage",
+        "aws"
+      ],
+      "description_html": "<p>This blog deploys straight from GitLab CI now: <code>middleman build</code> produces a static site, then <code>aws s3 sync</code> pushes it to a bucket. Nothing exotic, except the \"S3\" on the other end isn't AWS — it's <a href=\"https://garagehq.deuxfleurs.fr/\">Garage</a>, a lightweight, self-hosted, S3-compatible object store I run at home. It sits on a small Tailscale network, with a gateway node exposing the S3 API and S3 website endpoints behind a shared <code>nginxproxy/nginx-proxy</code> reverse proxy that also fronts a handful of other services.</p> <p>It's worked well, but getti…</p>"
+    },
+    {
+      "link": null,
+      "title": "Now 2025",
+      "description": "Previous versions: now-2023 now-2024 Physical Woodworking Building cutting boards Building pizza peels (still need to do) Floating bookshelves Preparing a house for sale (sold 9/2025) Preparing a new house Building a new office 2x Being a dad (soon expecting 1/1) Digital working on mynotes.guru working on homectl (or home in CLI form) - a CLI interface to easily deploy my applications on my platform less painful to organize my digital life rebuilding my homelab",
+      "date": "2025-12-06",
+      "topics": [],
+      "description_html": "<p>Previous versions:</p> <ul> <li><a>now-2023</a></li> <li><a>now-2024</a></li> </ul> <p><strong>Physical</strong></p> <ul> <li><a><em>Woodworking</em></a> <ul> <li>Building cutting boards</li> <li>Building pizza peels (still need to do)</li> <li>Floating bookshelves</li> </ul> </li> <li>Preparing a house for sale (sold 9/2025)</li> <li>Preparing a new house <ul> <li>Building a new office</li> </ul> </li> <li>2x <em>Being a dad</em> (soon expecting 1/1)</li> </ul> <p><strong>Digital</strong></p> <ul> <li>working on mynotes.guru</li> <li>working on <code>homectl</code> (or <code>home</code> in CLI form) - a CLI interface to easily deploy my applications on my platform</li> <li>less painful to organize my digital life</li> <li>rebuilding my homelab</li> </ul> "
+    }
+  ]
+}

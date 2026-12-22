@@ -1,0 +1,30 @@
+{
+  "url": "https://blog.cdleary.com/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.cdleary.com/posts/2026/09/01/compilers-2-0-ai-as-stochastic-optimizer/",
+      "title": "Compilers 2.0: AI as stochastic optimizer",
+      "description": "Originally published on X on September 1, 2026. There has been a lot of discussion following the presentation of the Jalapeño MLA kernel at HotChips and subsequent commentary by SemiAnalysis. As OpenAI’s hardware team, we just barely touched on this little gold nugget: the fact that AI is writing our kernels, and that, when it does, we don’t really need to understand what the kernel does line by line. We glaringly left out: how is such a thing possible? What is the right way to think about this,",
+      "date": "2026-09-01",
+      "topics": []
+    },
+    {
+      "link": "https://blog.cdleary.com/posts/2025/07/20/xlsynth-codegen-option-tour/",
+      "title": "A tour of some XLS/xlsynth codegen options",
+      "description": "A tour of some XLS/xlsynth codegen options This is a brief tour of some options for generating pipelines from the “Accelerated Hardware Synthesis” (XLS) project. Namely, whether to flop inputs/outputs or to alternatively allow “combinational overhang” for the module you’re generating, i.e. whether to assume you can expose significant \"input-to-register\" (I2R) or \"register-to-output\" (R2O) delay time. 🗒️ Aside: There are some additional tools and capabilities, particularly around Rust, that are a",
+      "date": "2025-07-20",
+      "topics": [
+        "data-pipelines"
+      ]
+    },
+    {
+      "link": "https://blog.cdleary.com/posts/2025/05/03/github-com-xlsynth-xlsynth-release-process/",
+      "title": "github.com/xlsynth/xlsynth release process",
+      "description": "github.com/xlsynth/xlsynth release process TL;DR: The xlsynth/xlsynth GitHub repository is a lightly-modified release fork of google/xls , mainly to provide timely, multi-platform C ABI library artifacts (like libxls.so and .dylib ) for broader ecosystem use (e.g., in Rust). It tracks upstream closely, occasionally carrying patches for faster releases, and automates artifact delivery for dependent projects (like the xlsynth Rust crates). The process also benefits from increased visibility of Goo",
+      "date": "2025-05-03",
+      "topics": [
+        "repositories"
+      ]
+    }
+  ]
+}

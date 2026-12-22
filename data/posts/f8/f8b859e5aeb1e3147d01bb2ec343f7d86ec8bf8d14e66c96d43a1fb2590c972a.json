@@ -1,0 +1,38 @@
+{
+  "url": "https://parsecsreach.org/index.xml",
+  "posts": [
+    {
+      "link": "https://parsecsreach.org/post/svg_mountains/",
+      "title": "SVG Mountains",
+      "description": "Recently I’ve been playing with drawing stuff in web pages. Little procedurally generated toys like these brambles or these mountain ranges I thought I’d write up a little guide on what I do when I build these and how I think about the problems. Scaffolding To get started we need something to display stuff. Web browsers make this easy so lets make a web page with an SVG in it. Sure we could use python or rust or almost anything to generate SVGs but for this I’m going to use javascript and html.",
+      "date": "2026-09-25",
+      "topics": [
+        "svg",
+        "drawing-tools",
+        "design"
+      ],
+      "description_html": "<p>Recently I’ve been playing with drawing stuff in web pages. Little procedurally generated toys like <a href=\"https://parsecsreach.org/rewilding\">these brambles</a> or <a href=\"https://parsecsreach.org/mountains\">these mountain ranges</a> I thought I’d write up a little guide on what I do when I build these and how I think about the problems.</p> <p><img src=\"https://parsecsreach.org/img/svg_mountains/mountains_screenshot.png\" alt=\"svg mountains\"> </p> <h2>Scaffolding</h2> <p>To get started we need something to display stuff. Web browsers make this easy so lets make a web page with an <a href=\"https://parsecsreach.org/post/svgs/\">SVG</a> in it. Sure we could use python or <a href=\"https://parsecsreach.org/post/polygonical_and_esvg/\">rust</a> or almost anything to generate SVGs but for this I’m going to use javascript and html.</p> <p>…</p>"
+    },
+    {
+      "link": "https://parsecsreach.org/post/rust_workspaces_docker/",
+      "title": "Rust workspaces and docker",
+      "description": "Recently I’ve been working on a multi workspace rust project. It’s a client and server with some shared libraries and tools. I’ve managed to get it to build bits of its self in docker, with dependency caching, and a very minimal container image. Rust workspaces are a way to have a monorepo with several sub projects. You can define dependency versions globally across all the sub projects to make things consistent, you can keep slowly changing builds cached, and not have to build some bits if you",
+      "date": "2026-04-16",
+      "topics": [
+        "rust",
+        "docker"
+      ],
+      "description_html": "<p>Recently I’ve been working on a multi workspace rust project. It’s a client and server with some shared libraries and tools. I’ve managed to get it to build bits of its self in docker, with dependency caching, and a very minimal container image.</p> <p>Rust workspaces are a way to have a monorepo with several sub projects. You can define dependency versions globally across all the sub projects to make things consistent, you can keep slowly changing builds cached, and not have to build some bits if you…</p>"
+    },
+    {
+      "link": "https://parsecsreach.org/post/pyo3_config_part_2/",
+      "title": "Using python to configure rust Part 2",
+      "description": "Continuing on from Part 1 If you’ve not read that you probably should before continuing here. Previously we setup a pyo3 project and ran some python code from rust which was able to create a rust class and return it to rust. (I think I can say rust a few more times in this paragraph. Rust rust rust) This is the kind of python config we are aiming to be able to use inside our rust program: @configure def configA (): return Config( name = \"blah\" ) @configure def configB (configA): return Config( n",
+      "date": "2025-11-26",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Continuing on from <a href=\"https://parsecsreach.org/post/pyo3_config_part_1\">Part 1</a> If you’ve not read that you probably should before continuing here. Previously we setup a pyo3 project and ran some python code from rust which was able to create a rust class and return it to rust. (I think I can say rust a few more times in this paragraph. Rust rust rust)</p> <p>This is the kind of python config we are aiming to be able to use inside our rust program:</p> <pre><code>@configure\ndef configA():\n  return Config(\n    name= \"blah\"\n  )\n\n@configure\ndef configB(configA):\n  return Config(\n    name…</code></pre>"
+    }
+  ]
+}

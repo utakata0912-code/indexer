@@ -1,0 +1,34 @@
+{
+  "url": "https://hugozap.com/feed/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.hugozap.com/posts/mcp-inspector/",
+      "title": "mcp-inspector, a TUI to debug MCP traffic",
+      "description": "Repo: https://github.com/hugozap/mcp-inspector If you've built or debugged an MCP (Model Context Protocol) server, you know the usual routine: reading raw JSON from logs or sprinkling print statements to see what's actually being sent back and forth. mcp-inspector is a small terminal tool I built to fix that. It sits between an MCP client and server as a proxy, captures every message, and lets you browse them live in a navigable TUI — no configuration needed. It runs headlessly as the actual ser",
+      "date": "2026-07-31",
+      "topics": [
+        "mcp"
+      ]
+    },
+    {
+      "link": "https://www.hugozap.com/posts/diagram-codes-free/",
+      "title": "Diagram Codes Desktop is free now",
+      "description": "Download here: (MacOS) https://github.com/hugozap/diagram-codes-desktop-app/releases/download/v1.0.40/Diagram.codes.Studio-1.0.40-macos.zip (Windows) https://github.com/hugozap/diagram-codes-desktop-app/releases/download/v1.0.40/Diagram.codes.Studio-1.0.40-arm64-win.zip Link to documentation: https://hugozap.github.io/diagram-codes-desktop-app/#/ Some time ago I created a software for creating Diagrams from simple text syntax called Diagram.Codes. Even though I stopped working on the project, it",
+      "date": "2025-10-30",
+      "topics": [
+        "diagrams",
+        "drawing-tools",
+        "code"
+      ]
+    },
+    {
+      "link": "https://www.hugozap.com/posts/nats-gorilla-sessions/",
+      "title": "Using NATS(JetStream) as Gorilla session provider in Go",
+      "description": "For a fun side project I'm using NATS, specifically JetStream, its key value storage engine. I wanted to handle sessions using NATS with the gorilla Golang package, but didn't find a provider. Turns out building one for it was not hard thanks to the easy to implement gorilla interface for session management. Usage: import \"github.com/hugozap/natsstore\" store , err := natsstore . NewStore ( js , \"myapp\" , [ ] byte ( \"secret-key\" ) ) You can get it from here here: https://github.com/hugozap/natsst",
+      "date": "2024-09-28",
+      "topics": [
+        "golang"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://exploitreversing.com/feed/",
+  "posts": [
+    {
+      "link": "https://exploitreversing.com/2026/11/24/poc-2026/",
+      "title": "POC 2026 | Eight Degrees of Exploitability",
+      "description": "Slides from my talk, Eight Degrees of Exploitability: A Field Guide to Data-Only Windows Kernel Exploitation , presented at POC 2026 ( @POC_Crew ) in Seoul, are now available below: https://exploitreversing.com/wp-content/uploads/2026/11/poc_2026_eight_degrees.pdf Condensing articles ERS 06 through 09 into a 50-minute session, this presentation explores how a single 16-byte out-of-bounds write in the Windows Cloud Files mini-filter ( cldflt.sys , CVE-2024-30085) can be engineered into eight dist",
+      "date": "2026-11-24",
+      "topics": [
+        "linux-kernel",
+        "fault-tolerance"
+      ],
+      "description_html": " <p>Slides from my talk, <strong>Eight Degrees of Exploitability: A Field Guide to Data-Only Windows Kernel Exploitation</strong>, presented at <strong>POC 2026 </strong>(<code>@POC_Crew</code>) in Seoul, are now available below:</p> <p><a href=\"https://exploitreversing.com/wp-content/uploads/2026/11/poc_2026_eight_degrees.pdf\"><strong>https://exploitreversing.com/wp-content/uploads/2026/11/poc_2026_eight_degrees.pdf</strong></a></p> <p>Condensing articles <strong>ERS 06 through 09</strong> into a 50-minute session, this presentation explores how a single 16-byte out-of-bounds write in the Windows Cloud Files mini-filter (<code>cldflt.sys</code>, CVE-2024-30085) can be engineered into eight distinct,…</p>"
+    },
+    {
+      "link": "https://exploitreversing.com/2026/10/27/exploiting-reversing-er-series-article-11/",
+      "title": "Exploiting Reversing (ER) series: article 11 | Missing Bounds in the Print Spooler (0-day | won’t fix)",
+      "description": "This article has 60 pages , free. A user-mode target this time instead of a kernel one, worked end to end: from a missing bound check to a SYSTEM shell, with the service still running afterwards. The PDF document is available here: https://exploitreversing.com/wp-content/uploads/2026/12/exploit_reversing_11.pdf What it covers: [+] The bug: a heap overflow (CWE-122) in the Print Spooler’s form-enumeration path, reached through InternalEnumForms → CopyIniFormToFormInfo → PackStrings → memcpy. [+]",
+      "date": "2026-10-27",
+      "topics": [
+        "security-vulnerabilities"
+      ],
+      "description_html": " <p>This article has <strong>60 pages</strong>, free. A user-mode target this time instead of a kernel one, worked end to end: from a missing bound check to a SYSTEM shell, with the service still running afterwards.</p> <p>The <strong>PDF document </strong>is available here:</p> <p><a href=\"https://exploitreversing.com/wp-content/uploads/2026/12/exploit_reversing_11.pdf\"><strong>https://exploitreversing.com/wp-content/uploads/2026/12/exploit_reversing_11.pdf</strong></a></p> <p>What it covers:</p> <p>[+] <strong>The bug:</strong> a heap overflow (CWE-122) in the Print Spooler’s form-enumeration path, reached<br>through InternalEnumForms → CopyIniFormToFormInfo → PackStrings → memcpy.</p> <p>[+] <strong>It…</strong></p>"
+    },
+    {
+      "link": "https://exploitreversing.com/2026/10/06/exploiting-reversing-er-series-article-10/",
+      "title": "Exploiting Reversing (ER) series: article 10 | iOS Security Research (part 01)",
+      "description": "Today the tenth article in the Exploiting Reversing Series (ERS) is available. This new article has 205 pages, and it is free, like every article in the series. Read it here, published on: https://exploitreversing.com/wp-content/uploads/2026/10/exploit_reversing_10.pdf This is the first article in the series aimed at iOS itself, and it opens a multi-part sequence on iOS security research. Most writing on iOS exploitation assumes the reader already has a paired device, a relaxed Mac host and a sy",
+      "date": "2026-10-06",
+      "topics": [
+        "ios"
+      ],
+      "description_html": " <p>Today the <strong>tenth article</strong> in the <strong>Exploiting Reversing Series (ERS)</strong> is available. This new article has 205 pages, and it is free, like every article in the series.</p> <p>Read it here, published on:</p> <p><a href=\"https://exploitreversing.com/wp-content/uploads/2026/10/exploit_reversing_10.pdf\"><strong>https://exploitreversing.com/wp-content/uploads/2026/10/exploit_reversing_10.pdf</strong></a></p> <p>This is the first article in the series aimed at iOS itself, and it opens a multi-part sequence on iOS security research.</p> <p>Most writing on iOS exploitation assumes the reader already has a paired device, a relaxed Mac host and a sy…</p>"
+    }
+  ]
+}

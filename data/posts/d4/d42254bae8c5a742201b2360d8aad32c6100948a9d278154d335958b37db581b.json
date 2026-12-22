@@ -1,0 +1,38 @@
+{
+  "url": "https://elegantchaos.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://elegantchaos.com/2026/12/10/trying-discord.html",
+      "title": "Trying Out Discord",
+      "description": "Ages ago, when Discord was suddenly all the rage, I made an Elegant Chaos server – but then kind of forgot to do anything with it. Recently it occurred to me that it might be a good way to provide support and gather feedback for The Stack , ClockSync , Action Status , and anything else we’re working on. You can join the server with this invite . This is very much an experiment, and there’s not a lot there yet. If it turns out to be useful, we’ll keep it. Email isn’t going anywhere, though. If yo",
+      "date": "2026-12-10",
+      "topics": [
+        "discord",
+        "email"
+      ],
+      "description_html": "<p>Ages ago, when Discord was suddenly all the rage, I made an Elegant Chaos server – but then kind of forgot to do anything with it.</p> <p>Recently it occurred to me that it might be a good way to provide support and gather feedback for <a href=\"https://thestack.elegantchaos.com\">The Stack</a>, <a href=\"https://clocksync.elegantchaos.com\">ClockSync</a>, <a href=\"https://actionstatus.elegantchaos.com\">Action Status</a>, and anything else we’re working on.</p> <p>You can join the server <a href=\"https://elegantchaos.com/discord\">with this invite</a>.</p> <p>This is very much an experiment, and there’s not a lot there yet. If it turns out to be useful, we’ll keep it.</p> <p>Email isn’t going anywhere, though. If you’d…</p>"
+    },
+    {
+      "link": "https://elegantchaos.com/2026/04/30/agents-idealism-and-capitalism.html",
+      "title": "Agents, Idealism, And Capitalism",
+      "description": "My timeline is full of discussion about AI, and agentic coding. It makes me sad how culture-wars a lot of it is. Very strident. Very “you’re either with us, or you’re against us!”. For what it’s worth, I’ve been playing with agents, and I think that there are some great things about them. As a solo developer, having an agent pair-programmer has revolutionised my work. That doesn’t mean I’m blind to the economic, social, ethical and environmental concerns. I think they are real, but I also think",
+      "date": "2026-04-30",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>My timeline is full of discussion about AI, and agentic coding.</p> <p>It makes me sad how culture-wars a lot of it is. Very strident. Very “you’re either with us, or you’re against us!”.</p> <p>For what it’s worth, I’ve been playing with agents, and I think that there are some great things about them. As a solo developer, having an agent pair-programmer has revolutionised my work.</p> <p>That doesn’t mean I’m blind to the economic, social, ethical and environmental concerns. I think they are real, but I also think…</p>"
+    },
+    {
+      "link": "https://elegantchaos.com/2026/02/27/actionbuilderplugin-deadlock.html",
+      "title": "Fixing The ActionBuilder Plugin",
+      "description": "In a previous post , I mentioned a command line tool that I built which you can point at a Swift package, and which will generate a GitHub Actions workflow file for it. I also built a SwiftPM plugin which invokes the tool, but at some point it stopped working. Instead of running, it would just hang, for reasons unknown. The Deadlock The root cause turned out to be nested SwiftPM invocations. The plugin launches ActionBuilderTool , and the tool calls swift package dump-package to inspect metadata",
+      "date": "2026-02-27",
+      "topics": [
+        "swift",
+        "github-actions"
+      ],
+      "description_html": "<p>In a <a href=\"https://elegantchaos.com/2025/09/02/more-workflow-generation.html\">previous post</a>, I mentioned a command line tool that I built which you can point at a Swift package, and which will generate a GitHub Actions workflow file for it.</p> <p>I also built a SwiftPM plugin which invokes the tool, but at some point it stopped working. Instead of running, it would just hang, for reasons unknown.</p> <h2>The Deadlock</h2> <p>The root cause turned out to be nested SwiftPM invocations.</p> <p>The plugin launches <code>ActionBuilderTool</code>, and the tool calls <code>swift package dump-package</code> to inspect metadata a…</p>"
+    }
+  ]
+}

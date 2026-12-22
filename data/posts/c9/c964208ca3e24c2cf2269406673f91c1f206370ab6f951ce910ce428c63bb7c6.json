@@ -1,0 +1,33 @@
+{
+  "url": "https://engseclabs.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://engseclabs.com/blog/things-llms-get-wrong-about-aws-iam/",
+      "title": "Things LLMs get wrong about AWS IAM",
+      "description": "Like many, I’ve been using coding agents to write code. This includes my precious AWS IAM policies. I happen to be particular about AWS IAM, a system so useful and so baroque. Coding agents, as proverbial genies in the bottle misinterpreting your wishes to consternating results, often confuse me with their solutions to IAM problems. When I get confused, I get frustrated. A little emotional, even. Since way back in my writing career, I’ve thought: be the Google search result you want to see. In t",
+      "date": "2026-11-05",
+      "topics": [
+        "aws"
+      ]
+    },
+    {
+      "link": "https://engseclabs.com/blog/trailtool-1-0-identity-first-sessions/",
+      "title": "TrailTool 1.0: Identity-First Sessions for CloudTrail",
+      "description": "After a round of improvements, I’ve tagged TrailTool 1.0. It’s backwards incompatible, but hopefully more stable. The motivation for these changes is the AWS announcement around OAuth support for the AWS MCP server . OAuth/MCP seems like where “agent identity” is trending for AWS-credentialed agents to me. AWS added a new CloudTrail field for OAuth MCP-based sessions - SignInSessionArn in userIdentity.sessionContext . My original session grouping strategy for CLI/SDK sessions using time-based wi",
+      "date": "2026-08-12",
+      "topics": [
+        "aws",
+        "mcp"
+      ]
+    },
+    {
+      "link": "https://engseclabs.com/blog/iam-agent-proxy/",
+      "title": "Credential isolation and least privilege for AWS agents",
+      "description": "Two problems come up every time you give an AI agent AWS access: the agent has exfiltratable credentials, and you have to guess what permissions it needs in the form of an IAM policy. iam-agent-proxy is an HTTPS proxy for AWS CLI/SDK calls that validates requests using fake AWS keys and re-signs with real credentials. And because the proxy intercepts every request, it can resolve each one to an IAM action string, generate, and even enforce a least-privilege policy from what the agent actually ca",
+      "date": "2026-05-08",
+      "topics": [
+        "aws"
+      ]
+    }
+  ]
+}

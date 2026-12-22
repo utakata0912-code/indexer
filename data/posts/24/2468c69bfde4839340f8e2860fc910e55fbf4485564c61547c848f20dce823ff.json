@@ -1,0 +1,36 @@
+{
+  "url": "https://spoons.fyi/feeds/all.rss.xml",
+  "posts": [
+    {
+      "link": "https://spoons.fyi/2026/11/27/py-euvd/",
+      "title": "py-euvd: The EU Vulnerability Database in Python",
+      "description": "Hello! Over the last few days, I built something! py-euvd is a Python library for the EU Vulnerability Database (EUVD), the public list of security vulnerabilities run by ENISA, the EU’s cybersecurity agency. I tried to keep usage simple: from pyeuvd import EUVD vuln = EUVD () . get_vulnerability ( \"CVE-2024-3400\" ) print ( vuln . id , vuln . severity , vuln . exploited ) # EUVD-2024-31989 critical True That’s it. pip install py-euvd , no API key, no sign-up. You hand it a CVE ID and get the EU",
+      "date": "2026-11-26",
+      "topics": [
+        "python",
+        "cve"
+      ],
+      "description_html": "<p>Hello! Over the last few days, I built something! <a href=\"https://py-euvd.spoons.fyi\">py-euvd</a> is a Python library for the <a href=\"https://euvd.enisa.europa.eu\">EU Vulnerability Database</a> (EUVD), the public list of security vulnerabilities run by ENISA, the EU’s cybersecurity agency. I tried to keep usage simple:</p> <pre><code>from pyeuvd import EUVD\n\nvuln = EUVD().get_vulnerability(\"CVE-2024-3400\")\nprint(vuln.id, vuln.severity, vuln.exploited) # EUVD-2024-31989 critical True</code></pre> <p>That’s it. <code>pip install py-euvd</code>, no API key, no sign-up. You hand it a CVE ID and get the EU entry back, with i…</p>"
+    },
+    {
+      "link": "https://spoons.fyi/2026/11/15/java-rmi/",
+      "title": "Java RMI and RCE",
+      "description": "Recently, I have learned about an interesting pattern in network-facing Java code. Like when you learn about a new word and start hearing it everywhere, this one keeps popping into my view. Java’s RMI (Remote Method Invocation) is a breeding ground for remote code execution (RCE) vulnerabilities and exploiting it is less about what the target’s business logic does but rather about what the JVM does on the developer’s behalf, before a single line of their own code even runs.",
+      "date": "2026-11-14",
+      "topics": [
+        "java"
+      ],
+      "description_html": "<p>Recently, I have learned about an interesting pattern in network-facing Java code. Like when you learn about a new word and start hearing it everywhere, this one keeps popping into my view. Java’s RMI (Remote Method Invocation) is a breeding ground for remote code execution (RCE) vulnerabilities and exploiting it is less about what the target’s business logic does but rather about what the JVM does on the developer’s behalf, before a single line of their own code even runs.</p>"
+    },
+    {
+      "link": "https://spoons.fyi/2026/07/17/brace-expansion-is-hard/",
+      "title": "Brace Expansion Is Hard",
+      "description": "tl;dr: If you depend on the bracex Python library, and there’s a good chance you do but haven’t noticed yet, upgrade to version 3.0 . This writeup has moved. The full disclosure of three denial-of-service vulnerabilities in bracex (CVE-2026-62980, CVE-2026-62981, and CVE-2026-63185) now lives on the Kauz Security Services research site: Multiple DoS Vulnerabilities in bracex It covers how bracex==2.6 ’s limit parameter counted results instead of work, and how each of the three bugs exploited tha",
+      "date": "2026-07-16",
+      "topics": [
+        "syntax"
+      ],
+      "description_html": "<p><strong>tl;dr:</strong> If you depend on the <code>bracex</code> Python library, and there’s a good chance you do but haven’t noticed yet, upgrade to version <code>3.0</code>.</p> <p>This writeup has moved. The full disclosure of three denial-of-service vulnerabilities in <a href=\"https://github.com/facelessuser/bracex\">bracex</a> (CVE-2026-62980, CVE-2026-62981, and CVE-2026-63185) now lives on the Kauz Security Services research site:</p> <p><strong><a href=\"https://kauz.gmbh/research/bracex/\">Multiple DoS Vulnerabilities in bracex</a></strong></p> <p>It covers how <code>bracex==2.6</code>’s <code>limit</code> parameter counted results instead of work, and how each of the three bugs exploited that…</p>"
+    }
+  ]
+}

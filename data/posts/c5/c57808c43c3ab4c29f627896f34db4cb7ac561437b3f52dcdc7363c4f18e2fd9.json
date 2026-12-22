@@ -1,0 +1,33 @@
+{
+  "url": "https://xingzhi.dev/blog/rss/",
+  "posts": [
+    {
+      "link": "https://xingzhi.dev/blog/2026-advent-of-code-day-1-oneliner/",
+      "title": "2026 Advent of Code day 1 oneliner",
+      "description": "This is an extremely cursed piece of code, but I had fun writing the solution for both parts as a oneliner, with my own bare hands. Visit adventofcode.com . // https://adventofcode.com/2026/day/1 // oneliner solution lmao await Bun.file('./01/01.ids.txt').text().then((list) => list // parse input as text .split('\\n') .filter(item => item.length > 0) // get rid of blank values .reduce((table: Record<string, number>, current) => ({ // count intances ...table, // ...yea, using reduce is extremely i",
+      "date": "2026-12-01",
+      "topics": [],
+      "description_html": "<img src=\"https://xingzhi.dev/blog/content/images/2026/12/image.png\" alt=\"\"><p>This is an extremely cursed piece of code, but I had fun writing the solution for both parts as a oneliner, with my own bare hands. Visit <a href=\"https://adventofcode.com/2026/day/1?ref=xingzhi.dev\">adventofcode.com</a>.</p><pre><code>// https://adventofcode.com/2026/day/1\n// oneliner solution lmao\n\nawait Bun.file('./01/01.ids.txt').text().then((list) =&gt; list // parse input as text\n  .split('\\n')\n  .filter(item =&gt; item.length &gt; 0) // get rid of blank values\n  .reduce((table: Record&lt;string, number&gt;, current) =&gt; ({ // count intances\n    ...table, // ...yea, using reduce is extremely ine…</code></pre>"
+    },
+    {
+      "link": "https://xingzhi.dev/blog/telescreen-download-articles/",
+      "title": "Downloading articles for a flight with Linkding, SingleFile and a throwaway container",
+      "description": "I have a flight coming up and wanted reading material offline. Minimal wifi on planes, no scrolling algorithmic feeds, just a folder of articles on my phone, curated by me, available anywhere. Here's how I pulled it off with tools already running in my homelab, and a disposable container that did all the heavy lifting. The tools The latest iteration of my vibe coding tool, telescreen working on four projects side by side in parallel and sandboxed. Telescreen Telescreen is my opinionated dev-in-a",
+      "date": "2026-05-17",
+      "topics": [
+        "links"
+      ],
+      "description_html": "<img src=\"https://xingzhi.dev/blog/content/images/2026/05/running-crush-in-tmux.jpg\" alt=\"Downloading articles for a flight with Linkding, SingleFile and a throwaway container\"><p>I have a flight coming up and wanted reading material offline. Minimal wifi on planes, no scrolling algorithmic feeds, just a folder of articles on my phone, curated by me, available anywhere. Here's how I pulled it off with tools already running in my homelab, and a disposable container that did all the heavy lifting.</p><h2>The tools</h2><img src=\"https://xingzhi.dev/blog/content/images/2026/05/image.png\" alt=\"Downloading articles for a flight with Linkding, SingleFile and a throwaway container\">The latest iteration of my vibe coding tool, <a href=\"https://github.com/limxingzhi/telescreen?ref=xingzhi.dev\">telescreen</a> working on four projects side by side in parallel and sandboxed.<h3>Telescreen</h3><p><a href=\"https://github.com/limxingzhi/telescreen?ref=xingzhi.dev\">Telescreen</a> is my opinionated dev-in-a-box…</p>"
+    },
+    {
+      "link": "https://xingzhi.dev/blog/what-you-get-with-n8n-over-half-a-decade/",
+      "title": "What you get with n8n over half a decade",
+      "description": "With the recent Fireship video about n8n , I feel that there will be a new wave of people trying out my favorite automation tool . I used n8n since 2021, long before the AI boom, so consider this retrospective a collection of tips and tricks from a long-time user and huge fan. My writing on n8n over the years: 2021 Favorite things (2021 December) The joy of making small tools (2025 March) No Algo, a feed to beat doom scrolling with a bit of AI (2025 September) n8n workflow to mange my reading-in",
+      "date": "2025-09-30",
+      "topics": [
+        "n8n"
+      ],
+      "description_html": "<img src=\"https://xingzhi.dev/blog/content/images/2025/09/n8n-combined.png\" alt=\"What you get with n8n over half a decade\"><p>With the recent <a href=\"https://www.youtube.com/watch?v=bS9R6aCVEzw&amp;ref=xingzhi.dev\">Fireship video about n8n</a>, I feel that there will be a new wave of people trying out my <a href=\"https://n8n.io/?ref=xingzhi.dev\">favorite automation tool</a>. I used n8n since 2021, long before the AI boom, so consider this retrospective a collection of tips and tricks from a long-time user and huge fan.</p><p>My writing on n8n over the years:</p><ul><li><a href=\"https://xingzhi.dev/blog/favorite-things-2021/#n8nself-hosted-no-code-workflow-automation\">2021 Favorite things (2021 December)</a></li><li><a href=\"https://xingzhi.dev/blog/the-joy-of-making-small-tools/\">The joy of making small tools (2025 March)</a></li><li><a href=\"https://xingzhi.dev/blog/no-algo/\">No Algo, a feed to beat doom scrolling with a bit of AI (2025 September)</a></li></ul><img src=\"https://xingzhi.dev/blog/content/images/2025/09/image-14.png\" alt=\"What you get with n8n over half a decade\">n8n workflow to mange my reading-inbox.<h2>Set…</h2>"
+    }
+  ]
+}

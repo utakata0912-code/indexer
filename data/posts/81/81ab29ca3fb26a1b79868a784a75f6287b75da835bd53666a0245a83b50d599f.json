@@ -1,0 +1,37 @@
+{
+  "url": "https://henry.bearblog.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://henry.bearblog.dev/machine-learning-part-4/",
+      "title": "Machine Learning Part 4",
+      "description": "In Part 3 of this series I presented some stats for the neural network using a Softmax activation function on the hidden layer. Unfortunately I showed the wrong output. The output I showed was for a network with two hidden layers not one as I have been using for the other stats. The 16m 34s run time and the 100% accuracy was because of the extra hidden layer. These are the actual training and testing statistics. Training network... Epoch 1 (19.60s): Average Error = 0.154137, Accuracy = 89.72% Ep",
+      "date": "2026-12-01",
+      "topics": [
+        "machine-learning",
+        "softmax"
+      ],
+      "description_html": "<p>In <a href=\"https://henry.bearblog.dev/machine-learning-part-3/\">Part 3</a> of this series I presented some stats for the neural network using a Softmax activation function on the hidden layer. Unfortunately I showed the wrong output. The output I showed was for a network with two hidden layers not one as I have been using for the other stats. The 16m 34s run time and the 100% accuracy was because of the extra hidden layer. These are the actual training and testing statistics.</p> <pre>Training network...\nEpoch 1 (19.60s): Average Error = 0.154137, Accuracy = 89.72%\nEp…</pre>"
+    },
+    {
+      "link": "https://henry.bearblog.dev/machine-learning-part-3/",
+      "title": "Machine Learning Part 3",
+      "description": "In Machine Learning Part 2 I talked about how the Rust neural network code works, but I forgot the stats that show how well it works. They were in my original post, but here they are again for reference. Training took 10 minutes and 13 seconds for 30 epochs and finished the training set with 98.40%. Here are the tests stats. Confusion Matrix: Predicted Actual 0 1 2 3 4 5 6 7 8 9 +-------------------------------------------------- 0 | 971 0 0 1 0 1 2 2 2 1 1 | 0 1123 2 1 0 1 4 1 3 0 2 | 9 3 996 6",
+      "date": "2026-12-01",
+      "topics": [
+        "machine-learning",
+        "rust"
+      ],
+      "description_html": "<p>In <a href=\"https://henry.bearblog.dev/machine-learning-part-2/\">Machine Learning Part 2</a> I talked about how the Rust neural network code works, but I forgot the stats that show how <em>well</em> it works. They were in my original post, but here they are again for reference. Training took 10 minutes and 13 seconds for 30 epochs and finished the training set with 98.40%. Here are the tests stats.</p> <pre>Confusion Matrix:\n           Predicted\nActual     0    1    2    3    4    5    6    7    8    9\n      +--------------------------------------------------\n  0   |  971    0    0    1    0    1    2    2    2    1\n  1   |    0 1123    2    1    0    1    4    1    3    0\n  2   |    9    3  996    6…</pre>"
+    },
+    {
+      "link": "https://henry.bearblog.dev/software-update-on-the-command-line/",
+      "title": "Software Update on the Command Line",
+      "description": "Software update (the one in System Settings) failed on my laptop because I didn’t have enough disk space. The UI doesn’t give you the ability to chose which updates to run. But there’s a command line version that does. ❯ softwareupdate --list Software Update Tool Finding available software Software Update found the following new or updated software: * Label: Command Line Tools for Xcode-15.3 Title: Command Line Tools for Xcode, Version: 15.3, Size: 707501KiB, Recommended: YES, * Label: Command L",
+      "date": "2026-12-01",
+      "topics": [
+        "software-updates"
+      ],
+      "description_html": "<p>Software update (the one in System Settings) failed on my laptop because I didn’t have enough disk space. The UI doesn’t give you the ability to chose which updates to run. But there’s a command line version that does.</p> <pre>❯ softwareupdate --list\nSoftware Update Tool\n\nFinding available software\nSoftware Update found the following new or updated software:\n* Label: Command Line Tools for Xcode-15.3\n        Title: Command Line Tools for Xcode, Version: 15.3, Size: 707501KiB, Recommended: YES,\n* Label: Command L…</pre>"
+    }
+  ]
+}

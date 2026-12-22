@@ -1,0 +1,40 @@
+{
+  "url": "https://www.virtualsanity.com/feed/",
+  "posts": [
+    {
+      "link": "https://www.virtualsanity.com/202608/vertically-off-center-components-in-nssearchtoolbaritem-in-macos-27-developer-beta-5/",
+      "title": "Vertically Off-Center Components in NSSearchToolbarItem in macOS 27 Developer Beta 5",
+      "description": "In macOS 27 developer beta 5, search fields in toolbars (NSSearchToolbarItem instances) have their placeholder text, search strings, and magnifying glass icons vertically off-center. I reported this as FB24286690 . You can see this in the Feedback Assistant app. The “Search” placeholder text, the magnifying glass, and the search string are all closer to the top of the toolbar item than the bottom. I have a sample project demonstrating this . To reproduce this: Open the sample project. Observe th",
+      "date": "2026-08-12",
+      "topics": [
+        "search",
+        "ios",
+        "ui-components"
+      ],
+      "description_html": "<p>In macOS 27 developer beta 5, search fields in toolbars (NSSearchToolbarItem instances) have their placeholder text, search strings, and magnifying glass icons vertically off-center. I reported this as <b>FB24286690</b>.</p> <p>You can see this in the Feedback Assistant app. The “Search” placeholder text, the magnifying glass, and the search string are all closer to the top of the toolbar item than the bottom.</p> <p>I have a <a href=\"https://www.virtualsanity.com/2026-08-search-toolbar/SearchToolbarItem.zip\">sample project demonstrating this</a>.</p> To reproduce this: <ol> <li>Open the sample project. </li><li>Observe that…</li></ol>"
+    },
+    {
+      "link": "https://www.virtualsanity.com/202608/nstrackingseparatortoolbaritem-causes-white-bar-over-top-of-content-in-macos-27-developer-beta-5/",
+      "title": "NSTrackingSeparatorToolbarItem causes white bar over top of content in macOS 27 developer beta 5",
+      "description": "macOS 27 developer beta 5 (26A5406e) introduces a bug that causes a white bar to appear over window content if the window’s toolbar has an NSTrackingSeparatorToolbarItem. I filed FB24266969 with Apple describing this. I have a sample project demonstrating this. This is a screenshot of the result: To reproduce the issue: Open the attached sample project. Observe that the app presents a simple window with a 3-pane split view and a toolbar, and that there is a NSTrackingSeparatorToolbarItem trackin",
+      "date": "2026-08-11",
+      "topics": [
+        "ios",
+        "bugs"
+      ],
+      "description_html": "<p>macOS 27 developer beta 5 (26A5406e) introduces a bug that causes a white bar to appear over window content if the window’s toolbar has an NSTrackingSeparatorToolbarItem. I filed <b>FB24266969</b> with Apple describing this.</p> <p>I have a <a href=\"https://www.virtualsanity.com/2026-08-split-view-bug/FullScreenIssue.zip\">sample project</a> demonstrating this. This is a screenshot of the result:</p> <p><img src=\"https://www.virtualsanity.com/2026-08-split-view-bug/tracking-separator-bug.png\" alt=\"A window showing a split view with 3 panes. The first pane has a solid blue color, the second has a solid green color, and the third has a solid orange color. At the top of the window there is a toolbar. Just below the toolbar there is a weird white bar that is just about the height of the toolbar. But it is below the toolbar, covering the top of the content.\"></p> <p>To reproduce the issue:</p> <ol> <li>Open the attached sample project. </li><li>Observe that the app presents a simple window with a 3-pane split view and a toolbar, and that there is a NSTrackingSeparatorToolbarItem trackin…</li></ol>"
+    },
+    {
+      "link": "https://www.virtualsanity.com/202607/nstrackingseparatortoolbaritem-causes-problems-when-putting-a-window-in-full-screen-on-golden-gate-macos-27/",
+      "title": "NSTrackingSeparatorToolbarItem causes problems when putting a window in full screen on Golden Gate (macOS 27)",
+      "description": "Update July 20: Developer beta 4 seems to fix this. NSTrackingSeparatorToolbarItem adds a white band over the top of the leading split view panes when in full screen mode on macOS 27. That white band appears to have the height of the toolbar. I have a sample project that demonstrates the issue. To reproduce it: Download and open the sample project . Observe that the main window contains a simple three pane split view. Also observe that the window it creates has a toolbar with an NSTrackingSepara",
+      "date": "2026-07-18",
+      "topics": [
+        "bugs",
+        "ios",
+        "macos-releases"
+      ],
+      "description_html": "<p><b>Update July 20:</b> Developer beta 4 seems to fix this.</p> <p>NSTrackingSeparatorToolbarItem adds a white band over the top of the leading split view panes when in full screen mode on macOS 27. That white band appears to have the height of the toolbar.</p> <p>I have a <a href=\"https://www.virtualsanity.com/media/2027-07-18-tracking-separator/FullScreenIssue.zip\">sample project</a> that demonstrates the issue. To reproduce it:</p> <ol> <li>Download and open the <a href=\"https://www.virtualsanity.com/media/2027-07-18-tracking-separator/FullScreenIssue.zip\">sample project</a>. Observe that the main window contains a simple three pane split view. Also observe that the window it creates has a toolbar with an NSTrackingSeparat…</li></ol>"
+    }
+  ]
+}

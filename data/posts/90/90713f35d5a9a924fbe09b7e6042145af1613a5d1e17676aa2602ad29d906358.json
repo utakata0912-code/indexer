@@ -1,0 +1,35 @@
+{
+  "url": "https://thomasw.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://thomasw.dev/post/aux11/",
+      "title": "Installing A/UX 1.1 like it's the 90s",
+      "description": "Recently, I have been successful in making A/UX boot and run stable on my vintage Macintosh emulator; Snow . A/UX was Apple’s version of UNIX that ran on the 68k-based series Macs. It required a Memory Management Unit to achieve process isolation; either the optional 68851 PMMU on the original 68020-based Macintosh II or the integrated MMU in the 68030- and 68040-based machines. It also required an FPU; making it only run on the higher end machines such as the Macintosh II series and later the Q",
+      "date": "2026-07-05",
+      "topics": [
+        "mac"
+      ]
+    },
+    {
+      "link": "https://thomasw.dev/post/compact-mac-openbus/",
+      "title": "Digital echoes: open bus behavior on the compact Macintosh",
+      "description": "While working on Snow , my vintage Macintosh emulator, I came across an interesting conflict in expectations of applications with regards to open bus behavior on these systems. In this article I’ll explain what open bus behavior is, how a compact Macintosh (the 128K, 512K, Plus, SE and Classic) behave and how this affects some applications. The basics: what is a bus? In digital electronics, a bus is a series of traces or wires that connect several peripherals together. The topology of a bus is b",
+      "date": "2025-11-16",
+      "topics": [
+        "mac",
+        "hardware"
+      ]
+    },
+    {
+      "link": "https://thomasw.dev/post/mac-floppy-emu/",
+      "title": "Emulating the early Macintosh floppy drive",
+      "description": "I have been working on an emulator for early (Motorola 68000-powered) Macintosh computers . While implementing the disk drive, I noticed documentation was scattered and hard to find. Now that I have a working implementation, this post is my attempt to document everything in one place. IWM: the disk drive controller The 68000 CPU interfaces with the disk drive through a controller, called ‘IWM’ (Integrated Woz Machine, a reference to Apple co-founder Steve Wozniak , who designed it). This control",
+      "date": "2024-08-23",
+      "topics": [
+        "disk-drives",
+        "emulators",
+        "hardware"
+      ]
+    }
+  ]
+}

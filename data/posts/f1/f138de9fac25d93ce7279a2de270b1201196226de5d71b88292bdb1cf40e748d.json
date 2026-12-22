@@ -1,0 +1,35 @@
+{
+  "url": "https://honk.foo/atom.xml",
+  "posts": [
+    {
+      "link": "https://honk.foo/porffor-alpha/",
+      "title": "Porffor goes alpha August 11th",
+      "description": "Porffor goes from pre-alpha to alpha on August 11th! There will be a launch and meetup in-person in San Francisco at PlanetScale 's HQ! Expect a talk, some live demos, and more. RSVP here! Here are the headlines: Self-hosted . Porffor releases are now Porffor compiled with itself. Not only is this a major compiler milestone generally, it is also a great dogfooding opportunity. I found and fixed at least ten bugs getting it on par. It also lets us ship <5MB release binaries for the full compiler!",
+      "date": "2026-07-16",
+      "topics": [
+        "software-releases"
+      ],
+      "description_html": "<p><strong><a href=\"https://porffor.dev\">Porffor</a> goes from pre-alpha to alpha on August 11th!</strong> There will be a launch and meetup in-person in San Francisco at <a href=\"https://planetscale.com\">PlanetScale</a>'s HQ! Expect a talk, some live demos, and more. <a href=\"https://luma.com/wzp44hd7\">RSVP here!</a></p> <p>Here are the headlines:</p> <ul> <li><strong>Self-hosted</strong>. Porffor releases are now Porffor compiled with itself. Not only is this a major compiler milestone generally, it is also a great dogfooding opportunity. I found and fixed at least ten bugs getting it on par. It also lets us ship <strong>&lt;5MB</strong> release binaries for the full compiler!</li> <li><strong>C…</strong></li></ul>"
+    },
+    {
+      "link": "https://honk.foo/porffor-gc/",
+      "title": "Native-only garbage collection",
+      "description": "Porffor now has garbage collection (GC)... somewhat. I propose a likely controversial garbage collector implementation: Wasm builds have no GC and native builds have a tightly integrated tiny GC. No GC for Wasm I imagine this will be controversial and I will preface that this is just my opinion: GC in Wasm is generally poor (compared to native). Your options for implementing GC in Wasm: Wasm GC: neat but very complex and performance is still not that compelling. It would require rewriting a sign",
+      "date": "2026-05-09",
+      "topics": [
+        "waste",
+        "memory-management",
+        "compilers"
+      ],
+      "description_html": "<p><a href=\"https://porffor.dev\">Porffor</a> now has garbage collection (GC)... somewhat. I propose a likely controversial garbage collector implementation: Wasm builds have no GC and native builds have a tightly integrated tiny GC.</p> <h2>No GC for Wasm</h2> <p>I imagine this will be controversial and I will preface that this is just my opinion: GC in Wasm is generally poor (compared to native). Your options for implementing GC in Wasm:</p> <ul> <li>Wasm GC: neat but very complex and performance is still not that compelling. It would require rewriting a sign…</li></ul>"
+    },
+    {
+      "link": "https://honk.foo/profile-guided-dce/",
+      "title": "Profile-guided dead code elimination",
+      "description": "% du -h hello hello_trimmed 168K hello 120K hello_trimmed % du -h hono hono_trimmed 668K hono 296K hono_trimmed % du -h elysia elysia_trimmed 5.9M elysia 1.3M elysia_trimmed % du -h h3 h3_trimmed 508K h3 296K h3_trimmed We can shrink Porffor binary sizes by ~1.5-5x. How? Profile-guided dead code elimination . Dead code elimination is hard in dynamic languages import hugeDependency from 'huge-dependency' ; function foo ( arg ) { if (arg == null ) return true ; return hugeDependency. foo (arg); }",
+      "date": "2026-05-08",
+      "topics": [],
+      "description_html": "<pre><code>% du -h hello hello_trimmed\n168K    hello\n120K    hello_trimmed\n% du -h hono hono_trimmed\n668K    hono\n296K    hono_trimmed\n% du -h elysia elysia_trimmed\n5.9M    elysia\n1.3M    elysia_trimmed\n% du -h h3 h3_trimmed\n508K    h3\n296K    h3_trimmed</code></pre><p>We can shrink <a href=\"https://porffor.dev\">Porffor</a> binary sizes by ~1.5-5x. How? <strong>Profile-guided dead code elimination</strong>.</p> <h2>Dead code elimination is hard in dynamic languages</h2> <pre><code>import hugeDependency from 'huge-dependency';\nfunction foo(arg) {\n  if (arg == null) return true;\n  return hugeDependency.foo(arg);\n}\n\nconst anAr…</code></pre>"
+    }
+  ]
+}

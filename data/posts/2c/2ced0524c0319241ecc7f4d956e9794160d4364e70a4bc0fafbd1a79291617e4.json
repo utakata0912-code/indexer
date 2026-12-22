@@ -1,0 +1,35 @@
+{
+  "url": "https://lukasgerlach.me/index.xml",
+  "posts": [
+    {
+      "link": "https://lukasgerlach.me/blog/2026-vscode-remote-ssh-rce/",
+      "title": "Some bugs in VS Code",
+      "description": "In this blog post I’m gonna talk a little bit about VS Code Remote-SSH, which unlike its name suggests has very different security guarantees from normal SSH. For those unfamiliar, Remote-SSH lets you connect your local VS Code instance to a remote machine that you have SSH access to. How does this work? In short, VS Code copies an entire instance of itself (without the GUI) onto the remote server via SSH. Commands are then forwarded back to your local machine via RPC. This causes a lot of perfo",
+      "date": "2026-12-07",
+      "topics": [
+        "visual-studio-code",
+        "ssh"
+      ],
+      "description_html": "<p>In this blog post I’m gonna talk a little bit about VS Code Remote-SSH, which unlike its name suggests has very different security guarantees from normal SSH.</p> <p>For those unfamiliar, Remote-SSH lets you connect your local VS Code instance to a remote machine that you have SSH access to. How does this work? In short, VS Code copies an entire instance of itself (without the GUI) onto the remote server via SSH. Commands are then forwarded back to your local machine via RPC.</p> <p>This causes a lot of perfo…</p>"
+    },
+    {
+      "link": "https://lukasgerlach.me/publication/2026-speculative-execution-attacks-on-risc-v-silicon/",
+      "title": "Spectre on RISC-V Silicon: Attacks and Defenses on Commercial Out-of-Order Processors",
+      "description": null,
+      "date": "2026-08-12",
+      "topics": [
+        "risc-v"
+      ]
+    },
+    {
+      "link": "https://lukasgerlach.me/blog/2026-spectre-on-riscv-silicon-usenix/",
+      "title": "Spectre on RISC-V Silicon",
+      "description": "Our paper Spectre on RISC-V Silicon: Attacks and Defenses on Commercial Out-of-Order Processors has been accepted at USENIX Security ‘26 . Paper / Artifact This post is the short version of what we found. RISC-V is an open, modular instruction set architecture that anyone can implement without a license fee. Many independent vendors build their own cores from it, ranging from tiny in-order microcontrollers to superscalar out-of-order designs. For a long time, RISC-V had a reputation for being ou",
+      "date": "2026-07-03",
+      "topics": [
+        "risc-v"
+      ],
+      "description_html": "<p>Our paper <strong>Spectre on RISC-V Silicon: Attacks and Defenses on Commercial Out-of-Order Processors</strong> has been accepted at <strong>USENIX Security ‘26</strong>.</p> <img src=\"https://lukasgerlach.me/blog/2026-spectre-on-riscv-silicon-usenix/spectre-v.svg\" alt=\"Spectre-V logo\"> <a href=\"https://lukasgerlach.me/publication/2026-speculative-execution-attacks-on-risc-v-silicon/riscv_spectre_sec26.pdf\">Paper</a> / <a href=\"https://github.com/s8lvg/riscv-spectre-artifact\">Artifact</a> <p>This post is the short version of what we found.</p> <p><a href=\"https://en.wikipedia.org/wiki/RISC-V\">RISC-V</a> is an open, modular instruction set architecture that anyone can implement without a license fee. Many independent vendors build their own cores from it, ranging from tiny in-order microcontrollers to superscalar out-of-order designs.</p> <p>For a long time, RISC-V had a reputation for being out…</p>"
+    }
+  ]
+}

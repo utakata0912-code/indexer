@@ -1,0 +1,37 @@
+{
+  "url": "https://thecloudlet.github.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/",
+      "title": "From MLIR Primitives to LLVM Commit Access",
+      "description": "Quick update first. I disappeared for over a month. Work was busy, I did some side programming, and I got my LLVM membership. I also went to Phu Quoc Island, Vietnam, with my best friend, and started running training. I have a long list of topics in my head, but I picked this one first. The reason is that I went to a talk recently, and after it I chatted with some ambitious, eager-to-learn CS students. They wanted to get into open source. Two of them were specifically interested in LLVM, but did",
+      "date": "2026-12-12",
+      "topics": [
+        "open-source",
+        "using-ai"
+      ],
+      "description_html": "<p>Quick update first. I disappeared for over a month. Work was busy, I did some side programming, and I got my LLVM membership. I also went to Phu Quoc Island, Vietnam, with my best friend, and started running training.</p> <p>I have a long list of topics in my head, but I picked this one first. The reason is that I went to a talk recently, and after it I chatted with some ambitious, eager-to-learn CS students. They wanted to get into open source. Two of them were specifically interested in LLVM, but did…</p>"
+    },
+    {
+      "link": "https://thecloudlet.github.io/technical/refactor-with-ai/part-2-refactor/",
+      "title": "Pinning Both Ends: Letting AI Rewrite 15k Lines of Test Tooling",
+      "description": "Tool Y, an old test generator, shrank from about 15,000 lines to about 3,500 in 3.5 working days. Not one old golden file changed, except the ones the upstream specification showed were wrong. The method is the same as in Part 1 : pin both ends, then let the AI rewrite the middle. The input end is the parsed data. The output end is the golden files, byte for byte. The old tool itself was the check, and I read the AI's code after every round. The problem Tool Y was one engineer's personal tool. I",
+      "date": "2026-10-23",
+      "topics": [
+        "ai-coding",
+        "testing"
+      ],
+      "description_html": "<p>Tool Y, an old test generator, shrank from about 15,000 lines to about 3,500 in 3.5 working days. Not one old golden file changed, except the ones the upstream specification showed were wrong.</p> <p>The method is the same as in <a href=\"https://thecloudlet.github.io/technical/refactor-with-ai/part-1-deletion/\">Part 1</a>: pin both ends, then let the AI rewrite the middle. The input end is the parsed data. The output end is the golden files, byte for byte. The old tool itself was the check, and I read the AI's code after every round.</p> <h2>The problem</h2> <p>Tool Y was one engineer's personal tool. It…</p>"
+    },
+    {
+      "link": "https://thecloudlet.github.io/technical/refactor-with-ai/part-1-deletion/",
+      "title": "Deleting 19k Lines of Dead Compiler Code Without Trusting the LLM",
+      "description": "This is how I deleted ~19k lines of code in about a week. A month later: no reverts, no fix-up commits. Why deletion gets skipped Code accumulates, and nobody removes it. A staff engineer at a previous job advised me to leave coupled spaghetti alone, for two reasons. First, cleanup didn't count as work: nobody saw it, and nobody rewarded it. Second, in his experience these refactors ended in disaster, and someone eventually reverted the code to where it started. If it works, don't touch it. I di",
+      "date": "2026-10-16",
+      "topics": [
+        "deletion"
+      ],
+      "description_html": "<p>This is how I deleted ~19k lines of code in about a week. A month later: no reverts, no fix-up commits.</p> <h2>Why deletion gets skipped</h2> <p>Code accumulates, and nobody removes it. A staff engineer at a previous job advised me to leave coupled spaghetti alone, for two reasons. First, cleanup didn't count as work: nobody saw it, and nobody rewarded it. Second, in his experience these refactors ended in disaster, and someone eventually reverted the code to where it started.</p> <blockquote> <p>If it works, don't touch it.</p> </blockquote> <p>I di…</p>"
+    }
+  ]
+}

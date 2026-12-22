@@ -1,0 +1,32 @@
+{
+  "url": "https://chentiangemalc.wordpress.com/feed/",
+  "posts": [
+    {
+      "link": "https://chentiangemalc.wordpress.com/2026/02/06/replicating-classic-notepad-on-windows-11-using-powershell-and-inline-c/",
+      "title": "Replicating Classic Notepad On Windows 11 Using PowerShell and Inline C#",
+      "description": "Maybe on Windows 11 you are having issues like Notepad won’t launch This is how you can replicate a classic style notepad as a PowerShell script, which you can then modify to add your desired features. Source on github: https://github.com/chentiangemalc/PowerShellScripts/blob/master/Notepad.ps1 <# InlineNotepad.ps1 WinForms Notepad-like editor with: - Encoding selection (ANSI, UTF-16 LE/BE, UTF-8, UTF-8 BOM) - Encoding auto-detection on open - EOL (CRLF/LF) detection and preservation - Status ba",
+      "date": "2026-02-06",
+      "topics": []
+    },
+    {
+      "link": "https://chentiangemalc.wordpress.com/2025/09/25/parsing-variable-argument-functions-in-windbg-va_list/",
+      "title": "Parsing Variable Argument Functions In WinDbg (va_list)",
+      "description": "It can be useful to dump the complete string of printf or similar style variable argument functions in WinDbg. Here is a JavaScript function to use with WinDbg which should support the following (every variation not extensively tested, so may need further work) Note I’ve currently only used this with 32-bit processes at the moment, some modification would be required to work with 64-bit processes. Implemented %% — literal percent sign %s — C-string pointer (prints (null) if 0 ) %d , %i — signed",
+      "date": "2025-09-25",
+      "topics": [
+        "print-statements"
+      ]
+    },
+    {
+      "link": "https://chentiangemalc.wordpress.com/2024/05/11/automatically-attach-api-monitor-to-new-processes/",
+      "title": "Automatically Attach API Monitor to New Processes",
+      "description": "Generally, my go-to debugging technique is Time Travel Tracing (TTD.exe). However, without full Symbols for Windows, some types of analysis can be a little tedious creating scripts to dump the API parameters etc. In addition, while you can use breakpoint commands to dump API call parameters, the performance is extremely slow, especially with many breakpoints. So although it has not been updated in some time, API Monitor is till a fantastic tool to have on hand, with a very nice simple XML defini",
+      "date": "2024-05-11",
+      "topics": [
+        "monitoring",
+        "debugging",
+        "apis"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.mgechev.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.mgechev.com/2026/12/18/sota-realtime-guitar-tablature/",
+      "title": "SOTA Real-Time Guitar Tablature with a 2D Harmonic-Axial Conformer",
+      "description": "Right after I published my first post on mapping live guitar audio to the fretboard, Stoyan Stefanov tried the browser demo on a nylon-string classical guitar through a room mic. It picked up the notes, but kept guessing off-by-one strings - for example, playing an open high E and seeing the 5th fret on the B string. That feedback turned into a much deeper series of experiments. Instead of stopping at a small model tuned mostly for clean electric DI and steel acoustic, I wanted to see if we coul",
+      "date": "2026-12-18",
+      "topics": [
+        "guitars"
+      ],
+      "description_html": "Right after I published my first post on mapping live guitar audio to the fretboard, Stoyan Stefanov tried the browser demo on a nylon-string classical guitar through a room mic. It picked up the notes, but kept guessing off-by-one strings - for example, playing an open high E and seeing the 5th fret on the B string. That feedback turned into a much deeper series of experiments. Instead of stopping at a small model tuned mostly for clean electric DI and steel acoustic, I wanted to see if we coul…"
+    },
+    {
+      "link": "https://blog.mgechev.com/2026/12/16/guitar-ml-fretboard/",
+      "title": "Mapping Live Guitar Playing to the Fretboard with Machine Learning",
+      "description": "While building Guitarist Tools, I wanted to add a live fretboard view that shows what I’m playing in real time. Turns out, this isn’t as simple as running a pitch detector. On a guitar, you can play the exact same note in the exact same octave in multiple places on the neck - open high e and the 5th fret on the B string are the same pitch, so frequency alone won’t tell you where your hand is.",
+      "date": "2026-12-16",
+      "topics": [
+        "guitars",
+        "frequency"
+      ],
+      "description_html": "While building Guitarist Tools, I wanted to add a live fretboard view that shows what I’m playing in real time. Turns out, this isn’t as simple as running a pitch detector. On a guitar, you can play the exact same note in the exact same octave in multiple places on the neck - open high e and the 5th fret on the B string are the same pitch, so frequency alone won’t tell you where your hand is."
+    },
+    {
+      "link": "https://blog.mgechev.com/2026/12/09/gpui-vs-egui/",
+      "title": "Comparing egui and GPUI for a Desktop Music App",
+      "description": "Over the past week I’ve been building Guitarist Tools to improve my guitar practice routine — exercises, a 64-bar tab editor, stem playback, and Neural Amp Modeler (NAM) processing. I started with Tauri and React so I could ship across desktop and the web from one codebase while keeping the audio DSP in Rust. After a while, though, I noticed dropped frames and inconsistent UI latency on dense screens. To see what a native Rust renderer would buy me, I prototyped the same heavy screen in egui and",
+      "date": "2026-12-09",
+      "topics": [
+        "music-software"
+      ],
+      "description_html": "Over the past week I’ve been building Guitarist Tools to improve my guitar practice routine — exercises, a 64-bar tab editor, stem playback, and Neural Amp Modeler (NAM) processing. I started with Tauri and React so I could ship across desktop and the web from one codebase while keeping the audio DSP in Rust. After a while, though, I noticed dropped frames and inconsistent UI latency on dense screens. To see what a native Rust renderer would buy me, I prototyped the same heavy screen in egui and…"
+    }
+  ]
+}

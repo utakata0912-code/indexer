@@ -1,0 +1,35 @@
+{
+  "url": "https://www.loicb.dev/blog/rss/all-feed.xml",
+  "posts": [
+    {
+      "link": "https://www.loicb.dev/blog/evolution-of-the-magic-compiler",
+      "title": "Evolution of the MAGIC Compiler",
+      "description": "MAGIC genesis Clojure is a hosted language on the JVM, meaning it compiles to JVM bytecode and runs on the JVM like any Java program, and therefore benefits from the Java ecosystem. Clojure came out in 2007. Soon enough, some people wanted to run Clojure on other hosts like the CLR, the runtime of .NET. There is an official Clojure-to-CLR compiler called ClojureCLR by David Miller , made public in 2009. It works the same way, but this time the Clojure program is compiled to IL (bytecode that .NE",
+      "date": "2026-12-04",
+      "topics": [
+        "clojure",
+        "compilers"
+      ],
+      "description_html": "<h2>MAGIC genesis</h2> <p>Clojure is a <strong>hosted language</strong> on the JVM, meaning it compiles to JVM bytecode and runs on the JVM like any Java program, and therefore benefits from the Java ecosystem. Clojure came out in 2007. Soon enough, some people wanted to run Clojure on other hosts like the CLR, the runtime of .NET.</p> <p>There is an official Clojure-to-CLR compiler called <a href=\"https://github.com/clojure/clojure-clr\">ClojureCLR</a> by <a href=\"https://github.com/dmiller\">David Miller</a>, made public in 2009. It works the same way, but this time the Clojure program is compiled to IL (bytecode that .NET…</p>"
+    },
+    {
+      "link": "https://www.loicb.dev/blog/rich-comment-tests-on-the-clr",
+      "title": "Rich Comment Tests on the CLR",
+      "description": "Intro Rich Comment Tests only runs on the JVM and I wanted to have it somehow run on the CLR, hence rct-clr . It extracts the comment block assertions on the JVM and writes a plain .cljc test file for the CLR to run. While doing this I noticed that the way ;=> was evaluated was too permissive so I modified a bit its behaviour on Robert Luo's fork of RCT, which we use at Flybot. Make ;=> less permissive First, in our projects at Flybot, we do not use upstream RCT from Matthew Downey but a fork ma",
+      "date": "2026-09-16",
+      "topics": [],
+      "description_html": "<h2>Intro</h2> <p><a href=\"https://github.com/matthewdowney/rich-comment-tests\">Rich Comment Tests</a> only runs on the JVM and I wanted to have it somehow run on the CLR, hence <a href=\"https://github.com/flybot-sg/rct-clr\">rct-clr</a>. It extracts the comment block assertions on the JVM and writes a plain <code>.cljc</code> test file for the CLR to run. While doing this I noticed that the way <code>;=&gt;</code> was evaluated was too permissive so I modified a bit its behaviour on <a href=\"https://github.com/robertluo/rich-comment-tests\">Robert Luo's fork</a> of RCT, which we use at Flybot.</p> <h2>Make <code>;=&gt;</code> less permissive</h2> <p>First, in our projects at Flybot, we do not use upstream RCT from <a href=\"https://github.com/matthewdowney/rich-comment-tests\">Matthew Downey</a> but a fork mad…</p>"
+    },
+    {
+      "link": "https://www.loicb.dev/blog/magic-compiler-tested-against-33-real-libraries",
+      "title": "Magic Compiler tested Against 33 Real Libraries",
+      "description": "Two compilers for one game Our client has a card and board game platform. The backend is rewritten in Clojure and packaged to be run on JVM servers. And the frontend is written in C# in Unity. We wanted to be able to reuse our good Clojure game API libraries (they are very generic and well tested, see Meta-game ) in our Unity frontend. Of course it is not possible to do that unless we can compile the Clojure code to .NET assemblies for the CLR. This is what ClojureCLR permits. On top of that, ou",
+      "date": "2026-09-14",
+      "topics": [
+        "clojure",
+        "compilers"
+      ],
+      "description_html": "<h2>Two compilers for one game</h2> <p>Our client has a card and board game platform. The backend is rewritten in Clojure and packaged to be run on JVM servers. And the frontend is written in C# in Unity. We wanted to be able to reuse our good Clojure game API libraries (they are very generic and well tested, see <a href=\"https://www.loicb.dev/blog/meta-game\">Meta-game</a>) in our Unity frontend. Of course it is not possible to do that unless we can compile the Clojure code to .NET assemblies for the CLR. This is what <a href=\"https://github.com/clojure/clojure-clr\">ClojureCLR</a> permits. On top of that, our…</p>"
+    }
+  ]
+}

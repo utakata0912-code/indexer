@@ -1,0 +1,36 @@
+{
+  "url": "https://tombennet.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://tombennet.dev/blog/an-agent-harness-for-pms",
+      "title": "An agent harness for PMs",
+      "description": "The human clipboard. I recently noticed that more of my time was being spent as the “glue” between different services. A thread lands on a decision, and I’m the one copying it into Notion, Linear and back into Slack. Other times I’m juggling windows, cross-referencing Hex Threads, Claude Code, Figma and Notion. Sometimes it’s the agents waiting on me. I start a Claude Code session to investigate a bug, and ten minutes later I check the terminal: the agent has spent the whole time waiting for my",
+      "date": "2026-11-01",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<img src=\"https://tombennet.dev/_astro/switchboard-operator.DrQc-Rxe_Z1xPSEn.webp\" alt=\"Pixel art of a person at an old telephone switchboard, seen from behind, patching tangled cables between four app windows: a chat, a document, a terminal and a bar chart.\">The human clipboard. <p>I recently noticed that more of my time was being spent as the “glue” between different services.</p> <p>A thread lands on a decision, and I’m the one copying it into Notion, Linear and back into Slack. Other times I’m juggling windows, cross-referencing Hex Threads, Claude Code, Figma and Notion.</p> <p>Sometimes it’s the agents waiting on me. I start a Claude Code session to investigate a bug, and ten minutes later I check the terminal: the agent has spent the whole time waiting for my…</p>"
+    },
+    {
+      "link": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
+      "title": "Chrome prerendering is weird",
+      "description": "Served before you've ordered. Here’s something I learned at work recently: when you type in Chrome’s address bar, Chrome may load the top suggestion in the background before you press Enter. It isn’t just a DNS lookup or a fetch of the HTML. The page is fully prerendered: JavaScript runs, and anything it writes to localStorage stays written, even if you never visit the page. This isn’t a bug: it’s documented behaviour , designed to make navigation feel instant. This caused a problem in the onboa",
+      "date": "2026-09-27",
+      "topics": [
+        "chrome"
+      ],
+      "description_html": "<img src=\"https://tombennet.dev/_astro/over-eager-waiter.ymP1jywR_Z1e26Kz.webp\" alt=\"Pixel art of a diner at a restaurant table, still pointing at the open menu, looking up in surprise as a beaming waiter sets a plate of food down in front of them.\">Served before you've ordered. <p>Here’s something I learned at work recently: <strong>when you type in Chrome’s address bar, Chrome may load the top suggestion in the background before you press Enter.</strong> It isn’t just a DNS lookup or a fetch of the HTML. The page is fully prerendered: JavaScript runs, and anything it writes to <code>localStorage</code> stays written, <em>even if you never visit the page.</em> This isn’t a bug: it’s <a href=\"https://developer.chrome.com/docs/web-platform/prerender-pages#how_is_a_page_prerendered\">documented behaviour</a>, designed to make navigation feel instant.</p> <p>This caused a problem in the onboar…</p>"
+    },
+    {
+      "link": "https://tombennet.dev/blog/lessons-from-ai-assisted-migration-to-astro",
+      "title": "Lessons from an AI-assisted migration to Astro",
+      "description": "A few months ago, I realised my plant website - Tom’s Carnivores - was approaching its 8th birthday. Some parts were untouched since it launched in 2017, while others creaked under the weight of technical debt. Adding new content had become laborious, but I also struggled to justify the time it would take to modernise. At work, I’ve been very impressed with the AI code editor Cursor , so I decided to try it out. Perhaps, I thought, it could accelerate the job of migrating the site from Hugo to m",
+      "date": "2025-02-24",
+      "topics": [
+        "migrations",
+        "hugo"
+      ],
+      "description_html": "<p>A few months ago, I realised my plant website - <a href=\"https://tomscarnivores.com\">Tom’s Carnivores</a> - was approaching its 8th birthday. Some parts were untouched since it launched in 2017, while others creaked under the weight of technical debt. Adding new content had become laborious, but I also struggled to justify the time it would take to modernise.</p> <p>At work, I’ve been very impressed with the AI code editor <a href=\"https://www.cursor.com/\">Cursor</a>, so I decided to try it out. Perhaps, I thought, it could accelerate the job of migrating the site from <a href=\"https://gohugo.io/\">Hugo</a> to my…</p>"
+    }
+  ]
+}

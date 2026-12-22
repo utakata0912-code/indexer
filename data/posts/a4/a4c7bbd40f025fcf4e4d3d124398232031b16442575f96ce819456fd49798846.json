@@ -1,0 +1,33 @@
+{
+  "url": "https://www.d12frosted.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.d12frosted.io/posts/2026-07-06-vulpea-async-sync",
+      "title": "Vulpea: sync that is finally, actually async",
+      "description": "For proper rendering of code blocks, math, and interactive elements, read this post on the website . Ever since the v2 rewrite, vulpea's documentation has said that database synchronisation is asynchronous. That was, let's be honest, a lie. A well-intentioned lie - the scheduling was asynchronous - but when the timer fired, all the actual work ran on the main thread, and Emacs froze for as long as your file took to index. For most notes that's a few milliseconds and nobody notices. Then someone",
+      "date": "2026-07-06",
+      "topics": [
+        "syncing"
+      ]
+    },
+    {
+      "link": "https://www.d12frosted.io/posts/2026-06-30-vulpea-schemas",
+      "title": "Vulpea schemas: structure you can see and fix",
+      "description": "For proper rendering of code blocks, math, and interactive elements, read this post on the website . First, in plain terms, because \"schema\" sounds heavier than it is: this is a way to write down what a kind of note should look like (which fields it should have, of what type, which are required) and then check your notes against that. If you keep notes as structured data, wines, books, people, projects, it's a nudge to keep them filled in and consistent, and a quick way to find the ones that hav",
+      "date": "2026-06-30",
+      "topics": [
+        "data-modeling",
+        "note-taking"
+      ]
+    },
+    {
+      "link": "https://www.d12frosted.io/posts/2026-06-29-chasing-a-github-429",
+      "title": "Chasing a GitHub 429 across my Emacs CI",
+      "description": "For proper rendering of code blocks, math, and interactive elements, read this post on the website . It started, as these things do, with a quiet failure. My elpa-mirror cron had stopped pushing snapshots, and when I went looking I found red X's spreading across the CI of almost every Emacs project I maintain. None of them had changed. The world around them had. This is the story of a single HTTP 429, what it actually meant, and how chasing it turned into a small published Action, a fleet-wide s",
+      "date": "2026-06-29",
+      "topics": [
+        "github"
+      ]
+    }
+  ]
+}

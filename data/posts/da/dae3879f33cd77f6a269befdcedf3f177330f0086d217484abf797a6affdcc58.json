@@ -1,0 +1,36 @@
+{
+  "url": "https://christophvoigt.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://christophvoigt.com/notes/firefly-devlog/09-screen-manager/",
+      "title": "Screen Manager",
+      "description": "I needed a more robust way to switch Screens. At this point in time I have three different screens: Start Screen Game Screen Result Screen (shown when Game Over) Switching to those screens worked via a global variable. Game starts? var screen string = \"start\" . Enter the game? screen = \"game\" … You get the idea. The problem with this approach: it is surprisingly hard to keep track about what screen is supposed to be shown. This gets messy pretty soon, especially when those screens are stateful.",
+      "date": "2026-02-22",
+      "topics": [
+        "screens"
+      ],
+      "description_html": "<p>I needed a more robust way to switch Screens. At this point in time I have three different screens:</p> <ul> <li>Start Screen</li> <li>Game Screen</li> <li>Result Screen (shown when Game Over)</li> </ul> <p>Switching to those screens worked via a global variable. Game starts? <code>var screen string = \"start\"</code>. Enter the game? <code>screen = \"game\"</code>… You get the idea.</p> <p>The problem with this approach: it is surprisingly hard to keep track about what screen is supposed to be shown. This gets messy pretty soon, especially when those screens are stateful.</p> <p>So…</p>"
+    },
+    {
+      "link": "https://christophvoigt.com/notes/firefly-devlog/08-apotris/",
+      "title": "Apotris",
+      "description": "Today I learned about Apotris . My first impression? Fuck! Fuck is this good! When I started developing I didn’t have the ambition to create the best Tetris clone out there. But I was convinced I’d have a few novel ideas at least. Turns out my ideas aren’t as novel ;D Even the cooperative multiplayer is something thats already existing in Tetris Effect Connected, as I learned just recently (if you haven’t seen it, check it out !). To me this brings up a question: why implement a new Tetris clone",
+      "date": "2026-02-21",
+      "topics": [
+        "multiplayer-games"
+      ],
+      "description_html": "<p>Today I learned about <a href=\"https://akouzoukos.com/apotris\">Apotris</a>. My first impression? Fuck! Fuck is this good!</p> <p>When I started developing I didn’t have the ambition to create the best Tetris clone out there. But I was convinced I’d have a few novel ideas at least. Turns out my ideas aren’t as novel ;D</p> <p>Even the cooperative multiplayer is something thats already existing in Tetris Effect Connected, as I learned just recently (if you haven’t seen it, <a href=\"https://youtu.be/WmW8V507nM8?si=qU2W6J2S_3DZhDg2&amp;t=127\">check it out</a>!).</p> <p>To me this brings up a question: why implement a new Tetris clone,…</p>"
+    },
+    {
+      "link": "https://christophvoigt.com/notes/firefly-devlog/06-state-drift/",
+      "title": "State Drift",
+      "description": "New entry for the devlog: We now have a proper distinction between singleplayer/multiplayer-coop. The later one is now also fully functional. For coop I implemented player-specific colors, so it is possible to see who dropped which blocks (will be configurable in future). Without it looked a bit “chaotic”. Also I think it will be cool to see “who is faster”. I also thought about making the block drop round based… But I feel like this way its more fun. Your browser doesn't support embedded videos",
+      "date": "2026-02-16",
+      "topics": [
+        "multiplayer-games",
+        "web-video"
+      ],
+      "description_html": "<p>New entry for the devlog: We now have a proper distinction between singleplayer/multiplayer-coop. The later one is now also fully functional. For coop I implemented player-specific colors, so it is possible to see who dropped which blocks (will be configurable in future). Without it looked a bit “chaotic”. Also I think it will be cool to see “who is faster”. I also thought about making the block drop round based… But I feel like this way its more fun.</p> Your browser doesn't support embedded videos…"
+    }
+  ]
+}

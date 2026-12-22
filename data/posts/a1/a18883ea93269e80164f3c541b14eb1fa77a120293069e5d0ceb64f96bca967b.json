@@ -1,0 +1,34 @@
+{
+  "url": "https://blog.foryou.club/atom",
+  "posts": [
+    {
+      "link": "https://blog.foryou.club/3n3l2ly53mc2k",
+      "title": "Jetstream staleness",
+      "description": "View post on Bluesky us-west endpoints are 8 hours behind: $ for h in jetstream1.us-east.bsky.network jetstream2.us-east.bsky.network jetstream1.us-west.bsky.network jetstream2.us-west.bsky.network; do echo \"=== $h ===\" websocat -n \"wss://$h/subscribe?wantedCollections=app.bsky.feed.post\" 2>/dev/null \\ | jq -c --unbuffered 'select(.kind==\"commit\" and .commit.operation==\"create\") | {time_us: (.time_us/1e6 | strftime(\"%Y-%m-%dT%H:%M:%SZ\")), rkey: .commit.rkey, createdAt: .commit.record.createdAt}'",
+      "date": "2026-12-01",
+      "topics": [],
+      "description_html": "<p><a href=\"https://bsky.app/profile/did:plc:3guzzweuqraryl3rdkimjamk/post/3n3kzlfvtes2m\">View post on Bluesky</a></p> <p>us-west endpoints are 8 hours behind: </p> <pre><code>$ for h in jetstream1.us-east.bsky.network jetstream2.us-east.bsky.network jetstream1.us-west.bsky.network jetstream2.us-west.bsky.network; do\n  echo \"=== $h ===\"\n  websocat -n \"wss://$h/subscribe?wantedCollections=app.bsky.feed.post\" 2&gt;/dev/null \\\n    | jq -c --unbuffered 'select(.kind==\"commit\" and .commit.operation==\"create\") | {time_us: (.time_us/1e6 | strftime(\"%Y-%m-%dT%H:%M:%SZ\")), rkey: .commit.rkey, createdAt: .commit.record.createdAt}'…</code></pre>"
+    },
+    {
+      "link": "https://blog.foryou.club/3mt4pirfqpk2a",
+      "title": "Re-balancing For You",
+      "description": "In Making For You pay more attention to your older likes I tried to address a common complaint about For You - that it was too reactive to recent likes. You like one cat post and your For You is now all cats. The solution was to give less weight to your most recent likes. Specifically, 10x less weight compared to the oldest likes. Problem solved? Not completely. I still get feedback that the feed is too reactive and not diverse enough. How do we improve it? If you recall, For You is not an ML po",
+      "date": "2026-08-15",
+      "topics": [
+        "rss"
+      ],
+      "description_html": "<p>In <a href=\"https://blog.foryou.club/3mleuhpjz622h\">Making For You pay more attention to your older likes</a> I tried to address a common complaint about For You - that it was too reactive to recent likes. You like one cat post and your For You is now all cats. The solution was to give less weight to your most recent likes. Specifically, 10x less weight compared to the oldest likes.</p> <p>Problem solved? Not completely. I still get feedback that the feed is too reactive and not diverse enough.</p> <p>How do we improve it? If you recall, For You is not an ML po…</p>"
+    },
+    {
+      "link": "https://blog.foryou.club/3mm2fbh4vp22r",
+      "title": "Reducing \"show less like this\" by 11% with NSFW filtering",
+      "description": "Two weeks ago I started an experiment to use adult content labels in the For You algorithm with the goal to reduce the amount of unwanted content: NSFW in For You - For You notes Today I'm sharing the results of the experiment: 4.6% fewer users press \"show less like this\" on a given day. This is statistically significant at the 95% confidence level. 11% fewer total \"show less like this\" interactions: 72,397 -> 64,446 = -8K. That's a huge reduction! 0.1% more likes (+6.5K) 0.4% fewer feed loads p",
+      "date": "2026-05-17",
+      "topics": [
+        "content-creation",
+        "research-methods"
+      ],
+      "description_html": "<p>Two weeks ago I started an experiment to use adult content labels in the <a href=\"https://bsky.app/profile/spacecowboy17.bsky.social/feed/for-you\">For You</a> algorithm with the goal to reduce the amount of unwanted content: </p> <p><a href=\"https://blog.foryou.club/3mkvhwjlagk2g\">NSFW in For You - For You notes</a></p> <p>Today I'm sharing the results of the experiment:</p> <ul><li>4.6% fewer users press \"show less like this\" on a given day. This is statistically significant at the 95% confidence level.</li><li>11% fewer total \"show less like this\" interactions: 72,397 -&gt; 64,446 = -8K. That's a huge reduction!</li><li>0.1% more likes (+6.5K)</li><li>0.4% fewer feed loads per…</li></ul>"
+    }
+  ]
+}

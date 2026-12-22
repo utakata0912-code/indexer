@@ -1,0 +1,34 @@
+{
+  "url": "https://david.newgas.net/feed/",
+  "posts": [
+    {
+      "link": "https://david.newgas.net/did-my-old-job-only-exist-because-of-fraud/",
+      "title": "Did my old job only exist because of fraud?",
+      "description": "Early in my software engineering career, the UK-based startup I worked at, GenieDB, was taken over by a US Venture Capital fund, Frost VP, owned by Stuart Frost. I was functionally the only piece that came to the US. The code was rebuilt, the rest of the team eventually rotated out, even the core strategy was replaced. But I was early in my career and excited to be working in the VC tech-startup world. I ended up making my life in the US, so this was a pretty pivotal phase in my life. For a whil",
+      "date": "2026-06-20",
+      "topics": [
+        "leaving-jobs",
+        "careers"
+      ],
+      "description_html": " <p>Early in my software engineering career, the UK-based startup I worked at, GenieDB, was taken over by a US Venture Capital fund, Frost VP, owned by Stuart Frost. I was functionally the only piece that came to the US. The code was rebuilt, the rest of the team eventually rotated out, even the core strategy was replaced. But I was early in my career and excited to be working in the VC tech-startup world. I ended up making my life in the US, so this was a pretty pivotal phase in my life.</p> <p>For a whil…</p>"
+    },
+    {
+      "link": "https://david.newgas.net/typed-config-a-refactor-story/",
+      "title": "Typed config: A refactor story",
+      "description": "Back in my days with Google Cloud Support, we wrote and maintained a case automation system. It would regularly inspect all our support cases and apply rules against them that checked for certain conditions and then executed certain actions. Our config was a text protobuf specifying each of the rules something like: rule { condition { type: \"some.module.CheckResponseSLO\" params: [ { key: \"slo_seconds\" value: \"3600\" } ] } action { type: \"some.module.EmailCaseOwner\" params: [ { key: \"message\" valu",
+      "date": "2025-12-17",
+      "topics": [],
+      "description_html": " <p>Back in my days with Google Cloud Support, we wrote and maintained a case automation system. It would regularly inspect all our support cases and apply rules against them that checked for certain conditions and then executed certain actions.</p> <p>Our config was a text protobuf specifying each of the rules something like:</p> <pre><code>rule {\n  condition {\n    type: \"some.module.CheckResponseSLO\"\n    params: [\n      {\n        key: \"slo_seconds\"\n        value: \"3600\"\n      }\n    ]\n  }\n  action {\n    type: \"some.module.EmailCaseOwner\"\n    params: [\n      {\n        key: \"message\"\n        valu…</code></pre>"
+    },
+    {
+      "link": "https://david.newgas.net/double-negative-auth-a-vulnerability-story/",
+      "title": "Double-negative auth: a vulnerability story",
+      "description": "In university I ran a Drupal website for an undergraduate student body. The university had a single-sign-on system called “Raven”, and happily someone had already had written a Drupal 5 module to allow using Raven authentication, called “ ucamraven “. When Drupal 6 came out, I dutifully wrote a Drupal 6 version of ucamraven but got stuck with an issue verifying the signature returned by Raven after a redirect. Well it turned out that the original code did the following, spread out across multipl",
+      "date": "2025-12-17",
+      "topics": [
+        "authentication"
+      ],
+      "description_html": " <p>In university I ran a Drupal website for an undergraduate student body. The university had a single-sign-on system called “Raven”, and happily someone had already had written a Drupal 5 module to allow using Raven authentication, called “<a href=\"https://web.archive.org/web/20200710150709/https://wiki.cam.ac.uk/raven/Drupal#ucamraven\">ucamraven</a>“.</p> <p>When Drupal 6 came out, I dutifully wrote a Drupal 6 version of ucamraven but got stuck with an issue verifying the signature returned by Raven after a redirect.<br><br>Well it turned out that the original code did the following, spread out across multiple l…</p>"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "url": "https://www.encrypted.at/feed/",
+  "posts": [
+    {
+      "link": "https://www.encrypted.at/remote-root-shell-on-dinstar-uc2000-voip-gsm-lte-gateway/",
+      "title": "Remote root shell on Dinstar UC2000 VoIP/GSM/LTE gateway",
+      "description": "The following content was tested using a Dinstar UC2000-VE on firmware version 02240222 2025-09-12 . To get a user shell on your Dinstar gateway, enable SSH via the web interface under Tools → SSH → SSH Enable . Afterwards, you can connect and bypass the default binary by directly calling /bin/ash: ssh -t <username>@<host> /bin/ash After authenticating, this will drop you into a shell with your user privileges (uid 1 ): $ ssh -t voip@gsm.internal.example.com /bin/ash ** WARNING: connection is no",
+      "date": "2026-12-15",
+      "topics": [
+        "sudo"
+      ],
+      "description_html": " <blockquote> <p>The following content was tested using a Dinstar UC2000-VE on firmware version <code>02240222 2025-09-12</code>.</p> </blockquote> <p>To get a user shell on your Dinstar gateway, enable SSH via the web interface under <em>Tools → SSH → SSH Enable</em>.</p> <img src=\"https://protected.encrypted.at/wp-content/uploads/2026/12/image.png\" alt=\"\"> <p>Afterwards, you can connect and bypass the default binary by directly calling /bin/ash:</p> <pre><code>ssh -t &lt;username&gt;@&lt;host&gt; /bin/ash</code></pre> <p>After authenticating, this will drop you into a shell with your user privileges (uid <code>1</code>):</p> <pre><code>$ ssh -t voip@gsm.internal.example.com /bin/ash\n** WARNING: connection is not u…</code></pre>"
+    }
+  ]
+}

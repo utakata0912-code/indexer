@@ -1,0 +1,35 @@
+{
+  "url": "https://seanbehan.ca/rss.xml",
+  "posts": [
+    {
+      "link": "https://seanbehan.ca/posts/viewport",
+      "title": "Viewport",
+      "description": "Today I want to show my readers something I made with the help of AI. I started with Claude Opus 5 and eventually used OpenAI Sol 5.3, Qwen 3.8 Max, Qwen 4 Max, and now Gemini 4 Neon. Put simply, Viewport is a Rust Wayland compositor (on Smithay + a custom Vulkan renderer) where the entire desktop shell—wallpaper, bar, window frames, titlebars, launcher, lock screen, and settings—is a web page composited zero-copy alongside native Wayland and XWayland clients. Because the shell is a web page, al",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "<p>Today I want to show my readers something I made with the help of AI.</p><p>I started with Claude Opus 5 and eventually used OpenAI Sol 5.3, Qwen 3.8 Max, Qwen 4 Max, and now Gemini 4 Neon.</p><p>Put simply, Viewport is a Rust Wayland compositor (on Smithay + a custom Vulkan renderer) where the entire desktop shell—wallpaper, bar, window frames, titlebars, launcher, lock screen, and settings—is a web page composited zero-copy alongside native Wayland and XWayland clients.</p><p>Because the shell is a web page, all w…</p>"
+    },
+    {
+      "link": "https://seanbehan.ca/posts/how-i-survived-a-ddos-flood",
+      "title": "How I survived a DDoS Flood",
+      "description": "CloudFlare L3/L4 is amazing. Today I not only survived a DDoS attack. My site didn’t even go down. W Cloudflare! How you ask? By hosting the entire site on Cloudflare’s Edge network. It allows me to host a CMS (shoutout to EmDash by Cloudflare). While also being basically immune to DDoS.",
+      "date": "2026-08-28",
+      "topics": [
+        "cloudflare",
+        "ddos",
+        "floods"
+      ],
+      "description_html": "<p>CloudFlare L3/L4 is amazing. Today I not only survived a DDoS attack. My site didn’t even go down. W Cloudflare!</p><img src=\"https://seanbehan.ca/_emdash/api/media/file/01M2CC3Z965YHFVQZ4Y7X3SFFN.png\" alt=\"Analytics graph of total requests during the DDoS flood, peaking near 58 million.\"><p>How you ask? By hosting the entire site on Cloudflare’s Edge network. It allows me to host a CMS (shoutout to <a href=\"https://github.com/emdash-cms/emdash\">EmDash</a> by Cloudflare). While also being basically immune to DDoS.</p>"
+    },
+    {
+      "link": "https://seanbehan.ca/posts/emdash-and-cloudflare-workers",
+      "title": "EmDash and Cloudflare Workers",
+      "description": "Today I migrated from SvelteKit to EmDash. EmDash is a full-stack TypeScript CMS built on Astro and Cloudflare. This will be my first post made using the platform. It works by hosting posts on Cloudflare D1 and images on R2. So it requires an active billing account. It also requires Workers Paid due to the size constraints of Workers Free (free Workers can only be up to 3MB). So far it’s working great. I can publish posts directly from the admin panel, and it’s all still cached on Edge.",
+      "date": "2026-08-24",
+      "topics": [
+        "cloudflare"
+      ],
+      "description_html": "<p>Today I migrated from SvelteKit to EmDash.</p><p></p><p>EmDash is a full-stack TypeScript CMS built on Astro and Cloudflare. This will be my first post made using the platform.</p><p></p><p>It works by hosting posts on Cloudflare D1 and images on R2. So it requires an active billing account. It also requires Workers Paid due to the size constraints of Workers Free (free Workers can only be up to 3MB).</p><p></p><p>So far it’s working great. I can publish posts directly from the admin panel, and it’s all still cached on Edge.</p>"
+    }
+  ]
+}

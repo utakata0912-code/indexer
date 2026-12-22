@@ -1,0 +1,37 @@
+{
+  "url": "https://thegeeko.me/atom.xml",
+  "posts": [
+    {
+      "link": "https://thegeeko.me/blog/nvme-amdgpu-p2pdma",
+      "title": "AMD GPU-Initiated I/O",
+      "description": "Traditionally, NVMe is driven from the CPU side. The CPU sets up the queues, programs BAR0, and rings the doorbells, and the GPU mostly shows up later when it is time to consume the data. Lately I was wondering if we can change that. This experiment started with me reading Dr. Stephen Bates’s work. The main experiment is wire up an NVMe device and an AMD GPU and make them talk directly. Conveniently I found some recent patches that will enable us to do just that. To make the GPU and the NVMe dev",
+      "date": "2026-03-16",
+      "topics": [
+        "gpu",
+        "nvidia"
+      ],
+      "description_html": "<p>Traditionally, NVMe is driven from the CPU side. The CPU sets up the queues, programs BAR0, and rings the doorbells, and the GPU mostly shows up later when it is time to consume the data.</p> <p>Lately I was wondering if we can change that. This experiment started with me reading <a href=\"https://www.linkedin.com/in/stephen-bates-8791263/\">Dr. Stephen Bates’s</a> work. The main experiment is wire up an NVMe device and an AMD GPU and make them talk directly. Conveniently I found some recent patches that will enable us to do just that.</p> <p>To make the GPU and the NVMe dev…</p>"
+    },
+    {
+      "link": "https://thegeeko.me/blog/amd-gpu-debugging",
+      "title": "AMD GPU Debugger",
+      "description": "I’ve always wondered why we don’t have a GPU debugger similar to the one used for CPUs. A tool that allows pausing execution and examining the current state. This capability feels essential, especially since the GPU’s concurrent execution model is much harder to reason about. After searching for solutions, I came across rocgdb, a debugger for AMD’s ROCm environment. Unfortunately, its scope is limited to that environment. Still, this shows it’s technically possible. I then found a helpful series",
+      "date": "2025-12-06",
+      "topics": [
+        "gpu",
+        "debugging"
+      ],
+      "description_html": "<p>I’ve always wondered why we don’t have a GPU debugger similar to the one used for CPUs. A tool that allows pausing execution and examining the current state. This capability feels essential, especially since the GPU’s concurrent execution model is much harder to reason about. After searching for solutions, I came across rocgdb, a debugger for AMD’s ROCm environment. Unfortunately, its scope is limited to that environment. Still, this shows it’s technically possible. I then found a helpful <a href=\"https://martty.github.io/posts/radbg_part_1/\">series…</a></p>"
+    },
+    {
+      "link": "https://thegeeko.me/blog/foliage-rendering",
+      "title": "Vulkan Foliage rendering using GPU Instancing",
+      "description": "I was watching acerola’s video on foliage rendering and I liked the idea of rendering millions of grass blades, it was a good opportunity to play around with GPU instancing and indirect draw. What I’ll Be Using The features and extensions set used in this abroach are: VK_EXT_buffer_device_address This extension allows for using pointers in GLSL and passing them in push constants or buffers, this extension along with VK_EXT_descriptor_indexing makes dealing with buffers and textures soo much easi",
+      "date": "2024-02-24",
+      "topics": [
+        "vulkan"
+      ],
+      "description_html": "<p>I was watching <a href=\"https://www.youtube.com/watch?v=jw00MbIJcrk\">acerola’s video</a> on foliage rendering and I liked the idea of rendering millions of grass blades, it was a good opportunity to play around with GPU instancing and indirect draw.</p> <h3>What I’ll Be Using</h3> <p>The features and extensions set used in this abroach are:</p> <ul> <li> <p><code>VK_EXT_buffer_device_address</code> This extension allows for using pointers in GLSL and passing them in push constants or buffers, this extension along with <code>VK_EXT_descriptor_indexing</code> makes dealing with buffers and textures soo much easi…</p></li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://ergeysay.me/index.xml",
+  "posts": [
+    {
+      "link": "https://ergeysay.me/make-me-heard.html",
+      "title": "Make Me Heard",
+      "description": "The brief Recording the audio From audio to data.json A quick 2D preview Driving a Blender armature The final visualization Conclusion The brief My wife runs a communication coaching agency and needed a hero illustration for her new website. I thought it would be fun to do this myself, so here’s the complete process behind it with the live result at the very bottom. The company is called makemeHEARD, so the obvious riff on that was something like an audio wave - immediately recognizable, very in",
+      "date": "2026-06-28",
+      "topics": [
+        "audio"
+      ],
+      "description_html": "<ul> <li><a href=\"https://ergeysay.me/make-me-heard.html#the-brief\">The brief</a></li> <li><a href=\"https://ergeysay.me/make-me-heard.html#recording-the-audio\">Recording the audio</a></li> <li><a href=\"https://ergeysay.me/make-me-heard.html#from-audio-to-datajson\">From audio to data.json</a></li> <li><a href=\"https://ergeysay.me/make-me-heard.html#a-quick-2d-preview\">A quick 2D preview</a></li> <li><a href=\"https://ergeysay.me/make-me-heard.html#driving-a-blender-armature\">Driving a Blender armature</a></li> <li><a href=\"https://ergeysay.me/make-me-heard.html#the-final-visualization\">The final visualization</a></li> <li><a href=\"https://ergeysay.me/make-me-heard.html#conclusion\">Conclusion</a></li> </ul> <h2>The brief</h2> <p>My wife runs a communication coaching agency and needed a hero illustration for her new website. I thought it would be fun to do this myself, so here’s the complete process behind it with <a href=\"https://ergeysay.me/make-me-heard.html#the-final-visualization\">the live result</a> at the very bottom.</p> <p>The company is called makemeHEARD, so the obvious riff on that was something like an audio wave - immediately recognizable, very in…</p>"
+    },
+    {
+      "link": "https://ergeysay.me/safe-made-easy-pt2.html",
+      "title": "Safe Made Easy Pt.2: Don't Fear the Ref",
+      "description": "Intro Motivating example The solution But what about self-references? States of aggregation Shattering the cycle Behind the scenes The rules so far Conclusion Intro So, in the first installment of the series I proposed a flow-sensitive typing solution to safety. To recap, in this model each instance of an owned type is guaranteed to be dropped only once. Which brings the question: how do we share access to an instance of an owned type? Option A is simple - we don’t. There is no sharing, you can",
+      "date": "2026-06-03",
+      "topics": [
+        "safety",
+        "formal-logic"
+      ],
+      "description_html": "<ul> <li><a href=\"https://ergeysay.me/safe-made-easy-pt2.html#intro\">Intro</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt2.html#motivating-example\">Motivating example</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt2.html#the-solution\">The solution</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt2.html#but-what-about-self-references\">But what about self-references?</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt2.html#states-of-aggregation\">States of aggregation</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt2.html#shattering-the-cycle\">Shattering the cycle</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt2.html#behind-the-scenes\">Behind the scenes</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt2.html#the-rules-so-far\">The rules so far</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt2.html#conclusion\">Conclusion</a></li> </ul> <h2>Intro</h2> <p>So, in the <a href=\"https://ergeysay.github.io/safe-made-easy-pt1.html\">first installment of the series</a> I proposed a flow-sensitive typing solution to safety.</p> <p>To recap, in this model each instance of an <em>owned</em> type is guaranteed to be dropped only once.</p> <p>Which brings the question: how do we <em>share access</em> to an instance of an owned type?</p> <ul> <li> <p>Option A is simple - we don’t. There is no sharing, you can…</p></li></ul>"
+    },
+    {
+      "link": "https://ergeysay.me/safe-made-easy-pt1.html",
+      "title": "Safe Made Easy Pt.1: Single Ownership is (Not) Optional",
+      "description": "Intro What it promises and what it doesn’t Motivating example The proposal Linear drops The formal background The rules so far Conclusion Intro This post introduces an approach to memory safety that I believe is more practical and more ergonomic than the available alternatives. It all started way back when, and was inspired by things I read and wrote: Attempts to bolt linear types on top of Rust (1) , (2) Leakpocalypse Verdagon’s post on Vale design and higher RAII A lot, and I mean A LOT, of Ty",
+      "date": "2026-05-26",
+      "topics": [],
+      "description_html": "<ul> <li><a href=\"https://ergeysay.me/safe-made-easy-pt1.html#intro\">Intro</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt1.html#what-it-promises-and-what-it-doesnt\">What it promises and what it doesn’t</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt1.html#motivating-example\">Motivating example</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt1.html#the-proposal\">The proposal</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt1.html#linear-drops\">Linear drops</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt1.html#the-formal-background\">The formal background</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt1.html#the-rules-so-far\">The rules so far</a></li> <li><a href=\"https://ergeysay.me/safe-made-easy-pt1.html#conclusion\">Conclusion</a></li> </ul> <h2>Intro</h2> <p>This post introduces an approach to memory safety that I believe is more practical and more ergonomic than the available alternatives.</p> <p>It all started way back when, and was inspired by things I read and wrote:</p> <ul> <li>Attempts to bolt linear types on top of Rust <a href=\"https://faultlore.com/blah/linear-rust/\">(1)</a>, <a href=\"https://blog.yoshuawuyts.com/linearity-and-control/\">(2)</a></li> <li><a href=\"https://faultlore.com/blah/everyone-poops/\">Leakpocalypse</a></li> <li>Verdagon’s post on <a href=\"https://verdagon.dev/blog/higher-raii-uses-linear-types\">Vale design and higher RAII</a></li> <li>A lot, and I mean A LOT, of Typ…</li></ul>"
+    }
+  ]
+}

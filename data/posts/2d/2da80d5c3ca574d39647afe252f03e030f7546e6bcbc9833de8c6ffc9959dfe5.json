@@ -1,0 +1,35 @@
+{
+  "url": "https://www.5error.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.5error.com/pid1-monolith-container/",
+      "title": "Initial RAM disk and PID 1 for monolith containers",
+      "description": "monolith started as a way to run Linux VMs on my Mac. It sits on top of Apple’s Virtualization.framework , and over time it grew three ways: monolith vm for a Linux machine to work in; monolith docker for a Colima-style Docker host, so the docker CLI on the Mac has somewhere to send its containers; monolith sandbox for running a repo I don’t trust, where only the repo is visible and the code can reach the internet but not my Mac or my network (still WIP). All of them work the same way underneath",
+      "date": "2026-11-10",
+      "topics": [
+        "virtualization",
+        "containers",
+        "docker"
+      ]
+    },
+    {
+      "link": "https://www.5error.com/file-systems/",
+      "title": "File Systems: The business of durability",
+      "description": "A few years ago I got on the MongoDB bandwagon. The pitch was scale: MongoDB was web scale, and I wanted my application ready for the internet, even if the first customers were going to be mates from the back streets of East Legon. I wrote the application and I wrote tests for it, and the tests failed in a way I could not explain. I called InsertOne , then called FindOne with the same id in the assertion, and nothing came back. The data I had just written was not there. This was before AI assist",
+      "date": "2026-10-20",
+      "topics": [
+        "mongodb",
+        "databases"
+      ]
+    },
+    {
+      "link": "https://www.5error.com/multi-tenant-dev-env/",
+      "title": "Building a Multi-Tenant Dev Environment",
+      "description": "Every engineering org that grows eventually hits the same bottleneck: testing changes in a shared dev environment becomes unreliable very quickly. Everyone deploying to the same environment means everyone stepping on each other’s data. When the frequency of deployments ticks up, the problem gets worse. With AI, people are able to create features faster, and it will continue to get worse. After each feature, you typically want to test a flow end to end, but someone else’s test just mutated the st",
+      "date": "2026-07-14",
+      "topics": [
+        "ai"
+      ]
+    }
+  ]
+}

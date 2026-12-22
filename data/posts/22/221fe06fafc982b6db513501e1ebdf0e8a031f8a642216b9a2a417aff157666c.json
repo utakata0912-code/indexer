@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.ambrosebs.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://blog.ambrosebs.com",
+      "title": "Destructuring with computed keys",
+      "description": "In Clojure you can destructure a map using an arbitrary expression as the key. For example, here kw is a local binding. ( let [ kw :key { a kw } { :key 1 }] a ) ;=> 1 Usually this syntax is demonstrated as {sym0 :kw0 sym1 :kw1 ...} , which doesn’t reveal that the keywords are actually in expression position , or an evaluation context . The reason why this more recognizable syntax works is because keyword literals are self-evaluating. ( let [{ a :key } { :key 1 }] a ) ;=> 1 The basic rule for exp",
+      "date": "2026-07-07",
+      "topics": [
+        "programming",
+        "syntax"
+      ],
+      "description_html": "<p>In Clojure you can destructure a map using an arbitrary expression as the key. For example, here <code>kw</code> is a local binding.</p> <pre><code>(let [kw :key\n      {a kw} {:key 1}]\n  a)\n;=&gt; 1\n</code></pre> <p>Usually this syntax is demonstrated as <code>{sym0 :kw0 sym1 :kw1 ...}</code>, which doesn’t reveal that the keywords are actually in <a href=\"https://en.wikipedia.org/wiki/Operational_semantics#Big-step_semantics\">expression position</a>, or an <a href=\"https://en.wikipedia.org/wiki/Operational_semantics#Reduction_semantics\">evaluation context</a>. The reason why this more recognizable syntax works is because keyword literals are self-evaluating.</p> <pre><code>(let [{a :key} {:key 1}]\n  a)\n;=&gt; 1\n</code></pre> <p>The basic rule for expanding these exp…</p>"
+    },
+    {
+      "link": "https://blog.ambrosebs.com/copilot-agents-clojure",
+      "title": "GitHub Copilot coding agent with Clojure",
+      "description": "Copilot coding agent is a service provided by GitHub that supervises Large Language Models within Actions runners to complete prompted coding tasks. Users can interact with the LLM using standard GitHub features like issue assignments, comments and pull request reviews, but also handy buttons littered across the UI (look for the cloud-surrounded >_ icon). While these familiar user controls make coding agents immediately accessible, what really sets this apart from other approaches is security .",
+      "date": "2025-12-10",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ],
+      "description_html": "<p>Copilot coding agent is a service provided by GitHub that supervises Large Language Models within Actions runners to complete prompted coding tasks. Users can interact with the LLM using standard GitHub features like issue assignments, comments and pull request reviews, but also handy buttons littered across the UI (look for the cloud-surrounded <code>&gt;_</code> icon).</p> <p>While these familiar user controls make coding agents immediately accessible, what really sets this apart from other approaches is <em>security</em>. A…</p>"
+    },
+    {
+      "link": "https://blog.ambrosebs.com/2025/04/20/optimizing-syntax-quote.html",
+      "title": "Optimizing syntax-quote",
+      "description": "Syntax-quote in Clojure is an expressive reader macro for constructing syntax. The library backtick demonstrates how to write syntax-quote as a macro. Both approaches are ripe for optimization—take these programs that both evaluate to [] : '` [] ;=> (clojure.core/apply ; clojure.core/vector ; (clojure.core/seq (clojure.core/concat))) ( macroexpand-1 ' ( backtick/syntax-quote [])) ;=> (clojure.core/vec (clojure.core/concat)) The reason syntax-quote’s expansion is so elaborate comes down to unquot",
+      "date": "2025-04-20",
+      "topics": [
+        "clojure",
+        "parsing",
+        "syntax"
+      ],
+      "description_html": "<p>Syntax-quote in Clojure is an expressive reader macro for constructing syntax. The library <a href=\"https://github.com/brandonbloom/backtick\">backtick</a> demonstrates how to write syntax-quote as a macro. Both approaches are ripe for optimization—take these programs that both evaluate to <code>[]</code>:</p> <pre><code>'`[]\n;=&gt; (clojure.core/apply\n;     clojure.core/vector\n;     (clojure.core/seq (clojure.core/concat)))\n\n(macroexpand-1 '(backtick/syntax-quote []))\n;=&gt; (clojure.core/vec (clojure.core/concat))\n</code></pre> <p>The reason syntax-quote’s expansion is so elaborate comes down to unquote-spl…</p>"
+    }
+  ]
+}

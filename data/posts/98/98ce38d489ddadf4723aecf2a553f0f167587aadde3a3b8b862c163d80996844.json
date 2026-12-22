@@ -1,0 +1,35 @@
+{
+  "url": "https://gregoire.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://gregoire.dev/writing/lockdep/",
+      "title": "Deadlock Detection Made Easy",
+      "description": "Introduction I recently implemented a deadlock detection algorithm in zag which turned out quite simple, and I thought I would describe it here. While deadlocks are fairly easy to avoid by taking care of following statically-defined lock orderings, there are often cases unaccounted for, especially in a kernel, where there are many layers of code and asynchronous events that could take locks. The Goal Our goal is to fundamentally detect cycles in a graph where the nodes are held lock classes and",
+      "date": "2026-11-17",
+      "topics": [],
+      "description_html": "<h2>Introduction</h2> <p>I recently implemented a deadlock detection algorithm in <a href=\"https://gregoire.dev/zag\">zag</a> which turned out quite simple, and I thought I would describe it here. While deadlocks are fairly easy to avoid by taking care of following statically-defined lock orderings, there are often cases unaccounted for, especially in a kernel, where there are many layers of code and asynchronous events that could take locks.</p> <h2>The Goal</h2> <p>Our goal is to fundamentally detect cycles in a graph where the nodes are held lock <em>classes</em> and…</p>"
+    },
+    {
+      "link": "https://gregoire.dev/writing/gus/",
+      "title": "FreeBSD GUS",
+      "description": "Introduction FreeBSD has a pretty neat safe memory reclamation scheme (something akin to RCU), that's also been adopted by XNU that hasn't really been well-documented outside of code comments, and I thought it would've been interesting to write about it. What safe memory reclamation is all about The problem of safe memory reclamation (SMR) shows up notably when working with lock-free data structures. Lock-free data structures are the bread and butter of modern scalability in operating systems, a",
+      "date": "2026-10-02",
+      "topics": [
+        "concurrency",
+        "fault-tolerance"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>FreeBSD has a pretty neat safe memory reclamation scheme (something akin to RCU), that's also been adopted by XNU that hasn't really been well-documented outside of code comments, and I thought it would've been interesting to write about it.</p> <h2>What safe memory reclamation is all about</h2> <p>The problem of <em>safe memory reclamation</em> (SMR) shows up notably when working with lock-free data structures. Lock-free data structures are the bread and butter of modern scalability in operating systems, a…</p>"
+    },
+    {
+      "link": "https://gregoire.dev/writing/zig-traits/",
+      "title": "Poor man's traits in Zig",
+      "description": "Zig is a pretty nice programming language, but it unfortunately does not support compiler-enforced interfaces or traits. Instead, the language relies on duck typing to operate on generic types. Luckily, Zig supports static reflection and compile-time code evaluation, so it is quite easy to implement \"Poor man's traits\": /// Asserts that a given type `T` matches the schema declared by `I`. /// This includes public methods and fields. pub fn assert_interface ( T : type , I : type ) void { const ti",
+      "date": "2026-09-09",
+      "topics": [
+        "zig",
+        "type-systems"
+      ],
+      "description_html": "<p>Zig is a pretty nice programming language, but it unfortunately does not support compiler-enforced interfaces or traits. Instead, the language relies on duck typing to operate on generic types.</p> <p>Luckily, Zig supports static reflection and compile-time code evaluation, so it is quite easy to implement \"Poor man's traits\":</p> <pre><code>/// Asserts that a given type `T` matches the schema declared by `I`.\n/// This includes public methods and fields.\npub fn assert_interface(T: type, I: type) void {\n    const tinfo =…</code></pre>"
+    }
+  ]
+}

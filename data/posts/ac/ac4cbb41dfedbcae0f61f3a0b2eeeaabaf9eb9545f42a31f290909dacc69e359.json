@@ -1,0 +1,36 @@
+{
+  "url": "https://kroon.email/site/en/index.xml",
+  "posts": [
+    {
+      "link": "https://kroon.email/site/en/posts/2026/12/endeavouros-laptop-security/",
+      "title": "EndeavourOS Laptop Security",
+      "description": "In anticipation of my new laptop I ordered, on which I intend to install EndeavourOS , I decided to figure how to properly configure a few security features: Secure Boot, using systemd-boot , systemd-ukify , sbctl , and dracut-ukify , to add boot security; LUKS2 with TPM+PIN and/or FIDO2+PIN, to strengthen FDE; PAM U2F+PIN, to ease logging in (using PAM auth sufficient ); USBGuard, to stop non-allowlisted USB devices from working, thwarting physical BadUSB-like attacks; Linux Kernel Runtime Guar",
+      "date": "2026-12-07",
+      "topics": [
+        "security",
+        "secure-boot"
+      ],
+      "description_html": " <p>In anticipation of my new laptop I ordered, on which I intend to install <a href=\"https://endeavouros.com/\">EndeavourOS</a>, I decided to figure how to properly configure a few security features:</p> <ul> <li> <p>Secure Boot, using <a href=\"https://systemd.io/BOOT/\">systemd-boot</a>, <a href=\"https://www.freedesktop.org/software/systemd/man/latest/ukify.html\">systemd-ukify</a>, <a href=\"https://github.com/Foxboron/sbctl\">sbctl</a>, and <a href=\"https://aur.archlinux.org/packages/dracut-ukify\">dracut-ukify</a>, to add boot security;</p> </li> <li> <p><a href=\"https://gitlab.com/cryptsetup/cryptsetup/blob/master/README.md\">LUKS2</a> with TPM+PIN and/or FIDO2+PIN, to strengthen FDE;</p> </li> <li> <p>PAM U2F+PIN, to ease logging in (using PAM <code>auth sufficient</code>);</p> </li> <li> <p>USBGuard, to stop non-allowlisted USB devices from working, thwarting physical BadUSB-like attacks;</p> </li> <li> <p>Linux Kernel Runtime Guard (LKR…</p></li></ul>"
+    },
+    {
+      "link": "https://kroon.email/site/en/posts/2026/03/htb-interpreter/",
+      "title": "Hack The Box: Interpreter",
+      "description": "mairon $ echo 10.129.12.179 interpreter.htb | sudo tee -a /etc/hosts mairon $ rustscan -a interpreter.htb --ulimit 5000 -- -Pn -n -v --open -A -sCV | tee ~/htb/interpreter/rustscan.txt .----. .-. .-. .----..---. .----. .---. .--. .-. .-. | {} }| { } |{ {__ {_ _}{ {__ / ___} / {} \\ | `| | | .-. \\| {_} |.-._} } | | .-._} }\\ }/ /\\ \\| |\\ | `-' `-'`-----'`----' `-' `----' `---' `-' `-'`-' `-' The Modern Day Port Scanner. ________________________________________ : http://discord.skerritt.blog : : http",
+      "date": "2026-12-01",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <pre><code>mairon $ echo 10.129.12.179 interpreter.htb | sudo tee -a /etc/hosts</code></pre> <pre><code>mairon $ rustscan -a interpreter.htb --ulimit 5000 -- -Pn -n -v --open -A -sCV | tee ~/htb/interpreter/rustscan.txt\n.----. .-. .-. .----..---.  .----. .---.   .--.  .-. .-.\n| {}  }| { } |{ {__ {_   _}{ {__  /  ___} / {} \\ |  `| |\n| .-. \\| {_} |.-._} } | |  .-._} }\\     }/  /\\  \\| |\\  |\n`-' `-'`-----'`----'  `-'  `----'  `---' `-'  `-'`-' `-'\nThe Modern Day Port Scanner.\n________________________________________\n: http://discord.skerritt.blog         :\n: http…</code></pre>"
+    },
+    {
+      "link": "https://kroon.email/site/en/posts/2026/03/htb-cctv/",
+      "title": "Hack The Box: CCTV",
+      "description": "mairon $ echo 10.129.12.97 | sudo tee -a cctv.htb mairon $ rustscan -a cctv.htb --ulimit 5000 -- -Pn -n -v --open -A -sCV | tee ~/htb/cctv/rustscan .txt .----. .-. .-. .----..---. .----. .---. .--. .-. .-. | {} }| { } |{ {__ {_ _}{ {__ / ___} / {} \\ | `| | | .-. \\| {_} |.-._} } | | .-._} }\\ }/ /\\ \\| |\\ | `-' `-'`-----'`----' `-' `----' `---' `-' `-'`-' `-' The Modern Day Port Scanner. ________________________________________ : http://discord.skerritt.blog : : https://github.com/RustScan/RustScan",
+      "date": "2026-12-01",
+      "topics": [
+        "rust"
+      ],
+      "description_html": " <pre><code>mairon $ echo 10.129.12.97 | sudo tee -a cctv.htb\n</code></pre> <pre><code>mairon $ rustscan -a cctv.htb --ulimit 5000 -- -Pn -n -v --open -A -sCV | tee ~/htb/cctv/rustscan\n.txt\n.----. .-. .-. .----..---.  .----. .---.   .--.  .-. .-.\n| {}  }| { } |{ {__ {_   _}{ {__  /  ___} / {} \\ |  `| |\n| .-. \\| {_} |.-._} } | |  .-._} }\\     }/  /\\  \\| |\\  |\n`-' `-'`-----'`----'  `-'  `----'  `---' `-'  `-'`-' `-'\nThe Modern Day Port Scanner.\n________________________________________\n: http://discord.skerritt.blog         :\n: https://github.com/RustScan/RustScan…</code></pre>"
+    }
+  ]
+}

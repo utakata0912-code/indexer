@@ -1,0 +1,39 @@
+{
+  "url": "https://blog.jak-linux.org/post/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.jak-linux.org/2026/11/23/apt-core-json/",
+      "title": "Introducing apt-core-json",
+      "description": "Today I finalized apt-core-json, the first in a new set of core libraries for APT to bring APT into the new decade, following the latest C++23 standard, with a focus on memory safety, absurd amounts of template metaprogramming, std::expected , and of course: coroutines and event loops, leading to a Varlink library as the next big deliverable. The running joke is that the “Core” stands for “ Cor outines and E vent Loop”. The JSON library was one of the first things needed for a Varlink library. J",
+      "date": "2026-11-23",
+      "topics": [
+        "json",
+        "c++",
+        "cpu-cores"
+      ],
+      "description_html": "<p>Today I finalized apt-core-json, the first in a new set of core libraries for APT to bring APT into the new decade, following the latest C++23 standard, with a focus on memory safety, absurd amounts of template metaprogramming, <code>std::expected</code>, and of course: coroutines and event loops, leading to a Varlink library as the next big deliverable. The running joke is that the “Core” stands for “<em>Cor</em>outines and <em>E</em>vent Loop”.</p> <p>The JSON library was one of the first things needed for a Varlink library. JSON…</p>"
+    },
+    {
+      "link": "https://blog.jak-linux.org/2026/07/03/openssl-pandemic/",
+      "title": "The pandemic of incomplete OpenSSL error handling",
+      "description": "Recently a person reported a bug in APT saying that TLS is failing on FIPS systems with MD5 errors, and suggested we call ERR_clear_error() around TLS operations. Like any serious software engineer would do, I said No. Just because one component failed to handle its errors does not mean I can go around and discard all errors in another place - the program should have failed earlier (or discarded the error when it was determined to be safe). Little did I know that people have for years been using",
+      "date": "2026-07-03",
+      "topics": [
+        "error-handling",
+        "tls"
+      ],
+      "description_html": " <p>Recently a person reported a bug in APT saying that TLS is failing on FIPS systems with MD5 errors, and suggested we call <code>ERR_clear_error()</code> around TLS operations.</p> <p>Like any serious software engineer would do, I said No. Just because one component failed to handle its errors does not mean I can go around and discard all errors in another place - the program should have failed earlier (or discarded the error when it was determined to be safe).</p> <p>Little did I know that people have for years been using…</p>"
+    },
+    {
+      "link": "https://blog.jak-linux.org/2025/10/18/sound-removals/",
+      "title": "Sound Removals",
+      "description": "Problem statement Currently if you have an automatically installed package A (= 1) where A (= 1) Depends B (= 1) A (= 2) Depends B (= 2) and you upgrade B from 1 to 2; then you can: Remove A (= 1) Upgrade A to version 2 If A was installed by a chain initiated by Recommends (say X Rec Y, Y Depends A), the solver sometimes preferred removing A (and anything depending on it until it got). I have a fix pending to introduce eager Recommends which fixes the practical case, but this is still not sound",
+      "date": "2025-10-18",
+      "topics": [
+        "dependency-management",
+        "package-managers"
+      ],
+      "description_html": " <h2>Problem statement</h2> <p>Currently if you have an automatically installed package A (= 1) where</p> <ul> <li>A (= 1) Depends B (= 1)</li> <li>A (= 2) Depends B (= 2)</li> </ul> <p>and you upgrade B from 1 to 2; then you can:</p> <ol> <li>Remove A (= 1)</li> <li>Upgrade A to version 2</li> </ol> <p>If A was installed by a chain initiated by Recommends (say X Rec Y, Y Depends A), the solver sometimes preferred removing A (and anything depending on it until it got).</p> <p>I have a fix pending to introduce eager Recommends which fixes the practical case, but this is still not <em>sound</em>.</p>…"
+    }
+  ]
+}

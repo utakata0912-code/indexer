@@ -1,0 +1,36 @@
+{
+  "url": "https://changyi.fun/index.xml",
+  "posts": [
+    {
+      "link": "https://changyi.fun/posts/attention-arithmetic-intensity/",
+      "title": "[Tech] Why MLA and MTP Fight Each Other: Attention Through Arithmetic Intensity",
+      "description": "Reduce MHA to its arithmetic intensity and you get exactly 1. GQA, MQA and MLA come out just as clean -- head counts and nothing else. That last constant is what puts MLA at odds with MTP.",
+      "date": "2026-08-10",
+      "topics": [],
+      "description_html": "Reduce MHA to its arithmetic intensity and you get exactly 1. GQA, MQA and MLA come out just as clean -- head counts and nothing else. That last constant is what puts MLA at odds with MTP."
+    },
+    {
+      "link": "https://changyi.fun/posts/hackathon-agent-collab/",
+      "title": "The Bitter Lesson of Agentic Collaboration (24h Hackathon Takeaways)",
+      "description": "TL;DR : Agent execution comes down to one question — how do you sensibly parallelize a single task across multiple agents? That’s the Bitter Lesson playing out at the collaboration layer, and it’s what 24 hours at a hackathon made obvious to me. I recently spent 24 hours at a hackathon, and the more I think about it, the more convinced I am that the collaboration model in the agentic era is genuinely different from the pre-agent one . This post is less a conclusion than a list of directions I th",
+      "date": "2026-06-23",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<blockquote> <p><strong>TL;DR</strong>: Agent execution comes down to one question — how do you sensibly parallelize a <em>single task</em> across multiple agents? That’s the Bitter Lesson playing out at the collaboration layer, and it’s what 24 hours at a hackathon made obvious to me.</p> </blockquote> <p>I recently spent 24 hours at a hackathon, and the more I think about it, the more convinced I am that <strong>the collaboration model in the agentic era is genuinely different from the pre-agent one</strong>. This post is less a conclusion than a list of directions I thin…</p>"
+    },
+    {
+      "link": "https://changyi.fun/posts/delta-weight-sync/",
+      "title": "[Tech] Delta Weight Sync: When RL's Weight Sync Stops Being a Network Problem",
+      "description": "TL;DR In LLM RL post-training, every optimizer step on the trainer has to push fresh weights into the inference engine doing rollouts. Under a disaggregated training/inference architecture, this has long been treated as a problem that demands high-bandwidth RDMA — sync cost scales linearly with model size and tends to dominate the sync phase. In the first half of 2026, three independent threads — academic, industrial, and open-source — converged on the same observation: after one RL step, only a",
+      "date": "2026-06-18",
+      "topics": [
+        "machine-learning",
+        "llms",
+        "multi-threading"
+      ],
+      "description_html": "<p><strong>TL;DR</strong></p> <p>In LLM RL post-training, every optimizer step on the trainer has to push fresh weights into the inference engine doing rollouts. Under a disaggregated training/inference architecture, this has long been treated as a problem that demands high-bandwidth RDMA — sync cost scales linearly with model size and tends to dominate the sync phase.</p> <p>In the first half of 2026, three independent threads — academic, industrial, and open-source — converged on the same observation: <strong>after one RL step, only a…</strong></p>"
+    }
+  ]
+}

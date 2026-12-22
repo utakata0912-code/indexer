@@ -1,0 +1,37 @@
+{
+  "url": "https://www.amitmerchant.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/",
+      "title": "The Problem With Assuming a Timed-Out Process Is Dead",
+      "description": "When working with child processes in Node.js, it’s quite common to put a timeout on a process. After all, you don’t want a process running indefinitely and consuming resources. Something like this is usually enough: import { spawn } from ' node:child_process ' ; const child = spawn ( ' node ' , [ ' long-running-task.js ' ], { timeout : 5000 , }); This tells Node.js to send a termination signal if the process hasn’t finished within five seconds. But here’s something worth thinking about. Does a t",
+      "date": "2026-12-10",
+      "topics": [
+        "unix-processes",
+        "outages"
+      ],
+      "description_html": "<p>When working with child processes in Node.js, it’s quite common to put a timeout on a process. After all, you don’t want a process running indefinitely and consuming resources.</p> <p>Something like this is usually enough:</p> <pre><code>import { spawn } from 'node:child_process';\n\nconst child = spawn('node', ['long-running-task.js'], {\n    timeout: 5000,\n});\n</code></pre> <p>This tells Node.js to send a termination signal if the process hasn’t finished within five seconds.</p> <p>But here’s something worth thinking about.</p> <p><strong>Does a timeout actuall…</strong></p>"
+    },
+    {
+      "link": "https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust/",
+      "title": "If AI can write Rust, why do we need Laravel Rust?",
+      "description": "There’s an interesting conversation happening around software development these days. We’ve reached a point where you can ask an AI coding agent to build something in a programming language you barely know. It can read the documentation, install dependencies, write the code, wire things together and get an application running. You don’t necessarily need to understand every language or framework before building something with it anymore. In fact, a common discourse these days among the developer",
+      "date": "2026-12-02",
+      "topics": [
+        "rust",
+        "ai-coding"
+      ],
+      "description_html": "<p>There’s an interesting conversation happening around software development these days.</p> <p>We’ve reached a point where you can ask an AI coding agent to build something in a programming language you barely know. It can read the documentation, install dependencies, write the code, wire things together and get an application running.</p> <p>You don’t necessarily need to understand every language or framework before building something with it anymore.</p> <p>In fact, a common discourse these days among the developer…</p>"
+    },
+    {
+      "link": "https://www.amitmerchant.com/javascript-runtime-is-a-long-term-bet/",
+      "title": "A JavaScript Runtime Is a Long-Term Bet",
+      "description": "Imagine starting a new JavaScript project today. You have a few choices when it comes to the runtime. Node.js is the obvious, established option. Deno offers a different approach to JavaScript and TypeScript development. Bun promises a faster, all-in-one developer experience. You might compare their performance, compatibility, built-in APIs, tooling and deployment options before settling on one. These are all reasonable things to consider. But there’s another question that probably doesn’t come",
+      "date": "2026-12-01",
+      "topics": [
+        "javascript"
+      ],
+      "description_html": "<p>Imagine starting a new JavaScript project today. You have a few choices when it comes to the runtime.</p> <p>Node.js is the obvious, established option. <a href=\"https://www.amitmerchant.com/node-vs-deno-breakdown/\">Deno</a> offers a different approach to JavaScript and TypeScript development. Bun promises a faster, all-in-one developer experience.</p> <p>You might compare their performance, compatibility, built-in APIs, tooling and deployment options before settling on one.</p> <p>These are all reasonable things to consider.</p> <p>But there’s another question that probably doesn’t come…</p>"
+    }
+  ]
+}

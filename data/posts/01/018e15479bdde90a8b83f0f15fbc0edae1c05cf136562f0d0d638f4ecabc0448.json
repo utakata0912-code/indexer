@@ -1,0 +1,30 @@
+{
+  "url": "https://rubin.io/atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": null,
+      "description": null,
+      "date": "2026-12-18",
+      "topics": []
+    },
+    {
+      "link": null,
+      "title": "SHRINCS, wallet behavior and block capacity",
+      "description": "I wanted to evaluate the behavioral assumption behind SHRINCS . If I give you a key which can sign either statefully or statelessly, how often are you going to do each? How many payments can we fit in a block as a function of your answer? A related question occurred to me. How often do you already know, when you generate the address, that you’ll never sign statefully? This reminded me of a discussion we had in 2020. I wrote Taproot (and graftroot) complexity with a group of other contributors. W",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>I wanted to evaluate the behavioral assumption behind <a href=\"https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md\">SHRINCS</a>. If I give you a key which can sign either statefully or statelessly, how often are you going to do each? How many payments can we fit in a block as a function of your answer?</p> <p>A related question occurred to me. How often do you already know, when you generate the address, that you’ll <em>never</em> sign statefully?</p> <p>This reminded me of a discussion we had in 2020. I wrote <a href=\"https://mirror.b10c.me/lists/bitcoindev/CAH5Bsr1vZ_T_4REUriwJ-1gTMN35g3yjEAzq1RYx6xALhtT2RA@mail.gmail.com/T/\">Taproot (and graftroot) complexity</a> with a group of other contributors. We…</p>"
+    },
+    {
+      "link": null,
+      "title": "SHRINCS: How to 'Splain your RandGen",
+      "description": "Suppose I hand my hardware wallet a PSBT with one of my SHRINCS public keys, but the key origin information is missing. How did I generate that key? I’d like my wallet to be able to tell me “account 7, change, child 42, unbalanced tree of depth 31” with one AES decryption. It should then take one SHRINCS key generation to check the answer. Following the discussion of deriving SHRINCS keys from a BIP39 seed , I think we can get that reverse lookup for zero additional witness bytes. The trick is t",
+      "date": "2026-12-18",
+      "topics": [
+        "public-key-crypto"
+      ],
+      "description_html": "<p>Suppose I hand my hardware wallet a PSBT with one of my SHRINCS public keys, but the key origin information is missing. How did I generate that key?</p> <p>I’d like my wallet to be able to tell me “account 7, change, child 42, unbalanced tree of depth 31” with one AES decryption. It should then take one SHRINCS key generation to check the answer.</p> <p>Following <a href=\"https://delvingbitcoin.org/t/deriving-shrincs-keys-from-a-bip39-seed-phrase/3583\">the discussion of deriving SHRINCS keys from a BIP39 seed</a>, I think we can get that reverse lookup for zero additional witness bytes. The trick is to…</p>"
+    }
+  ]
+}

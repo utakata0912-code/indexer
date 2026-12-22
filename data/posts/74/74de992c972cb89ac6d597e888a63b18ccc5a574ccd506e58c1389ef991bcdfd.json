@@ -1,0 +1,37 @@
+{
+  "url": "https://hitchcock.dev/rss/",
+  "posts": [
+    {
+      "link": "https://hitchcock.dev/if-your-rag-candidate-says-cosine-similarity-first-end-the-interview/",
+      "title": "If your RAG candidate says \"cosine similarity\" first, end the interview",
+      "description": "If your RAG candidate says \"cosine similarity\" before asking what the queries look like, end the interview. I do not mean that as a punchline. The order is telling you something. A candidate who reaches for the embedding model before they reach for the query log is solving a problem they read about, not the one in front of them. Last week I wrote about how retrieval quietly fails. Vector search is a primitive, not a search engine, and the systems that hold up under real traffic hybridize, route,",
+      "date": "2026-05-18",
+      "topics": [
+        "embeddings"
+      ],
+      "description_html": "<img src=\"https://hitchcock.dev/content/images/2026/05/Gemini_Generated_Image_fucp9wfucp9wfucp.png\" alt=\"If your RAG candidate says &quot;cosine similarity&quot; first, end the interview\"><p>If your RAG candidate says \"cosine similarity\" before asking what the queries look like, end the interview.</p><p>I do not mean that as a punchline. The order is telling you something. A candidate who reaches for the embedding model before they reach for the query log is solving a problem they read about, not the one in front of them.</p><p>Last week I wrote about how retrieval quietly fails. Vector search is a primitive, not a search engine, and the systems that hold up under real traffic hybridize, route, a…</p>"
+    },
+    {
+      "link": "https://hitchcock.dev/building-rag-retrieval-that-doesnt-quietly-fail-on-keywords/",
+      "title": "Building RAG retrieval that doesn't quietly fail on keywords",
+      "description": "The views and opinions expressed here are my own and do not reflect those of my employer. A few months ago I built a quick prototype. Semantic search over a stack of internal documentation and ticket history. The usual recipe: chunk, embed, throw it in pgvector, expose a small API, post a link in a team channel. Within two days, a colleague tried to find a specific ticket by its identifier (something like JOB-1245-RB ) and got back a confidently ranked list of completely unrelated results. The a",
+      "date": "2026-05-11",
+      "topics": [
+        "search",
+        "natural-language-processing"
+      ],
+      "description_html": "<img src=\"https://hitchcock.dev/content/images/2026/05/Gemini_Generated_Image_5cts4u5cts4u5cts.png\" alt=\"Building RAG retrieval that doesn't quietly fail on keywords\"><p><em>The views and opinions expressed here are my own and do not reflect those of my employer.</em></p><p>A few months ago I built a quick prototype. Semantic search over a stack of internal documentation and ticket history. The usual recipe: chunk, embed, throw it in pgvector, expose a small API, post a link in a team channel.</p><p>Within two days, a colleague tried to find a specific ticket by its identifier (something like <code>JOB-1245-RB</code>) and got back a confidently ranked list of completely unrelated results. The actu…</p>"
+    },
+    {
+      "link": "https://hitchcock.dev/ai-dev-tools-multi-project-problem/",
+      "title": "AI Dev Tools Keep Shipping Like Every Engineer Has One Project",
+      "description": "I tried setting up claude-cognitive last week — an attention-based working-memory layer for Claude Code that promises persistent context across sessions on large codebases. The setup guide said fifteen minutes. It took three hours. The bug count was small. The pattern behind the bugs is what I want to write about, because this is now the dominant failure mode I see across this generation of AI dev infrastructure: defaults written for the author's one project, on the author's one machine, with no",
+      "date": "2026-01-08",
+      "topics": [
+        "ai-coding",
+        "using-ai"
+      ],
+      "description_html": "<img src=\"https://hitchcock.dev/content/images/2026/01/claude_cognifitive_header.jpg\" alt=\"AI Dev Tools Keep Shipping Like Every Engineer Has One Project\"><p>I tried setting up <code>claude-cognitive</code> last week — an attention-based working-memory layer for Claude Code that promises persistent context across sessions on large codebases. The setup guide said fifteen minutes. It took three hours.</p><p>The bug count was small. The pattern behind the bugs is what I want to write about, because this is now the dominant failure mode I see across this generation of AI dev infrastructure: defaults written for the author's one project, on the author's one machine, with no…</p>"
+    }
+  ]
+}

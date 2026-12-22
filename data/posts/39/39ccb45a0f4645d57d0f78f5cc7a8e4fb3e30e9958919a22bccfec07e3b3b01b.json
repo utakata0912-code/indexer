@@ -1,0 +1,36 @@
+{
+  "url": "https://joecotellese.com/index.xml",
+  "posts": [
+    {
+      "link": "https://joecotellese.com/posts/claude-code-explore-agent-haiku/",
+      "title": "Claude Code Explore Agent Doesn't Run Haiku. Mine Ran Opus.",
+      "description": "I had this long-held belief that Claude Code used Haiku for the Explore agent. I don’t know where I picked it up. Tribal knowledge on Reddit, maybe? In any case, it wasn’t (or it was, and isn’t any longer). And it’s been checkable the whole time, on my machine. Here’s what finally made me look. Spotify’s engineering blog published a piece last week titled “Portal by Spotify cut my Claude Code token usage by 90%.” I read it twice. The diagnosis is exactly right.",
+      "date": "2026-09-09",
+      "topics": [
+        "claude-code"
+      ],
+      "description_html": "<p>I had this long-held belief that Claude Code used Haiku for the Explore agent. I don’t know where I picked it up. Tribal knowledge on Reddit, maybe? In any case, it wasn’t (or it was, and isn’t any longer).</p> <p>And it’s been checkable the whole time, on my machine.</p> <p>Here’s what finally made me look. Spotify’s engineering blog published a piece last week titled <a href=\"https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90\">“Portal by Spotify cut my Claude Code token usage by 90%.”</a> I read it twice. The diagnosis is exactly right.</p>"
+    },
+    {
+      "link": "https://joecotellese.com/posts/steering-claude-code-bluf/",
+      "title": "Opus 5 Made Claude Code Chatty. Three Changes Reined It In.",
+      "description": "Executive summary BLUF: Opus 5 explains too much. I got the answer back at the top of the response with three changes: a tone section in CLAUDE.md , a one-line hook that re-points at it every turn, and turning Claude Code’s focus mode off. The tone section does the heavy lifting. No preamble, no recap, no tool-call narration, plus one test that catches filler generically: if a sentence would fit unchanged in a different conversation, cut it. The hook exists because CLAUDE.md fades over a long se",
+      "date": "2026-07-31",
+      "topics": [
+        "llms",
+        "claude-code"
+      ],
+      "description_html": "<h2>Executive summary</h2> <p><strong>BLUF: Opus 5 explains too much. I got the answer back at the top of the response with three changes: a tone section in <code>CLAUDE.md</code>, a one-line hook that re-points at it every turn, and turning Claude Code’s focus mode off.</strong></p> <ul> <li><strong>The tone section</strong> does the heavy lifting. No preamble, no recap, no tool-call narration, plus one test that catches filler generically: if a sentence would fit unchanged in a different conversation, cut it.</li> <li><strong>The hook</strong> exists because <code>CLAUDE.md</code> fades over a long ses…</li></ul>"
+    },
+    {
+      "link": "https://joecotellese.com/posts/deleting-my-claude-code-config/",
+      "title": "I Spent Months Tuning My AI Config. Last Week I Deleted Most of It.",
+      "description": "I live in an old house. I love it. The history, the details nobody bothers with anymore, the fact that it has a story. It is also never finished. One year it’s swapping out fixtures that were never designed for LED bulbs. Another it’s dragging a 1960s kitchen into this century. This summer it’s painting the wood siding. Again. None of that means the house was built wrong. It means the world around it kept moving. Some of the work is maintenance you do on a schedule. Some of it is tearing out a w",
+      "date": "2026-07-26",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "<p>I live in an old house. I love it. The history, the details nobody bothers with anymore, the fact that it has a story.</p> <p>It is also never finished.</p> <p>One year it’s swapping out fixtures that were never designed for LED bulbs. Another it’s dragging a 1960s kitchen into this century. This summer it’s painting the wood siding. Again.</p> <p>None of that means the house was built wrong. It means the world around it kept moving. Some of the work is maintenance you do on a schedule. Some of it is tearing out a w…</p>"
+    }
+  ]
+}

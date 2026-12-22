@@ -1,0 +1,39 @@
+{
+  "url": "https://maknee.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://maknee.github.io/blog/2026/CudaMemcpy/",
+      "title": "cudamemcpy-tuner: cudaMemcpying up to 5x faster on a B300",
+      "description": "I built cudamemcpy-tuner , a tool that can improve pageable copies between the CPU and GPU up to 5x faster without requiring any modifications to the original application No AI was used in writing. AI was used for visualizations and graphs . Here are some instances where one can see a speedup: # Copying tensors a = np . zeros (( 1024 , 3 , 224 , 224 ), dtype = np . float32 ) b = torch . from_numpy ( a ). to ( \" cuda \" ) c = jax . device_put ( a ) # Huggingface model loading model = AutoModel . f",
+      "date": "2026-11-15",
+      "topics": [
+        "performance",
+        "gpu",
+        "cuda"
+      ],
+      "description_html": "<p>I built <code>cudamemcpy-tuner</code>, a tool that can improve pageable copies between the CPU and GPU up to 5x faster without requiring any modifications to the original applicationNo AI was used in writing. AI was used for visualizations and graphs.</p> <p>Here are some instances where one can see a speedup:</p> <pre><code># Copying tensors a = np.zeros((1024, 3, 224, 224), dtype=np.float32) b = torch.from_numpy(a).to(\"cuda\") c = jax.device_put(a) # Huggingface model loading model = AutoModel.from_pretrained(\"Qwen/Qwen3-8B\", de…</code></pre>"
+    },
+    {
+      "link": "https://maknee.github.io/blog/2026/Cuda-Checkpointing/",
+      "title": "Making CUDA Checkpointing 15x Faster on a B300: A Worklog",
+      "description": "Henry Zhu and Vimarsh Sathia GPU Checkpointing GPU checkpointing lets an application save its GPU state and later pick up where it left off. This gives us more flexibility in how we run application on top of GPUs. An inference service can release them during quiet periods and resume when traffic returns Modal: Serverless GPU scaling Doubleword: Faster SGLang cold starts Cedana: GPU checkpointing and migration with CRIU . We wanted to see how far we could push GPU checkpointing and restore out of",
+      "date": "2026-11-02",
+      "topics": [
+        "gpu",
+        "cuda"
+      ],
+      "description_html": " <p><em><a href=\"https://maknee.github.io/\">Henry Zhu</a> and <a href=\"https://vimarsh.me/\">Vimarsh Sathia</a></em></p> <h1>GPU Checkpointing</h1> <p>GPU checkpointing lets an application save its GPU state and later pick up where it left off. This gives us more flexibility in how we run application on top of GPUs. An inference service can release them during quiet periods and resume when traffic returns <a href=\"https://modal.com/blog/truly-serverless-gpus\">Modal: Serverless GPU scaling</a><br> <a href=\"https://blog.doubleword.ai/fast-sglang-starts\">Doubleword: Faster SGLang cold starts</a><br> <a href=\"https://cedana.com/blog/criu-gpu-checkpointing/\">Cedana: GPU checkpointing and migration with CRIU</a> .</p> <p>We wanted to see how far we could push GPU checkpointing and restore out of…</p>"
+    },
+    {
+      "link": "https://maknee.github.io/blog/2026/NVIDIA-TileIR-Internals-from-CuTile-to-MLIR-LLVM-to-SASS/",
+      "title": "NVIDIA TileIR Internals: from CuTile to MLIR/LLVM to SASS",
+      "description": "In this post, we’ll dig deep into how TileIR works, from how it generates instructions to analyzing its different passes. We’ll trace how a Mixture-of-Experts (MoE) kernel written in CuTile gets compiled down through cuda_tile → nv_tileaa → nv_tileas → NVVM → LLVM → SASS. Here’s what to expect: What is CuTile? — The tile-centric programming model Running Example — An MoE kernel we’ll trace through every stage The Dialects — From cuda_tile through nv_tileaa and nv_tileas to NVVM/LLVM The Passes —",
+      "date": "2026-01-30",
+      "topics": [
+        "cuda",
+        "nvidia"
+      ],
+      "description_html": "<p>In this post, we’ll dig deep into how TileIR works, from how it generates instructions to analyzing its different passes. We’ll trace how a Mixture-of-Experts (MoE) kernel written in CuTile gets compiled down through <code>cuda_tile</code> → <code>nv_tileaa</code> → <code>nv_tileas</code> → NVVM → LLVM → SASS.</p> <p>Here’s what to expect:</p> <ul> <li><a href=\"https://maknee.github.io/blog/2026/NVIDIA-TileIR-Internals-from-CuTile-to-MLIR-LLVM-to-SASS/#what-is-cutile\"><strong>What is CuTile?</strong></a> — The tile-centric programming model</li> <li><a href=\"https://maknee.github.io/blog/2026/NVIDIA-TileIR-Internals-from-CuTile-to-MLIR-LLVM-to-SASS/#running-example-moe-kernel\"><strong>Running Example</strong></a> — An MoE kernel we’ll trace through every stage</li> <li><a href=\"https://maknee.github.io/blog/2026/NVIDIA-TileIR-Internals-from-CuTile-to-MLIR-LLVM-to-SASS/#the-dialects\"><strong>The Dialects</strong></a> — From <code>cuda_tile</code> through <code>nv_tileaa</code> and <code>nv_tileas</code> to NVVM/LLVM</li> <li><a href=\"https://maknee.github.io/blog/2026/NVIDIA-TileIR-Internals-from-CuTile-to-MLIR-LLVM-to-SASS/#the-passes\"><strong>The Passes</strong></a> —…</li></ul>"
+    }
+  ]
+}

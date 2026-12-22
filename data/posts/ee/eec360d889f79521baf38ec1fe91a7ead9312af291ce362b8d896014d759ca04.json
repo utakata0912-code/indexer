@@ -1,0 +1,33 @@
+{
+  "url": "https://egahlin.github.io/feed",
+  "posts": [
+    {
+      "link": "https://egahlin.github.io/2026/05/26/whats-new-in-jdk-26-27.html",
+      "title": "JDK 26-27: What’s new in JFR",
+      "description": "In JDK 26 , the focus shifted to maintenance and bug fixes, some of which were also backported to JDK 25 . Still, a few enhancements were added in JDK 26 , and a new JEP was introduced in JDK 27 . JDK 26 The jdk.ClassDefine event now has a source field that contains the location from which the class was loaded. This is useful for auditing purposes or for determining from which JAR file a class was loaded. jdk.ClassDefine { startTime = 01:58:57.947 (2026-05-24) definedClass = java2d.demos.Transfo",
+      "date": "2026-05-26",
+      "topics": [
+        "java"
+      ]
+    },
+    {
+      "link": "https://egahlin.github.io/2025/05/31/whats-new-in-jdk-25.html",
+      "title": "What’s new for JFR in JDK 25",
+      "description": "JDK 25 , to be released on September 16 , is set to include three new Java Enhancement Proposals (JEPs) for JFR and several enhancements to the jdk.jfr API and the jfr command . JEP 518: JFR Cooperative Sampling JEP 518: JFR Cooperative Sampling reworks the method sampling mechanism in the HotSpot JVM . Stack walking now happens from a safepoint , but without the safepoint bias that JVM TI -based profilers suffer from. The result is safer stack walking with ZGC and a more scalable method sampler",
+      "date": "2025-05-31",
+      "topics": [
+        "java"
+      ]
+    },
+    {
+      "link": "https://egahlin.github.io/2024/05/31/deprecated-event.html",
+      "title": "Deprecated Event",
+      "description": "In JDK 22, an event was added to JFR to detect invocations of deprecated methods. The main use case is to determine if a third-party library depends on methods that are going to be removed, for example, methods related to the Security Manager. See JEP 411: Deprecate the Security Manager for Removal for further information. By detecting the use of a deprecated method early in the development process, there is additional time to upgrade, switch to another library, or file a bug with the maintainer",
+      "date": "2024-05-31",
+      "topics": [
+        "java",
+        "software"
+      ]
+    }
+  ]
+}

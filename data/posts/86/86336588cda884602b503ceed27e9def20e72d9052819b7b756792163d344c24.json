@@ -1,0 +1,34 @@
+{
+  "url": "https://luminousmen.com/feeds",
+  "posts": [
+    {
+      "link": "https://luminousmen.com/post/ducklake-what-if-the-catalog-is-just-a-database/",
+      "title": "DuckLake: What If the Catalog Is Just a Database?",
+      "description": "On 1st December DuckLabs released DuckDB Scales , an extension that runs a single DuckDB query across many machines. It's now in preview in Amazon Athena. The FAQ says it uses DuckLake, the DuckDB team's own table format, by default, but it also supports Iceberg, and in Athena, writes are currently supported on Iceberg tables in Glue. DuckLake is the default format, but the only place you can run Scales today writes to Iceberg. The main difference between DuckLake and Iceberg is where the metada",
+      "date": "2026-12-15",
+      "topics": [
+        "duckdb",
+        "databases"
+      ],
+      "description_html": "<p>On 1st December DuckLabs released <a href=\"https://ducklabs.com/news/2026/12/01/duckdb-scales\">DuckDB Scales</a>, an extension that runs a single DuckDB query across many machines. It's now in preview in Amazon Athena.</p> <p>The FAQ says it uses DuckLake, the DuckDB team's own table format, by default, but it also supports Iceberg, and in Athena, writes are currently supported on Iceberg tables in Glue.</p> <p>DuckLake is the default format, but the only place you can run Scales today writes to Iceberg. The main difference between DuckLake and Iceberg is where the metadat…</p>"
+    },
+    {
+      "link": "https://luminousmen.com/post/mcp-isnt-the-problem-your-harness-is/",
+      "title": "MCP Isn’t the Problem. Your Harness Is",
+      "description": "A fellow engineer recently told me why he never added MCP support: \"A terrible protocol. I worked with it, and that's enough\" . He then mentioned that it works with a few tools, but if you have, say, 500 — everything slows down because of the insanely bloated context. The context bloat is a real thing but I don't think MCP is the problem. The Problem When an MCP client asks a server for tools, it gets everything: a name, description, and JSON schema for each one. Most harnesses add all this to t",
+      "date": "2026-12-08",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "<p>A fellow engineer recently told me why he never added <a href=\"https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro\">MCP</a> support: <em>\"A terrible protocol. I worked with it, and that's enough\"</em>. He then mentioned that it works with a few tools, but if you have, say, 500 — everything slows down because of the insanely bloated context.</p> <p>The context bloat is a real thing but I don't think MCP is the problem.</p> <h2>The Problem</h2> <p>When an MCP client asks a server for tools, it gets everything: a name, description, and JSON schema for each one. Most harnesses add all this to th…</p>"
+    },
+    {
+      "link": "https://luminousmen.com/post/the-two-pages-that-decide-everything/",
+      "title": "The Two Pages That Decide Everything",
+      "description": "Most design docs start with a bit of context, then jump straight into architecture, API, and storage. Reviewers usually focus on these details, but the question \"Should this project exist at all?\" is often missed, as if it's already been agreed upon and settled. You could easily spend a week debating where to put a queue, without first asking why you need one in the first place. I want the document to leave room for a harder and perhaps more uncomfortable conversation: is the problem real, is it",
+      "date": "2026-12-01",
+      "topics": [],
+      "description_html": "<p>Most design docs start with a bit of context, then jump straight into architecture, API, and storage. Reviewers usually focus on these details, but the question <em>\"Should this project exist at all?\"</em> is often missed, as if it's already been agreed upon and settled.</p> <p>You could easily spend a week debating where to put a queue, without first asking why you need one in the first place.</p> <p>I want the document to leave room for a harder and perhaps more uncomfortable conversation: is the problem real, is it…</p>"
+    }
+  ]
+}

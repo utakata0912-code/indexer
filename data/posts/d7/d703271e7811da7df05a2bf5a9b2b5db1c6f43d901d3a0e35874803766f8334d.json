@@ -1,0 +1,38 @@
+{
+  "url": "https://hello-fri-end.github.io/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://hello-fri-end.github.io/2026/11/part-5-adaptive-rounding-blockwise-reconstruction-quantization-brecq/",
+      "title": "Part 5: Adaptive Rounding: Blockwise Reconstruction Quantization (BRECQ)",
+      "description": "So far we have looked at adaptive rounding techniques that find the optimal grid point assignment for each weight by minimizing the layer-wise output difference between the floating-point model and the quantized model. One drawback of this approach is that it’s biased: it assumes that interactions between layers don’t matter and we only need to reconstruct the output of each layer correctly. On the other end of the spectrum, we could reconstruct the output of the final layer, i.e., do a full net",
+      "date": "2026-11-24",
+      "topics": [
+        "applied-math",
+        "llms"
+      ],
+      "description_html": "<p>So far we have looked at adaptive rounding techniques that find the optimal grid point assignment for each weight by minimizing the layer-wise output difference between the floating-point model and the quantized model. One drawback of this approach is that it’s biased: it assumes that interactions between layers don’t matter and we only need to reconstruct the output of each layer correctly. On the other end of the spectrum, we could reconstruct the output of the final layer, i.e., do a full net…</p>"
+    },
+    {
+      "link": "https://hello-fri-end.github.io/2026/11/part-4-adaptive-rounding-ldlq/",
+      "title": "Part 4: Adaptive Rounding: LDLQ",
+      "description": "In my last post , I covered GPTQ. GPTQ quantizes the columns of a layer in a simple left-to-right order and, after rounding each one, adjusts the remaining columns to absorb the rounding error incurred as much as possible. Lazy batch updates and the Cholesky reformulation then made this fast enough for models with billions of parameters. In this post, we look at LDLQ, introduced in the QuIP paper. LDLQ asks the same question the other way around and ends up making the exact same rounding decisio",
+      "date": "2026-11-19",
+      "topics": [
+        "applied-math",
+        "performance"
+      ],
+      "description_html": "<p>In my <a href=\"https://hello-fri-end.github.io/2026/10/part-3-adaptive-rounding-gptq/\">last post</a>, I covered GPTQ. GPTQ quantizes the columns of a layer in a simple left-to-right order and, after rounding each one, adjusts the remaining columns to absorb the rounding error incurred as much as possible. Lazy batch updates and the Cholesky reformulation then made this fast enough for models with billions of parameters.</p> <p>In this post, we look at LDLQ, introduced in the QuIP paper. LDLQ asks the same question the other way around and ends up making the <strong>exact same rounding decision…</strong></p>"
+    },
+    {
+      "link": "https://hello-fri-end.github.io/2026/10/part-3-adaptive-rounding-gptq/",
+      "title": "Part 3: Adaptive Rounding: GPTQ",
+      "description": "In my last post , I covered Optimal Brain Quantizer (OBQ). OBQ breaks quantization into per-layer, row-wise subproblems: at each step it quantizes the weight that adds the least error, then compensates the remaining unquantized weights using a proxy Hessian. The catch is scalibility - the greedy search runs in \\(O(d^2)\\) per row (at each step you evaluate all remaining weights), and since different rows quantize in different column orders, they require separate Hessian copies to parallelize, mak",
+      "date": "2026-10-06",
+      "topics": [
+        "optimization",
+        "applied-math"
+      ],
+      "description_html": "<p>In my <a href=\"https://hello-fri-end.github.io/2026/09/part-2-adaptive-rounding-optimal-brain-quantizer-obq/\">last post</a>, I covered Optimal Brain Quantizer (OBQ). OBQ breaks quantization into per-layer, row-wise subproblems: at each step it quantizes the weight that adds the least error, then compensates the remaining unquantized weights using a proxy Hessian. The catch is scalibility - the greedy search runs in \\(O(d^2)\\) per row (at each step you evaluate all remaining weights), and since different rows quantize in different column orders, they require separate Hessian copies to parallelize, maki…</p>"
+    }
+  ]
+}

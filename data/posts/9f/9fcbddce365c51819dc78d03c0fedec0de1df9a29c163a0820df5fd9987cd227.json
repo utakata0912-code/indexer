@@ -1,0 +1,38 @@
+{
+  "url": "https://finnvolkel.com/feed",
+  "posts": [
+    {
+      "link": "https://finnvolkel.com/triplox-log-2-incremental-queries-in-triplox",
+      "title": "Triplox Log 2 - Incremental queries in Triplox",
+      "description": "The current implementation of Triplox contains two query engines. One for standard Datalog queries and one for incremental Datalog queries. The post tries to give some insight into the state of incremental queries in Triplox and the problems and issues one encounters when trying to support many incremental queries at once. Think of an incremental query as computing changes to the result set of a standard query. A standard query delivers a result set at a given point in time $t$. Let us call the",
+      "date": "2026-11-25",
+      "topics": [
+        "queries",
+        "databases"
+      ],
+      "description_html": "<p>The current implementation of Triplox contains two query engines. One for <a href=\"https://triplox.xyz/query-language/datalog/\">standard Datalog</a> queries and one for <a href=\"https://triplox.xyz/incremental-queries/overview/\">incremental Datalog</a> queries. The post tries to give some insight into the state of incremental queries in Triplox and the problems and issues one encounters when trying to support many incremental queries at once.</p> <p>Think of an incremental query as computing changes to the result set of a standard query. A standard query delivers a result set at a given point in time $t$. Let us call the…</p>"
+    },
+    {
+      "link": "https://finnvolkel.com/triplox-log-1-introduction",
+      "title": "Triplox Log 1 - Introduction",
+      "description": "I am working on a Datalog database engine à la Datomic on top of object storage. The system is called Triplox (a portemanteau of Triple and Blocks). In an attempt to become a better communicator I decided to start a little log to explain some concepts in Triplox. The backbone of the engine is SlateDB , a key-value store on top of object-storage. Think of SlateDB as RocksDB on top of object-storage. Datomic is the main inspiration and the data model, transaction semantics and query API closely fo",
+      "date": "2026-04-28",
+      "topics": [
+        "data-storage",
+        "logging",
+        "databases"
+      ],
+      "description_html": "<p>I am working on a Datalog database engine à la <a href=\"https://www.datomic.com/\">Datomic</a> on top of object storage. The system is called Triplox (a portemanteau of Triple and Blocks). In an attempt to become a better communicator I decided to start a little log to explain some concepts in Triplox.</p> <p>The backbone of the engine is <a href=\"https://github.com/slatedb/slatedb/\">SlateDB</a>, a key-value store on top of object-storage. Think of SlateDB as <a href=\"https://github.com/facebook/rocksdb\">RocksDB</a> on top of object-storage. Datomic is the main inspiration and the data model, transaction semantics and query API closely fol…</p>"
+    },
+    {
+      "link": "https://finnvolkel.com/more-thoughts-on-n-way-joins-in-dbsp",
+      "title": "More thoughts on N-way joins in DBSP",
+      "description": "Thoughts on N-way joins in DBSP and WCOJ in DBSP after some discussion on the Feldera Discord server I used the following recursive formula for multi-joins in Efficient multi-joins in DBSP \\[\\begin{align*} \\Delta_{1..i} &= \\Delta_{1..i-1} \\bowtie \\Delta R_i^A \\\\ &+ \\Delta_{1..i-1} \\bowtie (R_i^A)^{-1} \\\\ &+ \\Delta R_i^A \\bowtie (R_1^A)^{-1} \\bowtie \\dots \\bowtie (R_{i-1}^A)^{-1} \\end{align*}\\] From a discussion on the Feldera Discord 1 I learned that Feldera uses the following formula for multi-",
+      "date": "2026-04-10",
+      "topics": [
+        "sql-joins"
+      ],
+      "description_html": "<p><em>Thoughts on N-way joins in DBSP and WCOJ in DBSP after some discussion on the <a href=\"https://github.com/feldera/feldera\">Feldera</a> Discord server</em></p> <p>I used the following recursive formula for multi-joins in <a href=\"https://finnvolkel.com/wcoj-dbsp-zsets-and-datalog#efficient-multi-joins-in-dbsp\">Efficient multi-joins in DBSP</a></p> \\[\\begin{align*} \\Delta_{1..i} &amp;= \\Delta_{1..i-1} \\bowtie \\Delta R_i^A \\\\ &amp;+ \\Delta_{1..i-1} \\bowtie (R_i^A)^{-1} \\\\ &amp;+ \\Delta R_i^A \\bowtie (R_1^A)^{-1} \\bowtie \\dots \\bowtie (R_{i-1}^A)^{-1} \\end{align*}\\] <p>From a discussion on the Feldera Discord<a href=\"https://finnvolkel.com/more-thoughts-on-n-way-joins-in-dbsp#fn:1\">1</a> I learned that Feldera uses the following formula for multi-w…</p>"
+    }
+  ]
+}

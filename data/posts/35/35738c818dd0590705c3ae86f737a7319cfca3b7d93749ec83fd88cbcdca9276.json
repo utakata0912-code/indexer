@@ -1,0 +1,33 @@
+{
+  "url": "https://www.sebastianhesse.de/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.sebastianhesse.de/blog/2026/07/27/migrate-sam-cfnapplication-to-cdk-nested-stack/",
+      "title": "Migrating a SAM CfnApplication to a CDK NestedStack Without Recreating Resources",
+      "description": "SAM was the popular way to build serverless applications on AWS before the CDK took off. Plenty of projects started there, then adopted the CDK later, and for historical reasons ended up mixing both. A common shape is a CDK app that still pulls in a SAM application through CfnApplication : you reference a packaged SAM template by S3 URL, you cannot see the resources in your CDK code, and you read their outputs through stringly-typed getAtt calls. At some point you want to fold that SAM app into",
+      "date": "2026-07-27",
+      "topics": [
+        "sdks",
+        "aws"
+      ]
+    },
+    {
+      "link": "https://www.sebastianhesse.de/blog/2026/07/20/migrate-cdk-logretention-to-loggroup/",
+      "title": "Migrating AWS CDK logRetention to logGroup Without Losing Your Logs",
+      "description": "If you set log retention on a Lambda function in the AWS CDK, you have probably run into this warning during synth or deploy: [WARNING] aws-cdk-lib.aws_lambda.FunctionOptions#logRetention is deprecated. use `logGroup` instead This API will be removed in the next major release. The fix looks trivial. Swap logRetention for logGroup and move on. It is not that simple. Do it naively and CloudFormation either refuses to deploy or, worse, you lose the log group that already holds your logs. I built a",
+      "date": "2026-07-20",
+      "topics": [
+        "aws"
+      ]
+    },
+    {
+      "link": "https://www.sebastianhesse.de/blog/2026/07/15/serverless-ai-aws-2026-agent-governance-economy/",
+      "title": "Serverless and AI on AWS in 2026: Governing Agents and the New Agent Economy",
+      "description": "In part one we covered how AWS gave AI agents hands and memory: Lambda MicroVMs and Durable Functions for stateful, long-running compute, and S3 Vectors, Annotations, and managed Knowledge Bases for retrieval. That answered two of the three broken assumptions of classic serverless, stateless and short-lived. The third one, trusted code, is not a compute problem. It is a governance problem. Building an agent is easy. Running one your compliance team will sign off on is not. This post covers that",
+      "date": "2026-07-15",
+      "topics": [
+        "ai-agents"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://daubois.dev/feed.xml",
+  "posts": [
+    {
+      "link": "https://daubois.dev/blog/cve-2026-109618-php2shell-rumors/",
+      "title": "What the PHP2Shell rumors got wrong, from inside the PHP security team",
+      "description": "For a day before PHP’s security release, the internet ran on screenshots: a leaked exploit tool called PHP2Shell, a CVSS 10.0, a list of PHP versions going back to 5.4, and one php.ini flag that kept coming back as the fix. I read both advisories and the diff from inside the PHP security team, and the panic was right about how bad this is and wrong about most of the details that would have told you what to do. How the embargo broke It broke in several places on the same day. An anonymous Hacker",
+      "date": "2026-10-21",
+      "topics": [
+        "php"
+      ],
+      "description_html": "<p>For a day before PHP’s security release, the internet ran on screenshots: a leaked exploit tool called PHP2Shell, a CVSS 10.0, a list of PHP versions going back to 5.4, and one php.ini flag that kept coming back as the fix. I read both advisories and the diff from inside the PHP security team, and the panic was right about how bad this is and wrong about most of the details that would have told you what to do.</p><h2>How the embargo broke</h2><p>It broke in several places on the same day. An anonymous Hacker Ne…</p>"
+    },
+    {
+      "link": "https://daubois.dev/blog/cve-2026-91768-php-fpm-ipv6-allowed-clients-bypass/",
+      "title": "CVE-2026-91768: FastCGI allowed_clients compared only 96 of an IPv6 address's 128 bits",
+      "description": "A php-fpm pool with listen.allowed_clients = ::1 accepted FastCGI connections from every address in ::/96 . That is 4,294,967,296 addresses where you asked for one. Every release from PHP 5.5.20 up to the ones shipping on 24 September 2026 did this on any pool listening over IPv6. Where the allow list gets checked php-fpm has an allow list for FastCGI clients. You write it in the pool config as listen.allowed_clients , a comma separated list of IP addresses, and php-fpm matches every accepted co",
+      "date": "2026-10-12",
+      "topics": [
+        "cve",
+        "php"
+      ],
+      "description_html": "<p>A php-fpm pool with <code>listen.allowed_clients = ::1</code> accepted FastCGI connections from every address in <code>::/96</code>. That is 4,294,967,296 addresses where you asked for one. Every release from PHP 5.5.20 up to the ones shipping on 24 September 2026 did this on any pool listening over IPv6.</p><h2>Where the allow list gets checked</h2><p>php-fpm has an allow list for FastCGI clients. You write it in the pool config as <code>listen.allowed_clients</code>, a comma separated list of IP addresses, and php-fpm matches every accepted connec…</p>"
+    },
+    {
+      "link": "https://daubois.dev/blog/cve-2026-91766-php-http-redirect-credential-leak/",
+      "title": "CVE-2026-91766: PHP had the redirect credential leak curl fixed in 2018",
+      "description": "If your PHP code calls file_get_contents() on an API with an Authorization: Bearer header and the API answers with a redirect to another host, PHP sends your token to that other host too. The same goes for Cookie and Proxy-Authorization , and for a redirect that only changes the port or drops from HTTPS to plain HTTP, which puts the token on the network in cleartext. PHP releases before 8.2.34, 8.3.35, 8.4.26 and 8.5.11 behave this way, and curl fixed the same bug in January 2018. Where the head",
+      "date": "2026-09-24",
+      "topics": [
+        "http",
+        "curl",
+        "auth-tokens"
+      ],
+      "description_html": "<p>If your PHP code calls <code>file_get_contents()</code> on an API with an <code>Authorization: Bearer</code> header and the API answers with a redirect to another host, PHP sends your token to that other host too.</p><p>The same goes for <code>Cookie</code> and <code>Proxy-Authorization</code>, and for a redirect that only changes the port or drops from HTTPS to plain HTTP, which puts the token on the network in cleartext. PHP releases before 8.2.34, 8.3.35, 8.4.26 and 8.5.11 behave this way, and curl fixed the same bug in January 2018.</p><h2>Where the headers…</h2>"
+    }
+  ]
+}

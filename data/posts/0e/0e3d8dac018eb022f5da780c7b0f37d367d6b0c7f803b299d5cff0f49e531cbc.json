@@ -1,0 +1,33 @@
+{
+  "url": "https://www.palkeo.com/en/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.palkeo.com/blog/foreman.html",
+      "title": "Foreman: a secure self-hosted agent orchestrator",
+      "description": "LLM Agents Giving a modern LLM root access to a computer allows it to do a lot of things that were previously unthinkable. You can give a hard problem that requires intense focus and iterations to an LLM agent, and it will solve it for you. This moment may not last, but right now they are clearly worse than humans in some respects, but much better in others. If you work hand-in-hand you can harness the unique strengths of both. A couple examples: I asked an agent without internet access to chang",
+      "date": "2026-03-05",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": " <h2>LLM Agents</h2> <p>Giving a modern LLM root access to a computer allows it to do a lot of things that were previously unthinkable.</p> <p>You can give a hard problem that requires intense focus and iterations to an LLM agent, and it will solve it for you. This moment may not last, but right now they are clearly worse than humans in some respects, but much better in others. If you work hand-in-hand you can harness the unique strengths of both.</p> <p>A couple examples:</p> <blockquote> <ul> <li><p>I asked an agent without internet access to chang…</p></li></ul></blockquote>"
+    },
+    {
+      "link": "https://www.palkeo.com/blog/supplychain-writeup.html",
+      "title": "THCon 2023 “supplychain” writeup",
+      "description": "This is a writeup from the “supplychain” challenge of the CTF for THCon 2023, made by Dridri . The challenge We are given the following solidity code: pragma solidity ^0.5.16; interface myProxy { function updateCtf(bool status, string calldata _globalMessage) external; function thc(uint _wad, string calldata _elmnt, bytes32 _elmnt2) external returns (bool); function isLocked() external view returns(bool); function getMsg() external view returns(string memory); } interface player { function notif",
+      "date": "2023-04-24",
+      "topics": [
+        "callbacks"
+      ],
+      "description_html": " <p>This is a writeup from the “supplychain” challenge of the CTF for THCon 2023, made by <a href=\"https://www.root-me.org/Dridri\">Dridri</a>.</p> <h2>The challenge</h2> <p>We are given the following solidity code:</p> <pre>pragma solidity ^0.5.16;\n\ninterface myProxy {\n    function updateCtf(bool status, string calldata _globalMessage) external;\n    function thc(uint _wad, string calldata _elmnt, bytes32 _elmnt2) external returns (bool);\n    function isLocked() external view returns(bool);\n    function getMsg() external view returns(string memory);\n}\n\ninterface player {\n    function notify…</pre>"
+    },
+    {
+      "link": "https://www.palkeo.com/projets/ethereum/flashbots.html",
+      "title": "Critical analysis of Flashbots",
+      "description": "This article is about the Flashbots project (see that post on ethresear.ch for background). The stated goal of flashbots is to better understand MEV, and make MEV extraction more transparent and accessible. The long term goal is also to prevent miners fiddling in secret with blocks, and even prevent PoW consensus instability due to miners being incentivized to perform short term reorgs to extract more MEV. These are important concerns and not enough attention has been paid to it. However, I want",
+      "date": "2021-01-13",
+      "topics": [],
+      "description_html": " <p>This article is about the Flashbots project (see <a href=\"https://ethresear.ch/t/flashbots-frontrunning-the-mev-crisis/8251\">that post on ethresear.ch</a> for background).</p> <p>The stated goal of flashbots is to better understand MEV, and make MEV extraction more transparent and accessible.</p> <p>The long term goal is also to prevent miners fiddling in secret with blocks, and even prevent PoW consensus instability due to miners being incentivized to perform short term reorgs to extract more MEV. These are important concerns and not enough attention has been paid to it.</p> <p>However, I want…</p>"
+    }
+  ]
+}

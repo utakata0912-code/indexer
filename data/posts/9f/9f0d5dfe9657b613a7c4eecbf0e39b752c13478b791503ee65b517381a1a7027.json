@@ -1,0 +1,35 @@
+{
+  "url": "https://justin.poehnelt.com/feed/all.xml",
+  "posts": [
+    {
+      "link": "https://justin.poehnelt.com/posts/bazel-nativelink-rbe-46-second-ci/",
+      "title": "Cutting Polyglot Bazel CI from 17m44s to 46s",
+      "description": ":first-child]:mt-0 [&>:last-child]:mb-0 rounded-r border-l-4 border-callout-summary-border bg-callout-summary p-4\"> I consolidated 20 TypeScript, Rust, and Python polyrepos into one Bazel 9 monorepo backed by self-hosted NativeLink RBE on a homelab k3s cluster. Moving CI from GitHub-hosted runners over a TLS proxy to an in-cluster ARM64 runner, locking rules_rust crate_universe , persisting --repo_contents_cache , and bumping the runner pod from 2 to 4 CPUs cut warm CI from 17m44s to 46s (23x fa",
+      "date": "2026-12-08",
+      "topics": [],
+      "description_html": "<ul><li>I consolidated 20 TypeScript, Rust, and Python polyrepos into one Bazel 9 monorepo backed by self-hosted NativeLink RBE on a homelab k3s cluster.</li> <li>Moving CI from GitHub-hosted runners over a TLS proxy to an in-cluster ARM64 runner, locking <code>rules_rust</code> <code>crate_universe</code>, persisting <code>--repo_contents_cache</code>, and bumping the runner pod from 2 to 4 CPUs cut warm CI from <strong>17m44s to 46s</strong> (23x faster across 107 tests and 57,597 targets).</li> <li>Remote Linux ARM64 execution caught a real cross-architecture <code>O_NOFOLLOW</code> bu…</li></ul>"
+    },
+    {
+      "link": "https://justin.poehnelt.com/posts/lifting-github-actions-secrets-infisical-oidc/",
+      "title": "Moving GitHub Secrets to Infisical with OIDC",
+      "description": ":first-child]:mt-0 [&>:last-child]:mb-0 rounded-r border-l-4 border-callout-summary-border bg-callout-summary p-4\"> GitHub Actions secrets cannot be read back via API, and copying them into repository-level secrets on a monorepo widens blast radius across every workflow. Instead of using a static PAT to sync secrets between repos, create one short-lived Infisical OIDC Machine Identity scoped to your org and refs/heads/main (300-second token TTL), run a one-shot workflow_dispatch lift in each leg",
+      "date": "2026-12-08",
+      "topics": [
+        "credentials",
+        "github",
+        "github-actions"
+      ],
+      "description_html": "<ul><li>GitHub Actions secrets cannot be read back via API, and copying them into repository-level secrets on a monorepo widens blast radius across every workflow.</li> <li>Instead of using a static PAT to sync secrets between repos, create one short-lived Infisical OIDC Machine Identity scoped to your org and <code>refs/heads/main</code> (300-second token TTL), run a one-shot <code>workflow_dispatch</code> lift in each legacy repo, and delete the identity afterward.</li> <li>In steady state, bind each monorepo deploy workflow to its own read-onl…</li></ul>"
+    },
+    {
+      "link": "https://justin.poehnelt.com/posts/migrating-polyrepos-into-monorepo-waves/",
+      "title": "Migrating 18 Polyrepos into a Monorepo in Waves",
+      "description": ":first-child]:mt-0 [&>:last-child]:mb-0 rounded-r border-l-4 border-callout-summary-border bg-callout-summary p-4\"> Rather than freezing 20 active repositories at once, I migrated and archived 18 of 20 repos in three waves while leaving two repos with active branches untouched. Scoped release-please tags ( <app>/v*.*.* ) and a reusable release gate proved independent per-app releases before any active repo moved. Moving repos broke npm OIDC Trusted Publishers by design, exposed GitHub’s 100-comm",
+      "date": "2026-12-08",
+      "topics": [
+        "repositories"
+      ],
+      "description_html": "<ul><li>Rather than freezing 20 active repositories at once, I migrated and archived 18 of 20 repos in three waves while leaving two repos with active branches untouched.</li> <li>Scoped <code>release-please</code> tags (<code>&lt;app&gt;/v*.*.*</code>) and a reusable release gate proved independent per-app releases before any active repo moved.</li> <li>Moving repos broke npm OIDC Trusted Publishers by design, exposed GitHub’s 100-commit rebase-merge cap, and surfaced pnpm catalog and TypeScript diamond dependency mismatches.</li></ul><p>In <a href=\"https://justin.poehnelt.com/posts/bazel-nativelink-rbe-46-second-ci/\">Part 1</a>, I got full-mono…</p>"
+    }
+  ]
+}

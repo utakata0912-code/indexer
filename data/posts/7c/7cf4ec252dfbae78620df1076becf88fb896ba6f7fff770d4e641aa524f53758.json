@@ -1,0 +1,38 @@
+{
+  "url": "https://dev.to/feed/oxharris",
+  "posts": [
+    {
+      "link": "https://dev.to/oxharris/design-review-live-sql-queries-on-postgresql-jo0",
+      "title": "Design review: Live SQL queries on PostgreSQL",
+      "description": "I’ve been experimenting with something I’ve wanted for a long time: \"live mode\" in SQL. Today, this is now possible on PostgreSQL: const result = await db . query ( `SELECT * FROM users` , { live : true } ) ; With { live: true } , you get back a live result set that reflects the state of the DB in real time. If rows are inserted, updated, or deleted in the underlying table(s), result.rows reflects those changes automatically — without polling, manually wiring subscriptions, or pushing synchroniz",
+      "date": "2026-05-13",
+      "topics": [
+        "postgresql",
+        "queries"
+      ],
+      "description_html": "<p>I’ve been experimenting with something I’ve wanted for a long time:<br><br> \"live mode\" in SQL.</p> <p>Today, this is now possible on PostgreSQL:<br> </p> <pre><code>const result = await db.query(\n  `SELECT * FROM users`,\n  { live: true }\n);\n</code></pre> <p>With <code>{ live: true }</code>, you get back a live result set that reflects the state of the DB in real time.</p> <p>If rows are inserted, updated, or deleted in the underlying table(s), <code>result.rows</code> reflects those changes automatically — without polling, manually wiring subscriptions, or pushing synchronization l…</p>"
+    },
+    {
+      "link": "https://dev.to/oxharris/a-fresh-take-on-reactivity-274d",
+      "title": "A Fresh Take On Reactivity",
+      "description": "It's been months of work mocking up a new runtime capability in JavaScript! The new capability lets us have reactivity as an entirely language-driven feature in JavaScript such that using the exact same imperative syntax, we can write programs that automatically reflect changes to state in fine-grained details. The idea?: Say you have the following piece of logic... let count = 10 ; let doubleCount = count * 2 ; console . log ( doubleCount ) ; a change to count ... setTimeout ( ( ) => count = 20",
+      "date": "2025-03-05",
+      "topics": [
+        "react",
+        "javascript",
+        "ui-components"
+      ],
+      "description_html": "<p>It's been months of work mocking up a new runtime capability in JavaScript! The new capability lets us have reactivity as an entirely language-driven feature in JavaScript such that using the exact same imperative syntax, we can write programs that automatically reflect changes to state in fine-grained details.</p> <p>The idea?:</p> <p>Say you have the following piece of logic...<br> </p> <pre><code>let count = 10;\nlet doubleCount = count * 2;\nconsole.log(doubleCount);\n</code></pre> <p>a change to <code>count</code>...<br> </p> <pre><code>setTimeout(() =&gt; count = 20, 1000);\n</code></pre> <p>(be…</p>"
+    },
+    {
+      "link": "https://dev.to/oxharris/revisiting-the-html-problem-space-and-introducing-oohtml-3oh5",
+      "title": "Revisiting the HTML Problem Space and Introducing OOHTML",
+      "description": "It's 2024! Is it perhaps time to give attention to HTML? It's a time when many people are interested in going back to the basics! Even whole teams are looking to make the big return from rethinking best practices ! (How we, in fact, got fed such a line remains a mystery!) But perhaps, no one is talking about the alternative and how still \"philosophical\" it is to build anything of substance in just HTML, CSS and JS in 2024! In fact, you may contend that a lot still goes unanswered in our web-nati",
+      "date": "2024-01-24",
+      "topics": [
+        "html"
+      ],
+      "description_html": "<p>It's 2024! Is it perhaps time to give attention to HTML?</p> <p>It's a time when many people are interested in going back to the basics! Even whole teams are looking to make the big return <a href=\"https://dev.to/oxharris/rethinking-the-modern-web-5cn1#looking-back-the-paradigm-shift\">from rethinking best practices</a>! (How we, in fact, got fed such a line remains a mystery!)</p> <p>But perhaps, no one is talking about the alternative and how still \"philosophical\" it is to build anything of substance in just HTML, CSS and JS in 2024! In fact, you may contend that <em>a lot</em> still goes unanswered in our web-nativ…</p>"
+    }
+  ]
+}

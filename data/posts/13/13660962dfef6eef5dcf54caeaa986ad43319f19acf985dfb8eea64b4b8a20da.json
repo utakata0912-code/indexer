@@ -1,0 +1,36 @@
+{
+  "url": "https://startdebugging.net/rss.xml",
+  "posts": [
+    {
+      "link": "https://startdebugging.net/2026/12/claude-code-2-1-352-deny-and-ask-rules-on-one-mcp-tool-parameter/",
+      "title": "Claude Code 2.1.352: deny and ask rules can now target one parameter of an MCP tool",
+      "description": "Claude Code 2.1.352 lets settings files hold deny and ask rules such as mcp__github__push_files(branch:main), matching a single top-level parameter of an MCP tool. Here is the syntax, what it matches, and the gaps to plan around.",
+      "date": "2026-12-19",
+      "topics": [
+        "mcp"
+      ],
+      "description_html": "Claude Code 2.1.352 lets settings files hold deny and ask rules such as mcp__github__push_files(branch:main), matching a single top-level parameter of an MCP tool. Here is the syntax, what it matches, and the gaps to plan around."
+    },
+    {
+      "link": "https://startdebugging.net/2026/12/does-a-linq-join-across-two-ef-core-dbsets-run-as-one-sql-query/",
+      "title": "Does a LINQ join across two EF Core DbSets run as one SQL query?",
+      "description": "Yes: a join, cross join, LeftJoin, Any subquery or Concat across two DbSets in one LINQ query becomes one SQL statement. Measured on EF Core 11.0.1 with a command interceptor: which query shapes send one command, which send two, and which throw.",
+      "date": "2026-12-19",
+      "topics": [
+        "entity-framework",
+        "sql-joins"
+      ],
+      "description_html": "Yes: a join, cross join, LeftJoin, Any subquery or Concat across two DbSets in one LINQ query becomes one SQL statement. Measured on EF Core 11.0.1 with a command interceptor: which query shapes send one command, which send two, and which throw."
+    },
+    {
+      "link": "https://startdebugging.net/2026/12/fix-nu1202-not-compatible-with-net10-0-netframework-version-v10-0/",
+      "title": "Fix: NU1202 \"Package is not compatible with net10.0 (.NETFramework,Version=v10.0)\"",
+      "description": "A stale MSBuildSDKsPath environment variable makes dotnet load an old SDK's targets, and SDKs before 5.0 read net10.0 as .NET Framework 10.0. Delete the variable and open a new shell.",
+      "date": "2026-12-19",
+      "topics": [
+        "dotnet"
+      ],
+      "description_html": "A stale MSBuildSDKsPath environment variable makes dotnet load an old SDK's targets, and SDKs before 5.0 read net10.0 as .NET Framework 10.0. Delete the variable and open a new shell."
+    }
+  ]
+}

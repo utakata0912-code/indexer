@@ -1,0 +1,32 @@
+{
+  "url": "https://blog.gnoack.org/index.xml",
+  "posts": [
+    {
+      "link": "https://blog.gnoack.org/post/mutt-sashiko",
+      "title": "Mutt: Dimming out all-good Sashiko reviews",
+      "description": "The following line in Mutt dims Sashiko reviews without findings in Mutt’s index view: # Dim Sashiko reviews without findings +color index color245 default \"~b 'Sashiko has reviewed this patch and found no issues'\" I am generally glad that Sashiko sends these as a confirmation, but it can be a bit overwhelming to open them all one-by-one; it makes things simpler if the simple “everything OK” mails are marked differently. Technically trivial, but a useful productivity improvement.",
+      "date": "2026-11-16",
+      "topics": [],
+      "description_html": "<p>The following line in Mutt dims Sashiko reviews without findings in Mutt’s index view:</p> <pre><code># Dim Sashiko reviews without findings\n+color index color245 default \"~b 'Sashiko has reviewed this patch and found no issues'\"\n</code></pre> <p>I am generally glad that Sashiko sends these as a confirmation, but it can be a bit overwhelming to open them all one-by-one; it makes things simpler if the simple “everything OK” mails are marked differently.</p> <p>Technically trivial, but a useful productivity improvement.</p> "
+    },
+    {
+      "link": "https://blog.gnoack.org/post/landlock-update-2026-video",
+      "title": "Talk: Update on Landlock (2026)",
+      "description": "📢 This is the recording of the “Update on Landlock talk” that Mickaël Salaün and me gave at the Linux Security Summit Europe in Prague. It gives an update on Landlock development over the past two years and reflects our current thinking about the direction of the project: 🌍 Talk page | 🎥 Video on YouTube Talk Summary Landlock gained a few interesting features to restrict more operations. We’ll explain unix socket restrictions, signal scoping, thread synchronization support, and UDP control. We’l",
+      "date": "2026-11-07",
+      "topics": [],
+      "description_html": "<p>📢 This is the recording of the “Update on Landlock talk” that Mickaël Salaün and me gave at the Linux Security Summit Europe in Prague. It gives an update on Landlock development over the past two years and reflects our current thinking about the direction of the project:</p> <p>🌍 <a href=\"https://lsseu2026.sched.com/event/2QmU9W\">Talk page</a> | 🎥 <a href=\"https://www.youtube.com/watch?v=uSs6FQYCawY\">Video on YouTube</a></p> <h2>Talk Summary</h2> <blockquote> <p>Landlock gained a few interesting features to restrict more operations. We’ll explain</p> <ul> <li>unix socket restrictions,</li> <li>signal scoping,</li> <li>thread synchronization support,</li> <li>and UDP control.</li> </ul> <p>We’l…</p></blockquote>"
+    },
+    {
+      "link": "https://blog.gnoack.org/post/shouting-sudo",
+      "title": "Shouting sudo",
+      "description": "When a command fails because you forgot that you need to be root: $ pacman -Suy error: you cannot perform this operation unless you are root. Then you can shout “sudo” at your shell: $ sudo !! sudo pacman -Suy [sudo] password for gnoack: ... The !! expands into the previous command in your shell history. If you revisit that command in your shell history afterwards, you’ll find that it was actually recorded as sudo pacman -Suy . Documentation for this feature is in the “History Expansion” section",
+      "date": "2026-10-29",
+      "topics": [
+        "sudo",
+        "command-line"
+      ],
+      "description_html": "<p>When a command fails because you forgot that you need to be root:</p> <pre><code>$ pacman -Suy\nerror: you cannot perform this operation unless you are root.\n</code></pre> <p>Then you can <strong>shout “sudo”</strong> at your shell:</p> <pre><code>$ sudo !!\nsudo pacman -Suy\n[sudo] password for gnoack: \n...\n</code></pre> <p>The <code>!!</code> expands into the previous command in your shell history.</p> <p>If you revisit that command in your shell history afterwards, you’ll find that it was actually recorded as <code>sudo pacman -Suy</code>.</p> <p>Documentation for this feature is in the <a href=\"http://man.gnoack.org/1/bash#HISTORY_EXPANSION\">“History Expansion” section…</a></p>"
+    }
+  ]
+}

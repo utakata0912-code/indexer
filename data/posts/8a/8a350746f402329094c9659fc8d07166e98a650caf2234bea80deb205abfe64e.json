@@ -1,0 +1,39 @@
+{
+  "url": "https://lmd.sh/feed/",
+  "posts": [
+    {
+      "link": "https://lmd.sh/encryption-as-a-service-without-the-awsgcp-setup/",
+      "title": "Encryption as a Service, without the AWS/GCP setup",
+      "description": "I built an encryption service. It's called rypt , and it's backed by GCP Cloud KMS . Use coupon code LMDBLOG26 for 15% off any service for as long as you maintain an active subscription. A while back I wrote about envelope encryption . I still think it's important. But setting up a KMS, IAM roles, key rings, and audit logging just to encrypt some user data is a lot. Especially if you're one person or a small team. I wanted something where you sign up, get a key, and make a curl request. So that'",
+      "date": "2026-09-26",
+      "topics": [
+        "cryptography",
+        "cloud"
+      ],
+      "description_html": "<p>I built an encryption service. It's called <a href=\"https://rypt.dev\">rypt</a>, and it's backed by <a href=\"https://cloud.google.com/kms\">GCP Cloud KMS</a>.</p> <p>Use coupon code <code>LMDBLOG26</code> for 15% off any service for as long as you maintain an active subscription.</p> <p>A while back I wrote about <a href=\"https://lmd.sh/envelope-encryption/\">envelope encryption</a>. I still think it's important. But setting up a KMS, IAM roles, key rings, and audit logging just to encrypt some user data is a lot. Especially if you're one person or a small team. I wanted something where you sign up, get a key, and make a curl request.</p> <p>So that's w…</p>"
+    },
+    {
+      "link": "https://lmd.sh/anycast-cdn-with-vps/",
+      "title": "AnyCast CDN with only VPS",
+      "description": "In order to keep this project under my very low budget of $100, I decided to use only VPS. There are a few VPS providers that offer BGP sessions, but I'm primarily using Vultr and Xenyth for AnyCast. Using a VPS provider for AnyCast limits our ability to pick IP transit. But IP transit is expensive. And when you want a presence all over the world, it's insanely expensive. These providers have multiple tier 1 transit providers in each datacenter. So, this works out to our advantage. That said, it",
+      "date": "2026-06-15",
+      "topics": [
+        "vpn",
+        "networking"
+      ],
+      "description_html": "<p>In order to keep this project under my very low budget of $100, I decided to use only VPS. There are a few VPS providers that offer BGP sessions, but I'm primarily using <a href=\"https://www.vultr.com/?ref=9606077\">Vultr</a> and <a href=\"https://xenyth.net/?affid=2037\">Xenyth</a> for AnyCast.</p> <p>Using a VPS provider for AnyCast limits our ability to pick IP transit. But IP transit is expensive. And when you want a presence all over the world, it's insanely expensive. These providers have multiple tier 1 transit providers in each datacenter. So, this works out to our advantage.</p> <p>That said, it…</p>"
+    },
+    {
+      "link": "https://lmd.sh/building-an-anycast-dns-cdn-waf/",
+      "title": "Building an anycast DNS/CDN/WAF",
+      "description": "It was 2012 and I was the head of the web department at a local small ad agency. My friend from IRC told me about a company who rented VPS with a dedicated IP and root access for $5 a month. And, it only took 60 seconds to spin one up. This was nuts! I was getting a dedicated IP and root access in under 60 seconds. It usually took Nic Cage that long to boost a car. That same year I discovered a CDN that was fairly new. They had a free plan. Free as in they didn't even ask for a credit card. Unli",
+      "date": "2026-06-02",
+      "topics": [
+        "dns",
+        "hosting-costs",
+        "cdn"
+      ],
+      "description_html": "<p>It was 2012 and I was the head of the web department at a local small ad agency.</p> <p>My friend from IRC told me about a company who rented VPS with a dedicated IP and root access for $5 a month. And, it only took 60 seconds to spin one up. This was nuts! I was getting a dedicated IP and root access in under 60 seconds. It usually took Nic Cage that long to boost a car.</p> <p>That same year I discovered a CDN that was fairly new. They had a free plan. Free as in they didn't even ask for a credit card. Unli…</p>"
+    }
+  ]
+}

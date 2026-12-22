@@ -1,0 +1,39 @@
+{
+  "url": "https://sourceless.org/feed.xml",
+  "posts": [
+    {
+      "link": "https://sourceless.org/posts/the-pen-is-mightier-than-the-keyboard.html",
+      "title": "The pen is mightier than the (key)board",
+      "description": "A recent reflection on my use of LLMs has been on effectively communicating with the machines; they are beasts of text and weights after all, so one would assume that perhaps text is the best way to interact with them. It makes me think back to earlier in my career, and indeed during any intense periods of software design. My mightiest tool then, and now, was the whiteboard. Sitting around a glossy white panel full of coloured scribbles with people of all disciplines has invited some of my most",
+      "date": "2026-12-14",
+      "topics": [
+        "pens-and-pencils",
+        "ai-writing"
+      ],
+      "description_html": "<p>A recent reflection on my use of LLMs has been on effectively communicating with the machines; they are beasts of text and weights after all, so one would assume that perhaps text is the best way to interact with them.</p> <p>It makes me think back to earlier in my career, and indeed during any intense periods of software design. My mightiest tool then, and now, was the whiteboard.</p> <p>Sitting around a glossy white panel full of coloured scribbles with people of all disciplines has invited some of my most…</p>"
+    },
+    {
+      "link": "https://sourceless.org/posts/informal-methods.html",
+      "title": "Informal Methods",
+      "description": "In my (unfinished) final year of university, I worked on a project to translate Alloy programs into equivalent Prolog programs. Now, I never finished that project, but it gave me an understanding of both logic programming and lightweight formal methods. Over a decade later, both of those things have turned out to be really important to my career (much to my surprise!). What are Formal Methods? Formal methods are a set of tools for specifying programs in a way that they can be mathematically test",
+      "date": "2026-10-27",
+      "topics": [
+        "formal-verification",
+        "programming",
+        "logic"
+      ],
+      "description_html": "<p>In my (unfinished) final year of university, I worked on a project to translate Alloy programs into equivalent Prolog programs. Now, I never finished that project, but it gave me an understanding of both logic programming and lightweight formal methods. Over a decade later, both of those things have turned out to be really important to my career (much to my surprise!).</p> <h2>What are Formal Methods?</h2> <p>Formal methods are a set of tools for specifying programs in a way that they can be mathematically test…</p>"
+    },
+    {
+      "link": "https://sourceless.org/posts/infrastructure-as-data.html",
+      "title": "Infrastructure as Data",
+      "description": "I gave this talk at DevOpsDays London 2026. I’m Laurence, I run SRE at Kevel. The idea I want to talk to you about today is that if you treat infrastructure as data, you can test things that don’t exist yet. In software we get plenty of chances to exercise our code before production. In infrastructure we hope we’ve got a decent pre-prod, and the plan is worthless beyond listing the API calls it’ll make. Part of the reason is where state lives. It’s a JSON blob, wherever you put it, even in the P",
+      "date": "2026-09-17",
+      "topics": [
+        "infrastructure",
+        "devops"
+      ],
+      "description_html": "<p>I gave this talk at DevOpsDays London 2026.</p> <img src=\"https://sourceless.org/assets/talks/infrastructure-as-data/slide-01.png\" alt=\"Title slide. Infrastructure as Data. Laurence Pakenham-Smith, Director, SRE, Kevel.\"> <p>I’m Laurence, I run SRE at Kevel. The idea I want to talk to you about today is that if you treat infrastructure as data, you can test things that don’t exist yet.</p> <img src=\"https://sourceless.org/assets/talks/infrastructure-as-data/slide-02.png\" alt=\"Two pyramids on a shared six-row grid. Software fills all six rows: type checks, property-based tests, unit tests, integration tests, e2e test in non-prod, e2e test in prod. Infrastructure has only plan at the bottom, then one enormous dashed box marked ????, then prod-like deployment and prod deployment.\"> <p>In software we get plenty of chances to exercise our code before production. In infrastructure we hope we’ve got a decent pre-prod, and the plan is worthless beyond listing the API calls it’ll make.</p> <img src=\"https://sourceless.org/assets/talks/infrastructure-as-data/slide-03.png\" alt=\"Five state backends - S3, GCS, Azure Blob, Postgres, local file - all funnelling into one opaque JSON blob. Postgres is flagged: one row per workspace, state in a text column.\"> <p>Part of the reason is where state lives. It’s a JSON blob, wherever you put it, even in the P…</p>"
+    }
+  ]
+}

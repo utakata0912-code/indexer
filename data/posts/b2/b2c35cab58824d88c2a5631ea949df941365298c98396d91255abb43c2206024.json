@@ -1,0 +1,37 @@
+{
+  "url": "https://belaban.blogspot.com/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://belaban.blogspot.com/2026/06/virtual-threads-blocking-sockets-and.html",
+      "title": "Virtual threads, blocking sockets and latency",
+      "description": "This post describes the behavior of virtual threads with respect to writes to and reads from a blocking socket. Since virtual threads were introduced in Java 21, prior JDKs don't have this behavior. Blocking sockets are java.net.Socket java.nio.channels.SocketChannel in blocking mode: channel.configureBlocking(true) Non-blocking sockets are SocketChannel in non-blocking mode: channel.configureBlocking(false) I observed that round trip times (measured with RoundTrip) were slightly higher on block",
+      "date": "2026-06-04",
+      "topics": [
+        "multi-threading",
+        "network-protocols"
+      ],
+      "description_html": "<pre></pre><p>This post describes the behavior of virtual threads with respect to writes to and reads from a blocking socket.<br>Since virtual threads were introduced in Java 21, prior JDKs don't have this behavior.</p><pre>Blocking sockets are&nbsp;</pre><ul><li>java.net.Socket</li><li>java.nio.channels.SocketChannel in blocking mode: channel.configureBlocking(true)</li></ul><pre><br>Non-blocking sockets are</pre><ul><li>SocketChannel in non-blocking mode: channel.configureBlocking(false)</li></ul><p>I observed that round trip times (measured with RoundTrip) were slightly higher on blocking so…</p>"
+    },
+    {
+      "link": "https://belaban.blogspot.com/2025/10/jgroups-550-released.html",
+      "title": "JGroups 5.5.0 released",
+      "description": "I'm happy to announce the release of JGroups 5.5.0! The most important changes / features are listed below. For a detailed list of all issues see [1]. Required Java version The baseline for JGroups 5.5.0 is now Java 17. https://issues.redhat.com/browse/JGRP-2911 Virtual threads are enabled by default Where available (JDKs 21 and higher), virtual threads will be used instead of platform threads. This can be disabled by setting use_vthreads=false in the transport. https://issues.redhat.com/browse/",
+      "date": "2025-10-06",
+      "topics": [
+        "java",
+        "multi-threading"
+      ],
+      "description_html": "<p>I'm happy to announce the release of JGroups 5.5.0!</p><p>The most important changes / features are listed below. For a detailed list of all issues see [1].</p><p> </p><h3>Required Java version</h3><p>The baseline for JGroups 5.5.0 is now Java 17. </p><p><a href=\"https://issues.redhat.com/browse/JGRP-2911\">https://issues.redhat.com/browse/JGRP-2911</a> </p><p> </p><h3>Virtual threads are enabled by default</h3><p>Where available (JDKs 21 and higher), virtual threads will be used instead of platform threads. This can be disabled by setting use_vthreads=false in the transport.</p><p><a href=\"https://issues.redhat.com/browse/JGRP-2909\">https://issues.redhat.com/browse/JGRP…</a></p>"
+    },
+    {
+      "link": "https://belaban.blogspot.com/2024/12/jgroups-54-released.html",
+      "title": "JGroups 5.4 released",
+      "description": "I'm happy to announce the release of 5.4! It has roughly 60 bug fixes, performance improvements and new features. Details can be found here: [1]. The most important new features / enhancements are described below. Enjoy! NAKACK4 NAKACK2 used to have unbounded message buffers (for retransmission and delivery). This required STABLE to purge messages seen by all members from retransmission buffers and MFC (= multicast flow control) to prevent fast senders from making receiver message buffers grow t",
+      "date": "2024-12-03",
+      "topics": [
+        "messaging"
+      ],
+      "description_html": "<p>I'm happy to announce the release of 5.4! </p><p> </p><p>It has roughly 60 bug fixes, performance improvements and new features. Details can be found here: [1]. <br></p><p>The most important new features / enhancements are described below.</p><p>Enjoy!</p><p> </p><h3>NAKACK4</h3><p>NAKACK2 used to have unbounded message buffers (for retransmission and delivery). This required STABLE to purge messages seen by all members from retransmission buffers and MFC (= multicast flow control) to prevent fast senders from making receiver message buffers grow too…</p>"
+    }
+  ]
+}

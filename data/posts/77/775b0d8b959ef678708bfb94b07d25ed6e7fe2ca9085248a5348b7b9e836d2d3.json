@@ -1,0 +1,35 @@
+{
+  "url": "https://jefftriplett.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://jefftriplett.com/2026/why-your-django-login-403s-when-1password-fills-it-in/",
+      "title": "Why Your Django Login 403s When 1Password Fills It In",
+      "description": "The page I've seen after logging in to my Django sites for far too long. For way too many years, I've put off figuring out why I get a 403 Forbidden page after I log in to any of my Django websites. I always assumed 1Password was caching the CSRF token, and seeing /accounts/login/?next=/ haunted me. Then I click back to the homepage, and I'm logged in. Most of these sites use django-allauth, so it could have been allauth or something else. When I finally looked into it, the fix took about ten li",
+      "date": "2026-12-12",
+      "topics": [
+        "django",
+        "password-managers",
+        "auth-tokens"
+      ],
+      "description_html": "<img alt=\"Django's Forbidden (403) page saying &quot;CSRF verification failed. Request aborted.&quot;\" src=\"https://jefftriplett.com/media/posts/why-your-django-login-403s-when-1password-fills-it-in/django-csrf-403-login.png\">The page I've seen after logging in to my Django sites for far too long. <p>For way too many years, I've put off figuring out why I get a 403 Forbidden page after I log in to any of my Django websites. I always assumed 1Password was caching the CSRF token, and seeing <code>/accounts/login/?next=/</code> haunted me.</p> <p>Then I click back to the homepage, and I'm logged in.</p> <p>Most of these sites use django-allauth, so it could have been allauth or something else. When I finally looked into it, the fix took about ten li…</p>"
+    },
+    {
+      "link": "https://talkpython.fm/episodes/show/567/personal-ai-agents-for-pythonistas",
+      "title": "Talk Python: Personal AI Agents for Pythonistas",
+      "description": "Michael Kennedy and I dig into always-on, self-hosted personal AI agents like Hermes and OpenClaw. Topics include how they differ from coding agents, skills and memories, turning fuzzy steps into deterministic Python and CLIs, MCP for Django sites, picking models with Ollama, running agents on Mac minis and Orange Pis, voice as the main interface, Home Assistant automation, morning briefings, and keeping AI personas honest and safe.",
+      "date": "2026-10-27",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<p>Michael Kennedy and I dig into always-on, self-hosted personal AI agents like Hermes and OpenClaw. Topics include how they differ from coding agents, skills and memories, turning fuzzy steps into deterministic Python and CLIs, MCP for Django sites, picking models with Ollama, running agents on Mac minis and Orange Pis, voice as the main interface, Home Assistant automation, morning briefings, and keeping AI personas honest and safe.</p> "
+    },
+    {
+      "link": "https://jefftriplett.com/2026/writing-this-post-from-my-car-while-i-wait-for-pizza/",
+      "title": "Writing This Post from My Car While I Wait for Pizza",
+      "description": "I went to pick up pizzas for my family tonight, but when I got there, the app said they weren’t ready yet. So I parked, checked that my website’s MCP server was enabled, and started playing around. A few minutes later, I decided to write this blog post from my car. I’m not typing it into a CMS or a text editor. I’m talking to Claude Code , and it’s creating the draft on my website through my site’s MCP server. How it works My website is a Django app now (more on that in Moving My Websites from J",
+      "date": "2026-10-15",
+      "topics": [],
+      "description_html": "<p>I went to pick up pizzas for my family tonight, but when I got there, the app said they weren’t ready yet. So I parked, checked that my website’s MCP server was enabled, and started playing around. A few minutes later, I decided to write this blog post from my car.</p> <p>I’m not typing it into a CMS or a text editor. I’m talking to <a href=\"https://docs.anthropic.com/en/docs/claude-code/overview\">Claude Code</a>, and it’s creating the draft on my website through my site’s MCP server.</p> <h2>How it works</h2> <p>My website is a <a href=\"https://www.djangoproject.com/\">Django</a> app now (more on that in <a href=\"https://jefftriplett.com/2026/moving-my-websites-from-jekyll-and-hugo-to-django/\">Moving My Websites from Je…</a></p>"
+    }
+  ]
+}

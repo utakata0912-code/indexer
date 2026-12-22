@@ -1,0 +1,36 @@
+{
+  "url": "https://lukket.me/atom/",
+  "posts": [
+    {
+      "link": "https://lukket.me/securely-storing-git-passwords-in-wsl2/",
+      "title": "Bit #6: Securely storing Git passwords in WSL2",
+      "description": "Update 2026-10-08: Before Git for Windows v2.56.0 (released 2026-09-28), the credential manager lived at C:\\Program Files\\Git\\mingw64\\bin\\git-credential-manager.exe instead of ...\\ucrt64\\bin\\... . Storing Git passwords securely in WSL2 can be quite challenging, as there is no default credential store like those available on macOS and Windows. 1 However, if we have a working Git installation on Windows, we can simply use its Git Credential Manager, which by default utilizes the Windows Credential",
+      "date": "2026-10-08",
+      "topics": [
+        "credentials"
+      ],
+      "description_html": "<p><strong>Update 2026-10-08:</strong> Before Git for Windows v2.56.0 (released 2026-09-28), the credential manager lived at <code>C:\\Program Files\\Git\\mingw64\\bin\\git-credential-manager.exe</code> instead of <code>...\\ucrt64\\bin\\...</code>.</p> <p>Storing Git passwords securely in WSL2 can be quite challenging, as there is no default credential store like those available on macOS and Windows.<a href=\"https://lukket.me/securely-storing-git-passwords-in-wsl2/#fn-1\">1</a> However, if we have a working Git installation on Windows, we can simply use its Git Credential Manager, which by default utilizes the Windows Credential M…</p>"
+    },
+    {
+      "link": "https://lukket.me/increasing-the-output-readability-of-dockers-container-list-command/",
+      "title": "Bit #7: Increasing the output readability of Docker's container list command",
+      "description": "Working regularly with Docker on the command line often means running docker ps to list containers. But the output of this command can become quite overwhelming. Especially on small screens, especially on remote terminal sessions, especially when image or command names are quite long. $ docker ps CONTAINER ID IMAGE COMMAND CREATED STATUS PORTS NAMES 8fbf0b720857 registry.docker.evil.corp/platform-engineering/internal-tooling/l ab/agent-daemon:latest \"/entrypoint.sh\" 10 days ago Up About an hou r",
+      "date": "2026-07-10",
+      "topics": [
+        "docker"
+      ],
+      "description_html": "<p>Working regularly with Docker on the command line often means running <code>docker ps</code> to list containers. But the output of this command can become quite overwhelming. Especially on small screens, especially on remote terminal sessions, especially when image or command names are quite long.</p> <pre>$ docker ps\nCONTAINER ID   IMAGE\n                         COMMAND                  CREATED        STATUS\n              PORTS                                         NAMES\n8fbf0b720857   registry.docker.evil.corp/platform-engineering/internal-tooling/l\nab/agent-daemon:latest   \"/entrypoint.sh\"         10 days ago    Up About an hou\nr…</pre>"
+    },
+    {
+      "link": "https://lukket.me/using-bitwardens-ssh-agent-in-wsl2/",
+      "title": "Bit #5: Using Bitwarden's SSH agent in WSL2",
+      "description": "All desktop clients of Bitwarden ship with a built-in SSH agent. After enabling it in the settings, we can use our SSH keys, which are securely stored in Bitwarden, for SSH authentication. To use Bitwarden's SSH agent in WSL2, we can forward the SSH agent from Windows to WSL2. With npiperelay , we can easily access Windows named pipes. Using socat , we can bridge the SSH agent in our WSL2 environment to the Windows SSH agent. Download npiperelay from GitHub. Windows x86 Windows amd64 Extract the",
+      "date": "2026-06-11",
+      "topics": [
+        "ssh",
+        "wsl"
+      ],
+      "description_html": "<p>All desktop clients of Bitwarden ship with a built-in SSH agent. After enabling it in the settings, we can use our SSH keys, which are securely stored in Bitwarden, for SSH authentication.</p> <p>To use Bitwarden's SSH agent in WSL2, we can forward the SSH agent from Windows to WSL2. With <a href=\"https://github.com/jstarks/npiperelay\">npiperelay</a>, we can easily access Windows named pipes. Using <code>socat</code>, we can bridge the SSH agent in our WSL2 environment to the Windows SSH agent.</p> <ol> <li><p>Download <code>npiperelay</code> from GitHub.</p> <ul> <li><a href=\"https://github.com/jstarks/npiperelay/releases/latest/download/npiperelay_windows_386.zip\">Windows x86</a></li> <li><a href=\"https://github.com/jstarks/npiperelay/releases/latest/download/npiperelay_windows_amd64.zip\">Windows amd64</a></li> </ul> </li> <li><p>Extract the <code>n…</code></p></li></ol>"
+    }
+  ]
+}

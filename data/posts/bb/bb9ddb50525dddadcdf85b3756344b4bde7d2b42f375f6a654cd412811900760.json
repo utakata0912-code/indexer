@@ -1,0 +1,36 @@
+{
+  "url": "https://andwati.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://andwati.com/writing/self-hosting-gitea-and-mirroring-github",
+      "title": "Self-Hosting Gitea and Automating GitHub Mirrors",
+      "description": "I run a Hetzner box with Dokploy for most of my personal infrastructure. I'd been meaning to get a self-hosted git server on it for a while, mainly so I have a durable mirror of my GitHub repos that doesn't depend on GitHub staying up, staying free, or staying interested in hosting my code. This is the log of actually doing it: what I picked, what broke, and the debugging trail for the parts that took longer than they should have. Full script and workflow are on github.com/andwati/gitea-mirror-s",
+      "date": "2026-08-19",
+      "topics": [
+        "github",
+        "git",
+        "github-actions"
+      ]
+    },
+    {
+      "link": "https://andwati.com/writing/wifi-hotspot-arch",
+      "title": "The One Thing Nobody Tells You About WiFi Hotspots on Arch Linux",
+      "description": "I spent longer than I'd like to admit trying to get a simple WiFi hotspot running on Arch. Not because it's hard — it genuinely isn't — but because of one missing piece that the NetworkManager documentation buries so deep you'd think it was classified. For context: I'm running a minimal Arch Linux install with KDE Plasma. No bloat, no extras, just what I explicitly put there. Which, as it turns out, is exactly why this bit me. Here's the whole story, and more importantly, the fix. It starts inno",
+      "date": "2026-04-16",
+      "topics": [
+        "wifi",
+        "arch-linux"
+      ]
+    },
+    {
+      "link": "https://andwati.com/writing/from-c-to-machine-code",
+      "title": "From C to Machine Code: What Actually Runs",
+      "description": "Before diving into how to break a program, we need to understand what the computer is actually executing. When you write a C program, the processor doesn't understand a single line of it. The C language exists for our benefit, allowing us to write logic without having to manually shuffle bits around in the processor. To bridge this gap, we use a compiler (like GCC ), which translates our human-readable C code into machine code—raw binary instructions. Assembly language is simply the human-readab",
+      "date": "2026-04-08",
+      "topics": [
+        "c-programming",
+        "assembly-language"
+      ]
+    }
+  ]
+}

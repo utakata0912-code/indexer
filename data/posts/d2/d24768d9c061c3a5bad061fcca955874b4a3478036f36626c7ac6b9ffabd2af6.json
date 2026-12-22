@@ -1,0 +1,30 @@
+{
+  "url": "https://www.maxmntl.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.maxmntl.com/blog/neovim-save-markdown-folds",
+      "title": "Neovim: Save folds in markdown files",
+      "description": "<section> Neovim: Save folds in markdown files <details> <summary><h3>TL;DR</h3></summary> This is a short little TIL with Neovim I wanted to have the lines I collapse in markdown files stay collapsed after closing the file. Most of the solution was in this StackExchange answer . I then make some tweaks for my personal use case: -- ~/.config/nvim/ftplugin/markdown.lua vim.opt_local.foldmethod = 'manual' local folds_augroup = vim.api.nvim_create_augroup('Folds', { clear = true }) vim.api.nvim_cre",
+      "date": "2026-02-06",
+      "topics": [
+        "markdown"
+      ]
+    },
+    {
+      "link": "https://www.maxmntl.com/blog/maxmntl-the-making-of",
+      "title": "The Making Of: maxmntl",
+      "description": "<section> The Meta Blog Post This is it, the one you've all been waiting for, the meta post. Not that Meta! This meta. The blog post about the blog itself. This will go by fast, there will be nothing surprising, but at the end you'll know. You'll know the answer to that burning question of yours. The one gnawing at the edge of your soul... My my! What a wonderful little blog! So exquisite, such taste, that lettering, the theme switcher jiggle. How on God's green earth was such an achievement of",
+      "date": "2026-02-04",
+      "topics": []
+    },
+    {
+      "link": "https://www.maxmntl.com/blog/optional-account-powersync",
+      "title": "Account Optional Apps with PowerSync",
+      "description": "<section> Account Optional Apps with PowerSync <p class=\"subtitle\">Local-first is cool. PowerSync is local-first. Therefore, PowerSync is cool. CQFD.</p> Now lets look at the proof. <details> <summary><h3>TL;DR</h3></summary> ~What follows is a mathematical proof that local-first is in fact \"cool\".~ I'll go over a brief intro of local-first and introduce PowerSync, a library that helps you build apps that don't require a constant internet connection. I argue that in the spirit of local-first, yo",
+      "date": "2026-02-03",
+      "topics": [
+        "async-programming"
+      ]
+    }
+  ]
+}

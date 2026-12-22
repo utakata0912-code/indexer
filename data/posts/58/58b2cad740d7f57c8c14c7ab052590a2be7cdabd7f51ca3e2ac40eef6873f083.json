@@ -1,0 +1,39 @@
+{
+  "url": "https://codelearn.me/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.bekenev.net/2026/12/12/pax-mprotect.html",
+      "title": "PaX mprotect on NetBSD",
+      "description": "In the About mprotect post I talked about the mprotect syscall that helps manage permissions for memory pages. In that post we looked at some benefits it gives us as developers to manage memory. PaX mprotect is a security feature built on top of it. A bit of history In 2000 the PaX project/team introduced a Linux kernel patch to the mprotect and mmap syscalls, and enforced the policy on memory to prevent it from being marked as executable if it once was marked as writable. It wasn’t merged into",
+      "date": "2026-12-12",
+      "topics": [
+        "linux-kernel",
+        "computer-memory"
+      ],
+      "description_html": "<p>In the <a href=\"https://blog.bekenev.net/2026/12/05/about-mprotect.html\">About mprotect</a> post I talked about the <a href=\"https://man.netbsd.org/mprotect.2\">mprotect</a> syscall that helps manage permissions for memory pages. In that post we looked at some benefits it gives us as developers to manage memory. PaX mprotect is a security feature built on top of it.</p> <h2>A bit of history</h2> <p>In 2000 the <a href=\"https://pax.grsecurity.net/docs/pax.txt?ref=0x434b.dev\">PaX project/team</a> introduced a Linux kernel patch to the <strong>mprotect</strong> and <strong>mmap</strong> syscalls, and enforced the policy on memory to prevent it from being marked as executable if it once was marked as writable.</p> <p>It wasn’t merged into…</p>"
+    },
+    {
+      "link": "https://blog.bekenev.net/2026/12/05/about-mprotect.html",
+      "title": "About mprotect",
+      "description": "mprotect is a system call that assigns a particular permission to memory pages. The permissions can be READ , WRITE , or EXEC . It’s often used in conjunction with mmap , which can allocate memory for you similarly to malloc . The reason mprotect exists is, as described above, to manipulate the memory permissions. But why would we want to manipulate those permissions in the first place? Here are a couple of use cases: Protect from buffer overflows We can allocate memory for, let’s say, user inpu",
+      "date": "2026-12-05",
+      "topics": [
+        "memory-management",
+        "permissions",
+        "computer-memory"
+      ],
+      "description_html": "<p><a href=\"https://man.netbsd.org/mprotect.2\">mprotect</a> is a system call that assigns a particular permission to memory pages. The permissions can be <strong>READ</strong>, <strong>WRITE</strong>, or <strong>EXEC</strong>.</p> <p>It’s often used in conjunction with <a href=\"https://man.netbsd.org/mmap.2\">mmap</a>, which can allocate memory for you similarly to <a href=\"https://man.netbsd.org/malloc.3\">malloc</a>.</p> <p>The reason <strong>mprotect</strong> exists is, as described above, to manipulate the memory permissions.<br> But why would we want to manipulate those permissions in the first place?</p> <p>Here are a couple of use cases:</p> <h2>Protect from buffer overflows</h2> <p>We can allocate memory for, let’s say, user input and…</p>"
+    },
+    {
+      "link": "https://blog.bekenev.net/2026/10/26/engineer-value.html",
+      "title": "Keep reducing friction for each other, engineers",
+      "description": "There is a particular way software engineers create value for the company and simplify the life of other engineers around them. When working on a task, one can go and read the code, find high friction bits of it, optimise them so the next engineer who is going to look at it is not feeling the burden of complexity. This behaviour is, of course, often driven by egoism and the changes are made for future self rather than the group, but the value for the group is still there. Value for the company i",
+      "date": "2026-10-26",
+      "topics": [
+        "software-engineering",
+        "engineering-teams"
+      ],
+      "description_html": "<p>There is a particular way software engineers create value for the company and simplify the life of other engineers around them.</p> <p>When working on a task, one can go and read the code, find high friction bits of it, optimise them so the next engineer who is going to look at it is not feeling the burden of complexity.<br> This behaviour is, of course, often driven by egoism and the changes are made for future self rather than the group, but the value for the group is still there.</p> <p>Value for the company i…</p>"
+    }
+  ]
+}

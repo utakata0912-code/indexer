@@ -1,0 +1,34 @@
+{
+  "url": "https://fuqua.io/blog/feed.atom.xml",
+  "posts": [
+    {
+      "link": "https://fuqua.io/blog/2026/06/injecting-a-csharp-repl-into-a-running-net-process/",
+      "title": "Injecting a C# REPL into a running .NET process",
+      "description": "I’ve been building CSharpRepl on and off for about five years. It’s a command-line REPL for C# with syntax highlighting, intellisense, and NuGet package support. A recent addition lets it connect to another already-running . NET process and evaluate C# inside it. Unlike a debugger, which pauses the process and does expression evaluation, CSharpRepl injects a C# script engine into the target and runs unconstrained C# against the application’s live state, without pausing the application. You can r",
+      "date": "2026-06-27",
+      "topics": [
+        "dotnet"
+      ]
+    },
+    {
+      "link": "https://fuqua.io/blog/2022/10/new-major-release-of-csharprepl-040/",
+      "title": "New major release of CSharpRepl 0.4.0",
+      "description": "I’m happy to announce a new major release of CSharpRepl , a cross-platform command-line REPL for C#. This release is special because it almost entirely consists of contributions from the open-source community! In this post we’ll walk through a few of the new features. If you haven’t heard of CSharpRepl before and want to try it out, install it as a dotnet tool by running dotnet tool install -g csharprepl , then running csharprepl once the installation completes. If you’ve had it installed for a",
+      "date": "2022-10-22",
+      "topics": [
+        "dotnet"
+      ]
+    },
+    {
+      "link": "https://fuqua.io/blog/2021/09/enabling-command-line-completions-with-dotnet-suggest/",
+      "title": "Enabling Command Line Completions with dotnet-suggest",
+      "description": "I recently removed the hand-written command line parser from C# REPL and replaced it with the more standard System.CommandLine NuGet package. As part of this, it gained dotnet-suggest support. I couldn’t find much online discussion about dotnet-suggest, so I’m jotting down some notes here. There are two parts to dotnet-suggest: As an end-user, we configure our shell to enable dotnet-suggest shell completions. As a developer, we use System.CommandLine to provide rich completions to our end users.",
+      "date": "2021-09-03",
+      "topics": [
+        "dotnet",
+        "autocomplete",
+        "command-line"
+      ]
+    }
+  ]
+}

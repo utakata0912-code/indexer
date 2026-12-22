@@ -1,0 +1,37 @@
+{
+  "url": "https://genbox.github.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://genbox.github.io/2026/12/optimizing-dotnet-day-20.html",
+      "title": "Optimizing .NET: Day 20",
+      "description": "From December 1 through Christmas Eve, I'll cover one .NET runtime-library optimization a day. Enumerable.LongCount() # This method counts the elements in a sequence and returns the answer as a long . C# var samples = new List< int > { 7 , 11 , 13 }; IEnumerable< int > source = samples; long count = source.LongCount(); // count is 3. The list already knows it has three items. If we call Count() , LINQ asks the list. If we call LongCount() , .NET walks the entire list. C# public static long LongC",
+      "date": "2026-12-19",
+      "topics": [
+        "dotnet"
+      ],
+      "description_html": "<p>From December 1 through Christmas Eve, I'll cover one .NET runtime-library optimization a day.</p> <h2><code>Enumerable.LongCount()</code><a href=\"https://genbox.github.io/2026/12/optimizing-dotnet-day-20.html#enumerable.longcount\">#</a></h2> <p>This method counts the elements in a sequence and returns the answer as a <code>long</code>.</p> C#<pre><code>var samples = new List&lt;int&gt; { 7, 11, 13 };\nIEnumerable&lt;int&gt; source = samples;\n\nlong count = source.LongCount();\n// count is 3.\n</code></pre> <p>The list already knows it has three items. If we call <a href=\"https://github.com/dotnet/runtime/blob/ee358105ac01d75539f3b08a5afd8230664af4ff/src/libraries/System.Linq/src/System/Linq/Count.cs#L11-L44\"><code>Count()</code></a>, LINQ asks the list. If we call <a href=\"https://github.com/dotnet/runtime/blob/ee358105ac01d75539f3b08a5afd8230664af4ff/src/libraries/System.Linq/src/System/Linq/Count.cs#L136-L154\"><code>LongCount()</code></a>, .NET walks the entire list.</p> C#<pre><code>public static long LongCount&lt;TSource…</code></pre>"
+    },
+    {
+      "link": "https://genbox.github.io/2026/12/optimizing-dotnet-day-19.html",
+      "title": "Optimizing .NET: Day 19",
+      "description": "From December 1 through Christmas Eve, I'll cover one .NET runtime-library optimization a day. BigInteger.DivRem() and the % operator # BigInteger.DivRem() returns the integer quotient and writes the remainder to an output parameter. If you only need the remainder, you can use % . C# using System.Numerics; BigInteger divisor = (BigInteger.One << 1023 ) + 99 ; // A large number with 308 decimal digits. BigInteger dividend = divisor - 1 ; BigInteger quotient = BigInteger.DivRem(dividend, divisor,",
+      "date": "2026-12-18",
+      "topics": [
+        "optimization",
+        "dotnet"
+      ],
+      "description_html": "<p>From December 1 through Christmas Eve, I'll cover one .NET runtime-library optimization a day.</p> <h2><code>BigInteger.DivRem()</code> and the <code>%</code> operator<a href=\"https://genbox.github.io/2026/12/optimizing-dotnet-day-19.html#biginteger.divrem-and-the-operator\">#</a></h2> <p><code>BigInteger.DivRem()</code> returns the integer quotient and writes the remainder to an output parameter. If you only need the remainder, you can use <code>%</code>.</p> C#<pre><code>using System.Numerics;\n\nBigInteger divisor = (BigInteger.One &lt;&lt; 1023) + 99; // A large number with 308 decimal digits.\nBigInteger dividend = divisor - 1;\n\nBigInteger quotient = BigInteger.DivRem(dividend, divisor, out Bi…</code></pre>"
+    },
+    {
+      "link": "https://genbox.github.io/2026/12/optimizing-dotnet-day-18.html",
+      "title": "Optimizing .NET: Day 18",
+      "description": "From December 1 through Christmas Eve, I'll cover one .NET runtime-library optimization a day. BigInteger.CompareTo() # This method tells us whether an integer is smaller than, equal to or larger than another integer. C# using System.Numerics; BigInteger high = BigInteger.One << 1023 ; BigInteger a = high + 256 ; BigInteger b = high + 255 ; int order = a.CompareTo(b); // 1, even though b has more low bits set. When you compare two long decimal numbers, you can often decide which one is larger fr",
+      "date": "2026-12-17",
+      "topics": [
+        "binary-bits",
+        "floating-point"
+      ],
+      "description_html": "<p>From December 1 through Christmas Eve, I'll cover one .NET runtime-library optimization a day.</p> <h2><code>BigInteger.CompareTo()</code><a href=\"https://genbox.github.io/2026/12/optimizing-dotnet-day-18.html#biginteger.compareto\">#</a></h2> <p>This method tells us whether an integer is smaller than, equal to or larger than another integer.</p> C#<pre><code>using System.Numerics;\n\nBigInteger high = BigInteger.One &lt;&lt; 1023;\nBigInteger a = high + 256;\nBigInteger b = high + 255;\n\nint order = a.CompareTo(b);\n// 1, even though b has more low bits set.\n</code></pre> <p>When you compare two long decimal numbers, you can often decide which one is larger from th…</p>"
+    }
+  ]
+}

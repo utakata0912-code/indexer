@@ -1,0 +1,34 @@
+{
+  "url": "https://duckpond.ch/feed.xml",
+  "posts": [
+    {
+      "link": "https://duckpond.ch/meta/2026/01/25/mit-eidechsen-war-alles-besser.html",
+      "title": "Mit Eidechsen war alles besser",
+      "description": "Disclaimer : I am publishing the following article on behalf of a friend who recently wrote it. I found the piece engaging and worth preserving, which is why I decided to share it here. The article reflects the author’s personal views and style; all opinions, interpretations, and conclusions expressed are solely those of the original author and do not represent my own. Ein in der Antike verbreitetes Navigationshilfmittel war neben der Sonne und den restlichen Sternen auch die gemeine Eidechse. E",
+      "date": "2026-01-24",
+      "topics": [],
+      "description_html": "<blockquote> <p><strong>Disclaimer</strong>: I am publishing the following article on behalf of a friend who recently wrote it. I found the piece engaging and worth preserving, which is why I decided to share it here. The article reflects the author’s personal views and style; all opinions, interpretations, and conclusions expressed are solely those of the original author and do not represent my own.</p> </blockquote> <p>Ein in der Antike verbreitetes Navigationshilfmittel war neben der Sonne und den restlichen Sternen auch die gemeine Eidechse. Ei…</p>"
+    },
+    {
+      "link": "https://duckpond.ch/python/2025/08/04/reaping-poison-tasks-in-celery.html",
+      "title": "Reaping Poison Tasks In Celery",
+      "description": "Celery pipelines often work fine until one task brings everything to a halt. For us, the root cause was simple: when Kubernetes OOM-killed a Celery worker during execution, RabbitMQ would redeliver the unacknowledged task. In practice, this meant the same poison task (often memory-intensive) would bounce from worker to worker, gradually stalling the entire pipeline. Task Queue Architecture Our setup uses a one-queue-per-task-type model. Every Celery task is routed to its own RabbitMQ queue. This",
+      "date": "2025-08-03",
+      "topics": [
+        "message-queues",
+        "queues"
+      ],
+      "description_html": "<p>Celery pipelines often work fine until one task brings everything to a halt. For us, the root cause was simple: when Kubernetes OOM-killed a Celery worker during execution, RabbitMQ would redeliver the unacknowledged task. In practice, this meant the same poison task (often memory-intensive) would bounce from worker to worker, gradually stalling the entire pipeline.</p> <h2>Task Queue Architecture</h2> <p>Our setup uses a <strong>one-queue-per-task-type</strong> model. Every Celery task is routed to its own RabbitMQ queue. This…</p>"
+    },
+    {
+      "link": "https://duckpond.ch/bash/2022/04/20/convert-video-for-chromecast.html",
+      "title": "Convert Video For Chromecast",
+      "description": "Chromecast does only support a selection of audio and video codecs. I have used the following a lot to convert almost any video for streaming on the Chromecast: $ ffmpeg \\ -i input.mp4 \\ -map 0:v:0 \\ -c :v copy \\ -map 0:a:0 \\ -map 0:a:0 \\ -c :a:0 aac \\ -ac :a:0 2 \\ -b :a:0 192k \\ -c :a:1 copy \\ output.mp4 This post is mostly just a copy&paste from stix.id.au . Just reposting this here to preserve the information. All credits to the original author.",
+      "date": "2022-04-19",
+      "topics": [
+        "videos"
+      ],
+      "description_html": "<p>Chromecast does only support a selection of audio and video codecs. I have used the following a lot to convert almost any video for streaming on the Chromecast:</p> <pre><code>$ ffmpeg \\\n  -i input.mp4 \\\n  -map 0:v:0 \\\n  -c:v copy \\\n  -map 0:a:0 \\\n  -map 0:a:0 \\\n  -c:a:0 aac \\\n  -ac:a:0 2 \\\n  -b:a:0 192k \\\n  -c:a:1 copy \\\n  output.mp4\n</code></pre> <p>This post is mostly just a copy&amp;paste from <a href=\"https://www.stix.id.au/wiki/ffmpeg_conversion_for_Chromecast\">stix.id.au</a>. Just reposting this here to preserve the information. All credits to the original author.</p>"
+    }
+  ]
+}

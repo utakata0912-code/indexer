@@ -1,0 +1,34 @@
+{
+  "url": "https://mahmoudimus.com/feeds/all.rss.xml",
+  "posts": [
+    {
+      "link": "http://mahmoudimus.com/blog/2026/12/modern-bindiff/",
+      "title": "BinDiff considered harmful, long live BinDiff",
+      "description": "One of my favorite things about IDA is that I can spend an entire afternoon figuring out what a function does, hit N , type in a name and save myself an entire afternoon the next time I run across it. Provided, of course, I'm looking at the same binary. For …",
+      "date": "2026-12-17",
+      "topics": [
+        "binaries"
+      ],
+      "description_html": "<p>One of my favorite things about IDA is that I can spend an entire afternoon figuring out what a function does, hit <code>N</code>, type in a name and save myself an entire afternoon the next time I run across it.</p> <p>Provided, of course, I'm looking at the same binary.</p> <p>For …</p>"
+    },
+    {
+      "link": "http://mahmoudimus.com/blog/2026/12/decrypting-dji-assistant-logs/",
+      "title": "A drone that wouldn't update, and the DJI logs that wouldn't talk",
+      "description": "Content warning: liberal amounts of x86 assembly, Qt, and one very stubbornly null-terminated encryption key. Intro This did not start as a reverse-engineering project. It started as a Sunday-afternoon chore: update the firmware on a DJI FPV drone. Plug it in, open DJI Assistant 2 , click the button, done. That …",
+      "date": "2026-12-15",
+      "topics": [
+        "drones",
+        "firmware"
+      ],
+      "description_html": "<p><em>Content warning: liberal amounts of x86 assembly, Qt, and one very stubbornly null-terminated encryption key.</em></p> <h2>Intro</h2> <p>This did not start as a reverse-engineering project. It started as a Sunday-afternoon chore: update the firmware on a DJI FPV drone. Plug it in, open <strong>DJI Assistant 2</strong>, click the button, done. That …</p>"
+    },
+    {
+      "link": "http://mahmoudimus.com/blog/2026/12/deobfuscating-rhadamanthys/",
+      "title": "Deobfuscating Rhadamanthys: Teaching Hex-Rays to Recover a Function It Could Not See",
+      "description": "I started with a function that IDA knew was large and Hex-Rays could barely decompile. The native function, sub_40A560 , spans thousands of x86 instructions. IDA's flow graph has hundreds of blocks. The first decompilation either returned None or reduced the body to this: __asm { jmp eax } That single jump was …",
+      "date": "2026-12-14",
+      "topics": [],
+      "description_html": "<p>I started with a function that IDA knew was large and Hex-Rays could barely decompile.</p> <p>The native function, <code>sub_40A560</code>, spans thousands of x86 instructions. IDA's flow graph has hundreds of blocks. The first decompilation either returned <code>None</code> or reduced the body to this:</p> <pre>__asm { jmp eax }\n</pre> <p>That single jump was …</p>"
+    }
+  ]
+}

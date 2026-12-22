@@ -1,0 +1,37 @@
+{
+  "url": "https://til.pbuttergirl.com/index.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "Why a Direct, 500 Mbit Tailscale Link Only Gave Me 10 Mbit for One Stream",
+      "description": "The Problem My self-hosted Jellyfin was slow whenever I connected to it from abroad over Tailscale. My ISP upload is about 500 Mbit/s, but streams stuttered and iperf3 over the tunnel only managed ~10 Mbit/s: $ iperf3 -c jellyfin-host [ 5] 0.00-10.00 sec 11.9 MBytes 10.0 Mbit/s It wasn’t a relay or routing issue — tailscale status showed a direct connection (not a DERP relay): $ tailscale status 100.xx.xx.xx jellyfin-host linux active; direct xx.xx.xx.xx:41641 So: direct, low-latency, half a gig",
+      "date": "2026-06-08",
+      "topics": [
+        "internet-speed",
+        "jellyfin"
+      ],
+      "description_html": "<h2>The Problem</h2> <p>My self-hosted Jellyfin was slow whenever I connected to it from abroad over Tailscale. My ISP upload is about 500 Mbit/s, but streams stuttered and <code>iperf3</code> over the tunnel only managed ~10 Mbit/s:</p> <pre><code>$ iperf3 -c jellyfin-host\n[  5]   0.00-10.00  sec  11.9 MBytes  10.0 Mbit/s\n</code></pre><p>It wasn’t a relay or routing issue — <code>tailscale status</code> showed a <a href=\"https://tailscale.com/docs/reference/connection-types\"><em>direct</em> connection</a> (not a DERP relay):</p> <pre><code>$ tailscale status\n100.xx.xx.xx   jellyfin-host   linux   active; direct xx.xx.xx.xx:41641\n</code></pre><p>So: direct, low-latency, half a gig…</p>"
+    },
+    {
+      "link": null,
+      "title": "SmartThings Connection Failure: The Hidden IP Conflict",
+      "description": "The Problem I spent an embarrassingly long time trying to connect my Samsung washer to SmartThings. The device would attempt to connect, fail, and present nothing but a generic error message. No helpful diagnostics, no specific error codes - just the digital equivalent of a shrug. After checking WiFi credentials, network connectivity, and even resetting the washer multiple times, I was ready to blame Samsung’s IoT implementation. Turns out, the problem was much closer to home.",
+      "date": "2025-11-13",
+      "topics": [
+        "network-troubleshooting"
+      ],
+      "description_html": "<h2>The Problem</h2> <p>I spent an embarrassingly long time trying to connect my Samsung washer to SmartThings. The device would attempt to connect, fail, and present nothing but a generic error message. No helpful diagnostics, no specific error codes - just the digital equivalent of a shrug.</p> <p>After checking WiFi credentials, network connectivity, and even resetting the washer multiple times, I was ready to blame Samsung’s IoT implementation. Turns out, the problem was much closer to home.</p>"
+    },
+    {
+      "link": null,
+      "title": "Extracting D-Link Firmware: Understanding the SEAMA Format",
+      "description": "Introduction After exploiting the D-Link DIR-868L and gathering hardware information via root shell, I wanted to analyze the firmware offline. This would let me search for vulnerabilities, understand the system architecture, and prepare for OpenWrt installation without relying on the live device. D-Link uses a proprietary firmware format called SEAMA (SEAttle iMAge) to package their firmware. Understanding this format is crucial for firmware analysis, modification, and reverse engineering. The F",
+      "date": "2025-11-12",
+      "topics": [
+        "firmware",
+        "openwrt"
+      ],
+      "description_html": "<h2>Introduction</h2> <p>After exploiting the D-Link DIR-868L and gathering hardware information via root shell, I wanted to analyze the firmware offline. This would let me search for vulnerabilities, understand the system architecture, and prepare for OpenWrt installation without relying on the live device.</p> <p>D-Link uses a proprietary firmware format called <strong>SEAMA</strong> (SEAttle iMAge) to package their firmware. Understanding this format is crucial for firmware analysis, modification, and reverse engineering.</p> <h2>The F…</h2>"
+    }
+  ]
+}

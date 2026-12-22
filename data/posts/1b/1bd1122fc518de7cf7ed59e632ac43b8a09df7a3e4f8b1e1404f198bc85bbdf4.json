@@ -1,0 +1,35 @@
+{
+  "url": "http://blog.hydromatic.net/feed.xml",
+  "posts": [
+    {
+      "link": "http://blog.hydromatic.net/2026/08/01/morel-on-go.html",
+      "title": "Morel on Go, and why platforms shouldn’t matter",
+      "description": "This week, we got Morel running on Go (following Java and Rust). Because a new platform is useless unless the language is the same everywhere, we designed a porting process driven by a shared corpus of tests. One, two, three… Go? You may be asking why Morel needs a third platform. The answer is that platforms don’t matter. More precisely, platforms shouldn’t matter to you, the user. They matter to us, who write the code (though thanks to Claude and its friends, and the techniques described later",
+      "date": "2026-08-01",
+      "topics": [
+        "platforms",
+        "golang"
+      ]
+    },
+    {
+      "link": "http://blog.hydromatic.net/2026/05/29/package-queries.html",
+      "title": "Expressing package queries in Morel",
+      "description": "Morel is more than a query language. Because it is a functional language with relational algebra built in, it can express problems that a query language can’t. It already supports constraint programming and logic programming, and package queries are another example. Consider the following problem: given a set of recipes, find the combination of three gluten-free recipes that total between 2,000 and 2,500 calories and has less saturated fat than all other such combinations. That constraint is not",
+      "date": "2026-05-29",
+      "topics": [
+        "queries",
+        "sql",
+        "programming-languages"
+      ]
+    },
+    {
+      "link": "http://blog.hydromatic.net/2026/03/09/datalog-in-morel.html",
+      "title": "Datalog in Morel",
+      "description": "This week we added Datalog support to Morel — not by building a Datalog engine, but by adding a language feature called predicate inversion. You can now write queries in the Soufflé dialect of Datalog and execute them using Morel’s usual runtime. This demonstrates that Morel now supports both query paradigms — Datalog’s relational calculus and Morel’s native relational algebra — and you can freely switch between them. But what are these paradigms, and why does it matter? The two paradigms The tw",
+      "date": "2026-03-09",
+      "topics": [
+        "queries"
+      ]
+    }
+  ]
+}

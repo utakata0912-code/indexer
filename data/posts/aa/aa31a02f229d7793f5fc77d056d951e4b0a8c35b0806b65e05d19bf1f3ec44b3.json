@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.ryanjarv.sh/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.ryanjarv.sh/2026/01/05/unauth-aws-rosa-cluster-takeover.html",
+      "title": "Unauthenticated Cluster Takeover in AWS ROSA",
+      "description": "Unauthenticated Cluster Takeover in AWS ROSA 5th January 2026 - NW Recently, I discovered a critical vulnerability in Red Hat OpenShift Service affecting AWS ROSA Classic Clusters. This flaw allowed an unauthenticated attacker to discover and take full ownership of arbitrary AWS ROSA Classic clusters, gain cluster-admin privileges, and pivot to privileged access within the victim’s underlying AWS account. Red Hat has since patched this vulnerability following my report in December 2025. This pos",
+      "date": "2026-01-05",
+      "topics": [
+        "compute-clusters",
+        "aws"
+      ],
+      "description_html": "<h1>Unauthenticated Cluster Takeover in AWS ROSA</h1> <p>5th January 2026 - NW</p> <p>Recently, I discovered a critical vulnerability in Red Hat OpenShift Service affecting AWS ROSA Classic Clusters. This flaw allowed an unauthenticated attacker to discover and take full ownership of arbitrary AWS ROSA Classic clusters, gain cluster-admin privileges, and pivot to privileged access within the victim’s underlying AWS account.</p> <p>Red Hat has since patched this vulnerability following my report in December 2025. This pos…</p>"
+    },
+    {
+      "link": "https://blog.ryanjarv.sh/2025/07/21/saas-provider-takeover.html",
+      "title": "AWS CDK and SaaS Provider Takeover",
+      "description": "AWS CDK and SaaS Provider Takeover 27st August 2025 - NW Imagine you manage a SaaS platform that accesses customer AWS accounts using sts:AssumeRole . While this is a common pattern, it has many sharp edges. You’ve done your research, so you’re well aware of the confused deputy problem—where a program is tricked into misusing its authority—and you diligently use the sts:ExternalId condition to prevent it. You’re in the process of modernizing your infrastructure, migrating from a legacy IaC solut",
+      "date": "2025-07-21",
+      "topics": [
+        "aws",
+        "saas"
+      ],
+      "description_html": "<h1>AWS CDK and SaaS Provider Takeover</h1> <p>27st August 2025 - NW</p> <p>Imagine you manage a SaaS platform that accesses customer AWS accounts using <code>sts:AssumeRole</code>. While this is a common pattern, it has many sharp edges. You’ve done your research, so you’re well aware of the confused deputy problem—where a program is tricked into misusing its authority—and you diligently use the <code>sts:ExternalId</code> condition to prevent it.</p> <p>You’re in the process of modernizing your infrastructure, migrating from a legacy IaC soluti…</p>"
+    },
+    {
+      "link": "https://blog.ryanjarv.sh/2025/01/07/unauthenticated-role-scanning-copy.html",
+      "title": "Fast Unauthenticated Role Scanning",
+      "description": "Fast Unauthenticated Role Scanning 7 Jan 2025 - NW Just a quick blog post here, recently I’ve been trying to open-source some of my projects. One of these was the GoLang tool roles for unauthenticated role scanning. If you’re not familiar with this technique you can read up on it on hackingthe.cloud . But in short, it was first described by Daniel Grzelak in 2016 and is pretty much what it sounds like, an unauthenticated enumeration of IAM Principals. You can’t view any details about the role, b",
+      "date": "2025-01-07",
+      "topics": [
+        "security",
+        "golang"
+      ],
+      "description_html": "<h1>Fast Unauthenticated Role Scanning</h1> <p>7 Jan 2025 - NW</p> <p>Just a quick blog post here, recently I’ve been trying to open-source some of my projects. One of these was the GoLang tool <a href=\"https://github.com/RyanJarv/roles/blob/main/README.md\">roles</a> for unauthenticated role scanning.</p> <p>If you’re not familiar with this technique you can read up on it on <a href=\"https://hackingthe.cloud/aws/enumeration/enum_iam_user_role/\">hackingthe.cloud</a>. But in short, it was first described by Daniel Grzelak in 2016 and is pretty much what it sounds like, an unauthenticated enumeration of IAM Principals. You can’t view any details about the role, bu…</p>"
+    }
+  ]
+}

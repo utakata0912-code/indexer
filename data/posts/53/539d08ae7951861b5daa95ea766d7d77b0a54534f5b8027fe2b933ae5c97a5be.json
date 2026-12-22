@@ -1,0 +1,35 @@
+{
+  "url": "https://ianthehenry.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://ianthehenry.com/posts/keyboardion/",
+      "title": "Keyboardion",
+      "description": "I had another idea for a musical instrument, and I think it worked out pretty well. It’s sort of a cross between a chromatic button accordion and a keytar . Or maybe it’s a digital Chapman Stick … except that it’s more polyphonic and tuned completely differently. I don’t know. It’s kind of a new thing, I think. The chromatic button accordion is probably the oldest and certainly the most popular isomorphic keyboard instrument in the world, so it’s not that much of a new thing. But as far as I kno",
+      "date": "2026-07-27",
+      "topics": [
+        "musical-instruments",
+        "keyboards",
+        "music-technology"
+      ],
+      "description_html": "<p>I had <a href=\"https://ianthehenry.com/posts/binary-synthesizer/\">another</a> idea for a musical instrument, and I think it worked out pretty well.</p> <a href=\"https://ianthehenry.com/posts/keyboardion/hero_hu9870e21abdee81426e557a5bc873a1e0_2810528_1536x1536_fit_box_3.png\"><img alt=\"\"></a> <p>It’s sort of a cross between a <a href=\"https://en.wikipedia.org/wiki/Chromatic_button_accordion\">chromatic button accordion</a> and a <a href=\"https://en.wikipedia.org/wiki/Keytar\">keytar</a>. Or maybe it’s a digital <a href=\"https://en.wikipedia.org/wiki/Chapman_Stick\">Chapman Stick</a>… except that it’s more polyphonic and tuned completely differently.</p> <a href=\"https://ianthehenry.com/posts/keyboardion/full_hue0dbb11f8521f4844c965df484585ecc_1487159_1536x1536_fit_box_3.png\"><img alt=\"\"></a> <p>I don’t know. It’s kind of a new thing, I think.</p> <p>The chromatic button accordion is probably the oldest and certainly the most popular <a href=\"https://en.wikipedia.org/wiki/Isomorphic_keyboard\">isomorphic keyboard</a> instrument in the world, so it’s not <em>that</em> much of a new thing. But as far as I know,…</p>"
+    },
+    {
+      "link": "https://ianthehenry.com/posts/periodic-spaces/",
+      "title": "Periodic Spaces",
+      "description": "One of my favorite SDF techniques is domain repetition : (def eye-center [35 82 62]) (def eyes (ball 39 | move eye-center | mirror x :r 10)) (def eye-angle [0 0 0]) (defn pupils [target] (def left-pupil (ball 15 | shade black | move [39 0 0] | align x target | move eye-center )) (def right-pupil (ball 15 | shade black | move [39 0 0] | align x target | move [-1 1 1 * eye-center] )) (union left-pupil right-pupil)) (defn get-target [seed i] (hash3 seed i | remap- + [0 0 2] | normalize)) (defn eye-",
+      "date": "2025-11-30",
+      "topics": [
+        "computer-vision"
+      ],
+      "description_html": "<p>One of my favorite SDF techniques is <em>domain repetition</em>:</p> <pre><code>(def eye-center [35 82 62])\n(def eyes (ball 39 | move eye-center | mirror x :r 10))\n(def eye-angle [0 0 0])\n(defn pupils [target]\n(def left-pupil\n(ball 15 | shade black | move [39 0 0]\n| align x target\n| move eye-center\n))\n(def right-pupil\n(ball 15 | shade black | move [39 0 0]\n| align x target\n| move [-1 1 1 * eye-center]\n))\n(union left-pupil right-pupil))\n(defn get-target [seed i]\n(hash3 seed i | remap- + [0 0 2] | normalize))\n(defn eye-t…</code></pre>"
+    },
+    {
+      "link": "https://ianthehenry.com/posts/generalized-worley-noise/",
+      "title": "Generalized Worley Noise",
+      "description": "Worley noise is a type of noise used for procedural texturing in computer graphics. In its most basic form, it looks like this: (color r2 (worley q 50 :oversample true)) That’s ugly and boring, but it’s a quick way to see what the effect looks like. If we use Worley noise to distort a 3D shape, we can get something like a hammered or cratered texture: (def s (osc t 5 | ss 0.2 0.8 * 30 + 10)) (ball 100 | expound (worley p s) (sqrt s) | slow 0.8 | shade sky | rotate y (t / 10)) Like many procedura",
+      "date": "2025-11-26",
+      "topics": [],
+      "description_html": "<p><em>Worley noise</em> is a type of noise used for procedural texturing in computer graphics. In its most basic form, it looks like this:</p> <pre><code>(color r2 (worley q 50 :oversample true))\n</code></pre><p>That’s ugly and boring, but it’s a quick way to see what the effect looks like. If we use Worley noise to distort a 3D shape, we can get something like a hammered or cratered texture:</p> <pre><code>(def s (osc t 5 | ss 0.2 0.8 * 30 + 10))\n(ball 100\n| expound (worley p s) (sqrt s)\n| slow 0.8\n| shade sky\n| rotate y (t / 10))\n</code></pre><p>Like many procedura…</p>"
+    }
+  ]
+}

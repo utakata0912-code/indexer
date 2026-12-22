@@ -1,0 +1,37 @@
+{
+  "url": "https://arthurbrugiere.fr/rss.xml",
+  "posts": [
+    {
+      "link": "https://arthurbrugiere.fr/blog/2026/11/forgejo-against-ai-crawlers-with-caddy/",
+      "title": "Keeping my self-hosted Forgejo public against AI crawlers, with only Caddy",
+      "description": "My personal Forgejo instance was being crawled to death (like every other public forge ). Thousands of home IPs, each asking for some file at some old commit and then disappearing, at 5 to 10 requests per second, on an old Intel Atom N2800 (2 cores / 4 threads, 1.86 GHz) with a spinning hard drive. This had the side effect of making my server really unresponsive at best, and fully broken at worst. Spoiler: I didn’t make the forge private and I didn’t want to put Anubis or Cloudflare in front of",
+      "date": "2026-11-30",
+      "topics": [
+        "forgejo"
+      ],
+      "description_html": "<p>My personal <a href=\"https://forgejo.org/\">Forgejo</a> instance was being crawled to death (like <a href=\"https://people.kernel.org/monsieuricon/creepy-crawlies\">every</a> <a href=\"https://drolosoft.com/blog/ddos-by-ai-crawlers.html\">other</a> <a href=\"https://codeberg.org/forgejo/discussions/issues/320\">public</a> <a href=\"https://erwanleboucher.dev/blog/under-attack/\">forge</a>). Thousands of home IPs, each asking for some file at some old commit and then disappearing, at 5 to 10 requests per second, on an old <a href=\"https://www.intel.com/content/www/us/en/products/sku/58917/intel-atom-processor-n2800-1m-cache-1-86-ghz/specifications.html\">Intel Atom N2800 (2 cores / 4 threads, 1.86 GHz)</a> with a spinning hard drive. This had the side effect of making my server really unresponsive at best, and fully broken at worst.</p> <p>Spoiler: I didn’t make the forge private and I didn’t want to put <a href=\"https://github.com/TecharoHQ/anubis\">Anubis</a> or Cloudflare in front of i…</p>"
+    },
+    {
+      "link": "https://arthurbrugiere.fr/blog/2026/11/small-coding-model-arc-igpu/",
+      "title": "Tuning small LLMs on my ThinkPad's Arc iGPU: from backend, to fast(-ish) long context",
+      "description": "I wanted a small local model to drive a coding agent on my laptop. No server, no cloud, just the integrated GPU (iGPU) of my ThinkPad. On a short prompt, with proper tuning, a small model decodes at about 20 tokens per second , which is perfectly fine. The trouble starts when the context fills up, and a coding agent fills it up fast. This post is for anyone running llama.cpp on an Intel iGPU who wonders which knobs actually matter once the context grows. Three things came out of a few weeks of p",
+      "date": "2026-11-09",
+      "topics": [
+        "llms",
+        "ai-coding"
+      ],
+      "description_html": "<p>I wanted a small local model to drive a coding agent on my laptop. No server, no cloud, just the integrated GPU (iGPU) of my ThinkPad. On a short prompt, with proper tuning, a small model decodes at about <em>20 tokens per second</em>, which is perfectly fine. The trouble starts when the context fills up, and a coding agent fills it up fast.</p> <p>This post is for anyone running llama.cpp on an Intel iGPU who wonders which knobs actually matter once the context grows. Three things came out of a few weeks of po…</p>"
+    },
+    {
+      "link": "https://arthurbrugiere.fr/blog/2026/11/trying-openvino-arc-igpu/",
+      "title": "Trying OpenVINO on my ThinkPad's Arc iGPU",
+      "description": "Intel makes the chip in my laptop, and Intel makes OpenVINO , a toolkit to run AI models on Intel hardware: CPU, GPU and NPU from one runtime. On paper, it’s the obvious way to run a small LLM on my ThinkPad. In practice, I struggled. A lot. Several times over the full month of October 2026: crashes, one silent fallback to the CPU, some requantization shenanigans before I got anything useful. No suspense: on an empty context, OpenVINO reads prompts nearly three times faster than my llama.cpp SYC",
+      "date": "2026-11-09",
+      "topics": [
+        "ai",
+        "llms"
+      ],
+      "description_html": "<p>Intel makes the chip in my laptop, and Intel makes <a href=\"https://docs.openvino.ai/\"><em>OpenVINO</em></a>, a toolkit to run AI models on Intel hardware: CPU, GPU and NPU from one runtime. On paper, it’s the obvious way to run a small LLM on my ThinkPad. In practice, I struggled. A lot. Several times over the full month of October 2026: crashes, one silent fallback to the CPU, some requantization shenanigans before I got anything useful.</p> <p>No suspense: on an empty context, OpenVINO reads prompts nearly <em>three times faster</em> than <a href=\"https://arthurbrugiere.fr/blog/2026/11/small-coding-model-arc-igpu/\">my llama.cpp SYCL…</a></p>"
+    }
+  ]
+}

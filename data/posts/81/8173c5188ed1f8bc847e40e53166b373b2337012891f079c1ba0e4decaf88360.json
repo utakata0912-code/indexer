@@ -1,0 +1,38 @@
+{
+  "url": "https://www.binaryphile.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://binaryphile.github.io/bash/shellcheck/haskell/2026/05/19/codifying-a-bash-style-guide-as-shellcheck-plugins.html",
+      "title": "Codifying a Bash Style Guide as ShellCheck Plugins",
+      "description": "A style guide is just text. An enforced check is a tool that catches mistakes. I have a bash style guide that I keep in a repo and re-read when I forget which way around the *List convention goes. I also have a shellcheck fork with a plugin system . The natural next step is to translate the guide into checks. That’s shellcheck-convention-plugin , and it ships nine checks codifying nine rules. This post is the catalog plus two lessons from building it. The lessons are the value; the catalog is re",
+      "date": "2026-05-19",
+      "topics": [
+        "bash",
+        "unix-shell"
+      ],
+      "description_html": "<p>A style guide is just text. An enforced check is a tool that catches mistakes.</p> <p>I have a <a href=\"https://binaryphile.github.io/2026/02/27/bash-style-guide.html\">bash style guide</a> that I keep in a repo and re-read when I forget which way around the <code>*List</code> convention goes. I also have a <a href=\"https://binaryphile.github.io/bash/shellcheck/haskell/2026/05/19/adding-a-plugin-system-to-shellcheck.html\">shellcheck fork with a plugin system</a>. The natural next step is to translate the guide into checks. That’s <a href=\"https://github.com/binaryphile/shellcheck-convention-plugin\">shellcheck-convention-plugin</a>, and it ships nine checks codifying nine rules.</p> <p>This post is the catalog plus two lessons from building it. The lessons are the value; the catalog is refe…</p>"
+    },
+    {
+      "link": "https://binaryphile.github.io/bash/shellcheck/haskell/2026/05/19/adding-a-plugin-system-to-shellcheck.html",
+      "title": "Adding a Plugin System to ShellCheck",
+      "description": "I wanted shellcheck to catch a class of mistakes it wasn’t designed to catch — conventions specific to my bash style. Naming rules. Quoting under IFS=$'\\n'; set -o noglob . Docstring shape. Things upstream would (rightly) never accept as core checks, because they’re house rules, not bash mistakes. ShellCheck has no plugin system. The options are: fork it, vendor a patch, or stop wanting the thing. So I forked it. The fork is binaryphile/shellcheck and it now loads .so files at startup. This post",
+      "date": "2026-05-19",
+      "topics": [
+        "unix-shell",
+        "forking",
+        "bash"
+      ],
+      "description_html": "<p>I wanted shellcheck to catch a class of mistakes it wasn’t designed to catch — conventions specific to my bash style. Naming rules. Quoting under <code>IFS=$'\\n'; set -o noglob</code>. Docstring shape. Things upstream would (rightly) never accept as core checks, because they’re house rules, not bash mistakes.</p> <p>ShellCheck has no plugin system. The options are: fork it, vendor a patch, or stop wanting the thing.</p> <p>So I forked it. The fork is <a href=\"https://github.com/binaryphile/shellcheck\">binaryphile/shellcheck</a> and it now loads <code>.so</code> files at startup. This post…</p>"
+    },
+    {
+      "link": "https://binaryphile.github.io/software-engineering/requirements/use-cases/2026/05/10/cockburn-use-cases-guide.html",
+      "title": "Cockburn Use Cases Guide",
+      "description": "A practical reference for writing use cases per Alistair Cockburn’s Writing Effective Use Cases (2001). Template, goal levels, and step-writing guidelines distilled for software teams that want to capture behavior without designing the UI. Originally authored as a working guide; published here on 2026-05-10 as part of the binaryphile.com compliance-references set. I keep returning to Cockburn’s framework when a team needs to write down what the system actually does, in a form that survives imple",
+      "date": "2026-05-10",
+      "topics": [
+        "best-practices"
+      ],
+      "description_html": "<p>A practical reference for writing use cases per Alistair Cockburn’s <em>Writing Effective Use Cases</em> (2001). Template, goal levels, and step-writing guidelines distilled for software teams that want to capture behavior without designing the UI.</p> <p><em>Originally authored as a working guide; published here on 2026-05-10 as part of the binaryphile.com compliance-references set.</em></p> <p>I keep returning to Cockburn’s framework when a team needs to write down what the system actually does, in a form that survives imple…</p>"
+    }
+  ]
+}

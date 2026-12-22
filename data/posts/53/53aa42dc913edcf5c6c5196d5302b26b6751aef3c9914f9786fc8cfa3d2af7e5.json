@@ -1,0 +1,36 @@
+{
+  "url": "https://chris48s.github.io/blogmarks/rss.xml",
+  "posts": [
+    {
+      "link": "https://chris48s.github.io/blogmarks/posts/2026/psql-csv/",
+      "title": "Exporting a CSV from Postgres",
+      "description": "There are many ways to run a SQL statement in psql and export the result as a CSV. These are the two I usually reach for. From a postgres repl: \\copy (SELECT * FROM users) TO 'users.csv' WITH (FORMAT csv, HEADER true); Shell one-liner: psql --csv -c \"SELECT * FROM users;\" --host 127 .0.0.1 --port 5432 --user fred --dbname my_db > users.csv",
+      "date": "2026-07-30",
+      "topics": [
+        "csv"
+      ],
+      "description_html": "<p>There are many ways to run a SQL statement in psql and export the result as a CSV. These are the two I usually reach for.</p> <p>From a postgres repl:</p> <pre>\\copy (SELECT * FROM users) \nTO 'users.csv' \nWITH (FORMAT csv, HEADER true);\n</pre> <p>Shell one-liner:</p> <pre>psql --csv -c \"SELECT * FROM users;\" --host 127.0.0.1 --port 5432 --user fred --dbname my_db &gt; users.csv\n</pre>"
+    },
+    {
+      "link": "https://chris48s.github.io/blogmarks/posts/2026/cherry-pick-range/",
+      "title": "Cherry-picking a range of commits in git",
+      "description": "Sometimes it is useful to cherry pick multiple commits in a single operation. The most frequent way I do this is by cherry-picking a range using the syntax git cherry-pick abc123^..def456 This applies that range of commits in order. The ^ is important because git ranges are exclusive on the left and inclusive on the right. abc123..def456 applies commits after abc123 , up to and including def456 abc123^..def456 applies commits starting with abc123 , up to and including def456 The caret tells git",
+      "date": "2026-01-27",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p>Sometimes it is useful to cherry pick multiple commits in a single operation.</p> <p>The most frequent way I do this is by cherry-picking a range using the syntax</p> <pre>git cherry-pick abc123^..def456\n</pre> <p>This applies that range of commits in order. The <code>^</code> is important because git ranges are exclusive on the left and inclusive on the right.</p> <ul> <li><code>abc123..def456</code> applies commits <strong>after</strong> <code>abc123</code>, up to and including <code>def456</code></li> <li><code>abc123^..def456</code> applies commits starting with <code>abc123</code>, up to and including <code>def456</code></li> </ul> <p>The caret tells git to…</p>"
+    },
+    {
+      "link": "https://chris48s.github.io/blogmarks/posts/2025/throwing-warnings/",
+      "title": "Throwing warnings as if they are exceptions",
+      "description": "Sometimes a warning is logged from third-party code in a way that doesn't make it clear where the problem is in your own code. For example, today I was trying to track down the cause of this: .venv/lib/python3.12/site-packages/django/template/base.py:1047: RemovedInDjango50Warning: The \"default.html\" templates for forms and formsets will be removed. These were proxies to the equivalent \"table.html\" templates, but the new \"div.html\" templates will be the default from Django 5.0. Transitional rend",
+      "date": "2025-11-05",
+      "topics": [
+        "django",
+        "error-handling"
+      ],
+      "description_html": "<p>Sometimes a warning is logged from third-party code in a way that doesn't make it clear where the problem is in your own code. For example, today I was trying to track down the cause of this:</p> <pre>.venv/lib/python3.12/site-packages/django/template/base.py:1047: RemovedInDjango50Warning: The \"default.html\" templates for forms and formsets will be removed. These were proxies to the equivalent \"table.html\" templates, but the new \"div.html\" templates will be the default from Django 5.0. Transitional rend…</pre>"
+    }
+  ]
+}

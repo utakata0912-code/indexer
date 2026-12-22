@@ -1,0 +1,14 @@
+{
+  "url": "https://bartoszosipiuk.pl/en/rss.xml",
+  "posts": [
+    {
+      "link": "https://bartoszosipiuk.pl/en/blog/hibernate-lost-my-update/",
+      "title": "Hibernate lost my update",
+      "description": "In short There’s a chance that during application shutdown, Hibernate won’t run the last flush() before the commit. When that happens, we end up with a commit that doesn’t contain all our changes, and nothing warns us about it (apart from a log at TRACE level). @Transactional public void markPaid(UUID id) { var order = repo.findById(id).orElseThrow(); order.setStatus(PAID); // waits in memory for the flush at commit longOperation.run(); // slow call: SIGTERM arrives, Spring closes the SessionFac",
+      "date": "2026-10-29",
+      "topics": [
+        "git"
+      ]
+    }
+  ]
+}

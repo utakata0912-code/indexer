@@ -1,0 +1,35 @@
+{
+  "url": "https://sasheldon.com/blog/atom.xml",
+  "posts": [
+    {
+      "link": "http://sasheldon.com/blog/2025/12/28/designing-keyboard-alpha-layout/",
+      "title": "Designing my own keyboard alpha layout for comfy inrolls",
+      "description": "Last year, the discomfort in my arms after using the computer got too bad to continue ignoring, and I ordered my first ergonomic keyboard, the MoErgo Glove80 . This was my first time using a columnar keyboard, and my first programmable keyboard. I expected to make some layout customizations; obviously the layout on this new keyboard couldn’t match the keyboards I was used to. But I didn’t expect how, when you’re using a totally new form factor and can customize every part of the layout, there’s",
+      "date": "2025-12-29",
+      "topics": [
+        "keyboards"
+      ],
+      "description_html": "<p>Last year, the discomfort in my arms after using the computer got too bad to continue ignoring, and I ordered my first ergonomic keyboard, the <a href=\"https://www.moergo.com/pages/glove80\">MoErgo Glove80</a>. This was my first time using a columnar keyboard, and my first programmable keyboard. I expected to make some layout customizations; obviously the layout on this new keyboard couldn’t match the keyboards I was used to. But I didn’t expect how, when you’re using a totally new form factor and can customize every part of the layout, there’s r…</p>"
+    },
+    {
+      "link": "http://sasheldon.com/blog/2017/05/07/how-i-broke-cargo-for-windows/",
+      "title": "How I Broke Rust's Package Manager for All Windows Users",
+      "description": "Last weekend I was playing around with a way to represent null-terminated UTF8 strings in Rust. Rather than just toying with it forever, I decided to clean up a minimal version and publish it to crates.io. Creating the crate went smoothly, exactly the same as the 11 prior crates I’ve published. I closed up my laptop and called it a day. Well, everything only seemed the same until an hour later when I got this tweet: Hi Steven, Rust team here :) We’re having some technical difficulties with the n",
+      "date": "2017-05-07",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Last weekend I was playing around with a way to represent null-terminated UTF8 strings in Rust. Rather than just toying with it forever, I decided to clean up a minimal version and publish it to crates.io. Creating the crate went smoothly, exactly the same as the 11 prior crates I’ve published. I closed up my laptop and called it a day.</p> <p>Well, everything only seemed the same until an hour later when I got this tweet:</p> <blockquote> <p>Hi Steven, Rust team here :) We’re having some technical difficulties with the n…</p></blockquote>"
+    },
+    {
+      "link": "http://sasheldon.com/blog/2017/02/20/objective-c-from-rust-type-encodings/",
+      "title": "Objective-C from Rust: Statically Verified Type Encodings without Allocation",
+      "description": "Lately I’ve been thinking about a new way to generate Objective-C type encodings from Rust. The Objective-C runtime needs these encodings when declaring methods and instance variables, and in Objective-C they’re simply generated via the @encode() compiler directive, but that’s not available in Rust! The current approach used in the objc crate basically just treats them as strings, like they are in Objective-C. The intention was: when you want the encoding of a type, just go run the Objective-C c",
+      "date": "2017-02-21",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>Lately I’ve been thinking about a new way to generate <a href=\"https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/ObjCRuntimeGuide/Articles/ocrtTypeEncodings.html\">Objective-C type encodings</a> from Rust. The Objective-C runtime needs these encodings when declaring methods and instance variables, and in Objective-C they’re simply generated via the <code>@encode()</code> compiler directive, but that’s not available in Rust!</p> <p>The current approach used in the <code>objc</code> crate basically just treats them as strings, like they are in Objective-C. The intention was: when you want the encoding of a type, just go run the Objective-C c…</p>"
+    }
+  ]
+}

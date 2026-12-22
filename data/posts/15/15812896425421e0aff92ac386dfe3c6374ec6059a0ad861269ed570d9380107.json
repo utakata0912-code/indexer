@@ -1,0 +1,37 @@
+{
+  "url": "https://patch.no/index.xml",
+  "posts": [
+    {
+      "link": "https://patch.no/blog/2026-12-14-measuring-mcdc-on-pseudo-real-examples/",
+      "title": "Measuring MC/DC on pseudo-real examples",
+      "description": "I was just in Tokyo to give a lecture on MC/DC at Woven by Toyota, where I among another things wanted to give some rather realistic examples that show the benefits of doing code coverage, and doing it properly. Properly isn’t just a fashion choice. Rather, we are unlikely to reap the fruit of our labour if we don’t apply coverage carefully. The lack of quality examples inspired by real programs has been frustrating me a long time. a && b || c are fine for understanding the behaviour of Boolean",
+      "date": "2026-12-14",
+      "topics": [
+        "testing",
+        "equality"
+      ],
+      "description_html": " <p>I was just in Tokyo to give a lecture on MC/DC at Woven by Toyota, where I among another things wanted to give some rather realistic examples that show the benefits of doing code coverage, and doing it properly. Properly isn’t just a fashion choice. Rather, we are unlikely to reap the fruit of our labour if we <em>don’t</em> apply coverage carefully. The lack of quality examples inspired by real programs has been frustrating me a long time. <code>a &amp;&amp; b || c</code> are fine for understanding the behaviour of Boolean…</p>"
+    },
+    {
+      "link": "https://patch.no/blog/2026-12-03-tokyo-trip-and-bugfixes/",
+      "title": "Tokyo trip and bugfixes",
+      "description": "I have had a busy few months. A few bugfixes on coverage suppression (#pragma GCC suppress_coverage) were merged into GCC, and I found a problem with always_inline functions and MC/DC which I have patched and proposed upstream. I am not too surprised this has not been reported already, even though the problem has been there since GCC 14, as the circumstances that makes the problem happen (always_inline’d function with conditions called twice in the same function, or something to that effect) are",
+      "date": "2026-12-03",
+      "topics": [
+        "bugs"
+      ],
+      "description_html": " <p>I have had a busy few months. A few bugfixes on coverage suppression (#pragma GCC suppress_coverage) were merged into GCC, and I found a problem with always_inline functions and MC/DC which I have patched and proposed upstream. I am not too surprised this has not been reported already, even though the problem has been there since GCC 14, as the circumstances that makes the problem happen (always_inline’d function with conditions called twice in the same function, or something to that effect) are…</p>"
+    },
+    {
+      "link": "https://patch.no/blog/2026-10-19-reworking-prime-path-cache/",
+      "title": "Reworking the prime path cache",
+      "description": "I just reworked how the caching of prime paths works in zcov. Computing the prime paths can be quite expensive in both time and memory, so GCC limits to 250 000 paths by default. This limit was chosen because at around 250k the later passes slow down significantly (verifying the newly emitted instructions seem to be the worst offender, but I don’t have hard data here), but there are functions out there where just finding the prime paths is infeasible on my workstation. The prime paths are given",
+      "date": "2026-10-19",
+      "topics": [
+        "performance",
+        "zig"
+      ],
+      "description_html": " <p>I just reworked how the caching of prime paths works in zcov. Computing the prime paths can be quite expensive in both time and memory, so GCC limits to 250 000 paths by default. This limit was chosen because at around 250k the later passes slow down significantly (verifying the newly emitted instructions seem to be the worst offender, but I don’t have hard data here), but there are functions out there where just finding the prime paths is infeasible on my workstation.</p> <p>The prime paths are given…</p>"
+    }
+  ]
+}

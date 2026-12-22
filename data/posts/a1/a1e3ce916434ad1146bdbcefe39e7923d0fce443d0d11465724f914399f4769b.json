@@ -1,0 +1,38 @@
+{
+  "url": "https://anotherboringtechblog.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://anotherboringtechblog.com/2026/12/harvest-now-decrypt-later-mysql/",
+      "title": "Harvest now, decrypt later: what quantum means for MySQL",
+      "description": "Part 1 of 2 · Part 2, the measurements on MySQL 8.0 to 26.10, comes next This is the story of that week, and of the slower problem underneath it, told for people who run MySQL rather than people who design ciphers. On Monday 30 November 2026, Anthropic published four papers about lattices, the mathematics under the new post-quantum encryption standards. One of its research models had found a quantum attack on the puzzle those standards stand on. It’s the kind of headline that makes anyone who ru",
+      "date": "2026-12-07",
+      "topics": [
+        "post-quantum",
+        "quantum",
+        "cryptography"
+      ],
+      "description_html": " <p>Part 1 of 2 · Part 2, the measurements on MySQL 8.0 to 26.10, comes next</p> <p>This is the story of that week, and of the slower problem underneath it, told for people who run MySQL rather than people who design ciphers.</p> <p>On Monday 30 November 2026, Anthropic published four papers about lattices, the mathematics under the new post-quantum encryption standards. One of its research models had found a quantum attack on the puzzle those standards stand on. It’s the kind of headline that makes anyone who ru…</p>"
+    },
+    {
+      "link": "https://anotherboringtechblog.com/2026/09/mysql-keeps-restarting-on-its-own/",
+      "title": "Something restarts my MySQL every morning. It isn’t MySQL.",
+      "description": "MySQL keeps restarting on its own. The alert fires at 06:37, the database is back before anyone opens a laptop, the log holds a wall of Lost connection to MySQL server during query , and uptime says 41 days. The next morning it is 06:12, the morning after that nothing. On a default Ubuntu or Debian server, unattended-upgrades installs security updates on a daily systemd timer, and when one touches MySQL, dpkg stops mysqld , upgrades the data directory, and starts it again. Nothing rebooted. The",
+      "date": "2026-10-08",
+      "topics": [
+        "mysql",
+        "outages"
+      ],
+      "description_html": "<p>MySQL keeps restarting on its own. The alert fires at 06:37, the database is back before anyone opens a laptop, the log holds a wall of <code>Lost connection to MySQL server during query</code>, and <code>uptime</code> says 41 days. The next morning it is 06:12, the morning after that nothing.</p> <p>On a default Ubuntu or Debian server, <code>unattended-upgrades</code> installs security updates on a daily systemd timer, and when one touches MySQL, dpkg stops <code>mysqld</code>, upgrades the data directory, and starts it again. Nothing rebooted. The da…</p>"
+    },
+    {
+      "link": "https://anotherboringtechblog.com/2026/04/big-o-for-mysql/",
+      "title": "Big O for MySQL: Why the Same Query Gets Slow at Scale",
+      "description": "You ship a query on Monday. It runs in 2 ms. Six months later, the same query — same SQL, same indexes — takes 4 seconds. Nothing changed. Except one thing did: the table grew. Welcome to the everyday problem Big O was invented to describe. This post is a practical, MySQL-flavoured tour of time complexity. We’ll keep the math light, the pictures clear, and we’ll finish with the exact algorithms your database uses to keep your queries fast (or slow). What is Big O, really? Forget seconds. Big O i",
+      "date": "2026-04-22",
+      "topics": [
+        "database-performance"
+      ],
+      "description_html": " <p>You ship a query on Monday. It runs in 2 ms. Six months later, the same query — same SQL, same indexes — takes 4 seconds. Nothing changed. Except one thing did: <strong>the table grew.</strong></p> <p>Welcome to the everyday problem Big O was invented to describe. This post is a practical, MySQL-flavoured tour of time complexity. We’ll keep the math light, the pictures clear, and we’ll finish with the exact algorithms your database uses to keep your queries fast (or slow).</p> <h2>What is Big O, really?</h2> <p>Forget seconds. Big O i…</p>"
+    }
+  ]
+}

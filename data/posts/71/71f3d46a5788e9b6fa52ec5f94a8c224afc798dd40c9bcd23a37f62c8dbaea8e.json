@@ -1,0 +1,35 @@
+{
+  "url": "http://ternarysearch.blogspot.com/atom.xml",
+  "posts": [
+    {
+      "link": "http://ternarysearch.blogspot.com/2026/03/a-tale-of-two-production-bugs-part-2.html",
+      "title": "A Tale of Two Production Bugs (Part 2)",
+      "description": "Last time , I wrote about my experience debugging an issue where engineers commuting to and from the office caused production network blips. Ten years later, I encountered a bug at Amplitude that reminded me of that one and the fact that systems are often more intertwined than they seem at first glance. At Amplitude, we used consul as our service discovery mechanism. We ran consul agents alongside our containers on EC2 instances, and those agents were responsible for reporting service status to",
+      "date": "2026-03-12",
+      "topics": [],
+      "description_html": "<p><a href=\"https://ternarysearch.blogspot.com/2026/03/a-tale-of-two-production-bugs-part-1.html\">Last time</a>, I wrote about my experience debugging an issue where engineers commuting to and from the office caused production network blips. Ten years later, I encountered a bug at <a href=\"https://amplitude.com/\">Amplitude</a> that reminded me of that one and the fact that systems are often more intertwined than they seem at first glance.</p><p>At Amplitude, we used <a href=\"https://developer.hashicorp.com/consul\">consul</a> as our <a href=\"https://en.wikipedia.org/wiki/Service_discovery\">service discovery</a> mechanism. We ran consul agents alongside our containers on EC2 instances, and those agents were responsible for reporting service status to th…</p>"
+    },
+    {
+      "link": "http://ternarysearch.blogspot.com/2026/03/a-tale-of-two-production-bugs-part-1.html",
+      "title": "A Tale of Two Production Bugs (Part 1)",
+      "description": "This is a recollection of a particularly tricky bug I encountered in a production system during my time at Sumo Logic in 2013, when I was just a few years out of school and still new to building software. Sumo Logic ran a very large AWS infrastructure in those days, spanning thousands of EC2 instances , as part of building the first log management system in the cloud. Being quite early in AWS' history (Sumo Logic was founded in 2010), there were a number of homegrown tools, including configurati",
+      "date": "2026-03-08",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<p>This is a recollection of a particularly tricky bug I encountered in a production system during my time at <a href=\"https://www.sumologic.com/\">Sumo Logic</a> in 2013, when I was just a few years out of school and still new to building software. Sumo Logic ran a very large AWS infrastructure in those days, spanning thousands of <a href=\"https://aws.amazon.com/ec2/\">EC2 instances</a>, as part of building the first log management system in the cloud. Being quite early in AWS' history (Sumo Logic was founded in 2010), there were a number of homegrown tools, including <a href=\"https://en.wikipedia.org/wiki/Software_configuration_management\">configuratio…</a></p>"
+    },
+    {
+      "link": "http://ternarysearch.blogspot.com/2026/03/structured-outputs-for-llms.html",
+      "title": "Structured Outputs for LLMs",
+      "description": "Back in the early days of LLMs, it was a struggle to get structured output out of models, which made it hard to use the results in a programmatic way -- there was no well-defined interface. That problem was solved a while back, and now most inference systems support JSON schema outputs. As part of building my educational inference runtime , I implemented support for this as well. My code leverages the outlines-core library which does a lot of the heavy lifting. I'll be going over what the librar",
+      "date": "2026-03-02",
+      "topics": [
+        "json",
+        "llms",
+        "ai-coding"
+      ],
+      "description_html": "<p>Back in the early days of LLMs, it was a struggle to get <a href=\"https://developers.openai.com/api/docs/guides/structured-outputs/\">structured output</a> out of models, which made it hard to use the results in a programmatic way -- there was no well-defined interface. That problem was solved a while back, and now most inference systems support <a href=\"https://json-schema.org/\">JSON schema</a> outputs. As part of building my <a href=\"https://github.com/paladin8/infer\">educational inference runtime</a>, I implemented support for this as well. My code leverages the <a href=\"https://github.com/dottxt-ai/outlines-core\">outlines-core library</a> which does a lot of the heavy lifting. I'll be going over what the library…</p>"
+    }
+  ]
+}

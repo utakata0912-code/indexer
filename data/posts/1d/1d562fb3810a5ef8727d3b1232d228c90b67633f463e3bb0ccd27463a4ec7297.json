@@ -1,0 +1,37 @@
+{
+  "url": "https://deniz.aksimsek.tr/feed.rss",
+  "posts": [
+    {
+      "link": "https://deniz.aksimsek.tr/2026/psatina/",
+      "title": "Psatina: a new tiny JS framework",
+      "description": "While I was building FemtoCRM , I needed a dynamic form for entering sale line items. I could build some basic JS to add and remove rows from a table, but each row's inputs needed to have the row index in its name (i.e. line_items[2].quantity ) which seemed like a pain to manage[^1]. I reached for one of those \"reactive\" frameworks where you define a template and it updates itself in response to data changes. The obvious choice was Alpine.js , so that I could keep the sale form in the HTML templ",
+      "date": "2026-04-16",
+      "topics": [
+        "javascript"
+      ],
+      "description_html": " <p>While I was building <a href=\"https://codeberg.org/dz4k/femtocrm\">FemtoCRM</a>, I needed a dynamic form for entering sale line items. I could build some basic JS to add and remove rows from a table, but each row's inputs needed to have the row index in its name (i.e. <code>line_items[2].quantity</code>) which seemed like a pain to manage[^1].</p> <p>I reached for one of those \"reactive\" frameworks where you define a template and it updates itself in response to data changes. The obvious choice was <a href=\"https://alpinejs.dev/\">Alpine.js</a>, so that I could keep the sale form in the HTML template…</p>"
+    },
+    {
+      "link": "https://deniz.aksimsek.tr/2026/app-grid-folders/",
+      "title": "Pin files & folders to your app grid on GNOME",
+      "description": "This script generates a desktop entry that opens a folder, with the same icon and all. #!/usr/bin/env python3 import sys, textwrap from pathlib import Path import gi gi.require_version('Gtk', '4.0') from gi.repository import Gio, GLib, Gtk def get_icon_name(path: Path): \"\"\"Get the icon associated with a file.\"\"\" file = Gio.File.new_for_path(path.as_posix()) info = file.query_info('standard::icon', 0, Gio.Cancellable()) return info.get_icon().get_names()[0] def install_desktop_file(path: Path): \"",
+      "date": "2026-04-16",
+      "topics": [
+        "folders",
+        "icons"
+      ],
+      "description_html": " <p>This script generates a desktop entry that opens a folder, with the same icon and all.</p> <pre><code>#!/usr/bin/env python3\n\nimport sys, textwrap\nfrom pathlib import Path\n\nimport gi\ngi.require_version('Gtk', '4.0')\nfrom gi.repository import Gio, GLib, Gtk\n\ndef get_icon_name(path: Path):\n    \"\"\"Get the icon associated with a file.\"\"\"\n    file = Gio.File.new_for_path(path.as_posix())\n    info = file.query_info('standard::icon', 0, Gio.Cancellable())\n    return info.get_icon().get_names()[0]\n\ndef install_desktop_file(path: Path):\n    \"…</code></pre>"
+    },
+    {
+      "link": "https://deniz.aksimsek.tr/2026/training-data/",
+      "title": "Generative AI is not trained on \"data\"",
+      "description": "data factual information (such as measurements or statistics) used as a basis for reasoning, discussion, or calculation --- Merriam Webster, \"data\" Is a poem factual information? Do not go gentle into that good night, Old age should burn and rave at close of day; Rage, rage against the dying of the light. --- Dylan Thomas, Do Not Go Gentle into That Good Night . TODO: replace with a more topical poem. Doesn't look like it. But what about this? The first verse of \"Do Not Go Gentle into That Good",
+      "date": "2026-01-23",
+      "topics": [
+        "ai",
+        "data"
+      ],
+      "description_html": " <blockquote> data <ol> <li>factual information (such as measurements or statistics) used as a basis for reasoning, discussion, or calculation</li> </ol> </blockquote> <p>--- <a href=\"https://www.merriam-webster.com/dictionary/data\">Merriam Webster, \"data\"</a></p> <p>Is a poem factual information?</p> <blockquote> <p>Do not go gentle into that good night,<br> Old age should burn and rave at close of day;<br> Rage, rage against the dying of the light.</p> </blockquote> <p>--- Dylan Thomas, Do Not Go Gentle into That Good Night. TODO: replace with a more topical poem.</p> <p>Doesn't look like it. But what about this?</p> <blockquote> <p>The first verse of \"Do Not Go Gentle into That Good N…</p></blockquote>"
+    }
+  ]
+}

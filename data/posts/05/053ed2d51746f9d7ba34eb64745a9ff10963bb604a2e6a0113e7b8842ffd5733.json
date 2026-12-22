@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.victorsilva.com.uy/feed.xml",
+  "posts": [
+    {
+      "link": "https://blog.victorsilva.com.uy/openbao-oci-free-tier/",
+      "title": "OpenBao on OCI Always Free: KMS Auto-Unseal and Private TLS",
+      "description": "I wanted to see OpenBao on OCI fail the way it’s supposed to. The node auto-unseals with an OCI KMS key, so if I removed the use keys statement from the VM’s policy and restarted the service, I expected OpenBao to come back sealed and wait for me. It didn’t. OpenBao 2.7 refused to start at all, systemd retried three times in fifteen seconds, printed Start request repeated too quickly , and stopped trying. When I restored the policy a couple of minutes later nothing happened, because nothing was",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>I wanted to see OpenBao on OCI fail the way it’s supposed to. The node auto-unseals with an OCI KMS key, so if I removed the <code>use keys</code> statement from the VM’s policy and restarted the service, I expected OpenBao to come back sealed and wait for me. It didn’t. OpenBao 2.7 refused to start at all, systemd retried three times in fifteen seconds, printed <code>Start request repeated too quickly</code>, and stopped trying. When I restored the policy a couple of minutes later nothing happened, because nothing was r…</p>"
+    },
+    {
+      "link": "https://blog.victorsilva.com.uy/azure-mcp-server-agent-identity-security/",
+      "title": "Azure MCP Server Security: Your AI Agent Is You",
+      "description": "The permissions section of the Azure MCP Server README has a sentence that deserves bold type and doesn’t get it: “MCP clients can invoke operations based on the user’s Azure RBAC permissions”. The user’s permissions, meaning yours. If you have an AI ops agent connected to the Azure MCP Server from VS Code or Claude Code today, it most likely holds exactly your roles, across all your subscriptions, and you never decided that. This post is about AI agent security on Azure, starting with the most",
+      "date": "2026-12-10",
+      "topics": [
+        "ai-security",
+        "ai-agents",
+        "azure"
+      ],
+      "description_html": "<p>The permissions section of the Azure MCP Server README has a sentence that deserves bold type and doesn’t get it: “MCP clients can invoke operations based on the user’s Azure RBAC permissions”. The <em>user’s</em> permissions, meaning yours. If you have an AI ops agent connected to the Azure MCP Server from VS Code or Claude Code today, it most likely holds exactly your roles, across all your subscriptions, and you never decided that. This post is about AI agent security on Azure, starting with the most…</p>"
+    },
+    {
+      "link": "https://blog.victorsilva.com.uy/aws-credential-daemon-ai-agents/",
+      "title": "AWS Credential Daemon: Scoped AWS Credentials for AI Agents",
+      "description": "Before installing anything, I asked the AI agent I work with to list what it could read in my ~/.aws folder. It didn’t need any special trick. The agent runs as my user, so it found ~/.aws/credentials with an access key, a secret and a session token, and a cache file from aws login holding accessKeyId , secretAccessKey , sessionToken and a refreshToken . That last one is the problem: a refresh token keeps minting new sessions, so a copy of that file is worth a lot more than one hour of access. T",
+      "date": "2026-12-05",
+      "topics": [
+        "aws",
+        "auth-tokens"
+      ],
+      "description_html": "<p>Before installing anything, I asked the AI agent I work with to list what it could read in my <code>~/.aws</code> folder. It didn’t need any special trick. The agent runs as my user, so it found <code>~/.aws/credentials</code> with an access key, a secret and a session token, and a cache file from <code>aws login</code> holding <code>accessKeyId</code>, <code>secretAccessKey</code>, <code>sessionToken</code> and a <code>refreshToken</code>. That last one is the problem: a refresh token keeps minting new sessions, so a copy of that file is worth a lot more than one hour of access.</p> <p>That…</p>"
+    }
+  ]
+}

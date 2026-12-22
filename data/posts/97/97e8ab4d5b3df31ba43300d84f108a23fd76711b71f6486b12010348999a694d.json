@@ -1,0 +1,40 @@
+{
+  "url": "https://seekstorm.com/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://seekstorm.com/blog/free-the-cores-benchmarks-shouldnt-cap-your-cpu/",
+      "title": "Free the Cores: Why Benchmarks Shouldn't Cap Your CPU",
+      "description": "Some search engine benchmarks restrict engines to a single core, or otherwise cap the number of cores. That made sense when processors had one. Today it measures a machine that nobody deploys on. Single-core results do show something real: per-core efficiency, which matters when you pay per vCPU. But they show only half the picture. On modern hardware, algorithmic efficiency also includes parallelizability: how well a design turns additional cores into lower latency and higher throughput. A sear",
+      "date": "2026-12-14",
+      "topics": [
+        "cpu-cores",
+        "cpus",
+        "performance"
+      ],
+      "description_html": "<p>Some search engine benchmarks restrict engines to a single core, or otherwise cap the number of cores.<br> That made sense when processors had one. Today it measures a machine that nobody deploys on.</p> <p>Single-core results do show something real: per-core efficiency, which matters when you pay per vCPU.<br> But they show only half the picture.</p> <blockquote> <p>On modern hardware, algorithmic efficiency also includes parallelizability:<br> how well a design turns additional cores into lower latency and higher throughput.</p> </blockquote> <p>A sear…</p>"
+    },
+    {
+      "link": "https://seekstorm.com/blog/seekstorm-mcp-server/",
+      "title": "Introducing the SeekStorm MCP server",
+      "description": "Connect AI applications to SeekStorm through the Model Context Protocol (MCP), with no separate seekstorm_server process required. AI agents are only as good as the tools they can reach, and for most agents the most important tool is search . With SeekStorm v3.4.0 we’re shipping a new SeekStorm MCP server : a local, single-binary MCP server that embeds the SeekStorm search library directly, manages its own index, and talks to your AI client over stdio . Point Claude, Cursor, or any other MCP-com",
+      "date": "2026-10-12",
+      "topics": [
+        "mcp",
+        "ai-agents"
+      ],
+      "description_html": "<p><strong>Connect AI applications to SeekStorm through the Model Context Protocol (MCP), with no separate <code>seekstorm_server</code> process required.</strong></p> <p>AI agents are only as good as the tools they can reach, and for most agents the most important tool is <em>search</em>. With <strong>SeekStorm v3.4.0</strong> we’re shipping a new <strong>SeekStorm MCP server</strong>: a local, single-binary MCP server that embeds the SeekStorm search library directly, manages its own index, and talks to your AI client over <strong>stdio</strong>.</p> <p>Point Claude, Cursor, or any other MCP-compat…</p>"
+    },
+    {
+      "link": "https://seekstorm.com/blog/symspell_rs-3x-faster-lookup-40-less-memory-11x-faster-levenshtein/",
+      "title": "symspell_rs v7 - 3x faster lookup, 40% less memory consumption, 11x faster Damerau-Levenshtein edit distance",
+      "description": "symspell_rs v7 introduces both significant implementation changes to SymSpell as well as algorithmic changes to the Damerau-Levenshtein calculation between v6.8.4 vs. v7.0.1. The resulting performance improvements are measured with the new benchmark suite and discussed below. Changes Improved Damerau-Levenshtein calculation, optimal string alignment (OSA) variant Optimized SymSpell v7 damerau_levenshtein_osa by using bit-parallel OSA ( Hyyrö 2003 ) , making it 11x faster than SymSpell v6.8.4 dam",
+      "date": "2026-10-06",
+      "topics": [
+        "performance",
+        "benchmarks",
+        "software"
+      ],
+      "description_html": "<p><strong>symspell_rs v7</strong> introduces both significant <strong>implementation changes to SymSpell</strong> as well as <strong>algorithmic changes to the Damerau-Levenshtein calculation</strong> between v6.8.4 vs. v7.0.1.<br> The resulting performance improvements are measured with the <strong>new benchmark suite</strong> and discussed below.</p> <h2>Changes</h2> <h3>Improved Damerau-Levenshtein calculation, optimal string alignment (OSA) variant</h3> <ul> <li>Optimized SymSpell v7 <code>damerau_levenshtein_osa</code> by using <strong>bit-parallel OSA (<a href=\"https://www.sciencedirect.com/science/article/pii/S157086670400053X/pdf\">Hyyrö 2003</a>)</strong>, making it <strong>11x faster</strong> than SymSpell v6.8.4 <code>damera…</code></li></ul>"
+    }
+  ]
+}

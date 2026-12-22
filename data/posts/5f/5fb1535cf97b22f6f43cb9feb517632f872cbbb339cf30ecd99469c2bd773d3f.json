@@ -1,0 +1,36 @@
+{
+  "url": "https://williewheeler.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://williewheeler.com/posts/why-service-topology-constrains-failure-states/",
+      "title": "Incident geometry: why service topology constrains failure states",
+      "description": "In A research lab for automating incident triage , I introduced the idea that service topology constrains incident behavior. The idea is intuitive: faults propagate across edges, so topology shapes the space of possible failures. The implications, however, are less obvious. This post develops a propagation-aware lens for representing and reasoning about incident dynamics. We’ll cover the concepts and mathematics required to make these dynamics intuitive and operationally useful. Motivation: too",
+      "date": "2026-03-12",
+      "topics": [
+        "reliability",
+        "incident-response"
+      ],
+      "description_html": " <p>In <a href=\"https://williewheeler.com/posts/research-lab-for-automating-incident-triage/\">A research lab for automating incident triage</a>, I introduced the idea that service topology constrains incident behavior. The idea is intuitive: faults propagate across edges, so topology shapes the space of possible failures. The implications, however, are less obvious.</p> <p>This post develops a propagation-aware lens for representing and reasoning about incident dynamics. We’ll cover the concepts and mathematics required to make these dynamics intuitive and operationally useful.</p> <h2>Motivation: too m…</h2>"
+    },
+    {
+      "link": "https://williewheeler.com/posts/latency-regression-detection-is-a-change-point-problem/",
+      "title": "Latency regression detection is a change point detection problem",
+      "description": "For latency optimization efforts — where every 5–10 ms improvement matters — it’s important not to give those gains back to regressions. Detecting such regressions, however, is harder than it seems. Latency distributions are typically long-tailed and volatile, making it difficult to notice when something like an additional SQL round-trip quietly adds 3 ms to request latency. A natural approach is to treat latency regression detection as an anomaly detection problem. In the simplest form, we defi",
+      "date": "2026-03-07",
+      "topics": [
+        "latency"
+      ],
+      "description_html": " <p>For latency optimization efforts — where every 5–10 ms improvement matters — it’s important not to give those gains back to regressions. Detecting such regressions, however, is harder than it seems. Latency distributions are typically long-tailed and volatile, making it difficult to notice when something like an additional SQL round-trip quietly adds 3 ms to request latency.</p> <p>A natural approach is to treat latency regression detection as an <a href=\"https://en.wikipedia.org/wiki/Anomaly_detection\">anomaly detection</a> problem. In the simplest form, we defi…</p>"
+    },
+    {
+      "link": "https://williewheeler.com/posts/research-lab-for-automating-incident-triage/",
+      "title": "A research lab for automating incident triage",
+      "description": "For some time now, I’ve been wanting to set up a research lab for automating incident triage. Well, I finally did it. (I mean that I finally set up the lab, not that I finally automated incident triage.) In this post, I’ll cover the following: incident triage and why we might want to automate it, why we need a research lab and what its capabilities should be, and just a little bit about how I implemented it. Let’s dive in. Incident triage, and why we want to automate it When an incident happens,",
+      "date": "2026-02-22",
+      "topics": [
+        "incident-response"
+      ],
+      "description_html": " <p>For some time now, I’ve been wanting to set up a research lab for automating incident triage. Well, I finally did it. (I mean that I finally set up the lab, not that I finally automated incident triage.)</p> <p>In this post, I’ll cover the following:</p> <ul> <li> <p>incident triage and why we might want to automate it,</p> </li> <li> <p>why we need a research lab and what its capabilities should be, and</p> </li> <li> <p>just a little bit about how I implemented it.</p> </li> </ul> <p>Let’s dive in.</p> <h2>Incident triage, and why we want to automate it</h2> <p>When an incident happens,…</p>"
+    }
+  ]
+}

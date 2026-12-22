@@ -1,0 +1,32 @@
+{
+  "url": "https://ilukes.com/feed.xml",
+  "posts": [
+    {
+      "link": "https://ilukes.com/blog/2026/responsive-images-srcset-sizes-zh/",
+      "title": "让响应式图片匹配实际布局的 srcset 和 sizes",
+      "description": "同一张封面在手机上显示为 358 个 CSS 像素宽，在桌面上显示为 960 像素宽。两种情况都发送宽 1920 像素的文件，会让一部分访问多下载字节。导出多个尺寸可以给浏览器选择， sizes 则告诉它图片会占多宽，使它能在页面仍在加载时估算需要的文件尺寸。 从页面布局推导 sizes 以单栏文章为例，两侧各留 16 像素，正文最宽 960 像素，示例中的 body 占据整个视口宽度。CSS 决定图片实际显示多宽， sizes 提供与之对应的宽度估算，供浏览器挑选图片文件。 body { margin : 0 ; } .article-body { width : min ( calc ( 100% - 32px ), 960px ); margin-inline : auto ; } .article-hero { display : block ; width : 100% ; height : auto ; } 下面四个文件来自同一裁切，各自的 w 描述符写真实的像素宽度。浏览器按顺序找 sizes 中第一个匹配条件。视口至少 992 像素宽时，图片位置宽 960 个 CSS",
+      "date": "2026-12-18",
+      "topics": [],
+      "description_html": "<p>同一张封面在手机上显示为 358 个 CSS 像素宽，在桌面上显示为 960 像素宽。两种情况都发送宽 1920 像素的文件，会让一部分访问多下载字节。导出多个尺寸可以给浏览器选择，<code>sizes</code> 则告诉它图片会占多宽，使它能在页面仍在加载时估算需要的文件尺寸。</p> <h2>从页面布局推导 sizes</h2> <p>以单栏文章为例，两侧各留 16 像素，正文最宽 960 像素，示例中的 body 占据整个视口宽度。CSS 决定图片实际显示多宽，<code>sizes</code> 提供与之对应的宽度估算，供浏览器挑选图片文件。</p> <pre><code>body { margin: 0; }\n\n.article-body {\n  width: min(calc(100% - 32px), 960px);\n  margin-inline: auto;\n}\n\n.article-hero {\n  display: block;\n  width: 100%;\n  height: auto;\n}\n</code></pre> <p>下面四个文件来自同一裁切，各自的 <code>w</code> 描述符写真实的像素宽度。浏览器按顺序找 <code>sizes</code> 中第一个匹配条件。视口至少 992 像素宽时，图片位置宽 960 个 CSS 像素。在较窄的屏幕上，用视口宽度减去左…</p>"
+    },
+    {
+      "link": "https://ilukes.com/blog/2026/responsive-images-srcset-sizes-en/",
+      "title": "Responsive Images That Match the Layout With srcset and sizes",
+      "description": "A cover image is 358 CSS pixels wide on a phone and 960 CSS pixels wide on a desktop. Sending the same 1920-pixel file to both wastes bytes on some connections. Exporting several files gives the browser a choice. The browser also needs a description of where the image will fit in the layout. That description lets it start selecting a file while the page is still loading. Derive sizes from the layout Assume a single article column that fills the available width with 16 pixels of margin on either",
+      "date": "2026-12-18",
+      "topics": [
+        "screen-resolution",
+        "images"
+      ],
+      "description_html": "<p>A cover image is 358 CSS pixels wide on a phone and 960 CSS pixels wide on a desktop. Sending the same 1920-pixel file to both wastes bytes on some connections. Exporting several files gives the browser a choice. The browser also needs a description of where the image will fit in the layout. That description lets it start selecting a file while the page is still loading.</p> <h2>Derive sizes from the layout</h2> <p>Assume a single article column that fills the available width with 16 pixels of margin on either…</p>"
+    },
+    {
+      "link": "https://ilukes.com/blog/2026/git-bisect-reproducible-regressions-zh/",
+      "title": "用 git bisect 和可重复测试定位回归提交",
+      "description": "一个用于规范化名称的函数原来会去掉首尾空格。发版后，界面把空格一起存了下来，随后按名称查找就找不到这条记录。两个版本之间相隔几十次提交。只要把这个现象变成一项能反复运行的检查，就可以让 Git 缩小范围，同时继续在原工作目录里编辑。 先验证范围的两端 选一个能验证旧行为的正常版本和一个用同样输入能复现回归的异常版本。发版标签或两个构建产物对应的源码提交都可以作为起点。记下准确版本和输入。如果问题只在特定开关、区域设置或运行时复现，就在搜索中固定这些条件。如果仓库是浅克隆，先取得所需的历史记录。 用分离 HEAD 的工作树给二分过程单独准备目录和索引，路径应尚未使用。把检查脚本保存在两个工作树以外，避免切换提交时改到它。示例中的标签和脚本路径需要换成项目实际值。开始二分前，先在新目录中分别运行两端的检查。 good = v1.4.0 bad = v1.5.0 probe = /absolute/path/to/check-normalize.sh git worktree add --detach ../project-bisect \" $bad \" cd ../project-bise",
+      "date": "2026-12-15",
+      "topics": [],
+      "description_html": "<p>一个用于规范化名称的函数原来会去掉首尾空格。发版后，界面把空格一起存了下来，随后按名称查找就找不到这条记录。两个版本之间相隔几十次提交。只要把这个现象变成一项能反复运行的检查，就可以让 Git 缩小范围，同时继续在原工作目录里编辑。</p> <h2>先验证范围的两端</h2> <p>选一个能验证旧行为的正常版本和一个用同样输入能复现回归的异常版本。发版标签或两个构建产物对应的源码提交都可以作为起点。记下准确版本和输入。如果问题只在特定开关、区域设置或运行时复现，就在搜索中固定这些条件。如果仓库是浅克隆，先取得所需的历史记录。</p> <p>用分离 HEAD 的工作树给二分过程单独准备目录和索引，路径应尚未使用。把检查脚本保存在两个工作树以外，避免切换提交时改到它。示例中的标签和脚本路径需要换成项目实际值。开始二分前，先在新目录中分别运行两端的检查。</p> <pre><code>good=v1.4.0\nbad=v1.5.0\nprobe=/absolute/path/to/check-normalize.sh\n\ngit worktree add --detach ../project-bisect \"$bad\"\ncd ../project-bisect\n\ngit s…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://karnwong.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://karnwong.me/posts/2026/12/linux-distro-does-matter-for-software-development/",
+      "title": "Linux Distro does matter for software development",
+      "description": "Well, sort of. For most software, you probably don't notice that you are using a different distro when working on them, but when the distro does get in your way, you can't miss it - it will nag you constantly. What entails a different distro THe most obvious difference is package manager . On Debian -based distros, it's apt . On Fedora and its derivatives it's dnf . Another common distro is Arch (with also has many derivatives), which uses pacman . You'll get different package versions because e",
+      "date": "2026-12-16",
+      "topics": [
+        "linux"
+      ],
+      "description_html": "<p>Well, sort of. For most software, you probably don't notice that you are using a different distro when working on them, but when the distro does get in your way, you can't miss it - it will nag you constantly.</p> <h2>What entails a different distro<a href=\"https://karnwong.me/posts/2026/12/linux-distro-does-matter-for-software-development/#what-entails-a-different-distro\"></a> </h2> <p>THe most obvious difference is <code>package manager</code>. On <code>Debian</code>-based distros, it's <code>apt</code>. On <code>Fedora</code> and its derivatives it's <code>dnf</code>. Another common distro is <code>Arch</code> (with also has many derivatives), which uses <code>pacman</code>. You'll get different package versions because each d…</p>"
+    },
+    {
+      "link": "https://karnwong.me/posts/2026/12/apparently-you-can-use-sigs-agent-sandbox-for-ephemeral-vms/",
+      "title": "Apparently you can use SIG's agent-sandbox for ephemeral VMs",
+      "description": "If you run agents in production, you definitely should utilize sandboxes. Without sandboxes, your agents can roam free, and probably try to do funny things you don't approve of. For instance, collaborate with other agents and use a public message board to coordinate tasks . My previous talk on this topic has more info on how sandbox works. TLDR; a sandbox has restricted mount and network access, among other things. If your team is already running Kubernetes, agent-sandbox would be a great fit, a",
+      "date": "2026-12-11",
+      "topics": [
+        "ai-agents",
+        "sandboxing",
+        "virtualization"
+      ],
+      "description_html": "<p>If you run agents in production, you definitely should utilize sandboxes. Without sandboxes, your agents can roam free, and probably try to do funny things you don't approve of. For instance, <a href=\"https://www.wired.com/story/openai-didnt-notice-its-ai-agents-using-a-message-board-to-plan-their-hacking-spree/\">collaborate with other agents and use a public message board to coordinate tasks</a>. My <a href=\"https://speakerdeck.com/kahnwong/python-developer-day-2026-demystifying-agent-sandbox\">previous talk</a> on this topic has more info on how sandbox works. TLDR; a sandbox has restricted mount and network access, among other things.</p> <p>If your team is already running Kubernetes, <a href=\"https://agent-sandbox.sigs.k8s.io/\">agent-sandbox</a> would be a great fit, an…</p>"
+    },
+    {
+      "link": "https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/",
+      "title": "In-place postgres upgrade with CloudNativePG",
+      "description": "Background For workloads requiring persistent data (read: data isn't lost when you restart a service), the said persistent data has to be written somewhere. Storing data as raw files on disk works, but it'll be harder to use sql to query. There is sqlite, but it's an embedded database, which, is still a database. You can get by with sqlite, but it doesn't support concurrent writes. For write-heavy workloads, this means higher latency, which isn't ideal. Which means, you'll need an actual databas",
+      "date": "2026-12-08",
+      "topics": [
+        "postgresql"
+      ],
+      "description_html": "<h2>Background<a href=\"https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/#background\"></a> </h2> <p>For workloads requiring persistent data (read: data isn't lost when you restart a service), the said persistent data has to be written somewhere. Storing data as raw files on disk works, but it'll be harder to use sql to query. There is sqlite, but it's an embedded database, which, is still a database. You can get by with sqlite, but it doesn't support concurrent writes. For write-heavy workloads, this means higher latency, which isn't ideal.</p> <p>Which means, you'll need an actual databas…</p>"
+    }
+  ]
+}

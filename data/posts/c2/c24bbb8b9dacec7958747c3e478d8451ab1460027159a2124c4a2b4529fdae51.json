@@ -1,0 +1,37 @@
+{
+  "url": "https://www.adityathebe.com/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.adityathebe.com/kubernetes-tidbits",
+      "title": "Kubernetes Tidbits",
+      "description": "Fewa Lake, Pokhara I learn new things about Kubernetes everyday. This is where I'll note them down and keep it updated. Labels Vs Annotations Labels and annotations can appear very similar as they are both key-value metadata attached to a Kubernetes object. However, they differ in convention in how they are used. Labels are constrained key-value pairs used for identifying , grouping , and selecting objects. They are commonly used by Kubernetes selectors. Annotations on the other hand are key-val",
+      "date": "2026-05-30",
+      "topics": [
+        "kubernetes",
+        "containers"
+      ],
+      "description_html": "<p> <a href=\"https://www.adityathebe.com/static/b184c515a7b18cb542abc161ffa379da/9568a/pokhara.jpg\"> <img alt=\"pokhara\" src=\"https://www.adityathebe.com/static/b184c515a7b18cb542abc161ffa379da/e5166/pokhara.jpg\"> </a> <em>Fewa Lake, Pokhara</em></p> <p>I learn new things about Kubernetes everyday. This is where I'll note them down and keep it updated.</p> <h2>Labels Vs Annotations</h2> <p>Labels and annotations can appear very similar as they are both key-value metadata attached to a Kubernetes object. However, they differ in convention in how they are used.</p> <p><strong>Labels</strong> are constrained key-value pairs used for <em>identifying</em>, <em>grouping</em>, and <em>selecting</em> objects. They are commonly used by Kubernetes selectors. <strong>Annotations</strong> on the other hand are key-value…</p>"
+    },
+    {
+      "link": "https://www.adityathebe.com/implicit-permissions-of-a-service-account-in-kubernetes",
+      "title": "The implicit permissions of a service account in Kubernetes",
+      "description": "Service accounts in Kubernetes are the identity of the workload. For every namespace, Kubernetes creates a service account by default and any pod that does not have an explicit service account assigned to it will run as the default service account for that namespace. In this blog post we will see what permissions a default service account gets by default. Let's start by creating a fresh namespace so we can clean up everything at the end. kubectl create ns ktm namespace/ktm created Then list all",
+      "date": "2026-05-25",
+      "topics": [
+        "kubernetes",
+        "permissions"
+      ],
+      "description_html": "<p>Service accounts in Kubernetes are the identity of the workload. For every namespace, Kubernetes creates a service account by default and any pod that does not have an explicit service account assigned to it will run as the default service account for that namespace.</p> <p> <a href=\"https://www.adityathebe.com/static/0cb131a807ce6f5b17319ec308f96d6d/71c1d/image.png\"> <img alt=\"image\" src=\"https://www.adityathebe.com/static/0cb131a807ce6f5b17319ec308f96d6d/c1b63/image.png\"> </a> </p> <p>In this blog post we will see what permissions a default service account gets by default. Let's start by creating a fresh namespace so we can clean up everything at the end.</p> <pre><code>kubectl create ns ktm</code></pre> <pre><code>namespace/ktm created</code></pre> <p>Then list all…</p>"
+    },
+    {
+      "link": "https://www.adityathebe.com/aws-workload-identity-federation-on-k3s-cluster",
+      "title": "How to Set Up Workload Identity Federation between K3s and AWS IAM",
+      "description": "Federation is establishing trust between two separate identity systems. It's the explicit act of one side saying, \"I'll trust identities signed by that issuer over there\". Example: AWS IAM accepting identities signed by your Kubernetes cluster's OIDC issuer. This establishment of trust is usually done by exchanging public verification keys and agreeing on which claims to accept. Without it, the traditional (and still common) approach is to hand credentials directly to the workload. Example: pass",
+      "date": "2026-05-23",
+      "topics": [
+        "aws"
+      ],
+      "description_html": "<p> <a href=\"https://www.adityathebe.com/static/eb037a0ce83821d3581ed53603e04424/71c1d/featured-image.png\"> <img alt=\"featured image\" src=\"https://www.adityathebe.com/static/eb037a0ce83821d3581ed53603e04424/c1b63/featured-image.png\"> </a> </p> <p><strong>Federation</strong> is establishing trust between two separate identity systems. It's the explicit act of one side saying, \"I'll trust identities signed by that issuer over there\". Example: AWS IAM accepting identities signed by your Kubernetes cluster's OIDC issuer.</p> <p>This establishment of trust is usually done by exchanging public verification keys and agreeing on which claims to accept. Without it, the traditional (and still common) approach is to hand credentials directly to the workload. Example: pass…</p>"
+    }
+  ]
+}

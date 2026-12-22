@@ -1,0 +1,35 @@
+{
+  "url": "https://sekor.eu.org/index.xml",
+  "posts": [
+    {
+      "link": "https://sekor.eu.org/note/patch-things-up/",
+      "title": "patch things up",
+      "description": "# create a patch (pick one) git diff src/style.css > my.patch # uncommitted changes git diff HEAD~1 -- src/style.css > my.patch # vs previous commit git diff origin/main -- src/style.css > my.patch # vs GitHub # without git: needs a copy of the original cp src/style.css /tmp/style.orig # back up BEFORE editing # edit src/style.css diff -u /tmp/style.orig src/style.css > my.patch # diff -u --label a/src/style.css --label b/src/style.css /tmp/style.orig src/style.css > my.patch # apply / revert (r",
+      "date": "2026-11-25",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<pre><code># create a patch (pick one)\ngit diff src/style.css &gt; my.patch # uncommitted changes\ngit diff HEAD~1 -- src/style.css &gt; my.patch # vs previous commit\ngit diff origin/main -- src/style.css &gt; my.patch # vs GitHub\n\n# without git: needs a copy of the original\ncp src/style.css /tmp/style.orig # back up BEFORE editing\n# edit src/style.css\ndiff -u /tmp/style.orig src/style.css &gt; my.patch\n# diff -u --label a/src/style.css --label b/src/style.css /tmp/style.orig src/style.css &gt; my.patch\n\n# apply / revert (r…</code></pre>"
+    },
+    {
+      "link": "https://sekor.eu.org/note/change-firefox-tabs-back-to-square-corners/",
+      "title": "Change Firefox tabs back to square corners",
+      "description": "How do I change the tabs back to square corners? Type about:config in the address bar, search for browser.nova.enabled , and double-click it to change its value to false . https://support.mozilla.org/en-US/questions/1608888",
+      "date": "2026-10-28",
+      "topics": [
+        "browser-tabs"
+      ],
+      "description_html": "<p>How do I change the tabs back to square corners?</p> <p>Type <code>about:config</code> in the address bar, search for <code>browser.nova.enabled</code>, and double-click it to change its value to <code>false</code>.</p> <p><a href=\"https://support.mozilla.org/en-US/questions/1608888\">https://support.mozilla.org/en-US/questions/1608888</a></p>"
+    },
+    {
+      "link": "https://sekor.eu.org/note/push-to-multiple-git-remotes/",
+      "title": "Push to multiple git remotes with one command",
+      "description": "Push to multiple git remotes with one command I keep my main repo on a self-hosted server and mirror it to GitHub. Two remotes, one command. 1. Add the remotes git remote add aurcade ssh://git@myserver.org:2222/user/repo.git git remote add github git@github.com:user/repo.git git remote -v # check 2. Add an alias In .git/config (this repo only) or ~/.gitconfig (all repos): [alias] pushall = \"!git push aurcade && git push github\" Now git pushall pushes to both. The alias even shows up in tab compl",
+      "date": "2026-10-20",
+      "topics": [
+        "git"
+      ],
+      "description_html": "<p><strong>Push to multiple git remotes with one command</strong></p> <p>I keep my main repo on a self-hosted server and mirror it to GitHub. Two remotes, one command.</p> <p><strong>1. Add the remotes</strong></p> <pre><code>git remote add aurcade ssh://git@myserver.org:2222/user/repo.git\ngit remote add github git@github.com:user/repo.git\ngit remote -v # check\n</code></pre><p><strong>2. Add an alias</strong></p> <p>In <code>.git/config</code> (this repo only) or <code>~/.gitconfig</code> (all repos):</p> <pre><code>[alias]\n pushall = \"!git push aurcade &amp;&amp; git push github\"\n</code></pre><p>Now <code>git pushall</code> pushes to both. The alias even shows up in tab compl…</p>"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://www.michalspacek.com/exports/articles",
+  "posts": [
+    {
+      "link": "https://www.michalspacek.com/stealing-session-ids-with-phpinfo-and-how-to-stop-it",
+      "title": "Stealing session ids with phpinfo() and how to stop it",
+      "description": "Updates 14.8. DBSC is now available in Chrome on both Windows and macOS 15.5. I added the What not to do paragraph A typical web application login looks like this: you enter your name and password, submit the form, the application verifies the login data and stores the information that you are logged in to the so-called session. It then sends a cookie to your browser with a session id that identifies your “box” of session data. No one else will intentionally get your session id, because if they",
+      "date": "2026-08-14",
+      "topics": [
+        "authentication",
+        "security"
+      ],
+      "description_html": "<h3>Updates</h3><ul><li><em><strong>14.8.</strong> DBSC is now available in Chrome on both Windows and macOS</em></li><li><em><strong>15.5.</strong> I added the <em>What not to do</em> paragraph</em></li></ul><p>A typical web application login looks like this: you enter your name and password, submit the form, the application verifies the login data and stores the information that you are logged in to the so-called session. It then sends a cookie to your browser with a session id that identifies your “box” of session data. No one else will intentionally get your session id, because if they did…</p>"
+    },
+    {
+      "link": "https://www.michalspacek.com/origin-site-etld-etld-plus-one-public-suffix-psl-what-are-they",
+      "title": "Origin, site, eTLD , eTLD+1, public suffix, PSL. What are they?",
+      "description": "Updates 1.7. Added the gov.cz effective top-level domain and its subdomains to the examples 30.6. Example eTLD search now uses www.schools.vic.gov.au as blogspot.com.au was removed from the PSL at the end of 2024 22.11. Added a short info about cross-origin and cross-site requests I've realized I'm using some of these terms in almost every article or talk, and rather than explain it every time (and each time simplified in a different way), I've decided to make it into this article that I can lin",
+      "date": "2026-06-30",
+      "topics": [
+        "domain-names"
+      ],
+      "description_html": "<h3>Updates</h3><ul><li><em><strong>1.7.</strong> Added the <code>gov.cz</code> effective top-level domain and its subdomains to the examples</em></li><li><em><strong>30.6.</strong> Example eTLD search now uses <code>www.schools.vic.gov.au</code> as <code>blogspot.com.au</code> was removed from the PSL at the end of 2024</em></li><li><em><strong>22.11.</strong> Added a short info about cross-origin and cross-site requests</em></li></ul><p>I've realized I'm using some of these terms in almost every article or talk, and rather than explain it every time (and each time simplified in a different way), I've decided to make it into this article that I can link to…</p>"
+    },
+    {
+      "link": "https://www.michalspacek.com/overriding-http-response-content-in-chrome",
+      "title": "Overriding HTTP response content in Chrome",
+      "description": "Updates 13.10. Chrome 118 has added a Has overrides column and a has-overrides filter Let's see the overrides in action on some example page, like example.com: Open Developer Tools (with F12 or so) Go to the Network tab Load example.com Choose a response you want to override Right-click it and select Override content There are multiple content override entry points, for example here from the Response tab: Allow access If you haven't set up any overrides yet, Chrome will first ask you to select a",
+      "date": "2023-10-13",
+      "topics": [
+        "http"
+      ],
+      "description_html": "<h3>Updates</h3><ul><li><em><strong>13.10.</strong> Chrome 118 has added a <em>Has overrides</em> column and a <code>has-overrides</code> filter</em></li></ul><p>Let's see the overrides in action on some example page, like example.com:</p> <ol> <li>Open Developer Tools (with F12 or so)</li> <li>Go to the <em>Network</em> tab</li> <li>Load <a href=\"https://example.com\">example.com</a></li> <li>Choose a response you want to override</li> <li>Right-click it and select <em>Override content</em></li> </ol> <img src=\"https://www.michalspacek.cz/i/images/blog/chrome-content-overrides/override-content.png\" alt=\"Content overriding in DevTools in the Network tab\"> <p>There are multiple content override entry points, for example here from the <em>Response</em> tab:</p> <img src=\"https://www.michalspacek.cz/i/images/blog/chrome-content-overrides/override-content-response.png\" alt=\"Content overriding in DevTools in Response\"> <h2>Allow access</h2> <p>If you haven't set up any overrides yet, Chrome will first ask you to select a d…</p>"
+    }
+  ]
+}

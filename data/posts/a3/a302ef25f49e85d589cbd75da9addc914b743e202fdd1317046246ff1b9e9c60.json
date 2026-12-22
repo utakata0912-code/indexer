@@ -1,0 +1,33 @@
+{
+  "url": "https://vstinner.github.io/feeds/all.atom.xml",
+  "posts": [
+    {
+      "link": "https://vstinner.github.io/pep-814-add-frozendict-builtin-type.html",
+      "title": "PEP 814: Add frozendict built-in type",
+      "description": "In November 2025 at Pycon France (at Lyon), I watched the talk \"Build a frozendict type (immutable dictionary)\" by Antoine Rozo ( video in French). It was a funny talk building a frozendict type in pure Python exploring different implementations such as a frozen dataclass with slots, frozenset , and super . See his interesting final implementation ! Watching this talk reminded me my old PEP 416 and the more recent discussions on PEP 603 frozenmap . It motivated to write a new PEP 814 with Donghe",
+      "date": "2026-07-04",
+      "topics": [
+        "python"
+      ]
+    },
+    {
+      "link": "https://vstinner.github.io/free-threading-pymutex.html",
+      "title": "Free Threading internals: PyMutex",
+      "description": "I'm writing an article series on Free Threading internals to learn more about Free Threading, explain how it works, and explain how it solved the \"remove the GIL\" issue where previous attempts failed. Reference counting Deferred reference counting PyMutex (this article) PEP 703 replaces the unique Global Interpreter Lock (GIL) with one lock per Python object. Since a lock is added to every object, it's important that locks have small memory footprint and are efficient. PEP 703 adds a new PyMutex",
+      "date": "2026-06-18",
+      "topics": [
+        "python",
+        "multi-threading"
+      ]
+    },
+    {
+      "link": "https://vstinner.github.io/free-threading-deferred-reference-counting.html",
+      "title": "Free Threading internals: deferred reference counting",
+      "description": "I'm writing an article series on Free Threading internals to learn more about Free Threading, explain how it works, and explain how it solved the \"remove the GIL\" issue where previous attempts failed. Reference counting Deferred reference counting (this article) PyMutex In the previous article , we have seen how the reference count performance issue was addressed with Biased Reference Counting . In this article, we will investigate further technics reducing reference count contention even more.",
+      "date": "2026-06-04",
+      "topics": [
+        "multi-threading"
+      ]
+    }
+  ]
+}

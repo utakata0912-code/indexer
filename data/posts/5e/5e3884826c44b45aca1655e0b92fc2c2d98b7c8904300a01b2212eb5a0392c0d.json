@@ -1,0 +1,33 @@
+{
+  "url": "https://ctxt.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://ctxt.dev/posts/en/taskroute-delegation-overhead/",
+      "title": "Delegating code to Claude did not automatically save Codex tokens",
+      "description": "[Читать по-русски](/posts/ru/taskroute-delegation-overhead/) I use Astra in Codex for work beyond software development. Opus writes code well, so I wanted to hand implementation to Claude Code and keep more of Astra's allowance for everything else. The obvious workflow was to send the task, wait for the code, and check the result. I started building TaskRoute to handle that exchange without making me copy messages between two models. I compared that route with having Astra implement the same tas",
+      "date": "2026-09-29",
+      "topics": [
+        "claude-code"
+      ]
+    },
+    {
+      "link": "https://ctxt.dev/posts/en/tasks-are-not-goals/",
+      "title": "Tasks Are Not Goals",
+      "description": "A task is a useful handle. It is not enough context to delegate work to an agent. \"Fix the export bug\" sounds clear until the agent starts filling in the missing parts. Which export path is authoritative? Which user role matters? Is the bug in the API, the UI, the queue, or the data contract? Can the agent touch migrations? Should it preserve the current file format? What counts as proof that the bug is fixed? A human teammate often carries that context in memory. An agent usually does not. When",
+      "date": "2026-05-22",
+      "topics": [
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://ctxt.dev/posts/en/signum-codex-app-plugin/",
+      "title": "Signum Can Now Be Installed in Codex App as a Plugin",
+      "description": "AI-agent workflows have a boring but important problem: a good process often lives inside one runtime. Signum started as a Claude Code plugin. That was the right first layer: slash command, local artifacts, contract-first pipeline, proofpack. But the principle is not Claude-specific. If an agent writes code in Codex App, it needs the same context: contract before implementation, verification after implementation, proof in files instead of \"looks done\" in chat. The latest Signum changes close tha",
+      "date": "2026-05-08",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ]
+    }
+  ]
+}

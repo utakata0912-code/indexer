@@ -1,0 +1,25 @@
+{
+  "url": "https://www.florentguilleux.fr/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.florentguilleux.fr/documenting-features-for-developers",
+      "title": "Documenting Features for Developers",
+      "description": "Code alone rarely explains a feature well enough to extend it or debug it quickly. Even when it does, understanding it through code only can take unnecessary time and effort. Good documentation can help tremendously. Write as if the reader never attended design meetings, never read the implementation tickets, or even never used the feature. The goal is to make them productive fast. What to include: What the feature does, its benefits and the problems it addresses How to use it locally applicatio",
+      "date": "2025-12-27",
+      "topics": [
+        "documentation"
+      ],
+      "description_html": "<p>Code alone rarely explains a feature well enough to extend it or debug it quickly. Even when it does, understanding it through code only can take unnecessary time and effort. Good documentation can help tremendously.</p> <p><strong>Write as if the reader never attended design meetings, never read the implementation tickets, or even never used the feature.</strong> The goal is to make them productive fast.</p> <p>What to include:</p> <ol> <li><p>What the feature does, its benefits and the problems it addresses</p> </li> <li><p>How to use it locally</p> </li> </ol> <ul> <li><p>applicatio…</p></li></ul>"
+    },
+    {
+      "link": "https://www.florentguilleux.fr/how-to-use-meta-tests-to-future-proof-your-business-logic",
+      "title": "How to Use Meta-Tests to Future-Proof Your Business Logic",
+      "description": "You can write simple tests to ensure future changes in your codebase don’t silently break existing business logic. Take this example: your application allows users to copy a product. Some associations should be copied (like category mappings), while others should not (like customer comments). class Product < ApplicationRecord has_many :category_mappings , dependent: :destroy has_many :customer_comments , dependent: :destroy def copy Product.transaction do copy = dup.save! category_mappings.find_",
+      "date": "2025-10-22",
+      "topics": [
+        "testing"
+      ],
+      "description_html": "<p>You can write simple tests to ensure future changes in your codebase don’t silently break existing business logic.</p> <p>Take this example: your application allows users to copy a product. Some associations should be copied (like category mappings), while others should not (like customer comments).</p> <pre><code>class Product &lt; ApplicationRecord\n  has_many :category_mappings, dependent: :destroy\n  has_many :customer_comments, dependent: :destroy\n\n\n  def copy\n    Product.transaction do\n      copy = dup.save!\n\n      category_mappings.find_ea…</code></pre>"
+    }
+  ]
+}

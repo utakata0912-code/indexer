@@ -1,0 +1,37 @@
+{
+  "url": "https://antoine.vandecreme.net/atom.xml",
+  "posts": [
+    {
+      "link": null,
+      "title": "In praise of exhaustive destructuring",
+      "description": "When I learned Rust, I was frustrated by the fact that one had to list all fields or use the .. syntax when destructuring a struct. To illustrate this and because I am writing this during a heatwave, let's suppose we have the following struct: struct WeatherReading { station_id: String, recorded_at: DateTime<Utc>, temperature: f64 , humidity: f64 , pressure: f64 , } Note : Except for recorded_at , all fields should be newtypes . Not done here for brevity. Now I just want to retrieve station_id a",
+      "date": "2026-07-12",
+      "topics": [
+        "structs",
+        "rust"
+      ],
+      "description_html": "<p>When I learned Rust, I was frustrated by the fact that one had to list all fields or use the <code>..</code> syntax when destructuring a struct.</p> <p>To illustrate this and because I am writing this during a heatwave, let's suppose we have the following struct:</p> <pre><code>struct WeatherReading {\n    station_id: String,\n    recorded_at: DateTime&lt;Utc&gt;,\n    temperature: f64,\n    humidity: f64,\n    pressure: f64,\n}\n</code></pre> <blockquote> <p><strong>Note</strong>: Except for <code>recorded_at</code>, all fields should be <a href=\"https://doc.rust-lang.org/rust-by-example/generics/new_types.html\">newtypes</a>. Not done here for brevity.</p> </blockquote> <p>Now I just want to retrieve <code>station_id</code> and <code>rec…</code></p>"
+    },
+    {
+      "link": null,
+      "title": "Tips and tricks to avoid cloning",
+      "description": "In Rust, it is often better to avoid cloning if possible to avoid unnecessary allocation. Here is a list of techniques I use most often to do that. All titles are links to Rust playgrounds if you want to play with the examples. Implement the Copy trait For small data types, cloning might actually be the cheapest option. There is a special trait for that named Copy . Whenever possible, you should implement that trait on your data types. It makes the code a lot simpler because you don't have to wo",
+      "date": "2026-04-04",
+      "topics": [
+        "rust"
+      ],
+      "description_html": "<p>In Rust, it is often better to avoid cloning if possible to avoid unnecessary allocation.<br> Here is a list of techniques I use most often to do that. All titles are links to Rust playgrounds if you want to play with the examples.</p> <h1><a href=\"https://play.rust-lang.org/?version=stable&amp;mode=debug&amp;edition=2024&amp;gist=affc900742f8d23783ba03e1d8067d44\">Implement the Copy trait</a></h1> <p>For small data types, cloning might actually be the cheapest option.<br> There is a special trait for that named <a href=\"https://doc.rust-lang.org/std/marker/trait.Copy.html\">Copy</a>.</p> <p>Whenever possible, you should implement that trait on your data types. It makes the code a lot simpler because you don't have to wor…</p>"
+    },
+    {
+      "link": null,
+      "title": "Understanding rust async closures",
+      "description": "In the previous article , we saw how \"normal\" closures are desugared. The goal of this article is to see how it is done for async closures. However, we first need to understand how an async function is desugared. As in the first article, all titles are links to rust playgrounds where you can experiment with the code in the section. Async fn desugaring Let's consider this simple async function which sleeps 1 second before returning a String : async fn last_word(sigh: &str ) -> String { tokio::tim",
+      "date": "2026-02-22",
+      "topics": [
+        "async-programming",
+        "rust"
+      ],
+      "description_html": "<p>In the <a>previous article</a>, we saw how \"normal\" closures are desugared. The goal of this article is to see how it is done for async closures.</p> <p>However, we first need to understand how an async function is desugared. As in the first article, all titles are links to rust playgrounds where you can experiment with the code in the section.</p> <h1><a href=\"https://play.rust-lang.org/?version=stable&amp;mode=debug&amp;edition=2024&amp;gist=da3a9118851df1a40e87486e672bb1ca\">Async fn desugaring</a></h1> <p>Let's consider this simple async function which sleeps 1 second before returning a <code>String</code>:</p> <pre><code>async fn last_word(sigh: &amp;str) -&gt; String {\n    tokio::time::…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://debaetsd.github.io/index.xml",
+  "posts": [
+    {
+      "link": "https://debaetsd.github.io/posts/ser/",
+      "title": "(Ab)using Shader Execution Reordering",
+      "description": "Introduction This post is a note on some outside-the-beaten-path experiment I did with Shader Execution Reordering (SER). After a short introduction into SER, I will detail how I used (abused?) it in order to achieved a form of shading level of detail in an Optix based testbed. The GPU I have available at home is a RTX3090. The keen under you will directly notice that while technically this card support SER on an API level, it does not on a hardware level. This means a lot of things but mostly I",
+      "date": "2026-01-07",
+      "topics": [
+        "shaders",
+        "gpu",
+        "pc-hardware"
+      ]
+    },
+    {
+      "link": "https://debaetsd.github.io/posts/profiler/",
+      "title": "Notes on Implementing a Range-Based CPU/GPU Profiler",
+      "description": "Introduction In this post, I will go over some details on how I implemented a custom profiler in my homebrew rendering framework. I use my profiler to gain a general overview of the performance characteristics of my renderer. It helps me validate my ballpark estimates (e.g., ’this should be fast, right?’) and quickly track where slowdowns are originating. The profiler also aids me in medium-to-high-level optimizations as timings tend to be precise enough to capture subtle timing differences. How",
+      "date": "2024-03-04",
+      "topics": [
+        "profiling",
+        "gpu"
+      ]
+    },
+    {
+      "link": "https://debaetsd.github.io/posts/helloworld/",
+      "title": "Hello World",
+      "description": "After thinking “I should start a blog”, I guess I finally did it! Welcome to my personal blog where I will be (hopefully often) post about various rendering or graphics related programming topics.",
+      "date": "2024-03-01",
+      "topics": [
+        "blogging"
+      ]
+    }
+  ]
+}

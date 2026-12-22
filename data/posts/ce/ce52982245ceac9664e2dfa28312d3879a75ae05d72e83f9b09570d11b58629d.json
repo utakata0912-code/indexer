@@ -1,0 +1,39 @@
+{
+  "url": "https://www.cppstories.com/index.xml",
+  "posts": [
+    {
+      "link": "https://www.cppstories.com/2024/common-filesystem-cpp20/",
+      "title": "23 Common Filesystem Tasks in C++20",
+      "description": "In this post, I’ll walk you through common tasks with std::filesystem , from creating directories and copying files to inspecting symlinks and changing permissions. The filesystem APIs come from C++17, and a few examples use C++20’s std::format for output. December 2026 update. I added examples that show when an exists() check helps, how to reuse status() , and what a directory_entry can remember from iteration. I also revisited dangling symlinks, what counts toward a directory’s size, and what",
+      "date": "2026-12-05",
+      "topics": [
+        "folders",
+        "filesystems",
+        "c++"
+      ],
+      "description_html": "<p>In this post, I’ll walk you through common tasks with <code>std::filesystem</code>, from creating directories and copying files to inspecting symlinks and changing permissions. The filesystem APIs come from C++17, and a few examples use C++20’s <code>std::format</code> for output.</p> <blockquote> <strong>December 2026 update.</strong> I added examples that show when an <code>exists()</code> check helps, how to reuse <code>status()</code>, and what a <code>directory_entry</code> can remember from iteration. I also revisited dangling symlinks, what counts toward a directory’s size, and what ha…</blockquote>"
+    },
+    {
+      "link": "https://www.cppstories.com/2026/cpp26_contracts/",
+      "title": "C++26 Contracts: Introduction to Preconditions and Postconditions",
+      "description": "In the article about Standard Library hardening , we looked at checks for invalid Standard Library container access and other broken preconditions. I mentioned that those requirements are expressed in terms of “contracts”. But what about our code? In this post, we’ll explore contracts from C++26. We’ll start with a simple cassert , move the requirement into the function itself, and see how to check results. We’ll also look at declarations and definitions, compiler options, and a few details that",
+      "date": "2026-10-11",
+      "topics": [
+        "c++",
+        "compilers"
+      ],
+      "description_html": "<p>In the article about <a href=\"https://www.cppstories.com/2026/hardening-experiments/\">Standard Library hardening</a>, we looked at checks for invalid Standard Library container access and other broken preconditions. I mentioned that those requirements are expressed in terms of “contracts”. But what about our code?</p> <p>In this post, we’ll explore contracts from C++26. We’ll start with a simple <code>cassert</code>, move the requirement into the function itself, and see how to check results. We’ll also look at declarations and definitions, compiler options, and a few details that c…</p>"
+    },
+    {
+      "link": "https://www.cppstories.com/2018/05/using-optional/",
+      "title": "Using C++17 std::optional",
+      "description": "Let’s take a pair of two types <YourType, bool> - what can you do with such composition? In this article, I’ll describe std::optional - a helper “vocabulary” type added in C++17. It’s a wrapper that either contains a value of your type or is empty. Let’s see where it can be useful and how you can use it. Updated in September 2026 with C++20, C++23, and C++26 changes. Intro By adding the boolean flag to other types, you can achieve a thing called “nullable types”. As mentioned, the flag is used t",
+      "date": "2026-09-28",
+      "topics": [
+        "c++",
+        "type-systems"
+      ],
+      "description_html": "<p>Let’s take a pair of two types <code>&lt;YourType, bool&gt;</code> - what can you do with such composition?</p> <p>In this article, I’ll describe <code>std::optional</code> - a helper “vocabulary” type added in C++17. It’s a wrapper that either contains a value of your type or is empty. Let’s see where it can be useful and how you can use it.</p> <blockquote> Updated in September 2026 with C++20, C++23, and C++26 changes. </blockquote> <h2> Intro <a href=\"https://www.cppstories.com/2018/05/using-optional/#intro\"> </a> </h2> <p>By adding the boolean flag to other types, you can achieve a thing called “nullable types”. As mentioned, the flag is used t…</p>"
+    }
+  ]
+}

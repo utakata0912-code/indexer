@@ -1,0 +1,35 @@
+{
+  "url": "https://akr.am/blog/feed.xml",
+  "posts": [
+    {
+      "link": "https://akr.am/blog/posts/self-hosted-dynamic-dns",
+      "title": "Self-Hosted Dynamic DNS",
+      "description": "There are many dynamic DNS (DDNS) providers, but I could not find one that supports updating records using nsupdate . This guide will show how to set up a DDNS service on your own server as well as how to integrate it with macOS to automatically push updates whenever the machine IP changes. First, install Knot DNS on the server. Once installed, you’ll need to generate a TSIG key that will be used for authenticating updates to the DDNS server. To do so, run keymgr -t tsig.example.com . This will",
+      "date": "2026-07-18",
+      "topics": [
+        "dns"
+      ]
+    },
+    {
+      "link": "https://akr.am/blog/posts/will-software-engineering-survive",
+      "title": "Will Software Engineering Survive?",
+      "description": "Since LLMs were released, many claims about them or in support of them have left me scratching my head, and wondering if software engineering principles were a myth all along. Before LLMs, it was well accepted that lines of code written is not a measure of productivity. Rather, the less code you have, the better, because it’s easier to review and maintain. This is all the more important for network-facing and security-sensitive code, as it reduces the attack surface. Nowadays, this has been forg",
+      "date": "2026-02-16",
+      "topics": [
+        "ai-coding",
+        "software-industry",
+        "llms"
+      ]
+    },
+    {
+      "link": "https://akr.am/blog/posts/why-is-the-gmail-app-700-mb",
+      "title": "Why is the Gmail app 700 MB?",
+      "description": "The Gmail app, on the App Store , is currently 760.7 MB in size. It is in the top three most bloated apps out of the top 100 free apps. I don’t use it on my phone, but I was prompted to compare it with the seemingly hefty one I (have to) use, Outlook, while clearing up some storage space. Its measly 428 MB size pales in comparison. This isn’t new. In 2017, Axios reported that the top iPhone apps had been taking up an increasing amount of space over the period from 2013 to 2017. For most of that",
+      "date": "2026-01-05",
+      "topics": [
+        "apps",
+        "email"
+      ]
+    }
+  ]
+}

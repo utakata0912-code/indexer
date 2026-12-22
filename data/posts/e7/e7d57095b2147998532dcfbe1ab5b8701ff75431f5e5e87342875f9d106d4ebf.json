@@ -1,0 +1,23 @@
+{
+  "url": "https://alex.bularca.me/rss.xml",
+  "posts": [
+    {
+      "link": "https://alex.bularca.me/posts/five-claude-sessions-and-a-thread-dump/",
+      "title": "Five Claude Sessions and a Thread Dump",
+      "description": "The previous post explains what broke: a lock convoy inside Kafka's purgatory, selected by leadership concentration, amplified by a producer that awaited one message at a time. This post is about how we found it. Most of the finding was done by five Claude Code sessions working in parallel against metrics, logs and source, with people in a war room holding the levers. It took about a working day from \"we suspect a software regression\" to a confirmed mechanism, and another three hours to prove it",
+      "date": "2026-09-12",
+      "topics": [
+        "kafka"
+      ]
+    },
+    {
+      "link": "https://alex.bularca.me/posts/anatomy-of-a-kafka-lock-convoy/",
+      "title": "Anatomy of a Kafka Lock Convoy",
+      "description": "How eight single-member consumers, each fetching 4,742 partitions in one request, brought a ten-broker Kafka cluster to a standstill one broker at a time, why it only started after an upgrade from the 2.x line, and why the brokers' own latency metrics never noticed. TL;DR. A very wide consumer fetch parks in DelayedOperationPurgatory as a single DelayedFetch registered under every partition it covers. Every produce, follower fetch and consumer fetch that completes on any of those partitions call",
+      "date": "2026-09-11",
+      "topics": [
+        "kafka"
+      ]
+    }
+  ]
+}

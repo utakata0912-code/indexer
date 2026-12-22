@@ -1,0 +1,37 @@
+{
+  "url": "https://stbuehler.de/feed_rss_updated.xml",
+  "posts": [
+    {
+      "link": "https://stbuehler.de/blog/article/2011/05/13/creating_a_blog_with_nanoc3.html",
+      "title": "Creating a blog with nanoc3",
+      "description": "Welcome to the first post on my blog! nanoc3 is a framework to compile static websites; as only i am modifying the content, there is no need for any dynamic part in it - i can just update the static files when i want to change something. A static website has some interesting features: No need for any database setup No need to run php/python/ruby/perl (or whatever you would use to generate pages) on your webserver, resulting in lower load and faster responses Less software to maintain on the serv",
+      "date": "2026-05-14",
+      "topics": [
+        "static-sites",
+        "blogging"
+      ],
+      "description_html": "<p>Welcome to the first post on my blog!</p> <p><a href=\"http://nanoc.stoneship.org/\">nanoc3</a> is a framework to compile static websites; as only i am modifying the content, there is no need for any dynamic part in it - i can just update the static files when i want to change something.</p> <p>A static website has some interesting features:</p> <ul> <li>No need for any database setup</li> <li>No need to run php/python/ruby/perl (or whatever you would use to generate pages) on your webserver, resulting in lower load and faster responses</li> <li>Less software to maintain on the serv…</li></ul>"
+    },
+    {
+      "link": "https://stbuehler.de/blog/article/2011/05/19/dkim_fails_at_content-transfer-encoding.html",
+      "title": "DKIM fails at Content-Transfer-Encoding",
+      "description": "DomainKeys Identified Mail (DKIM) is used to prevent people from sending spam mails with “from” mail addresses from your domain; you announce with DNS records that you sign all your mails with a RSA key, and everyone can check whether mails have been really sent by you. For this it hashes (parts of) the body and some headers, and signs these hashes with the private RSA key; the public RSA key is published with DNS. You can for example see my DKIM public key with the following command: $ dig TXT",
+      "date": "2026-05-14",
+      "topics": [
+        "wikimedia",
+        "email"
+      ],
+      "description_html": "<p>DomainKeys Identified Mail (DKIM) is used to prevent people from sending spam mails with “from” mail addresses from your domain; you announce with DNS records that you sign all your mails with a RSA key, and everyone can check whether mails have been really sent by you.</p> <p>For this it hashes (parts of) the body and some headers, and signs these hashes with the private RSA key; the public RSA key is published with DNS. You can for example see my DKIM public key with the following command:</p> <pre><code><a href=\"https://stbuehler.de/blog/article/2011/05/19/dkim_fails_at_content-transfer-encoding.html#__codelineno-0-1\"></a>$ dig TXT…</code></pre>"
+    },
+    {
+      "link": "https://stbuehler.de/blog/article/2011/05/24/debugging_ada_exceptions.html",
+      "title": "Debugging Ada exceptions",
+      "description": "Each time i have to code in Ada i just hate the language… it makes “clean” coding a pain in the ass (easy workarounds would include using pointers everywhere). This time i need to use protected objects; protected objects have some associated code blocks (entries, procedures and functions), which can access the private data part; but only one thread can enter such block for one object at a time. But all these entry points are public to everyone who sees the protected type; you can’t have private",
+      "date": "2026-05-14",
+      "topics": [
+        "reverse-engineering"
+      ],
+      "description_html": "<p>Each time i have to code in Ada i just hate the language… it makes “clean” coding a pain in the ass (easy workarounds would include using pointers everywhere).</p> <p>This time i need to use protected objects; protected objects have some associated code blocks (entries, procedures and functions), which can access the private data part; but only one thread can enter such block for one object at a time.<br> But all these entry points are public to everyone who sees the protected type; you can’t have private…</p>"
+    }
+  ]
+}

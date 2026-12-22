@@ -1,0 +1,37 @@
+{
+  "url": "https://skudra.net/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://skudra.net/blog/laravel-go-orm",
+      "title": "Laravel Go ORM: using ant next to Laravel's built-in models",
+      "description": "Laravel Go comes with an ORM. If you searched for one, start there: its models are plain Go structs, they feel like Eloquent, and every other part of the framework knows about them. You don't need a second library. So why write this? ant is a Go ORM where a column is a pointer to a struct field, so the compiler checks your queries. I wanted to know if it could live inside a framework that already has an ORM: same connection pool, same transactions, same migration command, same JSON. It can, and",
+      "date": "2026-12-21",
+      "topics": [
+        "laravel"
+      ],
+      "description_html": "<p><a href=\"https://laravel.com/go\">Laravel Go</a> comes with an ORM. If you searched for one, start there: <a href=\"https://laravel.com/go/docs/models\">its models</a> are plain Go structs, they feel like Eloquent, and every other part of the framework knows about them. You don't need a second library.</p> <p>So why write this? ant is a Go ORM where a column is a pointer to a struct field, so the compiler checks your queries. I wanted to know if it could live inside a framework that already has an ORM: same connection pool, same transactions, same migration command, same JSON. It can, and…</p>"
+    },
+    {
+      "link": "https://skudra.net/blog/build-a-rest-api-in-go-with-ant",
+      "title": "Build a REST API in Go with ant, step by step",
+      "description": "A Go REST API needs a router, a handler per route and something that talks to the database. Since Go 1.22 the router is in the standard library, so the third piece is the only one you have to pick. This tutorial builds a small todo API on net/http and ant v0.9.0, one step at a time. It starts on SQLite, so you need nothing but Go. Step 9 moves it to PostgreSQL by changing one setting. You need Go 1.27 or later, which ant requires. 1. Create the project mkdir todos && cd todos go mod init example",
+      "date": "2026-12-20",
+      "topics": [
+        "golang",
+        "postgresql"
+      ],
+      "description_html": "<p>A Go REST API needs a router, a handler per route and something that talks to the database. Since Go 1.22 the router is in the standard library, so the third piece is the only one you have to pick.</p> <p>This tutorial builds a small todo API on <code>net/http</code> and ant v0.9.0, one step at a time. It starts on SQLite, so you need nothing but Go. Step 9 moves it to PostgreSQL by changing one setting. You need Go 1.27 or later, which ant requires.</p> <h2>1. Create the project<a href=\"https://skudra.net/blog/build-a-rest-api-in-go-with-ant#1-create-the-project\">​</a></h2> <pre><code>mkdir todos &amp;&amp; cd todos<br>go mod init example…</code></pre>"
+    },
+    {
+      "link": "https://skudra.net/blog/global-filters-guard-writes",
+      "title": "The global filter that only guarded reads",
+      "description": "A global filter is a condition you write once on a model, and ant puts it on every query of that model. Joins, Include , Has , subqueries, all of it. Soft deletes are one ( deleted_at IS NULL everywhere) and you can add your own with b.Filter . If you've used EF Core, it's their global query filters , same idea. The one people actually write is multi-tenancy. One database, a tenant_id on every table, and every query needs WHERE tenant_id = ? . Miss it once and a customer is looking at someone el",
+      "date": "2026-12-12",
+      "topics": [
+        "deletion",
+        "entity-framework"
+      ],
+      "description_html": "<p>A global filter is a condition you write once on a model, and ant puts it on every query of that model. Joins, <code>Include</code>, <code>Has</code>, subqueries, all of it. Soft deletes are one (<code>deleted_at IS NULL</code> everywhere) and you can add your own with <code>b.Filter</code>. If you've used EF Core, it's their <a href=\"https://learn.microsoft.com/en-us/ef/core/querying/filters\">global query filters</a>, same idea.</p> <p>The one people actually write is multi-tenancy. One database, a <code>tenant_id</code> on every table, and every query needs <code>WHERE tenant_id = ?</code>. Miss it once and a customer is looking at someone else's i…</p>"
+    }
+  ]
+}

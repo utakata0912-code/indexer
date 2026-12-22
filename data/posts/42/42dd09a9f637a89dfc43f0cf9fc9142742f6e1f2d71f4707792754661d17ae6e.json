@@ -1,0 +1,36 @@
+{
+  "url": "https://blog.synopse.info/?feed/atom",
+  "posts": [
+    {
+      "link": "https://blog.synopse.info?post/2026/12/17/When-Faster-JSON-Is-Not-About-JSON",
+      "title": "When Faster JSON Is Not About JSON",
+      "description": "When optimizing JSON serialization, the bottleneck may not be JSON serialization itself, but memory allocation. A recent discussion on our mORMot 2 GitHub repository led to some interesting refactoring of our low-level stream, text writer and HTTP server classes. As a result, we can now serve huge JSON responses more than twice as fast in the reported benchmark, with no change to our actual JSON serialization code. Where Is the Bottleneck? Our mORMot 2 JSON serialization is already pretty optimi",
+      "date": "2026-12-17",
+      "topics": [
+        "json",
+        "serialization"
+      ],
+      "description_html": "<p>When optimizing JSON serialization, the bottleneck may not be JSON serialization itself, but memory allocation.</p> <p>A recent discussion on our mORMot 2 GitHub repository led to some interesting refactoring of our low-level stream, text writer and HTTP server classes.</p> <p><img src=\"https://blog.synopse.info?post/public/marmotJsonTrain.png\" alt=\"\"></p> <p>As a result, we can now serve huge JSON responses more than twice as fast in the reported benchmark, with no change to our actual JSON serialization code.</p> <h3>Where Is the Bottleneck?</h3> <p>Our mORMot 2 JSON serialization is already pretty optimi…</p>"
+    },
+    {
+      "link": "https://blog.synopse.info?post/2026/12/01/JOP-in-Practice-Smart-Configuration-Files-and-EKON-30-Demos",
+      "title": "JOP in Practice: Smart Configuration Files and the EKON 30 Demos",
+      "description": "In the previous articles of this EKON 30 series, we introduced the JSON data model, its various representations, the native mORMot parser, and the motivation for our new jop tool. Let's now have a look at some actual source files, in particular the DHCP-shaped configuration example from the presentation. We have also put the ten little terminal demos into the mORMot 2 trunk, so anyone can reproduce the conversions and look at the resulting files. Sharing Definitions between DHCP Scopes In our si",
+      "date": "2026-12-02",
+      "topics": [
+        "json"
+      ],
+      "description_html": "<p>In the previous articles of this EKON 30 series, we introduced the JSON data model, its various representations, the native mORMot parser, and the motivation for our new <code>jop</code> tool.</p> <p><img src=\"https://blog.synopse.info?post/public/blog/jop-preprocessing.jpg\" alt=\"A marmot operating machinery which turns source files into configuration data\"></p> <p>Let's now have a look at some actual source files, in particular the DHCP-shaped configuration example from the presentation. We have also put the ten little terminal demos into the mORMot 2 trunk, so anyone can reproduce the conversions and look at the resulting files.</p> <h3>Sharing Definitions between DHCP Scopes</h3> <p>In our si…</p>"
+    },
+    {
+      "link": "https://blog.synopse.info?post/2026/12/01/JOP-Generating-Better-JSON-Configuration",
+      "title": "JOP: Generating Better JSON Configuration",
+      "description": "Configuration files usually start simple. Then we add several services, a few deployment environments, some nested arrays of settings... and end up maintaining almost identical files, with very little indication of what actually differs between them. This was the main motivation for the new jop tool introduced at EKON 30. Its job is not to define yet another configuration format, but to generate ordinary configuration files from more maintainable sources. JSON is a good target. It need not be th",
+      "date": "2026-12-02",
+      "topics": [
+        "json"
+      ],
+      "description_html": "<p>Configuration files usually start simple. Then we add several services, a few deployment environments, some nested arrays of settings... and end up maintaining almost identical files, with very little indication of what actually differs between them.</p> <p><img src=\"https://blog.synopse.info?post/public/blog/jop-configuration-chaos.jpg\" alt=\"A marmot trying to cope with an accumulation of configuration files\"></p> <p>This was the main motivation for the new <code>jop</code> tool introduced at EKON 30. Its job is not to define yet another configuration format, but to generate ordinary configuration files from more maintainable sources. JSON is a good target. It need not be th…</p>"
+    }
+  ]
+}

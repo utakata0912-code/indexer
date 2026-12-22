@@ -1,0 +1,35 @@
+{
+  "url": "https://zigflow.dev/articles/atom.xml",
+  "posts": [
+    {
+      "link": "https://zigflow.dev/articles/why-i-built-a-yaml-dsl-for-temporal-workflows",
+      "title": "Why I built a YAML DSL for Temporal workflows",
+      "description": "Temporal is a powerful platform for building reliable, long-running workflows. But the real trigger for Zigflow wasn't frustration with the SDK. It was conversations. In the space of a week, I spoke to three different customers who all said the same thing: We love Temporal, but we want to allow our non-technical users to define workflows. In practice, there are usually two answers in that situation: use the SDK build your own DSL I thought the Temporal community should provide a third option. He",
+      "date": "2026-03-24",
+      "topics": [
+        "workflows"
+      ]
+    },
+    {
+      "link": "https://zigflow.dev/articles/when-not-to-use-zigflow",
+      "title": "When not to use Zigflow",
+      "description": "Zigflow is a declarative layer on top of Temporal. It simplifies workflow orchestration by treating workflows as configuration rather than code. Understanding when not to use Zigflow is just as important as understanding when you should. If you need full SDK control Temporal's SDKs provide complete control over workflow execution. If your use case depends on: advanced workflow APIs fine-grained retry or timeout behaviour custom workflow execution patterns then the SDK is the better choice. Zigfl",
+      "date": "2026-03-23",
+      "topics": [
+        "zig",
+        "workflows"
+      ]
+    },
+    {
+      "link": "https://zigflow.dev/articles/how-zigflow-maps-yaml-to-temporal",
+      "title": "From YAML to Temporal: compiling deterministic workflows",
+      "description": "Zigflow allows workflows to be defined declaratively in YAML. Under the hood, everything still runs on Temporal. So how does that mapping actually work? The core idea Zigflow does not interpret YAML at runtime. Instead, it follows a pipeline: Parse the workflow definition Validate it Compile it Execute it as a Temporal workflow This separation is key. Validation first Before execution, Zigflow validates the workflow: schema validation ensures structure is correct specification validation checks",
+      "date": "2026-03-22",
+      "topics": [
+        "workflows",
+        "yaml",
+        "zig"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://bugs.fish/index.xml",
+  "posts": [
+    {
+      "link": "https://bugs.fish/post/the_appraisal_service_and_its_vectors/",
+      "title": "The appraisal service and its vectors of Files",
+      "description": "Preface The Inventory and Compatibility appraisal service ( InventorySvc ) on Windows is interesting. As its name suggests, this service (let’s call it “the appraisal service” hereinafter) has something to do with the compatibility workarounds that Microsoft maintains for old applications ( this article on MSDN is probably relevant). Unfortunately, the appraisal service is also a big player when it comes to unexpected , unexplainable CPU hogging on recent versions of Windows. The symptom? Simple",
+      "date": "2026-01-14",
+      "topics": [
+        "cpus",
+        "microsoft"
+      ],
+      "description_html": "<h1>Preface</h1> <p>The <em>Inventory and Compatibility appraisal service</em> (<code>InventorySvc</code>) on Windows is interesting. As its name suggests, this service (let’s call it “the appraisal service” hereinafter) has something to do with the compatibility workarounds that Microsoft maintains for old applications (<a href=\"https://learn.microsoft.com/en-us/previous-versions/bb756937(v=msdn.10)\">this article</a> on MSDN is probably relevant).</p> <p>Unfortunately, the appraisal service is also a big player when it comes to <a href=\"https://learn.microsoft.com/en-us/answers/questions/4033278/service-host-inventory-and-compatibility-appraisal\">unexpected</a>, <a href=\"https://learn.microsoft.com/en-us/answers/questions/4279995/microsoft-compatibility-telemetry-using-high-cpu\">unexplainable</a> <a href=\"https://learn.microsoft.com/en-us/answers/questions/3873721/inventory-and-compatibility-appraisal-service-in-m\">CPU</a> <a href=\"https://www.reddit.com/r/Windows10/comments/18prbjw/microsoft_compatibility_telemetry_eats_all_my/\">hogging</a> on recent versions of Windows. The symptom? Simple - j…</p>"
+    },
+    {
+      "link": "https://bugs.fish/post/explorer_handle_leak_getcommand/",
+      "title": "Debugging a registry key handle leak in File Explorer (explorer.exe)",
+      "description": "On Windows 11, every time I open and close a File Explorer window, it leaks about 140 Key handles to HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\CommandStore and some registry keys under CommandStore\\shell , like HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\CommandStore\\shell\\Windows.properties . I noticed this issue at the end of last year and reproduced it on both Windows 11 23H2 and 24H2. The leak source Thanks to the awesome ETWAnalyzer , finding handle leaks on Window",
+      "date": "2025-06-02",
+      "topics": [],
+      "description_html": "<p>On Windows 11, every time I open and close a File Explorer window, it leaks about 140 Key handles to <code>HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\CommandStore</code> and some registry keys under <code>CommandStore\\shell</code>, like <code>HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\CommandStore\\shell\\Windows.properties</code>. I noticed this issue at the end of last year and reproduced it on both Windows 11 23H2 and 24H2.</p> <h1>The leak source</h1> <p>Thanks to the awesome <a href=\"https://github.com/Siemens-Healthineers/ETWAnalyzer\">ETWAnalyzer</a>, finding handle leaks on Windows i…</p>"
+    },
+    {
+      "link": "https://bugs.fish/pages/about/",
+      "title": null,
+      "description": "About This blog records how I debug and (sometimes) fix weird software issues. Opinions expressed on this blog are solely my own and do not express the views or opinions of my employers or my collaborators. Email: fishw <at> asu <dot> edu",
+      "date": "2001-01-01",
+      "topics": [
+        "debugging"
+      ],
+      "description_html": "<h1>About</h1> <p>This blog records how I debug and (sometimes) fix weird software issues. Opinions expressed on this blog are solely my own and do not express the views or opinions of my employers or my collaborators.</p> <p>Email: fishw &lt;at&gt; asu &lt;dot&gt; edu</p>"
+    }
+  ]
+}

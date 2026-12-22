@@ -1,0 +1,39 @@
+{
+  "url": "https://rsbh.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://rsbh.dev/notes/technical-writing-in-the-ai-era",
+      "title": "Technical writing in the AI Era",
+      "description": "Technical writing is very important in today’s AI era. By Technical writing, I mean technical documentation like RFCs, RCAs, etc. Developers are now writing code with AI, but they have also started writing documentation with AI. AI-generated code is fine, as machines read it and can make sense of it. But documents, on the other hand, are read by humans. I can't read a document created by an AI. It is very difficult for me to read it. It is too big for no reason. AI adds jargon and uses different",
+      "date": "2026-11-10",
+      "topics": [
+        "ai-writing"
+      ],
+      "description_html": "<p>Technical writing is very important in today’s AI era. By Technical writing, I mean technical documentation like RFCs, RCAs, etc.</p> <p>Developers are now writing code with AI, but they have also started writing documentation with AI.</p> <p>AI-generated code is fine, as machines read it and can make sense of it. But documents, on the other hand, are read by humans.</p> <p>I can't read a document created by an AI. It is very difficult for me to read it. It is too big for no reason. AI adds jargon and uses different…</p>"
+    },
+    {
+      "link": "https://rsbh.dev/blogs/python-kafka-microservices",
+      "title": "Building Event-Driven Microservices with Python and Kafka",
+      "description": "In this blog, we will create 2 microservices in Python. One will produce events to Kafka, and the other will consume them. We will also containerize the services with Docker and run the Kafka broker with docker-compose. Before building something, let's talk about Kafka and Event-Driven architecture. Kafka is an event streaming platform. A producer produces an event to the Kafka server, known as a broker. Events that belong to the same category or type are grouped into a topic, e.g., user-signup",
+      "date": "2026-10-22",
+      "topics": [
+        "kafka",
+        "microservices",
+        "event-driven-architecture"
+      ],
+      "description_html": "<p>In this blog, we will create 2 microservices in Python. One will produce events to Kafka, and the other will consume them. We will also containerize the services with Docker and run the Kafka broker with docker-compose.</p> <p>Before building something, let's talk about Kafka and Event-Driven architecture. Kafka is an event streaming platform. A producer produces an event to the Kafka server, known as a broker. Events that belong to the same category or type are grouped into a topic, e.g., <code>user-signup</code>…</p>"
+    },
+    {
+      "link": "https://rsbh.dev/blogs/kafka-with-nodejs-typescript",
+      "title": "NodeJS Microservice with Kafka and TypeScript",
+      "description": "In my previous blog , the microservices communicated synchronously via gRPC. In this blog, we will explore asynchronous communication using events. I will not go into much detail about asynchronous vs. synchronous communication. Both have their pros and cons, and, most importantly, their own use cases. In event-driven architectures, services communicate by publishing and consuming events. One event can be consumed by multiple consumers. These events remain available in the stream even after a co",
+      "date": "2026-03-21",
+      "topics": [
+        "kafka",
+        "event-driven-architecture",
+        "microservices"
+      ],
+      "description_html": "<p>In my <a href=\"https://rsbh.dev/blogs/grpc-with-nodejs-typescript\">previous blog</a>, the microservices communicated synchronously via gRPC. In this blog, we will explore asynchronous communication using events.</p> <p>I will not go into much detail about asynchronous vs. synchronous communication. Both have their pros and cons, and, most importantly, their own use cases.</p> <p>In event-driven architectures, services communicate by publishing and consuming events. One event can be consumed by multiple consumers. These events remain available in the stream even after a con…</p>"
+    }
+  ]
+}

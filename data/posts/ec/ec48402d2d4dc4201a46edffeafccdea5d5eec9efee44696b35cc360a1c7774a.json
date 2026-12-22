@@ -1,0 +1,23 @@
+{
+  "url": "https://krasen.be/rss.xml",
+  "posts": [
+    {
+      "link": "https://krasen.be/conditionally-render-non-blank-heex-slot.html",
+      "title": "Conditionally Render a Non-blank HEEx Slot",
+      "description": "There are situations where a placeholder value should be displayed in place of a blank HEEx slot. The :empty CSS pseudo-class doesn’t work as it doesn’t tolerate whitespace at all. There’s :blank which tolerates whitespace but it’s still experimental and in practice not supported by any major browser. If CSS can’t do it, the server can. I encountered the pseudo-classes’ limitations when I wrote a grid component that accepted one or more cell slots and arranged them in a specific way. When a cell",
+      "date": "2026-12-04",
+      "topics": [
+        "css"
+      ],
+      "description_html": " <p> There are situations where a placeholder value should be displayed in place of a blank HEEx slot. The <code>:empty</code> CSS pseudo-class doesn’t work as it doesn’t tolerate whitespace at all. There’s <code>:blank</code> which tolerates whitespace but it’s still experimental and in practice not supported by any major browser. If CSS can’t do it, the server can. </p> <p> I encountered the pseudo-classes’ limitations when I wrote a grid component that accepted one or more cell slots and arranged them in a specific way. When a cell…</p>"
+    },
+    {
+      "link": "https://krasen.be/really-stream-into-your-live-view-streams.html",
+      "title": "Really Stream Into Your LiveView Streams",
+      "description": "Almost every Elixir project I’ve worked on used Phoenix LiveView streams to display an infinite list of data. Usually, the LiveView process queries the database directly and applies pagination. Other times, some internal interface calls the database, but, again, the LiveView or, God forbid, a live component is responsible for passing the correct pagination options. Streaming interface At the business-logic boundary, we can imagine the following function for streaming blog posts. import Ecto.Quer",
+      "date": "2026-12-02",
+      "topics": [],
+      "description_html": " <p> Almost every Elixir project I’ve worked on used Phoenix LiveView streams to display an infinite list of data. Usually, the LiveView process queries the database directly and applies pagination. Other times, some internal interface calls the database, but, again, the LiveView or, God forbid, a live component is responsible for passing the correct pagination options. </p> <h2>Streaming interface</h2> <p> At the business-logic boundary, we can imagine the following function for streaming blog posts. </p> <pre><code>import Ecto.Quer…</code></pre>"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "url": "https://happygiraffe.net/feed/",
+  "posts": [
+    {
+      "link": "https://happygiraffe.net/2026/06/06/dev-setup-hints/",
+      "title": "Dev Setup Hints",
+      "description": "I’ve been doing most of my development inside Google … for a very long time. So I’ve sort of forgotten the basics of development outside. I just wanted to note down some things I’ve done to get moving again. First, JJ and 1Password. I previously wrote about using these two together. But I am working in the Linux development environment on a Chromebook, and I didn’t even have ssh-agent running. So, I wasn’t able to make the JJ/git signing work, because 1Password was inaccessible. Thankfully, the",
+      "date": "2026-06-06",
+      "topics": [
+        "credentials",
+        "dev-environments",
+        "github"
+      ],
+      "description_html": " <p>I’ve been doing most of my development inside Google … for a very long time. So I’ve sort of forgotten the basics of development outside. I just wanted to note down some things I’ve done to get moving again.</p> <p>First, JJ and 1Password. I previously <a href=\"https://happygiraffe.net/2026/02/10/git-commit-signing-with-1password-and-jj/\">wrote about</a> using these two together. But I am working in the Linux development environment on a Chromebook, and I didn’t even have ssh-agent running. So, I wasn’t able to make the JJ/git signing work, because 1Password was inaccessible. Thankfully, the…</p>"
+    },
+    {
+      "link": "https://happygiraffe.net/2026/02/14/reimaging-a-raspberry-pi-from-a-chromebook/",
+      "title": "Reimaging a Raspberry Pi from a Chromebook",
+      "description": "I found myself needing to reinstall my trusty Raspberry Pi 3. I’ve left it running at home for years and it mostly just worked. However, something in VS Code said “eh, wrong dependency” so I realised that an upgrade was in order. This was moving from Buster to Trixie . Thankfully, the Raspberry Pi downloads page has OS images available, so it’s simply a question of download, and writing the image to an SD card. Of course, I also backed up my existing data first! This should have been trivial on",
+      "date": "2026-02-14",
+      "topics": [
+        "debian",
+        "iso-images",
+        "sd-cards"
+      ],
+      "description_html": " <p>I found myself needing to reinstall my trusty Raspberry Pi 3. I’ve left it running at home for years and it mostly just worked. However, something in VS Code said “eh, wrong dependency” so I realised that an upgrade was in order. This was moving from <a href=\"https://www.raspberrypi.com/news/buster-the-new-version-of-raspbian/\">Buster</a> to <a href=\"https://www.debian.org/releases/trixie/\">Trixie</a>. Thankfully, the Raspberry Pi <a href=\"https://www.raspberrypi.com/software/operating-systems/\">downloads</a> page has OS images available, so it’s simply a question of download, and writing the image to an SD card. Of course, I also backed up my existing data first!</p> <p>This should have been trivial on a…</p>"
+    },
+    {
+      "link": "https://happygiraffe.net/2026/02/10/git-commit-signing-with-1password-and-jj/",
+      "title": "Git Commit Signing with 1Password and JJ",
+      "description": "I’m presently trying to learn my way around the Jujutsu VCS (aka JJ). I’ve been using it inside Google and it works well for me there. One of the biggest changes when I moved outside was that I have to sign my commits (normally this is all taken care of for me). As a long time user of 1Password I was pleased to see their Sign Git commits with SSH article. The integration is really nice: it sets up the configuration automatically. Then, you make a commit in git, and authorise 1Password to sign it",
+      "date": "2026-02-10",
+      "topics": [
+        "credentials",
+        "git",
+        "jj-vcs"
+      ],
+      "description_html": " <p>I’m presently trying to learn my way around the <a href=\"https://docs.jj-vcs.dev/latest/\">Jujutsu VCS</a> (aka JJ). I’ve been using it inside Google and it works well for me there. One of the biggest changes when I moved outside was that I have to sign my commits (normally this is all taken care of for me). As a long time user of 1Password I was pleased to see their <a href=\"https://developer.1password.com/docs/ssh/git-commit-signing/\">Sign Git commits with SSH</a> article. The integration is really nice: it sets up the configuration automatically. Then, you make a commit in git, and authorise 1Password to sign it…</p>"
+    }
+  ]
+}

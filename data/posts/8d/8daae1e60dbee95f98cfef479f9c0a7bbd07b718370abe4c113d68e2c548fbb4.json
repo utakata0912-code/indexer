@@ -1,0 +1,36 @@
+{
+  "url": "https://ege.dev/index.xml",
+  "posts": [
+    {
+      "link": "https://ege.dev/links/percona-operator-for-mongodb-1.24.0-storage-shrinking,-vpa-vertical-scaling,-clustersync-high-availability,-and-more",
+      "title": "Percona Operator for MongoDB 1.24.0: Storage Shrinking, VPA Vertical Scaling, ClusterSync High Availability, and More (percona.com)",
+      "description": "Percona Operator for MongoDB 1.24.0: Storage Shrinking, VPA Vertical Scaling, ClusterSync High Availability, and More (percona.com)",
+      "date": "2026-12-18",
+      "topics": [
+        "mongodb"
+      ],
+      "description_html": " <p><a href=\"https://www.percona.com/blog/percona-operator-for-mongodb-1-24-0-storage-shrinking-vpa-vertical-scaling-clustersync-high-availability/\">Percona Operator for MongoDB 1.24.0: Storage Shrinking, VPA Vertical Scaling, ClusterSync High Availability, and More</a> (percona.com)</p> "
+    },
+    {
+      "link": "https://ege.dev/wiki/apt-pkgs-from-repository",
+      "title": "apt-pkgs-from-repository",
+      "description": "Find the origin of repository in question: $ grep Origin /var/lib/apt/lists/apt.releases.hashicorp.com_dists_trixie_InRelease Origin: Artifactory Run aptitude search : $ aptitude search \"?origin (Artifactory) ?installed\" i terraform - Terraform enables you to safely and predictably create, change, and improve infrastruc i vagrant - Vagrant is a tool for building and distributing development environments.",
+      "date": "2026-10-24",
+      "topics": [
+        "repositories",
+        "terraform"
+      ],
+      "description_html": " <p>Find the origin of repository in question:</p> <pre><code>$ grep Origin /var/lib/apt/lists/apt.releases.hashicorp.com_dists_trixie_InRelease\nOrigin: Artifactory\n</code></pre> <p>Run <code>aptitude search</code>:</p> <pre><code>$ aptitude search \"?origin (Artifactory) ?installed\"\ni   terraform          - Terraform enables you to safely and predictably create, change, and improve infrastruc\ni   vagrant            - Vagrant is a tool for building and distributing development environments.\n</code></pre> "
+    },
+    {
+      "link": "https://ege.dev/wiki/tig-cheatsheet",
+      "title": "tig cheatsheet",
+      "description": "invocation tig # log of current branch tig main..HEAD # ← your review loop tig --first-parent main..HEAD # skip merged-in noise tig <rev> -- path/ # scoped to a path tig -S'funcName' # pickaxe: commits touching that string tig status # stage view tig blame file.go # blame, navigable tig show <rev> tig stash / tig refs / tig grep <pat> git whatever | tig # pager mode, any git output core motion key does j k line down/up Enter open selection (splits diff pane) J K next/prev commit in the parent vi",
+      "date": "2026-09-14",
+      "topics": [
+        "git"
+      ],
+      "description_html": " <p><strong>invocation</strong></p> <pre><code>tig                      # log of current branch\ntig main..HEAD           # ← your review loop\ntig --first-parent main..HEAD   # skip merged-in noise\ntig &lt;rev&gt; -- path/       # scoped to a path\ntig -S'funcName'         # pickaxe: commits touching that string\ntig status               # stage view\ntig blame file.go        # blame, navigable\ntig show &lt;rev&gt;\ntig stash / tig refs / tig grep &lt;pat&gt;\ngit whatever | tig       # pager mode, any git output\n</code></pre> <p><strong>core motion</strong></p> <table><thead><tr><th>key</th><th>does</th></tr></thead><tbody><tr><td><code>j</code> <code>k</code></td><td>line down/up</td></tr><tr><td><code>Enter</code></td><td>open selection (splits diff pane)</td></tr><tr><td><code>J</code> <code>K</code></td><td><strong>next/prev commit in the parent view</strong> — di…</td></tr></tbody></table>"
+    }
+  ]
+}

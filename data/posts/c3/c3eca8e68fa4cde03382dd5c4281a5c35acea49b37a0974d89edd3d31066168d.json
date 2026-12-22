@@ -1,0 +1,37 @@
+{
+  "url": "https://danschultzer.com/atom.xml",
+  "posts": [
+    {
+      "link": "https://danschultzer.com/posts/testserver-mock-third-party-services",
+      "title": "TestServer - mock third-party services",
+      "description": "For a long time, I've depended on Bypass to mock third-party services in Elixir. You only really need this when you have to test the HTTP client implementation, otherwise, you could (and probably should) just mock the HTTP client itself. Assent Assent implements HTTP client adapters for :httpc and Mint . :httpc doesn't validate TLS certificates out of the box. To enable validation you need to configure :httpc . This means that to ensure the configuration works, I must test against an HTTPS endpo",
+      "date": "2026-12-06",
+      "topics": [
+        "tls",
+        "mocks",
+        "testing"
+      ],
+      "description_html": " <p>For a long time, I've depended on <a href=\"https://github.com/PSPDFKit-labs/bypass\"><code>Bypass</code></a> to mock third-party services in Elixir. You only really need this when you have to test the HTTP client implementation, otherwise, you could (and probably should) just mock the HTTP client itself.</p> <h2><code>Assent</code></h2> <p><a href=\"https://github.com/pow-auth/assent\"><code>Assent</code></a> implements HTTP client adapters for <a href=\"https://www.erlang.org/doc/man/httpc.html\"><code>:httpc</code></a> and <a href=\"https://github.com/elixir-mint/mint\"><code>Mint</code></a>.</p> <p><code>:httpc</code> doesn't validate TLS certificates out of the box. To enable validation you need to configure <code>:httpc</code>. This means that to ensure the configuration works, I must test against an HTTPS endpoin…</p>"
+    },
+    {
+      "link": "https://danschultzer.com/posts/simple-feature-flags",
+      "title": "Simple feature flags in Elixir",
+      "description": "Feature flags are simple ways to control how features are rolled out to users and run A/B tests. Instead of using third-party services or libraries we can easily implement a useful feature flag system in our Elixir app. Calculating feature flags First we set up the feature flags module which calculates the feature flags for users: # lib/my_app/feature_flags.ex defmodule MyApp.FeatureFlags do @moduledoc \"\"\" Context for managing feature flags. An md5 hash combining user ID and the flag is used to",
+      "date": "2026-11-09",
+      "topics": [
+        "feature-flags"
+      ],
+      "description_html": " <p>Feature flags are simple ways to control how features are rolled out to users and run A/B tests. Instead of using third-party services or libraries we can easily implement a useful feature flag system in our Elixir app.</p> <h2>Calculating feature flags</h2> <p>First we set up the feature flags module which calculates the feature flags for users:</p> <pre><code># lib/my_app/feature_flags.ex\ndefmodule MyApp.FeatureFlags do\n  @moduledoc \"\"\"\n  Context for managing feature flags.\n\n  An md5 hash combining user ID and the flag is used to…</code></pre>"
+    },
+    {
+      "link": "https://danschultzer.com/posts/html-email-templates-in-phoenix",
+      "title": "HTML email templates in Phoenix",
+      "description": "I have gone through a few iterations of email templates over the years and landed on a fairly straightforward setup using Phoenix templates. The idea is to treat emails as another part of the UI, using Gettext translations and verified routes just like the rest of the app. First, we'll set up the mailer, then go through why we do it this way. Set up the mailer With a fresh Phoenix 1.8 project, you will already have Swoosh and the mailer installed: # lib/my_app/mailer.ex defmodule MyApp.Mailer do",
+      "date": "2026-11-04",
+      "topics": [
+        "email"
+      ],
+      "description_html": " <p>I have gone through a few iterations of email templates over the years and landed on a fairly straightforward setup using Phoenix templates. The idea is to treat emails as another part of the UI, using Gettext translations and verified routes just like the rest of the app.</p> <p>First, we'll set up the mailer, then go through why we do it this way.</p> <h2>Set up the mailer</h2> <p>With a fresh Phoenix 1.8 project, you will already have Swoosh and the mailer installed:</p> <pre><code># lib/my_app/mailer.ex\ndefmodule MyApp.Mailer do…</code></pre>"
+    }
+  ]
+}

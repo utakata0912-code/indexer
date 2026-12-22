@@ -1,0 +1,36 @@
+{
+  "url": "https://www.dragonsreach.it/index.xml",
+  "posts": [
+    {
+      "link": "https://www.dragonsreach.it/2026/05/04/cve-2026-31431-copy-fail-rootless-containers/",
+      "title": "CVE-2026-31431: Copy Fail vs. rootless containers",
+      "description": "Table of Contents Introduction The vulnerability Analyzing the shellcode Setting up the lab Setting up rootless Podman Running the exploit inside a container Tracing the exploit mechanism Why rootless containers stopped the escalation Catching the kernel in the act with eBPF The uid_map proof Conclusions Introduction In the previous post about SELinux MCS and GitLab runners, I briefly mentioned CVE-2026-31431 (“Copy Fail”) as a motivating example for per-job VM isolation. After that post went ou",
+      "date": "2026-05-05",
+      "topics": [
+        "linux-kernel",
+        "cve",
+        "containers"
+      ]
+    },
+    {
+      "link": "https://www.dragonsreach.it/2026/05/01/selinux-mcs-challenges-gitlab-runners/",
+      "title": "SELinux MCS challenges with GitLab Runners",
+      "description": "Table of Contents Introduction The MCS problem The test script GitLab’s official suggestion and why it falls short How GNOME currently handles this Exploring libkrun Firecracker and the custom executor path What comes next Introduction GNOME’s GitLab runners use Podman as the container runtime with SELinux in Enforcing mode on Fedora. The GitLab Runner Docker/Podman executor spawns multiple containers per job: a helper container that clones the repository and handles artifacts, and a build conta",
+      "date": "2026-05-02",
+      "topics": [
+        "containers",
+        "gitlab",
+        "security-vulnerabilities"
+      ]
+    },
+    {
+      "link": "https://www.dragonsreach.it/2026/04/17/gnome-gitlab-git-pulls-caching-improvements/",
+      "title": "GNOME GitLab Git traffic caching",
+      "description": "Table of Contents Introduction The problem Architecture overview The VCL layer The POST-to-GET conversion Protecting private repositories The Lua layer Debugging the rollout How we got here Conclusions Introduction One of the most visible signs that GNOME’s infrastructure has grown over the years is the amount of CI traffic that flows through gitlab.gnome.org on any given day. Hundreds of pipelines run in parallel, most of them starting with a git clone or git fetch of the same repository, often",
+      "date": "2026-04-17",
+      "topics": [
+        "gitlab"
+      ]
+    }
+  ]
+}

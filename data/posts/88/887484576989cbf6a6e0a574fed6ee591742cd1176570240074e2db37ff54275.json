@@ -1,0 +1,37 @@
+{
+  "url": "https://www.athiemann.net/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.athiemann.net/notes/rust-style.html",
+      "title": "Rust Style",
+      "description": "Minimal Tests Most tests start with a snippet of Rust code. These snippets should be minimal – if you copy-paste a snippet of real code into the tests, make sure to remove everything which could be removed. It also makes sense to format snippets more compactly (for example, by placing enum definitions like enum E { Foo, Bar } on a single line), as long as they are still readable. When using multiline fixtures, use unindented raw string literals: #[test] fn inline_field_shorthand () { check_assis",
+      "date": "2026-10-30",
+      "topics": [
+        "testing",
+        "rust"
+      ],
+      "description_html": "<h2>Minimal Tests</h2> <p>Most tests start with a snippet of Rust code. These snippets should be minimal – if you copy-paste a snippet of real code into the tests, make sure to remove everything which could be removed.</p> <p>It also makes sense to format snippets more compactly (for example, by placing enum definitions like <code>enum E { Foo, Bar }</code> on a single line), as long as they are still readable.</p> <p>When using multiline fixtures, use unindented raw string literals:</p> <pre><code>    #[test]\n    fn inline_field_shorthand() {\n        check_assist…</code></pre>"
+    },
+    {
+      "link": "https://www.athiemann.net/notes/tmux.html",
+      "title": "tmux",
+      "description": "Safe tmux via ssh, usage: tssh <host> <session> tssh() { local host=\"$1\"; shift local session=\"${1:-main}\" [ $# -gt 0 ] && shift command ssh \"$host\" -t \"exec zsh -lc 'tmux new -A -s \\\"$session\\\"'\" local code=$? printf '\\e[?1000l\\e[?1002l\\e[?1003l\\e[?1006l' stty sane 2>/dev/null stty echo 2>/dev/null return $code }",
+      "date": "2026-02-08",
+      "topics": [
+        "tmux"
+      ],
+      "description_html": "<p>Safe tmux via ssh, usage: <code>tssh &lt;host&gt; &lt;session&gt;</code></p> <pre><code>tssh() {\n  local host=\"$1\"; shift\n  local session=\"${1:-main}\"\n  [ $# -gt 0 ] &amp;&amp; shift\n\n  command ssh \"$host\" -t \"exec zsh -lc 'tmux new -A -s \\\"$session\\\"'\"\n  local code=$?\n\n  printf '\\e[?1000l\\e[?1002l\\e[?1003l\\e[?1006l'\n  stty sane 2&gt;/dev/null\n  stty echo 2&gt;/dev/null\n  return $code\n}\n</code></pre> "
+    },
+    {
+      "link": "https://www.athiemann.net/notes/ghostty.html",
+      "title": "Ghostty",
+      "description": "term = \"xterm-256color\" theme = \"iTerm2 Solarized Light\" # macos-titlebar-style = hidden minimum-contrast=1.05 font-size=13 font-family = \"JetBrains Mono\" font-thicken=true font-thicken-strength=1 adjust-cell-height=1 cursor-style=block window-padding-x=5 window-padding-y=5 # Fast startup w/ good defaults confirm-close-surface=false shell-integration=detect copy-on-select=true # Scrolling scrollback-limit=100000 # Clipboard clipboard-read=allow clipboard-write=allow # Mouse focus-follows-mouse=t",
+      "date": "2026-02-08",
+      "topics": [
+        "ghosts",
+        "mac"
+      ],
+      "description_html": "<pre><code>term = \"xterm-256color\"\ntheme = \"iTerm2 Solarized Light\"\n# macos-titlebar-style = hidden\nminimum-contrast=1.05\n\nfont-size=13\nfont-family = \"JetBrains Mono\"\nfont-thicken=true\nfont-thicken-strength=1\nadjust-cell-height=1\n\ncursor-style=block\nwindow-padding-x=5\nwindow-padding-y=5\n\n# Fast startup w/ good defaults\nconfirm-close-surface=false\nshell-integration=detect\ncopy-on-select=true\n\n# Scrolling\nscrollback-limit=100000\n\n# Clipboard\nclipboard-read=allow\nclipboard-write=allow\n\n# Mouse\nfocus-follows-mouse=t…</code></pre>"
+    }
+  ]
+}

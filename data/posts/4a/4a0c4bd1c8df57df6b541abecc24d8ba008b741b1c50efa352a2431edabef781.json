@@ -1,0 +1,33 @@
+{
+  "url": "https://xuejie.space/index.xml",
+  "posts": [
+    {
+      "link": "http://xuejie.space/2026_11_01_impulse_joltphysics_on_openvm/",
+      "title": "Impulse: JoltPhysics on OpenVM",
+      "description": "Following my last post, I’ve built impulse , which ports off-the-shelf JoltPhysics to OpenVM. Now we can have AAA grade game physics and collision detection library running right in a VM. The README file has detailed introduction and usage. I won’t go into everything here. This time I want to talk about something else. GLM To The Rescue I wanted to start porting JoltPhysics in August when I was done playing ray tracer on OpenVM, but kept running into other errands. Then one day this struck me: w",
+      "date": "2026-11-01",
+      "topics": [],
+      "description_html": "<p>Following my last post, I’ve built <a href=\"https://github.com/xxuejie/impulse\">impulse</a>, which ports off-the-shelf <a href=\"https://github.com/jrouwe/JoltPhysics\">JoltPhysics</a> to OpenVM. Now we can have AAA grade game physics and collision detection library running right in a VM.</p> <p>The <a href=\"https://github.com/xxuejie/impulse/blob/master/README.md\">README</a> file has detailed introduction and usage. I won’t go into everything here. This time I want to talk about something else.</p> <h1>GLM To The Rescue</h1> <p>I wanted to start porting JoltPhysics in August when I was done playing ray tracer on OpenVM, but kept running into other errands. Then one day this struck me: wh…</p>"
+    },
+    {
+      "link": "http://xuejie.space/2026_07_29_real_float_using_openvm_custom_extensions/",
+      "title": "Real Floats Using OpenVM's Custom Extensions",
+      "description": "Last post talks about my failure optimizing softfloat. As we discussed, fixed-point math is not a universally agreed solution. Do we just give up and accept not having floating point numbers on chain? I mentioned OpenVM at the end of the Jolt post . I mentioned that OpenVM on 32-bit is a blocker. Boy, was I wrong. There were two things I missed: Even with rv32im architecture, OpenVM still runs many applications. As we shall see next, OpenVM’s custom extension feature has big merits. This PR hint",
+      "date": "2026-07-29",
+      "topics": [
+        "floating-point"
+      ],
+      "description_html": "<p><a href=\"http://xuejie.space/2026_07_28_a_failure_optimizing_softfloat/\">Last post</a> talks about my failure optimizing softfloat. As we discussed, fixed-point math is not a universally agreed solution. Do we just give up and accept not having floating point numbers on chain?</p> <p>I mentioned <a href=\"https://github.com/openvm-org/openvm\">OpenVM</a> at the end of <a href=\"http://xuejie.space/2026_07_10_cpp_ray_tracer_on_jolt_zk_vm/\">the Jolt post</a>. I mentioned that OpenVM on 32-bit is a blocker. Boy, was I wrong. There were two things I missed:</p> <ul> <li>Even with rv32im architecture, OpenVM still runs many applications. As we shall see next, OpenVM’s custom extension feature has big merits.</li> <li><a href=\"https://github.com/axiom-crypto/openvm-eth/pull/673\">This PR</a> hints…</li></ul>"
+    },
+    {
+      "link": "http://xuejie.space/2026_07_28_a_failure_optimizing_softfloat/",
+      "title": "A Failure Optimizing Softfloat",
+      "description": "This documents my quest trying to optimize softfloat for on-chain games. It is a failure, but it’s still an interesting story. Floating Point Matters To Some Floating point numbers have always been a controversial issue. It’s mostly prohibited in Linux kernel, and fintech software skips it entirely. Even in games, it’s frequently only restricted to graphics code: StarCraft and StarCraft II rely on fixed-point integer math for the game logic. Many other games follow this design, such as Age of Em",
+      "date": "2026-07-28",
+      "topics": [
+        "floating-point"
+      ],
+      "description_html": "<p>This documents my quest trying to optimize softfloat for on-chain games. It is a failure, but it’s still an interesting story.</p> <h1>Floating Point Matters To Some</h1> <p>Floating point numbers have always been a controversial issue. It’s mostly <a href=\"https://docs.kernel.org/core-api/floating-point.html\">prohibited</a> in Linux kernel, and fintech software skips it entirely.</p> <p>Even in games, it’s frequently only restricted to graphics code: StarCraft and StarCraft II rely on fixed-point integer math for the game logic. Many other games follow this design, such as Age of Em…</p>"
+    }
+  ]
+}

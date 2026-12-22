@@ -1,0 +1,37 @@
+{
+  "url": "https://blog.gbrueckl.at/feed/",
+  "posts": [
+    {
+      "link": "https://blog.gbrueckl.at/2026/09/extracting-lineage-information-from-fabric-spark-notebooks/",
+      "title": "Extracting Lineage Information from Fabric Spark Notebooks",
+      "description": "When building data platforms and data pipelines to populate them, one of the most challenging parts is orchestration. You need to figure out dependencies between your pipelines and activities, know the run times/duration and make sure to run them only when all upstream pipelines succeeded. From a technical point of view, this can be easily accomplished within Microsoft Fabric using runMultiple() . (I really dont know why Databricks doesn’t offer something similar out of the box?!?) Now the next",
+      "date": "2026-09-28",
+      "topics": [
+        "data-pipelines",
+        "databricks"
+      ],
+      "description_html": " <p>When building data platforms and data pipelines to populate them, one of the most challenging parts is orchestration. You need to figure out dependencies between your pipelines and activities, know the run times/duration and make sure to run them only when all upstream pipelines succeeded. From a technical point of view, this can be easily accomplished within Microsoft Fabric using <a href=\"https://learn.microsoft.com/en-us/fabric/data-engineering/notebookutils/notebookutils-notebook-run?tabs=python#reference-run-multiple-notebooks-in-parallel\">runMultiple()</a>. (I really dont know why Databricks doesn’t offer something similar out of the box?!?)</p> <p>Now the next q…</p>"
+    },
+    {
+      "link": "https://blog.gbrueckl.at/2026/09/using-spark-sql-temporary-views-with-fabric-schema-enabled-lakehouses-and-high-concurrency/",
+      "title": "Using Spark SQL Temporary Views with Fabric Schema-enabled Lakehouses and High-Concurrency",
+      "description": "Some time ago my friend Christian Henrik Reich blogged about how to handle schema-enabled lakehouses in Spark temporary views. We already found a good solution leveraging SQL USE keyword to set the schema once and reference tables by name only in our views. However, after some tests, in particular with notebookutils.notebook.runMultiple , I realized that there are some more things to consider as suddenly my SQL and notebooks stopped working when executed in parallel! But let set the scope for th",
+      "date": "2026-09-02",
+      "topics": [
+        "databases",
+        "apache-spark"
+      ],
+      "description_html": " <img src=\"https://blog.gbrueckl.at/wp-content/uploads/2026/09/Spark_Properties_SQL_View.png\" alt=\"\"> <p>Some time ago my friend Christian Henrik Reich <a href=\"https://christianhenrikreich.medium.com/microsoft-fabric-handling-schema-enabled-lakehouses-and-spark-temporary-views-eee3a0b3424f\">blogged </a>about how to handle schema-enabled lakehouses in Spark temporary views. We already found a good solution leveraging SQL <code>USE</code> keyword to set the schema once and reference tables by name only in our views. However, after some tests, in particular with <code>notebookutils.notebook.runMultiple</code>, I realized that there are some more things to consider as suddenly my SQL and notebooks stopped working when executed in parallel!</p> <p>But let set the scope for thi…</p>"
+    },
+    {
+      "link": "https://blog.gbrueckl.at/2026/06/storing-databricks-unity-catalog-tables-on-fabric-onelake-finally-the-open-lakehouse/",
+      "title": "Storing Databricks Unity Catalog tables on Fabric OneLake – Finally the Open Lakehouse?",
+      "description": "UPDATE 2026-06-30: One day after this blog post was published, Databricks shut down the option to create external locations pointing to any storage item on OneLake EXCEPT for the the new Fabric Databricks Storage Item. While you can still store data on OneLake and shortcut it into Lakehouse tables, some people also pointed out that it is not supported by Databricks/Unity Catalog to modify or write to managed tables on the storage level (ok, this kind of makes sense). The only supported way for b",
+      "date": "2026-06-29",
+      "topics": [
+        "databricks"
+      ],
+      "description_html": " <p></p> <h3>UPDATE 2026-06-30:</h3> <p>One day after this blog post was published, Databricks shut down the option to create external locations pointing to any storage item on OneLake EXCEPT for the the new Fabric Databricks Storage Item.</p> <p>While you can still store data on OneLake and shortcut it into Lakehouse tables, some people also pointed out that it is not supported by Databricks/Unity Catalog to modify or write to managed tables on the storage level (ok, this kind of makes sense).</p> <p>The only supported way for b…</p>"
+    }
+  ]
+}

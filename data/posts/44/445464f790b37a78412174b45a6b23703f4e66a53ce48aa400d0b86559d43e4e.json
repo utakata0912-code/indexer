@@ -1,0 +1,35 @@
+{
+  "url": "https://guix.gnu.org/feeds/blog.atom",
+  "posts": [
+    {
+      "link": "https://guix.gnu.org/blog/2026/extending-guix//",
+      "title": "Extending Guix",
+      "description": "Guix is all about empowering people, so it should come as no surprise that one can extend it with new guix commands . You can show the commands available in your current Guix through the help command: $ guix help If you are using a recent Guix, there are a number of extensions at your disposal, they are available as individual packages, and as a meta-package providing a collection of extensions . Try them out with: $ guix shell guix guile guix-extension-collection I'm adding the guix and guile p",
+      "date": "2026-10-08",
+      "topics": [
+        "guix"
+      ],
+      "description_html": "<p>Guix is all about empowering people, so it should come as no surprise that <a href=\"https://guix.gnu.org/manual/devel/en/html_node/Extending-Guix.html\">one can extend it with new <code>guix</code> commands</a>. You can show the commands available in your current Guix through the help command:</p> <pre><code>$ guix help\n</code></pre> <p>If you are using a recent Guix, there are a number of extensions at your disposal, they are available as individual packages, and as <a href=\"https://packages.guix.gnu.org/packages/guix-extension-collection\">a meta-package providing a collection of extensions</a>. Try them out with:</p> <pre><code>$ guix shell guix guile guix-extension-collection\n</code></pre> <blockquote> <p>I'm adding the <code>guix</code> and <code>guile</code> pac…</p></blockquote>"
+    },
+    {
+      "link": "https://guix.gnu.org/blog/2026/demystifying-complex-configurations//",
+      "title": "Demystifying complex configurations",
+      "description": "Guix system and Guix home introduce the concept of services. These provide users with a way to control background processes, commonly refereed as daemons , as well as ways of controlling the setup of files. For example, openssh-service-type is a service which controls a SSH daemon. In contrast, etc-service-type is a service that populates the contents of the /etc directory. One peculiarity of Guix services is that it's customary to provide Scheme bindings for the different fields. By that I mean",
+      "date": "2026-09-07",
+      "topics": [
+        "guix"
+      ],
+      "description_html": "<p>Guix system and Guix home introduce the concept of services. These provide users with a way to control background processes, commonly refereed as <a href=\"https://en.wikipedia.org/wiki/Daemon_(computing)\">daemons</a>, as well as ways of controlling the setup of files. For example, <a href=\"https://guix.gnu.org/manual/devel/en/html_node/Networking-Services.html#index-openssh_002dservice_002dtype\"><code>openssh-service-type</code></a> is a service which controls a <a href=\"https://en.wikipedia.org/wiki/Secure_Shell\">SSH</a> daemon. In contrast, <a href=\"https://guix.gnu.org/manual/devel/en/html_node/Service-Reference.html#index-etc_002dservice_002dtype\"><code>etc-service-type</code></a> is a service that populates the contents of the <code>/etc</code> directory.</p> <p>One peculiarity of Guix services is that it's customary to provide Scheme bindings for the different fields. By that I mean…</p>"
+    },
+    {
+      "link": "https://guix.gnu.org/blog/2026/guix-substitute-pull-vulnerabilities//",
+      "title": "‘guix substitute’ and ‘guix pull’ Vulnerabilities",
+      "description": "Several security issues (CVE IDs pending) have been identified in guix substitute , a helper utility invoked by guix-daemon , which enable a variety of harmful activities including remote privilege escalation to the build daemon user , remote store corruption , and potentially local disclosure of sensitive files accessible to the build daemon user. All systems are affected, whether or not guix-daemon is running with root privileges; the harm that can be done when guix-daemon runs without root pr",
+      "date": "2026-07-02",
+      "topics": [
+        "guix"
+      ],
+      "description_html": "<p>Several security issues (CVE IDs pending) have been identified in <code>guix substitute</code>, a helper utility invoked by <a href=\"https://guix.gnu.org/manual/devel/en/html_node/Invoking-guix_002ddaemon.html\"><code>guix-daemon</code></a>, which enable a variety of harmful activities including <strong>remote privilege escalation to the build daemon user</strong>, <strong>remote store corruption</strong>, and potentially <strong>local disclosure of sensitive files</strong> accessible to the build daemon user. All systems are affected, whether or not <code>guix-daemon</code> is running with root privileges; the harm that can be done when <code>guix-daemon</code> runs without root privil…</p>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "url": "https://troglodyne.net/index?format=rss",
+  "posts": [
+    {
+      "link": "http://troglodyne.net/posts/b2601b8d-fe3f-4bcc-b95a-69a419abdece",
+      "title": "The best use of LLMs: testing your production process",
+      "description": "In an earlier post , I described what the \"magic\" of software development really is - reducing the time and cost of the OODA loop for experimentation. In another recent post , I relayed our experience with regards to getting good results from LLMs. Taken together these point out the actual path to achieving the total factor productivity gains which I had pointed out in an earlier post that had yet to materialize. Improving the production process is often an expensive process, with it's improveme",
+      "date": "2026-08-20",
+      "topics": [
+        "using-ai"
+      ],
+      "description_html": "<p> In an earlier <a href=\"https://troglodyne.net/posts/72ca7893-97df-11ec-9eb9-a330e32c2df2\">post</a>, I described what the \"magic\" of software development really is - reducing the time and cost of the OODA loop for experimentation. In another recent <a href=\"https://troglodyne.net/posts/700faa37-3287-430c-b78d-639184d69f9c\">post</a>, I relayed our experience with regards to getting good results from LLMs. Taken together these point out the actual path to achieving the total factor productivity gains which I had pointed out in an earlier <a href=\"https://troglodyne.net/posts/8aded219-209e-47dc-a151-d3e44677b649\">post</a> that had yet to materialize. </p> <p> Improving the production process is often an expensive process, with it's improvement…</p>"
+    },
+    {
+      "link": "http://troglodyne.net/posts/700faa37-3287-430c-b78d-639184d69f9c",
+      "title": "Lifting LLMs to new heights with PCP",
+      "description": "No, not that PCP. Nor \"Praise, Correct Praise\". Perl::Critic::Policy. The core issue when dealing with LLM tooling to generate programs is the same problem working with other people. Unstated preferences means you get output which is unacceptable, but understandable because mind-reading is beyond both. Encoding this in things like skills is still not enough. Just like with your own internal wiki documenting how you \"do things around here\", you can be sure it will be routinely ignored. No, you ne",
+      "date": "2026-08-13",
+      "topics": [
+        "ai-coding"
+      ],
+      "description_html": "<p> No, not that PCP. Nor \"Praise, Correct Praise\". Perl::Critic::Policy. </p> <p> The core issue when dealing with LLM tooling to generate programs is the same problem working with other people. Unstated preferences means you get output which is unacceptable, but understandable because mind-reading is beyond both. Encoding this in things like <a href=\"https://agentskills.io\">skills</a> is still not enough. Just like with your own internal wiki documenting how you \"do things around here\", you can be sure it will be routinely ignored. </p> <p> No, you ne…</p>"
+    },
+    {
+      "link": "http://troglodyne.net/posts/5d9299a0-f554-4ecc-a962-18f61e3dd150",
+      "title": "Live migrating libvirt disks",
+      "description": "Really not much to it, 0 downtime: migrate.sh virsh blockcopy --transient-job --domain $MYDOMAIN --path $SOURCE --dest $DEST virsh blockjob $MYDOMAIN --info --path $SOURCE #...wait until the above says it's 100% done, $MYDEVICE is going to be vda,vdb etc based on what disk it was virsh blockjob $MYDOMAIN $MYDEVICE --pivot",
+      "date": "2026-05-30",
+      "topics": [
+        "migrations"
+      ],
+      "description_html": "Really not much to it, 0 downtime: <pre>migrate.sh\n<code>\nvirsh blockcopy --transient-job --domain $MYDOMAIN --path $SOURCE --dest $DEST\nvirsh blockjob $MYDOMAIN --info --path $SOURCE\n#...wait until the above says it's 100% done, $MYDEVICE is going to be vda,vdb etc based on what disk it was\nvirsh blockjob $MYDOMAIN $MYDEVICE --pivot\n</code>\n</pre>"
+    }
+  ]
+}

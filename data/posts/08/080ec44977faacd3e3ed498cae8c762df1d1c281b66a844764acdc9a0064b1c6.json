@@ -1,0 +1,38 @@
+{
+  "url": "https://www.julioloayzam.com/blog/atom.xml",
+  "posts": [
+    {
+      "link": "https://www.julioloayzam.com/blog/kde-cannot-add-my-printer/",
+      "title": "KDE cannot add my printer",
+      "description": "It all started with a new matte photo paper. I wanted to test it using Ansel , as it is my current photo editing software. After selecting my demo image, I headed to its Printer atelier but there was no preview of the photo. After realising that the printer was off, I tried again but Ansel was still unable to detect it. My first idea was to add it to KDE. New problem: KDE printer settings were asking me for root's password, not mine. Since it's my PC, I knew the password (or at least my password",
+      "date": "2026-05-02",
+      "topics": [
+        "kde",
+        "printers",
+        "authentication"
+      ],
+      "description_html": "<p>It all started with a new matte photo paper.</p> <p>I wanted to test it using <a href=\"https://ansel.photos\">Ansel</a>, as it is my current photo editing software. After selecting my demo image, I headed to its <em>Printer atelier</em> but there was no preview of the photo. After realising that the printer was off, I tried again but Ansel was still unable to detect it. My first idea was to add it to KDE.</p> <p>New problem: KDE printer settings were asking me for root's password, not mine. Since it's my PC, I knew the password (or at least my password…</p>"
+    },
+    {
+      "link": "https://www.julioloayzam.com/blog/podman-freeipa-and-subuids/",
+      "title": "Podman, FreeIPA, and subuids",
+      "description": "In the previous post , I was debugging a discrepancy between the local preview of this blog and the published version. To figure out what was going on, I had to use the Docker image that the CI uses to build the site, so I decided to give Podman a shot, to try using rootless containers. The problem was that I couldn't get Podman to build the image or run other containers. Considering that Docker would do fine, I built the image with Docker and solved the bug with the preview before coming back t",
+      "date": "2024-05-12",
+      "topics": [
+        "docker",
+        "containers"
+      ],
+      "description_html": "<p>In the <a href=\"https://www.julioloayzam.com/blog/published-blog-doesn-t-match-the-preview/\">previous post</a>, I was debugging a discrepancy between the local preview of this blog and the published version. To figure out what was going on, I had to use the Docker image that the CI uses to build the site, so I decided to give <a href=\"https://podman.io/\">Podman</a> a shot, to try using rootless containers.</p> <p>The problem was that I couldn't get Podman to build the image or run other containers. Considering that Docker would do fine, I built the image with Docker and solved the bug with the preview before coming back to…</p>"
+    },
+    {
+      "link": "https://www.julioloayzam.com/blog/published-blog-doesn-t-match-the-preview/",
+      "title": "Published blog doesn't match the preview",
+      "description": "A couple of weeks ago I noticed a minor but annoying bug on this blog: my previous post did not match the preview I saw when I was writing it. More specifically, the strike through text on footnote 2 was not struck through. I re-checked the preview in case I had changed something before publishing but the line appeared in the preview. Maybe there's a difference when actually building the site? But no, the built file contained the <del> tag for strike through. OK so we're getting to the likely cu",
+      "date": "2024-03-25",
+      "topics": [
+        "blogging"
+      ],
+      "description_html": "<p>A couple of weeks ago I noticed a minor but annoying bug on this blog: my <a href=\"https://www.julioloayzam.com/blog/backup-with-btrbk-ssh-freeipa/\">previous post</a> did not match the preview I saw when I was writing it. More specifically, the strike through text on <a href=\"https://www.julioloayzam.com/blog/backup-with-btrbk-ssh-freeipa/#last\">footnote 2</a> was <em>not</em> struck through.</p> <p>I re-checked the preview in case I had changed something before publishing but the line appeared in the preview. Maybe there's a difference when actually building the site? But no, the built file contained the <code>&lt;del&gt;</code> tag for strike through. OK so we're getting to the likely cu…</p>"
+    }
+  ]
+}

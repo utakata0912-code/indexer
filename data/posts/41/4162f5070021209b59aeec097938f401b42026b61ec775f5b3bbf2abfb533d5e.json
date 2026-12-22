@@ -1,0 +1,39 @@
+{
+  "url": "https://www.catchkill9.dev/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.catchkill9.dev/posts/eni-every-tick.html",
+      "title": "The AWS VPC CNI had a 2 minute cooldown. Why did it retry every 5 seconds?",
+      "description": "On our Kubernetes nodes, the Amazon VPC CNI keeps spare IPs so new pods can start quickly. When AWS couldn't give us another block of addresses, the plugin kept asking every 5 seconds. I traced the loop to an error code and AWS merged my fix. For this error, one stuck node can go from about 24 attempts in 2 minutes to one. In 3 days we made tens of thousands of calls to create network interfaces. EC2 throttled thousands of them. I filed the numbers upstream . About 95% of the calls ended in one",
+      "date": "2026-12-18",
+      "topics": [
+        "aws",
+        "retries"
+      ],
+      "description_html": "<p>On our Kubernetes nodes, the Amazon VPC CNI keeps spare IPs so new pods can start quickly. When AWS couldn't give us another block of addresses, the plugin kept asking every 5 seconds. I traced the loop to an error code and AWS merged my fix. For this error, one stuck node can go from about 24 attempts in 2 minutes to one.</p> <p></p> <p>In 3 days we made tens of thousands of calls to create network interfaces. EC2 throttled thousands of them. I <a href=\"https://github.com/aws/amazon-vpc-cni-k8s/issues/3943\">filed the numbers upstream</a>. About 95% of the calls ended in one o…</p>"
+    },
+    {
+      "link": "https://www.catchkill9.dev/posts/cli-over-llm.html",
+      "title": "137 steps, a model in 3 of them: turning agent work into a Go CLI",
+      "description": "My coding agent used to do my infrastructure upgrades by hand. It read a long skill file, ran the commands, judged the output and wrote the PRs. It did it a little differently every time. Two weeks ago I started moving that work into a Go CLI. Today its flows have 137 steps, and a model appears in 3 of them. The agent still runs every upgrade. It just runs the CLI now, and when the CLI is wrong, it fixes the CLI. I rebuilt the pattern from scratch as my own open source software factory, cli-over",
+      "date": "2026-11-28",
+      "topics": [
+        "ai-agents",
+        "ai-coding"
+      ],
+      "description_html": "<p>My coding agent used to do my infrastructure upgrades by hand. It read a long skill file, ran the commands, judged the output and wrote the PRs. It did it a little differently every time. Two weeks ago I started moving that work into a Go CLI. Today its flows have 137 steps, and a model appears in 3 of them. The agent still runs every upgrade. It just runs the CLI now, and when the CLI is wrong, it fixes the CLI.</p> <p>I rebuilt the pattern from scratch as my own open source software factory, <a href=\"https://github.com/NahumLitvin/cli-over-llm\">cli-over…</a></p>"
+    },
+    {
+      "link": "https://www.catchkill9.dev/posts/dnspolicy-default-is-not-the-default.html",
+      "title": "dnsPolicy: Default is not the default",
+      "description": "Kubernetes has 4 DNS policies, and the one named Default is not the default. dnsPolicy: Default makes a pod copy the node's /etc/resolv.conf , which may not resolve cluster Service names even when public DNS works. The real default, the one you get when you leave the field out, is ClusterFirst . If you find Default in a pod template you own, the fix is usually to delete the line. The note The Kubernetes docs page on DNS for Services and Pods has a note under the list of policies. Word for word:",
+      "date": "2026-11-27",
+      "topics": [
+        "dns",
+        "compute-clusters",
+        "kubernetes"
+      ],
+      "description_html": " <p>Kubernetes has 4 DNS policies, and the one named <code>Default</code> is not the default. <code>dnsPolicy: Default</code> makes a pod copy the node's <code>/etc/resolv.conf</code>, which may not resolve cluster Service names even when public DNS works. The real default, the one you get when you leave the field out, is <code>ClusterFirst</code>. If you find <code>Default</code> in a pod template you own, the fix is usually to delete the line.</p> <h2>The note</h2> <p>The Kubernetes docs page on DNS for Services and Pods has a note under the list of policies. Word for word:</p> <blockquote> <p>\"D…</p></blockquote>"
+    }
+  ]
+}

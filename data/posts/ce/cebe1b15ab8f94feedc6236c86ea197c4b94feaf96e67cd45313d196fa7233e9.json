@@ -1,0 +1,35 @@
+{
+  "url": "https://blog.mecheye.net/feed/",
+  "posts": [
+    {
+      "link": "https://blog.mecheye.net/2026/11/pre-multiplied-alpha-will-keep-getting-rediscovered/",
+      "title": "Pre-multiplied Alpha will keep getting rediscovered",
+      "description": "When blending transparent objects in graphics, we need to combine the color of the current pixel (the “source”) with the background color (the “destination”), so a pixel with 25% transparent will mix: out.rgb = src.rgb*0.25 + dst.rgb*0.75 . This is normally calculated by a fixed-function state called the blend unit , and there’s only a limited configuration for how to set things up. Normally, we put the “transparency amount” inside the alpha channel of the pixel, and set SrcFactor = SrcAlpha and",
+      "date": "2026-11-22",
+      "topics": [
+        "alpha-releases",
+        "digital-color"
+      ]
+    },
+    {
+      "link": "https://blog.mecheye.net/2024/10/the-ultimate-guide-to-matrix-multiplication-and-ordering/",
+      "title": "The Ultimate Guide to Matrix Multiplication and Ordering",
+      "description": "Matrix multiplication in graphics APIs is ridiculously confusing. People are often confused about the right order of multiplying their matrices, and about row-major, column-major, pre-multiplication, post-multiplication, row vectors and column vectors, and transposing. I plan for this to be the last resource you’ll never need to check. Why do we use matrices? If matrices are so confusing, why do we even use them in the first place? Our goal with using matrices in graphics is using them to transf",
+      "date": "2024-10-13",
+      "topics": [
+        "matrices"
+      ]
+    },
+    {
+      "link": "https://blog.mecheye.net/2023/09/how-to-write-a-renderer-for-modern-apis/",
+      "title": "How to write a renderer for modern graphics APIs",
+      "description": "Tell me if this sounds familiar. You want to write a renderer. OpenGL seems beginner-friendly, and there’s lots of tutorials for you to get started, but you also know it’s deprecated, kind of dead, and mocked; not for “real graphics programmers”, whatever that means. Its replacement, Vulkan, seems daunting and scary to learn, tutorials seem to spin for hours without seeing a single pixel on the screen, and by the time you’re done, you’re no closer to making that low-latency twitchy multiplayer F",
+      "date": "2023-09-03",
+      "topics": [
+        "rendering",
+        "graphics-programming",
+        "vulkan"
+      ]
+    }
+  ]
+}

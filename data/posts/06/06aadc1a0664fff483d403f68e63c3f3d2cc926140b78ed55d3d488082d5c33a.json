@@ -1,0 +1,33 @@
+{
+  "url": "https://outl.app/rss.xml",
+  "posts": [
+    {
+      "link": "https://outl.app/blog/a-blur-is-not-a-statement-of-intent",
+      "title": "a blur is not a statement of intent",
+      "description": "Pick a suggestion in LanguageTool's card and the correction landed nowhere. The window never lost focus: LanguageTool blurs the textarea through the macOS Accessibility API, hands focus back about 1 ms later, and types the fix as a key event, by which time outl's editor had committed and unmounted. The desktop read every blur as the user leaving, because the only focus-stealer it imagined was the user. The fix is three questions about who caused the blur, a save that deliberately does not apply",
+      "date": "2026-12-19",
+      "topics": [
+        "photography"
+      ],
+      "description_html": "Pick a suggestion in LanguageTool's card and the correction landed nowhere. The window never lost focus: LanguageTool blurs the textarea through the macOS Accessibility API, hands focus back about 1 ms later, and types the fix as a key event, by which time outl's editor had committed and unmounted. The desktop read every blur as the user leaving, because the only focus-stealer it imagined was the user. The fix is three questions about who caused the blur, a save that deliberately does not apply…"
+    },
+    {
+      "link": "https://outl.app/blog/no-network-permission-and-outl-made-the-request",
+      "title": "no network permission, and outl made the request",
+      "description": "Plugin API 1.1 added a read-later hook and plugin-drawn page views to outl. The plugin still gets no network permission, and the host now makes an outbound request on its behalf, to a URL the user pasted and nobody approved per domain. That inverted which gate is stricter: ctx.net's allowlist is about host strings and has a documented DNS rebinding hole, while the read-later fetch resolves every hop itself, refuses any non-public address and pins the client to the address it vetted. The page vie",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "Plugin API 1.1 added a read-later hook and plugin-drawn page views to outl. The plugin still gets no network permission, and the host now makes an outbound request on its behalf, to a URL the user pasted and nobody approved per domain. That inverted which gate is stricter: ctx.net's allowlist is about host strings and has a documented DNS rebinding hole, while the read-later fetch resolves every hop itself, refuses any non-public address and pins the client to the address it vetted. The page vie…"
+    },
+    {
+      "link": "https://outl.app/blog/drag-a-page-around-the-graph",
+      "title": "drag a page around the graph and see what comes with it",
+      "description": "The outl desktop app has a graph view: every page and every journal day a dot, every link a line, over the whole window. Open it from the button with three linked dots in the top bar, from the Local graph button on a page header, or from Cmd/Ctrl+P. Arrow down from the filter box to walk the side list and centre a page, scroll to zoom at the pointer, and drag a dot to see which pages are tied to it. A [[link]] draws a solid line, a #tag a dashed one. It only shows, there is no keyboard chord for",
+      "date": "2026-12-15",
+      "topics": [
+        "graphs"
+      ],
+      "description_html": "The outl desktop app has a graph view: every page and every journal day a dot, every link a line, over the whole window. Open it from the button with three linked dots in the top bar, from the Local graph button on a page header, or from Cmd/Ctrl+P. Arrow down from the filter box to walk the side list and centre a page, scroll to zoom at the pointer, and drag a dot to see which pages are tied to it. A [[link]] draws a solid line, a #tag a dashed one. It only shows, there is no keyboard chord for…"
+    }
+  ]
+}

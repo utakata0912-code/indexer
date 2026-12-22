@@ -1,0 +1,38 @@
+{
+  "url": "https://jtobin.io/atom.xml",
+  "posts": [
+    {
+      "link": "https://jtobin.io/runtime-analysis-fixed",
+      "title": "Runtime Analysis (ppad-fixed)",
+      "description": "As noted in my last post , I recently released ppad-fixed , a high-performance fixed-width word library meant for use in cryptographic applications. At present I use this library to drive elliptic curve arithmetic in ppad-secp256k1 , as well as stuff that depends on that, e.g. ppad-bip32 . It’s safe to say I have few users at the moment, but, as they say, “the way you do anything is the way you do everything,” so in this post I want to rigorously analyze some of its runtime and execution propert",
+      "date": "2025-12-25",
+      "topics": [
+        "static-analysis",
+        "compilers"
+      ],
+      "description_html": "<p>As noted in <a href=\"https://jtobin.io/much-faster-signatures-on-secp256k1\">my last post</a>, I recently released <a href=\"https://github.com/ppad-tech/fixed\">ppad-fixed</a>, a high-performance fixed-width word library meant for use in cryptographic applications.</p> <p>At present I use this library to drive elliptic curve arithmetic in <a href=\"https://github.com/ppad-tech/secp256k1\">ppad-secp256k1</a>, as well as stuff that depends on that, e.g. <a href=\"https://github.com/ppad-tech/bip32\">ppad-bip32</a>. It’s safe to say I have few users at the moment, but, as they say, “the way you do anything is the way you do everything,” so in this post I want to rigorously analyze some of its runtime and execution properties,…</p>"
+    },
+    {
+      "link": "https://jtobin.io/much-faster-signatures-on-secp256k1",
+      "title": "Much Faster Signatures on secp256k1",
+      "description": "I’ve just released a new version of ppad-secp256k1 that supports dramatically faster Schnorr and ECDSA signature schemes, powered by faster elliptic curve arithmetic under the hood. This follows on my previous posts in what are starting to constitute a sort of secp256k1 series. In the last post I had used the wNAF method for elliptic curve scalar multiplication to glean a large performance boost across the board. This time there have been two significant changes that have resulted in performance",
+      "date": "2025-12-21",
+      "topics": [
+        "performance",
+        "elliptic-curves"
+      ],
+      "description_html": "<p>I’ve just released a new version of <a href=\"https://github.com/ppad-tech/secp256k1\">ppad-secp256k1</a> that supports dramatically faster Schnorr and ECDSA signature schemes, powered by faster elliptic curve arithmetic under the hood.</p> <p>This follows on my <a href=\"https://jtobin.io/signatures-on-secp256k1\">previous</a> <a href=\"https://jtobin.io/faster-signatures-on-secp256k1\">posts</a> in what are starting to constitute a sort of secp256k1 series. In the <a href=\"https://jtobin.io/faster-signatures-on-secp256k1\">last post</a> I had used the <a href=\"https://en.wikipedia.org/wiki/Elliptic_curve_point_multiplication\">wNAF method</a> for elliptic curve scalar multiplication to glean a large performance boost across the board. This time there have been two significant changes that have resulted in performance…</p>"
+    },
+    {
+      "link": "https://jtobin.io/reproducible-build-artifacts",
+      "title": "Reproducible Build Artifacts",
+      "description": "Taproot Assets endeavours to provide completely reproducible and verifiable build artifacts for all releases. These include binaries for a number of target architectures/platforms, along with source code and vendored dependencies, all packaged up in gzipped tarballs, or in zip(1) files. Each release comes with a manifest of these artifacts along with accompanying SHA256 digests. To attest the artifacts for a release, trusted contributors verify that they can produce the same manifest, and then t",
+      "date": "2025-11-27",
+      "topics": [
+        "build-times",
+        "packaging"
+      ],
+      "description_html": "<p><a href=\"https://github.com/lightninglabs/taproot-assets\">Taproot Assets</a> endeavours to provide completely reproducible and verifiable build artifacts for all releases. These include binaries for a number of target architectures/platforms, along with source code and vendored dependencies, all packaged up in gzipped tarballs, or in zip(1) files. Each release comes with a manifest of these artifacts along with accompanying SHA256 digests.</p> <p>To attest the artifacts for a release, trusted contributors verify that they can produce the same manifest, and then t…</p>"
+    }
+  ]
+}

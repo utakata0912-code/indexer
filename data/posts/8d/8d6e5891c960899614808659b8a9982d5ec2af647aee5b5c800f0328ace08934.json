@@ -1,0 +1,35 @@
+{
+  "url": "https://fanpu.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://fanpu.io/blog/2026/a-tale-of-two-regimes-adams-epsilon/",
+      "title": "A Tale of Two Regimes: Adam’s ε",
+      "description": "The canonical perception towards \\(\\varepsilon\\) in Adam/AdamW is a machine epsilon value to avoid numerical divide-by-zero errors. However, when gradients become small enough (i.e during late-stage training), this choice can actually influence the optimizer dynamics of what Adam is actually doing. In this post, we see how Adam can behave differently as either sign descent with step size $\\eta$ when gradients are much larger than $\\varepsilon$, or as SGD with momentum with learning rate $\\eta /",
+      "date": "2026-12-16",
+      "topics": [],
+      "description_html": "<p>The canonical perception towards \\(\\varepsilon\\) in Adam/AdamW is a machine epsilon value to avoid numerical divide-by-zero errors. However, when gradients become small enough (i.e during late-stage training), this choice can actually influence the optimizer dynamics of what Adam is actually doing.</p> <p>In this post, we see how Adam can behave differently as either sign descent with step size $\\eta$ when gradients are much larger than $\\varepsilon$, or as SGD with momentum with learning rate $\\eta /…</p>"
+    },
+    {
+      "link": "https://fanpu.io/blog/2026/notes-on-hyperparameter-tuning/",
+      "title": "Hyperparameter Tuning on Small Transformer Models",
+      "description": "Hyperparameter Tuning with Educated Priors At the scale of today’s expensive training runs, one can no longer rely on classical hyperparameter tuning techniques like grid search or bayesian optimization to choose optimal hyperparameters. This post explores the importance of various hyperparameters and how they interact with each other. In this post, we will explore how: Learning rate is by far the most important knob to tune Weight decay is not very sensitive for schedulers with decay Too little",
+      "date": "2026-12-15",
+      "topics": [
+        "machine-learning",
+        "transformers"
+      ],
+      "description_html": "<h2>Hyperparameter Tuning with Educated Priors</h2> <p>At the scale of today’s expensive training runs, one can no longer rely on classical hyperparameter tuning techniques like grid search or bayesian optimization to choose optimal hyperparameters. This post explores the importance of various hyperparameters and how they interact with each other.</p> <p>In this post, we will explore how:</p> <ul> <li>Learning rate is by far the most important knob to tune</li> <li>Weight decay is not very sensitive for schedulers with decay</li> <li>Too little…</li></ul>"
+    },
+    {
+      "link": "https://fanpu.io/blog/2026/adamw-weights-are-an-ema-of-optimizer-updates/",
+      "title": "AdamW Weights Are an EMA of Optimizer Updates",
+      "description": "This is perhaps not surprising given the EMA-style updates for the momentum and second-moment buffers, but here we analyze it formally. Let \\(\\hat{m}_t, \\hat{v}_t\\) be the bias-corrected momentum and second raw moment estimates at timestep \\(t\\). We have Adam’s normalized step: \\[u_t = \\frac{\\hat{m}_t}{\\sqrt{\\hat{v}_t} + \\varepsilon}\\] The normalization by second moment statistics means that each coordinate in \\(u_t\\) has size around 1. Our weight update with decoupled weight decay is: \\[w_t = (",
+      "date": "2026-11-23",
+      "topics": [
+        "llms",
+        "statistics"
+      ],
+      "description_html": "<p>This is perhaps not surprising given the EMA-style updates for the momentum and second-moment buffers, but here we analyze it formally.</p> <p>Let \\(\\hat{m}_t, \\hat{v}_t\\) be the bias-corrected momentum and second raw moment estimates at timestep \\(t\\). We have Adam’s normalized step:</p> \\[u_t = \\frac{\\hat{m}_t}{\\sqrt{\\hat{v}_t} + \\varepsilon}\\] <p>The normalization by second moment statistics means that each coordinate in \\(u_t\\) has size around 1.</p> <p>Our weight update with decoupled weight decay is:</p> \\[w_t = (…"
+    }
+  ]
+}

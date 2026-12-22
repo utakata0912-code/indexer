@@ -1,0 +1,37 @@
+{
+  "url": "https://reinforcedknowledge.com/index.xml",
+  "posts": [
+    {
+      "link": "https://reinforcedknowledge.com/posts/translation-context-specialists-and-json/",
+      "title": "What context, translation specialists, and JSON schemas changed",
+      "description": "After publishing my first translation article and discussing it on Reddit , two suggestions appeared repeatedly in the replies: use a model trained specifically for translation; constrain the response through structured decoding and a JSON Schema. Publication note. While preparing the public experiment artifacts, I found two evidence-retention limits in the historical chunk curve from the first article. In 360 source–model–language–chunk conditions, 7,056 table-cell translations were generated a",
+      "date": "2026-09-04",
+      "topics": [
+        "json",
+        "translation"
+      ],
+      "description_html": "<p>After publishing <a href=\"https://reinforcedknowledge.com/posts/when-translation-starts-solving/\">my first translation article</a> and <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1v31z4z/when_a_translation_model_starts_solving_the/\">discussing it on Reddit</a>, two suggestions appeared repeatedly in the replies:</p> <ol> <li>use a model trained specifically for translation;</li> <li>constrain the response through structured decoding and a JSON Schema.</li> </ol> <p><strong>Publication note.</strong> While preparing the public experiment artifacts, I found two evidence-retention limits in the historical chunk curve from the first article. In 360 source–model–language–chunk conditions, 7,056 table-cell translations were generated an…</p>"
+    },
+    {
+      "link": "https://reinforcedknowledge.com/posts/open-instruct-qwen35-checkpoint-resume/",
+      "title": "The missing runtime state: why training can diverge after resuming",
+      "description": "I was qualifying exact checkpoint resumption for a Qwen3.5-0.8B Base training path in Open-Instruct. This was not a single-GPU save-and-load test. The model ran on one node with four A100-SXM-64GB GPUs under PyTorch DistributedDataParallel. Each optimizer update consumed eight packed sequences of 32,768 tokens: one sequence per rank for two gradient-accumulation microbatches, or 262,144 tokens globally. Forward and backward used BF16 autocast while parameters, gradients, and AdamW moments remain",
+      "date": "2026-08-27",
+      "topics": [
+        "llms"
+      ],
+      "description_html": "<p>I was qualifying exact checkpoint resumption for a Qwen3.5-0.8B Base training path in Open-Instruct. This was not a single-GPU save-and-load test. The model ran on one node with four A100-SXM-64GB GPUs under PyTorch DistributedDataParallel. Each optimizer update consumed eight packed sequences of 32,768 tokens: one sequence per rank for two gradient-accumulation microbatches, or 262,144 tokens globally. Forward and backward used BF16 autocast while parameters, gradients, and AdamW moments remain…</p>"
+    },
+    {
+      "link": "https://reinforcedknowledge.com/posts/when-translation-starts-solving/",
+      "title": "When the translator starts solving the problem",
+      "description": "The project stopped being a throughput project when I opened one of the fast outputs and found an answer. I was translating a large reasoning dataset into several European languages. The serving stack looked healthy. Requests completed. The inference server returned finish_reason = stop . Output files had the expected number of rows. The translated text had plausible length. Everything looked fine from the outside. Then I read the samples. Inside some of the rows, the model had silently changed",
+      "date": "2026-07-20",
+      "topics": [
+        "translation",
+        "llms"
+      ],
+      "description_html": "<p>The project stopped being a throughput project when I opened one of the fast outputs and found an answer.</p> <p>I was translating a large reasoning dataset into several European languages. The serving stack looked healthy. Requests completed. The inference server returned <code>finish_reason = stop</code>. Output files had the expected number of rows. The translated text had plausible length. Everything looked fine from the outside. Then I read the samples.</p> <p>Inside some of the rows, the model had silently changed j…</p>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://www.larsgregori.de/feed.xml",
+  "posts": [
+    {
+      "link": "https://www.larsgregori.de/2026/01/20/nfl-ame-predictor-with-ralph-wiggum/",
+      "title": "Building an NFL Game Predictor While I Slept: The Ralph Wiggum Paradigm in Action",
+      "description": "I went to bed. 53 minutes later, I had a working NFL game prediction microservice. Here’s how the Ralph Wiggum paradigm turned a concept document into a deployed application with machine learning predictions for this weekend’s Conference Championship games. What is the Ralph Wiggum Paradigm? The Ralph Wiggum technique , created by Geoffrey Huntley, is an AI-assisted development approach that runs a coding agent from a clean slate, over and over, until a stop condition is met. As Matt Pocock desc",
+      "date": "2026-01-20",
+      "topics": [
+        "machine-learning"
+      ]
+    },
+    {
+      "link": "https://www.larsgregori.de/2026/01/08/mutation-testing-the-vibes/",
+      "title": "The T in vibe coding stands for testing (Part 3): Mutation testing the vibes",
+      "description": "In Part 1 , I argued that AI-generated tests are circular. In Part 2 , I explained why using a different LLM doesn’t solve the independence problem. Now let’s get empirical. Mutation testing is a technique that answers a simple question: would your tests actually catch bugs? How mutation testing works The process is straightforward: Take working code with passing tests Introduce small, automatic changes (mutations) to the code Run the tests against each mutated version Count how many mutations t",
+      "date": "2026-01-08",
+      "topics": [
+        "testing",
+        "vibe-coding"
+      ]
+    },
+    {
+      "link": "https://www.larsgregori.de/2026/01/06/independent-verification/",
+      "title": "The T in vibe coding stands for testing (Part 2): What independence actually means",
+      "description": "In Part 1 , I argued that LLM-generated tests are fundamentally circular: the same system that wrote the code decides what “correct” means. The obvious response is: use a different LLM for testing. This sounds reasonable. It doesn’t work. Here’s why. The contamination problem The moment any LLM sees your implementation, it reasons about what the code does , not what it should do . It reverse-engineers intent from behavior. This is true regardless of which model you use. Consider a function that",
+      "date": "2026-01-06",
+      "topics": [
+        "llms",
+        "vibe-coding"
+      ]
+    }
+  ]
+}

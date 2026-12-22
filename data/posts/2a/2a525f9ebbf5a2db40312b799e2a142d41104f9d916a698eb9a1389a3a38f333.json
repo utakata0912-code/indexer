@@ -1,0 +1,35 @@
+{
+  "url": "https://cloudberry.engineering/index.xml",
+  "posts": [
+    {
+      "link": "https://cloudberry.engineering/article/security-as-backpressure-for-coding-agents/",
+      "title": "Security as Backpressure for Coding Agents",
+      "description": "More and more of our pull requests are opened, updated and managed by coding agents. The loop is simple: push, wait for every check to turn green, address every review comment, push again, repeat until there is nothing left to do. Then the PR can merge. Our automated security review was built for a slower pace. It answered within minutes of a push, in a separate issue, which worked when engineers read our findings. In this new loop it doesn’t: by the time it answered, the agent had seen a row of",
+      "date": "2026-12-07",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://cloudberry.engineering/article/agentic-security-engineering/",
+      "title": "Agentic Security Engineering",
+      "description": "How do you do security engineering when the code is being changed in real time by a swarm of coding agents? We went all in and did the same. At Synthesia we strive to move fast and be efficient. We recently released Syren , taking it from internal proof-of-concept to external release in a very short timeframe, turning a prototype into a product-grade system that meets all our quality and compliance requirements. The product was being built the way a lot of software is built now: by engineers dir",
+      "date": "2026-10-27",
+      "topics": [
+        "ai-coding",
+        "ai-agents"
+      ]
+    },
+    {
+      "link": "https://cloudberry.engineering/article/automating-code-security-reviews/",
+      "title": "Automating Code Security Reviews",
+      "description": "Also: The title has been editorialized for marketing purposes. My original title would have been “Teach Your Agents to Do Code Security Reviews” . Coding agents are now involved in the majority of the code shipped at Synthesia. The volume of code changes has gone up but the time humans spend reading those changes has not. The practice of doing code security reviews is especially exposed to this pressure because it depends on careful analysis. To solve this, we’ve built an agent skill that probab",
+      "date": "2026-05-14",
+      "topics": [
+        "ai-coding",
+        "code-review"
+      ]
+    }
+  ]
+}

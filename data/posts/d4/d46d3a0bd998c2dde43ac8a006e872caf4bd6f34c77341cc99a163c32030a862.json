@@ -1,0 +1,33 @@
+{
+  "url": "https://rants.org/feed/",
+  "posts": [
+    {
+      "link": "https://rants.org/2026/08/your-ai-policy-is-unenforceable/",
+      "title": "Your AI policy is unenforceable.",
+      "description": "That’s it, folks. The title is the whole post.",
+      "date": "2026-08-17",
+      "topics": [
+        "ai-regulation"
+      ],
+      "description_html": "That’s it, folks. The title is the whole post."
+    },
+    {
+      "link": "https://rants.org/2023/07/the-right-to-lie-and-google-wei/",
+      "title": "The Right to Lie: Google’s “Web Environment Integrity” Proposal is a Geyser of Badness Threatening to Swamp the Open Web.",
+      "description": "If your computer can’t lie to other computers, then it’s not yours. This is a fundamental principle of free and open source software. The World Wide Web abides by this principle, although we don’t often think of it that way. The Web is just an agreed-on set of programmatic interfaces: if you send me this, I’ll send you that. Your computer can construct the “this” by whatever means it wants; it’s none of the other side’s business, because your computer is not their computer. Google’s so-called “W",
+      "date": "2023-07-29",
+      "topics": [
+        "google"
+      ],
+      "description_html": " <a href=\"https://rants.org/wp-content/uploads/2023/07/truth-270x270-1.png\"><img src=\"https://rants.org/wp-content/uploads/2023/07/truth-270x270-1.png\" alt=\"\"></a> <p>If your computer can’t lie to other computers, then it’s not yours.</p> <p>This is a fundamental principle of free and open source software. The World Wide Web abides by this principle, although we don’t often think of it that way. The Web is just an agreed-on set of programmatic interfaces: if you send me this, I’ll send you that. Your computer can construct the “this” by whatever means it wants; it’s none of the other side’s business, because your computer is not their computer.</p> <p>Google’s so-called “W…</p>"
+    },
+    {
+      "link": "https://rants.org/2023/01/count-fold-lines/",
+      "title": "count-fold-lines: Emacs hack to fold duplicate lines and count them.",
+      "description": "I just wrote a thing in Emacs that others might find useful: (defun count-fold-lines (start end) \"Replace lines from START to END with descending counts of unique lines. It's easiest to just give an example to explain this. These lines... foo foo bar foo baz bar foo ...would become this: 4 foo 2 bar 1 baz (modulo some left-padding differences that we don't care about).\" (interactive \"r\") (sort-lines nil start end) (save-mark-and-excursion ;; Hah! You thought I was going to implement this in Elis",
+      "date": "2023-01-19",
+      "topics": [],
+      "description_html": " <p>I just wrote a thing in Emacs that others might find useful:</p> <pre><code>(defun count-fold-lines (start end)\n  \"Replace lines from START to END with descending counts of unique lines.\nIt's easiest to just give an example to explain this.  These lines...\n\n  foo\n  foo\n  bar\n  foo\n  baz\n  bar\n  foo\n\n...would become this:\n\n   4   foo\n   2   bar\n   1   baz\n\n(modulo some left-padding differences that we don't care about).\"\n  (interactive \"r\")\n  (sort-lines nil start end)\n  (save-mark-and-excursion\n    ;; Hah!  You thought I was going to implement this in Elis…</code></pre>"
+    }
+  ]
+}

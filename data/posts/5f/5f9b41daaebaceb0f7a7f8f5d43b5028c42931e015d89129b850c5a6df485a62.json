@@ -1,0 +1,37 @@
+{
+  "url": "https://mattgoodrich.com/index.xml",
+  "posts": [
+    {
+      "link": "https://mattgoodrich.com/posts/the-message-came-through-loud-and-clear/",
+      "title": "The Message Came Through Loud and Clear",
+      "description": "My dad, Keven, passed on September 28, 2026. I gave this eulogy at his funeral at Pikes Peak National Cemetery on October 26. This is the text as I delivered it. You can also read his obituary . Good afternoon. For those who don’t know me, I’m Matt, Keven’s son. I want to start with a family secret. We’re aliens. Before I was born, Dad lived at the Flying Saucer trailer park in Denver. I don’t think that was a coincidence. He and I also share a little dent in our skulls. So did his mom, and so d",
+      "date": "2026-10-26",
+      "topics": [
+        "memorials",
+        "obituaries"
+      ],
+      "description_html": "<img src=\"https://mattgoodrich.com/posts/the-message-came-through-loud-and-clear/header.jpg\" alt=\"Featured image of post The Message Came Through Loud and Clear\"><p><em>My dad, Keven, passed on September 28, 2026. I gave this eulogy at his funeral at Pikes Peak National Cemetery on October 26. This is the text as I delivered it. You can also read <a href=\"https://www.altogetherfuneral.com/obituaries/the-springs-funeral-services-platte/colorado-springs-colorado/george-goodrich/september-2026\">his obituary</a>.</em></p> <p>Good afternoon. For those who don’t know me, I’m Matt, Keven’s son.</p> <p>I want to start with a family secret. We’re aliens.</p> <p>Before I was born, Dad lived at the Flying Saucer trailer park in Denver. I don’t think that was a coincidence. He and I also share a little dent in our skulls. So did his mom, and so do…</p>"
+    },
+    {
+      "link": "https://mattgoodrich.com/posts/local-ai-on-paperless-document-pipeline/",
+      "title": "Layering Local AI on Paperless-ngx: Let It Store, Not Think",
+      "description": "I started this project to replace Paperless-ngx . I ended up keeping it and building on top. The container kept crashing every few days. Auto-tagging missed anything it hadn’t seen before. There was no vision support for scanned PDFs. And it was mine and only mine: the family’s documents were locked in a web UI my wife was never going to open, and I never wanted her to have to. The plan was to migrate everything out, stand up something new, and shut Paperless down. That plan was wrong, and I’m g",
+      "date": "2026-07-23",
+      "topics": [
+        "files",
+        "nginx"
+      ],
+      "description_html": "<img src=\"https://mattgoodrich.com/posts/local-ai-on-paperless-document-pipeline/header.png\" alt=\"Featured image of post Layering Local AI on Paperless-ngx: Let It Store, Not Think\"><p>I started this project to replace <a href=\"https://github.com/paperless-ngx/paperless-ngx\">Paperless-ngx</a>. I ended up keeping it and building on top.</p> <p>The container kept crashing every few days. Auto-tagging missed anything it hadn’t seen before. There was no vision support for scanned PDFs. And it was mine and only mine: the family’s documents were locked in a web UI my wife was never going to open, and I never wanted her to have to. The plan was to migrate everything out, stand up something new, and shut Paperless down.</p> <p>That plan was wrong, and I’m gl…</p>"
+    },
+    {
+      "link": "https://mattgoodrich.com/posts/make-mistakes-cheap/",
+      "title": "Make Mistakes Cheap Before You Let the Agent Run",
+      "description": "The first safety change I made for my agents was the one that does the least. I aliased rm to trash-put , from trash-cli , so a deleted file lands in a recoverable trash instead of vanishing. It felt responsible. Then I thought about how an agent actually runs a command, and the alias stopped looking like a guardrail. An alias only exists in an interactive shell. When Claude Code or Codex runs a command, it runs through a non-interactive shell, and non-interactive shells do not expand aliases. T",
+      "date": "2026-07-22",
+      "topics": [
+        "ai-agents"
+      ],
+      "description_html": "<img src=\"https://mattgoodrich.com/posts/make-mistakes-cheap/header.png\" alt=\"Featured image of post Make Mistakes Cheap Before You Let the Agent Run\"><p><strong>The first safety change I made for my agents was the one that does the least.</strong> I aliased <code>rm</code> to <code>trash-put</code>, from <a href=\"https://github.com/andreafrancia/trash-cli\">trash-cli</a>, so a deleted file lands in a recoverable trash instead of vanishing. It felt responsible. Then I thought about how an agent actually runs a command, and the alias stopped looking like a guardrail.</p> <p>An alias only exists in an interactive shell. When Claude Code or Codex runs a command, it runs through a non-interactive shell, and non-interactive shells do not expand aliases. The…</p>"
+    }
+  ]
+}

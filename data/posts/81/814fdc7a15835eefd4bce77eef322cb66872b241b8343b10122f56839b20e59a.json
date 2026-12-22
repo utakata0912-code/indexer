@@ -1,0 +1,36 @@
+{
+  "url": "https://pydevtools.com/handbook/index.xml",
+  "posts": [
+    {
+      "link": "https://pydevtools.com/handbook/how-to/how-to-use-uv-to-speed-up-tox/",
+      "title": "How to use uv to speed up tox",
+      "description": "tox spends most of its time creating virtual environments and installing dependencies. The tox-uv plugin replaces both pip and virtualenv with uv , cutting that overhead without changing how you write tox.ini or run your test matrix. Note",
+      "date": "2026-12-19",
+      "topics": [],
+      "description_html": "<p><a href=\"https://pydevtools.com/handbook/reference/tox/\">tox</a> spends most of its time creating virtual environments and installing dependencies. The <a href=\"https://pydevtools.com/handbook/reference/tox-uv/\">tox-uv</a> plugin replaces both pip and virtualenv with <a href=\"https://pydevtools.com/handbook/reference/uv/\">uv</a>, cutting that overhead without changing how you write <code>tox.ini</code> or run your test matrix.</p> <p>Note</p>"
+    },
+    {
+      "link": "https://pydevtools.com/handbook/reference/direnv/",
+      "title": "direnv: Per-Directory Environment Variables for Python",
+      "description": "direnv is a shell extension that loads and unloads environment variables based on the current working directory. It reads a per-directory .envrc file when entering a folder and reverts the environment when leaving. Although direnv is language-agnostic, it is widely used in Python projects to activate virtual environments and export project-specific settings without polluting the global shell. Key Features Loads variables from .envrc on cd into a directory and unloads them on cd out Provides a st",
+      "date": "2026-12-18",
+      "topics": [
+        "environment-variables",
+        "folders",
+        "python"
+      ],
+      "description_html": "<p>direnv is a shell extension that loads and unloads environment variables based on the current working directory. It reads a per-directory <code>.envrc</code> file when entering a folder and reverts the environment when leaving. Although direnv is language-agnostic, it is widely used in Python projects to activate <a href=\"https://pydevtools.com/handbook/explanation/what-is-a-virtual-environment/\">virtual environments</a> and export project-specific settings without polluting the global shell.</p> <h2>Key Features <a href=\"https://pydevtools.com/handbook/reference/direnv/#key-features\"></a></h2> <ul> <li>Loads variables from <code>.envrc</code> on <code>cd</code> into a directory and unloads them on <code>cd</code> out</li> <li>Provides a st…</li></ul>"
+    },
+    {
+      "link": "https://pydevtools.com/handbook/explanation/what-is-cpythons-jit-compiler/",
+      "title": "What is CPython's JIT Compiler?",
+      "description": "CPython ’s JIT compiler is an experimental feature that translates frequently executed Python bytecode into machine code while a program runs. Official GIL-enabled macOS and Windows builds leave it disabled by default, and using it requires no changes to Python source code. Its goal is to make CPython faster over successive releases without asking developers to switch runtimes or rewrite anything. How CPython runs code without the JIT CPython compiles source code into bytecode, a compact set of",
+      "date": "2026-12-17",
+      "topics": [
+        "python",
+        "software"
+      ],
+      "description_html": "<p><a href=\"https://pydevtools.com/handbook/reference/cpython/\">CPython</a>’s JIT compiler is an experimental feature that translates frequently executed Python bytecode into machine code while a program runs. Official GIL-enabled macOS and Windows builds leave it disabled by default, and using it requires no changes to Python source code. Its goal is to make CPython faster over successive releases without asking developers to switch runtimes or rewrite anything.</p> <h2>How CPython runs code without the JIT <a href=\"https://pydevtools.com/handbook/explanation/what-is-cpythons-jit-compiler/#how-cpython-runs-code-without-the-jit\"></a></h2> <p>CPython compiles source code into bytecode, a compact set of i…</p>"
+    }
+  ]
+}

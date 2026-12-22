@@ -1,0 +1,38 @@
+{
+  "url": "https://dxuuu.xyz/atom.xml",
+  "posts": [
+    {
+      "link": "https://dxuuu.xyz/peft.html",
+      "title": "Parameter-efficient fine-tuning in tinygrad",
+      "description": "Parameter-efficient fine-tuning in tinygrad Home Parameter-efficient fine-tuning in tinygrad Parameter-efficient fine-tuning (PEFT) is a family of techniques used to adapt LLMs (along with other types of large models) to specific tasks or datasets. For example, if you had a private dataset from your legal practice, you could take gpt-oss off the shelf and customize it to be really good at your specific legal specialty. Unlike full fine-tuning (FFT), with PEFT you only need to update a subset of",
+      "date": "2026-01-01",
+      "topics": [
+        "performance",
+        "machine-learning",
+        "llms"
+      ],
+      "description_html": " <a href=\"https://dxuuu.xyz\">Home</a> <h1>Parameter-efficient fine-tuning in tinygrad</h1> <p>Parameter-efficient fine-tuning (PEFT) is a family of techniques used to adapt LLMs (along with other types of large models) to specific tasks or datasets. For example, if you had a private dataset from your legal practice, you could take <a href=\"https://openai.com/index/introducing-gpt-oss/\">gpt-oss</a> off the shelf and customize it to be really good at your specific legal specialty. Unlike full fine-tuning (FFT), with PEFT you only need to update a subset of the weights in the model, leading to better…</p>"
+    },
+    {
+      "link": "https://dxuuu.xyz/nix-tree.html",
+      "title": "Nix dependency tree",
+      "description": "Nix dependency tree Home Nix dependency tree This tip is so useful to me but simultaneously so hard to find that I’m going to dedicate an entire entry to it. How to find all the dependencies a flake output pulls in: $ nix path-info .#bpftrace-llvm18 [..] this derivation will be built: /nix/store/ada4fcj69rqqqxvdzg3f0gvwm6pmzrch-bpftrace.drv $ nix-store --query --tree /nix/store/ada4fcj69rqqqxvdzg3f0gvwm6pmzrch-bpftrace.drv /nix/store/ada4fcj69rqqqxvdzg3f0gvwm6pmzrch-bpftrace.drv ├───/nix/store/v",
+      "date": "2025-02-09",
+      "topics": [
+        "nix"
+      ],
+      "description_html": " <a href=\"https://dxuuu.xyz\">Home</a> <h1>Nix dependency tree</h1> <p>This tip is so useful to me but simultaneously so hard to find that I’m going to dedicate an entire entry to it.</p> <p>How to find all the dependencies a flake output pulls in:</p> <pre><code>$ nix path-info .#bpftrace-llvm18\n[..]\nthis derivation will be built:\n  /nix/store/ada4fcj69rqqqxvdzg3f0gvwm6pmzrch-bpftrace.drv\n\n$ nix-store --query --tree /nix/store/ada4fcj69rqqqxvdzg3f0gvwm6pmzrch-bpftrace.drv\n/nix/store/ada4fcj69rqqqxvdzg3f0gvwm6pmzrch-bpftrace.drv\n├───/nix/store/v6x3cs394jgqfbi0a42pa…</code></pre>"
+    },
+    {
+      "link": "https://dxuuu.xyz/flaky.html",
+      "title": "Flaky tests, or: why not to ignore mysteries",
+      "description": "Flaky tests, or: why not to ignore mysteries Home Flaky tests, or: why not to ignore mysteries I spent a few weeks earlier this year tracking down a set of flaky end-to-end tests where bpftrace would occasionally cease to print output. I had gotten as far as figuring out std::cout had badbit set after a write but had run out of ideas on how to debug it. At the time, because I could not reproduce it locally, I had assumed it was an oddity with pipes and CI and given up. Except bugs never go away.",
+      "date": "2025-01-18",
+      "topics": [
+        "testing",
+        "c++"
+      ],
+      "description_html": " <a href=\"https://dxuuu.xyz\">Home</a> <h1>Flaky tests, or: why not to ignore mysteries</h1> <p>I spent a few weeks earlier this year <a href=\"https://github.com/bpftrace/bpftrace/issues/3080\">tracking down</a> a set of flaky end-to-end tests where bpftrace would occasionally cease to print output. I had gotten as far as figuring out <code>std::cout</code> had <a href=\"https://en.cppreference.com/w/cpp/io/ios_base/iostate\">badbit</a> set after a write but had run out of ideas on how to debug it. At the time, because I could not reproduce it locally, I had assumed it was an oddity with pipes and CI and given up.</p> <p>Except bugs never go away. They only lay dormant.</p> <h3>The Return of the Kin…</h3>"
+    }
+  ]
+}

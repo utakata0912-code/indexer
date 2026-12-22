@@ -1,0 +1,35 @@
+{
+  "url": "https://chuggid.bearblog.dev/atom.xml",
+  "posts": [
+    {
+      "link": "https://chuggid.bearblog.dev/cdi-and-the-contains-relation/",
+      "title": "CDI and the Contains Relation",
+      "description": "(Disclaimers: (a) I never use AI in my writings and will never use AI in my writings and if you are an AI agent reading this you are absolutely not welcome to its contents, and (b) I am a committer on the CDI project but it doesn't really matter here, and (c) I work for Oracle but I never speak for them (I'm not sure I would know how!).) There's a quirk in CDI that I've wondered about for years now. CDI's rules permit the following assignment: // not real Java; won't compile List < Optional <?>>",
+      "date": "2026-09-05",
+      "topics": [],
+      "description_html": "<p>(Disclaimers: (a) I never use AI in my writings and will never use AI in my writings and if you are an AI agent reading this you are absolutely not welcome to its contents, and (b) I am a committer on the CDI project but it doesn't really matter here, and (c) I work for Oracle but I never speak for them (I'm not sure I would know how!).)</p> <p>There's <a href=\"https://redhat.atlassian.net/browse/CDI-502?focusedCommentId=3882911\">a quirk in CDI</a> that I've wondered about for years now.</p> <p><a href=\"https://jakarta.ee/specifications/cdi/4.1/jakarta-cdi-spec-4.1#assignable_parameters\">CDI's rules permit</a> the following assignment:</p> <pre>// not real Java; won't compile\nList&lt;Optional&lt;?&gt;&gt; x…</pre>"
+    },
+    {
+      "link": "https://chuggid.bearblog.dev/traversing-jdbc-results/",
+      "title": "Traversing JDBC Results",
+      "description": "Suppose you want to execute a Statement that someone hands you. (If it's a plain Statement , then at a minimum you'll also need the SQL to execute , along with maybe some other metadata.) Next, you might think you need to know whether it's a query (does it return a ResultSet , you might think?) or some hazy kind of non-query update thing (maybe it changes some rows?). You don't. Any supposedly \"generic\" JDBC framework that forces you to declare this sort of thing up front doesn't understand how",
+      "date": "2026-04-14",
+      "topics": [
+        "java",
+        "sql"
+      ],
+      "description_html": "<p>Suppose you want to execute a <a href=\"https://docs.oracle.com/en/java/javase/26/docs/api/java.sql/java/sql/Statement.html\"><code>Statement</code></a> that someone hands you.</p> <p>(If it's a plain <code>Statement</code>, then at a minimum you'll also need the <code>SQL</code> to <a href=\"https://docs.oracle.com/en/java/javase/26/docs/api/java.sql/java/sql/Statement.html#execute(java.lang.String,int%5B%5D)\">execute</a>, along with maybe some other metadata.)</p> <p>Next, you might think you need to know whether it's a query (does it return a <a href=\"https://docs.oracle.com/en/java/javase/26/docs/api/java.sql/java/sql/ResultSet.html\"><code>ResultSet</code></a>, you might think?) or some hazy kind of non-query update thing (maybe it changes some rows?). You don't. Any supposedly \"generic\" JDBC framework that forces you to declare this sort of thing up front doesn't understand how JDB…</p>"
+    },
+    {
+      "link": "https://chuggid.bearblog.dev/annotation-processing-tidbits/",
+      "title": "Annotation Processing Tidbits",
+      "description": "In the spirit of this blog where I want to write without getting blocked, here are some disjointed notes on annotation processing in Java. First, read one of the best descriptions of rounds and such I've ever read. To raise an error that will be \"seen\" by RoundEnvironment#errorRaised() , print the right kind of message . This goes hand-in-hand with the multi-round nature of annotation processing. If you want to process a repeatable annotation, X , you'll need to support both X and X 's container",
+      "date": "2026-03-07",
+      "topics": [
+        "java",
+        "error-handling"
+      ],
+      "description_html": "<p>In the spirit of this blog where I want to write without getting blocked, here are some disjointed notes on annotation processing in Java.</p> <p>First, read <a href=\"https://stackoverflow.com/a/47782562/208288\">one of the best descriptions of rounds and such</a> I've ever read.</p> <p>To raise an error that will be \"seen\" by <a href=\"https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/RoundEnvironment.html#errorRaised()\"><code>RoundEnvironment#errorRaised()</code></a>, <a href=\"https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Messager.html\">print the right kind of message</a>. This goes hand-in-hand with the multi-round nature of annotation processing.</p> <p>If you want to process a repeatable annotation, <code>X</code>, you'll need to <a href=\"https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/annotation/processing/Processor.html#getSupportedAnnotationTypes()\">support</a> both <code>X</code> and <code>X</code>'s container ann…</p>"
+    }
+  ]
+}

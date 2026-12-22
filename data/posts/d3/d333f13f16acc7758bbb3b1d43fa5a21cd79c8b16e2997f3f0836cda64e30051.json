@@ -1,0 +1,38 @@
+{
+  "url": "https://msg.samsonov.io/feed.xml",
+  "posts": [
+    {
+      "link": "https://msg.samsonov.io/2026-12-17-self-healing-loop-from-issue-to-pr/",
+      "title": "Self-Healing Loop: From Support Email to Pull Request",
+      "description": "I maintain a small Rails app that extracts articles from web pages and sends them to Kindle. Sometimes users write to support because an image did not load or a site menu got into the extracted text. Even a small fix means switching to another project. It is almost 2027. In a perfect world, an agent would just open the email, fix the bug, and prepare a PR: In the real world, this lasts until the first spam email — imagine the PR the agent would open for an SEO offer. Even if we ignore spam, not",
+      "date": "2026-12-17",
+      "topics": [
+        "spam"
+      ],
+      "description_html": "<p>I maintain a small Rails app that extracts articles from web pages and sends them to Kindle. Sometimes users write to support because an image did not load or a site menu got into the extracted text.</p> <p>Even a small fix means switching to another project. It is almost 2027. In a perfect world, an agent would just open the email, fix the bug, and prepare a PR:</p> <img src=\"https://msg.samsonov.io/assets/images/posts/self-healing-loop/00-issue-agent-pr.svg\" alt=\"Feedback → Repair agent → Draft PR\"> <p>In the real world, this lasts until the first spam email — imagine the PR the agent would open for an SEO offer.</p> <p>Even if we ignore spam, not…</p>"
+    },
+    {
+      "link": "https://msg.samsonov.io/2026-12-11-sse-vs-action-cable-for-llm-streaming-in-rails/",
+      "title": "SSE vs. Action Cable for LLM Streaming in Rails",
+      "description": "In the OpenAI and Anthropic streaming APIs, the model’s response arrives as Server-Sent Events: the server holds an HTTP response open and writes text chunks to it. The Vercel AI SDK and FastAPI streaming examples use the same format. Rails apps usually do it differently: generation runs in an Active Job, and chunks reach the browser over Action Cable. The chat that RubyLLM generates works this way. In this post I compare the two approaches: why Rails apps usually stream over Action Cable, what",
+      "date": "2026-12-11",
+      "topics": [
+        "ruby-on-rails",
+        "webhooks-websockets"
+      ],
+      "description_html": "<p>In the <a href=\"https://developers.openai.com/api/reference/resources/chat\">OpenAI</a> and <a href=\"https://platform.claude.com/docs/en/build-with-claude/streaming\">Anthropic</a> streaming APIs, the model’s response arrives as Server-Sent Events: the server holds an HTTP response open and writes text chunks to it. The Vercel AI SDK and FastAPI streaming examples use the same format.</p> <p>Rails apps usually do it differently: generation runs in an Active Job, and chunks reach the browser over Action Cable. The chat that RubyLLM generates works this way.</p> <p>In this post I compare the two approaches: why Rails apps usually stream over Action Cable, what…</p>"
+    },
+    {
+      "link": "https://msg.samsonov.io/2026-12-10-a-second-way-breeds-a-third/",
+      "title": "A Second Way Breeds a Third",
+      "description": "A year ago, a popular idea was that with agents, technical debt had entered a zero-interest-rate era : cleaning up code now costs almost nothing, so there is no need to fear debt. Around the same time, token-maxxing came into fashion. Both ideas pushed people to try more and to take on work they would not have touched before. In recent months I feel the conversation has changed: everyone is talking about code quality again. Models did get smarter, as promised, but that alone is not enough to get",
+      "date": "2026-12-10",
+      "topics": [
+        "technical-debt",
+        "programming",
+        "debt"
+      ],
+      "description_html": "<p>A year ago, a popular idea was that with agents, <a href=\"https://worksonmymachine.ai/p/entering-technical-debts-zirp-era\">technical debt had entered a zero-interest-rate era</a>: cleaning up code now costs almost nothing, so there is no need to fear debt. Around the same time, token-maxxing came into fashion. Both ideas pushed people to try more and to take on work they would not have touched before.</p> <p>In recent months I feel the conversation has changed: everyone is talking about code quality again. Models did get smarter, as promised, but that alone is not enough to get…</p>"
+    }
+  ]
+}

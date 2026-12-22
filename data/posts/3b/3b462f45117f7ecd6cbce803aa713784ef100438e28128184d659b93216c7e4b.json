@@ -1,0 +1,35 @@
+{
+  "url": "https://hossein.naghdbishi.com/index.xml",
+  "posts": [
+    {
+      "link": "https://hossein.naghdbishi.com/posts/en/goal-orientation-and-procrastination/",
+      "title": "My Take on Procrastination",
+      "description": "I have always read in every book and article that procrastination is caused by failing to regulate our emotions. That seems right, but most books stop at that point and do not give further information. Today I read about Goal Orientation Theory , and I think by connecting procrastination to this framework, we may gain a better understanding of ourselves and procrastination. The image explains goal orientation theory and is taken from this YouTube video . Your definition of competence is on the X",
+      "date": "2026-09-02",
+      "topics": [
+        "procrastination",
+        "goals"
+      ]
+    },
+    {
+      "link": "https://hossein.naghdbishi.com/posts/en/tunnel-all-vps-traffic-through-wireguard/",
+      "title": "How To Tunnel All Your VPS Traffic Through WireGuard without Losing SSH",
+      "description": "Intro When we enable a WireGuard tunnel at system-level, i.e. not using implementations such as wireguard-go, each outgoing packet of our system could use either our VPS's physical interface or the WireGuard's. The packets going through the first, would carry our own IP as their source IP, the latter the VPN's IP address. Clearly, we want to maximize anonymity by making every outgoing packet show a different IP than ours. But if every outgoing packet were set to use the VPN's IP, then we wouldn'",
+      "date": "2026-08-10",
+      "topics": [
+        "vpn"
+      ]
+    },
+    {
+      "link": "https://hossein.naghdbishi.com/quicknotes/how-to-tunnel-everything-through-socks5-using-wireguard/",
+      "title": "How to tunnel all your traffic through a socks5 proxy in Linux?",
+      "description": "Ever wanted to traffic all your traffic through a socks5 proxy and couldn't? Well you're in luck! Here's the script that creates two files: An xray json file you can run using xray -c config.json A WireGuard config that connects to the locally-served wireguard server set up by the command above, which you can fire up by `wg-quick client up` #!/usr/bin/env bash # Check if wg utility is installed if ! command -v wg &> /dev/null; then echo \"Error: 'wg' command not found. Please install wireguard-to",
+      "date": "2026-05-25",
+      "topics": [
+        "proxies",
+        "vpn",
+        "network-ports"
+      ]
+    }
+  ]
+}

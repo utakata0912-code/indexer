@@ -1,0 +1,36 @@
+{
+  "url": "https://michaelkupietz.com/feed/atom/",
+  "posts": [
+    {
+      "link": "https://michaelkupietz.com/surprise-claudes-memory-fixes-werent-fixes-and-vm-memory-use-fixes-werent-fixes-certificate-renewal-fixes-werent-fixes/",
+      "title": "Surprise! Claude’s memory fixes weren’t fixes, and VM memory use fixes weren’t fixes, certificate renewal fixes weren’t fixes!",
+      "description": "1. Server ran out of memory (about 22:15–22:30) Cause: a scraper posing as Googlebot crawled michaelkupietz.com at up to about 60 requests a minute from 22:15 to 22:21. Each uncached WordPress page needed its own PHP worker (about 125 MB each). \"Balloon memory\" (???) from the host ate half my RAM. At 22:26:42 the kernel killed processes to free memory, including database, causing 504 errors on the site. Done: - Restarted php-fpm to clear about 46 stuck workers. Available memory went from 0.4 GB",
+      "date": "2026-11-30",
+      "topics": [
+        "memory-management"
+      ],
+      "description_html": "<p>1. Server ran out of memory (about 22:15–22:30)</p> <p> Cause: a scraper posing as Googlebot crawled michaelkupietz.com at up to about 60 requests a minute from 22:15 to 22:21. Each uncached WordPress page needed its own PHP worker (about 125 MB each). \"Balloon memory\" (???) from the host ate half my RAM. At 22:26:42 the kernel killed processes to free memory, including database, causing 504 errors on the site.</p> <p> Done:<br> - Restarted php-fpm to clear about 46 stuck workers. Available memory went from 0.4 GB…</p>"
+    },
+    {
+      "link": "https://michaelkupietz.com/retrieve-page-timing-via-curl/",
+      "title": "Retrieve page timing via curl",
+      "description": "This is useful for seeing how long a page takes to render, to get a clue if the page is cached or not. curl -sk -o /dev/null -D - --resolve [DOMAIN]:443:127.0.0.1 [URL] -w \"time=%{time_total}s\\n\" | grep -iE \"ktwp-page-cache|time=\" The post Retrieve page timing via curl appeared first on MICHAEL KUPIETZ ARTS+CODE .",
+      "date": "2026-11-30",
+      "topics": [
+        "curl",
+        "caching"
+      ],
+      "description_html": "<p>This is useful for seeing how long a page takes to render, to get a clue if the page is cached or not. </p> <p><code>curl -sk -o /dev/null -D - --resolve [DOMAIN]:443:127.0.0.1 [URL] -w \"time=%{time_total}s\\n\" | grep -iE \"ktwp-page-cache|time=\"</code></p> <p>The post <a href=\"https://michaelkupietz.com/retrieve-page-timing-via-curl/\">Retrieve page timing via curl</a> appeared first on <a href=\"https://michaelkupietz.com\">MICHAEL KUPIETZ ARTS+CODE</a>.</p> "
+    },
+    {
+      "link": "https://michaelkupietz.com/brians-theme-reborn/",
+      "title": "Brian’s Theme, Reborn",
+      "description": "\"Brian's Theme\", reborn in Javascript I have resurrected a 47-year-old Apple graphics demo. This is a javascript recreation of “Brian’s Theme,” a classic Apple II graphics demo written by Brian Howard, Apple's 32nd employee, some time around 1979. It was an Applesoft program that drew alternating sets of closely spaced radial lines from a random center point, and let the Apple II’s limited hi-res graphics turn them into interesting moiré patterns. Where the stripes line up just right, some of th",
+      "date": "2026-11-28",
+      "topics": [
+        "themes"
+      ],
+      "description_html": "<h2>\"Brian's Theme\", reborn in Javascript</h2> <p>I have resurrected a 47-year-old Apple graphics demo. This is a javascript recreation of “Brian’s Theme,” a classic Apple II graphics demo written by Brian Howard, Apple's 32nd employee, some time around 1979. It was an Applesoft program that drew alternating sets of closely spaced radial lines from a random center point, and let the Apple II’s limited hi-res graphics turn them into interesting moiré patterns. Where the stripes line up just right, some of th…</p>"
+    }
+  ]
+}

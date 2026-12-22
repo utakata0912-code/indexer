@@ -1,0 +1,38 @@
+{
+  "url": "https://www.integralist.co.uk/rss.xml",
+  "posts": [
+    {
+      "link": "https://www.integralist.co.uk/posts/how-i-use-ai/",
+      "title": "How I Use AI",
+      "description": "Before AI (which I class as really kicking off around the time Anthropic released their 4.6 model line) I had spent nearly 26 years grinding and learning and working HARD as a professional software engineer. Since AI, the world has become a very different place… Now most chat around using AI for engineering seems to land on two extremes: either people claiming agents will replace developers by next month, or complete cynicism because a model botched a regex. Neither feels particularly helpful to",
+      "date": "2026-08-17",
+      "topics": [
+        "ai-coding",
+        "ai-and-jobs",
+        "ai-agents"
+      ],
+      "description_html": "<p>Before AI (which I class as really kicking off around the time Anthropic released their 4.6 model line) I had spent nearly 26 years <em>grinding</em> and <em>learning</em> and working HARD as a professional software engineer. Since AI, the world has become a very different place…</p> <p>Now most chat around using AI for engineering seems to land on two extremes: either people claiming agents will replace developers by next month, or complete cynicism because a model botched a regex. Neither feels particularly helpful to…</p>"
+    },
+    {
+      "link": "https://www.integralist.co.uk/posts/go-tools/",
+      "title": "Managing project tools with Go",
+      "description": "There are multiple ways to deal with non-application dependencies (i.e. “tools” that your project needs). 🛠️ go tool As of Go 1.24 (Feb 2025) To add a new tool: go get -tool golang.org/x/lint/golint go get -tool github.com/mgechev/revive@latest To run the tool: go tool golint -h go tool golang.org/x/lint/golint -h # in case of naming overlap To see a list of all tools: go tool To update all tools: go get -u tool If you check the go.mod you’ll see a new tool syntax: module testing-tools go 1.23.4",
+      "date": "2025-05-12",
+      "topics": [
+        "golang",
+        "tools"
+      ],
+      "description_html": "<p>There are multiple ways to deal with non-application dependencies (i.e. “tools” that your project needs).</p> <h2>🛠️ go tool</h2> <p>As of Go 1.24 (Feb 2025)</p> <p>To add a new tool:</p> <pre><code>go get -tool golang.org/x/lint/golint\ngo get -tool github.com/mgechev/revive@latest\n</code></pre> <p>To run the tool:</p> <pre><code>go tool golint -h\ngo tool golang.org/x/lint/golint -h # in case of naming overlap\n</code></pre> <p>To see a list of all tools:</p> <pre><code>go tool\n</code></pre> <p>To update all tools:</p> <pre><code>go get -u tool\n</code></pre> <p>If you check the <code>go.mod</code> you’ll see a new tool syntax:</p> <pre><code>module testing-tools\n\ngo 1.23.4…</code></pre>"
+    },
+    {
+      "link": "https://www.integralist.co.uk/posts/go-install-and-switch/",
+      "title": "Manually install and auto-switch Golang versions",
+      "description": "If you work on muliple Go projects, you’ll often find they require different Go versions. So how do you handle switching between Go versions? You can’t rely on your package manager as it might only provide the latest version of Go (such as is the case when using Homebrew on macOS) or it might not provide all prior Go versions (maybe only a subset). Then you have to decide whether the switch is something you do manually or automatically when you cd into a Go project directory (but how do you dete",
+      "date": "2025-02-02",
+      "topics": [
+        "golang"
+      ],
+      "description_html": "<p>If you work on muliple <a href=\"https://go.dev/\">Go</a> projects, you’ll often find they require different Go versions. So how do you handle switching between Go versions?</p> <p>You can’t rely on your package manager as it might only provide the latest version of Go (such as is the case when using <a href=\"https://brew.sh/\">Homebrew</a> on macOS) or it might not provide all prior Go versions (maybe only a subset). Then you have to decide whether the <em>switch</em> is something you do manually or automatically when you <code>cd</code> into a Go project directory (but how do you dete…</p>"
+    }
+  ]
+}
