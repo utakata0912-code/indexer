@@ -6,7 +6,8 @@
       "title": "Why are you making me use traits?",
       "description": "Why are you making me use traits? I have thoughts on the use of traits. Mostly I put off using them for as long as I could when I was learning to use Rust. And sometimes I still wonder exactly why I am using them.",
       "date": "2026-12-03",
-      "topics": []
+      "topics": [],
+      "description_html": "<h2>Why are you making me use traits?</h2> <p>I have thoughts on the use of traits. Mostly I put off using them for as long as I could when I was learning to use Rust. And sometimes I still wonder exactly why I am using them.</p>"
     },
     {
       "link": "https://hemomorphic.alexblood.net/posts/gloo-yew-for-persistent-webapp-state/",
@@ -15,7 +16,8 @@
       "date": "2026-09-09",
       "topics": [
         "ui-components"
-      ]
+      ],
+      "description_html": "<p>I have been tinkering with a side project for a while where the goals are pretty simple:</p> <ol> <li>the application's state needs to be preserved between sessions</li> <li>it needs to be client side only</li> <li>Rust I originally went with <a href=\"https://leptos.dev/\">Leptos</a> for building the web app that I wanted, and while I was getting along with working with Leptos' props and contexts, I slowly realized I didn't want to pass props around between views. As the complexity of the application grew it was getting to be more of a headache to pass around…</li></ol>"
     },
     {
       "link": "https://hemomorphic.alexblood.net/posts/laissez-faire-errors/",
@@ -25,7 +27,8 @@
       "topics": [
         "error-handling",
         "rust"
-      ]
+      ],
+      "description_html": "<h1><code>std::error</code></h1> <p>Errors in Rust are unique in that they can be handled in so many ways. This can be confusing and seem tedious at first, but there are advantages to being able to choose to <code>panic!</code> when an <code>error</code> is reached, or extending your own errors in such a way as to add context-specific information. <a href=\"https://blog.cloudflare.com/18-november-2025-outage/#memory-preallocation\">Or you can choose to simply <code>unwrap()</code> when an error is reached</a>. I am personally fond of creating errors using a custom <code>enum</code> and adding them as they are needed. Hence the title, <em>laissez-faire</em> errors.</p>"
     }
   ]
 }

@@ -10,7 +10,8 @@
         "files",
         "data-storage",
         "cloud"
-      ]
+      ],
+      "description_html": "<h2>why</h2> <p>I try not to use the cloud for my personal files - and I really like to have information as files, as opposed to opaque databases. Files are great! I know exactly where they are, I can inspect them, back them up, and open them with any tool I choose ten years from now.</p> <p>Cloud services are convenient, yes, but they lock you in and cost money. <code>.vcf</code>, <code>.mp3</code>, <code>.jpeg</code> and <code>.png</code> files - these will still be readable long after any particular service stops existing. I moved from Mac to Linux a couple of m…</p>"
     },
     {
       "link": "http://j23n.com/public/posts/2026/letting-claude-into-my-devices-safely",
@@ -20,7 +21,8 @@
       "topics": [
         "claude-code",
         "claude"
-      ]
+      ],
+      "description_html": "<h2>Claude confinement</h2> <p>I don't trust Claude Code, and especially myself, to not inadvertently upload any or all of my private data to Anthropic's servers and thus be immortalized in logs.</p> <p>That's why Claude lives in a dedicated <a href=\"https://linuxcontainers.org/lxc/getting-started/\">lxc</a> container on my machine. If need be, I can mount shared volumes, or forward ports to/from the host, but I find that's rarely necessary.</p> <p>Here's how I've set things up.</p> <pre><code>j23n@host$ lxc launch ubuntu:24.04 claudes-home # create the container\nj23n@host$ lxc exec claudes-home /b…</code></pre>"
     },
     {
       "link": "http://j23n.com/public/posts/2026/my-ai-policy",
@@ -30,7 +32,8 @@
       "topics": [
         "using-ai",
         "ai-agents"
-      ]
+      ],
+      "description_html": "<p>After a lot of <a href=\"http://j23n.com/public/posts/2025/a-little-slob\">back</a> and <a href=\"http://j23n.com/public/posts/2025/the-more-pertinent-ai-question\">forth</a> with agentic coding, I've landed on a system that works for me, and it's based on dividing my workload into things that interest me and those I offload to (the ever increasingly capable) AI agents.</p> <p>Right off the bat, all content on this site is written by me, edited by me and reflect my own thoughts and my own journey.</p> <p>In projects I'm working on, I try to make the decision how and when to use AI very consciously, which at times is hard because AI is just <strong>so good</strong> muc…</p>"
     }
   ]
 }

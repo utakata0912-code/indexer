@@ -9,7 +9,8 @@
       "topics": [
         "cve",
         "nginx"
-      ]
+      ],
+      "description_html": "<img src=\"https://www.t3chnocat.com/content/images/2026/07/ghosted.png\" alt=\"Ghosted: Surviving CVE-2026-26980 Because I Actually Configured Nginx\"><p>We all know what happens when you leave edge software unpatched. Earlier this year, I was keeping an eye on CVE-2026-24778. It was an XSS flaw in the Ghost members Portal component where a malicious link could trigger JavaScript execution under a staff member's session and lead to account takeover. I didn't have time to do a full upgrade, so I just disabled the membership features to neutralize the vulnerable component.</p><p>That quick fix turned into a bad habit. The underlying server environment had…</p>"
     },
     {
       "link": "https://www.t3chnocat.com/identity_debt/",
@@ -18,7 +19,8 @@
       "date": "2026-03-19",
       "topics": [
         "vibe-coding"
-      ]
+      ],
+      "description_html": "<h1></h1><h3><strong>Designing identity systems that keep pace with AI-driven development</strong></h3><blockquote><strong>Thesis:</strong> Identity systems designed for human-paced development are failing in AI-accelerated environments. To secure modern infrastructure, identity must be <strong>default-closed</strong>, <strong>zero-friction</strong>, and <strong>automation-driven</strong>.</blockquote><h3><strong>The Snap: Why Identity is Breaking</strong></h3><img src=\"https://www.t3chnocat.com/content/images/2026/03/t3chnocat_secure_foundation.png\" alt=\"Identity Debt in the Age of Vibe Coding\"><p>We have entered an era where engineers can \"vibe code\" production-grade tools in hours using LLMs. But identity systems still assume weeks of setup, manual tickets, and cross-team coordinat…</p>"
     },
     {
       "link": "https://www.t3chnocat.com/htb-cache/",
@@ -28,7 +30,8 @@
       "topics": [
         "hacking",
         "security"
-      ]
+      ],
+      "description_html": "<img src=\"https://www.t3chnocat.com/content/images/2020/10/cache.png\" alt=\"HackTheBox Writeup: Cache\"><p>Cache was a medium rated Linux box where enumerating a website found some hard-coded creds and a vhost that contained an Electronic Medical Records application. This EMR app had some SQL injection vulnerabilities that allowed a password hash to be dumped and cracked, gaining access to the EMR app. A PHP reverse shell was uploaded through the EMR app and those hard-coded creds found earlier came in handy to <code>su</code> to the user 'ash'. From there, creds for a user 'luffy' were pulled out of <code>memcached</code>. F…</p>"
     }
   ]
 }

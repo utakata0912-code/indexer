@@ -6,7 +6,8 @@
       "title": "All the Threads, All at Once",
       "description": "{ align=center .skip-lightbox } I recently took a quick drive _“bac...",
       "date": "2026-10-23",
-      "topics": []
+      "topics": [],
+      "description_html": "<p><img alt=\"Greetings from Donalsonville, Georgia\" src=\"https://tenthirtyam.org/dispatches/2026/10/23/images/post-greetings-from-donalsonville.jpg\">{ align=center .skip-lightbox }</p> <p>I recently took a quick drive _“bac...</p>"
     },
     {
       "link": "https://tenthirtyam.org/dispatches/2026/08/04/announcing-the-packer-plugin-for-artifactory/",
@@ -16,7 +17,8 @@
       "topics": [
         "packaging",
         "maven"
-      ]
+      ],
+      "description_html": "<p>Today marks the <a href=\"https://github.com/tenthirtyam/packer-plugin-artifactory/releases/tag/v0.1.0\">v0.1.0</a> release of the <a href=\"https://github.com/tenthirtyam/packer-plugin-artifactory\">Packer Plugin for Artifactory</a>, my first standalone Packer plugin. This one's been on the list for a while.</p> <p>The plugin adds an <code>artifactory</code> post-processor. After a Packer build produces an OVA or OVF, the post-processor uploads it straight to JFrog Artifactory. Build, export, upload, done. No handoff step, no separate script, no copy-pasting artifact paths into another job.</p> <p>Primary targets are the <code>vmware/vsphere</code> and <code>vmware/vmware</code> Packer plugins, covering vSphe…</p>"
     },
     {
       "link": "https://tenthirtyam.org/dispatches/2026/08/04/announcing-the-packer-plugin-for-vmware-vsphere-v230/",
@@ -27,7 +29,8 @@
         "vmware",
         "packaging",
         "container-images"
-      ]
+      ],
+      "description_html": "<p>Packer Plugin for VMware vSphere <a href=\"https://github.com/vmware/packer-plugin-vsphere/releases/tag/v2.3.0\">v2.3.0</a> was released on August 3, 2026.</p> <p>This release expands how <code>vsphere-clone</code> starts a build. Inventory templates still work. So do content library items, and local or remote OVF/OVA packages. Remote sources support HTTP, HTTPS, and HTTPS with basic authentication. Pick the source that matches where the image already lives, then customize, provision, and publish as usual.</p> <p>v2.3.0 also expands vSphere data sources for inventory lookups in HCL, ships project documen…</p>"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "date": "2026-12-03",
       "topics": [
         "post-quantum"
-      ]
+      ],
+      "description_html": "<p>The NSA <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">advised an immediate transition to post-quantum cryptography</a> this week, and now everyone’s talking about moving to it as soon as possible. But how do you know if <em>your</em> site needs to take action?</p>"
     },
     {
       "link": "https://ma.ttias.be/laravel-rust-nginx-caddy-vs-php-fpm/",
@@ -17,7 +18,8 @@
       "date": "2026-12-02",
       "topics": [
         "laravel"
-      ]
+      ],
+      "description_html": "<p>We know how to run Laravel apps in PHP, but how do you run them if they’re written in Rust? In this post, we’ll go from the default PHP stack to a Rust stack, explained for Laravel developers.</p>"
     },
     {
       "link": "https://ma.ttias.be/nginx-http2-cve-2026-123633-123007/",
@@ -26,7 +28,8 @@
       "date": "2026-11-18",
       "topics": [
         "nginx"
-      ]
+      ],
+      "description_html": "<p>Two bugs in nginx’s HTTP/2 code allow remote code execution without logging in: <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123633\">CVE-2026-123633</a> and <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123007\">CVE-2026-123007</a> . Every nginx from 1.9.5 to 1.31.8 is affected when HTTP/2 is on. The fix is in nginx <strong>1.30.7</strong> (stable) and <strong>1.31.9</strong> (mainline), released on 18 November 2026. The best fix is to <a href=\"https://ma.ttias.be/nginx-http2-cve-2026-123633-123007/#use-the-nginx-upstream-repo-best-fix\">upgrade from nginx’s upstream repo</a> . It already has the fix. Otherwise check your distribution in the table below. <a href=\"https://ma.ttias.be/nginx-http2-cve-2026-123633-123007/#or-switch-http2-off\">Switch HTTP/2 off</a> until it has a fix.</p>"
     }
   ]
 }

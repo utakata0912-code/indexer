@@ -9,7 +9,8 @@
       "topics": [
         "claude-code",
         "claude"
-      ]
+      ],
+      "description_html": " <p>I don’t know what your experience with Claude Code has been so far, but I have run into some things I don’t really like and some things I really need, and my top 3 would include: Claude reading <code>.env</code> files, token optimization, and memory optimization.</p> <h2>DON’T LET CLAUDE READ YOUR ENV FILE</h2> <p>That was a text-wall <a href=\"https://x.com/Tech_girlll/status/2045367597072273834\">post on X</a> I have stumbled upon, so I guess there are others in my same position having their Claude reading sensitive secrets.</p> <p>This actually happened to me during <a href=\"https://status.thundersquared.com/incident/861969\">a production incident</a> at thun…</p>"
     },
     {
       "link": "https://anatolinicolae.com/failed-to-download-metadata-for-repo-appstream/",
@@ -18,7 +19,8 @@
       "date": "2022-04-19",
       "topics": [
         "package-managers"
-      ]
+      ],
+      "description_html": " <p>You’ve installed an older CentOS version and most likely dnf fails to update or install packages. This error is due to CentOS mirror being relocated to the vault instead.</p> <pre>[root@av1 ~]# dnf install python3-librepo -y\nFailed loading plugin \"osmsplugin\": No module named 'librepo'\nCentOS Linux 8 - AppStream                                                                      426  B/s |  38  B     00:00    \nError: Failed to download metadata for repo 'appstream': Cannot prepare internal mirrorlist: No URLs in mirrorlist</pre><pre><code>[root@av1 ~]# dnf install python3-librepo -y\nFailed loading…</code></pre>"
     },
     {
       "link": "https://anatolinicolae.com/failed-loading-plugin-osmsplugin-no-module-named-librepo/",
@@ -28,7 +30,8 @@
       "topics": [
         "oracle-database",
         "debugging"
-      ]
+      ],
+      "description_html": " <p>It’s the nth time that I deploy a CentOS instance on Oracle Cloud just to see osmsplugin nagging about <strong>missing librepo module</strong>. It’s not a huge deal for sure, but it just annoys the hell of you at every dnf run since it <strong>doesn’t actually provide a hint</strong> about how to fix the error.</p> <pre>[root@av1 ~]# dnf clean all\nFailed loading plugin \"osmsplugin\": No module named 'librepo'\n93 files removed</pre><pre><code>[root@av1 ~]# dnf clean all\nFailed loading plugin \"osmsplugin\": No module named 'librepo'\n93 files removed</code></pre> <p>The fix…</p>"
     }
   ]
 }

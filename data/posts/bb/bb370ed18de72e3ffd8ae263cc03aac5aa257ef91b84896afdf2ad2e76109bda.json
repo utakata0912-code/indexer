@@ -8,7 +8,8 @@
       "date": "2026-10-16",
       "topics": [
         "benchmarks"
-      ]
+      ],
+      "description_html": "<p>Last month I woke up to a <a href=\"https://cc-perf.igalia.com/db_default/v4/nts/1117\">fresh regression</a> on llvm-test-suite where the automotive-bitcount benchmark was 46% slower on RISC-V.</p> <p>What had happened was that SLP began vectorizing the following sequence in a hot loop:</p> <pre><code>andi a3, a1, 0xf\nslli a4, a1, 0x38\nslli a5, a1, 0x34\nsrli a4, a4, 0x3c\nadd a3, a3, s4\nadd a4, a4, s4\nsrli a5, a5, 0x3c\nslli a6, a1, 0x30\nadd a5, a5, s4\nsrli a6, a6, 0x3c\nadd a6, a6, s4\nslli a7, a1, 0x2c\nsrli a7, a7, 0x3c\nlbu a3, 0x0(a3)\nlbu a4, 0x0(a4)\nlbu a5, 0x0(a5)\nlbu a6, 0x0(a6)…</code></pre>"
     },
     {
       "link": "http://lukelau.me/2026/01/26/closing-the-gap-pt2.html",
@@ -19,7 +20,8 @@
         "benchmarks",
         "performance",
         "risc-v"
-      ]
+      ],
+      "description_html": "<p>Welcome back to the second post in this series looking at how we can improve the performance of RISC-V code from LLVM.</p> <p>Previously in <a href=\"http://lukelau.me/2025/12/10/closing-the-gap-pt1.html\">part 1</a> we looked at how we can use <a href=\"https://cc-perf.igalia.com\">LNT</a> to analyze performance gaps, then identified and fixed a missed <code>fmsub.d</code> opportunity during instruction selection, giving a modest 1.77% speedup on a SPEC CPU 2017 benchmark.</p> <p>In this post we’ll be improving another SPEC benchmark by <strong>7%</strong> by teaching the loop vectorizer to make smarter cost modelling decisions. It involves a relat…</p>"
     },
     {
       "link": "http://lukelau.me/2025/12/10/closing-the-gap-pt1.html",
@@ -30,7 +32,8 @@
         "risc-v",
         "clang-llvm",
         "compilers"
-      ]
+      ],
+      "description_html": "<p>At the time of writing, GCC beats Clang on several SPEC CPU 2017 benchmarks on RISC-V<a href=\"http://lukelau.me/2025/12/10/closing-the-gap-pt1.html#fn:1\">1</a>:</p> <p><img src=\"http://lukelau.me/assets/lnt.png\" alt=\"LNT results comparing GCC and Clang\"></p> <p>LLVM developers upstream have been working hard on the performance of generated code, in every part of the pipeline from the frontend all the way through to the backend. So when we first saw these results we were naturally a bit surprised. But as it turns out, the GCC developers have been hard at work too.</p> <p>Sometimes a bit of healthy competition isn’t a bad thing, so this blog post is the first in a series loo…</p>"
     }
   ]
 }

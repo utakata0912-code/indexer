@@ -10,7 +10,8 @@
         "cve",
         "https",
         "tls"
-      ]
+      ],
+      "description_html": "<p>I just learned that <a href=\"https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/0R3XLJL6FuE/m/0XofdebrAAAJ?pli=1\">some private keys leaked for a widely-trusted certificate authority</a>. This is bad: it makes it possible for attackers to impersonate HTTPS services.</p><p>If you’re shipping a mobile app or service that uses OkHttp, you’re exposed to this problem until the host platform’s trusted roots list is patched. For Android and Java environments, that might take a very long time.</p><p>As an immediate workaround I’ve posted a gist for <a href=\"https://gist.github.com/swankjesse/de8828e357a4d3fc8ebe1ca14ec2bc9f\">ForbiddenCertificatesHostnameVerifier</a>, which blocks the problemati…</p>"
     },
     {
       "link": "https://publicobject.com/2026/09/14/applebees-inc/",
@@ -21,7 +22,8 @@
         "restaurants",
         "food-services",
         "chickens"
-      ]
+      ],
+      "description_html": "<p>You are a restaurant owner-operator.</p><p>You’ve been running your restaurant, Sam’s Pub, for almost ten years now, and you’re so proud of what you’ve built. You’ve hired a great staff, and you pay them fairly. You’ve developed a menu with items that use local fresh ingredients, that can be prepared quickly, and that customers enjoy.</p><p>But hell, running a restaurant is exhausting. You got into this business ’cause you love food, but you spend all of your time on people problems and money problems. The fa…</p>"
     },
     {
       "link": "https://publicobject.com/2026/07/13/test-set/",
@@ -32,7 +34,8 @@
         "concurrency",
         "testing",
         "multi-threading"
-      ]
+      ],
+      "description_html": "<p>Working with threads always feels hazardous to me.</p><p>Non-determinism limits how much we can exercise with simple tests. Stress tests can shake out some bugs, but they’re slow and potentially flaky. <a href=\"https://publicobject.com/2022/03/14/uncertainty-in-tests/\">I don’t like flaky tests</a>.</p><p>So I have a few concurrency patterns that I trust, and I use ’em a lot. <code><a href=\"https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/atomic/AtomicReference.html\">AtomicReference</a></code> is one of them. It’s got a lot of concurrency power and a easy-enough API. I can make sense of programs that use <code>AtomicReference</code>.</p><p>The drawback of <code>AtomicReference</code> is that I usually need a while…</p>"
     }
   ]
 }

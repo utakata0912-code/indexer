@@ -8,7 +8,8 @@
       "date": "2026-09-14",
       "topics": [
         "llms"
-      ]
+      ],
+      "description_html": "<p>Yesterday I published <a href=\"https://youtu.be/EfMtDpyGidA?si=8hxoA70hN301jMLe\">a video on YouTube</a> that covers the basics of bone weights and normalization in Blender.</p> <p>The key takeaway is that unless bone envelopes are used, the influence of a bone on a vertex is determined <em>only</em> by the vertex group weights for that vertex.</p> <p>In other words, <em>the distance of a vertex from a bone is irrelevant in bone weight mode</em>.</p> <p>To see for yourself, start with a cube with a single-bone armature. Duplicate it (which also duplicates the armature modifier) and move the dupli…</p>"
     },
     {
       "link": "https://hydroxide.dev/articles/blender-mcp-claude-code/",
@@ -17,7 +18,8 @@
       "date": "2026-05-12",
       "topics": [
         "mcp"
-      ]
+      ],
+      "description_html": "<p>Blender <a href=\"https://www.blender.org/lab/mcp-server/\">published an official MCP Add-on</a> a few weeks ago, and I decided to migrate away from the <a href=\"https://github.com/ahujasid/blender-mcp\">unofficial add-on</a> I'd been using over the past few months. Kudos to the author for the unofficial blender-mcp add-on; I never had any problems, I just feel the official add-on is likely to be better supported going forward.</p> <p>Here's a quick installation guide for Blender 5.1 + Claude Code:</p> <ol> <li> <p>Drag &amp; drop the add-on from <a href=\"https://www.blender.org/lab/mcp-server/\">https://www.blender.org/lab/mcp-server/</a> into the running Blender window twice (the fir…</p></li></ol>"
     },
     {
       "link": "https://hydroxide.dev/articles/32-bit-floating-point-precision-relative-camera-offsets/",
@@ -26,7 +28,8 @@
       "date": "2025-12-09",
       "topics": [
         "floating-point"
-      ]
+      ],
+      "description_html": "<p>Filament vertex shaders expose the <code>getWorldFromModelMatrix()</code> function, which is used to compute the position of the vertex in 'world space':</p> <pre><code>void materialVertex(inout MaterialVertexInputs material) { vec3 position = getPosition().xyz; material.worldPosition.xyz = (getWorldFromModelMatrix() * vec4(position, 1.0f)).xyz; } </code></pre> <p>If your material uses <code>vertexDomain: object</code>, you don't need to explicitly compute this value; this has already been computed internally before materialVertex() is invoked (see <code>ini…</code></p>"
     }
   ]
 }

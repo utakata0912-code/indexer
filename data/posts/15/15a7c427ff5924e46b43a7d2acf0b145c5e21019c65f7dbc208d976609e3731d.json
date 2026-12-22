@@ -8,7 +8,8 @@
       "date": "2026-09-19",
       "topics": [
         "deployment"
-      ]
+      ],
+      "description_html": "<p>As readers of this site know I spend a reasonable time on improving my deployments of my Phoenix-based apps.<br> A couple of weeks ago I switched to my first blue/green deployment and have been improving it steadily.</p> <h2>What is a blue/green deployment?</h2> <p>In a normal deployment we copy our new code to the server, stop the running instance, unpack the new code and restart the server.<br> This has the negative effect of interrupting our app for a couple of seconds. Phoenix does not just stop, it drains the conn…</p>"
     },
     {
       "link": "https://til.verschooten.name/til/2026-03-04/eliminating_epmd",
@@ -17,7 +18,8 @@
       "date": "2026-03-04",
       "topics": [
         "elixir"
-      ]
+      ],
+      "description_html": "<h1>Eliminating EPMD from my Elixir cluster</h1> <p>I run three Elixir apps on my mail server — CountryCheck, MailMan and Webmail — clustered together via distributed Erlang so they can share PubSub messages. This has been working fine, except for one annoying problem: restarts.</p> <h2>The problem</h2> <p>When a service restarts, EPMD (the Erlang Port Mapper Daemon) sometimes still holds the old node name registration. The new instance tries to register the same name, finds it \"in use\", and crashes:</p> <pre><code>the name country_check…</code></pre>"
     },
     {
       "link": "https://til.verschooten.name/til/2025-04-26/pihole",
@@ -26,7 +28,8 @@
       "date": "2025-04-26",
       "topics": [
         "proxmox"
-      ]
+      ],
+      "description_html": "<p>I heard a lot about <a href=\"https://pi-hole.net/\">Pi-hole</a> over the last couple of years but never had the time nor felt the inclination to do something with it.<br> That is... until yesterday.</p> <p>I watched the explanations by <a href=\"https://www.youtube.com/watch?v=OcSBggDyeJ4\">TechnoTim</a> and <a href=\"https://www.youtube.com/watch?v=6sznCZ7ttbI&amp;t=945s\">Wundertech</a> a couple of times and went to work. I am not going to bore you with repeating what is already explained in the videos, but I do want to explain the changes I made.</p> <h2>My setup</h2> <p>I am running 2 instances of Pi-hole, on a Proxmox Ubuntu LXC and a RaspberryPi 4, the setup was nice and easy, <code>ne…</code></p>"
     }
   ]
 }

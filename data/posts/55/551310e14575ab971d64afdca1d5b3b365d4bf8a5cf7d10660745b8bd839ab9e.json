@@ -9,7 +9,8 @@
       "topics": [
         "react",
         "ui-components"
-      ]
+      ],
+      "description_html": "<p>You may have heard people talk about \"React Fiber.\" Here's a broad overview of what that means and how React implements it under the hood. (I originally wrote this as part of the docs for <a href=\"https://www.bengubler.com/posts/2026-08-14-introducing-fig-ui-runtime\">Fig</a>, which implements a similar architecture.)</p><p>At a high level, a React update moves through three phases: <strong>trigger</strong>, <strong>render</strong>, and <strong>commit</strong>. We'll talk about render and commit first.</p><h2>Render Phase</h2><p>React keeps track of a committed fiber generation called <code>current</code> and builds a work-in-progress generation through <code>alternate</code>…</p>"
     },
     {
       "link": "https://www.bengubler.com/posts/2026-08-14-introducing-fig-ui-runtime?utm_campaign=feed&utm_source=rss",
@@ -18,7 +19,8 @@
       "date": "2026-08-14",
       "topics": [
         "react"
-      ]
+      ],
+      "description_html": "<h2>Quick Intro</h2><p><a href=\"https://github.com/bgub/fig\">Fig</a> is a TypeScript UI runtime based on React. Quick pitch:</p><ul><li>Roughly 50% the bundle size of React</li><li>Full fiber/concurrent rendering support</li><li>Built-in keyed data resources with Suspense, streaming SSR/hydration, stale-while-refresh</li><li>Server components, but easy-to-understand<ul><li>Inspired by TanStack, we treat server components as just data that can be streamed and rendered. When you refresh the key, the boundary re-renders. You can even change the wire format.</li></ul></li><li>Effects, events, DOM bindings, transition…</li></ul>"
     },
     {
       "link": "https://www.bengubler.com/posts/2026-03-05-introducing-agentpane?utm_campaign=feed&utm_source=rss",
@@ -27,7 +29,8 @@
       "date": "2026-03-05",
       "topics": [
         "ai-agents"
-      ]
+      ],
+      "description_html": "<h1>Introducing agentpane</h1><p>agentpane is a local web UI for AI coding agents. You run <code>npx agentpane</code>, it opens in your browser, and you can talk to Claude Code, Codex, or any agent that speaks <a href=\"https://github.com/anthropics/agent-protocol\">ACP (Agent Client Protocol)</a> — all from a multi-pane interface with streaming, persistence, and session management:</p><pre><code>npx agentpane\n# → http://localhost:6767\n</code></pre><p>Pick an agent, pick a working directory, and start a session. The agent runs as a subprocess on your machine. No cloud, no deployment, no accounts.</p><p><img src=\"https://www.bengubler.com/blog-images/agentpane-setup.png\" alt=\"The agentpane setup screen with agent and directory selection\"></p><h2>Multi-Pane, Mu…</h2>"
     }
   ]
 }

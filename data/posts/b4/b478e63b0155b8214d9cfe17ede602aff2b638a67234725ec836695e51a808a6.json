@@ -9,7 +9,8 @@
       "topics": [
         "postgresql",
         "search"
-      ]
+      ],
+      "description_html": "<p>Way back in 2008 I started a <a href=\"https://militaryreadinglists.com\">site to track military reading lists</a>. I needed something for searching, and I was most familiar with <a href=\"https://sphinxsearch.com/\">Sphinx</a>, so, that's what I used.</p> <p>Sphinx served me well over the last 18 years. But it runs as a separate process, and it felt like overkill to have an additional architectural component since I only have about 3000 books in the database. And PostgreSQL has a perfectly good full-text-search capability with a nice Ruby integration in <a href=\"https://rubygems.org/gems/pg_search\">pg_search</a>. So, time to make the switc…</p>"
     },
     {
       "link": "http://localhost:8000/2018/08/12/invalid-or-incomplete-post-parameters.html",
@@ -19,7 +20,8 @@
       "topics": [
         "curl",
         "http"
-      ]
+      ],
+      "description_html": "<p>It took me [insert large number here] years of Rails and Ruby but I finally saw this in my logs:</p> {% highlight text %} Invalid or incomplete POST parameters {% endhighlight text %} <p>But the parameters were fine! It was just an innocuous XML document coming in through the API! After some flailing - basically bisecting a request payload - I reproduced it with:</p> {% highlight bash %} $ curl -si -X POST -d '%' http://localhost/ | head -1 HTTP/1.1 400 Bad Request {% endhighlight bash %} <p>To cut to the cha…</p>"
     },
     {
       "link": "http://localhost:8000/2018/08/09/safer-json-munging.html",
@@ -28,7 +30,8 @@
       "date": "2018-08-09",
       "topics": [
         "json"
-      ]
+      ],
+      "description_html": "<p>At <a href=\"https://www.motorefi.com/\">work</a> we have an ETL process where we get a CSV from a partner and put it in a database as JSON. Sometimes the column names are a little off and we have to rename things. Also, sometimes we need to derive new values from the data we've imported, and sometimes we delete some of the unnecessary key/value pairs. So basically there's a good bit of munging going on there.</p> <p>Initially I was writing little one-off scripts to do this stuff. For each record, grab it, munge the JSON, save it. But that was…</p>"
     }
   ]
 }

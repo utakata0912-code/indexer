@@ -2,32 +2,37 @@
   "url": "https://www.bram.us/feed/",
   "posts": [
     {
-      "link": "https://www.bram.us/2026/11/19/codepen-commander-cli-tool-cdpn/",
-      "title": "CodePen Commander — Sync, serve, and build local CodePen 2.0 Pens straight from the CLI",
-      "description": "I scratched my own itch (again 😅) and built CodePen Commander — a CLI cdpn command to sync, serve, and build local CodePen 2.0 Pens (individually or across entire demo repositories) , deploy them, and manage privacy rules right from the terminal. ~ # Show, don’t tell To immediately jump in: here is “CodePen Commander” in action. This should give you a clear idea of what this is about: A quick walkthrough of codepen-commander ( cdpn ) in action (recorded on v1.0.0 ; read on for everything added u",
-      "date": "2026-11-19",
-      "topics": []
+      "link": "https://www.bram.us/2026/12/21/css-wrapped-2026/",
+      "title": "CSS Wrapped 2026",
+      "description": "Screenshot of CSS Wrapped 2026 . Once again, it has been an amazing year for CSS and UI. Two weeks ago, we — the Chrome DevRel team — published CSS Wrapped 2026 , our annual overview of (most of) the CSS and UI features shipped in Chromium this year. Following up on our 2023 , 2024 , and 2025 editions, I built this year’s minisite together with my colleagues Barry Pollard and Jeremy Wagner . This time around we cover 33 features (and that was only a selection 😅), each coming with a short explana",
+      "date": "2026-12-21",
+      "topics": [
+        "css"
+      ],
+      "description_html": " <a href=\"https://www.bram.us/wordpress/wp-content/uploads/2026/12/css-wrapped-2026.png\"><img src=\"https://www.bram.us/wordpress/wp-content/uploads/2026/12/css-wrapped-2026.png\" alt=\"\"></a>Screenshot of <a href=\"https://chrome.dev/css-wrapped-2026/\">CSS Wrapped 2026</a>. <p>Once again, it has been an amazing year for CSS and UI. Two weeks ago, we — the Chrome DevRel team — published <a href=\"https://chrome.dev/css-wrapped-2026/\">CSS Wrapped 2026</a>, our annual overview of (most of) the CSS and UI features shipped in Chromium this year.</p> <p>Following up on our <a href=\"https://www.bram.us/2023/12/14/css-wrapped-2023/\">2023</a>, <a href=\"https://www.bram.us/2024/12/05/css-wrapped-2024/\">2024</a>, and <a href=\"https://www.bram.us/2025/12/09/css-wrapped-2025/\">2025</a> editions, I built this year’s minisite together with my colleagues <a href=\"https://www.tunetheweb.com/\">Barry Pollard</a> and <a href=\"https://jlwagner.net/\">Jeremy Wagner</a>. This time around we cover 33 features (and that was only a selection 😅), each coming with a short explanation…</p>"
     },
     {
-      "link": "https://www.bram.us/2026/10/22/gta-js/",
-      "title": "GTA.js, a reimplementation of the 1997 Grand Theft Auto engine in JavaScript and WebGL",
-      "description": "Here’s a little sideproject I’ve been spending my tokens on: https://gtajs.wtf/ It’s a reimplementation of the 1997 Grand Theft Auto engine in JavaScript and WebGL. The project is not entirely finished, but since I am leaving on vacation right now (I am currently at the airport), I might as well just publish what I have — and it’s already quite a lot I think 😀 Note that because this is a reimplementation (it’s not a DOSBox wrapper / emulator / decompiled version / …) there are differences compar",
-      "date": "2026-10-22",
+      "link": "https://www.bram.us/2026/12/20/retargetable-view-transitions/",
+      "title": "Making View Transitions Interruptible using Relative Additive Animations",
+      "description": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/recording-1.mp4 Recording of the Retargetable View Transitions demo . By default, View Transitions are not interruptible: when you call document.startViewTransition() while another transition is still running, the browser immediately skips the active transition to its final state before capturing the next snapshot. Making View Transitions interruptible (or better said: retargetable ) has been one of the top developer requests since day one",
+      "date": "2026-12-20",
       "topics": [
-        "gta",
-        "javascript",
-        "game-development"
-      ]
+        "view-transitions",
+        "videos"
+      ],
+      "description_html": " <a href=\"https://www.bram.us/wordpress/wp-content/uploads/2026/12/recording-1.mp4\">https://www.bram.us/wordpress/wp-content/uploads/2026/12/recording-1.mp4</a>Recording of <a href=\"https://codepen.io/editor/bramus/pen/01a294b1-41a8-7ec8-a472-409fc7c524eb\">the Retargetable View Transitions demo</a>. <p>By default, View Transitions are not interruptible: when you call <code>document.startViewTransition()</code> while another transition is still running, the browser immediately skips the active transition to its final state before capturing the next snapshot. Making View Transitions interruptible (or better said: <em>retargetable</em>) has been one of the top developer requests since day one. W…</p>"
     },
     {
-      "link": "https://www.bram.us/2026/10/14/scroll-triggered-animations-debugger-devtools-extension/",
-      "title": "Scroll-Triggered Animations Debugger (DevTools Extension)",
-      "description": "Screenshot of the Scroll-Triggered Animations Debugger Extension fopen in DevTools. The extension shows a minimap, the ranges, and fields to edit the ranges. I’m extremely pleased to announce the release of Scroll-Triggered Animations Debugger , a DevTools extension to visualize and debug CSS Scroll-Triggered Animations . ~ Table of Contents Demo Get the extension Backstory Known Issues and Limitations Future Plans Spread the word ~ # Demo To jump right in, here’s a video of the extension in act",
-      "date": "2026-10-14",
+      "link": "https://www.bram.us/2026/12/20/replacing-idrefs-with-css-selectors-in-html-using-selectorrefs/",
+      "title": "Replacing IDREFs with CSS Selectors in HTML using selectorrefs",
+      "description": "How selectorrefs resolves $() and $.* expressions into native IDREFs on the fly. Linking HTML elements with for , popovertarget , commandfor , or aria-* forces you to invent global id s. It works, but it doesn’t exactly scale. What if you could use CSS selectors and jQuery-like helpers such as $(+ input) or $.find() right inside those attributes instead? Meet selectorrefs — a tiny prolyfill I built to test that idea. ~ # The problem with IDREFs Take this tiny bit of HTML: <label>First Name:</lab",
+      "date": "2026-12-20",
       "topics": [
-        "scrolling",
-        "debugging"
-      ]
+        "html",
+        "css",
+        "html-select"
+      ],
+      "description_html": " <a href=\"https://www.bram.us/wordpress/wp-content/uploads/2026/12/selectorrefs.jpg\"><img src=\"https://www.bram.us/wordpress/wp-content/uploads/2026/12/selectorrefs.jpg\" alt=\"\"></a>How <code>selectorrefs</code> resolves <code>$()</code> and <code>$.*</code> expressions into native IDREFs on the fly. <p>Linking HTML elements with <code>for</code>, <code>popovertarget</code>, <code>commandfor</code>, or <code>aria-*</code> forces you to invent global <code>id</code>s. It works, but it doesn’t exactly scale. What if you could use CSS selectors and jQuery-like helpers such as <code>$(+ input)</code> or <code>$.find()</code> right inside those attributes instead?</p> <p>Meet <a href=\"https://selectorrefs.netlify.app/\"><code>selectorrefs</code></a> — a tiny <em>prolyfill</em> I built to test that idea.</p> <p>~</p> <h3><a href=\"https://www.bram.us/2026/12/20/replacing-idrefs-with-css-selectors-in-html-using-selectorrefs/#the-problem\">#</a> The problem with IDREFs</h3> <p>Take this tiny bit of HTML:</p> <pre><code>&lt;label&gt;First Name:&lt;/label&gt;…</code></pre>"
     }
   ]
 }

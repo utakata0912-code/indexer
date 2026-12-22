@@ -8,7 +8,8 @@
       "date": "2026-08-25",
       "topics": [
         "filesystems"
-      ]
+      ],
+      "description_html": "<p>Filesystem operations in Python can feel clumsy, because the relevant operations are distributed over <em>so</em> many different modules in the standard library: some are in <code>os</code> (itself very large and bloated), some in <code>os.path</code>, then there is <code>shutil</code>, and you may also need either <code>glob</code> or <code>fnmatch</code>. Why does this need to be so complicated?</p> <p>Turns out, it isn’t. Python’s <code>pathlib</code> module provides unified access to a complete set of filesystem objects and operations. Unfortunately, the <code>pathlib</code> module itself can app…</p>"
     },
     {
       "link": null,
@@ -18,7 +19,8 @@
       "topics": [
         "buffers",
         "files"
-      ]
+      ],
+      "description_html": "<p>I recently discovered a set of useful packages and commands that facilitate some common file and buffer handling scenarios. Despite being really simple, all provide a real improvement over the standard, built-in alternatives, at least for me.</p>"
     },
     {
       "link": null,
@@ -27,7 +29,8 @@
       "date": "2026-08-15",
       "topics": [
         "filesystems"
-      ]
+      ],
+      "description_html": "<p>I am sure this is standard procedure for many others, but I only discovered this idea now: a temporary safe mode when doing extensive filesystem operations on the (notoriously unforgiving) Unix platform.</p>"
     }
   ]
 }

@@ -9,7 +9,8 @@
       "topics": [
         "software-engineering",
         "teams"
-      ]
+      ],
+      "description_html": "<p>Over the years, I've wondered why experienced software teams struggle to improve. Why do smart teams keep revisiting the same issues in retros without real progress? Not the \"writing better code\" variety of issues. The answer, more often than not, is that they're missing three things at once: real data, an explanation of what's driving the data, and a way actually to change it. Usually, you get one, maybe two. Never all three.</p> <p>I have been a consultant/CTO/lead architect for about 30 years. My ro…</p>"
     },
     {
       "link": "https://sklivvz.com/posts/i-finally-emulated-my-childhood",
@@ -20,7 +21,8 @@
         "emulators",
         "hardware",
         "zx-spectrum"
-      ]
+      ],
+      "description_html": "<p><img src=\"https://res.cloudinary.com/dafktn5ur/image/upload/v1772965868/sklivvz-com/sklivvz-com/lFliMK1.png\" alt=\"Sir Clive\"></p> <p>Last night I decided to dedicate some time to my old <a href=\"https://sklivvz.com/posts/z80\">z80 emulator</a>. I've squashed a few bugs and ported it to .NET 10. Then I added a ULA emulator.</p> <p>The ULA is a custom chip on a ZX Spectrum that handles IO, in practice, as an emulated chip it reads memory and ports and writes to audio buffers, screen buffers, and reads the keyboard connectors. Initially I thought it'd be a lot of work, but it turns out that if you know how screen decoding works, which I still remember from the 80s, because some t…</p>"
     },
     {
       "link": "https://sklivvz.com/posts/moonbuggy-zero-allocation-i18n-for-net",
@@ -31,7 +33,8 @@
         "programming-languages",
         "localization",
         "unicode"
-      ]
+      ],
+      "description_html": "<p>I’ve shipped a lot of software where internationalization starts as “we’ll add it later” and ends as “why is this hot path allocating and formatting strings on every request?” This time I wanted to do it differently.</p> <p>So I ran an experiment: could I build a serious, production-ready internationalization framework for .NET in a weekend, using Claude Code as a turbocharged implementation partner—while keeping full creative control over design, constraints, and quality?</p> <p>The result is <a href=\"https://intelligenthack.github.io/moonbuggy/\">MoonBuggy</a>: a ze…</p>"
     }
   ]
 }

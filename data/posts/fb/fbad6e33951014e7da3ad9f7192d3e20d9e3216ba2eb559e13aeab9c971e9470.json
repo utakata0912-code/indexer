@@ -2,27 +2,28 @@
   "url": "https://imfeld.dev/rss/all.xml",
   "posts": [
     {
+      "link": "https://imfeld.dev/journals/2026/12/2026-12-21",
+      "title": "2026-12-21",
+      "description": "When I first ordered my CNC, it seemed a little disappointing that the higher power spindle couldn’t turn on and off automatically via G-code. But it turns out to be kind of a good thing, given how often between jobs my fingers are right next to the bit.",
+      "date": "2026-12-21",
+      "topics": [],
+      "description_html": "<p>When I first ordered my CNC, it seemed a little disappointing that the higher power spindle couldn’t turn on and off automatically via G-code.</p> <p>But it turns out to be kind of a good thing, given how often between jobs my fingers are right next to the bit.</p> "
+    },
+    {
       "link": "https://imfeld.dev/journals/2026/12/2026-12-18",
       "title": "2026-12-18",
       "description": "Learning the importance of proper work holding… 2 strips of double sided tape is fine for some things, but when engraving a 1.3mm thick sheet of ABS even the variation between the regions with and without tape is enough to cause issues. Here’s where the bit went all the way through in the taped areas. Installed some lighting inside the CNC cabinet as well. Not the prettiest build but it turned out pretty nice with not much effort.",
       "date": "2026-12-18",
-      "topics": []
+      "topics": [],
+      "description_html": "<p>Learning the importance of proper work holding… 2 strips of double sided tape is fine for some things, but when engraving a 1.3mm thick sheet of ABS even the variation between the regions with and without tape is enough to cause issues.</p> <p>Here’s where the bit went all the way through in the taped areas.</p> <p><img src=\"https://images.imfeld.dev/media/2026/12/c44ffe6f-IMG_8713.jpg\" alt=\"\"></p> <p>Installed some lighting inside the CNC cabinet as well. Not the prettiest build but it turned out pretty nice with not much effort.</p> <p><img src=\"https://images.imfeld.dev/media/2026/12/e4b8ff4b-IMG_8712.jpg\" alt=\"\"></p> "
     },
     {
       "link": "https://imfeld.dev/journals/2026/12/2026-12-17",
       "title": "2026-12-17",
       "description": "One nice side effect of having built my own agentic development orchestration tool is that I now have months of logs, Github PR records, and so on to help it improve itself. Turned Claude loose on it last night and it had a bunch of great suggestions for improving the SDLC.",
       "date": "2026-12-17",
-      "topics": [
-        "ai-coding"
-      ]
-    },
-    {
-      "link": "https://imfeld.dev/journals/2026/12/2026-12-16",
-      "title": "2026-12-16",
-      "description": "Tags: linux If you need to use GRUB_BADRAM on Linux to exclude some bad addresses, be aware that some recent versions have a bug where it will completely fail to boot if the high bit in the mask is set. So instead of 0xfffffffffffff000 use 0x7ffffffffffff000 or the proper equivalent. If it’s too late, you can fix this by booting from a USB drive or similar, mounting the system disk, and editing /etc/default/grub and /boot/grub/grub.cfg on that volume to change the mask.",
-      "date": "2026-12-16",
-      "topics": []
+      "topics": [],
+      "description_html": "<p>One nice side effect of having built my own agentic development orchestration tool is that I now have months of logs, Github PR records, and so on to help it improve itself. Turned Claude loose on it last night and it had a bunch of great suggestions for improving the SDLC.</p> "
     }
   ]
 }

@@ -8,7 +8,8 @@
       "date": "2026-04-06",
       "topics": [
         "using-ai"
-      ]
+      ],
+      "description_html": "<p>Hey folks!</p> <p>It's been a while since I've written about GitRaven.</p> <p>This post will cover the new features I have introduced and talk about bug fixes.</p> <h2>AI Usage</h2> <p>I used ChatGPT or Google Gemini to help me for the updates shared below. They were very helpful in helping me see what I was doing wrong when working on stuff with GitRaven. For example, I ran into quite a few use-after-free bugs in the app because my understanding of freeing memory is different when compared to C++.</p> <p>The most useful aspect of…</p>"
     },
     {
       "link": "https://blog.suryatejak.in/sleep-stopper-a-simple-gtk4-app-to-stop-linux-from-sleeping",
@@ -17,7 +18,8 @@
       "date": "2026-01-07",
       "topics": [
         "suspend-and-wake"
-      ]
+      ],
+      "description_html": "<p>Hello,</p> <p>I came up with a simple GUI for stopping Linux from sleeping when idle using Python for fun. This project came to be because of my comment:</p> <p><a href=\"https://social.linux.pizza/@shanmukhateja/115843701361619857\">https://social.linux.pizza/@shanmukhateja/115843701361619857</a></p> <p>You can find GitHub link for this project below:</p> <p><a href=\"https://github.com/shanmukhateja/sleep-stopper/\">https://github.com/shanmukhateja/sleep-stopper/</a></p> <h1>Theory</h1> <p>We use DBus interface <code>org.freedesktop.ScreenSaver</code> on Session Bus to tell Linux to disallow going to sleep on idle.</p> <p>This feature is very useful when waiting on long-running tasks like syste…</p>"
     },
     {
       "link": "https://blog.suryatejak.in/gitraven-how-to-setup-monaco-editor-for-qwebengine",
@@ -27,7 +29,8 @@
       "topics": [
         "visual-studio-code",
         "git"
-      ]
+      ],
+      "description_html": "<p>Hello,</p> <p>This blog post will talk about integrating <a href=\"https://microsoft.github.io/monaco-editor/\">Monaco Editor</a> into a Qt + C++ app using <a href=\"https://doc.qt.io/qt-6/qtwebengine-index.html\">QWebEngine</a>.</p> <h1>Background</h1> <p>GitRaven is being built to serve as a near-identical replacement to VSCode’s source control management. It aims to offer a similar, yet <em>opinionated</em>, user experience.</p> <p>I personally like side-by-side diff when dealing with file changes. It feels natural to me and I guess, I am <em>pampered</em> by VSCode for a couple of years.</p> <p>In my first GitRaven post, you might have seen a diff viewer in the sc…</p>"
     }
   ]
 }

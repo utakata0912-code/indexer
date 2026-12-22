@@ -9,7 +9,8 @@
       "topics": [
         "suspend-and-wake",
         "home-networking"
-      ]
+      ],
+      "description_html": "<p>In a nutshell:</p> <pre># ip link set eth0 down\n# echo mem &gt; /sys/power/state\n# ip link set eth0 up\nRTNETLINK answers: No such device\n</pre> "
     },
     {
       "link": "https://reversed.top/2024-12-25/a-couple-of-slackpkg-tips/",
@@ -19,7 +20,8 @@
       "topics": [
         "slack",
         "package-managers"
-      ]
+      ],
+      "description_html": "<p>One tip is on an issue with <a href=\"https://slakfinder.org\">https://slakfinder.org</a>, another is about not upgrading some packages by default. They aren’t related to each other, but I’ve dealt with one and found a solution to the second one at about the same time. There is also an unrelated bonus section.</p> <p>The tips are related to <a href=\"https://slakfinder.org/slackpkg+.html\"><strong>slackpkg+</strong></a> (the link likely won’t open), which is useful if you have <a href=\"https://docs.slackware.com/slackware:multilib\">multilib</a> installed because it allows treating it essentially the same as official Slackware packages which get masked. It’s not limited…</p>"
     },
     {
       "link": "https://reversed.top/2024-06-16/limiting-flag-count-in-cli11/",
@@ -29,7 +31,8 @@
       "topics": [
         "feature-flags",
         "c++"
-      ]
+      ],
+      "description_html": "<p>There exists a quite popular command-line parser for C++ called <a href=\"https://github.com/CLIUtils/CLI11\"><strong>CLI11</strong></a>. It’s not without issues (e.g., compilation time is quite bad), however its API is probably one of the most convenient out there (really weird that other similar libraries aren’t doing the same).</p> <p>I’m using it for a project and had a need for a flag that can be repeated but I wanted to limit number of times that it can be repeated. Couldn’t find any information on how to do this, but managed to figure it out, hence this note.</p> "
     }
   ]
 }

@@ -9,7 +9,8 @@
       "topics": [
         "cameras",
         "videos"
-      ]
+      ],
+      "description_html": "<p><strong>...useless but hey - bash webcam viewer </strong>(intentionally posted on April 2nd because it actually works ;-P)</p> <p><img src=\"https://flockaroo.at/blog/images/screenshot424.jpg\" alt=\"...last frame and script\"></p> <p>...one thing i never can remember is the commandline options to view my webcam per mplayer... so i thought about reading the stream directly from v4l to check if everything is up and running:</p> <p>here's a tiny script that displays the direct 320x240 YUYV 4:2:2 stream of a v4l /dev/video device.</p> <p><strong>...source of the script:</strong></p> <pre><code>#!/bin/bash\ndraw=1;lcnt=0;fcnt=0;str=\"\";N=$[1280*8]\n# get 320x240 YUYV 4:2:2…</code></pre>"
     },
     {
       "link": "https://flockaroo.at/blog/?view=article&id=3:convert-laser-engraver-to-plotter&catid=2",
@@ -18,7 +19,8 @@
       "date": "2024-09-25",
       "topics": [
         "lasers"
-      ]
+      ],
+      "description_html": "<h3>Prototype</h3> <p>i had this Longer Ray5 Laser-Engraver and i always wondered how to convert it to a plotter...</p> <table> <tbody> <tr> <td><img src=\"https://flockaroo.at/blog/images/screenshot41.jpg\" alt=\"longer engraver\"></td> <td>&gt;&gt;&gt;</td> <td><img src=\"https://flockaroo.at/blog/images/screenshot48.jpg\"></td> </tr> <tr> <td>engraver</td> <td> </td> <td>plotter</td> </tr> </tbody> </table> <p> </p> <p>using a standard servo:</p> <p><img src=\"https://flockaroo.at/blog/images/IMG_20240925_144626_gth.jpg\" alt=\"servo\"></p> <p>...turned out that electronically there was not much conversion necessary because:</p> <p>The Engraver is driven by a <a href=\"https://github.com/makerbase-mks/MKS-DLC32\">Makerbase</a> board (ESP32 chip).</p> <p>The laser is cntrolled by 5000 to 20000 Hz PWM signal.</p> <p>in an undocumented setting ($33) the board can be configured to much lower PWM frequency (can either be done in webinterface or telnet connetion or serial…</p>"
     },
     {
       "link": "https://flockaroo.at/blog/?view=article&id=2:zx-spectrum-found-my-old-spectrum-cot-carried-away-by-some-retro-coding&catid=2",
@@ -28,7 +30,8 @@
       "topics": [
         "zx-spectrum",
         "assembly-language"
-      ]
+      ],
+      "description_html": "<p><strong>...endless mountain scape, scrolling on and on and on</strong></p> <p>...so i found this old baby in a forgotten closet, and got carried away by some basic/assembly coding.</p> <p>strange experience after long time only shader coding (assembly coding feels a bit like playing \"sokoban\" (for those who know) - just pushing around registers instead of boxes...)</p> <p><img src=\"https://flockaroo.at/blog/images/zx_spectrum_snap.jpg\" alt=\"dfghdfh\"> <img src=\"https://flockaroo.at/blog/images/snap2.jpg\" alt=\"zx-mountains-png\"></p> <h3> </h3> <h3>Source Code:</h3> <p>for developing on pc i used <a href=\"https://github.com/boriel/zxbasic\">ZXBasic,</a></p> <p>just get the repos by: \"git clone <a href=\"https://github.com/boriel/zxbasic.git\">https://github.com/boriel/zxbasic.git</a>\"</p> <p>and then simply compile my source with:</p> <p>…</p>"
     }
   ]
 }

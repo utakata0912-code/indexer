@@ -8,7 +8,8 @@
       "date": "2026-10-27",
       "topics": [
         "web-development"
-      ]
+      ],
+      "description_html": "<p>Every server has an api. Almost no web page does.</p> <p>If you want to use a site's functionality from your own code, you call its api, on the server. But if what you want is a web <em>page's</em> functionality, from your own page -- put something in a cart, say, or read a price -- you have two options: scrape the DOM, or invent a <code>postMessage</code> protocol and hope the other page implements it too. Both of these are soul-crushing hacks</p> <p>Back at PayPal, I built <a href=\"https://github.com/bluepnume/zoid\">zoid</a> to make iframes feel like React components. You cre…</p>"
     },
     {
       "link": "https://blog.danielbrain.ai/let-your-agent-talk-to-mine",
@@ -18,7 +19,8 @@
       "topics": [
         "ai-agents",
         "ai-coding"
-      ]
+      ],
+      "description_html": "<p>Coding agents are pretty powerful, as far as dev tools go. They enable you to hand off a big chunk of work, which opens up a whole world of possibilities to do things like debug a service, plan a migration, review a PR, and more.</p> <p>Your agent knows a ton about your side of a project, and nothing about mine. And that makes working together a little painful:</p> <ul> <li>I have to copy a question out of my terminal, and paste it to you in Slack.</li> <li>I have to wait for you to paste it into your agent, then paste the…</li></ul>"
     },
     {
       "link": "https://blog.danielbrain.ai/webmcp-skipped-a-step",
@@ -29,7 +31,8 @@
         "ai-agents",
         "webmcp",
         "web-development"
-      ]
+      ],
+      "description_html": "<p>With WebMCP now behind a flag in Chrome, and agents that browse just around the corner, more and more people are trying to figure out how to let an AI agent use their website.</p> <p>The browser's answer to that is <a href=\"https://developer.chrome.com/docs/ai/webmcp\">WebMCP</a>, and I think it's a good idea, but I also think it skipped a step along the way.</p> <p>Before a page offers tools to AI agents, I'd argue that it should have a proper <em>client side</em> api that any code can call. Something that would:</p> <ul> <li>Allow other sites, browser extensions, or scripts on the same…</li></ul>"
     }
   ]
 }

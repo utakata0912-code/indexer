@@ -9,7 +9,8 @@
       "topics": [
         "file-search",
         "emacs"
-      ]
+      ],
+      "description_html": "<p>My Emacs file-finding habits go back a long way. I lived with vanilla <code>find-file</code> until I discovered ido-mode, and that was a big step up in UX. Later I moved most completion to <a href=\"https://github.com/emacs-helm/helm\">helm</a> — but <code>C-x C-f</code> stayed on ido the whole time: when <code>helm-mode</code> takes over the standard completion commands, <code>helm-completing-read-handlers-alist</code> lets you add per-command exceptions, and mine said <code>(find-file . ido)</code>. Last December I finally rewrote my config around the modern stack — <a href=\"https://github.com/minad/vertico\">vertico</a>, <a href=\"https://github.com/oantolin/orderless\">orderless</a>, <a href=\"https://github.com/minad/consult\">consult</a> — and the <a href=\"https://github.com/minad/vertico/wiki#make-vertico-and-vertico-directory-behave-more-like-ivyido\">ver…</a></p>"
     }
   ]
 }

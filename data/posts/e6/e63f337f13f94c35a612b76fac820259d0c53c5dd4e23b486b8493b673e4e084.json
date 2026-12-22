@@ -9,7 +9,8 @@
       "topics": [
         "proxmox",
         "gpu"
-      ]
+      ],
+      "description_html": "<h2>The Goal</h2><img src=\"https://fanyangmeng.blog/content/images/2026/02/plex_vm_gpu_passthrough.png\" alt=\"Intel Arc Graphics (iGPU) Passthrough on Proxmox Virtual Machine for Plex Hardware Transcoding\"><p>I run a Plex Media Server inside an Ubuntu 24.04 VM on Proxmox. Software transcoding works, but it absolutely hammers the CPU — especially with HEVC and 4K content. The Proxmox host has an Intel Arc Graphics integrated GPU (Meteor Lake-P, PCI ID <code>8086:7d45</code>) sitting idle, and Intel's Quick Sync is one of the best hardware transcoders out there. The plan: pass the iGPU through to the VM so Plex can use it for hardware-accelerated transcoding of H.264, HEVC, VP9, and AV1.</p><p>Sounds straightforwa…</p>"
     },
     {
       "link": "https://fanyangmeng.blog/ghost-bunnycdn-cache-purging-middleware-scripts/",
@@ -19,14 +20,16 @@
       "topics": [
         "cdn",
         "caching"
-      ]
+      ],
+      "description_html": "<img src=\"https://fanyangmeng.blog/content/images/2025/04/GhostCDNCachePurgingwithBunnyCDNMiddleware.jpg\" alt=\"Automate Ghost CDN Cache Purging with BunnyCDN Middleware Scripts\"><p>Ever struggled with waiting for your Ghost blog changes to appear after you hit publish? If you're using BunnyCDN with your Ghost site, I've found a clever way to make your content updates show up instantly—without the headache of extra servers or complex setups.</p><h2>The Problem with Waiting</h2><p>When you update a post or tweak your theme on Ghost, those changes often get stuck in your CDN's cache. This means visitors might still see the old version of your site, even though you've made updates. Ghost offe…</p>"
     },
     {
       "link": "https://fanyangmeng.blog/111-minimum-depth-of-binary-tree/",
       "title": "111. Minimum Depth of Binary Tree",
       "description": "LeetCode Link: 111. Minimum Depth of Binary Tree Problem Statement Given a binary tree, find its minimum depth. The minimum depth is the number of nodes along the shortest path from the root node down to the nearest leaf node. Note: A leaf is a node with no children. Example 1: Input: root = [3,9,20,null,null,15,7] Output: 2 Example 2: Input: root = [2,null,3,null,4,null,5,null,6] Output: 5 Constraints: The number of nodes in the tree is in the range [0, 10 5 ] . -1000 <= Node.val <= 1000 Unders",
       "date": "2025-04-23",
-      "topics": []
+      "topics": [],
+      "description_html": "<img src=\"https://fanyangmeng.blog/content/images/2025/04/MinimumDepthofBinaryTree.jpeg\" alt=\"111. Minimum Depth of Binary Tree\"><p>LeetCode Link: <a href=\"https://leetcode.com/problems/minimum-depth-of-binary-tree/?ref=fanyangmeng.blog\">111. Minimum Depth of Binary Tree</a></p><h2>Problem Statement</h2><p>Given a binary tree, find its minimum depth.</p><p>The minimum depth is the number of nodes along the shortest path from the root node down to the nearest leaf node.</p><p><strong>Note:</strong> A leaf is a node with no children. </p><p><strong>Example 1:</strong></p><img src=\"https://assets.leetcode.com/uploads/2020/10/12/ex_depth.jpg\" alt=\"111. Minimum Depth of Binary Tree\"><p><strong>Input:</strong> root = [3,9,20,null,null,15,7]<br><strong>Output:</strong> 2<br></p><p><strong>Example 2:</strong></p><p><strong>Input:</strong> root = [2,null,3,null,4,null,5,null,6]<br><strong>Output:</strong> 5 </p><p><strong>Constraints:</strong></p><ul><li>The number of nodes in the tree is in the range <code>[0, 105]</code>.</li><li><code>-1000 &lt;= Node.val &lt;= 1000</code></li></ul><h2>Understanding the Pro…</h2>"
     }
   ]
 }

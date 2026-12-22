@@ -9,7 +9,8 @@
       "topics": [
         "ssh",
         "vpn"
-      ]
+      ],
+      "description_html": "<p>Having <a href=\"https://mastodon.me.uk/@mort/117537630052400266\">observed a colleague experiencing some similar pain accessing the Lab’s web storage</a> I said I’d post my “simpler” way. So here it is. Though having now pulled it all into one place, I think I need to have a talk with myself about how I choose to define the word “simpler”…</p> <p>Nevertheless, the overall flow here is something like:</p> <ul> <li>obtain a Kerberos ticket, connecting to and disconnecting from the VPN if needed,</li> <li>then connect to the target host, presenting the Kerberos ticket.</li> </ul> <p>If you don’t have a…</p>"
     },
     {
       "link": "https://mort.io/blog/pulseaudio-redux/",
@@ -18,14 +19,16 @@
       "date": "2026-10-28",
       "topics": [
         "audio-problems"
-      ]
+      ],
+      "description_html": "<p>OK, so I have recently <a href=\"https://mort.io/blog/pulseaudio-flatlines/\">again started to have problems</a> with <a href=\"https://en.wikipedia.org/wiki/PulseAudio\">PulseAudio</a> vs <a href=\"https://www.pipewire.org/\">PipeWire</a> confusing <a href=\"https://github.com/ErikReider/SwayOSD\">SwayOSD</a>, again.</p> <p>But this time the fix seems simpler! Which is nice. Essentially: disable <code>pulseaudio</code>, enable the rest, and that’s it. The runes this time appear to be:</p> <pre><code>systemctl --user disable pulseaudio.service pulseaudio.socket pulseaudio-x11.service\nsystemctl --user enable pipewire.service pipewire.socket pipewire-pulse.socket swayosd.service\nsystemctl --user restart pipewire.service pipewire.socket pip…</code></pre>"
     },
     {
       "link": "https://mort.io/blog/unsabbatical/",
       "title": "Sabbatical Diary: Every End Had a Start",
       "description": "Having set off with a song in my heart I finish with a rather different song playing. No matter. Variety is the spice of life after all. It was, in the end, more productive than I initially thought while also leaving me feeling like I didn’t get more than about 10% of what I set out to do, done. Pretty average for me really. Notwithstanding that, it was certainly necessary: the few years leading up to it had been hard for a range of reasons. A year’s sabbatical was a very welcome reset. I’d star",
       "date": "2026-10-01",
-      "topics": []
+      "topics": [],
+      "description_html": "<p>Having <a href=\"https://mort.io/blog/sabbatical-diary-w1/\">set off with a song in my heart</a> I finish with a rather different song playing. No matter. Variety is the spice of life after all.</p> <p>It was, in the end, more productive than I initially thought while also leaving me feeling like I didn’t get more than about 10% of what I set out to do, done. Pretty average for me really.</p> <p>Notwithstanding that, it was certainly necessary: the few years leading up to it had been hard for a range of reasons. A year’s sabbatical was a very welcome reset.</p> <p>I’d star…</p>"
     }
   ]
 }

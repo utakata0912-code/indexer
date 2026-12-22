@@ -9,7 +9,8 @@
       "topics": [
         "webassembly",
         "javascript"
-      ]
+      ],
+      "description_html": "<p><em>This is a cross-post from my personal blog <a href=\"https://saulecabrera.dev/blog/five-years-of-js-on-wasm/\">Five years of JavaScript on WebAssembly</a></em>.</p> <p>This post summarizes my talk at Wasm I/O 2026: Five Years of JavaScript on WebAssembly. The recording will be uploaded to the <a href=\"https://www.youtube.com/playlist?list=PLP3xGl7Eb-4P9UDywG2NOJLBtcch_Ry7A\">2026 playlist</a>.</p> <p>By the end, you should have a clear picture of how JavaScript on WebAssembly evolved from an experiment into a production toolchain, the design decisions that shaped it, and where I think it's heading next.</p> <p>The talk is structured into 5 main sections, each representing a key…</p>"
     },
     {
       "link": "https://blogs.igalia.com/compilers/2026/02/06/igalia-s-compilers-team-a-2025-retrospective/",
@@ -18,14 +19,16 @@
       "date": "2026-02-06",
       "topics": [
         "javascript"
-      ]
+      ],
+      "description_html": "<p>Hey, hey, it’s the beginning of a new year and before we sprint too far into 2026, let’s take a quick breather, zoom out, and celebrate what Igalia’s awesome compilers team got up to in 2025. Over the past year we’ve been deeply involved in shaping <em>and</em> shipping key Web and JavaScript standards, which includes not just participating in committees but also chairing and actively moving the proposals forward. We worked on major JavaScript runtimes and foundational ahead-of-time compilers including L…</p>"
     },
     {
       "link": "https://blogs.igalia.com/compilers/2026/02/02/implementing-the-temporal-proposal-in-javascriptcore/",
       "title": "Implementing the Temporal proposal in JavaScriptCore",
       "description": "Image source For the past year, I've been working on implementing the Temporal proposal for date and time handling in JavaScript, in JavaScriptCore (JSC). JavaScriptCore is the JavaScript engine that's part of the WebKit browser engine. When I started, Temporal was partially implemented, with support for the Duration , PlainDate , PlainDateTime , and Instant types. However, many test262 tests related to Temporal didn't pass, and there was no support for PlainMonthDay , PlainYearMonth , or ZonedD",
       "date": "2026-02-02",
-      "topics": []
+      "topics": [],
+      "description_html": "<p><em><a href=\"https://www.publicdomainpictures.net/en/view-image.php?image=10690&amp;picture=prague-astronomical-clock-detail\">Image source</a></em></p> <p>For the past year, I've been working on implementing the <a href=\"https://tc39.es/proposal-temporal/docs/\">Temporal</a> proposal for date and time handling in JavaScript, in JavaScriptCore (JSC). JavaScriptCore is the JavaScript engine that's part of the WebKit browser engine. When I started, Temporal was partially implemented, with support for the <code>Duration</code>, <code>PlainDate</code>, <code>PlainDateTime</code>, and <code>Instant</code> types. However, many <a href=\"https://github.com/tc39/test262\">test262</a> tests related to Temporal didn't pass, and there was no support for <code>PlainMonthDay</code>, <code>PlainYearMonth</code>, or <code>ZonedDateTi…</code></p>"
     }
   ]
 }

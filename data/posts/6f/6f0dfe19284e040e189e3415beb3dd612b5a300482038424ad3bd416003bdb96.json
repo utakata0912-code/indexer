@@ -10,7 +10,8 @@
         "public-key-crypto",
         "tls",
         "elliptic-curves"
-      ]
+      ],
+      "description_html": " <img src=\"https://blog.hboeck.de/uploads/dice-numbers.serendipityThumb.jpg\" alt=\"Dice\">Recently, it was discovered that the <a href=\"https://emudhra.we-have-a-problem.com/\">private keys belonging to multiple issuing certificates from the certificate authority eMudhra were insecure</a>. While there have been plenty of security incidents affecting WebPKI certificate authorities in the past, something like that has never happened before: a full compromise of private keys able to issue trusted web certificates.<br><br> The issue itself is easy to understand. The affected keys use the ECDSA algorithm, a commonly used signature algorithm based on…"
     },
     {
       "link": "https://blog.hboeck.de/archives/909-Mixing-up-Public-and-Private-Keys-in-OpenID-Connect-deployments.html",
@@ -21,7 +22,8 @@
         "single-sign-on",
         "public-key-crypto",
         "security-keys"
-      ]
+      ],
+      "description_html": " <img src=\"https://blog.hboeck.de/uploads/keyelectronic.svg\" alt=\"Key Icon\">I am developing a tool to check cryptographic public keys for known vulnerabilities called <a href=\"https://badkeys.info/\">badkeys</a>. During the Q&amp;A session of a presentation <a href=\"https://media.ccc.de/v/god2024-56276-the-debian-openssl-bug-and\">about badkeys at the German OWASP Day</a>, I was asked whether I had ever used badkeys to check cryptographic keys in OpenID Connect setups. I had not until then.<br> <br> OpenID Connect is a single sign-on protocol that allows web pages to offer logins via other services. Whenever you see a web page that offers logins via, e.g., your Google or Facebook account, the tec…"
     },
     {
       "link": "https://blog.hboeck.de/archives/908-Private-Keys-in-the-Fortigate-Leak.html",
@@ -30,7 +32,8 @@
       "date": "2025-01-17",
       "topics": [
         "public-key-crypto"
-      ]
+      ],
+      "description_html": " <img src=\"https://blog.hboeck.de/uploads/keyring.svg\" alt=\"Keys\">A few days ago, a download link for a leak of configuration files for Fortigate/Fortinet devices was posted on an Internet forum. It appears that the data was collected in 2022 due to a security vulnerability known as CVE-2022-40684. According to a <a href=\"https://www.fortinet.com/blog/psirt-blogs/update-regarding-cve-2022-40684\">blog post by Fortinet in 2022</a>, they were already aware of active exploitation of the issue back then. It was first <a href=\"https://www.heise.de/en/news/Unknown-group-releases-Fortinet-config-files-and-VPN-passwords-to-the-darknet-10244238.html\">reported by heise</a>, a <a href=\"https://doublepulsar.com/2022-zero-day-was-used-to-raid-fortigate-firewall-configs-somebody-just-released-them-a7a74e0b0c7f\">post by Kevin Beaumont</a> contains further info.<br><br><img src=\"https://ssl-vg03.met.vgwort.de/na/38f23234f602490cb9bd474524bd01e5\" alt=\"\"> What has not been widely recognized is that this leak also contains T…"
     }
   ]
 }
