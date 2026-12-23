@@ -6,7 +6,8 @@
       "title": "Mittagstische in Freiburg",
       "description": "Name URL Hinweise Cafe Auszeit Fehlt Wiehre, Di/Mi geschlossen Cafe Atlantik https://www.cafe-atlantik.de/index.php/wochenkarte Chada Ramen Fehlt Delicatessa https://delicatessa-freiburg.de/mittagstisch/ Curryhouse Fehlt Di–Fr zuka solicafé / Haus der Jugend https://zlev.de/essen-trinken/zusammen-kaffee/wochenmenue Chang Thaiküche Fehlt Markthalle Fehlt Schloss-Cafe https://schlosscafe-freiburg.de/mittagstisch/ Lollo https://www.lollo-freiburg.de/menkarte 14–15 € Kreuzeck http://www.kreuzeck-wir",
       "date": "2026-08-24",
-      "topics": []
+      "topics": [],
+      "description_html": "<table> <thead> <tr> <th>Name</th> <th>URL</th> <th>Hinweise</th> </tr> </thead> <tbody> <tr> <td>Cafe Auszeit</td> <td><strong>Fehlt</strong></td> <td>Wiehre, Di/Mi geschlossen</td> </tr> <tr> <td>Cafe Atlantik</td> <td><a href=\"https://www.cafe-atlantik.de/index.php/wochenkarte\">https://www.cafe-atlantik.de/index.php/wochenkarte</a></td> <td></td> </tr> <tr> <td>Chada Ramen</td> <td><strong>Fehlt</strong></td> <td></td> </tr> <tr> <td>Delicatessa</td> <td><a href=\"https://delicatessa-freiburg.de/mittagstisch/\">https://delicatessa-freiburg.de/mittagstisch/</a></td> <td></td> </tr> <tr> <td>Curryhouse</td> <td><strong>Fehlt</strong></td> <td>Di–Fr</td> </tr> <tr> <td>zuka solicafé / Haus der Jugend</td> <td><a href=\"https://zlev.de/essen-trinken/zusammen-kaffee/wochenmenue\">https://zlev.de/essen-trinken/zusammen-kaffee/wochenmenue</a></td> <td></td> </tr> <tr> <td>Chang Thaiküche</td> <td><strong>Fehlt</strong></td> <td></td> </tr> <tr> <td>Markthalle</td> <td><strong>Fehlt</strong></td> <td></td> </tr> <tr> <td>Schloss-Cafe</td> <td><a href=\"https://schlosscafe-freiburg.de/mittagstisch/\">https://schlosscafe-freiburg.de/mittagstisch/</a></td> <td></td> </tr> <tr> <td>Lollo</td> <td><a href=\"https://www.lollo-freiburg.de/menkarte\">https://www.lollo-freiburg.de/menkarte</a></td> <td>14–15 €</td> </tr> <tr> <td>Kreuzeck</td> <td><a href=\"http://www.kreuzeck-wirtshaus.de/\">http://www.kreuzeck-wir…</a></td></tr></tbody></table>"
     },
     {
       "link": "https://maxammann.org/posts/2026/08/specialized-tcu/",
@@ -15,14 +16,16 @@
       "date": "2026-08-21",
       "topics": [
         "reverse-engineering"
-      ]
+      ],
+      "description_html": "<p>I got my hands on a broken Specialized TCU. The TCU is the controller of a Specialized e-bike, and this one is from a 2020/2021 Levo model. That means the device I looked at does not feature a touch screen. In this blog post I reverse engineer the TCU hardware and test whether the STM32 can be dumped. It turns out that the specific STM32 model is vulnerable to a well-known attack that abuses left-over state after a reboot and makes it possible to dump the flash contents.</p>"
     },
     {
       "link": "https://maxammann.org/teardowns/comfast/",
       "title": "Comfast",
       "description": "Teardown of a Comfast device.",
       "date": "2026-07-31",
-      "topics": []
+      "topics": [],
+      "description_html": "<p>Teardown of a Comfast device.</p>"
     }
   ]
 }

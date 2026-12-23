@@ -9,7 +9,8 @@
       "topics": [
         "build-systems",
         "software-libraries"
-      ]
+      ],
+      "description_html": " <h1></h1> <p><strong>TL;DR:</strong> <em>Some times, usually when you are not using the default build flags you can easily fall in the situation were you got fails to link the WebKit libs with <code>undefined reference</code> errors caused by missing <code>#include</code> directives in <code>.cpp</code> files. This post describes how I manage the situation to identify the missing headers in the correct files and fix it.</em></p> <h2>The failure</h2> <p>The build fails at the end of the comilation, in the linker:</p> <pre><code>undefined reference to `WebCore::Document::page() const'undefined reference…</code></pre>"
     },
     {
       "link": "https://http503.gvatas.in/2025/12/16/verifying-arm-vs-thumb2-instruction-sets-in-elf-binaries/",
@@ -18,7 +19,8 @@
       "date": "2025-12-16",
       "topics": [
         "binaries"
-      ]
+      ],
+      "description_html": " <p> </p> <p>When working with embedded Linux systems, in ARM-based boards, sometimes you need to determine whether a binary was compiled with ARM or THUMB2 instruction sets. This is a quick reference guide for checking this without relying on heavy tools like <code>readelf</code> or <code>objdump</code>.</p> <h2>The Core Concept</h2> <p>ARM uses a clever <a href=\"https://stackoverflow.com/questions/32278382/how-to-know-if-arm-or-thumb-mode-at-entry-point-of-program\">trick</a> to distinguish between ARM and THUMB mode: <strong>the least significant bit (LSB) of the entry point address</strong>. If it’s odd (LSB = 1), the binary uses THUMB. If it’s even (LSB = 0), it uses ARM. This…</p>"
     },
     {
       "link": "https://http503.gvatas.in/2024/12/06/building-a-rack-for-embedded-boards-management-part-iii-poe-management/",
@@ -28,7 +30,8 @@
       "topics": [
         "electronics",
         "ethernet"
-      ]
+      ],
+      "description_html": " <p>In previous posts, I detailed the construction of a rack for managing embedded boards:</p> <ul> <li><a href=\"https://http503.gvatas.in/2024/11/18/building-a-sustainable-rack-for-embedded-boards-management/\">Building a Sustainable Rack for Embedded Boards Management</a></li> <li><a href=\"https://http503.gvatas.in/2024/11/30/building-a-rack-for-embedded-boards-management-part-ii/\">Building a Rack for Embedded Boards Management. Part II.</a></li> </ul> <p>A critical aspect of this setup is the ability to remotely control the power cycling of the boards. To achieve this, I utilized the <a href=\"https://github.com/jonbulica99/zyxel-poe-manager\"><strong>zyxel-poe-manager</strong></a>, a convenient Python script that manages the Power over Ethernet (PoE) ports on Zyxel GS1900 series switches.</p> <p><strong>Why zyxel-poe-manager?</strong></p> <p>The Zyxel GS19…</p>"
     }
   ]
 }

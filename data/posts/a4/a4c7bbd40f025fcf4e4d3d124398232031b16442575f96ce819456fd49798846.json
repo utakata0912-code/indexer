@@ -7,8 +7,10 @@
       "description": "For proper rendering of code blocks, math, and interactive elements, read this post on the website . Ever since the v2 rewrite, vulpea's documentation has said that database synchronisation is asynchronous. That was, let's be honest, a lie. A well-intentioned lie - the scheduling was asynchronous - but when the timer fired, all the actual work ran on the main thread, and Emacs froze for as long as your file took to index. For most notes that's a few milliseconds and nobody notices. Then someone",
       "date": "2026-07-06",
       "topics": [
-        "syncing"
-      ]
+        "syncing",
+        "storage-writes"
+      ],
+      "description_html": "<p><em>For proper rendering of code blocks, math, and interactive elements, <a href=\"https://www.d12frosted.io/posts/2026-07-06-vulpea-async-sync\">read this post on the website</a>.</em></p><p>Ever since the v2 rewrite, vulpea's documentation has said that database synchronisation is asynchronous. That was, let's be honest, a lie. A well-intentioned lie - the <em>scheduling</em> was asynchronous - but when the timer fired, all the actual work ran on the main thread, and Emacs froze for as long as your file took to index. For most notes that's a few milliseconds and nobody notices. Then someone sh…</p>"
     },
     {
       "link": "https://www.d12frosted.io/posts/2026-06-30-vulpea-schemas",
@@ -18,7 +20,8 @@
       "topics": [
         "data-modeling",
         "note-taking"
-      ]
+      ],
+      "description_html": "<p><em>For proper rendering of code blocks, math, and interactive elements, <a href=\"https://www.d12frosted.io/posts/2026-06-30-vulpea-schemas\">read this post on the website</a>.</em></p><p>First, in plain terms, because \"schema\" sounds heavier than it is: this is a way to write down what a <em>kind</em> of note should look like (which fields it should have, of what type, which are required) and then check your notes against that. If you keep notes as structured data, wines, books, people, projects, it's a nudge to keep them filled in and consistent, and a quick way to find the ones that have…</p>"
     },
     {
       "link": "https://www.d12frosted.io/posts/2026-06-29-chasing-a-github-429",
@@ -27,7 +30,8 @@
       "date": "2026-06-29",
       "topics": [
         "github"
-      ]
+      ],
+      "description_html": "<p><em>For proper rendering of code blocks, math, and interactive elements, <a href=\"https://www.d12frosted.io/posts/2026-06-29-chasing-a-github-429\">read this post on the website</a>.</em></p><p>It started, as these things do, with a quiet failure. My <code>elpa-mirror</code> cron had stopped pushing snapshots, and when I went looking I found red X's spreading across the CI of almost every Emacs project I maintain. None of them had changed. The world around them had.</p> <p>This is the story of a single HTTP 429, what it actually meant, and how chasing it turned into a small published Action, a fleet-wide spr…</p>"
     }
   ]
 }

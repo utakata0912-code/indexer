@@ -8,7 +8,8 @@
       "date": "2026-08-29",
       "topics": [
         "http"
-      ]
+      ],
+      "description_html": "<p>Let's compare an excerpt from <a href=\"https://www.rfc-editor.org/info/rfc2616/#section-13.3.3:~:text=value%2E%20or%20%2D-,The,value%2E\">RFC 2616 section 13.3.3</a> to the equivalent one in <a href=\"https://www.rfc-editor.org/info/rfc9110/#section-8.8.2:~:text=or%C2%B6-,The%20validator%20is%20being,unlikely%2E%C2%B6\">RFC 9110 section 8.8.2</a>. </p> <p>RFC 2616, from 1999, has the following to say:</p> <blockquote><ul><li>The validator is being compared by an intermediate cache to the validator stored in its cache entry for the entity, and</li> <li>That cache entry includes a Date value, which gives the time when the origin server sent the original response, and</li> <li>The presented Last-Modified time is at least 60 seconds before the Date value.</li></ul> </blockquote> <p>A bit wordy, like most RFCs, but it…</p>"
     },
     {
       "link": "https://paper.wf/binarycat/git-how-to-fetch-a-remote-branch",
@@ -17,14 +18,16 @@
       "date": "2025-05-27",
       "topics": [
         "git"
-      ]
+      ],
+      "description_html": "<p>Yet Another Guide because existing ones don't work with shallow clones. </p> <p>To fetch a specific remote branch and associate it with a local branch, use <code>git fetch REMOTE_NAME REMOTE_BRANCH:LOCAL_BRANCH</code>.</p> <p>This should work with all repos, including shallow repos.</p> <p><a href=\"https://paper.wf/binarycat/tag:git\">#git</a> <a href=\"https://paper.wf/binarycat/tag:tutorial\">#tutorial</a></p> <p>You can follow this blog <a href=\"https://paper.wf/binarycat/feed/\">via its RSS feed</a> or by searching for <a href=\"https://paper.wf/@/binarycat@paper.wf\">@binarycat@paper.wf</a> on your Mastodon/ActivityPub instance.</p> "
     },
     {
       "link": "https://paper.wf/binarycat/safe-delayed-initialization-for-lifetime-extension",
       "title": "Safe Delayed Initialization for Lifetime Extension",
       "description": "A niche programming pattern to satisfy the borrow checker. Many Rust programmers don't know the exact semantics of let : A variable in let must be assigned at least once in each control-flow path it is used in (exactly once if it is not declared mut ). This means we don't have to initialize variables if we don't use them: fn main() { let _x: u8; // never assigned a value } On its own, this isn't very helpful, but it gets slightly less useless when we combine it with conditional control flow: use",
       "date": "2025-03-21",
-      "topics": []
+      "topics": [],
+      "description_html": "<p>A niche programming pattern to satisfy the borrow checker. </p> <p>Many Rust programmers don't know the exact semantics of <code>let</code>:</p> <p>A variable in <code>let</code> must be assigned at least once in each control-flow path it is used in (exactly once if it is not declared <code>mut</code>).</p> <p>This means we don't have to initialize variables if we don't use them:</p> <pre><code>fn main() {\n    let _x: u8; // never assigned a value\n}\n</code></pre> <p>On its own, this isn't very helpful, but it gets slightly less useless when we combine it with conditional control flow:</p> <pre><code>use r…</code></pre>"
     }
   ]
 }

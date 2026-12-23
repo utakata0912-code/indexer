@@ -2,13 +2,22 @@
   "url": "https://elkraneo.com/rss/",
   "posts": [
     {
+      "link": "https://elkraneo.com/phoeve-solstice-helsinki-adelaide/",
+      "title": "1 Solstice, 2 Challenges: Cleaning Up Real 3D City Data",
+      "description": "🤓 TL;DR: For December 21, we built two new cities for Phoeve at opposite ends of the solstice sun: Helsinki (60.2° N, winter snow) and Adelaide (34.9° S, northern summer sun). Along the way, contact sheets caught decimated triangles and missing party walls that passed every automated check, pushing us to wire up CClipper2 planar reconstruction, and a four-way art bakeoff ended with us rendering the final App Store Event artwork natively in Shapemoss . Why two cities for December 21 Phoeve ships",
+      "date": "2026-12-21",
+      "topics": [],
+      "description_html": "🤓<b><strong>TL;DR:</strong></b> For December 21, we built two new cities for <a href=\"https://playphoeve.com/?ref=elkraneo.com\">Phoeve</a> at opposite ends of the solstice sun: Helsinki (60.2° N, winter snow) and Adelaide (34.9° S, northern summer sun). Along the way, contact sheets caught decimated triangles and missing party walls that passed every automated check, pushing us to wire up <code>CClipper2</code> planar reconstruction, and a four-way art bakeoff ended with us rendering the final App Store Event artwork natively in <a href=\"https://shapemoss.com/?ref=elkraneo.com\">Shapemoss</a>.<h2>Why two cities for December 21</h2><img src=\"https://elkraneo.com/content/images/2026/12/solstice-event-card-1920x1080-15.png\" alt=\"1 Solstice, 2 Challenges: Cleaning Up Real 3D City Data\"><p>Phoeve ships with…</p>"
+    },
+    {
       "link": "https://elkraneo.com/realitybox3d/",
       "title": "RealityBox3D",
       "description": "TL;DR: RealityBox3D runs Box3D inside RealityKit using components named after RealityKit's own physics conventions: B3PhysicsBodyComponent where you would write PhysicsBodyComponent , B3CollisionComponent , B3PhysicsRevoluteJoint , entity.b3.applyLinearImpulse , and so on... Erin Catto announced Box3D some months ago as the 3D fork of Box2D. Box3D brings some interesting features that are not currently exposed in RealityKit, such as substeps, continuous collision for bullets, rolling resistance,",
       "date": "2026-11-11",
       "topics": [
         "3d-graphics"
-      ]
+      ],
+      "description_html": "<img src=\"https://elkraneo.com/content/images/2026/11/RealityBox3D--b--1.png\" alt=\"RealityBox3D\"><p>TL;DR: RealityBox3D runs <a href=\"https://github.com/erincatto/box3d?ref=elkraneo.com\">Box3D</a> inside RealityKit using components named after RealityKit's own physics conventions: <code>B3PhysicsBodyComponent</code> where you would write <code>PhysicsBodyComponent</code>, <code>B3CollisionComponent</code>, <code>B3PhysicsRevoluteJoint</code>, <code>entity.b3.applyLinearImpulse</code>, and so on...</p><p>Erin Catto <a href=\"https://box2d.org/posts/2026/06/announcing-box3d/?ref=elkraneo.com\">announced</a> Box3D some months ago as the 3D fork of Box2D. Box3D brings some interesting features that are not currently exposed in RealityKit, such as substeps, continuous collision for bullets, rolling resistance, and…</p>"
     },
     {
       "link": "https://elkraneo.com/realitysdfphysics/",
@@ -16,16 +25,10 @@
       "description": "Real-Time Collision Handling for Signed Distance Fields via Caching and Importance Sampling is Chris Giles and Sheldon Andrews' PG 2026 paper: every rigid body is a signed distance field (SDF), so gears, spikes, chairs, and concave objects collide with much more precision without being cut into convex pieces. RealityKit's physics only lets moving bodies have convex shapes ( mesh colliders are static only), so we ported the reference implementation to see it running in RealityKit. In the RealityK",
       "date": "2026-10-23",
       "topics": [
-        "physics",
+        "reality",
         "geometry"
-      ]
-    },
-    {
-      "link": "https://elkraneo.com/selection-effects-realitykit/",
-      "title": "Selection Effects for RealityKit",
-      "description": "TL;DR: a consolidated way of expressing selections, entity.components.set(SelectionEffectComponent()) , extensible effects, and a RealityKit crash workaround. Context: RealityKit Outline Selection : three passes, one PostProcessEffect , which became an SPM package, the original PostProcessOutline effect, and extended to give ARView support (after Richard Hasson's feedback). A library that worked across our projects, but using it felt off: you kept a renderer in @State , subscribed to every frame",
-      "date": "2026-10-21",
-      "topics": []
+      ],
+      "description_html": "<img src=\"https://elkraneo.com/content/images/2026/10/RealitySDFPhysics.png\" alt=\"RealitySDFPhysics\"><p><a href=\"https://savant117.github.io/sdf-dcd-demo/?ref=elkraneo.com\">Real-Time Collision Handling for Signed Distance Fields via Caching and Importance Sampling</a> is Chris Giles and Sheldon Andrews' PG 2026 paper: every rigid body is a <a href=\"https://en.wikipedia.org/wiki/Signed_distance_function?ref=elkraneo.com\">signed distance field</a> (SDF), so gears, spikes, chairs, and concave objects collide with much more precision without being cut into convex pieces. RealityKit's physics only lets moving bodies have convex shapes (<a href=\"https://developer.apple.com/documentation/realitykit/shaperesource/generatestaticmesh(from:)?ref=elkraneo.com\">mesh colliders</a> are static only), so we ported the <a href=\"https://github.com/savant117/sdf-dcd-demo?ref=elkraneo.com\">reference implementation</a> to see it running in RealityKit.</p><p>In the <a href=\"https://elkraneo.com/realitykit-outline-selection/\">RealityKit…</a></p>"
     }
   ]
 }

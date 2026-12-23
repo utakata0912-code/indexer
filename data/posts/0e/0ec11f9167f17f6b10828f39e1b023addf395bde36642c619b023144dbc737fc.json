@@ -8,7 +8,8 @@
       "date": "2026-08-06",
       "topics": [
         "ui-components"
-      ]
+      ],
+      "description_html": "<p>Before diving into what <code>Render Props Pattern</code> is, understanding what<code>Props</code> in React is crucial.</p> <p>Props (short for properties) are a way to pass data from a parent component to a child component. It is a means by which the parent communicates and controls the child component.</p> <p>For example:</p> <pre><code>function Greeting(props) { \n    return &lt;h1&gt;Hello, {props.name}&lt;/h1&gt;\n}\n</code></pre> <p>The <code>&lt;Greeting /&gt;</code> component is asking the name in order to display which can be passed like this:</p> <pre><code>&lt;Greeting name=\"Raj\" /&gt;\n</code></pre> <p>The output will be:</p> <blockquote> <p>Hello, R…</p></blockquote>"
     },
     {
       "link": "https://letslearn.hashnode.dev/understanding-controlled-and-uncontrolled-components-in-react",
@@ -18,7 +19,8 @@
       "topics": [
         "ui-components",
         "state-management"
-      ]
+      ],
+      "description_html": "<p>Handling form is an integral part in React as most web apps rely a lot on the user input. React provides two approaches of handling form. They are via:</p> <ul> <li><p>Controlled component</p> </li> <li><p>Uncontrolled component</p> </li> </ul> <p>Each method has their own pros and cons. Lets discuss them now</p> <h2>🔆 Controlled Component</h2> <p>A component is called controlled when it is entirely <strong>controlled</strong> by <strong>React’s</strong> state.</p> <blockquote> <p>Read more about state on this <a href=\"https://letslearn.hashnode.dev/understanding-state-in-react-the-backbone-of-dynamic-uis\">link</a></p> </blockquote> <p>For example: whenever we create any input field or text area, their value comes from <strong>state</strong>.</p> <p>When stat…</p>"
     },
     {
       "link": "https://letslearn.hashnode.dev/git-crash-course-branch-naming-and-commit-messages",
@@ -27,7 +29,8 @@
       "date": "2025-12-13",
       "topics": [
         "git"
-      ]
+      ],
+      "description_html": "<p>Recently, someone pointed out that my commit messages weren’t industry standard. While I was following proper branching rules in my professional work, my commit messages themselves were quite random.</p> <p>That feedback pushed me to explore what the industry actually considers best practice for branching and commit messages. As a result, this article came to life.</p> <p><strong>So, lets get started ➡️</strong> .</p> <h2>↳ Branch naming - The Golden Rule</h2> <pre><code>&lt;type&gt;/&lt;short-description&gt;\n</code></pre> <h3>Common branch types</h3> <table> <thead> <tr> <td><strong>Type</strong></td><td><strong>When to use</strong></td></tr> </thead> <tbody> <tr> <td><code>feature/</code></td><td>New feat…</td></tr></tbody></table>"
     }
   ]
 }

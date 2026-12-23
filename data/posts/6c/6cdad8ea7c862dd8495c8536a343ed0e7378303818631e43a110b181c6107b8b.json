@@ -2,6 +2,14 @@
   "url": "https://www.markloveless.net/blog?format=rss",
   "posts": [
     {
+      "link": "https://www.markloveless.net/blog/2026/12/21/smart-choices",
+      "title": "Smart Choices",
+      "description": "Photo by Jakub Żerdzicki on Unsplash How does one who is involved in tech use the so-called “smart” devices in a safe way? If I - a security person - am so smart then why do I have all of this crap in my home at all? I am asked these questions a lot by nerds and non-nerds alike, so I thought I’d address things. My answers are “current” as of this blog posting, I am well aware that things can change over time. Why “Smart”? Why even get involved with smart tech since it often contains security fla",
+      "date": "2026-12-21",
+      "topics": [],
+      "description_html": " <img alt=\"\" src=\"https://images.squarespace-cdn.com/content/v1/5beb0d02f407b4869975cf7b/f4d5a2fb-bc53-4a34-b852-e4487148106b/jakub-zerdzicki-_0T3hgs3lig-unsplash.jpg?format=1000w\"> <p><em>Photo by </em><a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\"><em>Jakub Żerdzicki</em></a><em> on </em><a href=\"https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-table-_0T3hgs3lig?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\"><em>Unsplash</em></a></p> <p>How does one who is involved in tech use the so-called “smart” devices in a safe way? If I - a security person - am so smart then why do I have all of this crap in my home at all? I am asked these questions a lot by nerds and non-nerds alike, so I thought I’d address things. My answers are “current” as of this blog posting, I am well aware that things can change over time.</p><h3>Why “Smart”?</h3><p>Why even get involved with smart tech since it often contains security flaws…</p>"
+    },
+    {
       "link": "https://www.markloveless.net/blog/2026/12/10/installing-wireguard-quantum-safe-edition",
       "title": "Installing WireGuard - Quantum Safe Edition",
       "description": "Photo by Sasun Bughdaryan on Unsplash This revises my May 2024 WireGuard setup so recorded traffic can't be decrypted later by a quantum computer. In theory. I mean, let's forget about the fact that my adversary would have to have a quantum computer capable of doing it and manage to man-in-the-middle my VPN traffic. Also, if you look at some of my recent blog posts you've noticed that my SSH and TLS traffic is post quantum safe and that's pretty much all that's run over my VPN tunnel. Regardless",
@@ -9,8 +17,9 @@
       "topics": [
         "vpn",
         "cryptography",
-        "tls"
-      ]
+        "post-quantum"
+      ],
+      "description_html": " <img alt=\"\" src=\"https://images.squarespace-cdn.com/content/v1/5beb0d02f407b4869975cf7b/6038011d-70d8-4496-8d89-1a17e44935a0/sasun-bughdaryan-WUJmdr8pNwk-unsplash.jpg?format=1000w\"> <p><em>Photo by </em><a href=\"https://unsplash.com/@sasun1990?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\"><em>Sasun Bughdaryan</em></a><em> on </em><a href=\"https://unsplash.com/photos/a-combination-lock-rests-on-a-computer-keyboard-WUJmdr8pNwk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\"><em>Unsplash</em></a></p> <p>This revises my <a href=\"https://www.markloveless.net/blog/2024/5/14/installing-wireguard\">May 2024 WireGuard setup</a> so recorded traffic can't be <a href=\"https://en.wikipedia.org/wiki/Harvest_now,_decrypt_later\">decrypted later</a> by a quantum computer. In theory. I mean, let's forget about the fact that my adversary would have to have a quantum computer capable of doing it <em>and</em> manage to man-in-the-middle my VPN traffic. Also, if you look at some of my recent blog posts you've noticed that my SSH and TLS traffic is post quantum safe and that's pretty much all that's run over my VPN tunnel. <em>Regardless</em>…</p>"
     },
     {
       "link": "https://www.markloveless.net/blog/2026/12/1/q-day-prep",
@@ -19,20 +28,9 @@
       "date": "2026-12-01",
       "topics": [
         "post-quantum",
-        "elliptic-curves",
-        "quantum"
-      ]
-    },
-    {
-      "link": "https://www.markloveless.net/blog/2026/11/11/minor-compromise",
-      "title": "Minor Compromise",
-      "description": "Photo by Kaysha on Unsplash A few weeks ago I was subject to what I deem to be a minor compromise - it seems my credit card had a fraudulent charge added. This has happened once before, and like the previous time this was likely a site where I had used my credit card had been breached. Initial Signs I received an email stating that my order for a “new iPhone” was being processed. While I had recently purchased a new iPhone, per the email this was a completely different order which did not have t",
-      "date": "2026-11-11",
-      "topics": [
-        "fraud",
-        "customer-service",
-        "iphone"
-      ]
+        "elliptic-curves"
+      ],
+      "description_html": " <img alt=\"\" src=\"https://images.squarespace-cdn.com/content/v1/5beb0d02f407b4869975cf7b/ba60135e-8309-4822-847e-1d45c725db64/rack-2026-nov.jpg?format=1000w\"> <p><em>The rack as of late November 2026. You can see Daemon, Rigor-mortis, Talon, The Vortex, and Blackhole. There are other servers and devices in the rack as well as plenty of other servers and devices outside of the rack. Fun stuff.</em> </p> <p><em>Edit: This was written and set to automatically publish before the Anthropic announcement about attacks on quantum-safe algorithms (see </em><a href=\"https://cirg.org/statements/1/\"><em>here</em></a><em>) however I still deem post quantum cryptography to be safe. It also has the side effect of addressing the more </em><a href=\"https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\"><em>recent concerns</em></a><em> ab…</em></p>"
     }
   ]
 }

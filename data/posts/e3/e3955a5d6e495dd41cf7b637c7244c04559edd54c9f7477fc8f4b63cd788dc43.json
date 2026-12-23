@@ -9,7 +9,8 @@
       "topics": [
         "django",
         "https"
-      ]
+      ],
+      "description_html": "<p>A no-fluff deployment runbook for getting a Cookiecutter Django project live on DigitalOcean using Docker and Traefik. Covers the full path from droplet provisioning to a working production deployment with SSL, plus the gotchas I keep hitting.</p> <h2>Pre-flight Checklist</h2> <p>Before touching the droplet, confirm:</p> <ul> <li><p>Cookiecutter Django project generated locally with <strong>production = Docker</strong>, <strong>Traefik</strong> (or Nginx), <strong>Postgres</strong>, and your email backend of choice (Mailgun, SendGrid, Anymail, etc.)</p> </li> <li><p>Project pushed to a <strong>private…</strong></p></li></ul>"
     },
     {
       "link": "https://blog.vicentereyes.org/automating-cloudflare-warp-based-on-wifi-ssid-linux-guide",
@@ -17,9 +18,10 @@
       "description": "If you’re switching between networks with different trust levels—home, café, coworking space—you probably don’t want your VPN behavior to be static. This guide walks through a clean, system-level way to automatically connect or disconnect Cloudflare WARP depending on your WiFi network name (SSID) using NetworkManager on Linux. 🧠 Why This Matters Not all networks are equal: 🏠 Trusted WiFi (Home) → You may not need WARP ☕ Public WiFi → You definitely want WARP 🏢 Office networks → Might conflict wi",
       "date": "2026-05-06",
       "topics": [
-        "vpn",
-        "cloudflare"
-      ]
+        "cloudflare",
+        "vpn"
+      ],
+      "description_html": "<p>If you’re switching between networks with different trust levels—home, café, coworking space—you probably don’t want your VPN behavior to be static.</p> <p>This guide walks through a clean, system-level way to <strong>automatically connect or disconnect Cloudflare WARP depending on your WiFi network name (SSID)</strong> using NetworkManager on Linux.</p> <h2>🧠 Why This Matters</h2> <p>Not all networks are equal:</p> <ul> <li><p>🏠 <strong>Trusted WiFi (Home)</strong> → You may not need WARP</p> </li> <li><p>☕ <strong>Public WiFi</strong> → You <em>definitely</em> want WARP</p> </li> <li><p>🏢 <strong>Office networks</strong> → Might conflict wi…</p></li></ul>"
     },
     {
       "link": "https://blog.vicentereyes.org/hunting-disk-hogs-on-ubuntu-a-shell-script-for-finding-the-largest-files",
@@ -29,7 +31,8 @@
       "topics": [
         "file-search",
         "disk-space"
-      ]
+      ],
+      "description_html": "<h2><strong>Why this script exists</strong></h2> <p>If you've ever watched your free disk space quietly shrink over a few weeks of active development, you know the feeling: yesterday you had plenty of headroom, today your IDE is yelling about low disk space, and you have no idea what ate the difference. Active Node.js and Python projects are especially good at this — <code>node_modules</code>, build caches, <code>.next</code> directories, virtual environments, and compiled artifacts accumulate silently with every install and every build.</p> <p>This articl…</p>"
     }
   ]
 }

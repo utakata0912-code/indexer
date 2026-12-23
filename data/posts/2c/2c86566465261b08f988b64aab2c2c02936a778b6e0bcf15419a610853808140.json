@@ -9,7 +9,8 @@
       "topics": [
         "tls",
         "elliptic-curves"
-      ]
+      ],
+      "description_html": " <p> This week we learned that <a href=\"https://words.filippo.io/nsa-advisory/\">256-bit elliptic curve cryptography is most likely broken</a>. That includes P-256, the only 256-bit elliptic curve used in publicly-trusted SSL certificates. Consequentially, a lot of people have been replacing their P-256 certificates with P-384 or RSA certificates, including over the weekend. </p> <p> If you have nothing better to do this weekend than rekey certificates, it doesn't hurt, but it doesn't help either. That's because web browsers will continue to trust P-256 certific…</p>"
     },
     {
       "link": "https://www.agwa.name/blog/post/monitoring_go_modules_without_noise",
@@ -18,7 +19,8 @@
       "date": "2026-10-06",
       "topics": [
         "golang"
-      ]
+      ],
+      "description_html": " <p> You can protect the users of your Go modules from supply chain attacks, such as a compromise of your GitHub account, by monitoring Go's <a href=\"https://sum.golang.org/\">checksum database (sumdb)</a>. Since the go command won't install a module unless its checksum is published in the sumdb, monitoring the sumdb lets you discover unauthorized versions of your modules. Since the sumdb is a <a href=\"https://transparency.dev/\">transparency log</a>, you can even detect if Google themselves go rogue and publish a malicious version of your module. Although you can only detect, n…</p>"
     },
     {
       "link": "https://www.agwa.name/blog/post/macos_cant_clone_dumb_git_repos_over_http2",
@@ -27,7 +29,8 @@
       "date": "2026-09-24",
       "topics": [
         "git"
-      ]
+      ],
+      "description_html": " <p> Try the following Git clone with libcurl 8.7.1 (which happens to be the version shipped in macOS 14.6 and newer) and it fails or hangs: </p> git clone https://software.sslmate.com/src/macosgitbug.git <p> Disable HTTP/2 and it works: </p> git clone -c http.version=HTTP/1.1 https://software.sslmate.com/src/macosgitbug.git <p> The <a href=\"https://github.com/curl/curl/issues/13411\">bug</a> is in libcurl 8.7.1's handling of the <code>FAILONERROR</code> option. <code>FAILONERROR</code> tells libcurl to treat unsuccessful HTTP status codes, such as 404, as a request failure. When HTTP/2 is used, the…</p>"
     }
   ]
 }

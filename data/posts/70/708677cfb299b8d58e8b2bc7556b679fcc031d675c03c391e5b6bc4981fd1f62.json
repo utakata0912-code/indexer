@@ -8,7 +8,8 @@
       "date": "2026-11-20",
       "topics": [
         "recording"
-      ]
+      ],
+      "description_html": "<img src=\"https://blog.slackware.nl/just-a-post-to-show-an-embedded-asciicinema-player/ascii-cinema-logo_hu_6e9083f20f47ef6a.png\" alt=\"asciicinema logo\"> <p>I have added an embedded <a href=\"https://asciinema.org/\">asciicinema</a> player to my Hugo-powered blog. This tool plays back recordings which you have made using the ‘<a href=\"https://man7.org/linux/man-pages/man1/script.1.html\">script</a>’ command at your Linux computer.</p> <p>Essentially, the use of ‘<em>script</em>’ goes like this:</p> <p><code>$ script --timing=demo.timing demo.data</code> <code>&lt;run the commands which you want to record inluding the output and the exact timing&gt;</code> <code>$ exit</code></p> <p>The ‘<em>demo.data</em>’ and ‘<em>demo.timing</em>’ files together can be used at your own local prompt to perform a playback if you want that:</p> <p><code>$ scriptreplay --timi…</code></p>"
     },
     {
       "link": "https://blog.slackware.nl/slackware-cloud-server-series-episode-13-blogging-platform/",
@@ -17,7 +18,8 @@
       "date": "2026-11-15",
       "topics": [
         "blogging"
-      ]
+      ],
+      "description_html": "<img src=\"https://blog.slackware.nl/wp-content/uploads/2022/01/slackcloud-1.png\" alt=\"\"> <p>If you are reading this, then you are looking at the result of a migration that kept me busy for a good part of October. Alien Pastures is no longer a WordPress blog. After eighteen years of WordPress (the first post on this blog dates from 2008), every page you see here is a plain HTML file, generated from text files in a git repository, and served by Apache without a single line of PHP or a database query in sight.</p> <p>Why? I was getting tired of patching WordPress and its plugins, of the never-en…</p>"
     },
     {
       "link": "https://blog.slackware.nl/my-libreoffice-packages-stop-using-google-oauth-api-keys/",
@@ -28,7 +30,8 @@
         "oauth",
         "google",
         "office-suites"
-      ]
+      ],
+      "description_html": "<img src=\"https://blog.slackware.nl/my-libreoffice-packages-stop-using-google-oauth-api-keys/Libreoffice-Logo.png\" alt=\"LibreOffice logo\"> <p>Unfortunately, I had to make the decision to remove my personal <a href=\"https://developers.google.com/identity/protocols/oauth2\">Google OAuth API keys</a> from the LibreOffice packages that I build and release for Slackware.</p> <p>During compilation of the <em>libreoffice</em> package, I provide this API key in the build environment, and as a result you can directly read from and write to your Google Drive when editing documents. No local document copies required. This has been my way of building <em>libreoffice</em> for many years. It’s a free service from me to you, and because the vo…</p>"
     }
   ]
 }

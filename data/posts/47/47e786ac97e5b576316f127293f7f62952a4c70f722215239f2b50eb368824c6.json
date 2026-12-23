@@ -10,7 +10,8 @@
         "reverse-engineering",
         "environment-variables",
         "powershell"
-      ]
+      ],
+      "description_html": "<p>TL;DR; Windows goes nuts: most programs, including basic systems ones fail to launch when <code>$PATH</code> environment variable is broken. The error is 0xc0000017 insufficient resources.</p> <p>In this situation if you can manage to launch cmd.exe (<code>C:\\Windows\\System32\\cmd.exe</code>) or any other similar program and temporarily set <code>$PATH</code> to something basic, e.g</p> <blockquote> <p>C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0</p> </blockquote> <p>Then most programs from there are going to run normally, inclu…</p>"
     },
     {
       "link": "https://lostmsu.github.io/UGREEN-FineCam-4K-CM973-modes/",
@@ -21,7 +22,8 @@
         "cameras",
         "images",
         "frame-rate"
-      ]
+      ],
+      "description_html": "<p>USB <code>A108:2240</code>, webcam only supports USB 2.0 High-Speed (video bulk EP wMaxPacketSize=512).</p> <p>MJPEG (format #1):</p> <table> <thead> <tr> <th>Resolution</th> <th>fps</th> </tr> </thead> <tbody> <tr> <td>3840×2160</td> <td>30</td> </tr> <tr> <td>2560×1440</td> <td>30</td> </tr> <tr> <td>1920×1080</td> <td>60, 30</td> </tr> <tr> <td>1280×960</td> <td>60, 30</td> </tr> <tr> <td>1280×720</td> <td>60, 30</td> </tr> <tr> <td>1024×576</td> <td>60, 30</td> </tr> <tr> <td>800×600</td> <td>60, 30</td> </tr> <tr> <td>640×480</td> <td>60, 30</td> </tr> </tbody> </table> <p>Estimated JPEG quality setting ~70.</p> <p>YUY2 uncompressed 16 bpp (format #2):</p> <table> <thead> <tr> <th>Resolution</th> <th>fps</th> </tr> </thead> <tbody> <tr> <td>640×480</td> <td>30</td> </tr> <tr> <td>640×360</td> <td>30</td> </tr> </tbody> </table> <p>No uncompressed mode above 640×480; 1080p60 is MJPEG-only.</p> <p>Quirks: MJPEG format block declares CS_INTERFACE subtype <code>0x06</code> (spec says <code>0x05</code>), so s…</p>"
     },
     {
       "link": "https://lostmsu.github.io/Gemini-2.5-Llama-4-Players/",
@@ -30,7 +32,8 @@
       "date": "2025-05-05",
       "topics": [
         "llms"
-      ]
+      ],
+      "description_html": "<p>See them on the <a href=\"https://trashtalk.borg.games/\">Leaderboard</a>. So far LLaMA is ahead!</p>"
     }
   ]
 }

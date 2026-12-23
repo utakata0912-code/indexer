@@ -9,14 +9,16 @@
       "topics": [
         "postgresql",
         "database-performance"
-      ]
+      ],
+      "description_html": "<p><em>Last updated: February 16, 2026</em></p><p>A lot of the time in database land, our queries are I/O constrained. As such, performance work often involves reducing the number of page reads. Indexes are a prime example, but they don’t solve every issue (a couple of which we’ll now explore).</p><p>The way Postgres handles consistency while serving concurrent queries is by maintaining multiple row versions in both the main part of a table (the “heap”) as well as in the indexes (<a href=\"https://www.postgresql.org/docs/current/mvcc-intro.html\">docs</a>). Old row versions take up space, at…</p>"
     },
     {
       "link": "https://www.pgmustard.com/blog/what-do-index-searches-in-explain-mean",
       "title": "What do the new Index Searches lines in EXPLAIN mean?",
       "description": "Cover photo credit: Diogo Nunes (nature draws indexes pretty well, huh?) In Postgres 18 you’ll now see “Index Searches” lines in EXPLAIN ANALYZE output. If like me you were wondering what those mean exactly, you’re in the right place. The simple case The standard case is “Index Searches: 1” which means a single descent of the index. This may be very efficient, if everything we need is in the same area of the index. It may also be very inefficient, if the entries we need are not colocated, and th",
       "date": "2025-11-10",
-      "topics": []
+      "topics": [],
+      "description_html": "<p><a href=\"https://unsplash.com/@dialex\"><em>Cover photo credit: Diogo Nunes</em></a><em> (nature draws indexes pretty well, huh?)</em></p><p>In Postgres 18 you’ll now see “Index Searches” lines in EXPLAIN ANALYZE output. If like me you were wondering what those mean exactly, you’re in the right place.</p><h2>The simple case</h2><p>The standard case is “Index Searches: 1” which means a single descent of the index. This may be very efficient, if everything we need is in the same area of the index. It may also be very inefficient, if the entries we need are not colocated, and there…</p>"
     },
     {
       "link": "https://www.pgmustard.com/blog/enable-parameters-work-differently-in-postgres-18",
@@ -25,7 +27,8 @@
       "date": "2025-08-07",
       "topics": [
         "postgresql"
-      ]
+      ],
+      "description_html": "<p><em>Photo by </em><a href=\"https://unsplash.com/@elnazasadi?utm_content=creditCopyText&amp;utm_medium=referral&amp;utm_source=unsplash\"><em>Elnaz Asadi</em></a></p><p>Each year I go through the changes and additions to EXPLAIN in the upcoming PostgreSQL major version, to see what we need to add support for in pgMustard.</p><p>There are quite a few EXPLAIN related improvements in PostgreSQL 18! The latest one on my list to look into was a change to how the planner responds to (and communicates the effect of) “enable” parameters. I thought it was pretty interesting, so wanted to share.</p><h2>What are these “enable” parameters</h2><p>Postgres includes a <a href=\"https://www.postgresql.org/docs/current/runtime-config-query.html#RUNTIME-CONFIG-QUERY-ENABLE\">bunch of s…</a></p>"
     }
   ]
 }

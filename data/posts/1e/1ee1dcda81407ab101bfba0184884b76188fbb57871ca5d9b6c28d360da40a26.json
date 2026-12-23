@@ -8,7 +8,8 @@
       "date": "2026-11-15",
       "topics": [
         "python"
-      ]
+      ],
+      "description_html": "<p><a href=\"https://pip-tools.pypa.io\">pip-tools</a> v7.7.0 is out, and it's the first release we've shipped from its new home under the <a href=\"https://www.pypa.io\">Python Packaging Authority</a>. <a href=\"https://github.com/sponsors/sirosen\">Stephen</a> usually writes the release notes and I usually procrastinate plan to write something \"later\". But a move like this doesn't happen every decade (well, almost exactly once a decade), so here's my half of the story.</p> <h2>Nine and a half years of jazz 🎷</h2> <p><a href=\"https://github.com/sponsors/nvie\">Vincent</a> moved pip-tools into <a href=\"https://jazzband.co\">Jazzband</a> back in <a href=\"https://github.com/pypa/pip-tools/issues/447#issuecomment-280703583\">February 2017</a>. Jazzband's idea was simple and kind of radical: anyone who joine…</p>"
     },
     {
       "link": "https://webknjaz.me/prose/google-home-in-exile/",
@@ -19,7 +20,8 @@
         "networking",
         "openwrt",
         "dns"
-      ]
+      ],
+      "description_html": "<h2>A Story of Exile</h2> <blockquote><p><em>It's not <a href=\"https://rfc-annotations.research.icann.org/\">DNS</a></em><br> <em>There's no way it's DNS</em><br> <em>It was DNS but not really, no</em></p> </blockquote> <p>Sometimes you don't mean to exile your smart devices to network purgatory, but your favorite router operating system gives you the power to do it anyway. Here's how I accidentally banished all my Google Home speakers from the internet with a seemingly innocent <a href=\"https://www.rfc-editor.org/rfc/rfc2131\">DHCP</a> configuration change.</p> <h2>The Unwitting Exile Begins</h2> <p>My old Google Home speakers stopped working one day. They'd claim no internet connectivity on any voi…</p>"
     },
     {
       "link": "https://webknjaz.me/prose/ansible-galaxy-reuses-pips-resolvelib/",
@@ -28,7 +30,8 @@
       "date": "2021-02-17",
       "topics": [
         "ansible"
-      ]
+      ],
+      "description_html": "<p>Ever since Ansible Collections got introduced, <code>ansible-galaxy collection install</code> had to somehow figure the whole dependency tree that it's supposed to download and install. The code we had rather entangled. But things are going to change starting <a href=\"https://github.com/ansible/ansible\">ansible-core</a> 2.11. And here's how.</p> <p>One of the <a href=\"https://docs.ansible.com/ansible-core/devel/roadmap/ROADMAP_2_11.html\">items planned for ansible-core v2.11</a> was improving <code>ansible-galaxy collection</code> CLI 💻. The first thing needed was making possible to <a href=\"https://github.com/ansible/ansible/issues/71784\">upgrade collections when using the <code>install</code> subcommand without requiring <code>--for…</code></a></p>"
     }
   ]
 }

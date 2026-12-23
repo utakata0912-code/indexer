@@ -2,22 +2,33 @@
   "url": "https://hajek.no/rss.xml",
   "posts": [
     {
+      "link": "https://hajek.no/posts/2026/local-models-five-days-agent-qa/",
+      "title": "I gave two local models five days to break a live web app",
+      "description": "DeepSeek and Qwen ran five days of QA on a live web app, and about 95% of the findings I sampled were real bugs. The slow part was the wait between a merged fix and a deployed one.",
+      "date": "2026-12-10",
+      "topics": [],
+      "description_html": "DeepSeek and Qwen ran five days of QA on a live web app, and about 95% of the findings I sampled were real bugs. The slow part was the wait between a merged fix and a deployed one."
+    },
+    {
       "link": "https://hajek.no/posts/2026/your-new-vps-answers-on-every-port-until-you-attach-a-firewall/",
       "title": "Your new VPS answers on every port until you attach a firewall",
       "description": "Both providers already ship a free firewall that drops all inbound traffic when it has no rules. The create path does not attach one, and closing SSH in the wrong order is how you lose the server.",
-      "date": "2026-11-24"
+      "date": "2026-11-24",
+      "topics": [
+        "firewalls",
+        "ssh"
+      ],
+      "description_html": "Both providers already ship a free firewall that drops all inbound traffic when it has no rules. The create path does not attach one, and closing SSH in the wrong order is how you lose the server."
     },
     {
       "link": "https://hajek.no/posts/2026/an-agent-ran-the-migration-the-interesting-number-is-not-the-day/",
       "title": "An agent ran the migration. The interesting number is not the day.",
       "description": "A day elapsed, a few hours attended, and a hundred dollars of tokens at list prices. The comparison needs three numbers, not one.",
-      "date": "2026-11-18"
-    },
-    {
-      "link": "https://hajek.no/posts/2026/rag-retrieval-and-refusal-evaluation/",
-      "title": "The retrieval test passed. The refusal checker could not prove the assistant stopped",
-      "description": "A technical account of multilingual RAG evaluation, unsupported questions, and why a refusal phrase cannot prove the assistant stopped.",
-      "date": "2026-09-22"
+      "date": "2026-11-18",
+      "topics": [
+        "llm-tokens"
+      ],
+      "description_html": "A day elapsed, a few hours attended, and a hundred dollars of tokens at list prices. The comparison needs three numbers, not one."
     }
   ]
 }

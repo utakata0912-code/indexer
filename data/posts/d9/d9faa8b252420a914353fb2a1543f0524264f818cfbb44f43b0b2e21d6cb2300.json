@@ -8,7 +8,8 @@
       "date": "2026-11-18",
       "topics": [
         "nvidia"
-      ]
+      ],
+      "description_html": " <p></p> <img src=\"https://mergy.org/wp-content/uploads/2026/11/image_editor_output_image1856473178-17949817391294178449139526237767.jpg\" alt=\"\"> <p>Asked Claude to build a simple extension to block all news around the former Nvidia exec. Tested quickly on Chrome on mobile. YMMV.</p> <p>To install:</p> <ol> <li>Download the zip. </li> </ol> <a href=\"https://mergy.org/wp-content/uploads/2026/11/huang-blocker.zip\">huang-blocker</a><a href=\"https://mergy.org/wp-content/uploads/2026/11/huang-blocker.zip\">Download</a> <ol> <li>Unzip it.</li> <li>Go to chrome://extensions and turn on Developer mode.</li> <li>Click Load unpacked and pick the huang-blocker folder.</li> </ol> <p></p> <p>What it does:</p> <ul> <li>Hides stories: any headline, card, list item or article that mentions “Jensen Huang”, “Nvidia CEO” or similar words disappears, including stories added as you scroll.<br></li> <li>Blocks whole art…</li></ul>"
     },
     {
       "link": "https://mergy.org/blocking-spam-from-bc-googleusercontent-com/",
@@ -17,7 +18,8 @@
       "date": "2026-08-01",
       "topics": [
         "spam"
-      ]
+      ],
+      "description_html": " <p>Over the last year, the volume of garbage from Google cloud bad actors has become very noisy. <br>Here is a fail2ban filter that has been working well for me with postfix. </p> <pre><code>[INCLUDES]\n\nbefore = common.conf\n\n[Definition]\n\n_daemon = postfix/(submission/)?(cleanup|smtp(d|s))\n\nfailregex = ^%(__prefix_line)s\\S+: reject: .* from \\S+\\.bc\\.googleusercontent\\.com\\[&lt;HOST&gt;\\][;:]\n            ^%(__prefix_line)simproper command pipelining after \\S+ from \\S+\\.bc\\.googleusercontent\\.com\\[&lt;HOST&gt;\\]:?$\n            ^%(__prefix_line)swarning: \\S+\\.…</code></pre>"
     },
     {
       "link": "https://mergy.org/compiling-virtualbox-with-vbox-kvm-errors-and-fixes/",
@@ -28,7 +30,8 @@
         "virtualization",
         "bugs",
         "software-libraries"
-      ]
+      ],
+      "description_html": " <p>I wanted to post my notes on this for anyone else trying to compile <a href=\"https://www.virtualbox.org\">Virtualbox</a> with <a href=\"https://github.com/cyberus-technology/virtualbox-kvm\">virtualbox-kvm</a> from source on a modern Linux OS. </p> <p><strong>The Error: I </strong>was getting a unit32_t error and never could figure out what it was when I started the compile. </p> <pre><code>7.2.6/src/VBox/Runtime/common/misc/buildconfig.cpp kBuild: Compiling RuntimeBldProg - /opt/virtualbox/VirtualBox-7.2.6/src/VBox/Runtime/common/misc/buildconfig.cpp /opt/virtualbox/VirtualBox-7.2.6/src/VBox/Runtime/common/misc/buildconfig.cpp: In function ‘ui…</code></pre>"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "date": "2026-12-14",
       "topics": [
         "christmas"
-      ]
+      ],
+      "description_html": " <p>In keeping with the <a href=\"https://www.tannr.com/2025/12/08/chatgpt-swiftui-christmas-tree-2025/\">annual tradition</a>, we’re back for 2026! I prompted ChatGPT running GPT-6.2 with Medium thinking effort:</p> <blockquote> <p>Draw a Christmas tree using SwiftUI</p> </blockquote> Expand to see the code. <pre><code>import SwiftUI\n\nstruct ChristmasTree: View {\n    var body: some View {\n        Canvas { context, size in\n            let scale = min(size.width / 340, size.height / 350)\n\n            var context = context\n            context.translateBy(\n                x: (size.width - 340 * scale) / 2,\n                y: (size.height - 350 * scale) / 2\n            )\n            context.scaleBy(x: scale, y: scale)\n\n            // Trunk\n            let trunk =…</code></pre>"
     },
     {
       "link": "https://www.tannr.com/2026/02/27/using-linux-to-create-a-cellular-wan-gateway/",
@@ -18,7 +19,8 @@
       "topics": [
         "home-networking",
         "wifi"
-      ]
+      ],
+      "description_html": " <p>Today our home Internet went out. It rarely happens, but when it does it’s <em>typically</em> brief – maybe a couple hours max, and I can hobble along with my Mac connected directly to my phone until it comes back. Today’s outage was a lot longer, though, and after a few hours I really wanted to get the entire house back online so all of my Internet dependent devices could get back to normal.</p> <p>My hope initially was that my <a href=\"https://mikrotik.com/\">MikroTik</a> router would allow me to connect up my iPhone via USB and bridge the hotsp…</p>"
     },
     {
       "link": "https://www.tannr.com/2026/02/21/stem-day-2026/",
@@ -27,7 +29,8 @@
       "date": "2026-02-21",
       "topics": [
         "robotics"
-      ]
+      ],
+      "description_html": " <img src=\"https://www.tannr.com/wp-content/uploads/2026/02/image-2.png\" alt=\"\">Dash robot <p>I had the privilege of talking to first graders at the local elementary school about coding and robots for <a href=\"https://en.wikipedia.org/wiki/Science,_technology,_engineering,_and_mathematics\">STEM</a> Day! This was extra special because one of them happens to be my kiddo. <img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f600.png\" alt=\"😀\"> I used <a href=\"https://www.makewonder.com/en/dash/\">Dash robots</a> (graciously provided by the engineering teacher) to demonstrate how we communicate with computers and instruct them – one command at a time – to accomplish tasks. </p> <p>Dash drove around, played a Xylophone, drew on paper, played sounds, catapulted a ball, and more. Using the drag and drop p…</p>"
     }
   ]
 }

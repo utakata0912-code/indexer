@@ -9,7 +9,8 @@
       "topics": [
         "booting",
         "uefi"
-      ]
+      ],
+      "description_html": " <p>Here’s how to recreate a missing UEFI boot menu entry (in the mainboard’s NVRAM) via efibootmgr – as well as how one could end up with such an entry being missing, and what error you might see when that entry is missing.</p> <h1>The problem</h1> <p>Recently I ran into the following problem: There was an PC with an SSD, on which a Linux had been installed in the past while the mainboard firmware was in UEFI mode (CSM off). That PC was booting and running that Linux from that SSD without issues.</p> <p>Then, while the P…</p>"
     },
     {
       "link": "https://geekoverdose.wordpress.com/2023/05/10/arch-linux-update-mirrorlist/",
@@ -19,7 +20,8 @@
       "topics": [
         "arch-linux",
         "software-updates"
-      ]
+      ],
+      "description_html": " <p>It’s a good idea to update the Arch Linux <a href=\"https://wiki.archlinux.org/title/mirrors\">mirrorlist</a> file (<code>/etc/pacman.d/mirrorlist</code>) from time to time. Mirrors change over time, and an outdated list can negatively impact the speed with which pacman can update the system.</p> <p>There’s a nice tool that helps to do this job: <a href=\"https://wiki.archlinux.org/title/Reflector\">reflector</a>. Reflector is available in the Arch repos. It can sort mirrors by their speed as measured on the client, and can remove mirrors that are outdated. What you still need to do manually is to review the generated mirrorlist…</p>"
     },
     {
       "link": "https://geekoverdose.wordpress.com/2023/01/15/dmcrypt-cheat-sheet/",
@@ -29,7 +31,8 @@
       "topics": [
         "cryptography",
         "disk-encryption"
-      ]
+      ],
+      "description_html": " <p>Cheat sheet of some dm-crypt commands and configs that I seem to use somewhat frequently.</p> <h1>Encrypted data partition</h1> <h2>Create new encrypted partition</h2> <p>This assumes the partition <code>/dev/sdaX</code> already exists and is empty (no file system). If the partition will be decrypted by GRUB (should not be the case with data partitions): use luks1 as long as GRUB luks2 support is limited:</p> <pre>cryptsetup -y -v luksFormat --type luks1 /dev/sdaX\ncryptsetup open /dev/sdaX cryptdata\nmkfs.ext4 /dev/mapper/cryptdata\n</pre> <h2>Add a decr…</h2>"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "date": "2026-11-26",
       "topics": [
         "ssh"
-      ]
+      ],
+      "description_html": "<p>You put passwords into a vault? That is good. But your SSH keys belong there too. Don’t risk these to get compromised. Store them securely in Vaultwarden.</p> <p>In the current light of events, 1Password got <a href=\"https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html\">hacked again</a>, I am happy once more, that I made the switch to a selfhosted password manager long time ago. But then I came across a <a href=\"https://jola.dev/posts/you-cant-afford-ssh-keys-disk\">post by Jola</a> talking about the possibility and risk to store SSH keys locally - usually as a file inside your <code>~/.ssh</code> folder. I never thought about this to be a problem…</p>"
     },
     {
       "link": "https://www.codedge.de/posts/pihole-in-ha-mode/",
@@ -17,7 +18,8 @@
       "date": "2026-11-13",
       "topics": [
         "dns"
-      ]
+      ],
+      "description_html": "<p>Pihole is the central point of resolving internal and external domains in my homelab. Running this on only one device is a classical SPOF so I run two separate instances on two physical devices in HA mode.</p> <p>In my homelab I decided to use two spare Raspberry Pis doing all DNS resolving. Even my Fritzbox uses the Pihole devices as custom DNS server. The problem is that the Fritzbox can only take one IP as DNS server. There is no built-in logic for running Pihole in a typical high availability (HA)…</p>"
     },
     {
       "link": "https://www.codedge.de/posts/no-javascript-needed/",
@@ -26,7 +28,8 @@
       "date": "2026-10-27",
       "topics": [
         "javascript"
-      ]
+      ],
+      "description_html": "<p>I have never been a fan of JavaScript. I don’t want it on my personal website. And I found ways to do things I usually would need JS for with static HTML and CSS.</p> <p>After a <a href=\"https://www.codedge.de/posts/how-to-compromise-your-system-with-a-job-interview\">phishing attack</a> on my friend’s computer I started to look closer at all the code I run without ever reading it. That attack was Node.js, not JavaScript in a browser - but its core trick, fetching code from a remote server and executing it on the spot, is exactly what every third-party <code>&lt;script&gt;</code> tag on a website does. So I decide…</p>"
     }
   ]
 }

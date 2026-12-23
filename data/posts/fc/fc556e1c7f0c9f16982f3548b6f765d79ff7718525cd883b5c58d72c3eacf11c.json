@@ -8,7 +8,8 @@
       "date": "2026-10-22",
       "topics": [
         "php"
-      ]
+      ],
+      "description_html": " <p><em>Published 21 October 2026 · Based on advisories and coverage available on release day</em></p> <h2>The short version</h2> <p>On 21 October 2026 the PHP project shipped emergency updates for <strong>two critical bugs in PHP itself</strong>. Researchers and vendors are calling the pair <strong>“PHP2Shell.”</strong> Each scores <strong>9.2 out of 10</strong> (CVSS v4.0), and each can let an attacker run their own code on your server <strong>without logging in</strong>.</p> <p>Because the bugs live in the PHP engine, not in any one app, a site is exposed whether it runs WordPress, Drupal, Mage…</p>"
     },
     {
       "link": "https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/",
@@ -19,7 +20,8 @@
         "retries",
         "reliability",
         "distributed-systems"
-      ]
+      ],
+      "description_html": " <blockquote> <p><strong>Audience:</strong> Staff / Senior engineers. We assume you’re comfortable with distributed systems fundamentals and are looking for production-grade reasoning, not toy examples.</p> </blockquote> <h2>Table of Contents</h2> <ul> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#why-retrying-naively-will-burn-you\">Why Retrying Naively Will Burn You</a></li> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#1-exponential-backoff\">1. Exponential Backoff</a></li> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#2-jitter\">2. Jitter</a></li> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#3-retry-budgets\">3. Retry Budgets</a></li> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#4-circuit-breakers\">4. Circuit Breakers</a></li> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#5-putting-it-all-together\">5. Putting It All Together</a></li> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#6-cloud--platform-engineering-context\">6. Cloud &amp; Platform Engineering Context</a></li> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#7-observability-the-patterns-are-useless-without-metrics\">7. Observability: The Patterns Are Useless Without Metrics</a></li> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#8-common-mistakes\">8. Common Mistakes</a></li> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#9-staff-engineer-decision-guide\">9. Staff Engineer Decision Guide</a></li> <li><a href=\"https://platformwale.blog/2026/04/30/resilience-patterns-at-scale-exponential-backoff-jitter-retry-budgets-and-circuit-breakers-in-practice/#summary\">Summary</a></li> </ul> <h2>Why Retrying Naively W…</h2>"
     },
     {
       "link": "https://platformwale.blog/2026/04/28/understanding-percentiles-p50-p95-p99-and-beyond/",
@@ -29,7 +31,8 @@
       "topics": [
         "latency",
         "averages"
-      ]
+      ],
+      "description_html": " <p>Percentiles are a foundational tool for reasoning about system performance. They tell you not just what’s <em>typical</em>, but what your <strong>tail users</strong> are actually experiencing — and at scale, your tail users are the ones who churn, file support tickets, and define your reliability reputation.</p> <p>This document covers not just what percentiles are, but how they’re computed, where they mislead you, and how to design systems around them.</p> <h2>What Is a Percentile?</h2> <p>A percentile represents the value below which a given…</p>"
     }
   ]
 }

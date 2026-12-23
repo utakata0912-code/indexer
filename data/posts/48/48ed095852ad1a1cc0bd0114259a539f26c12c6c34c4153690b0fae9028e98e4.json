@@ -8,7 +8,8 @@
       "date": "2026-07-04",
       "topics": [
         "music"
-      ]
+      ],
+      "description_html": "<p>Salutations!</p><p>We have been doing a bi-monthly residence with Filip at <a href=\"https://infameradio.com/\">Infame Radio</a> and last month's show is up in the clouds!</p><p>Yours truly for the first hour with an eclectic thinky-dancey tracks and Filip for the second hour with club heaters, go get some!</p><h2>Tracklist</h2><ul> <li>Geins’t Nait + LØ + Scanner - Callas</li> <li>Anastasia Kristensen - Magpie Song</li> <li>tibslc - You Just Want</li> <li>Evitceles - Sink</li> <li>Mike Cooper - Red Jungle Fowl</li> <li>Inweys - B</li> <li>Ostseetraum - Ende</li> <li>rikardfvs - Adho Mukha Svanasana</li> <li>Aquadab &amp; MC A - Shape Decorated…</li></ul>"
     },
     {
       "link": "https://napkins.mtmn.name/posts/stray-jay.html",
@@ -17,7 +18,8 @@
       "date": "2026-06-07",
       "topics": [
         "links"
-      ]
+      ],
+      "description_html": "<p>Some time ago I decided to wrangle a silly link shortener that I called shirts linkener, shirts for short.</p><p>There's nothing special about it in particular, rather it's in my <code>run-once-forget-forever</code> shell script that copies the generated links to a clipboard using <code>wl-clipboard</code>.</p><pre><code>#!/bin/sh\n\nshirt=$(curl -s -X POST \"$(pass show shirts/url)\" \\\n    -H \"Authorization: Bearer $(pass show shirts)\" \\\n    -H \"Content-Type: application/json\" \\\n    -d \"{\\\"url\\\": \\\"${1?missing url}\\\"}\")\n\necho \"$shirt\" | jq\necho \"$shirt\" | jq…</code></pre>"
     },
     {
       "link": "https://napkins.mtmn.name/posts/moments-eluding-04-26.html",
@@ -26,7 +28,8 @@
       "date": "2026-04-24",
       "topics": [
         "music"
-      ]
+      ],
+      "description_html": "<p>This one was fun to record.</p><p>Originally I wanted to play more club-friendly music in the second half, but <code>Iceman Junglist Kru</code> turned up being a drone mixtape, not actual jungle.</p><p>Maybe next month?</p><h2>Tracklist</h2><ul> <li>Echium - Glacial Rust</li> <li>VHS MIDNIGHT STYLE - set for life</li> <li>Isabassi - Gracha Razz</li> <li>Nova Varnrable - Split (Sister Marion Dub)</li> <li>matryoshka - Surface Tension</li> <li>Misha Sultan &amp; Purpurniy Dyadya - Babushka</li> <li>Cloud Management, Vivien Goldman - Whoops Wrong Planet</li> <li>Iceman Junglist Kru - Cold War Surveillance State…</li></ul>"
     }
   ]
 }

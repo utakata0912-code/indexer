@@ -9,7 +9,8 @@
       "topics": [
         "docker",
         "llms"
-      ]
+      ],
+      "description_html": "<img src=\"https://www.dzombak.com/content/images/2026/04/e0032aea-1460-4d0b-affe-61fbf9462056.png\" alt=\"A vLLM Docker Compose recipe for running Qwen 3.6 27B on dual RTX 3090s (+OpenCode configuration)\"><p>I spent some time yesterday getting the new <a href=\"https://huggingface.co/Qwen/Qwen3.6-27B?ref=dzombak.com\">Qwen 3.6 27B</a> model running locally on a (solar-powered) machine with dual RTX 3090 GPUs. With this setup I'm able to achieve around 100 tokens/second and use the model's full 256k context window.</p><p>This deployment uses <code>vllm/vllm-openai:latest</code>; no patches or anything else needed:</p><pre><code>services:\n  vllm-qwen36:\n    image: vllm/vllm-openai:latest\n    container_name: vllm-qwen36\n    ipc: host\n    shm_size: 32gb\n    ports:\n      - \"8337:8000\"\n    volumes:\n      - /opt/docker/data/vllm/cache/huggingface:/…</code></pre>"
     },
     {
       "link": "https://www.dzombak.com/blog/2026/04/eztag-github-tag-creator/",
@@ -19,7 +20,8 @@
       "topics": [
         "github-actions",
         "git"
-      ]
+      ],
+      "description_html": "<img src=\"https://www.dzombak.com/content/images/2026/04/Screenshot-2026-04-10-at-9.14.30---AM-shadow-1.png\" alt=\"eztag: GitHub Tag Creator\"><p>A glaring shortcoming of GitHub's web UI is that it's not possible to create a Git tag without creating a corresponding release.</p><p>This is a problem for me because I commonly use GitHub Actions workflows that are triggered by the creation of a tag like <code>v1.0.0</code> and automatically create a corresponding release with built artifacts. See, for example, <a href=\"https://github.com/cdzombak/purpleair2mqtt/actions/runs/19935938992?ref=dzombak.com\">this workflow for the 1.0.0 release of <code>purpleair2mqtt</code></a>.</p><p>Until recently, this flow required me to use the Git CLI or a Git GUI to perform a release. But I've…</p>"
     },
     {
       "link": "https://www.dzombak.com/blog/2026/03/linux-desktop-amenities/",
@@ -30,7 +32,8 @@
         "keybindings",
         "copy-paste",
         "keyboard-shortcuts"
-      ]
+      ],
+      "description_html": "<p>At work I have recently started using an Ubuntu Linux desktop for dev work sometimes, and so I've needed to find Linux equivalents for some tools I use on macOS.</p><h2>Clipboard History</h2><p>I wanted a clipboard history tool that works well under X or Wayland, and provides a minimal equivalent to <a href=\"https://tapbots.com/pastebot/?ref=dzombak.com\">Pastebot</a>. I have been happy with <a href=\"https://github.com/SUPERCILEX/clipboard-history?ref=dzombak.com\">Ringboard</a>.</p><p><a href=\"https://github.com/SUPERCILEX/clipboard-history?tab=readme-ov-file&amp;ref=dzombak.com#installation-instructions\">The README covers installation from source</a>. I wish some sort of package was available, but I can deal with this.</p><p>After installation, I mapped a global keyboard shortcut in G…</p>"
     }
   ]
 }

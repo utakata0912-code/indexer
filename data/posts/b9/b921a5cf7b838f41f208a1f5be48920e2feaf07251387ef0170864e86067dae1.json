@@ -9,7 +9,8 @@
       "topics": [
         "internet",
         "the-web"
-      ]
+      ],
+      "description_html": "<h1>Introducing internet.rip: a status page for the whole internet</h1> <p>When one of your checks goes down, the first question is usually \"is it my server, or is it <em>the internet?</em>\" 🤔 Answering that is not always easy and sometimes involves opening a dozen tabs: status pages, Twitter (sorry, X), outage trackers, Hacker News, looking glass, reddit… So I wanted to build a single page that gives a quick overview: <strong><a href=\"https://internet.rip\">internet.rip</a></strong> (×_×)</p> <p><img src=\"https://status.haveibeenexpired.com/files/6b085ef6fe00a950ae6c1fe9.png\" alt=\"internet.rip dashboard, a dark world map with submarine cables and status panels\"></p> <h2>The goal</h2> <p>The goal is a simple, high-level status page for the internet itself,…</p>"
     },
     {
       "link": "https://status.haveibeenexpired.com/blog/ruby-4-0-upgrade-faster-but-more-memory-growth",
@@ -18,7 +19,8 @@
       "date": "2026-11-21",
       "topics": [
         "ruby"
-      ]
+      ],
+      "description_html": "<p>Upgrading to Ruby 4.0 (from 3.3) made the updown.io Sidekiq workers <strong>15% faster</strong> in my benchmark (yay 🎉) but one day after deploying it, my servers started running low on memory. Here's how I tracked it down to a change in the Ruby 4.0 garbage collector, and the \"fix\".</p> <p>In 2024 I upgraded from Ruby 3.1 to 3.3 (after <a href=\"https://updown.io/blog/weird-results-comparing-ruby-3-1-3-2-3-3-with-jemalloc-and-yjit\">some weird results</a>) and <a href=\"https://updown.io/blog/the-performance-improvements-in-ruby-3-3-with-yjit\">the results in production</a> were great. Two years later, it was time for the next big jump.</p> <h2>1. The upgrade</h2> <p>The upgrade itself was pretty smooth (still with <strong>jemallo…</strong></p>"
     },
     {
       "link": "https://status.haveibeenexpired.com/blog/asynchronous-render-but-faster-and-without-xhr-ajax-turbo",
@@ -29,7 +31,8 @@
         "web-performance",
         "rendering",
         "async-programming"
-      ]
+      ],
+      "description_html": "<p>I've been using a simple trick on updown.io since May 2015 to make pages feel faster without doing much work. And I extracted it as a gem so you can too. It's called <a href=\"https://github.com/jarthod/render-later\">render-later</a> and I thought it deserved a quick write-up (better late than never).</p> <h2>The problem</h2> <p>You know that annoying moment when you're building a dashboard and there's one metric that takes 200ms to compute? Maybe it's a database aggregation, an API call to some external service, or just a heavy calculation. The rest of your page i…</p>"
     }
   ]
 }

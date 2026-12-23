@@ -10,7 +10,8 @@
         "cryptography",
         "disk-encryption",
         "secure-boot"
-      ]
+      ],
+      "description_html": " <p><strong>Vulnerabilities in Full-Disk Encryption Systems</strong> (<a href=\"https://dfir.ru/wp-content/uploads/2026/09/maintrack_suhanov_offzone2026.pdf\">PDF</a>)</p> <ul> <li>Plaintext disclosure (re)discovered in BestCrypt Volume Encryption (<a href=\"https://notcve.org/notcve/NotCVE-2026-0004\">NotCVE-2026-0004</a>, not fixed).</li> <li>Multiple BitLocker bypasses (<a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43513\">CVE-2024-43513</a> dubbed <em>“bitlockpick</em>”, <a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21202\">CVE-2025-21202</a> dubbed “<em>bitlockpick 2</em>”, <a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20928\">CVE-2026-20928</a> dubbed “<em>cold boot attack without cold and boot</em>”, <a href=\"https://dfir.ru/2025/01/20/cve-2025-21210-aka-crashxts-a-practical-randomization-attack-against-bitlocker/\">CVE-2025-21210 dubbed “CrashXTS”</a>, <a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21214\">CVE-2025-21214</a> – a bug from the 90’s).</li> <li><a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21215\">CVE-2025-21215</a> – turning the Windows boot loader into the keylogger to capture the BitLocker’s PIN.</li> <li><a href=\"https://lists.gnu.org/archive/html/grub-devel/2025-05/msg00042.html\">CVE-20…</a></li></ul>"
     },
     {
       "link": "https://dfir.ru/2026/06/29/mark-of-the-web-the-rules-changed-the-tools-didnt/",
@@ -18,8 +19,10 @@
       "description": "There are many CVE IDs assigned for various issues resulting in missing or improper Mark-of-the-Web (MOTW) propagation when extracting files from archives ( #1 , #2 , #3 , #4 , #5 , #6 , and so on). Some of these issues are disputed using the same template (inserted by MITRE): Mark-of-the-Web propagation can increase risk via security-warning habituation – in other words, users are tired of such warnings; the intended control sphere for file-origin metadata (e.g., HostUrl in Zone.Identifier) may",
       "date": "2026-06-29",
       "topics": [
-        "cve"
-      ]
+        "cve",
+        "the-web"
+      ],
+      "description_html": " <p>There are many CVE IDs assigned for various issues resulting in missing or improper <a href=\"https://en.wikipedia.org/wiki/Mark_of_the_Web\">Mark-of-the-Web</a> (MOTW) propagation when extracting files from archives (<a href=\"https://www.cve.org/CVERecord?id=CVE-2025-33027\">#1</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-50328\">#2</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-46652\">#3</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-33028\">#4</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-58052\">#5</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-31334\">#6</a>, and so on).</p> <p>Some of these issues are disputed using the same template (inserted by MITRE):</p> <ul> <li><em>Mark-of-the-Web propagation can increase risk via security-warning habituation</em> – in other words, users are tired of such warnings;</li> <li><em>the intended control sphere for file-origin metadata (e.g., HostUrl in Zone.Identifier) may be nar…</em></li></ul>"
     },
     {
       "link": "https://dfir.ru/2026/01/26/windows-event-logs-were-cleared-but-resurrected-in-another-file/",
@@ -29,7 +32,8 @@
       "topics": [
         "logging",
         "reverse-engineering"
-      ]
+      ],
+      "description_html": " <p><em>TL;DR:</em></p> <p>The Windows Event Logging Service contains a bug (use of uninitialized memory) that sometimes results in recently deleted (cleared) log entries being stored in other (unrelated) <em>*.evtx</em> journal files. This happens once a rarely-updated <em>*.evtx</em> journal file is cleared: it’s newly allocated and empty (i.e., containing zero log entries) <a href=\"https://www.sciencedirect.com/science/article/pii/S1742287607000424\">ElfChnk</a> area is filled with remnant data from memory of the event logging service, which may include “resurrected” log entries from other (recently cleared) jo…</p>"
     }
   ]
 }

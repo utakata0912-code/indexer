@@ -8,7 +8,8 @@
       "date": "2026-08-14",
       "topics": [
         "ssh"
-      ]
+      ],
+      "description_html": "<p>Every internal tool I need sits behind SSH. Grafana, Prometheus, the staging clusters, internal AI tooling—none of it answers on a public address, and the only door is a bastion I have a key for. That is the right setup for anything with real data behind it, and I wouldn't change it. What I <em>did</em> change is typing <code>ssh -N -L 3000:localhost:3000 -J bastion prod-1</code> from memory four times a day across three different machines.</p> <p>So one weekend, I started writing <a href=\"https://www.sshmanager.app\">SSH Config Manager</a>. It is a native macOS ap…</p>"
     },
     {
       "link": "https://www.dusanmalusev.dev/blog/why-i-use-c-instead-of-c-for-php-extensions",
@@ -18,7 +19,8 @@
       "topics": [
         "c++",
         "php"
-      ]
+      ],
+      "description_html": "<p>I forked the DataStax Cassandra driver when it stopped compiling on PHP 8 and most of its maintainers had already moved on. My first instinct was to write the new parts in C++. I built a Zend wrapper class, used RAII throughout, and put smart pointers around <code>zval</code>s—the whole modern setup.</p> <p>It introduced memory bugs that took me days to track down, and I did not get a meaningful benefit in return.</p> <p>So the driver is being rewritten in C23.</p> <p>I want to explain why, because “just use C++; it’s safer” is…</p>"
     },
     {
       "link": "https://www.dusanmalusev.dev/blog/scylladb-php-driver-140-the-extension-is-pure-c23-now",
@@ -29,7 +31,8 @@
         "php",
         "c++",
         "build-systems"
-      ]
+      ],
+      "description_html": "<p>The ScyllaDB PHP driver is not a C++ extension anymore. As of 1.4.0 it's pure C23, the <code>ZendCPP</code> template layer we leaned on for the object embed and allocate pattern is deleted, and the build no longer needs a C++ compiler at all. Every hand-written <code>.cpp</code> file is a <code>.c</code> file now (71 of them), the descriptor generator emits <code>.c</code>, and CMake builds with <code>c_std_23</code> and nothing else. That's the biggest change to how this extension is built since we forked it for PHP 8.0.</p> <p>This is also the release where a plan…</p>"
     }
   ]
 }

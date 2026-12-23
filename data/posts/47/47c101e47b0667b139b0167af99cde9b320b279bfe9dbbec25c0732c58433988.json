@@ -9,7 +9,8 @@
       "topics": [
         "cameras",
         "microphones"
-      ]
+      ],
+      "description_html": " <img src=\"https://lukeberndt.com/wp-content/uploads/2026/06/IMG_5577.jpg\" alt=\"\"> <p>I have been running an Axis Q6215 on my roof for tracking aircraft for the past couple of years. It has been doing a heroic job, but recently lost the ability to focus. I have always had an eye on the Bosch MIC series of cameras which have a pretty cool looking design. When I saw one up pop on EBay for a good price, I decided to scoop it up as a replacement.</p> <p>I had high hopes for this camera… unfortunately I was disappointed. The camera hardware is well made and looked hella-sturdy. The optics se…</p>"
     },
     {
       "link": "https://lukeberndt.com/2026/cleaning-up-after-cursor-vs-code/",
@@ -19,7 +20,8 @@
       "topics": [
         "visual-studio-code",
         "system-cleanup"
-      ]
+      ],
+      "description_html": " <p>The drive on my roof-top Pi (long story) was filling up and I couldn’t figure out why. It turns out that a lot of it was from the cruft left behind by VS Code and Cursor when I SSHed and did some remote editing. It looks like it keeps all of the old versions of the remote server installed.</p> <img src=\"https://lukeberndt.com/wp-content/uploads/2026/02/Screenshot-2026-02-25-at-6.28.19-PM-1024x170.png\" alt=\"\"> <p>You can just <code>rm -rf *</code> these directories, but then you have to redownload the extensions the next time you login. This <a href=\"https://www.reddit.com/r/vscode/comments/1ocqftt/a_tool_that_helps_you_free_up_vscodeserver_if_you/\">Stack Overflow</a> point me to this <a href=\"https://gist.github.com/XDflight/5f3509eb84fc282b88059c909036f5bc\">GitHub Gist</a>:</p> <pre><code>#!/bin/bash\nrm -rf ~/.cache 2&gt; /dev/null\n\nif […</code></pre>"
     },
     {
       "link": "https://lukeberndt.com/2026/home-assistant-on-macos/",
@@ -29,7 +31,8 @@
       "topics": [
         "smart-home",
         "docker"
-      ]
+      ],
+      "description_html": " <p>Running Home Assistant on a Mac is a bit of a pain. It doesn’t run natively and you have 2 options – a VM or Docker. I wanted to do Docker so it would be more portable in case I wanted to move back to Linux. I also wanted to use the HomeKit Bridge and that is where things went off the rails. Docker does not have good support for Host Mode on MacOS, so I had to use Bridge mode instead. However, with Bridge mode I couldn’t get Bonjour to work… and without that I wasn’t able to add Entities from Ho…</p>"
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "url": "https://blog.lizhao.net/feeds/posts/default",
+  "posts": [
+    {
+      "link": "https://blog.lizhao.net/2026/12/local-qwen-model-for-macbook-m2-32gb.html",
+      "title": "Local Qwen model for MacBook M2 32GB",
+      "description": "Install # suggest to use uv # Init venv if not yet $ cd ~ &amp;&amp; uv venv uv $ source ~/uv/bin/activate You could try mlx-lm, vllm-mlx or oMLX. oMLX is the one have best memory control AFAIK, with reason stated later. I didn't manage to use mlx-lm or vllm-mlx to work on MacBook 32GB well. Here is the process to install mlx-lm: $ pip install mlx-lm $ uv run python -m mlx_lm chat --model mlx-community/Qwen3.6-35B-A3B-4bit-DWQ $ uv run mlx_lm.server --model mlx-community/Qwen3.6-35B-A3B-4bit-DWQ",
+      "date": "2026-12-21",
+      "topics": [
+        "mac",
+        "computer-memory"
+      ],
+      "description_html": "<h3>Install</h3><p># suggest to use uv</p><p># Init venv if not yet</p><p>$ cd ~ &amp;amp;&amp;amp; uv venv uv</p><p>$ source ~/uv/bin/activate</p><br>You could try mlx-lm, vllm-mlx or oMLX. oMLX is the one have best memory control AFAIK, with reason stated later. I didn't manage to use mlx-lm or vllm-mlx to work on MacBook 32GB well. <br>Here is the process to install mlx-lm:<br><p>$ pip install mlx-lm</p><p>$ uv run python -m mlx_lm chat --model mlx-community/Qwen3.6-35B-A3B-4bit-DWQ</p><p>$ uv run mlx_lm.server --model mlx-community/Qwen3.6-35B-A3B-4bit-DWQ --kv-bi…</p>"
+    },
+    {
+      "link": "https://blog.lizhao.net/2025/02/development-with-linux-terminal-on.html",
+      "title": "Development with Linux Terminal on Pixel Tablet",
+      "description": "Android is transforming to a cross tablet and desktop OS. Google is officially supporting Linux installation on Android 15/16 beta versions! This Linux distribution uses Android's AVF framework, making it feel like native Linux on your device. While there were still some bugs as of February 2025, it's become quite usable, especially on Google Pixel Tablets. For me, it's perfect for light development work and trying out new code while traveling. Here's how I set up my development environment on m",
+      "date": "2025-06-18",
+      "topics": [
+        "android"
+      ],
+      "description_html": "<p><br><br>Android is transforming to a cross tablet and desktop OS. Google is officially supporting Linux installation on Android 15/16 beta versions! This Linux distribution uses Android's AVF framework, making it feel like native Linux on your device. While there were still some bugs as of February 2025, it's become quite usable, especially on Google Pixel Tablets. For me, it's perfect for light development work and trying out new code while traveling. Here's how I set up my development environment on m…</p>"
+    },
+    {
+      "link": "https://blog.lizhao.net/2022/05/is-wayland-matured-on-ubuntu.html",
+      "title": "Is Wayland matured on Ubuntu",
+      "description": "On Ubuntu 22.04, for the sake of Waydroid, I gave Wayland a try. Without knowledge of the root causes of the following issues, I'd just hold on for a while before switching. Chrome/VS Code fonts are blurry, once display scaling is enabled. Chrome and Prospect Mail blink often during rendering. Laggy mouse/windows dragging sometimes. Is it caused by Nvidia GPU compatibility?",
+      "date": "2022-05-18",
+      "topics": [
+        "wayland",
+        "fonts",
+        "nvidia"
+      ],
+      "description_html": "On Ubuntu 22.04, for the sake of Waydroid, I gave Wayland a try. Without knowledge of the root causes of the following issues, I'd just hold on for a while before switching. <br><ol><li>Chrome/VS Code fonts are blurry, once display scaling is enabled. </li><li>Chrome and Prospect Mail blink often during rendering. </li><li>Laggy mouse/windows dragging sometimes. </li></ol>Is it caused by Nvidia GPU compatibility? "
+    }
+  ]
+}

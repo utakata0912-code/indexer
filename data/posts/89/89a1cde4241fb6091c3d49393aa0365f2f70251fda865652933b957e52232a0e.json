@@ -8,7 +8,8 @@
       "date": "2026-09-29",
       "topics": [
         "racing"
-      ]
+      ],
+      "description_html": "<p>This post was triggered by an article on Racefans (thanks to Keith Collantine):</p> <p><a href=\"https://www.racefans.net/2026/09/29/on-this-day-mansell-and-senna-thrill-in-first-spanish-grand-prix-at-catalunya/\">On This Day: Mansell and Senna thrill in first Spanish Grand Prix at Catalunya</a></p> <p>This means that it is exactly 35 years that I have been watching F1 as a die hard fan. Every race, every qualifying session, live on TV as much as possible.</p> <p>I had been aware of Formula One for quite a few years before this. I saw Nigel Mansell's tyre blowout in Adelaide in 1986 whilst at my Grandparents house. I heard the names 'Senna' and…</p>"
     },
     {
       "link": "https://www.euperia.com/wrote/laravel-scheduled-tasks-gotcha",
@@ -17,7 +18,8 @@
       "date": "2026-08-19",
       "topics": [
         "laravel"
-      ]
+      ],
+      "description_html": "<p>I have a small Laravel application that I run in <a href=\"https://laravel.com/framework/docs/13.x/configuration#maintenance-mode\">maintenance mode</a> with a secret allowing me (and only me) access to it. Today I've added the <a href=\"https://spatie.be/docs/laravel-backup/v10/introduction\">Spatie's Laravel Backup</a> package to backup various files and a database snapshot.</p> <p>To enable this I added the following to the <code>routes/console.php</code> file (as per the documentation):</p> <pre><code>\n// routes/console.php\n\nuse Illuminate\\Support\\Facades\\Schedule;\n\nSchedule::command('backup:clean')-&gt;daily()-&gt;at('10:00');\nSchedule::command('backup:run')-&gt;daily()-&gt;at('10:05');\n\n</code></pre> <p>With th…</p>"
     },
     {
       "link": "https://www.euperia.com/wrote/new-tech-logitech-mx-vertical-ergonomic-mouse",
@@ -27,7 +29,8 @@
       "topics": [
         "computer-mice",
         "joint-pain"
-      ]
+      ],
+      "description_html": "<p>I've been experiencing a bit of pain in my wrist and elbow recently and I think it's from computer use. To alleviate this I've bought myself a new mouse: a Logitech MX Vertical Ergonomic Mouse (<a href=\"https://link.amazon/B0fvX4Oh3\">Amazon Link</a>).</p> <p>I have been using a Logitech MX Master 2 and have no issues with it. However, the MX Vertical feels so much more natural.</p> <p>Time will tell if it helps the wrist issues.</p>"
     }
   ]
 }

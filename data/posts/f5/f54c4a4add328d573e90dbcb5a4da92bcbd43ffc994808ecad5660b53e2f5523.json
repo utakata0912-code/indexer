@@ -10,7 +10,8 @@
         "operating-systems",
         "bootloaders",
         "booting"
-      ]
+      ],
+      "description_html": "Over the last couple of months, I’ve been playing with writing an operating system. This post is only peripherally about that, though. I had to do quite a bit of investigating to work out how to get my nascent OS to boot. It’s hard to work it out from the available documentation: almost everything’s about how to make existing OSes work, and they’ve mostly hidden the details away so you don’t have to worry about it."
     },
     {
       "link": null,
@@ -19,7 +20,8 @@
       "date": "2025-10-04",
       "topics": [
         "cpus"
-      ]
+      ],
+      "description_html": "Go to the first post in this series. Introduction In the first two parts of this series, I talked about picking the instruction set for my trivial processor. So far, however, I haven’t mentioned how the processor actually works to execute those instructions. In the next few posts, I’m going to talk about the design and control of the circuitry in the processor. The Loop As I mentioned in part 1, the texts I’ve read have omitted several important steps in describing a CPU, and this is the first o…"
     },
     {
       "link": null,
@@ -29,7 +31,8 @@
       "topics": [
         "cpus",
         "binary-bits"
-      ]
+      ],
+      "description_html": "<p>Go to the <a>first post</a> in this series.</p> <h2>Introduction</h2> <p>I’m designing a small CPU. In the last post, I picked (fairly arbitrarily) bit-size, registers, addressing modes, and an instruction set. To recap, that’s: 8 bits; four registers (<code>x</code>, <code>y</code>, <code>i</code> and <code>j</code>); four additional indirect modes (<code>(i)</code>, <code>(j)</code>, <code>k</code> and <code>(k)</code>), where <code>k</code> is an 8-bit constant.</p>"
     }
   ]
 }

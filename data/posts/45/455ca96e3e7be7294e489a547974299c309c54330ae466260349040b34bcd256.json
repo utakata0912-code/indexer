@@ -9,7 +9,8 @@
       "topics": [
         "macbooks",
         "mac"
-      ]
+      ],
+      "description_html": "<img src=\"https://raju.dev/content/images/2026/09/Screenshot-From-2026-09-10-17-07-04.png\" alt=\"Installing Ubuntu on intel Macbook Pro 2017 with touchbar\"><p>Just some notes about fixing some issues while installing Ubuntu on Macbook Pro 2017</p><h3>Fix Audio</h3><p>Audio is not working by default after a fresh install. </p><a href=\"https://github.com/davidjo/snd_hda_macbookpro?ref=raju.dev\">GitHub - davidjo/snd_hda_macbookpro: Kernel audio driver for Macs with 8409 HDA chip + MAX98706/SSM3515 ampsKernel audio driver for Macs with 8409 HDA chip + MAX98706/SSM3515 amps - davidjo/snd_hda_macbookpro</a><pre><code>johndoe@mac ~&gt; sudo apt install gcc linux-headers-generic make patch wget\n\njohndoe@mac ~&gt; sudo apt install linux-source-7.0.0\n\njohndoe@mac ~/dev&gt;…</code></pre>"
     },
     {
       "link": "https://raju.dev/building-debian-13-trixie-vagrant-image/",
@@ -19,7 +20,8 @@
       "topics": [
         "debian",
         "docker"
-      ]
+      ],
+      "description_html": "<p>I sometimes use Vagrant to deploy my VM's and recently when I tried to deploy one for Trixie, I could see one available. So I checked the official Debian images on Vagrant cloud at <a href=\"https://portal.cloud.hashicorp.com/vagrant/discover/debian?ref=raju.dev\">https://portal.cloud.hashicorp.com/vagrant/discover/debian</a> and could not find an image for trixie on Vagrant cloud. </p><p>Also looked at other cloud image sources like Docker hub, and I could see an image their for Trixie. So I looked into how I can generate a Vagrant image locally for Debian to use.</p><pre><code>make install-build-deps</code></pre><p><br><br>S…</p>"
     },
     {
       "link": "https://raju.dev/fixing-auto-rotate-screen-orientation-on-postmarketos-devices-running-mate-de/",
@@ -29,7 +31,8 @@
       "topics": [
         "rotation",
         "smartphones"
-      ]
+      ],
+      "description_html": "<img src=\"https://raju.dev/content/images/2025/08/old-samsung-tab-running-pmos.jpg\" alt=\"Fixing Auto-Rotate screen orientation on PostmarketOS devices running MATE DE\"><p>I have been using my <strong>Samsung Galaxy Tab A (2015)</strong> with PostmarketOS on and off since last year. It serves as a really good e-book reader with KOReader installed on it. </p><p>Have tried phosh and plasma-mobile on it, works nicely but slows the device down heavily (2 GB RAM and old processor) so I use MATE Desktop environment on it.</p><p>Lately I have started using this tablet along with my laptop as a second screen for work. And it has been working super nicely for that. The only issue being that I have to ma…</p>"
     }
   ]
 }

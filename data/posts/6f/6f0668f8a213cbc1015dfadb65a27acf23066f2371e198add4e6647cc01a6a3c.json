@@ -9,7 +9,8 @@
       "topics": [
         "llms",
         "llm-inference"
-      ]
+      ],
+      "description_html": "At the time of writing, the two main approaches to speculative decoding with Qwen are In my testing on a single Nvidia Spark DGX the following emerged: Tool calling Tool calling in general works well but MTP somehow results in a slightly higher error rate. Two approaches which worked:"
     },
     {
       "link": "https://blog.davidvassallo.me/2026/05/02/psa-hard-lessons-learned-with-qwen3-6-35b-a3b/",
@@ -18,7 +19,8 @@
       "date": "2026-05-02",
       "topics": [
         "llms"
-      ]
+      ],
+      "description_html": "NB this is correct as of 02/05/2026 – things are changing literally from day to day so mileage varies Problem: vLLM nightly – tool calling broken and loops in self hosted RedHatAI/Qwen3.6-35B-A3B-NVFP4 Broken tool calls Looping Update My reasoning about this is the quantization of the kv cache was leading to a “failed successfully” scenario … <a href=\"https://blog.davidvassallo.me/2026/05/02/psa-hard-lessons-learned-with-qwen3-6-35b-a3b/\">Continue reading PSA: Hard lessons learned with Qwen3.6-35B-A3B</a>"
     },
     {
       "link": "https://blog.davidvassallo.me/2026/04/27/security-intelligence-briefing-nvd-updates-ai-driven-threats/",
@@ -27,7 +29,8 @@
       "date": "2026-04-27",
       "topics": [
         "ai-security"
-      ]
+      ],
+      "description_html": "Security Intelligence Briefing: NVD Updates &amp; AI-Driven Threats Topic: NIST NVD Operations, CVE Management, and AI Discovery The cybersecurity landscape is currently undergoing a structural shift, defined by two converging forces: a massive influx of reported vulnerabilities managed by the NVD, and the rapid acceleration of AI-driven discovery. In April 2026, the National Institute of … <a href=\"https://blog.davidvassallo.me/2026/04/27/security-intelligence-briefing-nvd-updates-ai-driven-threats/\">Continue reading Security Intelligence Briefing: NVD Updates &amp; AI-Driven Threats</a>"
     }
   ]
 }

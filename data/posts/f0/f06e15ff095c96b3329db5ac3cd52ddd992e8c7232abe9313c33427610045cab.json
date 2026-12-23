@@ -9,7 +9,8 @@
       "topics": [
         "swiftui",
         "swift"
-      ]
+      ],
+      "description_html": "<p>I’ve spent the last 8 months building a SwiftUI like engine that renders in the terminal. Today, I think it’s time for a reveal. Let me introduce you to SwiftTUI.</p> <h2>Startup</h2> <p>Like every project, it comes to the import part. You can start by creating a macOS executable target and add SwiftTUI as a dependency.</p> <p>Just like you would expect in SwiftUI, the entry point of your program is the <code>App</code> protocol. It looks identical to SwiftUI, but there is no <code>Scene</code> because you design your app for a single window.</p> <pre><code>…</code></pre>"
     },
     {
       "link": "https://snopia.net/en/blog/layout-protocol-curious-behavior",
@@ -18,7 +19,8 @@
       "date": "2026-03-19",
       "topics": [
         "swiftui"
-      ]
+      ],
+      "description_html": "<p>There’s a fascinating behavior in SwiftUI with the <code>Layout</code> protocol.</p> <p>A <code>Layout</code> is not a <code>View</code>. When you create a <code>Layout</code>, you size and place views, but you don’t declare a <code>body</code>. And yet, it’s perfectly possible to use an instance of a <code>Layout</code> directly within the view hierarchy.</p> <pre><code>struct MyVStack: Layout {\n    func sizeThatFits(\n        proposal: ProposedViewSize,\n        subviews: Subviews,\n        cache: inout ()\n    ) -&gt; CGSize { /* ... */ }\n \n    func placeSubviews(\n        in bounds: CGRect,\n        proposal: ProposedViewSize,\n        subviews: Subviews,\n        cach…</code></pre>"
     },
     {
       "link": "https://snopia.net/en/blog/the-problem-with-enums",
@@ -28,7 +30,8 @@
       "topics": [
         "enums",
         "swiftui"
-      ]
+      ],
+      "description_html": "<p>With SwiftUI, it's possible to create your own alignment. Here's one that positions itself vertically at a third of a view's height.</p> <pre><code>extension VerticalAlignment {\n    public static let third = VerticalAlignment(ThirdAlignmentId.self)\n \n    enum ThirdAlignmentId: AlignmentID {\n        static func defaultValue(in context: ViewDimensions) -&gt; CGFloat {\n            context.height / 3\n        }\n    }\n}</code></pre> <p>You can then use our alignment with an HStack.</p> <pre><code>HStack(alignment: .third) {\n    Text(\"Hello\")\n        .frame(height: 300)\n    Text(\"World!\")\n}</code></pre> <p>This is super cl…</p>"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "date": "2026-02-07",
       "topics": [
         "lua"
-      ]
+      ],
+      "description_html": "<p> Just a quick post to share how to install universal (arm64+x64) Lua modules on macOS using LuaRocks, since by default it only compiles for the current architecture and I couldn't find it documented anywhere: </p> <pre>$ luarocks \\\n    CFLAGS=\"-arch arm64 -arch x86_64\" \\\n    LIBFLAG=\"-arch arm64 -arch x86_64 -undefined dynamic_lookup -all_load\" \\\n    install someluamodule\n</pre> <p> The <code>CFLAGS</code> parameter does what you would expect, and <code>LIBFLAG</code> is the flags supplied to the link command when linking dynamic libraries. I looked at a…</p>"
     },
     {
       "link": "http://www.solemnwarning.net/post/dual-n06d",
@@ -18,7 +19,8 @@
       "topics": [
         "self-hosting",
         "ssds"
-      ]
+      ],
+      "description_html": "<p> Do you ever have those ideas that are really time consuming for not much reward? I get those a lot, and this one lodged in my head. </p> <p> I've been running a <a href=\"https://www.parkytowers.me.uk/thin/wyse/3030/n06d.shtml\">Dell Wyse N06D</a> thin client with a pair of 2.5\" SSDs in USB enclosures cable-tied to it as my mail server for a while now, it works... but its a bit... rough. </p> <p> <a href=\"http://www.solemnwarning.net/siteimg/2024/dual-n06d/IMG_20230405_174401_8.jpg\"><img src=\"http://www.solemnwarning.net/siteimg/2024/dual-n06d/IMG_20230405_174401_8_thumb.jpg\" alt=\"A Dell N06D thin client, a USB 3.0 hub and two 2.5&quot; SATA caddies cable tied together.\"></a> <a href=\"http://www.solemnwarning.net/siteimg/2024/dual-n06d/IMG_20230405_175221_4.jpg\"><img src=\"http://www.solemnwarning.net/siteimg/2024/dual-n06d/IMG_20230405_175221_4_thumb.jpg\" alt=\"A Dell N06D thin client, a USB 3.0 hub and two 2.5&quot; SATA caddies cable tied together.\"></a> </p> <p> \"The motherboard in this is pretty small... I could put it into a 1U enclosure along with a power supply and drives and have plenty of room left over.\" </p> <p> \"In fact... I could build a dual-node…</p>"
     },
     {
       "link": "http://www.solemnwarning.net/post/wcserv",
@@ -29,7 +31,8 @@
         "loudness",
         "sound",
         "cpus"
-      ]
+      ],
+      "description_html": "<p> Earlier this year, I built a server using a Supermicro X9DRi-LN4F+ motherboard in a custom case (<a href=\"https://imgur.com/gallery/custom-case-supermicro-x9dri-ln4f-motherboard-pftwtYF\">build thread</a>), it is loud. It is very loud. </p><p> </p> <p> <img src=\"http://www.solemnwarning.net/siteimg/2024/wcserv/20240529_165441.jpg\" alt=\"Sound meter reading 73 decibels\"><br> My phone running some random sound meter app is scientific, right? </p> <p> Before starting this project, I took some baseline measurements - at idle, I recorded a noise level of 30 decibels in front of the server and both CPUs were hovering around 40C, after 10 minutes of running <code>stress-ng --cpu 32</code>, the recorded noise level was 73 decibels, the front CPU was hoveri…</p>"
     }
   ]
 }

@@ -8,7 +8,8 @@
       "date": "2026-09-14",
       "topics": [
         "yaml"
-      ]
+      ],
+      "description_html": "<p>When writing tests for or debug problems in helm charts you might want to test rendering of specific template files. This is possible using</p> <pre><code>helm template -s &lt;template&gt; -f values.yaml .</code></pre> <p>There is a first small thing that the template </p> <ul> <li>needs to be given with path relative to the chart base dir</li> <li>must not be prefixed with \"./\"</li> </ul> <p>both of which is not good for a Unix tool. But the <strong>worse thing</strong> is that when using <code>-s</code> and the rendering is empty you get a <code>template not found</code> error message. This easily happens wh…</p>"
     },
     {
       "link": "https://lzone.de/blog/#2026-08-27-AWS IAM policy conditions for Github Enterprise Cloud ECR push",
@@ -17,7 +18,8 @@
       "date": "2026-08-27",
       "topics": [
         "aws"
-      ]
+      ],
+      "description_html": "<p>When you want to push docker images from your Github Enterprise Cloud instance to AWS ECR repos and you secure the access via OIDC using a IAM role. This role should have a trust definition containing a \"StringLike\" or a \"StringEqual\" condition to only allow certain (usually only one) Github source repo(s), references or environments to push. Here is an example:</p> <pre><code>{\n    \"Version\": \"2012-10-17\",\n    \"Statement\": [\n        {\n            \"Effect\": \"Allow\",\n            \"Principal\": {\n                \"Federated\": \"arn:aws:iam::1234567890:oidc-provider/token…</code></pre>"
     },
     {
       "link": "https://lzone.de/blog/#2026-08-27-Helm push to ECR",
@@ -26,7 +28,8 @@
       "date": "2026-08-27",
       "topics": [
         "aws"
-      ]
+      ],
+      "description_html": "<p>One thing to remember when using an AWS ECR registry as a Helm repo: <strong>you need to push to the root path of the ECR.</strong></p> <p>Assuming you've created a ECR repo named \"helm-charts/my-chart\" run</p> <pre><code>helm push my-chart.tar.gz oci://1234567890.dkr.ecr.us-east-1.amazonaws.com</code></pre> <p>If you instead do </p> <pre><code>helm push my-chart.tar.gz oci://1234567890.dkr.ecr.us-east-1.amazonaws.com/helm-charts</code></pre> <p>you get a HTTP 404. Helm issue <a href=\"https://github.com/helm/helm/issues/10169\">#10169</a> has a description of the effect.</p> <p>So as I understand it with ECR you can only have pseudo-nesting of…</p>"
     }
   ]
 }

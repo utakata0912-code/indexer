@@ -2,14 +2,25 @@
   "url": "https://empt1e.blogspot.com/feeds/posts/default",
   "posts": [
     {
+      "link": "https://empt1e.blogspot.com/2026/12/freebsd-guest-agent-improvements-in.html",
+      "title": "FreeBSD Guest Agent improvements in QEMU 11.2.0",
+      "description": "Yesterday, on Dec 18th 2026, QEMU 11.2.0 was released. This release is special for me as it includes some Guest Agent changes I made as a part of my FreeBSD virtualization work sponsored by The FreeBSD Foundation . Specifically, FreeBSD support was added for these APIs, and one existing API was fixed: guest-get-fsinfo guest-get-fsinfo is an API to list filesystem information. If you're using virsh , it is behind the domfsinfo command. For example: $ virsh -c qemu:///system domfsinfo freebsd-dev",
+      "date": "2026-12-19",
+      "topics": [
+        "virtualization",
+        "bsd"
+      ],
+      "description_html": "<p>Yesterday, on Dec 18th 2026, <a href=\"https://wiki.qemu.org/ChangeLog/11.2\">QEMU 11.2.0</a> was released.</p> <p>This release is special for me as it includes some Guest Agent changes I made as a part of my FreeBSD virtualization work sponsored by <a href=\"https://freebsdfoundation.org/\">The FreeBSD Foundation</a>.</p> <p>Specifically, FreeBSD support was added for these APIs, and one existing API was fixed:</p> <h5>guest-get-fsinfo</h5> <p><a href=\"https://qemu-project.gitlab.io/qemu/interop/qemu-ga-ref.html#command-QGA-qapi-schema.guest-get-fsinfo\">guest-get-fsinfo</a> is an API to list filesystem information. If you're using virsh, it is behind the domfsinfo command.</p> <p>For example:</p> <pre>$ virsh -c qemu:///system domfsinfo freebsd-dev\n Mo…</pre>"
+    },
+    {
       "link": "https://empt1e.blogspot.com/2026/06/using-qemu-guest-agent-with-bhyve.html",
       "title": "Using QEMU Guest Agent with bhyve",
       "description": "I assume readers of the blog post are already familiar with FreeBSD and its bhyve hypervisor. Some might not be familiar with the qemu guest agent . Briefly, it's a process running within the guest which allows communicating between the hypervisor and the guest. It allows both querying information, such as disks, filesystems, network interfaces and a lot more. It also allows to manage guests, for example triggering a graceful reboot or shutdown, setting time, updating SSH keys and so forth. Here",
       "date": "2026-06-13",
       "topics": [
-        "virtualization",
-        "bsd"
-      ]
+        "virtualization"
+      ],
+      "description_html": "<p>I assume readers of the blog post are already familiar with FreeBSD and its bhyve hypervisor. Some might not be familiar with the <a href=\"https://qemu-project.gitlab.io/qemu/interop/qemu-ga.html\">qemu guest agent</a>. Briefly, it's a process running within the guest which allows communicating between the hypervisor and the guest. It allows both querying information, such as disks, filesystems, network interfaces and a lot more. It also allows to manage guests, for example triggering a graceful reboot or shutdown, setting time, updating SSH keys and so forth.</p> <p>Here'…</p>"
     },
     {
       "link": "https://empt1e.blogspot.com/2026/02/running-freebsd-and-bhyve-on-pine.html",
@@ -19,17 +30,8 @@
       "topics": [
         "bsd",
         "cpu-architectures"
-      ]
-    },
-    {
-      "link": "https://empt1e.blogspot.com/2026/01/running-bhyve-virtual-machines-in-jail.html",
-      "title": "Running bhyve Virtual Machines in a Jail",
-      "description": "A couple of months ago I briefly described a libvirt CI setup that I run to make sure libvirt/bhyve keeps working. One thing I'd like to cover in more depth is running bhyve in a jail. Why is that needed in the first place? My primary motivation was separating the host's libvirt instance from the one being tested. It also helps ensure that the host configuration and packages do not interfere with the ones being tested. I imagine, however, that there could be more cases where running bhyve in a j",
-      "date": "2026-01-04",
-      "topics": [
-        "prisons",
-        "virtualization"
-      ]
+      ],
+      "description_html": "<p>I needed a cheap solution to run bhyve on FreeBSD/arm64. After some research, I decided to try the <a href=\"https://pine64.org/devices/quartz64_model_a/\">Quartz64 Model A</a> board.</p> <p>Requirements for bhyve on arm64 as per vmm(4) are:</p> <pre><code>\n     •   arm64: The boot CPU must start in EL2 and the system must have a\n         GICv3 interrupt controller.  VHE support will be used if available.\n</code></pre> <p>The Quartz64 board satisfies these requirements, so I decided to give it a shot.</p> <h3>FreeBSD installation with u-boot</h3> <p>The <a href=\"https://wiki.freebsd.org/arm/RockChip\">FreeBSD Wiki page for Rockchip</a> recommends using the RockPro64 image and us…</p>"
     }
   ]
 }

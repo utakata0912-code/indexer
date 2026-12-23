@@ -6,7 +6,8 @@
       "title": "Distributed Erlang Basics - how do I ping other nodes?",
       "description": "Books tend to leave this fun bit out. The goal is to use Erlang how it's intended, as a distributed, concurrent system. Making the easy things hard, and the hard things possible. My goal is to quickly setup n nodes (we'll do two here) and have Erlang ping them sucessfully. To simulate that, here's my /etc/hosts file: 127.0.0.1 a.com 127.0.0.1 b.com 127.0.0.1 c.com File: /etc/hosts Now, assuming you've read the \"Useful reading\" you know that the erl command accepts a -name argument, which refers",
       "date": "2026-06-07",
-      "topics": []
+      "topics": [],
+      "description_html": "<img src=\"https://blog.karmacomputing.co.uk/content/images/2026/06/TexasRichardson_telephoneExchangeOperator-precursor-to-systems-such-as-erlang-and-erricson-software-systems.jpg\" alt=\"Distributed Erlang Basics - how do I ping other nodes?\"><p>Books tend to leave this fun bit out. The goal is to use Erlang how it's intended, as a distributed, concurrent system. Making the easy things hard, and the hard things possible. <br><br>My goal is to quickly setup n nodes (we'll do two here) and have Erlang ping them sucessfully. To simulate that, here's my <code>/etc/hosts</code> file:</p><pre><code>127.0.0.1 a.com\n127.0.0.1 b.com\n127.0.0.1 c.com\n</code></pre><p>File: <code>/etc/hosts</code></p><p>Now, assuming you've read the \"Useful reading\" you know that the <code>erl</code> command accepts a <code>-name</code> argument, which refers to…</p>"
     },
     {
       "link": "https://blog.karmacomputing.co.uk/nvidia-smi-failed-to-initialize-nvml-driver-library-version-mismatch-nvml-library-version-535-247/",
@@ -15,7 +16,8 @@
       "date": "2026-01-16",
       "topics": [
         "nvidia"
-      ]
+      ],
+      "description_html": "<img src=\"https://blog.karmacomputing.co.uk/content/images/2026/01/nvidia-smi-failed-to-initalize-amanda-dalbjorn-UbJMy92p8wk-unsplash.jpg\" alt=\"nvidia-smi Failed to initialize NVML: Driver/library version mismatch NVML library version: 535.247\"><p>Alternative title: \"Help I upgraded my Debian/Ubuntu Linux server and now my expensive GPU does not work, at all, why is that? Also I don't want to reboot. How can I fix this without rebooting?\"<br><br>Faced with the following error:<br></p><pre><code>$ nvidia-smi\n\nFailed to initialize NVML: Driver/library version mismatch\nNVML library version: 535.247\"</code></pre><p>Short answer: You may have inadvertently, during your routine installation of updates/patched ( <code>apt get upgrade</code> etc) your Nvidia kernel module drivers in the process. The lo…</p>"
     },
     {
       "link": "https://blog.karmacomputing.co.uk/qemu-system-x86-creating-an-idempotent-vm-with-ssh-enabled-via-cloud-init-and-qemu-monitor-enabled-over-tcp/",
@@ -25,7 +27,8 @@
       "topics": [
         "virtualization",
         "ssh"
-      ]
+      ],
+      "description_html": "<a href=\"https://github.com/chrisjsimpson/qemu-system-x86_64-bootstrap-me-an-ubuntu-vm-idempotent?ref=blog.karmacomputing.co.uk\">GitHub - chrisjsimpson/qemu-system-x86_64-bootstrap-me-an-ubuntu-vm-idempotentContribute to chrisjsimpson/qemu-system-x86_64-bootstrap-me-an-ubuntu-vm-idempotent development by creating an account on GitHub.<img src=\"https://github.com/fluidicon.png\" alt=\"qemu-system-x86 Creating an idempotent VM with SSH enabled via cloud-init and qemu monitor enabled over tcp\">GitHubchrisjsimpson<img src=\"https://opengraph.githubassets.com/6c71766cccbe189c48f52e81ff587f91ca8e015f25a29f35b7789dba69e85b00/chrisjsimpson/qemu-system-x86_64-bootstrap-me-an-ubuntu-vm-idempotent\" alt=\"qemu-system-x86 Creating an idempotent VM with SSH enabled via cloud-init and qemu monitor enabled over tcp\"></a><img src=\"https://blog.karmacomputing.co.uk/content/images/2026/01/melissa-keizer-fyzZicuzcE8-unsplash-emu-qemu-system-run-in-background-bootstrap-vm-cloud-init.jpg\" alt=\"qemu-system-x86 Creating an idempotent VM with SSH enabled via cloud-init and qemu monitor enabled over tcp\"><p>The above repo is the result of needing/wanting to be able to quickly bootstrap an Ubuntu VM in an idempotent way. This is especially useful for validating setups/bootstraps of lower level hardware , and not having to remember every time all the various (powerful) <a href=\"https://www.qemu.org/docs/master/system/invocation.html?ref=blog.karmacomputing.co.uk\">invocatio…</a></p>"
     }
   ]
 }
